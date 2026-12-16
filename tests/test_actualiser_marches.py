@@ -1,5 +1,6 @@
 """Relevés nationaux synthétiques. Aucun accès réseau."""
 from datetime import date
+from functools import partial
 import json
 from pathlib import Path
 import tempfile
@@ -34,6 +35,23 @@ def avis(**champs):
 
 
 class Actualisation(unittest.TestCase):
+    def fonds_fictif(self):
+        # Le dossier des décisions, le fonds et le cache doivent toujours
+        # décrire le même univers, y compris pendant une intégration réelle.
+        racine = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        fond, pistes, decisions = racine / "base.json", racine / "pistes.json", racine / "decisions"
+        fond.write_text("[]")
+        pistes.write_text("[]")
+        decisions.mkdir()
+        self.enterContext(patch.object(mv, "FONDS", fond))
+        self.enterContext(patch.object(mv, "PISTES", pistes))
+        self.enterContext(patch.object(mv, "appliquer", partial(mv.appliquer, dossier=decisions)))
+        return pistes, decisions
+
+    def test_decisions_reelles_coherentes_avec_les_pistes_du_registre(self):
+        pistes = mv.charger(mv.PISTES)
+        a.verifier(pistes, pistes, mv.charger(mv.FONDS))
+
     def test_notification_et_publication_tardive(self):
         x = declaration()
         self.assertEqual(x["code"], "01001")
@@ -71,6 +89,7 @@ class Actualisation(unittest.TestCase):
                               donnees={"attribue": {"titulaire": {"nom": "Entreprise"}}})["stage"], "attribution")
 
     def test_ajouts_sans_doublons_et_sans_revisions(self):
+        self.fonds_fictif()
         x, y = declaration(), avis()
         futur = avis(idweb="26-345", dateparution="2026-01-03")
         self.assertEqual(a.ajouts([], [futur, y, x, y, x]), [y, x, futur])
@@ -106,16 +125,27 @@ class Actualisation(unittest.TestCase):
                     mv.appliquer([], decisions, pistes=modifie)
 
     def test_relecture_cache_separee_et_indisponibilite(self):
-        with tempfile.TemporaryDirectory() as dossier:
-            p = Path(dossier) / "pistes.json"
+        p, decisions = self.fonds_fictif()
+        with patch.object(a, "relever", return_value=[avis()]):
+            self.assertEqual(a.actualiser("boamp", FIN, simuler=True), [avis()])
+            self.assertEqual(mv.charger(p), [])
+            self.assertEqual(a.actualiser("boamp", FIN), [avis()])
+        with patch.object(a, "relever", side_effect=TimeoutError):
+            with self.assertRaises(TimeoutError):
+                a.actualiser("decp", FIN)
+        self.assertEqual(mv.charger(p), [avis()])
+        # Une validation sur une piste déjà consignée doit résister à une
+        # actualisation, et rester bloquante si la piste d'origine disparaît.
+        x = avis()
+        d = dict(id=x["id"], empreinte=mv.empreinte(x), sources=[PIECE])
+        (decisions / (x["id"] + ".json")).write_text(json.dumps(d))
+        suite = avis(idweb="26-345", dateparution="2026-01-03")
+        with patch.object(a, "relever", return_value=[suite]):
+            self.assertEqual(a.actualiser("boamp", FIN), [suite])
+            self.assertEqual(mv.charger(p), [x, suite])
             p.write_text("[]")
-            with patch.object(mv, "PISTES", p), patch.object(a, "relever", return_value=[avis()]):
-                self.assertEqual(a.actualiser("boamp", FIN, simuler=True), [avis()])
-                self.assertEqual(mv.charger(p), [])
-                self.assertEqual(a.actualiser("boamp", FIN), [avis()])
-            with patch.object(mv, "PISTES", p), patch.object(a, "relever", side_effect=TimeoutError):
-                with self.assertRaises(TimeoutError):
-                    a.actualiser("decp", FIN)
-            self.assertEqual(mv.charger(p), [avis()])
+            with self.assertRaisesRegex(ValueError, "Marché absent du fonds"):
+                a.actualiser("boamp", FIN)
+            self.assertEqual(mv.charger(p), [])
         for url in ("http://www.data.gouv.fr/a", "https://www.data.gouv.fr.invalid/a", "https://localhost/a"):
             self.assertRaises(ValueError, a._autoriser, url)
