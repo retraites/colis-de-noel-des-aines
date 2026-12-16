@@ -20,17 +20,25 @@ function neige(){
   const cle="colis-noel:neige";let actif=true;
   try{actif=localStorage.getItem(cle)!=="off"}catch{}
   const chute=document.createElement("div");chute.className="chute-neige";chute.setAttribute("aria-hidden","true");
-  const nombre=matchMedia("(max-width:700px)").matches?12:36;
-  for(let i=0;i<nombre;i++) {
+  const petit=matchMedia("(max-width:700px)"), reduire=matchMedia("(prefers-reduced-motion: reduce)");
+  function ajouterFlocons(){
+   if(petit.matches || chute.childElementCount)return;
+   for(let i=0;i<36;i++) {
     const s=document.createElement("span"),t=i%5?2+i%4:11+i%7,d=18+i*7%13;
     s.style.cssText="left:"+(i*75.4878+7)%100+"%;width:"+t+"px;height:"+t+"px;opacity:.62;animation-duration:"+d+"s,"+(4+i%5)+"s;animation-delay:-"+(d*((i*.56984+.21)%1))+"s;--brise:"+(i%2?1:-1)*(12+i*11%24)+"px";
     if(i%5===0&&b.firstElementChild){const svg=b.firstElementChild.cloneNode(true);svg.setAttribute("width",t);svg.setAttribute("height",t);s.append(svg)}
     chute.append(s);
+   }
   }
   function appliquer(){
     b.disabled=false;b.title=(actif?"Désactiver":"Activer")+" la neige";b.setAttribute("aria-pressed",String(actif));
-    if(actif&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.body.append(chute);else chute.remove()
+    if(actif&&!reduire.matches){
+      ajouterFlocons();
+      if(!chute.isConnected)document.body.append(chute);
+    }else chute.remove()
   }
+  petit.addEventListener("change",appliquer);
+  reduire.addEventListener("change",appliquer);
   b.onclick=()=>{actif=!actif;try{localStorage.setItem(cle,actif?"on":"off")}catch{}appliquer()};
   appliquer();
 }
@@ -83,7 +91,7 @@ async function demarrer(){
      const interfaceMissions=await import("__PARTICIPATION__");
      interfaceMissions.activer();
    } catch {return application()}
-   neige();ancre();return;
+   requestAnimationFrame(neige);ancre();return;
  }
  if(detail && query.size){
    const chargement=racine.querySelector("[data-attente]");

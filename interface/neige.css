@@ -67,19 +67,38 @@ body:has(input:focus, textarea:focus, select:focus, .atlas-frame:focus-within, d
 @media (max-width: 950px) {
   .chute-neige > span:nth-child(n + 41) { display: none; }
 }
-/* Un seul mouvement par flocon sur petit écran, sans filtre à recalculer. */
+/* Deux plans sur petit écran. Chaque motif parcourt exactement la hauteur
+   de sa tuile pour que la boucle soit continue sans recalculer chaque flocon. */
 @media (max-width: 700px) {
-  .chute-neige > span:nth-child(n + 13) { display: none; }
-  .chute-neige > span { animation-name: tomber-mobile; }
-  .chute-neige > span:empty { box-shadow: none; }
-  .chute-neige svg { filter: none; }
+  .chute-neige > span { display: none; }
+  .chute-neige::before, .chute-neige::after {
+    content: "";
+    position: absolute;
+    inset: calc(-1 * var(--cycle)) -18px 0;
+    background-repeat: repeat;
+    animation: flocons-mobiles linear infinite;
+  }
+  .chute-neige::before {
+    --cycle: 480px;
+    --derive: 12px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='378' height='480'%3E%3Cg fill='white' opacity='.55'%3E%3Ccircle cx='33' cy='54' r='1.5'/%3E%3Ccircle cx='278' cy='133' r='1'/%3E%3Ccircle cx='86' cy='296' r='2'/%3E%3Ccircle cx='346' cy='399' r='1.8'/%3E%3Ccircle cx='157' cy='436' r='1.2'/%3E%3C/g%3E%3C/svg%3E");
+    animation-duration: 18s;
+    animation-delay: -5s;
+  }
+  .chute-neige::after {
+    --cycle: 612px;
+    --derive: -16px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='427' height='612'%3E%3Cg fill='white' opacity='.67'%3E%3Ccircle cx='52' cy='161' r='2'/%3E%3Ccircle cx='242' cy='403' r='2.3'/%3E%3Ccircle cx='110' cy='520' r='1.4'/%3E%3C/g%3E%3Cg fill='none' stroke='%23f5fcff' stroke-linecap='round' stroke-width='1.1' opacity='.75'%3E%3Cdefs%3E%3Cpath id='f' d='M0-8V8M-2-6L0-4L2-6M-2 6L0 4L2 6'/%3E%3C/defs%3E%3Cg transform='translate(168 77) rotate(12)'%3E%3Cuse href='%23f'/%3E%3Cuse href='%23f' transform='rotate(60)'/%3E%3Cuse href='%23f' transform='rotate(120)'/%3E%3C/g%3E%3Cg transform='translate(358 309) scale(.8) rotate(42)'%3E%3Cuse href='%23f'/%3E%3Cuse href='%23f' transform='rotate(60)'/%3E%3Cuse href='%23f' transform='rotate(120)'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    animation-duration: 15s;
+    animation-delay: -8s;
+  }
 }
-@keyframes tomber-mobile {
-  0% { transform: translate(0,0) rotate(0deg); }
-  25% { transform: translate(var(--brise),calc(25vh + 10px)) rotate(42deg); }
-  50% { transform: translate(0,calc(50vh + 20px)) rotate(84deg); }
-  75% { transform: translate(var(--brise),calc(75vh + 30px)) rotate(126deg); }
-  100% { transform: translate(0,calc(100vh + 40px)) rotate(168deg); }
+@keyframes flocons-mobiles {
+  0% { transform: translate(0,0); }
+  25% { transform: translate(var(--derive),calc(var(--cycle) * .25)); }
+  50% { transform: translate(0,calc(var(--cycle) * .5)); }
+  75% { transform: translate(var(--derive),calc(var(--cycle) * .75)); }
+  100% { transform: translate(0,var(--cycle)); }
 }
 @media print, (prefers-reduced-motion: reduce), (forced-colors: active) {
   .chute-neige, .bouton-neige { display: none; }
