@@ -1,7 +1,7 @@
 """Aucun appel extérieur dans ces tests de reprise."""
 from datetime import datetime, timezone
 from unittest import TestCase
-from unittest.mock import patch
+from unittest.mock import Mock, call, patch
 
 from scripts import verifier_pages as v
 
@@ -64,8 +64,9 @@ class Coherence(TestCase):
 
 
 class Site(TestCase):
+    @patch.object(v, "site_actif", return_value=v.SITE)
     @patch.object(v, "HTTPSConnection")
-    def test_reponse_sans_redirection(self, https):
+    def test_reponse_sans_redirection(self, https, site):
         rep = https.return_value.getresponse.return_value
         rep.status = 302
         with self.assertRaises(RuntimeError):
@@ -80,3 +81,62 @@ class Site(TestCase):
             v.lire(SHA)
         self.assertNotIn("Authorization",https.return_value.request.call_args.kwargs["headers"])
         self.assertEqual(https.return_value.close.call_count,4)
+
+    def simuler(self, *reponses):
+        connexions = []
+        for statut, destination in reponses:
+            c = Mock()
+            rep = c.getresponse.return_value
+            rep.status = statut
+            rep.getheader.return_value = destination
+            rep.read.return_value = v.json.dumps({"sha":SHA}).encode()
+            connexions.append(c)
+        return connexions
+
+    @patch.object(v.secrets, "token_hex", return_value="abc")
+    @patch.object(v, "HTTPSConnection")
+    def test_racine_puis_marqueur_a_la_bonne_adresse(self, https, nonce):
+        for statut, destination, attendu, prefixe in (
+                (200, None, "retraites.github.io", "/colis-de-noel-des-aines/"),
+                (301, "https://colisnoelretraites.fr/", "colisnoelretraites.fr", "/"),
+                (308, "https://colisnoelretraites.fr/?controle=abc", "colisnoelretraites.fr", "/"),
+                (404, None, "colisnoelretraites.fr", "/")):
+            https.reset_mock()
+            racine, marqueur = self.simuler((statut,destination), (200,None))
+            https.side_effect = [racine,marqueur]
+            self.assertTrue(v.lire(SHA))
+            self.assertEqual(https.call_args_list, [call("retraites.github.io",timeout=12),call(attendu,timeout=12)])
+            self.assertEqual(racine.request.call_args.args, ("HEAD","/colis-de-noel-des-aines/?controle=abc"))
+            self.assertEqual(marqueur.request.call_args.args, ("GET",prefixe+"revision-"+SHA+".json?controle=abc"))
+            for c in (racine,marqueur):
+                self.assertNotIn("Authorization", c.request.call_args.kwargs["headers"])
+                c.close.assert_called_once()
+
+    @patch.object(v, "HTTPSConnection")
+    def test_redirection_du_fichier_ne_vaut_pas_preuve_de_deploiement(self, https):
+        destination = f"https://colisnoelretraites.fr/revision-{SHA}.json"
+        for statut, conforme in ((200,True),(404,False),(308,None)):
+            racine, ancien, nouveau = self.simuler((200,None),(301,destination),(statut,destination))
+            https.side_effect = [racine,ancien,nouveau]
+            if conforme is None:
+                with self.assertRaises(RuntimeError):
+                    v.lire(SHA)
+            else:
+                self.assertIs(v.lire(SHA), conforme)
+            https.assert_called_with("colisnoelretraites.fr", timeout=12)
+            self.assertTrue(nouveau.request.call_args.args[1].startswith("/revision-"+SHA+".json?controle="))
+            ancien.getresponse.return_value.read.assert_not_called()
+        https.side_effect = self.simuler((200,None),(302,destination.replace(SHA,"b"*40)))
+        with self.assertRaises(RuntimeError):
+            v.lire(SHA)
+
+    @patch.object(v, "HTTPSConnection")
+    def test_aucun_hote_ou_chemin_fourni_par_le_serveur(self, https):
+        for cible in ("http://colisnoelretraites.fr/", "https://colisnoelretraites.fr.tiers.fr/",
+                      "https://tiers.fr/", "//colisnoelretraites.fr/", "https://colisnoelretraites.fr/?cle=1",
+                      "https://colisnoelretraites.fr/ailleurs/", "https://colisnoelretraites.fr@tiers.fr/"):
+            https.reset_mock()
+            https.side_effect = self.simuler((301,cible))
+            with self.assertRaises(RuntimeError):
+                v.lire(SHA)
+            https.assert_called_once_with("retraites.github.io",timeout=12)

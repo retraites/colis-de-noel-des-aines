@@ -1,6 +1,7 @@
 // Exécuter depuis la racine du dépôt. Le navigateur n'emploie aucun profil personnel.
 import { readFile, mkdir, writeFile, appendFile } from "node:fs/promises";
 import { createRequire } from "node:module";
+import { randomBytes } from "node:crypto";
 import { pathToFileURL } from "node:url";
 import { pages } from "../portable/pages.mjs";
 
@@ -11,7 +12,21 @@ const [{default:lighthouse},{launch}] = await Promise.all([moduleLocal("lighthou
 const lire = async nom => JSON.parse(await readFile(new URL("../public/donnees/"+nom+".json",import.meta.url),"utf8"));
 const [campagnes,marches] = await Promise.all([lire("campagnes"),lire("marches")]);
 const exemple = campagnes.find(c=>c.id==="91114-2024-colis-gourmands-de-fin-dannee-des-aines") || campagnes.find(c=>c.code);
-const base = "https://retraites.github.io/colis-de-noel-des-aines/";
+const site = "https://colisnoelretraites.fr/";
+const ancien = "https://retraites.github.io/colis-de-noel-des-aines/";
+const sonder = url => fetch(url, {method:"HEAD", redirect:"manual", credentials:"omit",
+  cache:"no-store", signal:AbortSignal.timeout(12000)});
+async function siteActif() {
+  const controle = "?controle="+randomBytes(8).toString("hex");
+  const rep = await sonder(ancien+controle);
+  if (rep.status===200) return ancien;
+  if ([404,410].includes(rep.status)) return site;
+  const racine = site.slice(0,-1);
+  if ([301,302,307,308].includes(rep.status) &&
+      [racine,site,racine+controle,site+controle].includes(rep.headers.get("location"))) return site;
+  throw Error("Adresse de publication Pages non vérifiable.");
+}
+let base = await siteActif();
 const variantes = {
   index:"",
   fiche:"fiche.html?id="+encodeURIComponent(exemple.id),
@@ -46,10 +61,17 @@ let ecarts=0, echecs=0;
 try {
   for(const [nom,titre,suffixe] of cibles) {
     if(filtres.length && !filtres.includes(nom))continue;
-    const url=base+suffixe;
+    let url=base+suffixe;
     try {
+      let rep=await sonder(url);
+      if(base===ancien && [301,302,307,308].includes(rep.status) && rep.headers.get("location")===site+suffixe) {
+        base=site;
+        url=base+suffixe;
+        rep=await sonder(url);
+      }
+      if (rep.status!==200) throw Error("Page inaccessible ou redirigée");
       const {lhr} = await lighthouse(url,{port:chrome.port,output:"json",logLevel:"error",maxWaitForLoad:35000},profil);
-      if(lhr.runtimeError || !lhr.finalDisplayedUrl.startsWith(base) || lhr.audits["http-status-code"].score!==1)throw Error("Navigation impossible");
+      if(lhr.runtimeError || lhr.finalDisplayedUrl!==url || lhr.audits["http-status-code"].score!==1)throw Error("Navigation impossible");
       await writeFile(new URL(nom+".json",sortie),JSON.stringify(lhr));
       const scores=criteres.map(c=>{
         const s=lhr.categories[c]?.score;
