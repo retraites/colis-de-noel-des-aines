@@ -35,13 +35,16 @@ jobs:
           node-version: '24'
           package-manager-cache: false
       - name: Régénérer le registre et contrôler les changements
+        id: verifier
         if: steps.lot.outputs.ajouts != '0'
         run: |
           set -euo pipefail
           npm ci --ignore-scripts --no-fund --no-audit
           python3 -B scripts/catalogue.py
           git add -- data/depenses-validees/*.json data/edition.json public/donnees/campagnes.json public/donnees/campagnes.csv public/donnees/controle-marches-2026.csv
+          git diff --quiet -- data/depenses-validees data/edition.json public/donnees/campagnes.json public/donnees/campagnes.csv public/donnees/controle-marches-2026.csv
           python3 -B scripts/controle_lot.py
+          echo "arbre=$(git write-tree)" >> "$GITHUB_OUTPUT"
           python3 -B -m unittest discover -s tests -p 'test_*.py'
           (cd cloudflare && node preparer.mjs && node --test *.test.mjs)
           npm test
@@ -49,10 +52,13 @@ jobs:
         if: steps.lot.outputs.ajouts != '0'
         env:
           GH_TOKEN: ${{ github.token }}
+          ARBRE_VERIFIE: ${{ steps.verifier.outputs.arbre }}
         run: |
           set -euo pipefail
           test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" -q .sha)" = "$GITHUB_SHA"
           tree=$(git write-tree)
+          test "$tree" = "$ARBRE_VERIFIE"
+          git diff --quiet -- data/depenses-validees data/edition.json public/donnees/campagnes.json public/donnees/campagnes.csv public/donnees/controle-marches-2026.csv
           branch="depenses/lot-$tree"
           git config user.name "Collectif des colis de Noël"
           git config user.email collectif@colis.invalid
@@ -68,7 +74,19 @@ jobs:
           if [ -z "$n" ]; then
             n=$(gh api --method POST "repos/$GITHUB_REPOSITORY/pulls" -f base=main -f head="$branch" -f title="Ajouter les dépenses vérifiées des colis de Noël" -f body="Ajout de montants sur pièces publiques après relecture de Dot, contrôle du PDF et tests du registre. Seules les références documentaires et les données de campagne sont publiées." -q .number)
           fi
-          test "$(gh api "repos/$GITHUB_REPOSITORY/pulls/$n" -q .head.repo.full_name)" = "$GITHUB_REPOSITORY"
+          # GitHub calcule la possibilité de fusion en arrière-plan.
+          # Si la PR ou la base change, un prochain passage doit reprendre les tests.
+          pret=non
+          for essai in $(seq 1 36); do
+            pr=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$n")
+            etat=$(python3 -B scripts/controle_lot.py --etat-pr "$GITHUB_REPOSITORY" "$GITHUB_SHA" "$head" "$branch" <<<"$pr")
+            if [ "$etat" = pret ]; then
+              pret=oui
+              break
+            fi
+            sleep 5
+          done
+          test "$pret" = oui
           test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" -q .sha)" = "$GITHUB_SHA"
           gh api --method PUT "repos/$GITHUB_REPOSITORY/pulls/$n/merge" -f sha="$head" -f merge_method=squash -f commit_title="Publier les montants vérifiés des colis de Noël (#$n)" --jq '.merged' | grep -qx true
       - name: Lancer la publication sur GitHub Pages
