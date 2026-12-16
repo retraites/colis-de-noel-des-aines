@@ -630,6 +630,31 @@ test("les paiements réservent chaque méthode à sa clé et excluent les naviga
   assert.deepEqual(await (await paiements(env)).json(),{paiements:[]});
 });
 
+test("sans marché cité, un paiement exige une campagne publique du même code et du même Noël",async t=>{
+  const {env}=configPaiements(t);
+  const direct={...paiement,code:"91114",annee:2025,marches:[]};
+  const corse={...direct,code:"2B042",annee:2026,page:2};
+  const valide={paiements:[direct,corse,paiement]};
+  assert.equal((await paiements(env,{corps:valide})).status,204);
+
+  const campagnes=new Set(), marches=[];
+  for (const [id,{code,year}] of Object.entries(fiches)) {
+    if (!/^(?:\d{5}|2[AB]\d{3})$/.test(code)) continue;
+    if (/^(?:decp|boamp)-/.test(id)) marches.push({code,annee:year});
+    else campagnes.add(code+"/"+year);
+  }
+  const marcheSeul=marches.find(m=>!campagnes.has(m.code+"/"+m.annee));
+  assert.ok(marcheSeul);
+  for (const champs of [marcheSeul,{annee:2004},{code:"00000"},{marches:null},{marches:undefined},
+                        {marches:""},{marches:{}},{marches:["inconnu"]},{page:0},{source:paiement.source+"#page=1"}]) {
+    const corps={paiements:[paiement,{...direct,...champs}]};
+    assert.equal((await paiements(env,{corps})).status,400,JSON.stringify(champs));
+  }
+  const doublon={paiements:[direct,{...direct,payeur:"commune",marches:["decp-X"]}]};
+  assert.equal((await paiements(env,{corps:doublon})).status,400);
+  assert.deepEqual(await (await paiements(env)).json(),valide);
+});
+
 test("une décision de paiement par commune et année, montants en centimes et marchés en ordre ASCII strict",async t=>{
   const {env}=configPaiements(t);
   const quarante=Array.from({length:40},(_,i)=>"decp-"+String(i).padStart(245,"0"));
@@ -648,7 +673,7 @@ test("une décision de paiement par commune et année, montants en centimes et m
     {code:12345},{code:"1234"},{code:"2b123"},{code:"2C123"},{annee:2003},{annee:2100},{annee:"2025"},
     {centimes:0},{centimes:1.5},{centimes:1_000_000_000_000},{centimes:"12000"},
     {taxe:"ttc"},{taxe:undefined},{payeur:"CCAS"},{payeur:"autre"},{page:0},{page:10000},{page:2.5},
-    {montant:100},{observations:"privé"},{marches:null},{marches:[]},{marches:["boamp-"]},
+    {montant:100},{observations:"privé"},{marches:null},{marches:["boamp-"]},
     {marches:["decp-"+"x".repeat(246)]},{marches:["boamp-1","boamp-1"]},{marches:["decp-a","decp-A"]},
     {marches:["decp-2","decp-10"]},{marches:["boamp-1",...quarante]},{marches:["decp-1?note"]},
     {marches:["autre-A"]},{marches:[true]}

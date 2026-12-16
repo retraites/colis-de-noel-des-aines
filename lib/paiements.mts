@@ -37,7 +37,7 @@ export function indexerPaiements(lignes: readonly Paiement[]) {
   for (const p of lignes) {
     const nom = noms.get(p.code);
     if (!nom || !memeCommune(p, nom)) continue;
-    if (!Number.isSafeInteger(p.centimes) || p.centimes <= 0 ||
+    if (!Array.isArray(p.marches) || !Number.isSafeInteger(p.centimes) || p.centimes <= 0 ||
         !Number.isSafeInteger(p.page) || p.page < 1 ||
         !["commune", "ccas"].includes(p.payeur) || !["HT", "TTC", null].includes(p.taxe) ||
         !urlPublique(p.source) || /[?#]/.test(p.source)) {
@@ -53,20 +53,23 @@ export function indexerPaiements(lignes: readonly Paiement[]) {
     return code && noms.get(code) === ville ? parCommune.get(code) ?? [] : [];
   }
   function dossier(code: string, ville: string, annee: string, campagnes: readonly Campagne[]) {
-    return selection(code, ville).filter(p => !annee || String(p.annee) === annee).map(p => {
-      const fiche = campagnes.find(c => c.code === code && c.city === ville && c.year === p.annee &&
-        c.amountKind === "depense" && c.amount != null && Math.round(c.amount * 100) === p.centimes);
+    return selection(code, ville).filter(p => !annee || String(p.annee) === annee).flatMap(p => {
+      const candidates = campagnes.filter(c => c.code === code && c.city === ville && c.year === p.annee);
+      const avecMarche = p.marches.length > 0;
+      if (!avecMarche && !candidates.length) return [];
+      const fiche = candidates.find(c => c.amountKind === "depense" && c.amount != null &&
+        Math.round(c.amount * 100) === p.centimes);
       const montant = p.centimes / 100;
-      return {
+      return [{
         annee: p.annee, ancre: ancre(p), page: p.page, preuve: p.source + "#page=" + p.page,
-        payeur: p.payeur === "ccas" ? "le CCAS" : "la commune",
+        avecMarche, payeur: p.payeur === "ccas" ? "le CCAS" : "la commune",
         // La ligne d'archives porte déjà le montant, sa fiscalité et son ratio.
         fiche: fiche?.id, taxe: fiche?.tax ? undefined : p.taxe ?? "Fiscalité non précisée",
         montant: fiche ? null : montant,
         ratio: fiche ? null : depenseParHabitant65({
           code, city: ville, year: p.annee, amount: montant, amountKind: "depense",
         }),
-      };
+      }];
     });
   }
   function marche(m: Marche) {

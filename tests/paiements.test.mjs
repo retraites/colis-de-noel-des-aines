@@ -17,6 +17,7 @@ test("Un paiement total pour plusieurs marchés, avec lien direct à la page de 
   const dossier = index.dossier(code, ville, "", []);
   assert.equal(dossier.length, 1);
   const [p] = dossier;
+  assert.equal(p.avecMarche, true);
   assert.equal(p.montant, 1234.56);
   assert.equal(p.taxe, "TTC");
   assert.equal(p.payeur, "le CCAS");
@@ -30,6 +31,29 @@ test("Un paiement total pour plusieurs marchés, avec lien direct à la page de 
   assert.deepEqual(index.marche({ ...marche, id: "decp-autre" }), []);
   assert.deepEqual(index.marche({ ...marche, code: "01001" }), []);
   assert.equal(marche.amount, 10000);
+});
+
+test("Un paiement sans marché reste rattaché à sa campagne et ne crée aucun lien vers un contrat", () => {
+  const direct = { ...paiement, marches: [] };
+  const index = indexerPaiements([direct]);
+  const [p] = index.dossier(code, ville, "", [campagne]);
+  assert.equal(p.avecMarche, false);
+  assert.equal(p.fiche, campagne.id);
+  assert.equal(p.montant, null);
+  assert.equal(p.ratio, null);
+  assert.equal(p.preuve, paiement.source + "#page=11");
+  assert.deepEqual(index.marche({ ...marche, year: 2025 }), []);
+  const budget = { ...campagne, amountKind: "budget", amount: 1500 };
+  const [separe] = index.dossier(code, ville, "2025", [budget]);
+  assert.equal(separe.montant, 1234.56);
+  assert.equal(compact(separe.ratio), "3,59 €");
+  assert.equal(separe.fiche, undefined);
+  assert.equal(separe.avecMarche, false);
+  for (const rows of [[], [{ ...campagne, year: 2024 }], [{ ...campagne, code: "01001" }],
+                      [{ ...campagne, city: "Autre commune" }]]) {
+    assert.deepEqual(index.dossier(code, ville, "", rows), []);
+  }
+  assert.throws(() => indexerPaiements([direct, paiement]));
 });
 
 test("La preuve accompagne la dépense déjà publiée sans doubler le montant ni le ratio", () => {
@@ -92,7 +116,7 @@ test("L’absence de paiement ne change rien, les doubles comptes et les pièces
   assert.throws(() => indexerPaiements([paiement, { ...paiement, marches: ["boamp-2"] }]));
   for (const champs of [{ source: "http://mairie.example/rapport.pdf" }, { source: paiement.source + "#page=1" },
                         { source: paiement.source + "?token=prive" }, { page: 0 }, { centimes: 1.5 },
-                        { taxe: "inconnue" }, { payeur: "inconnu" }]) {
+                        { taxe: "inconnue" }, { payeur: "inconnu" }, { marches: null }, { marches: undefined }]) {
     assert.throws(() => indexerPaiements([{ ...paiement, ...champs }]));
   }
 });

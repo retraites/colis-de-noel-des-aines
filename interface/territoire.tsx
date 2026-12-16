@@ -67,7 +67,7 @@ function unit(r: Campaign) {
 function Justificatif({ paiement }: { paiement: PaiementDossier }) {
   return (
     <p className="fineprint">
-      Total de la campagne payé par {paiement.payeur}, tous lots confondus.
+      Total de la campagne payé par {paiement.payeur}{paiement.avecMarche ? ", tous lots confondus" : ""}.
       {paiement.fiche && paiement.taxe && <> {paiement.taxe}.</>}{" "}
       <a href={paiement.preuve} target="_blank" rel="noopener noreferrer">
         Justificatif de Noël {paiement.annee} (PDF, page {paiement.page})

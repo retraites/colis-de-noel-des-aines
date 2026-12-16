@@ -58,14 +58,18 @@ def valider(d, marches, campagnes, public=PUBLIC):
             or type(montant) is not int or not 1 <= montant <= 999_999_999_999
             or taxe not in ("HT", "TTC", None) or payeur not in ("commune", "ccas")
             or type(page) is not int or not 1 <= page <= 9999
-            or type(ids) is not list or not 1 <= len(ids) <= 40
+            or type(ids) is not list or len(ids) > 40
             or not all(isinstance(k, str) and len(k) <= 250 and re.fullmatch(r"(?:decp|boamp)-[A-Za-z0-9_-]+", k) for k in ids)
             or sorted(set(ids)) != ids):
         raise ValueError("Paiement incomplet ou ambigu.")
-    index = {m["id"]: m for m in marches}
-    if any(k not in index or index[k].get("code") != code or not couvre(index[k], annee) for k in ids):
-        raise ValueError("Marché absent ou hors du périmètre de la campagne.")
-    if any(c.get("amountKind") == "depense" for c in fiches(d, campagnes)):
+    candidates = fiches(d, campagnes)
+    if ids:
+        index = {m["id"]: m for m in marches}
+        if any(k not in index or index[k].get("code") != code or not couvre(index[k], annee) for k in ids):
+            raise ValueError("Marché absent ou hors du périmètre de la campagne.")
+    elif not candidates:
+        raise ValueError("Paiement sans marché ni campagne publiée pour ce Noël.")
+    if any(c.get("amountKind") == "depense" for c in candidates):
         raise ValueError("Une dépense existe déjà pour ce Noël.")
     if (not isinstance(source, str) or not source.lower().endswith(".pdf")
             or depenses.valider_source(source, code, campagnes, public, page) != source):
