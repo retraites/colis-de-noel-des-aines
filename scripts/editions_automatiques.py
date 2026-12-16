@@ -16,14 +16,17 @@ from tempfile import TemporaryDirectory
 
 if __package__:
     from . import depenses_validees as depenses
+    from . import verifier_pages as pages
 else:
     import depenses_validees as depenses
+    import verifier_pages as pages
 
 
 SERVICE = "colis-contributions.collectif-colis-aines.workers.dev"
 ROUTE = "/api/edition"
-SITE = "retraites.github.io"
-CATALOGUE = "/colis-de-noel-des-aines/donnees/campagnes.json"
+SITE = pages.SITE
+CATALOGUES = {hote: racine + "donnees/campagnes.json" for hote, racine in pages.RACINES.items()}
+CATALOGUE = CATALOGUES[SITE]
 UUID = re.compile(r"[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}")
 
 
@@ -35,10 +38,10 @@ def _objet(paires):
 
 
 def _requete(hote, chemin, *, cle=None, donnees=None):
-    # Connexion TLS directe à l'un des deux hôtes fixes. http.client ne suit
+    # Connexion TLS directe aux seuls hôtes fixes. http.client ne suit
     # pas les redirections. Le catalogue public ne reçoit jamais la clé.
     if cle is None:
-        if (hote, chemin) != (SITE, CATALOGUE) or donnees is not None:
+        if hote not in CATALOGUES or chemin != CATALOGUES[hote] or donnees is not None:
             raise ValueError
         limite = 32 * 1024 * 1024
     else:
@@ -57,6 +60,8 @@ def _requete(hote, chemin, *, cle=None, donnees=None):
     try:
         connexion.request("POST" if corps else "GET", chemin, body=corps, headers=entetes)
         with connexion.getresponse() as reponse:
+            if cle is None and hote == pages.ANCIEN_SITE and pages.bascule(reponse, CATALOGUE[1:]):
+                return _requete(SITE, CATALOGUE)
             if reponse.status != 200:
                 raise ValueError
             brut = reponse.read(limite + 1)
@@ -251,7 +256,8 @@ def _preparer(cle, public, dossier):
 
     relancer = False
     if a_verifier:
-        en_ligne = _requete(SITE, CATALOGUE)
+        site = pages.site_actif()
+        en_ligne = _requete(site, CATALOGUES[site])
         if not isinstance(en_ligne, list):
             raise ValueError
         for ligne in a_verifier:
