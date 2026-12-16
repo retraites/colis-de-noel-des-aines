@@ -338,6 +338,7 @@ function configEdition(t) {
   const contexte=environnement(t);
   activer(contexte);
   contexte.local.exec(readFileSync(new URL("migrations/0006_edition.sql",import.meta.url),"utf8"));
+  contexte.local.exec(readFileSync(new URL("migrations/0011_retrait_edition.sql",import.meta.url),"utf8"));
   contexte.env.CLE_EDITION=randomBytes(32).toString("hex");
   return contexte;
 }
@@ -355,6 +356,9 @@ const budget = {
 };
 function approuver(env,id,depense=budget,extras={}) {
   return edition(env,{cle:env.CLE_AUTOMATE,corps:{id,depense,...extras}});
+}
+function retirer(env,id) {
+  return edition(env,{cle:env.CLE_AUTOMATE,corps:{id,retrait:true}});
 }
 async function suivis(env) {
   return (await robot(env,{params:"?suivi=1"})).json();
@@ -403,9 +407,9 @@ test("l’édition conserve strictement la dépense et l’URL sans ancre dans u
   }
   assert.equal((await edition(env,{corps:{id,depense:budget}})).status,400);
   assert.equal((await edition(env,{cle:env.CLE_AUTOMATE,corps:{ref,statut:"publie"}})).status,400);
-  assert.deepEqual(await suivis(env),{suivis:[]});
+  assert.deepEqual(await suivis(env),{suivis:[],attentes:[]});
   assert.equal((await robot(env,{corps:{id,issue:37}})).status,200);
-  assert.deepEqual(await suivis(env),{suivis:[]});
+  assert.deepEqual(await suivis(env),{suivis:[],attentes:[{id,issue:37}]});
   const finale={ref,statut:"publie"};
   for (const corps of [{...finale,motif:"Champ refusé"},{...finale,statut:"autre"}]) {
     assert.equal((await edition(env,{corps})).status,400);
@@ -414,7 +418,7 @@ test("l’édition conserve strictement la dépense et l’URL sans ancre dans u
   assert.deepEqual(await (await edition(env,{corps:finale})).json(),finale);
   assert.equal((await edition(env,{corps:{ref,statut:"conflit"}})).status,409);
   assert.deepEqual(await (await edition(env)).json(),{editions:[]});
-  assert.deepEqual(await suivis(env),{suivis:[{id,issue:37,statut:"publie"}]});
+  assert.deepEqual(await suivis(env),{suivis:[{id,issue:37,statut:"publie"}],attentes:[]});
   assert.equal(local.prepare("SELECT etat FROM propositions").get().etat,"a_verifier");
 });
 
@@ -453,10 +457,141 @@ test("deux propositions concordantes produisent une seule édition, y compris sa
   assert.deepEqual(un,deux);
   assert.equal((await (await edition(env)).json()).editions.length,1);
   assert.equal((await edition(env,{corps:{ref:un.ref,statut:"conflit"}})).status,200);
-  assert.deepEqual(await suivis(env),{suivis:[]});
+  assert.deepEqual(await suivis(env),{suivis:[],attentes:[]});
   await robot(env,{corps:{id,issue:30}});
   await robot(env,{corps:{id:bis,issue:31}});
-  assert.deepEqual(await suivis(env),{suivis:[{id,issue:30,statut:"conflit"},{id:bis,issue:31,statut:"conflit"}]});
+  assert.deepEqual(await suivis(env),{suivis:[{id,issue:30,statut:"conflit"},{id:bis,issue:31,statut:"conflit"}],attentes:[]});
+});
+
+test("retrait strictement privé, sans contenu ni accès par la clé de publication",async t=>{
+  const {env,local}=configEdition(t);
+  const {id}=await (await envoi(env,example)).json();
+  const corps={id,retrait:true};
+  const cle=env.CLE_AUTOMATE;
+  assert.equal((await edition(env,{cle,method:"HEAD"})).status,204);
+  assert.equal((await edition(env,{corps})).status,400);
+  assert.equal((await edition(env,{cle:"",corps})).status,401);
+  assert.equal((await edition(env,{cle,corps,params:"?retrait=1"})).status,400);
+  assert.equal((await edition(env,{cle,corps,headers:{Origin:origin}})).status,403);
+  assert.equal((await robot(env,{cle:env.CLE_EDITION,params:"?suivi=1"})).status,401);
+  for (const invalide of [{id},{retrait:true},{id:"autre",retrait:true},{...corps,depense:budget},
+    {...corps,note:"confidentiel"},...[false,0,1,"true",null].map(retrait=>({id,retrait}))]) {
+    assert.equal((await edition(env,{cle,corps:invalide})).status,400);
+  }
+  assert.equal((await retirer(env,crypto.randomUUID())).status,204);
+  assert.equal(local.prepare("SELECT count(*) n FROM retraits_edition").get().n,0);
+  const retraits=await Promise.all([retirer(env,id),retirer(env,id)]);
+  for (const reponse of retraits) {
+    assert.equal(reponse.status,204);
+    assert.equal(await reponse.text(),"");
+    assert.match(reponse.headers.get("Cache-Control"),/no-store/);
+    assert.equal(reponse.headers.has("Access-Control-Allow-Origin"),false);
+  }
+  assert.equal(local.prepare("SELECT count(*) n FROM retraits_edition WHERE ref IS NULL").get().n,1);
+  assert.equal((await approuver(env,id)).status,409);
+  assert.equal((await approuver(env,id,{...budget,centimes:2000})).status,409);
+  assert.deepEqual(await (await edition(env)).json(),{editions:[]});
+});
+
+test("un retrait invalide la référence et bloque la reprise sans affecter une autre contribution",async t=>{
+  const {env,local}=configEdition(t);
+  const {id}=await (await envoi(env,example)).json();
+  const {ref}=await (await approuver(env,id)).json();
+  await robot(env,{corps:{id,issue:21}});
+  const initial=local.prepare("SELECT * FROM propositions").get();
+  assert.deepEqual(await suivis(env),{suivis:[],attentes:[{id,issue:21}]});
+  assert.equal((await retirer(env,id)).status,204);
+  const trace=local.prepare("SELECT * FROM retraits_edition").get();
+  assert.equal(trace.ref,ref);
+  assert.deepEqual(await suivis(env),{suivis:[],attentes:[]});
+  assert.equal((await edition(env,{corps:{ref,statut:"publie"}})).status,404);
+  assert.equal((await approuver(env,id)).status,409);
+  assert.deepEqual(await (await edition(env)).json(),{editions:[]});
+  assert.deepEqual(local.prepare("SELECT * FROM propositions").get(),initial);
+  assert.equal(local.prepare("SELECT issue FROM file_automate").get().issue,21);
+  const {id:bis}=await (await envoi(env,{commune:example.commune,source:budget.source})).json();
+  const nouvel=await (await approuver(env,bis)).json();
+  assert.equal(nouvel.statut,"attente");
+  assert.notEqual(nouvel.ref,ref);
+  assert.equal((await retirer(env,id)).status,204);
+  assert.deepEqual(local.prepare("SELECT * FROM retraits_edition").get(),trace);
+  assert.deepEqual(await (await edition(env)).json(),{editions:[{ref:nouvel.ref,depense:budget}]});
+});
+
+test("deux dossiers de même empreinte ne perdent que leurs propres droits de publication",async t=>{
+  const {env}=configEdition(t);
+  const {id}=await (await envoi(env,example)).json();
+  const {id:bis}=await (await envoi(env,{commune:example.commune,source:budget.source})).json();
+  const {ref}=await (await approuver(env,id)).json();
+  assert.equal((await (await approuver(env,bis)).json()).ref,ref);
+  await robot(env,{corps:{id,issue:22}});
+  await robot(env,{corps:{id:bis,issue:23}});
+  assert.deepEqual(await suivis(env),{suivis:[],attentes:[{id,issue:22},{id:bis,issue:23}]});
+  assert.equal((await retirer(env,id)).status,204);
+  assert.deepEqual(await suivis(env),{suivis:[],attentes:[{id:bis,issue:23}]});
+  assert.deepEqual(await (await edition(env)).json(),{editions:[{ref,depense:budget}]});
+  assert.equal((await approuver(env,id)).status,409);
+  assert.equal((await approuver(env,bis)).status,200);
+  assert.equal((await retirer(env,bis)).status,204);
+  assert.deepEqual(await (await edition(env)).json(),{editions:[]});
+});
+
+test("un retrait après publication ou conflit préserve la décision finale et son suivi",async t=>{
+  for (const statut of ["publie","conflit"]) {
+    const {env,local}=configEdition(t);
+    const {id}=await (await envoi(env,example)).json();
+    const {ref}=await (await approuver(env,id)).json();
+    await robot(env,{corps:{id,issue:24}});
+    assert.equal((await edition(env,{corps:{ref,statut}})).status,200);
+    const initial=local.prepare("SELECT * FROM file_edition").get();
+    assert.equal((await retirer(env,id)).status,204);
+    assert.deepEqual(local.prepare("SELECT * FROM file_edition").get(),initial);
+    assert.equal(local.prepare("SELECT count(*) n FROM retraits_edition").get().n,0);
+    assert.deepEqual(await suivis(env),{suivis:[{id,issue:24,statut}],attentes:[]});
+  }
+});
+
+test("approbation et retrait concurrents ne laissent jamais une édition en attente",async t=>{
+  const {env,local}=configEdition(t);
+  const {id}=await (await envoi(env,example)).json();
+  const [approbation,retrait]=await Promise.all([approuver(env,id),retirer(env,id)]);
+  assert.equal(retrait.status,204);
+  assert.ok([200,409].includes(approbation.status));
+  assert.equal((await approuver(env,id)).status,409);
+  assert.equal(local.prepare("SELECT count(*) n FROM correspondance_edition").get().n,0);
+  assert.equal(local.prepare("SELECT count(*) n FROM file_edition").get().n,0);
+});
+
+test("retrait et accusé de publication concurrents préservent la première transaction validée",async t=>{
+  for (const retraitAvant of [true,false]) {
+    const {env,local}=configEdition(t);
+    const {id}=await (await envoi(env,example)).json();
+    const {ref}=await (await approuver(env,id)).json();
+    const publier=()=>edition(env,{corps:{ref,statut:"publie"}});
+    const demandes=retraitAvant ? [retirer(env,id),publier()] : [publier(),retirer(env,id)];
+    const reponses=await Promise.all(demandes);
+    assert.equal(reponses[retraitAvant?0:1].status,204);
+    const accuse=reponses[retraitAvant?1:0].status;
+    const retrait=local.prepare("SELECT count(*) n FROM retraits_edition").get().n;
+    const publie=local.prepare("SELECT count(*) n FROM file_edition WHERE statut='publie'").get().n;
+    assert.equal(retrait+publie,1);
+    assert.equal(accuse,publie ? 200 : 404);
+    assert.deepEqual(await (await edition(env)).json(),{editions:[]});
+  }
+});
+
+test("une panne au retrait annule aussi le blocage et le détachement avant reprise",async t=>{
+  const {env,local}=configEdition(t);
+  const {id}=await (await envoi(env,example)).json();
+  const {ref}=await (await approuver(env,id)).json();
+  local.exec("CREATE TRIGGER panne BEFORE DELETE ON file_edition BEGIN SELECT RAISE(ABORT,'incident'); END;");
+  assert.equal((await retirer(env,id)).status,503);
+  assert.equal(local.prepare("SELECT count(*) n FROM retraits_edition").get().n,0);
+  assert.equal(local.prepare("SELECT ref FROM correspondance_edition").get().ref,ref);
+  assert.deepEqual(await (await edition(env)).json(),{editions:[{ref,depense:budget}]});
+  local.exec("DROP TRIGGER panne");
+  assert.equal((await retirer(env,id)).status,204);
+  assert.deepEqual(await (await edition(env)).json(),{editions:[]});
 });
 
 // Un instantané de marchés ne contient ni proposition, ni montant, ni texte libre.

@@ -68,7 +68,17 @@ La migration `0006_edition.sql` sépare les montants publiables de la correspond
 2. Le service de publication utilise une autre clé, `CLE_EDITION`, générée avec 32 octets aléatoires encodés en 64 caractères hexadécimaux. `GET /api/edition` renvoie `editions`, une liste d’objets limités à `ref` et `depense`. Le paramètre facultatif `limite` accepte de 1 à 50 entrées. Après traitement, `POST /api/edition` reçoit `ref` et `statut` valant `publie` ou `conflit`. Une confirmation identique peut être répétée, la décision finale ne peut pas être modifiée par ce canal. Cette clé n’accède ni aux propositions ni aux avis.
 3. L’automate privé interroge `GET /api/automate?suivi=1` avec sa propre clé. Le tableau `suivis` contient uniquement `id`, `issue` et `statut` pour les résultats finaux reliés à une issue. Plusieurs dossiers peuvent justifier la même édition. Aucune de ces étapes ne modifie les avis ni l’état de relecture d’origine.
 
-Pour vérifier l’activation sans consulter de donnée réelle, `HEAD /api/edition` avec la clé d’édition doit renvoyer 204 sans corps.
+### Retirer une édition en attente
+
+Appliquer la migration additive `0011_retrait_edition.sql` avant de déployer le Worker. Elle crée une table privée vide sans modifier les dossiers existants. Pour vérifier le schéma sans consulter de donnée réelle, `HEAD /api/edition` avec `CLE_AUTOMATE` doit renvoyer 204 sans corps. La clé d’édition permet de vérifier séparément le canal de publication.
+
+Le relevé `GET /api/automate?suivi=1` ajoute le tableau `attentes`. Chaque attente rattachée à une issue contient uniquement `id` et `issue`. Le tableau `suivis` conserve les résultats finaux.
+
+Avec `CLE_AUTOMATE`, envoyer à `POST /api/edition` le seul objet `{"id":"UUID de la proposition","retrait":true}`. La réponse est 204 sans corps, y compris si le retrait a déjà eu lieu, si l’identifiant est inconnu ou si la décision est finale. Un retrait avant toute approbation bloque aussi un envoi tardif de ce dossier, avec le statut 409. Les votes, le contenu de la proposition et les décisions déjà publiées ou en conflit restent intacts.
+
+Le retrait et le blocage sont effectués dans la même transaction. Si plusieurs dossiers justifient la même empreinte, chacun peut être retiré indépendamment. Le dernier retrait supprime l’attente et invalide sa référence. Un accusé tardif sur celle-ci reçoit 404. Une autre proposition indépendante pourra justifier ultérieurement la même dépense sous une nouvelle référence.
+
+Le Worker ne peut pas rappeler une copie déjà lue par un service extérieur. Le service de publication doit vérifier à nouveau ses références encore en attente juste avant l’envoi à GitHub. Une publication déjà effectuée relève du circuit des corrections.
 
 ## Relais des marchés validés
 

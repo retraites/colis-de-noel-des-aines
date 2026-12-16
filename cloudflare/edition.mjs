@@ -56,6 +56,7 @@ async function approuver(db,p) {
   const condition=" FROM file_automate f JOIN propositions p ON f.proposition=p.id " +
     "WHERE p.id=? AND p.code=? AND (p.annee=0 OR p.annee=?) AND (p.fiche IS NULL OR p.fiche=?) " +
     "AND substr(p.source,1,instr(p.source||'#','#')-1)=? AND p.etat<>'classee' " +
+    "AND NOT EXISTS (SELECT 1 FROM retraits_edition r WHERE r.proposition=p.id) " +
     "AND NOT EXISTS (SELECT 1 FROM correspondance_edition c WHERE c.proposition=p.id)";
   const args=[p.id,code,annee,fiche,source];
   // Un même montant documenté peut venir de plusieurs propositions privées.
@@ -72,6 +73,30 @@ async function approuver(db,p) {
   const ligne=lot.results[0];
   if (!ligne || ligne.empreinte!==hash) return echec(409,"La mesure ne concorde pas avec le dossier ou la décision précédente.");
   return json({ref:ligne.ref,statut:ligne.statut});
+}
+
+async function retirer(db,p) {
+  if (!exact(p,["id","retrait"]) || !uuid(p.id) || p.retrait!==true) {
+    return echec(400,"Retrait non conforme.");
+  }
+  // La décision et le retrait de la file sont indivisibles. Un envoi en
+  // retard rencontre le blocage même si aucune édition n'existait encore.
+  await db.batch([
+    db.prepare("INSERT INTO retraits_edition (proposition,ref,cree) " +
+      "SELECT f.proposition,c.ref,? FROM file_automate f " +
+      "LEFT JOIN correspondance_edition c ON c.proposition=f.proposition " +
+      "LEFT JOIN file_edition e ON e.ref=c.ref " +
+      "WHERE f.proposition=? AND (c.ref IS NULL OR e.statut='attente') " +
+      "ON CONFLICT(proposition) DO NOTHING").bind(Date.now(),p.id),
+    db.prepare("DELETE FROM correspondance_edition WHERE proposition=? " +
+      "AND ref=(SELECT ref FROM retraits_edition WHERE proposition=?)").bind(p.id,p.id),
+    // Deux dossiers indépendants peuvent justifier la même empreinte. Seul
+    // le retrait du dernier invalide la référence et libère l'empreinte.
+    db.prepare("DELETE FROM file_edition WHERE statut='attente' " +
+      "AND ref=(SELECT ref FROM retraits_edition WHERE proposition=?) " +
+      "AND NOT EXISTS (SELECT 1 FROM correspondance_edition c WHERE c.ref=file_edition.ref)").bind(p.id)
+  ]);
+  return new Response(null,{status:204,headers});
 }
 
 async function editions(db,params) {
@@ -116,7 +141,10 @@ export async function edition(request,env,lire) {
   try {
     if (!(await env.LECTURES.limit({key:"edition"})).success) return echec(429,"Réessayez plus tard.");
     if (request.method==="HEAD") {
-      await env.DB.batch([env.DB.prepare("SELECT ref,statut FROM file_edition LIMIT 0")]);
+      await env.DB.batch([
+        env.DB.prepare("SELECT ref,statut FROM file_edition LIMIT 0"),
+        ...(!publication ? [env.DB.prepare("SELECT proposition,ref,cree FROM retraits_edition LIMIT 0")] : [])
+      ]);
       return new Response(null,{status:204,headers});
     }
     if (request.method==="GET") {
@@ -130,6 +158,7 @@ export async function edition(request,env,lire) {
     const {contenu,erreur}=await lire(request);
     if (erreur) return echec(erreur,"Demande illisible ou trop volumineuse.");
     if (publication) return await terminer(env.DB,contenu);
+    if (contenu && Object.hasOwn(contenu,"retrait")) return await retirer(env.DB,contenu);
     return await approuver(env.DB,contenu);
   } catch {
     return echec(503,"Synchronisation momentanément indisponible.");
