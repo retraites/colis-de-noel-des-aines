@@ -118,15 +118,17 @@ function depotValide(valeur: unknown) {
   return !u.username && !u.password && !u.hash && !u.search && u.pathname.endsWith("/api/propositions") ? u.href : "";
 }
 
-export default function Missions({apercu}:{apercu?:{total:number;pieces:Mission[]}}) {
+type Apercu={total:number;pieces:Mission[];annees:number[]};
+export default function Missions({apercu, filtres}:{apercu?:Apercu; filtres?:{q:string; annee:string; statut:string}}) {
   const [missions, enregistrer] = useState<Mission[] | null>(null);
   const [depot, configurer] = useState("");
   const [incident, erreur] = useState(false);
   const [lecture, relire] = useState(0);
+  const [tout, ouvrirListe] = useState(!apercu || !!(filtres?.q || filtres?.annee || filtres?.statut));
   const [id, cibler] = useState("");
-  const [texte, saisir] = useState("");
-  const [annee, choisir] = useState("");
-  const [statut, filtrer] = useState("");
+  const [texte, saisir] = useState(filtres?.q || "");
+  const [annee, choisir] = useState(filtres?.annee || "");
+  const [statut, filtrer] = useState(filtres?.statut || "");
   const [suivi, suivre] = useState("");
   const [page, aller] = useState(1);
   const [places, actualiser] = useState<Map<string,Place>>(new Map());
@@ -142,22 +144,34 @@ export default function Missions({apercu}:{apercu?:{total:number;pieces:Mission[
     const ctrl = new AbortController();
     const options = { ...requete, signal: ctrl.signal };
     const q = new URLSearchParams(location.search);
-    cibler(q.get("id") || ""); saisir(q.get("code") || q.get("commune") || q.get("q") || "");
-    erreur(false);
-    fetch("./donnees/missions.json", options).then(r => r.ok ? r.json() : Promise.reject()).then(d => {
-      if (d.version !== 1 || !Array.isArray(d.missions)) throw Error();
-      if (!ctrl.signal.aborted) startTransition(() => enregistrer(d.missions));
-    }).catch(() => { if (!ctrl.signal.aborted) erreur(true); });
+    const demande=q.get("id") || "";
+    const recherche=q.get("code") || q.get("commune") || q.get("q") || "";
+    if(demande)cibler(demande);
+    if(recherche)saisir(v=>v||recherche);
+    if(demande || recherche)ouvrirListe(true);
     fetch("./configuration.json", options).then(r => r.ok ? r.json() : Promise.reject()).then(d => {
       if (ctrl.signal.aborted) return;
       const url = depotValide(d.depot);
       if (url) configurer(url); else changer("absent");
     }).catch(() => { if (!ctrl.signal.aborted) changer("absent"); });
     return () => ctrl.abort();
-  }, [lecture]);
+  }, []);
+
+  // Les huit premières pièces, les années et le total sont dans le HTML.
+  // Seule une recherche, une autre page ou un lien ciblé exige tout le fichier.
+  useEffect(()=>{
+    if(!tout || missions)return;
+    const ctrl=new AbortController();
+    erreur(false);
+    fetch("./donnees/missions.json", { ...requete, signal:ctrl.signal }).then(r => r.ok ? r.json() : Promise.reject()).then(d=>{
+      if(d.version !== 1 || !Array.isArray(d.missions)) throw Error();
+      if(!ctrl.signal.aborted)startTransition(()=>enregistrer(d.missions));
+    }).catch(()=>{if(!ctrl.signal.aborted)erreur(true)});
+    return ()=>ctrl.abort();
+  },[tout,lecture,missions]);
 
   useEffect(() => {
-    if (!api) return;
+    if (!api || actif) return;
     const ctrl = new AbortController();
     let charge = false;
     async function synchroniser() {
@@ -193,7 +207,7 @@ export default function Missions({apercu}:{apercu?:{total:number;pieces:Mission[
       ctrl.abort(); clearInterval(timer); window.removeEventListener("pageshow", synchroniser);
       document.removeEventListener("visibilitychange", synchroniser);
     };
-  }, [api, revision]);
+  }, [api, revision, actif]);
 
   const reserver = useCallback(async (m: Mission, liberer: boolean) => {
     if (!api || actif) return;
@@ -231,10 +245,11 @@ export default function Missions({apercu}:{apercu?:{total:number;pieces:Mission[
     finally { bloquer(false); verifier(v => v + 1); }
   }, [api, actif]);
   const annees = useMemo(() => {
+    if (!missions && apercu) return apercu.annees;
     const valeurs = new Set<number>();
     if (missions && !id) for (const m of missions) if (m.annee) valeurs.add(m.annee);
     return [...valeurs].sort((a,b) => b - a);
-  }, [missions, id]);
+  }, [missions, id, apercu]);
   const recherche = useDeferredValue(texte);
   const reservations = suivi ? places : null;
   const resultats = useMemo(() => {
@@ -257,7 +272,7 @@ export default function Missions({apercu}:{apercu?:{total:number;pieces:Mission[
       return !mots.length || chercher(m, mots);
     });
   }, [missions, id, annee, statut, recherche, suivi, reservations]);
-  const initial = !missions && !id && !annee && !statut && !recherche && !suivi ? apercu : undefined;
+  const initial = page===1 && !missions && !id && !annee && !statut && !recherche && !suivi ? apercu : undefined;
   const total = initial?.total ?? resultats.length;
   const visibles = initial?.pieces ?? resultats;
   const pages = Math.ceil(total / taille);
@@ -267,7 +282,7 @@ export default function Missions({apercu}:{apercu?:{total:number;pieces:Mission[
     if (location.search) history.replaceState(null,"",location.pathname);
   }
   function tourner(n: number) {
-    aller(n); dire("");
+    ouvrirListe(true); aller(n); dire("");
     liste.current?.focus();
   }
 
@@ -283,23 +298,23 @@ export default function Missions({apercu}:{apercu?:{total:number;pieces:Mission[
     <div id="lot"><Importer depot={depot}/></div>
     {!id && <div className="panel mi-filtres" role="search" aria-label="Filtrer les missions">
       <label><Search size={16}/> Commune ou code INSEE
-        <input type="search" className="field" placeholder="Nom, code ou mot-clé" value={texte} onChange={e => { saisir(e.target.value); aller(1); }}/>
+        <input type="search" name="q" className="field" placeholder="Nom, code ou mot-clé" value={texte} onChange={e => { ouvrirListe(true); saisir(e.target.value); aller(1); }}/>
       </label>
       <label>Année
-        <select className="field" value={annee} onChange={e => { choisir(e.target.value); aller(1); }}>
+        <select className="field" name="annee" value={annee} onChange={e => { ouvrirListe(true); choisir(e.target.value); aller(1); }}>
           <option value="">Toutes</option>
           {annees.map(a => <option key={a} value={String(a)}>{a}</option>)}
           <option value="?">À préciser</option>
         </select>
       </label>
       <label>Travail à faire
-        <select className="field" value={statut} onChange={e => { filtrer(e.target.value); aller(1); }}>
+        <select className="field" name="statut" value={statut} onChange={e => { ouvrirListe(true); filtrer(e.target.value); aller(1); }}>
           <option value="">Tout</option>
           <option value="a_lire">À lire</option><option value="a_recouper">À recouper</option>
         </select>
       </label>
       <label>Disponibilité
-        <select className="field" value={suivi} disabled={etat !== "pret"} onChange={e => { suivre(e.target.value); aller(1); }}>
+        <select className="field" name="suivi" value={suivi} disabled={etat !== "pret"} onChange={e => { ouvrirListe(true); suivre(e.target.value); aller(1); }}>
           <option value="">Toutes</option><option value="libre">Libres</option>
           <option value="moi">Mes réservations</option><option value="proposee">Déjà proposées</option>
         </select>
@@ -332,7 +347,7 @@ export default function Missions({apercu}:{apercu?:{total:number;pieces:Mission[
     {pages > 1 && <nav aria-label="Pages des missions" className="mi-pages">
       <button type="button" aria-label="Page précédente" disabled={position <= 1} className="btn light" onClick={() => tourner(position-1)}><ChevronLeft size={17}/> Précédente</button>
       <span>{position} / {pages}</span>
-      <button type="button" aria-label="Page suivante" disabled={!missions || position >= pages} className="btn light" onClick={() => tourner(position+1)}>Suivante <ChevronRight size={17}/></button>
+      <button type="button" aria-label="Page suivante" disabled={position >= pages} className="btn light" onClick={() => tourner(position+1)}>Suivante <ChevronRight size={17}/></button>
     </nav>}
   </main>;
 }

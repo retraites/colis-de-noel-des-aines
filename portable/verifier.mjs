@@ -38,6 +38,17 @@ for (const [module,nom] of [["details","activer"],["suggestions","suggestions"]]
   const produit=readFileSync("out/"+cible.file,"utf8");
   assert.match(produit,new RegExp("export\\s*\\{[^}]*\\b"+nom+"\\b"),module+" inaccessible au démarrage");
 }
+const moduleMissions=JSON.parse(readFileSync("out/.vite/participation.json","utf8"))["participer.tsx"];
+const entreeMissions=readFileSync("out/missions.html","utf8");
+const liensModules=[...entreeMissions.matchAll(/<link rel="modulepreload" href="\.\/([^"]+)"/g)].map(m=>m[1]);
+assert.deepEqual(liensModules,[moduleMissions.file],"Les missions doivent garder un module initial autonome");
+assert.equal(moduleMissions.imports?.length || 0,0);
+assert.match(readFileSync("out/"+moduleMissions.file,"utf8"),/export\s*\{[^}]*\bactiver\b/);
+const apercu=JSON.parse(entreeMissions.match(/<script id="missions-initiales" type="application\/json">([^<]+)<\/script>/)[1]);
+const {missions}=JSON.parse(readFileSync("out/donnees/missions.json","utf8"));
+assert.equal(apercu.total,missions.length);
+assert.deepEqual(apercu.pieces,missions.slice(0,8));
+assert.deepEqual(apercu.annees,[...new Set(missions.map(m=>m.annee).filter(Boolean))].sort((a,b)=>b-a));
 const total = Object.create(null);
 for (const fichier of readdirSync("out/fiches")) {
   const type = fichier.split("-")[0];

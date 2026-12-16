@@ -2161,4 +2161,8 @@ textarea.field {
     #registre-actif {content-visibility:auto;contain-intrinsic-size:auto 970px}
     .dashboard .scope {content-visibility:auto;contain-intrinsic-size:auto 300px}
   }
+  @media screen and (max-width:600px) {
+    #registre-actif .table-scroll {content-visibility:auto;contain-intrinsic-block-size:auto 105rem}
+    #registre-actif .registry-table tbody tr:nth-child(n+3) {content-visibility:auto;contain-intrinsic-block-size:auto 8.5rem}
+  }
 }

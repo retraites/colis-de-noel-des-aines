@@ -19,7 +19,8 @@ const chunk=nom=>"./"+Object.values(manifest).find(t=>t.name===nom&&t.isEntry).f
 // Démarrer en parallèle les dépendances des écrans interactifs. Ne jamais
 // précharger les imports dynamiques du catalogue, des cartes ou des exports.
 function modulesInitiaux(page){
-  if(!["missions","relecture"].includes(page))return "";
+  if(page==="missions")return '<link rel="modulepreload" href="'+clientMissions+'">';
+  if(page!=="relecture")return "";
   const modules=new Set();
   function visiter(entree){
     if(!entree||modules.has(entree.file))return;
@@ -31,12 +32,13 @@ function modulesInitiaux(page){
   if(page==="relecture")visiter(manifest["acces.tsx"]);
   return [...modules].map(url=>'<link rel="modulepreload" href="./'+url+'">').join("");
 }
+const clientMissions="./"+JSON.parse(await lire(".vite/participation.json"))["participer.tsx"].file;
 const lecteur=(await fichier('lire-fragment.mjs')).replaceAll("export ","");
-const code=lecteur+'\n'+(await fichier('demarrage.mjs')).replace("__REGISTRE__",chunk("registre")).replace("__SUGGESTIONS__",chunk("suggestions")).replace("__FICHE__",chunk("details")).replace("__APPLICATION__",chunk("index")).replace("__STYLES__","./assets/"+cssURL);
+const code=lecteur+'\n'+(await fichier('demarrage.mjs')).replace("__REGISTRE__",chunk("registre")).replace("__SUGGESTIONS__",chunk("suggestions")).replace("__FICHE__",chunk("details")).replace("__APPLICATION__",chunk("index")).replace("__PARTICIPATION__",clientMissions).replace("__STYLES__","./assets/"+cssURL);
 const facades=Object.keys(pages);
 for(const page of facades) {
  const source=await lire(page+'.html');
- const donnees=page==="missions"?{total:missions.length,pieces:missions.slice(0,8)}:undefined;
+ const donnees=page==="missions"?{total:missions.length,pieces:missions.slice(0,8),annees:[...new Set(missions.map(m=>m.annee).filter(Boolean))].sort((a,b)=>b-a)}:undefined;
  const bloc=donnees ? '<script id="missions-initiales" type="application/json">'+JSON.stringify(donnees).replaceAll("<","\\u003c")+'</script>' : "";
  const model=await rendre(page,"",donnees);
  const apercu=model.match(/^(?:<link\b[^>]+>)+/)?.[0] || '';
