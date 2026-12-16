@@ -289,11 +289,20 @@ export default function Page() {
             </p>
             <h3>DECP, Colibre et BOAMP</h3>
             <p>
-              Le relevé du 16 décembre 2026 comprend 582 attributions et 281 consultations.
+              Le relevé du 16 décembre 2026 comptait 582 attributions et 281 consultations
+              avant les relectures automatiques suivantes.
               Un avis peut couvrir plusieurs années ou plusieurs publics.
               {" "}<a href="/donnees/methode-marches.md">Protocole et résultats</a>
               {" · "}<a href="/donnees/marches-decp-2026-12-16.json">Bilan des déclarations</a>
               {" · "}<a href="/donnees/marches-boamp-2026-12-16.json">Bilan des avis</a>
+            </p>
+            <p>
+              Lorsqu’un intitulé est incomplet, Dot recherche les pièces qui relient
+              le marché aux colis de Noël des aînés. Après vérification de la référence,
+              de la provenance des liens et des doublons, le registre intègre les
+              marchés retenus avec leurs sources publiques. Les dossiers incertains
+              restent en attente. Un marché ne prouve ni la remise des colis ni la
+              somme effectivement payée.
             </p>
             <p>
               Le registre réutilise la consolidation des données essentielles de

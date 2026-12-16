@@ -24,7 +24,7 @@
     "recalcul_hors_connexion_identique": true
   },
   "source_colibre_gzip_sha256": "ed2ab4da0304c3b6bba3a4cc2f056a904c39794a840b8c4a201b4d43dea0ea85",
-  "perimetre": "Paniers de Noël et de fin d’année destinés aux aînés ou retraités. Le titre du lot ou la description doit permettre de rattacher le marché aux fêtes.",
+  "perimetre": "Paniers de Noël et de fin d’année destinés aux aînés ou retraités. Le titre, la description ou les pièces publiques rapprochées doivent permettre de rattacher le marché aux fêtes.",
   "fonds_avant_actualisation": {
     "date_arret": "2026-12-06",
     "revision": "d792b25e9b3abdfe6c17086ca3abe101e5685889",
@@ -74,5 +74,6 @@
       ]
     },
     "depenses_executees_ajoutees": 0
-  }
+  },
+  "marches_reintegres_sur_pieces": 0
 }

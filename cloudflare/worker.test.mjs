@@ -6,6 +6,7 @@ import { readFileSync } from "node:fs";
 import { DatabaseSync } from "node:sqlite";
 import worker from "./worker.mjs";
 import fiches from "./.gen/fiches.json" with { type: "json" };
+import contrats from "./.gen/contrats.json" with { type: "json" };
 
 const config = JSON.parse(readFileSync(new URL("wrangler.jsonc", import.meta.url), "utf8"));
 const origin = config.vars.ORIGINE;
@@ -454,4 +455,127 @@ test("deux propositions concordantes produisent une seule édition, y compris sa
   await robot(env,{corps:{id,issue:30}});
   await robot(env,{corps:{id:bis,issue:31}});
   assert.deepEqual(await suivis(env),{suivis:[{id,issue:30,statut:"conflit"},{id:bis,issue:31,statut:"conflit"}]});
+});
+
+// Un instantané de marchés ne contient ni proposition, ni montant, ni texte libre.
+const avis = "https://www.boamp.fr/pages/avis/?q=idweb:26-39278";
+const achat = "https://marchespublics.grandlyon.com/avis/index.cfm?IDS=6&fuseaction=pub.affPublication&refPub=MPI-pub-2025101008&serveur=MPI";
+const bulletin = "https://mairie.example.org/actualit%C3%A9s/bulletin%20hiver.pdf#page=9";
+const decision = {id:"decp-Exemple_42",empreinte:"a".repeat(64),sources:[avis,achat,bulletin]};
+const paquet = {marches:[decision]};
+function configMarches(t) {
+  const contexte=configEdition(t);
+  contexte.local.exec(readFileSync(new URL("migrations/0007_marches.sql",import.meta.url),"utf8"));
+  return contexte;
+}
+function relais(env,options={}) {
+  const {params="",corps,method=corps===undefined?"GET":"POST",
+    cle=method==="POST"?env.CLE_AUTOMATE:env.CLE_EDITION,headers={},brut}=options;
+  return worker.fetch(new Request("https://collectif.example.org/api/marches"+params,{
+    method,headers:{...(cle?{Authorization:"Bearer "+cle}:{}),"Content-Type":"application/json",...headers},
+    body:brut ?? JSON.stringify(corps)
+  }),env);
+}
+
+test("les marchés séparent lecture et écriture sans accès navigateur ni clé de relecture",async t=>{
+  const {env,local}=configMarches(t);
+  for (const cle of [env.CLE_AUTOMATE,env.CLE_EDITION]) {
+    const rep=await relais(env,{method:"HEAD",cle});
+    assert.equal(rep.status,204);
+    assert.equal(await rep.text(),"");
+    assert.equal(rep.headers.has("Access-Control-Allow-Origin"),false);
+    assert.match(rep.headers.get("Cache-Control"),/private, no-store/);
+    assert.equal((await relais(env,{method:"OPTIONS",cle,headers:{Origin:origin}})).status,403);
+  }
+  for (const [options,statut] of [
+    [{cle:""},401],[{headers:admin(local)},401],[{cle:env.CLE_AUTOMATE},403],
+    [{cle:env.CLE_EDITION,corps:paquet},403],[{method:"DELETE"},405],
+    [{headers:{Origin:origin}},403],[{headers:{"Sec-Fetch-Site":"none"}},403],
+    [{params:"?limite=1"},400],[{params:"?cle=inutile",corps:paquet},400],
+    [{corps:paquet,headers:{"Content-Type":"text/plain"}},415],
+    [{corps:paquet,headers:{"Content-Length":"8388609"}},413],
+    [{corps:paquet,brut:"{"},400]
+  ]) {
+    const rep=await relais(env,options);
+    assert.equal(rep.status,statut);
+    assert.equal(rep.headers.has("Access-Control-Allow-Origin"),false);
+  }
+  const doubles={...env,CLE_AUTOMATE:env.CLE_EDITION};
+  assert.equal((await relais(doubles)).status,401);
+  assert.equal((await relais(doubles,{corps:paquet})).status,401);
+  assert.equal((await relais({...env,LECTURES:{limit:async()=>({success:false})}})).status,429);
+  assert.equal((await relais({...env,DB:null},{method:"HEAD"})).status,503);
+  assert.deepEqual(await (await relais(env)).json(),{marches:[]});
+});
+
+test("l'instantané remplace les décisions en une transaction, même vide, et supporte 1 000 marchés",async t=>{
+  const {env,local}=configMarches(t);
+  await envoi(env,{...example,observations:"Pièce confidentielle"});
+  assert.equal((await relais(env,{corps:paquet})).status,204);
+  assert.equal((await relais(env,{corps:paquet})).status,204);
+  assert.deepEqual(await (await relais(env)).json(),paquet);
+  assert.deepEqual(await (await edition(env)).json(),{editions:[]});
+  const mille={marches:Array.from({length:1000},(_,i)=>({...decision,id:"boamp-26-"+i}))};
+  const trop={marches:[...mille.marches,decision]};
+  assert.equal((await relais(env,{corps:trop})).status,400);
+  local.exec("CREATE TRIGGER panne BEFORE INSERT ON instantane_marches WHEN NEW.partie=1 BEGIN SELECT RAISE(ABORT,'incident'); END;");
+  assert.equal((await relais(env,{corps:mille})).status,503);
+  assert.deepEqual(await (await relais(env)).json(),paquet);
+  local.exec("DROP TRIGGER panne");
+  assert.equal((await relais(env,{corps:mille})).status,204);
+  assert.deepEqual(await (await relais(env)).json(),mille);
+  assert.equal((await relais(env,{corps:{marches:[]}})).status,204);
+  assert.deepEqual(await (await relais(env)).json(),{marches:[]});
+  assert.equal(local.prepare("SELECT COUNT(*) AS n FROM instantane_marches").get().n,0);
+  assert.equal(local.prepare("SELECT COUNT(*) AS n FROM propositions").get().n,1);
+});
+
+test("le relais rejette le lot entier en cas de champ privé, doublon ou référence documentaire non conforme",async t=>{
+  const {env,local}=configMarches(t);
+  assert.equal((await relais(env,{corps:paquet})).status,204);
+  for (const corps of [null, [], {}, {marches:null}, {...paquet,observations:"privé"},
+                       {marches:[decision,decision]},{marches:[null]}]) {
+    assert.equal((await relais(env,{corps})).status,400);
+  }
+  const pdf="https://mairie.example.org/";
+  for (const champs of [
+    {id:"autre-1"},{id:"boamp-"},{id:"decp-1?a=b"},{id:"decp-"+"x".repeat(246)},
+    {empreinte:"a".repeat(63)},{empreinte:"A".repeat(64)},{empreinte:null},{issue:1},
+    {sources:[avis,avis]},{sources:[]},{sources:[avis,achat,bulletin,pdf]},{sources:null},
+    ...[null,1,"",pdf+"a".repeat(2048),pdf+"x#page=0",pdf+"x#mail",pdf+"x#page=1#autre",
+      pdf+"x?texte=libre",pdf+"x?token=prive",pdf+"a%40exemple.org",pdf+"a%2540exemple.org",
+      pdf+"a%09b.pdf",pdf+"a%0db.pdf",pdf+"a%5Cb",pdf+"06-12-34-56-78.pdf",pdf+"token/prive",
+      pdf+"github_pat_confidentiel",pdf+"doc/../bilan",pdf+"a%GG.pdf",pdf+"contact%3Fmessage=prive",
+      "http://mairie.example.org/x","https://127.0.0.1/x","https://nom:secret@mairie.example.org/",
+      "https://MAIRIE.example.org/x",avis+"&token=prive",avis.replace("boamp.fr","boamp.fr.exemple.org"),
+      achat.replace("MPI-pub-2025101008","MPI-pub-prive"),achat+"&note=interdit",achat.replace("grandlyon","tiers")
+    ].map(lien=>({sources:[lien]}))
+  ]) {
+    const resultat=await relais(env,{corps:{marches:[{...decision,...champs}]}});
+    assert.equal(resultat.status,400,JSON.stringify(champs));
+  }
+  assert.deepEqual(await (await relais(env)).json(),paquet);
+  local.prepare("UPDATE instantane_marches SET contenu=?").run(JSON.stringify([{...decision,motif:"privé"}]));
+  const corrompu=await relais(env);
+  assert.equal(corrompu.status,503);
+  assert.doesNotMatch(await corrompu.text(),/privé/);
+});
+
+test("le registre brut valide un dépôt anonyme sans étendre les fiches de dépense",async t=>{
+  const {env,local}=configMarches(t);
+  const fiche=Object.keys(contrats).find(id=>contrats[id].code && contrats[id].year>=2004);
+  assert.ok(fiche);
+  assert.equal(Object.hasOwn(fiches,fiche),false);
+  const {city,year,code}=contrats[fiche];
+  const p={commune:city,code_insee:code,fiche,source:budget.source};
+  const depot=await envoi(env,p);
+  assert.equal(depot.status,201);
+  const {id,annee}=await depot.json();
+  assert.equal(annee,year);
+  assert.equal(local.prepare("SELECT fiche FROM propositions WHERE id=?").get(id).fiche,fiche);
+  assert.equal((await envoi(env,{...p,annee:year-1})).status,400);
+  assert.equal((await envoi(env,{...p,commune:"Commune erronée"})).status,400);
+  assert.equal((await envoi(env,{...p,fiche:"decp-inconnu"})).status,400);
+  assert.equal((await approuver(env,id,{...budget,code,annee,fiche})).status,400);
+  assert.deepEqual(await (await relais(env)).json(),{marches:[]});
 });

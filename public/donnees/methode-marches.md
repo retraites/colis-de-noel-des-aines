@@ -12,6 +12,12 @@ Treize références déjà publiées ont été enrichies, dont la consultation d
 
 Le [bilan DECP](marches-decp-2026-12-16.json) et le [bilan BOAMP](marches-boamp-2026-12-16.json) détaillent les ressources, critères, empreintes et limites. Sur les 507 pistes BOAMP identifiées avant rapprochement, six ont rejoint les sources du fonds. Les [501 autres avis](collecte/boamp.json) demeurent des pistes documentaires.
 
+## Réintégrations après relecture
+
+Lorsque l’intitulé ne suffit pas, Dot examine les pièces publiques de l’achat et les publications de la collectivité. Seuls les avis explicitement retenus peuvent rejoindre le registre. Le contrôle automatique rapproche la référence du fonds, la commune, le lot, les dates, le montant et les justificatifs. Il écarte les décisions contradictoires, les doublons et les dossiers dont les liens ne peuvent pas être publiés. Le texte privé de la relecture reste confidentiel.
+
+Les fiches ainsi retrouvées portent une note de rapprochement. Une publication municipale peut confirmer le public d’une opération sans préciser la part du marché consacrée aux aînés. La fiche conserve le montant et la période du contrat. Les campagnes, le coût des distributions et les ratios par habitant restent inchangés. Le [manifeste](marches-manifeste.json) distingue ces réintégrations du relevé initial.
+
 ## Ce que les pièces établissent
 
 Un avis de consultation décrit le besoin de l’acheteur. Une notification renseigne sur l’attribution d’un contrat à un fournisseur. Les bons de commande, mandats, factures et bilans de distribution permettent d’établir les dépenses exécutées et les volumes remis. Plusieurs lots peuvent concourir à la même opération. Un plafond pluriannuel peut couvrir plusieurs distributions. Ces particularités rendent l’addition générale des montants ininterprétable. Une campagne peut apparaître dans les fiches de distribution et dans les pièces de son marché.

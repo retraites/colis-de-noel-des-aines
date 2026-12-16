@@ -12,8 +12,9 @@ const modules = [
   "lib/recherche.mts", "lib/source-publique.mts", "data/lexique-seniors.json",
   "public/donnees/communes.json"
 ];
-const [campagnes, marches, pieces] = await Promise.all([
+const [campagnes, marches, pieces, brut] = await Promise.all([
   donnees("campagnes"), donnees("marches"), donnees("collecte/file-documentaire"),
+  readFile(resolve(racine, "data/contrats.json"), "utf8").then(JSON.parse),
   ...modules.map(async path => {
     const destination = resolve(cible, path);
     await mkdir(dirname(destination), { recursive: true });
@@ -27,6 +28,17 @@ for (const { id, city, code, year, dept } of [...campagnes, ...marches]) {
   }
   fiches[id] = { city, code: code || null, year, dept };
 }
+// Les scripts peuvent publier un marché du registre entre deux déploiements.
+// Ces repères supplémentaires sont réservés au formulaire de dépôt.
+const contrats = Object.create(null);
+for (const { id, city, code, year, dept } of brut) {
+  if (Object.hasOwn(fiches,id)) continue;
+  if (typeof id!=="string" || id.length>250 || !/^(?:boamp|decp)-[a-zA-Z0-9_-]+$/.test(id) ||
+      !city || !Number.isInteger(year) || Object.hasOwn(contrats,id)) {
+    throw new Error("Référence de marché invalide ou en double.");
+  }
+  contrats[id] = { city, code: code || null, year, dept };
+}
 // Même filtre et même clé que l'édition publique, y compris sans dossier out/.
 const ids = construireMissions(pieces,campagnes).missions.map(m => m.id);
 if (ids.some(id => !/^m[0-9a-f]{16}$/.test(id)) || new Set(ids).size !== ids.length) {
@@ -34,6 +46,8 @@ if (ids.some(id => !/^m[0-9a-f]{16}$/.test(id)) || new Set(ids).size !== ids.len
 }
 await Promise.all([
   writeFile(resolve(cible, "fiches.json"), JSON.stringify(fiches)),
+  writeFile(resolve(cible, "contrats.json"), JSON.stringify(contrats)),
   writeFile(resolve(cible, "missions.json"), JSON.stringify(ids))
 ]);
-console.log("Index de validation actualisé pour " + Object.keys(fiches).length + " fiches et " + ids.length + " missions.");
+console.log("Index de validation actualisé pour " + Object.keys(fiches).length + " fiches, " +
+  Object.keys(contrats).length + " autres marchés et " + ids.length + " missions.");
