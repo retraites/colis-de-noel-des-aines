@@ -1,5 +1,7 @@
+import { Fragment } from "react";
 import {
   CalendarDays,
+  Coins,
   FileSearch,
   Landmark,
   MapPin,
@@ -27,6 +29,7 @@ import {
 } from "../lib/couverture";
 import { ActionsCommune } from "./alertes";
 import { habitants65, depenseParHabitant65 } from "../lib/population-seniors.mjs";
+import { paiements, type PaiementDossier } from "../lib/paiements.mjs";
 type Props = {
   code: string;
   name: string;
@@ -61,6 +64,17 @@ function unit(r: Campaign) {
   return u ? euros(u.value) + " " + u.tax + " · " + u.label :
     r.tarifs?.map(t => t.format + " · " + naturesTarif[t.nature] + " " + montantTarif(t)).join(" / ") || "Non publié";
 }
+function Justificatif({ paiement }: { paiement: PaiementDossier }) {
+  return (
+    <p className="fineprint">
+      Total de la campagne payé par {paiement.payeur}, tous lots confondus.
+      {paiement.fiche && paiement.taxe && <> {paiement.taxe}.</>}{" "}
+      <a href={paiement.preuve} target="_blank" rel="noopener noreferrer">
+        Justificatif de Noël {paiement.annee} (PDF, page {paiement.page})
+      </a>
+    </p>
+  );
+}
 export function Territoire({
   code,
   name,
@@ -74,6 +88,8 @@ export function Territoire({
   children,
 }: Props) {
   const seniors = collectivite ? null : habitants65(code, name);
+  const reglements = !collectivite && historique ? paiements.dossier(code, name, annee, rows) : [];
+  const horsFiche = reglements.filter((p): p is PaiementDossier & { montant: number } => p.montant != null);
   const proposer =
     "/contribuer?commune=" +
     encodeURIComponent(name) +
@@ -116,6 +132,24 @@ export function Territoire({
       {!collectivite && historique && <ActionsCommune code={code} />}
       <div className="two-col">
         <div>
+          {horsFiche.length > 0 && (
+            <section className="panel detailpanel">
+              <span className="eyebrow"><Coins size={16} /> PAIEMENTS</span>
+              <h2>{horsFiche.length === 1 ? "Dépense pour les colis" : "Dépenses pour les colis"}</h2>
+              <dl className="info-list">
+                {horsFiche.map(p => (
+                  <div key={p.annee} id={p.ancre}>
+                    <dt>Noël {p.annee}</dt>
+                    <dd>
+                      <strong>{euros(p.montant)}</strong> · {p.taxe}
+                      {p.ratio && <p>{p.ratio} par habitant de 65 ans ou plus · population 2023</p>}
+                      <Justificatif paiement={p} />
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
+          )}
           {children}
           <section className="panel detailpanel">
             <span className="eyebrow">
@@ -128,22 +162,28 @@ export function Territoire({
               <div className="town-years">
                 {rows.map((r) => {
                   const ratio = seniors == null ? null : depenseParHabitant65(r);
+                  const paiement = reglements.find(p => p.fiche === r.id);
                   return (
-                  <a href={ficheLink(r)} key={r.id}>
-                    <b className="year-chip">{r.year}</b>
-                    <div>
-                      <strong>{r.title}</strong>
-                      <small>
-                        {quantity(r)}
-                        {r.amount != null ? " · " + amount(r) : r.unit != null || r.tarifs?.length ? " · " + unit(r) : ""}
-                      </small>
-                      {ratio && <small>{ratio} par habitant de 65 ans ou plus · population 2023</small>}
-                    </div>
-                    <FileSearch size={16} />
-                  </a>
+                    <Fragment key={r.id}>
+                      <a href={ficheLink(r)} id={paiement?.ancre}>
+                        <b className="year-chip">{r.year}</b>
+                        <div>
+                          <strong>{r.title}</strong>
+                          <small>
+                            {quantity(r)}
+                            {r.amount != null ? " · " + amount(r) : r.unit != null || r.tarifs?.length ? " · " + unit(r) : ""}
+                          </small>
+                          {ratio && <small>{ratio} par habitant de 65 ans ou plus · population 2023</small>}
+                        </div>
+                        <FileSearch size={16} />
+                      </a>
+                      {paiement && <Justificatif paiement={paiement} />}
+                    </Fragment>
                   );
                 })}
               </div>
+            ) : reglements.length ? (
+              <p>La dépense est documentée. Une pièce sur les bénéficiaires ou la remise des colis compléterait le dossier.</p>
             ) : (
               <div className="empty small-empty">
                 <FileSearch size={26} />
@@ -211,7 +251,9 @@ export function Territoire({
               <MapPin size={15} /> DOCUMENTATION
             </span>
             <h3>
-              {annee && !collectivite
+              {reglements.length > 0 && !rows.length
+                ? "Dépense documentée"
+                : annee && !collectivite
                 ? etatCommune(code, annee) === "inconnue"
                   ? "Campagne à documenter"
                   : libellesEtat[etatCommune(code, annee)]

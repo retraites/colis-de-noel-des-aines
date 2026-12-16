@@ -12,6 +12,7 @@ from pathlib import Path
 from couverture import build_coverage
 from depenses_validees import integrer as integrer_depenses
 from marches_valides import appliquer as appliquer_marches
+import paiements_valides
 from collecte.lexique import mention_senior
 from collecte.perimetre_marches import marche_senior
 
@@ -166,6 +167,9 @@ def build():
         raise ValueError("Marché relu hors du périmètre de Noël.")
     assert campaigns and markets, "Sélection de Noël vide"
     integrer_depenses(campaigns, DATA / "depenses-validees", PUBLIC)
+    paiements = paiements_valides.appliquer(campaigns, markets)
+    dump(PUBLIC/"paiements.json", paiements)
+    csv_table(PUBLIC/"paiements.csv", paiements, paiements_valides.CHAMPS)
     campaigns.sort(key=lambda r:(-r["year"],r["city"],r["title"]))
     dump(PUBLIC/"campagnes.json",campaigns)
     with gzip.open(DATA/"centres-communes.json.gz", "rt") as flux:

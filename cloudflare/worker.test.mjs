@@ -475,10 +475,10 @@ function configMarches(t) {
   contexte.local.exec(readFileSync(new URL("migrations/0007_marches.sql",import.meta.url),"utf8"));
   return contexte;
 }
-function relais(env,options={}) {
+function relais(env,options={},chemin="/api/marches") {
   const {params="",corps,method=corps===undefined?"GET":"POST",
     cle=method==="POST"?env.CLE_AUTOMATE:env.CLE_EDITION,headers={},brut}=options;
-  return worker.fetch(new Request("https://collectif.example.org/api/marches"+params,{
+  return worker.fetch(new Request("https://collectif.example.org"+chemin+params,{
     method,headers:{...(cle?{Authorization:"Bearer "+cle}:{}),"Content-Type":"application/json",...headers},
     body:brut ?? JSON.stringify(corps)
   }),env);
@@ -585,4 +585,124 @@ test("le registre brut valide un dépôt anonyme sans étendre les fiches de dé
   assert.equal((await envoi(env,{...p,fiche:"decp-inconnu"})).status,400);
   assert.equal((await approuver(env,id,{...budget,code,annee,fiche})).status,400);
   assert.deepEqual(await (await relais(env)).json(),{marches:[]});
+});
+
+// Ces décisions sont un instantané indépendant des propositions et des marchés.
+const paiement = {
+  code:"12345",annee:2025,centimes:123456,taxe:null,payeur:"ccas",
+  source:"https://mairie.example.org/actualit%C3%A9s/bilan%202025.PdF",page:1,
+  marches:["boamp-26-12345","decp-A_B","decp-a_b"]
+};
+const virement = {paiements:[paiement]};
+const paiements = (env,options) => relais(env,options,"/api/paiements");
+function configPaiements(t) {
+  const contexte=configMarches(t);
+  contexte.local.exec(readFileSync(new URL("migrations/0008_paiements.sql",import.meta.url),"utf8"));
+  return contexte;
+}
+
+test("les paiements réservent chaque méthode à sa clé et excluent les navigateurs et les paramètres",async t=>{
+  const {env,local}=configPaiements(t);
+  for (const cle of [env.CLE_AUTOMATE,env.CLE_EDITION]) {
+    const rep=await paiements(env,{method:"HEAD",cle});
+    assert.equal(rep.status,204);
+    assert.equal(await rep.text(),"");
+    assert.match(rep.headers.get("Cache-Control"),/private, no-store/);
+    assert.equal(rep.headers.has("Access-Control-Allow-Origin"),false);
+  }
+  for (const [options,statut] of [
+    [{cle:""},401],[{headers:admin(local)},401],[{cle:env.CLE_AUTOMATE},403],
+    [{cle:env.CLE_EDITION,corps:virement},403],[{method:"PUT"},405],
+    [{headers:{Origin:origin},method:"OPTIONS"},403],[{headers:{"Sec-Fetch-Site":"none"}},403],
+    [{params:"?page=2"},400],[{params:"?id=1",corps:virement},400],
+    [{corps:virement,headers:{"Content-Type":"text/plain"}},415],
+    [{corps:virement,headers:{"Content-Length":"16777217"}},413],
+    [{corps:virement,brut:"{"},400]
+  ]) {
+    const rep=await paiements(env,options);
+    assert.equal(rep.status,statut);
+    assert.equal(rep.headers.has("Access-Control-Allow-Origin"),false);
+  }
+  const doubles={...env,CLE_AUTOMATE:env.CLE_EDITION};
+  assert.equal((await paiements(doubles)).status,401);
+  assert.equal((await paiements(doubles,{corps:virement})).status,401);
+  assert.equal((await paiements({...env,LECTURES:{limit:async()=>({success:false})}})).status,429);
+  assert.deepEqual(await (await paiements(env)).json(),{paiements:[]});
+});
+
+test("une décision de paiement par commune et année, montants en centimes et marchés en ordre ASCII strict",async t=>{
+  const {env}=configPaiements(t);
+  const quarante=Array.from({length:40},(_,i)=>"decp-"+String(i).padStart(245,"0"));
+  const limites={paiements:[
+    paiement,
+    {...paiement,code:"2A123",annee:2099,centimes:999_999_999_999,page:9999,taxe:"HT",marches:quarante},
+    {...paiement,code:"2B456",annee:2004,centimes:1,taxe:"TTC",payeur:"commune",marches:["decp-X"]},
+    {...paiement,annee:2024},
+  ]};
+  assert.equal((await paiements(env,{corps:limites})).status,204);
+  for (const corps of [null,[],{},paquet,{paiements:null},{paiements:[null]},{...virement,issue:1},
+                       {paiements:[paiement,{...paiement,payeur:"commune",centimes:100}]}]) {
+    assert.equal((await paiements(env,{corps})).status,400);
+  }
+  for (const champs of [
+    {code:12345},{code:"1234"},{code:"2b123"},{code:"2C123"},{annee:2003},{annee:2100},{annee:"2025"},
+    {centimes:0},{centimes:1.5},{centimes:1_000_000_000_000},{centimes:"12000"},
+    {taxe:"ttc"},{taxe:undefined},{payeur:"CCAS"},{payeur:"autre"},{page:0},{page:10000},{page:2.5},
+    {montant:100},{observations:"privé"},{marches:null},{marches:[]},{marches:["boamp-"]},
+    {marches:["decp-"+"x".repeat(246)]},{marches:["boamp-1","boamp-1"]},{marches:["decp-a","decp-A"]},
+    {marches:["decp-2","decp-10"]},{marches:["boamp-1",...quarante]},{marches:["decp-1?note"]},
+    {marches:["autre-A"]},{marches:[true]}
+  ]) {
+    const rep=await paiements(env,{corps:{paiements:[{...paiement,...champs}]}});
+    assert.equal(rep.status,400,JSON.stringify(champs));
+  }
+  assert.deepEqual(await (await paiements(env)).json(),limites);
+});
+
+test("les pièces de paiement exigent une URL publique PDF sans paramètre, ancre ou coordonnées",async t=>{
+  const {env}=configPaiements(t);
+  const base="https://mairie.example.org/";
+  for (const source of [
+    null,2,base,avis,achat,bulletin,base+"compte.docx",base+"compte.pdf#page=1",base+"compte.pdf?",
+    base+"compte.pdf?nom=x.pdf",base+"compte.pdf#x.pdf",base+"compte%3Fmessage.pdf",
+    base+"compte%23page.pdf",base+"compte%2523page.pdf",base+"courriel%40example.org.pdf",
+    base+"06-12-34-56-78.pdf",base+"github_pat_prive.pdf",base+"token/prive.pdf",
+    base+"a%0db.pdf",base+"a%09b.pdf",base+"a%GG.pdf",base+"doc/../bilan.pdf",
+    base+"a".repeat(2048)+".pdf","http://mairie.example.org/bilan.pdf",
+    "https://nom:secret@mairie.example.org/bilan.pdf","https://127.0.0.1/bilan.pdf"
+  ]) {
+    const rep=await paiements(env,{corps:{paiements:[{...paiement,source}]}});
+    assert.equal(rep.status,400);
+  }
+  assert.deepEqual(await (await paiements(env)).json(),{paiements:[]});
+});
+
+test("les 1 000 paiements sont remplacés ou effacés en bloc sans toucher aux autres tables",async t=>{
+  const {env,local}=configPaiements(t);
+  await envoi(env,{...example,observations:"Dossier confidentiel"});
+  assert.equal((await relais(env,{corps:paquet})).status,204);
+  const premiere=await paiements(env,{corps:virement});
+  assert.equal(premiere.status,204);
+  assert.equal(await premiere.text(),"");
+  assert.equal((await paiements(env,{corps:virement})).status,204);
+  const mille={paiements:Array.from({length:1000},(_,i)=>({...paiement,code:String(10000+i)}))};
+  const trop={paiements:[...mille.paiements,paiement]};
+  assert.equal((await paiements(env,{corps:trop})).status,400);
+  local.exec("CREATE TRIGGER panne BEFORE INSERT ON instantane_paiements WHEN NEW.partie=1 BEGIN SELECT RAISE(ABORT,'incident'); END;");
+  assert.equal((await paiements(env,{corps:mille})).status,503);
+  assert.deepEqual(await (await paiements(env)).json(),virement);
+  local.exec("DROP TRIGGER panne");
+  assert.equal((await paiements(env,{corps:mille})).status,204);
+  assert.deepEqual(await (await paiements(env)).json(),mille);
+  local.prepare("UPDATE instantane_paiements SET contenu=? WHERE partie=19")
+    .run(JSON.stringify([{...paiement,issue:"confidentiel"}]));
+  const corrompu=await paiements(env);
+  assert.equal(corrompu.status,503);
+  assert.doesNotMatch(await corrompu.text(),/confidentiel/);
+  assert.equal((await paiements(env,{corps:{paiements:[]}})).status,204);
+  assert.deepEqual(await (await paiements(env)).json(),{paiements:[]});
+  assert.equal(local.prepare("SELECT COUNT(*) AS n FROM instantane_paiements").get().n,0);
+  assert.equal(local.prepare("SELECT COUNT(*) AS n FROM propositions").get().n,1);
+  assert.deepEqual(await (await relais(env)).json(),paquet);
+  assert.deepEqual(await (await edition(env)).json(),{editions:[]});
 });

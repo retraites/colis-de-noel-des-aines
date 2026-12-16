@@ -88,6 +88,31 @@ La taille maximale de cet envoi est de 8 Mio. Un lot invalide ou une erreur d’
 
 Le formulaire vérifie aussi les identifiants de `data/contrats.json` avec un index séparé limité à la commune, au département, au code INSEE et à l’année. Une personne connaissant l’identifiant d’un marché brut peut donc déposer une pièce avant sa sélection publique. Ce dépôt n’est pas une validation. L’index supplémentaire est réservé au formulaire. Il n’étend ni l’édition des dépenses ni les droits d’intégration de la rédaction.
 
+## Relais des paiements validés
+
+Appliquer la migration `0008_paiements.sql` avant d’activer les scripts. La table `instantane_paiements` est indépendante de la liste des marchés, des propositions et de la file d’édition. Les appels à `/api/paiements` passent en HTTPS avec `Authorization: Bearer …`, sans origine navigateur ni paramètre dans l’adresse. La réponse ne peut pas être mise en cache.
+
+- `HEAD` avec l’une des deux clés vérifie l’accès et le schéma. La réponse 204 est vide.
+- `POST` avec `CLE_AUTOMATE` et `Content-Type: application/json` remplace la liste entière en une seule transaction. La réponse 204 est vide. En cas d’interruption le script peut renvoyer le même lot.
+- `GET` avec `CLE_EDITION` renvoie le dernier instantané au format JSON avec le statut 200. La liste est initialement vide. La lecture ne la consomme pas et ne nécessite aucun accusé de publication.
+
+Le seul champ de premier niveau est `paiements`, un tableau de 0 à 1 000 décisions, avec une seule décision par couple commune et année, quel que soit le payeur. Chaque décision contient exactement huit champs.
+
+| Champ | Valeurs admises |
+|---|---|
+| `code` | Code INSEE sur cinq caractères, y compris les codes commençant par 2A ou 2B |
+| `annee` | Entier de 2004 à 2099 |
+| `centimes` | Entier de 1 à 999 999 999 999 |
+| `taxe` | `null`, `HT` ou `TTC` |
+| `source` | URL HTTPS publique canonique de 2 048 caractères au maximum, terminée par `.pdf` sans distinction de casse, sans ancre, paramètre, secret ni coordonnées |
+| `page` | Entier de 1 à 9 999 |
+| `marches` | Tableau de 1 à 40 identifiants distincts au format du relais des marchés, triés dans l’ordre ASCII croissant |
+| `payeur` | `commune` ou `ccas` |
+
+Le corps est limité à 16 Mio. D1 conserve uniquement les décisions courantes, réparties par groupes de 50 au maximum. Un lot invalide ou une erreur d’écriture laisse intacte la liste précédente. Sérialiser les envois. En cas d’échec de la collecte, suspendre l’envoi. Un envoi volontaire de `{"paiements":[]}` efface la liste courante.
+
+Le Worker vérifie la structure et écarte les liens contenant des secrets ou coordonnées reconnaissables. Il n’ouvre aucun PDF. Les scripts des deux dépôts doivent vérifier la provenance publique du document, la preuve du paiement à la page indiquée et le lien avec les marchés cités. Une consultation ou une attribution seule ne démontre aucun paiement.
+
 ## Relecture privée et accès
 
 Les clés d’accès sont des secrets personnels. Ne jamais les mettre dans une URL, une issue, un dépôt, un rapport de test ou une capture. Seule leur empreinte SHA-256 est conservée dans la base. La création du premier administrateur se fait hors de l’API par la personne chargée de la base D1. Utiliser une clé aléatoire de 32 octets représentée par 64 caractères hexadécimaux. Calculer l’empreinte SHA-256 du **texte** de cette clé. Insérer uniquement son empreinte en hexadécimal minuscule dans `relecteurs`, avec un pseudonyme, le rôle `admin`, `actif=1` et la date de création en millisecondes.

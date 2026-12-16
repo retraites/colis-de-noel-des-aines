@@ -1,0 +1,102 @@
+name: Publier les paiements justifiés
+on:
+  schedule:
+    - cron: '8,18,28,38,48,58 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: lots-depenses
+  cancel-in-progress: false
+
+jobs:
+  integration:
+    if: github.repository == 'retraites/colis-de-noel-des-aines' && github.ref == 'refs/heads/main' && vars.EDITION_AUTOMATIQUE == 'oui'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Recevoir les seuls paiements justifiés
+        id: lot
+        env:
+          CLE_EDITION: ${{ secrets.CLE_EDITION }}
+        run: |
+          test -n "$CLE_EDITION"
+          python3 -B scripts/editions_paiements.py --preparer
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        if: steps.lot.outputs.ajouts != '0'
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Régénérer le registre et contrôler les changements
+        id: verifier
+        if: steps.lot.outputs.ajouts != '0'
+        run: |
+          set -euo pipefail
+          npm ci --ignore-scripts --no-fund --no-audit
+          python3 -B scripts/catalogue.py
+          git add -- data/paiements-valides/*.json data/edition.json public/donnees/{paiements.json,paiements.csv,campagnes.json,campagnes.csv,controle-marches-2026.csv}
+          git diff --quiet
+          python3 -B scripts/editions_paiements.py --verifier
+          echo "arbre=$(git write-tree)" >> "$GITHUB_OUTPUT"
+          python3 -B -m unittest discover -s tests -p 'test_*.py'
+          (cd cloudflare && node preparer.mjs && node --test *.test.mjs)
+          npm test
+      - name: Vérifier que les décisions sont toujours valides
+        if: steps.lot.outputs.ajouts != '0'
+        env:
+          CLE_EDITION: ${{ secrets.CLE_EDITION }}
+        run: python3 -B scripts/editions_paiements.py --confirmer
+      - name: Proposer puis fusionner uniquement le lot contrôlé
+        if: steps.lot.outputs.ajouts != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARBRE_VERIFIE: ${{ steps.verifier.outputs.arbre }}
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" -q .sha)" = "$GITHUB_SHA"
+          tree=$(git write-tree)
+          test "$tree" = "$ARBRE_VERIFIE"
+          git diff --quiet
+          python3 -B scripts/editions_paiements.py --verifier
+          branch="paiements/lot-$tree"
+          git config user.name "Collectif des colis de Noël"
+          git config user.email collectif@colis.invalid
+          git commit -m "Intégrer les paiements attestés des colis de Noël"
+          if ! git ls-remote --exit-code origin "refs/heads/$branch" >/dev/null; then
+            git -c credential.helper= -c "credential.helper=!gh auth git-credential" push origin "HEAD:refs/heads/$branch"
+          fi
+          git fetch --no-tags --depth=2 origin "refs/heads/$branch"
+          head=$(git rev-parse FETCH_HEAD)
+          test "$(git rev-parse "$head^{tree}")" = "$tree"
+          test "$(git show -s --format=%P "$head")" = "$GITHUB_SHA"
+          n=$(gh pr list --state open --base main --head "$branch" --json number --jq '.[0].number // empty')
+          if [ -z "$n" ]; then
+            n=$(gh api --method POST "repos/$GITHUB_REPOSITORY/pulls" -f base=main -f head="$branch" -f title="Ajouter les paiements justifiés des colis de Noël" -f body="Paiements repérés par Dot et contrôlés sur pièces publiques. Un total par commune et par Noël, sans addition des lots ni réécriture des prix des marchés." -q .number)
+          fi
+          # GitHub calcule la possibilité de fusion en arrière-plan.
+          # Si la PR ou la base change, un prochain passage doit reprendre les tests.
+          pret=non
+          for essai in $(seq 1 36); do
+            pr=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$n")
+            etat=$(python3 -B scripts/controle_lot.py --etat-pr "$GITHUB_REPOSITORY" "$GITHUB_SHA" "$head" "$branch" <<<"$pr")
+            if [ "$etat" = pret ]; then
+              pret=oui
+              break
+            fi
+            sleep 5
+          done
+          test "$pret" = oui
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" -q .sha)" = "$GITHUB_SHA"
+          gh api --method PUT "repos/$GITHUB_REPOSITORY/pulls/$n/merge" -f sha="$head" -f merge_method=squash -f commit_title="Publier les paiements justifiés des colis de Noël (#$n)" --jq '.merged' | grep -qx true
+      - name: Lancer la publication sur GitHub Pages
+        if: steps.lot.outputs.ajouts != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref main

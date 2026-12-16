@@ -113,6 +113,11 @@ def _classer(ligne, campagnes, dossier, public):
                 raise depenses.Refus
     if _identique(d, campagnes):
         return "verifier"
+    registre = public / "paiements.json"
+    if registre.exists() and any((p["code"], p["annee"]) == (d["code"], d["annee"])
+                                  for p in json.loads(registre.read_bytes())):
+        # Le total communal couvre déjà les éventuelles remises de ce Noël.
+        raise depenses.Refus
     if chemin.exists():
         # Une dépense enregistrée avec un export incohérent doit être examinée.
         raise depenses.Refus
