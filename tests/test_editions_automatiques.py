@@ -1,5 +1,6 @@
 import io
 import json
+import subprocess
 import tempfile
 import unittest
 from contextlib import redirect_stderr, redirect_stdout
@@ -94,6 +95,104 @@ class EditionsTest(unittest.TestCase):
         self.site = deepcopy(self.campagnes)
         self.assertEqual(self.preparer(), (0, False))
         self.assertEqual(self.accuses, {ref: "publie"})
+
+    def empreinte(self):
+        (self.public / "campagnes.json").write_text(json.dumps(self.campagnes), encoding="utf-8")
+        with patch.object(edition, "_requete", side_effect=self.requete):
+            nombre, _, empreinte = edition._preparer(self.cle, self.public, self.dossier)
+        self.assertGreater(nombre, 0)
+        self.assertRegex(empreinte, "^[a-f0-9]{64}$")
+        return empreinte
+
+    def confirmer(self, empreinte, depenses):
+        ajouts = {d["fiche"]: edition._canonique(d) for d in depenses}
+        with patch.object(edition, "_ajouts_git", return_value=ajouts), \
+                patch.object(edition, "_requete", side_effect=self.requete) as lire:
+            edition.confirmer(self.cle, empreinte, "a" * 40, "b" * 40)
+            lire.assert_called_once_with(edition.SERVICE, "/api/edition?limite=20", cle=self.cle)
+
+    def test_suppression_apres_ouverture_pr_bloque_tout_le_lot(self):
+        self.proposer()
+        self.proposer()
+        self.proposer(annee=2022, fiche=self.campagnes[1]["id"])
+        empreinte = self.empreinte()
+        depenses = [deepcopy(self.depense), deepcopy(self.lot[2]["depense"])]
+        self.lot.reverse()
+        self.confirmer(empreinte, depenses)
+        self.lot.pop()  # Même une seconde référence de la même dépense est requise.
+        with self.assertRaises(ValueError):
+            self.confirmer(empreinte, depenses)
+        self.proposer()  # La même preuve, sous une autre référence, ne suffit pas.
+        with self.assertRaises(ValueError):
+            self.confirmer(empreinte, depenses)
+        self.lot.clear()
+        with self.assertRaises(ValueError):
+            self.confirmer(empreinte, depenses)
+        self.assertFalse(self.accuses)
+
+    def test_refus_concurrence_mutation_et_ajout_hors_lot(self):
+        ref = self.proposer()
+        empreinte = self.empreinte()
+        self.proposer(annee=2022, fiche=self.campagnes[1]["id"])
+        self.confirmer(empreinte, [self.depense])  # Nouvelle demande indépendante.
+        with self.assertRaises(ValueError):
+            self.confirmer(empreinte, [self.depense, self.lot[1]["depense"]])
+        for ecart in ({"centimes": 20000}, {"centimes": 10001.0}, {"page": 12}, {"taxe": None},
+                      {"annee": 2022}, {"code": "87117"}, {"source": self.document + "#page=11"},
+                      {"fiche": "autre"}, {"observations": "privé"}):
+            self.lot[0] = dict(ref=ref, depense={**self.depense, **ecart})
+            with self.subTest(ecart=ecart), self.assertRaises(ValueError):
+                self.confirmer(empreinte, [self.depense])
+        self.lot[0] = dict(ref=ref, depense=self.depense)
+        self.proposer(centimes=99999)
+        with self.assertRaises(ValueError):
+            self.confirmer(empreinte, [self.depense])
+        self.assertFalse(self.accuses)
+
+    def test_cli_arbre_git_sans_commit_et_sans_reference_dans_les_sorties(self):
+        racine = self.public.parent
+        self.dossier = racine / "data" / "depenses-validees"
+        self.dossier.parent.mkdir()
+        def git(*args):
+            return subprocess.check_output(["git", *args], cwd=racine, stderr=subprocess.PIPE).decode().strip()
+
+        git("init", "--quiet", "--object-format=sha1")
+        base = git("write-tree")
+        ref = self.proposer()
+        (self.public / "campagnes.json").write_text(json.dumps(self.campagnes), encoding="utf-8")
+        sortie = racine / "sortie"
+        env = {"GITHUB_OUTPUT": str(sortie), "CLE_EDITION": self.cle, "GITHUB_SHA": base}
+        console = io.StringIO()
+        with patch.multiple(edition.depenses, ROOT=racine, PUBLIC=self.public, DOSSIER=self.dossier), \
+                patch.object(edition, "_requete", side_effect=self.requete), \
+                patch.dict(edition.os.environ, env), redirect_stdout(console), redirect_stderr(console):
+            with patch.object(edition.sys, "argv", ["outil", "--preparer"]):
+                self.assertEqual(edition.main(), 0)
+            git("add", "data")
+            arbre = git("write-tree")
+            champs = dict(l.split("=", 1) for l in sortie.read_text().splitlines())
+            edition.os.environ.update(EMPREINTE_LOT=champs["empreinte"], ARBRE_VERIFIE=arbre)
+            with patch.object(edition.sys, "argv", ["outil", "--confirmer"]):
+                self.assertEqual(edition.main(), 0)
+                fichier = next(self.dossier.glob("*.json"))
+                fichier.write_text(json.dumps(dict(self.depense, centimes=10002)))
+                git("add", "data")
+                edition.os.environ["ARBRE_VERIFIE"] = git("write-tree")
+                self.assertEqual(edition.main(), 1)
+                edition.os.environ["ARBRE_VERIFIE"] = arbre
+                self.lot.clear()
+                self.assertEqual(edition.main(), 1)
+                del edition.os.environ["CLE_EDITION"]
+                self.assertEqual(edition.main(), 1)
+        for secret in (self.cle, ref, self.document):
+            self.assertNotIn(secret, sortie.read_text() + console.getvalue())
+
+    def test_controle_immediat_de_chaque_envoi_public(self):
+        workflow = (edition.depenses.ROOT / ".github/workflows/editions.yml").read_text(encoding="utf-8")
+        lignes = [ligne.strip() for ligne in workflow.splitlines()]
+        for action in (" push origin ", "gh api --method POST ", "gh api --method PUT "):
+            indice, = [i for i, ligne in enumerate(lignes) if action in ligne]
+            self.assertEqual(lignes[indice - 1], "confirmer_lot")
 
     def test_verifier_chaque_champ_du_site(self):
         self.proposer()

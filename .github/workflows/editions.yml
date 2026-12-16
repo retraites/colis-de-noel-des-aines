@@ -53,8 +53,16 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           ARBRE_VERIFIE: ${{ steps.verifier.outputs.arbre }}
+          EMPREINTE_LOT: ${{ steps.lot.outputs.empreinte }}
+          CLE_EDITION: ${{ secrets.CLE_EDITION }}
         run: |
           set -euo pipefail
+          # Chaque outil reçoit seulement son propre accès.
+          cle_edition="$CLE_EDITION"
+          unset CLE_EDITION
+          confirmer_lot() {
+            GH_TOKEN='' CLE_EDITION="$cle_edition" python3 -B scripts/editions_automatiques.py --confirmer
+          }
           test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" -q .sha)" = "$GITHUB_SHA"
           tree=$(git write-tree)
           test "$tree" = "$ARBRE_VERIFIE"
@@ -63,7 +71,10 @@ jobs:
           git config user.name "Collectif des colis de Noël"
           git config user.email collectif@colis.invalid
           git commit -m "Intégrer les dépenses justifiées par les pièces municipales"
+          test "$(git rev-parse 'HEAD^{tree}')" = "$tree"
+          test "$(git show -s --format=%P HEAD)" = "$GITHUB_SHA"
           if ! git ls-remote --exit-code origin "refs/heads/$branch" >/dev/null; then
+            confirmer_lot
             git -c credential.helper= -c "credential.helper=!gh auth git-credential" push origin "HEAD:refs/heads/$branch"
           fi
           git fetch --no-tags --depth=2 origin "refs/heads/$branch"
@@ -72,6 +83,7 @@ jobs:
           test "$(git show -s --format=%P "$head")" = "$GITHUB_SHA"
           n=$(gh pr list --state open --base main --head "$branch" --json number --jq '.[0].number // empty')
           if [ -z "$n" ]; then
+            confirmer_lot
             n=$(gh api --method POST "repos/$GITHUB_REPOSITORY/pulls" -f base=main -f head="$branch" -f title="Ajouter les dépenses vérifiées des colis de Noël" -f body="Ajout de montants sur pièces publiques après relecture de Dot, contrôle du PDF et tests du registre. Seules les références documentaires et les données de campagne sont publiées." -q .number)
           fi
           # GitHub calcule la possibilité de fusion en arrière-plan.
@@ -88,6 +100,7 @@ jobs:
           done
           test "$pret" = oui
           test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" -q .sha)" = "$GITHUB_SHA"
+          confirmer_lot
           gh api --method PUT "repos/$GITHUB_REPOSITORY/pulls/$n/merge" -f sha="$head" -f merge_method=squash -f commit_title="Publier les montants vérifiés des colis de Noël (#$n)" --jq '.merged' | grep -qx true
       - name: Lancer la publication sur GitHub Pages
         if: steps.lot.outputs.ajouts != '0' || steps.lot.outputs.relancer == 'true'
