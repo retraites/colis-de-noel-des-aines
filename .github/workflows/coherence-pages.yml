@@ -1,0 +1,26 @@
+name: Contrôler la version publique du registre
+on:
+  schedule:
+    - cron: '47 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: coherence-pages-main
+  cancel-in-progress: false
+jobs:
+  controle:
+    if: github.repository == 'retraites/colis-de-noel-des-aines' && github.ref == 'refs/heads/main' && !github.event.repository.private
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          sparse-checkout: scripts/verifier_pages.py
+          sparse-checkout-cone-mode: false
+      - name: Comparer main au site publié et reprendre une seule fois
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B scripts/verifier_pages.py
