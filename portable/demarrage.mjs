@@ -1,0 +1,117 @@
+// Les liens et formulaires GET du HTML pré-rendu fonctionnent sans charger le catalogue.
+const page=location.pathname.split("/").pop()?.replace(/\.html$/,"")||"index";
+const query=new URLSearchParams(location.search), racine=document.getElementById("panier");
+const application=()=>import("__APPLICATION__");
+const interactives=new Set(["missions","relecture","contribuer","alertes"]);
+const detail=["fiche","marche","commune"].includes(page);
+function ancre(){
+  if(!location.hash)return;
+  try {document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView()}catch{}
+}
+function neige(){
+  const b=document.querySelector(".bouton-neige");if(!b)return;
+  const cle="colis-noel:neige";let actif=true;
+  try{actif=localStorage.getItem(cle)!=="off"}catch{}
+  const chute=document.createElement("div");chute.className="chute-neige";chute.setAttribute("aria-hidden","true");
+  for(let i=0;i<(matchMedia("(max-width:640px)").matches?15:36);i++) {
+    const s=document.createElement("span"),t=i%5?2+i%4:11+i%7,d=18+i*7%13;
+    s.style.cssText="left:"+(i*75.4878+7)%100+"%;width:"+t+"px;height:"+t+"px;opacity:.62;animation-duration:"+d+"s,"+(4+i%5)+"s;animation-delay:-"+(d*((i*.56984+.21)%1))+"s;--brise:"+(i%2?1:-1)*(12+i*11%24)+"px";
+    if(i%5===0&&b.firstElementChild){const svg=b.firstElementChild.cloneNode(true);svg.setAttribute("width",t);svg.setAttribute("height",t);s.append(svg)}
+    chute.append(s);
+  }
+  function appliquer(){
+    b.disabled=false;b.title=(actif?"Désactiver":"Activer")+" la neige";b.setAttribute("aria-pressed",String(actif));
+    if(actif&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.body.append(chute);else chute.remove()
+  }
+  b.onclick=()=>{actif=!actif;try{localStorage.setItem(cle,actif?"on":"off")}catch{}appliquer()};
+  appliquer();
+}
+function recherche(){
+ const champ=document.querySelector('input[role="combobox"][name="q"]');
+ if(!champ)return;
+ const liste=document.getElementById(champ.getAttribute('aria-controls'));
+ if(!liste)return;
+ let charge,actif=-1,code;
+ const fermer=()=>{actif=-1;liste.hidden=true;champ.setAttribute("aria-expanded","false");champ.removeAttribute("aria-activedescendant")};
+ async function actualiser(){
+  if(code) {code.remove();code=null;const n=champ.form.elements.saisie;if(n)n.disabled=false}
+  const q=champ.value.trim();if(q.length<2)return fermer();
+  charge??=import("__SUGGESTIONS__");
+  try{
+   const agence=await charge;const rows=await agence.suggestions(q,champ.form.elements.departement?.value||"");
+   if(document.activeElement!==champ||q!==champ.value.trim())return;
+   fermer();liste.replaceChildren();
+   for(const [id,ville,info]of rows.slice(0,12)){
+    const li=document.createElement("li");li.setAttribute("role","option");li.setAttribute("aria-selected","false");li.id=champ.id+'-'+liste.children.length;
+    const fort=document.createElement("strong"),span=document.createElement("span");fort.textContent=ville;span.textContent=info;li.append(fort," ",span);
+    li.onmousedown=e=>e.preventDefault();
+    li.onclick=()=>{fermer();if(champ.closest('.hero-lookup'))location.assign("./seniors.html?q="+encodeURIComponent(id)+"#campagnes");
+    else{champ.value=ville;code=document.createElement("input");code.type="hidden";code.name="code";code.value=id;champ.form.append(code);const saisie=champ.form.elements.saisie;if(saisie)saisie.disabled=true;champ.focus()}};
+    liste.append(li)
+   }
+   liste.hidden=!liste.children.length;champ.setAttribute("aria-expanded",String(!liste.hidden))
+  }catch{fermer()}
+ }
+ champ.form.elements.departement?.addEventListener("change",()=>{
+   fermer();if(code){code.remove();code=null;champ.value="";const saisie=champ.form.elements.saisie;if(saisie)saisie.disabled=false}
+ });
+ champ.addEventListener("input",actualiser);champ.addEventListener("blur",fermer);
+ champ.addEventListener("focus",()=>{if(!code&&champ.value)actualiser()});
+ champ.addEventListener("keydown",e=>{
+  if(e.key==="Escape")return fermer();
+  if(liste.hidden||e.isComposing)return;
+  if(e.key==="Enter"&&actif>=0){e.preventDefault();liste.children[actif].click();return}
+  if(!["ArrowUp","ArrowDown"].includes(e.key))return;e.preventDefault();
+  const n=liste.children.length;actif=e.key==="ArrowDown"?(actif+1)%n:actif<=0?n-1:actif-1;
+  for(let i=0;i<n;i++)liste.children[i].setAttribute("aria-selected",String(i===actif));
+  champ.setAttribute('aria-activedescendant',liste.children[actif].id);liste.children[actif].scrollIntoView({block:'nearest'});
+ })
+}
+async function demarrer(){
+ let suivis=false;
+ try{suivis=!!localStorage.getItem("panier-public:alertes:v1:"+new URL("./",location.href).pathname)}catch{}
+ if(detail && query.size){
+   const chargement=racine.querySelector("[data-attente]");
+   if(chargement){chargement.setAttribute("role","status");chargement.textContent="Ouverture du dossier…"}
+   const fragment=await lireFragment(page,query);
+   if(!fragment)return application();
+   racine.innerHTML=fragment;
+   racine.dataset.fragment="1";
+   const titre=racine.querySelector('h1')?.textContent?.trim();if(titre)document.title=titre+" · Colis de Noël";
+   ancre();
+ }
+ if(interactives.has(page)||(!detail&&page!=="index"&&query.size)||suivis){
+    await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+    return application()
+ }
+ requestAnimationFrame(()=>neige());recherche();
+ if(page==="index"){
+   const zone=document.querySelector(".register");
+   if(zone){
+    let actif=false;
+    const charger=async()=>{
+      if(actif)return;actif=true;obs?.disconnect();
+      try{await import("__REGISTRE__")}catch{actif=false;zone.setAttribute("aria-busy","false");zone.insertAdjacentHTML("afterbegin",'<p role="alert">Chargement impossible. <a href="./index.html#registre">Réessayer</a></p>')}
+    };
+    const obs='IntersectionObserver'in window?new IntersectionObserver(es=>{if(es.some(x=>x.isIntersecting))charger()},{rootMargin:'110px'}):null;
+    if(obs)obs.observe(zone);else charger();
+    zone.addEventListener("focusin",charger,{once:true});
+   }
+ }
+ if(detail&&query.size){
+   const donnerLaMain=()=>import("__FICHE__");
+   const main=document.querySelector("main");
+   if(main){
+     const cible=main.querySelector(".actions-ville button");
+     if(cible)cible.disabled=false;
+     const montage=e=>{const action=e.target.closest('.actions-ville button,[data-partage] button');if(!action||action.closest("[data-actif]"))return;e.preventDefault();const parent=action.closest('.actions-ville,[data-partage]');if(!parent||parent.dataset.actif)return;parent.dataset.actif="oui";action.setAttribute("aria-busy","true");donnerLaMain().then(m=>m.activer(parent)).catch(()=>{delete parent.dataset.actif;action.removeAttribute("aria-busy")})};
+     main.addEventListener("click",montage);
+     const mairie=main.querySelector("[data-mairie]");
+     if(mairie)fetch("./donnees/sites-mairies/"+encodeURIComponent(mairie.dataset.dept)+".json").then(r=>r.ok?r.json():{}).then(d=>{
+       const adresses=d[mairie.dataset.mairie]; if(!adresses)return;
+       const p=document.createElement("p");p.className="audit-site";adresses.forEach((v,n)=>{if(!/^https?:\/\//i.test(v))return;const a=document.createElement("a");a.href=v;a.rel="noopener noreferrer";a.target="_blank";a.textContent=n?"Coordonnées sur Service-Public.fr":"Site de la mairie";p.append(a," ")});mairie.replaceChildren(p)
+     }).catch(()=>{});
+   }
+ }
+}
+demarrer().catch(()=>{const msg=document.createElement('p');msg.setAttribute('role','alert');msg.className='wrap';msg.textContent='Certains outils sont indisponibles. Vérifiez la connexion puis rechargez cette page.';racine.prepend(msg)})

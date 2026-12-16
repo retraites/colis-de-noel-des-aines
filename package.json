@@ -10,9 +10,9 @@
     "collecte": "python3 -B scripts/collecte/passage.py",
     "priorites": "python3 -B scripts/collecte/priorites.py",
     "test:collecte": "python3 -B -m unittest discover -s tests -p 'test_*.py'",
-    "build": "node portable/construire.mjs",
+    "build": "node portable/construire.mjs && node portable/construire.mjs --rendu && node portable/publier.mjs",
     "start": "node portable/serveur.mjs",
-    "test": "node --test tests/autonomie.test.mjs && node portable/construire.mjs && node portable/construire.mjs --rendu && node portable/verifier.mjs"
+    "test": "node --test tests/*.test.mjs && npm run build && node portable/verifier.mjs"
   },
   "dependencies": {
     "react": "19.2.6",

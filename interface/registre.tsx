@@ -1,6 +1,6 @@
 "use client";
 import { chemin, autonome } from "../lib/chemins.mjs";
-import { lazy, Suspense, useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import {
   Archive,
   CalendarDays,
@@ -65,7 +65,7 @@ import {
   chercherDansAnnuaire, clear, filtresAvances, lireVue, ouvrirVue, registreInitial, urlRegistre,
   type EtatVue, type Filters, type Vue,
 } from "../lib/navigation-registre.mjs";
-const CarteCampagnes = lazy(() => import("./carte-campagnes"));
+import CarteCampagnes from "./carte-campagnes";
 const size = 10;
 const curated = [
   "87085-2026",
@@ -638,21 +638,13 @@ export function Registre() {
           </div>
         )}
         {carte && n > 0 && (
-          <Suspense
-            fallback={
-              <div className="atlas-loading" role="status">
-                Chargement de la carte…
-              </div>
+          <CarteCampagnes
+            lignes={filtered}
+            annee={f.year}
+            cadrerResultats={
+              !!(f.year || f.region || f.dept || f.stage || f.family || f.money || f.q)
             }
-          >
-            <CarteCampagnes
-              lignes={filtered}
-              annee={f.year}
-              cadrerResultats={
-                !!(f.year || f.region || f.dept || f.stage || f.family || f.money || f.q)
-              }
-            />
-          </Suspense>
+          />
         )}
         {!carte && !pending && n > 0 && (
           <div className="table-scroll">

@@ -32,16 +32,16 @@ await build({
   }],
   oxc: { jsx: { runtime: "automatic", importSource: "panier-local" } },
   build: {
-    target: "es2022", outDir: rendu ? resolve(racine, "work/rendu-autonome") : sortie,
+    manifest:true, modulePreload:false, cssCodeSplit: false, target: "es2022", outDir: rendu ? resolve(racine, "work/rendu-autonome") : sortie,
     emptyOutDir: true, chunkSizeWarningLimit: 5000,
-    ...(rendu && { ssr: resolve(dossier, "rendu.tsx") }),
+    ...(rendu ? { ssr: resolve(dossier, "rendu.tsx") } : {rollupOptions:{preserveEntrySignatures:"strict",input:{index:resolve(dossier,"index.html"),suggestions:resolve(dossier,"suggestions.ts"),registre:resolve(dossier,"registre.tsx"),details:resolve(dossier,"details.tsx")}}}),
   },
 });
 if (!rendu) {
   await mkdir(sortie, { recursive: true });
   const html = await readFile(resolve(sortie, "index.html"), "utf8");
   for (const [page, titre] of Object.entries(pages)) {
-    await writeFile(resolve(sortie, page + ".html"), html.replace(/<title>.*?<\/title>/, "<title>" + titre + " · Colis de Noël</title>"));
+    await writeFile(resolve(sortie, page + ".html"), html.replace(/<title>.*?<\/title>/, "<title>" + titre + " · Collectif citoyen</title>"));
   }
   await writeFile(resolve(sortie, ".nojekyll"), "");
   await writeFile(resolve(sortie, "configuration.json"), await readFile(resolve(dossier, "configuration.json")));

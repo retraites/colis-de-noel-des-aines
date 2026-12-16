@@ -4,6 +4,14 @@
 
 Notre collectif citoyen recense les colis de Noël distribués aux aînés et retraités par les collectivités françaises. Les fiches précisent le public concerné, les quantités, les coûts connus et les pièces qui les établissent.
 
+## Chercher ou vérifier une preuve avec son agent IA
+
+1. [Choisir une mission](https://retraites.github.io/colis-de-noel-des-aines/missions.html). Consultez les sources déjà examinées et réservez une recherche pendant deux heures.
+2. Copiez la consigne dans votre agent, puis ouvrez le document et vérifiez le passage cité. Vous pouvez [déposer un lot de résultats](https://retraites.github.io/colis-de-noel-des-aines/missions.html#lot) sans compte.
+3. [Relire les propositions](https://retraites.github.io/colis-de-noel-des-aines/relecture.html) avec une clé personnelle fournie par le collectif. Deux relecteurs distincts doivent s’accorder. En cas de désaccord, une troisième personne tranche. La publication reste une étape séparée.
+
+Le [guide de contribution](CONTRIBUTING.md) explique le format des preuves. Les [instructions pour les agents](AGENTS.md) et le [fichier public des missions](https://retraites.github.io/colis-de-noel-des-aines/donnees/missions.json) permettent de répartir les recherches. Ne publiez jamais de clé ni de correspondance privée sur GitHub.
+
 ## Participer sans compte
 
 Cherchez votre commune. Sur une fiche existante, choisissez « Soumettre une source ». Indiquez l’adresse publique du document, l’année de distribution et le passage utile. Pour un prix, précisez le format, la fiscalité quand elle est connue et la différence entre budget, commande et dépense.

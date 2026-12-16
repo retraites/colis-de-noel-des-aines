@@ -1,11 +1,26 @@
+import { fichierFragment } from "./lire-fragment.mjs";
 import { Formulaire } from "../interface/formulaire";
-import { campaignsById, isCommune } from "../lib/catalogue";
-import { markets } from "../lib/marches";
+import { isCommune } from "../lib/catalogue-format";
+import { urlPublique } from "../lib/source-publique.mts";
 import "../app/contribuer/contribuer.css";
 
 export async function proposer(p: Record<string, string>) {
-  const campagne = campaignsById.get(p.fiche);
-  const fiche = campagne || (p.fiche ? markets.find(m => m.id === p.fiche) : undefined);
+  const estMarche = /^(decp|boamp)-/.test(p.fiche||"");
+  let fiche;
+  if (p.fiche && typeof window!=="undefined") {
+    const nom=fichierFragment(estMarche?"marche":"fiche",p.fiche);
+    if(nom)try {
+      const rep=await fetch("./fiches/"+nom, {mode:"same-origin",credentials:"omit"});
+      if(rep.ok) {
+        const {references}=await rep.json();
+        if(references&&Object.hasOwn(references,p.fiche))fiche={...references[p.fiche],id:p.fiche};
+      }
+    } catch {}
+  }
+  if(!fiche && p.fiche) {
+    fiche=estMarche?(await import("../lib/marches")).markets.find(m=>m.id===p.fiche):(await import("../lib/catalogue")).campaignsById.get(p.fiche);
+  }
+  const prefill = /^m[a-f0-9]{16}$/.test(p.mission || "") ? {mission:p.mission,source:urlPublique(p.source) || ""} : {};
   const initial = {
     commune: fiche?.city ?? (p.commune || "").slice(0, 180),
     code_insee: fiche?.code && isCommune(fiche.code) ? fiche.code : "",
@@ -23,5 +38,5 @@ export async function proposer(p: Record<string, string>) {
       }
     } catch { /* L’export en fichier est toujours disponible. */ }
   }
-  return <Formulaire initial={initial} marche={!!fiche && !campagne} signed={false} redacteur={false} entries={[]} configuration={configuration} />;
+  return <Formulaire prefill={prefill} initial={initial} marche={!!fiche && estMarche} signed={false} redacteur={false} entries={[]} configuration={configuration} />;
 }

@@ -28,7 +28,7 @@ export function dossier({ code = "", annee = "" }: Params) {
     total={notices.length} annee={annee} historique={historique} collectivite={collectivite}>
     <section className="panel detailpanel" id="base">
       <h2 id="enquete">Sources et vérifications</h2>
-      {historique && <SiteMairie code={code} dept={dept} />}
+      {historique && <div data-mairie={code} data-dept={dept}><SiteMairie code={code} dept={dept} /></div>}
       {controles.length > 0 && <ul className="audit-list">
         {controles.map((v, i) => <li key={i}>
           <strong>{v.year} · {v.org}</strong><p>{v.conclusion}</p><a href={v.source.url}>{v.source.title}</a>
@@ -64,24 +64,44 @@ export function base(p: Params) {
   </main>;
 }
 
-export function carnet({ q = "" }: Params) {
-  const lignes = verifications.filter(v => !q || [v.code, v.org, v.conclusion].join(" ").toLowerCase().includes(q.toLowerCase()));
+export function carnet({ q = "", page = "1" }: Params) {
+  const terme = q.trim().toLowerCase();
+  const lignes = verifications.filter(v => !terme ||
+    [v.code, v.org, v.year, v.conclusion].join(" ").toLowerCase().includes(terme));
+  const taille = 30;
+  const pages = Math.max(1, Math.ceil(lignes.length / taille));
+  const numero = /^\d+$/.test(page) ? Math.min(pages, Math.max(1, Number(page))) : 1;
+  const debut = (numero - 1) * taille;
+  function lien(n: number) {
+    const params = new URLSearchParams({ page: String(n) });
+    if (terme) params.set("q", q);
+    return "/veille-seniors?" + params.toString() + "#verifications";
+  }
   return <main className="wrap sub-main" id="contenu">
     <a className="crumb" href="/enquetes">Enquêtes par commune</a>
     <div className="sub-title"><span className="eyebrow rule">Sources de l’édition autonome</span>
       <h1>Vérifications <em>sur pièces.</em></h1>
       <p>Ce carnet reprend les vérifications publiées dans le journal du collectif. Vous pouvez télécharger le journal complet.</p>
     </div>
-    <form className="panel barre-outils" action="/veille-seniors">
-      <label>Commune, organisme ou mot-clé<input type="search" className="field" name="q" defaultValue={q} /></label>
+    <form className="panel barre-outils" method="get" action="/veille-seniors">
+      <label>Commune, organisme, année ou mot-clé<input type="search" className="field" name="q" defaultValue={q} /></label>
       <button className="btn green">Chercher</button>
+      {terme && <a href="/veille-seniors">Effacer la recherche</a>}
       <a href="/donnees/journal-verifications.json" download>Journal complet · JSON</a>
     </form>
-    <section className="panel detailpanel">
-      <h2>{num(lignes.length)} vérification{lignes.length === 1 ? "" : "s"}</h2>
-      <ul className="audit-list">{lignes.map((v, i) => <li key={i}>
+    <section id="verifications" tabIndex={-1} aria-labelledby="titre-journal" className="panel detailpanel">
+      <h2 id="titre-journal">{num(lignes.length)} vérification{lignes.length === 1 ? "" : "s"}</h2>
+      {lignes.length === 0 ? <p>Aucune vérification trouvée. Essayez un autre mot-clé ou un code INSEE.</p> : <>
+      {pages > 1 && <p>Résultats {num(debut + 1)} à {num(Math.min(debut + taille, lignes.length))} sur {num(lignes.length)}.</p>}
+      <ul className="audit-list">{lignes.slice(debut, debut + taille).map((v, i) => <li key={debut + i}>
         <a href={townLink(v.code)}>{v.org} · {v.year}</a><p>{v.conclusion}</p><a href={v.source.url}>{v.source.title}</a>
       </li>)}</ul>
+      </>}
+      {pages > 1 && <nav className="audit-pager" aria-label="Pages du journal des vérifications">
+        {numero > 1 && <a className="btn light" href={lien(numero - 1)} rel="prev">Page précédente</a>}
+        <span aria-current="page">Page {numero} sur {pages}</span>
+        {numero < pages && <a className="btn light" href={lien(numero + 1)} rel="next">Page suivante</a>}
+      </nav>}
     </section>
   </main>;
 }

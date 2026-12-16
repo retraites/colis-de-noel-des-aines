@@ -5,7 +5,24 @@ import Introuvable from "../app/not-found";
 async function contenu(page: string, query: URLSearchParams) {
   const champs = Object.fromEntries(query);
   const props = { searchParams: Promise.resolve(champs) };
+  if (((page==="fiche" || page==="marche") && !champs.id) || (page==="commune" && !champs.code)) {
+    const titre = page==="fiche" ? "Fiche de campagne" : page==="marche" ? "Marché public" : "Dossier communal";
+    return <main className="wrap sub-main" id="contenu">
+      <div className="sub-title"><h1>{titre}</h1></div>
+      <p data-attente="">Choisissez un dossier dans le registre pour en consulter les sources.</p>
+      <a className="btn green" href="/#registre">Parcourir le registre</a>
+    </main>;
+  }
   switch (page) {
+    case "missions": {
+      const {default:Missions} = await import("./missions");
+      return <Missions />;
+    }
+    case "relecture": {
+      const [a,b]=await Promise.all([import("./relecture"),import("./acces")]);
+      const Relecture=a.default;
+      return <Relecture Acces={b.default} />;
+    }
     case "index": {
       const { Accueil } = await import("../interface/accueil");
       return <Accueil />;

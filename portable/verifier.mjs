@@ -10,7 +10,7 @@ import marches from "../public/donnees/marches.json" with {type:"json"};
 const liens = new Set(), p = "https://exemple.invalid/projet/";
 const cas = { commune:"code=62099&annee=2024", fiche:"id="+annonces[0].id,
   marche:"id="+marches[0].id, seniors:"q=78000&saisie=1", export:"fichier=%2Fapi%2Fannuaire%2F2025" };
-const controles = { index:"Rechercher", commune:"Beaurains", alertes:"Importer un fichier",
+const controles = { missions:"Missions de", relecture:"Clé personnelle", index:"Rechercher", commune:"Beaurains", alertes:"Importer un fichier",
   seniors:"Versailles", contribuer:"Télécharger la proposition", methode:"tarifs.csv", fiche:"Voir", couverture:"Couverture" };
 for(const nom of Object.keys(pages)) {
   const h=await rendre(nom,cas[nom]);
@@ -30,6 +30,12 @@ for(const nom of Object.keys(pages)) {
 for (const fichier of readdirSync("out/assets").filter(n => n.endsWith(".js"))) {
   const js=readFileSync("out/assets/"+fichier,"utf8");
   assert.doesNotMatch(js,/chatgpt\.site|signin-with-chatgpt|oai-authenticated|cloudflare:workers|\/api\/alertes|REDACTION_EMAIL/i);
+}
+const manifeste=JSON.parse(readFileSync("out/.vite/manifest.json","utf8"));
+for (const [module,nom] of [["details","activer"],["suggestions","suggestions"]]) {
+  const cible=Object.values(manifeste).find(entree=>entree.name===module&&entree.isEntry);
+  const produit=readFileSync("out/"+cible.file,"utf8");
+  assert.match(produit,new RegExp("export\\s*\\{[^}]*\\b"+nom+"\\b"),module+" inaccessible au démarrage");
 }
 const db=ouvrir(":memory:");
 const app=application(db);

@@ -3,6 +3,9 @@ import { chemin } from "../lib/chemins.mjs";
 export function PaysageNoel({ compact = false }: { compact?: boolean }) {
   return (
     <div className="hero-art" aria-hidden="true">
+      <picture style={{display:"contents"}}>
+        <source type="image/avif" srcSet={chemin("/visuels/noel-mobile.avif")} media="(max-width: 700px)" />
+        <source type="image/avif" srcSet={chemin("/visuels/noel-large.avif")} />
       <img
         alt=""
         src="/visuels/noel.webp"
@@ -12,6 +15,7 @@ export function PaysageNoel({ compact = false }: { compact?: boolean }) {
         height={1024}
         fetchPriority="high"
       />
+      </picture>
     </div>
   );
 }
