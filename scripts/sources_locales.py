@@ -9,7 +9,7 @@ import json
 from pathlib import Path
 import re
 import time
-from urllib.error import URLError
+from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode, urlsplit
 from urllib.request import build_opener, HTTPRedirectHandler, Request
 
@@ -35,19 +35,30 @@ OFGL = "https://data.ofgl.fr/api/explore/v2.1/catalog/datasets/ofgl-base-ccas-ci
 })
 DILA = ("https://api-lannuaire.service-public.fr/api/explore/v2.1/catalog/datasets/"
         "api-lannuaire-administration/exports/csv?select=siret,code_insee_commune&where=nom%20like%20%27CCAS%27&delimiter=%3B")
-REQUETES = [{"schema": "scdl/deliberations"}, {"q": "délibération CCAS"}, {"q": "délibérations conseil municipal"}]
+REQUETES = [{"schema": "scdl/deliberations"}, {"q": "délibération CCAS"}, {"q": "délibérations conseil municipal"},
+            {"q": "délibérations"}, {"q": "délibération"}, {"q": "actes CCAS"}, {"q": "actes réglementaires"}]
 HOTES = {
     "data.ofgl.fr", "api-lannuaire.service-public.fr", "www.data.gouv.fr", "static.data.gouv.fr",
     "data.nantesmetropole.fr", "data.centrevaldeloire.fr", "download.data.grandlyon.com",
     "data.grandlyon.com", "data.capatlantique.fr", "data.coeurcotefleurie.org", "data.issy.com",
     "data.mulhouse-alsace.fr", "www.datasud.fr", "trouver.datasud.fr",
     "saint-louis-agglo.opendatasoft.com", "anglet-opendatapaysbasque.opendatasoft.com",
+    "api-opendata.girondenumerique.fr", "data.paysdelaloire.fr", "data.grandpoitiers.fr",
+    "data.haute-garonne.fr", "data.toulouse-metropole.fr", "opendata.lillemetropole.fr",
+    "data.agglo-carene.fr", "data.saintnazaireagglo.fr", "datahub.bordeaux-metropole.fr",
+    "data.agglo-montargoise.fr", "data.orleans-metropole.fr", "opendata.clermontmetropole.eu",
+    "data.seineouest.fr", "data.tours-metropole.fr", "data.cannes.fr", "opendata.doubs.fr",
+    "www.opendata56.fr", "data.evrycourcouronnes.fr", "grist.incubateur.anct.gouv.fr",
+    "open-data-chelles.opendata.arcgis.com", "data.loire-atlantique.fr",
 }
 LIMITE = 58 * 1024**2
 CODE = re.compile(r"(?:[0-9]{2}|2[AB])[0-9]{3}")
 PIECE = re.compile(r"https://data\.megalis\.bretagne\.bzh/OpenData/([0-9]{9})/Deliberation/"
                    r"(?:2025|2026)/[0-9]{1,10}/[a-f0-9]{64}\.pdf")
-SCHEMA = "scdl-noel-2025-v2"
+RECIA = "6613f3093bc928f205e87a83"
+PDF_RECIA = re.compile(r"https://publication-actes\.fr/OpenData/([0-9]{9})/Deliberation/"
+                       r"(?:2025|2026)/[0-9]{1,10}/[a-f0-9]{64}\.pdf")
+SCHEMA = "scdl-noel-2025-v3"
 
 
 def brut(d):
@@ -147,14 +158,36 @@ def comptes(data, annuaire, ancien=None):
                 exclus=dict(stats), communes=sorted(retenus, key=lambda x: x["code"]))
 
 
+def _permalien(url):
+    # L'export technique Huwise conserve les noms de colonnes du schéma
+    # au lieu de libellés locaux parfois variables d'une séance à la suivante.
+    if re.fullmatch(r"https://[a-z0-9.-]+/api/explore/v2\.1/catalog/datasets/"
+                    r"[a-zA-Z0-9_-]+/exports/csv\?use_labels=true", url):
+        return url.split("?")[0]
+    return url
+
+
 def catalogue():
     fichiers, requetes = {}, []
     for params in REQUETES:
         ids = set()
-        for page in range(1, 21):
-            url = scdl.API + "?" + urlencode(dict(params, sort="created", page_size=100, page=page))
-            j = json.loads(lire(url))
+        # Des jeux de même date peuvent se retrouver sur deux pages. Refaire
+        # le parcours dans l'autre sens avec des frontières de page décalées.
+        def pages():
+            for ordre, taille in (("created", 100), ("-created", 93)):
+                for page in range(1, 21):
+                    url = scdl.API + "?" + urlencode(dict(params, sort=ordre, page_size=taille, page=page))
+                    j = json.loads(lire(url))
+                    yield j
+                    if not j.get("next_page"):
+                        break
+                if len(ids) >= j["total"]:
+                    break
+
+        for j in pages():
             for jeu in j["data"]:
+                if jeu["id"] in ids:
+                    continue
                 ids.add(jeu["id"])
                 if jeu.get("archived") or not re.fullmatch("[a-f0-9]{24}", jeu["id"]):
                     continue
@@ -162,12 +195,12 @@ def catalogue():
                     if (r.get("format") or "").lower() != "csv" or not re.fullmatch("[0-9a-f-]{36}", r["id"]):
                         continue
                     annees = [int(x) for x in re.findall(r"(?<!\d)20[0-9]{2}(?!\d)", r.get("title") or "")]
+                    if not any(x >= AN for x in annees):
+                        annees.extend(int(x) for x in re.findall(r"(?<!\d)20[0-9]{2}(?!\d)", jeu.get("title") or ""))
                     if annees and max(annees) < AN:
                         continue
-                    fichiers.setdefault(r["id"], (jeu["id"], r))
-            if not j.get("next_page"):
-                break
-        verifier(len(ids) == j["total"] or ("q" in params and len(ids) >= .95 * j["total"]))
+                    fichiers.setdefault(r["id"], (jeu["id"], {**r, "url": _permalien(r["url"])}))
+        verifier(len(ids) == j["total"] or ("q" in params and .95 * j["total"] <= len(ids) <= 1.05 * j["total"]))
         requetes.append(dict(url=scdl.API + "?" + urlencode(dict(params, sort="created", page_size=100)),
                              jeux=len(ids), totalAnnonce=j["total"]))
     verifier(any(jeu == scdl.MEGALIS for jeu, r in fichiers.values()))
@@ -198,50 +231,77 @@ def indices(titre, annee):
     ) if condition]
 
 
-def extraire(data, jeu, rattachements):
+def extraire(data, jeu, rattachements, siren_jeu=None):
     lignes = scdl.lire_csv(data)
     champs = {scdl.normaliser(c).replace(" ", "_"): c for c in lignes.fieldnames or [] if c}
 
     def colonne(*noms):
         return next((champs[n] for n in noms if n in champs), None)
-    objet = colonne("delib_objet", "objet_de_la_deliberation", "objet_deliberation", "objet", "titre")
-    date = colonne("delib_date", "date_de_la_deliberation", "date_du_conseil_municipal", "date_delib", "date")
-    org = colonne("coll_siret", "numero_de_siret", "siret", "siren")
-    numero = colonne("delib_id", "numero_de_deliberation", "numero_deliberation", "num_delib")
-    doc = colonne("delib_url", "fichier_a_telecharger", "url_delib", "fichier_media")
-    if not objet or not date or not org:
+    objet = colonne("delib_objet", "objet_de_la_deliberation", "objet_deliberation", "objet_de_l_acte",
+                    "acte_objet", "objet", "titre", "intitule_de_la_deliberation")
+    date = colonne("delib_date", "date_de_la_deliberation", "date_du_conseil_municipal", "date_delib",
+                   "date_deliberation", "date_d_adoption_de_la_deliberation", "date_d_adoption_de_l_acte",
+                   "date_conseil_municipal", "date_de_seance", "acte_date", "date")
+    org = colonne("coll_siret", "numero_de_siret", "siret", "siren", "siret_de_la_collectivite",
+                  "code_siret_de_la_collectivite", "coll_siren")
+    numero = colonne("delib_id", "numero_de_deliberation", "numero_deliberation", "num_delib",
+                     "identifiant_de_la_deliberation", "identifiant_de_l_acte", "acte_id", "n_de_l_acte")
+    doc = colonne("delib_url", "fichier_a_telecharger", "url_delib", "fichier_media", "acte_url",
+                  "lien_vers_le_document_de_la_deliberation", "lien_vers_le_document_de_l_acte")
+    if not objet or not date or (not org and not siren_jeu):
         return {"etat": "colonnesAbsentes"}, []
     stats, pistes = Counter(), []
     for ligne in lignes:
         stats["lignes"] += 1
         jour = scdl.date_iso(ligne.get(date))
-        if not jour or jour[:4] not in ("2025", "2026"):
+        identifiant = (ligne.get(numero) or "").strip()
+        if not jour and re.match(r"^2025[./_-][0-9]", identifiant):
+            stats["anneeIdentifiant"] += 1
+        elif not jour or jour[:4] not in ("2025", "2026"):
             continue
         stats["periode"] += 1
         siren = re.sub(r"\s+", "", ligne.get(org) or "")
+        if siren_jeu and (not siren or re.fullmatch(r"[0-9][,.][0-9]+[Ee]\+?13", siren)):
+            # Ne jamais reconstruire les chiffres perdus d'un SIRET arrondi.
+            # Le SIREN entier est explicitement donné par le portail producteur.
+            if siren:
+                arrondi = Decimal(siren.replace(",", "."))
+                marge = Decimal(1).scaleb(arrondi.as_tuple().exponent) / 2
+                if arrondi + marge < int(siren_jeu) * 100000 or arrondi - marge > int(siren_jeu) * 100000 + 99999:
+                    continue
+            siren = siren_jeu
+        if siren_jeu and siren[:9] != siren_jeu:
+            continue
         if not re.fullmatch(r"[0-9]{9}(?:[0-9]{5})?", siren) or siren[:9] not in rattachements:
             continue
         code, entite = rattachements[siren[:9]]
         stats["rattachees"] += 1
         titre = ligne.get(objet) or ""
-        signaux = indices(titre, int(jour[:4]))
+        signaux = indices(titre, int(jour[:4]) if jour else AN)
         if not signaux:
             continue
+        if not jour:
+            signaux.append("anneeIdentifiant")
         reference = scdl.normaliser(ligne.get(numero)) or scdl.normaliser(titre)
         ident = "scdl-" + sha(brut([code, entite, jour, reference]))[:24]
         source = "https://www.data.gouv.fr/datasets/" + jeu
         piece = ((ligne.get(doc) or "").split("|")[0]).strip()
-        lien = PIECE.fullmatch(piece)
+        lien = PDF_RECIA.fullmatch(piece) if jeu == RECIA else PIECE.fullmatch(piece)
         url = piece if lien and lien[1] == siren[:9] else source
         pistes.append(dict(id=ident, code=code, annee=AN, date=jour, organisme=entite,
                            indices=signaux, url=url, source=source))
     return {"etat": "lu", **stats}, pistes
 
 
-def importer(fichiers, rattachements, historique):
+def importer(fichiers, rattachements, historique, force=False):
     # La clé de reprise dépend également des correspondances et des règles.
     base = sha(brut([SCHEMA, rattachements]))
     precedents = {s["id"]: s for s in historique.get("ressources", [])}
+    # Un retrait du catalogue ou un changement d'identité du producteur
+    # demande une vérification distincte d'une panne de téléchargement.
+    for ident, precedent in precedents.items():
+        if precedent.get("jeu") == scdl.MEGALIS:
+            verifier(ident in fichiers and fichiers[ident][0] == scdl.MEGALIS)
     par_source = defaultdict(list)
     for piste in historique.get("pistes", []):
         par_source[piste["ressource"]].append(piste)
@@ -251,7 +311,7 @@ def importer(fichiers, rattachements, historique):
         ancien = precedents.get(ident, {})
         cle = sha(brut([base, jeu, r["url"], r.get("last_modified"), r.get("checksum")]))
         info = dict(id=ident, revision=cle, jeu=jeu)
-        if (ancien.get("revision") == cle and ancien.get("etat") in ("lu", "colonnesAbsentes")
+        if (not force and ancien.get("revision") == cle and ancien.get("etat") in ("lu", "colonnesAbsentes")
                 and r.get("last_modified") and not ancien.get("doublons")):
             return ancien, par_source[ident]
         if urlsplit(r["url"]).netloc not in HOTES or not r["url"].startswith("https://"):
@@ -260,11 +320,27 @@ def importer(fichiers, rattachements, historique):
             return dict(info, etat="tropGrand"), []
         try:
             b = lire(r["url"])
-            meta, pistes = extraire(b, jeu, rattachements)
+            id_portail = re.fullmatch(r"https://(?:data\.(?:capatlantique|saintnazaireagglo|agglo-carene|"
+                                       r"nantesmetropole)\.fr/api/explore/v2\.1/catalog/datasets/|"
+                                       r"api-opendata\.girondenumerique\.fr/datasets/)"
+                                       r"([0-9]{9})(?:[0-9]{5})?[_/-].*", r["url"])
+            meta, pistes = extraire(b, jeu, rattachements, id_portail[1] if id_portail else None)
             for piste in pistes:
                 piste["ressource"] = ident
             return dict(info, sha256=sha(b), **meta), pistes
-        except (OSError, ValueError, UnicodeError, csv.Error, EOFError):
+        except (OSError, ValueError, UnicodeError, csv.Error, EOFError) as erreur:
+            if jeu == scdl.MEGALIS:
+                # Conserver uniquement un relevé antérieur contrôlé pour le
+                # même UUID. Ne pas considérer une disparition ou un rejet
+                # du fichier comme une révision du contenu.
+                temporaire = isinstance(erreur, OSError) and (not isinstance(erreur, HTTPError)
+                             or erreur.code in (408, 425, 429) or 500 <= erreur.code <= 599)
+                if (temporaire and ancien.get("jeu") == jeu and ancien.get("etat") in ("lu", "aRetenter")
+                        and ancien.get("rattachees", 0) > 10000 and not ancien.get("doublons")
+                        and re.fullmatch("[a-f0-9]{64}", ancien.get("sha256", ""))
+                        and re.fullmatch("[a-f0-9]{64}", ancien.get("revision", ""))):
+                    return dict(ancien, etat="aRetenter", reemploi="indisponibiliteTemporaire"), par_source[ident]
+                return dict(info, etat="indisponible"), []
             if ancien.get("sha256") and ancien.get("jeu") == jeu:
                 return dict(ancien, etat="aRetenter"), par_source[ident]
             return dict(info, etat="indisponible"), []
@@ -278,8 +354,9 @@ def importer(fichiers, rattachements, historique):
                 else:
                     vus[p["id"]] = p
             data.append(info)
-    verifier(any(r["jeu"] == scdl.MEGALIS and r["etat"] == "lu" and r.get("rattachees", 0) > 10000 for r in data))
-    verifier(not any(r["jeu"] == scdl.MEGALIS and r["etat"] != "lu" for r in data))
+    principaux = [r for r in data if r["jeu"] == scdl.MEGALIS]
+    verifier(principaux and all((r["etat"] == "lu" or r.get("reemploi") == "indisponibiliteTemporaire")
+                               and r.get("rattachees", 0) > 10000 for r in principaux))
     return dict(version=1, annee=AN, ressources=data, pistes=sorted(vus.values(), key=lambda p: (p["code"], p["id"])),
                 usage="Pistes lexicales sans valeur de preuve. Vérifier la campagne, les bénéficiaires et le document.")
 
@@ -311,7 +388,7 @@ def archiver(actes, precedent, dossier=RACINE / "data", public=PUBLIC):
     actes["archivesValidees"] = [archive[url] for url in sorted(archive)]
 
 
-def run(ancien=None, complet=False):
+def run(ancien=None, complet=False, actes_seuls=False):
     csv.field_size_limit(8 * 1024**2)
     codes = communes()
     with ThreadPoolExecutor(max_workers=4) as pool:
@@ -329,11 +406,16 @@ def run(ancien=None, complet=False):
     rattachements = {s: (c, "commune") for s, c in municipal.items() if c in codes}
     rattachements.update({s: (c, "ccas") for s, c in ccas.items()})
     historique = json.loads(ACTES.read_bytes()) if ACTES.exists() else {}
-    actes = importer(fichiers, rattachements, {} if complet else historique)
+    actes = importer(fichiers, rattachements, historique, force=complet)
+    for r in actes["ressources"]:
+        if r.get("reemploi"):
+            print("Réemploi temporaire du CSV Mégalis déjà contrôlé", r["id"], r["sha256"])
     archiver(actes, historique)
     actes["catalogues"] = requetes
     actes["referentiels"] = [dict(url=url, sha256=sha(b)) for url, b in ((BANATIC, banatic), (DILA, dila))]
     for fichier, rapport in ((ACTES, actes), (COMPTES, contexte)):
+        if actes_seuls and fichier == COMPTES:
+            continue
         contenu = brut(rapport) + b"\n"
         if not fichier.exists() or fichier.read_bytes() != contenu:
             copie = fichier.with_suffix(".json.tmp")
@@ -347,5 +429,6 @@ if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--controle-ofgl", type=Path, help="Comparer les montants 2025 au CSV historique local")
     cli.add_argument("--complet", action="store_true", help="Relire même les CSV inchangés")
+    cli.add_argument("--actes-seuls", action="store_true", help="Ne mettre à jour que les pistes des actes")
     options = cli.parse_args()
-    run(options.controle_ofgl, options.complet)
+    run(options.controle_ofgl, options.complet, options.actes_seuls)
