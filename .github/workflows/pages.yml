@@ -4,10 +4,15 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
-    # Ces données sont déjà testées sur l'arbre exact de la PR par marches.yml.
+    # Les lots automatiques testent l'arbre exact dans marches.yml et paiements.yml.
     # Le déploiement sur main conserve tous les tests, quelle que soit la source.
     paths-ignore:
       - 'data/marches-valides/*.json'
+      - 'data/paiements-valides/*.json'
+      - 'public/donnees/paiements.json'
+      - 'public/donnees/paiements.csv'
+      - 'public/donnees/campagnes.json'
+      - 'public/donnees/campagnes.csv'
       - 'data/edition.json'
       - 'data/index-marches.json'
       - 'data/couverture-communes.json'

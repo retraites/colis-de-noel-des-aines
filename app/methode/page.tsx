@@ -304,6 +304,20 @@ export default function Page() {
               restent en attente. Un marché ne prouve ni la remise des colis ni la
               somme effectivement payée.
             </p>
+            <h3>Comment vérifions-nous le total payé ?</h3>
+            <p>
+              Dot recherche le justificatif de la commune ou du CCAS. Avant
+              publication, un second contrôle relit la page citée du PDF et vérifie
+              le payeur, l’année de Noël, les bénéficiaires et le montant total
+              réglé pour les colis. Un paiement partiel ou un mandat seul reste
+              à vérifier. L’absence de résultat laisse la dépense inconnue.
+            </p>
+            <p>
+              Le dossier communal présente un seul total par Noël, même si
+              plusieurs lots ont servi à acheter les colis. Le fichier des
+              paiements peut reprendre une dépense de la fiche de campagne.
+              Additionner les deux fichiers compterait cette dépense deux fois.
+            </p>
             <p>
               Le registre réutilise la consolidation des données essentielles de
               la commande publique de Colibre, l’identification des acheteurs et
@@ -697,6 +711,8 @@ export default function Page() {
                 ["tarifs.csv", "Tarifs par format et pièces justificatives · CSV"],
                 ["marches.csv", "Marchés · CSV"],
                 ["marches.json", "Marchés · JSON"],
+                ["paiements.csv", "Paiements justifiés des marchés · CSV"],
+                ["paiements.json", "Paiements justifiés des marchés · JSON"],
                 ["population-65-plus.csv", "Population de 65 ans ou plus · CSV"],
                 ["population-65-plus.json", "Population de 65 ans ou plus · JSON"],
                 ["communes.json", "Annuaire 2026 · JSON"],

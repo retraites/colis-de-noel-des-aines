@@ -37,6 +37,7 @@ import { Partage } from "./partage";
 import { ActionsCommune } from "./alertes";
 import { panierSenior } from "../lib/seniors.mjs";
 import { depenseParHabitant65, habitants65 } from "../lib/population-seniors.mjs";
+import { paiements } from "../lib/paiements.mjs";
 function fact(value: string, label: string, detail: string) {
   return (
     <div className="fact" key={label}>
@@ -65,6 +66,7 @@ export function Fiche({
     unit = !market ? unitInfo(c) : null;
   const href = r.code ? townLink(r.code) : null;
   const ratio = market ? null : depenseParHabitant65(c);
+  const reglements = market ? paiements.marche(m) : [];
   return (
     <main className="wrap sub-main" id="contenu">
       <div className="crumbs">
@@ -153,6 +155,15 @@ export function Fiche({
                 </>
               )}
             </div>
+            {reglements.length > 0 && (
+              <div className="readnote">
+                <h3><Coins size={16} /> Dépense pour les colis</h3>
+                <p>Le dossier communal indique une seule fois le total payé pour chaque campagne, tous lots confondus.</p>
+                {reglements.map(p => (
+                  <p key={p.annee}><a href={p.lien}>Voir le paiement et le justificatif de Noël {p.annee}</a></p>
+                ))}
+              </div>
+            )}
             {ratio && (
               <p>
                 La dépense de cette campagne représente <strong>{ratio} par habitant de 65 ans ou plus</strong>.

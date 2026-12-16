@@ -12,8 +12,8 @@ const defaut = join(racine,"out");
 
 export async function genererFragments(destination=defaut,missions=[]) {
   const dossier = resolve(destination instanceof URL ? fileURLToPath(destination) : destination,"fiches");
-  const [campagnes,marches,controles,communes] = await Promise.all(
-    ["campagnes","marches","journal-verifications","communes"].map(donnees)
+  const [campagnes,marches,controles,communes,paiements] = await Promise.all(
+    ["campagnes","marches","journal-verifications","communes","paiements"].map(donnees)
   );
   // Le dossier communal accepte aussi les anciens codes et les collectivités
   // dotées d'une campagne. Les organismes sans dossier restent en rendu direct.
@@ -22,7 +22,7 @@ export async function genererFragments(destination=defaut,missions=[]) {
   const codes = new Set([...historiques,...[...marches,...controles].map(c=>c.code).filter(code=>actuelles.has(code))]);
   const annees=await donnees("millesimes-communes");
   const annuels=new Set();
-  for (const piece of [...campagnes,...marches,...controles,...missions]) {
+  for (const piece of [...campagnes,...marches,...controles,...missions,...paiements]) {
     const {code}=piece, an=piece.year||piece.annee;
     if (actuelles.has(code)) codes.add(code);
     if (codes.has(code)&&Object.hasOwn(annees,an)) annuels.add(code+"_"+an);

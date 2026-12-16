@@ -18,6 +18,12 @@ Lorsque l’intitulé ne suffit pas, Dot examine les pièces publiques de l’ac
 
 Les fiches ainsi retrouvées portent une note de rapprochement. Une publication municipale peut confirmer le public d’une opération sans préciser la part du marché consacrée aux aînés. La fiche conserve le montant et la période du contrat. Les campagnes, le coût des distributions et les ratios par habitant restent inchangés. Le [manifeste](marches-manifeste.json) distingue ces réintégrations du relevé initial.
 
+### Paiements documentés
+
+Dot recherche séparément une pièce publique qui donne le total payé pour les colis de Noël des aînés. Le contrôle automatique recoupe la commune, le payeur, le millésime et les références du marché avec la page du PDF. Les plafonds, crédits votés, montants mandatés et règlements partiels restent exclus. Une année sans justificatif conserve un montant inconnu.
+
+Les [paiements en CSV](paiements.csv) et [en JSON](paiements.json) associent chaque total en centimes à une commune et à un Noël. Les références des marchés permettent de remonter aux lots concernés. Le total est affiché dans le dossier communal et complète la fiche lorsqu’une seule distribution du même payeur est identifiée sans montant. Il faut alors compter cette dépense une seule fois dans les deux fichiers. Les montants des contrats restent ceux des sources d’origine.
+
 Un marché regroupant plusieurs saisons exige une ventilation attestée dans le fonds du site. Le relais ne transmet aucun prix. À Clamart, [l’avis 25-3529, pages 1 et 2](https://www.boamp.fr/telechargements/FILES/PDF/2025/01/25-3529.pdf#page=2) sépare le plafond provisoire du lot de décembre de celui du printemps. La fiche de Noël conserve uniquement le premier.
 
 Un marché dont le public, la période ou le lot restent incertains fait l’objet d’une recherche complémentaire. Dot cherche une nouvelle pièce, par exemple un avis d’attribution, une délibération du CCAS ou le programme municipal de la même campagne. Le contrôle vérifie que le complément se rapporte au premier examen et apporte une source nouvelle. Deux pages d’un même PDF ou deux présentations du même avis ne constituent qu’une pièce. Les incertitudes non levées restent hors du registre.

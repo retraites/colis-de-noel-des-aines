@@ -53,3 +53,11 @@ fonds_parcourus;Adresses des exports publics d’intitulés de délibérations e
 piece_editoriale;Adresse de la pièce principale et des pièces complémentaires citées dans la dernière décision éditoriale.
 actes_en_attente_de_lecture;Nombre de PDF publics de la deuxième sélection Mégalis dont la lecture individuelle reste à effectuer pour ce code et cette année d’acte.
 liens_des_actes_en_attente;Adresses des PDF encore à examiner dans cette sélection.
+paiements.code;Code INSEE de la commune. Le couple code et annee est unique dans ce fichier.
+paiements.annee;Année de Noël couverte par le paiement.
+paiements.centimes;Total payé en centimes d’euro pour cette campagne. Peut déjà figurer en euros dans campagnes.amount. Compter une fois pour tous les lots.
+paiements.taxe;HT ou TTC. Vide si la pièce ne précise pas la fiscalité.
+paiements.source;Adresse du PDF public attestant le paiement.
+paiements.page;Page du justificatif dans le PDF en comptant la première page comme 1.
+paiements.marches;Liste JSON des identifiants des avis et lots du registre reliés à cette dépense.
+paiements.payeur;Organisme payeur de la campagne (commune ou ccas).
