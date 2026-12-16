@@ -1,0 +1,29 @@
+# Délibérations locales et comptes des CCAS pour Noël 2025
+
+Deux ressources aident à chercher les justificatifs. Aucune ne crédite automatiquement une commune d’une distribution ou d’un paiement.
+
+## Retrouver les actes à lire
+
+Les [pistes SCDL](pistes-scdl-2025.json) proviennent du [catalogue national au schéma des délibérations](https://www.data.gouv.fr/api/1/datasets/?schema=scdl%2Fdeliberations&sort=created&page_size=100) et de deux recherches complémentaires sur les CCAS et les conseils municipaux. Les [délibérations des organismes adhérents de Mégalis Bretagne](https://www.data.gouv.fr/datasets/60645c94e2bfd21cdc16c0be) y occupent une place importante. Le catalogue ne recense pas toutes les délibérations françaises. Les communes qui n’y déposent aucun fichier peuvent elles aussi distribuer des colis.
+
+Le traitement examine l’objet des actes selon les [champs du SCDL](https://schema.data.gouv.fr/scdl/deliberations/). Il recherche une mention de Noël, de la fin de l’année ou des aînés à proximité d’un colis ou d’un cadeau pertinent. Une délibération prise en 2025 peut concerner un autre Noël. Les actes de 2026 doivent mentionner explicitement 2025. Les objets citant une autre année sans mention de 2025 sont écartés. La lecture de la pièce reste indispensable dans tous les cas.
+
+Chaque piste contient son identifiant stable, le code INSEE, la date de l’acte, la campagne recherchée, le type d’organisme émetteur et des indices lexicaux. L’indice `perimetreMixte` avertit que l’objet mentionne aussi une autre prestation. Ne pas attribuer aux colis un total qui comprendrait des repas, bons ou chèques.
+
+Le champ `url` renvoie directement au PDF de Mégalis lorsque son adresse respecte le format documentaire attendu et correspond au SIREN de l’émetteur. Sinon il renvoie au jeu public identifié par `source`. Dans ce cas retrouver le fichier par son identifiant `ressource`, puis filtrer sa date et son émetteur. Les intitulés libres, les noms de personnes, les votes et les coordonnées ne sont pas repris.
+
+## Lire les comptes annuels
+
+Le [contexte des CCAS](contexte-ccas-2025.json) reprend uniquement l’agrégat « Achats et charges externes » du budget principal pour 2025. L’[OFGL](https://www.data.gouv.fr/datasets/comptes-des-ccas-cias-2018-2025) le calcule à partir des balances de la DGFiP. Il couvre de nombreuses activités du centre. Le champ `achatsChargesExternesCentimes` est en centimes d’euro. Il ne permet de déduire ni la dépense de Noël, ni le nombre de colis, ni leur prix. Une mairie peut également financer directement l’opération.
+
+Le rapprochement utilise les neuf premiers chiffres du SIRET des organismes de l’[annuaire de l’administration](https://api-lannuaire.service-public.fr/explore/dataset/api-lannuaire-administration/) et la [correspondance communale BANATIC](https://www.data.gouv.fr/api/1/datasets/r/5d3cfdd0-00de-43fe-a5db-dffeacec6fc7). Le compte doit concerner un CCAS autonome, un code INSEE du millésime 2025 et un seul budget principal. Sont exclus les CIAS, les correspondances absentes ou ambiguës, les départements discordants et les communes associées à plusieurs budgets de centres. Aucune somme n’est répartie entre communes. L’annuaire courant peut diverger des rattachements de 2025. Les centres absents de l’export ne sont jamais comptés comme ayant effectué zéro achat.
+
+## Reproduire et actualiser la collecte
+
+Depuis la racine du dépôt, avec Python 3.11 ou ultérieur et sa bibliothèque standard, exécuter `python -B scripts/sources_locales.py`. Les deux exports JSON incluent les requêtes des sources et les empreintes SHA-256 des fichiers lus. Les agrégats annuels et les référentiels sont contrôlés à chaque exécution. Le script rapproche les communes et leurs CCAS par identifiant institutionnel. Il n’effectue aucune recherche de particulier et ne contacte aucun service municipal.
+
+La collecte réutilise les CSV déjà traités lorsque leurs métadonnées, les rattachements et les règles de sélection sont inchangés. Le paramètre `--complet` force leur relecture. Le paramètre facultatif `--controle-ofgl chemin.csv` vérifie la concordance au centime avec un extrait antérieur des budgets principaux comprenant les colonnes `siren`, `ident`, `exer`, `agregat` et `montant`. Les résultats ne sont pas modifiés tant que les contrôles essentiels ne sont pas terminés.
+
+Seules les ressources CSV des hôtes publics autorisés, sous 58 Mio, peuvent être lues. Le relevé distingue les ressources lues, indisponibles, trop grandes, hors des hôtes admis et sans les colonnes nécessaires. La date de l’acte et le SIREN ou SIRET sont obligatoires pour le rapprochement. Les compteurs de lignes précèdent la déduplication. L’identifiant d’une piste dépend de l’émetteur communal, de la date et de la référence de l’acte, à défaut de son objet normalisé.
+
+Les jeux vivants peuvent être corrigés ou retirés. Une empreinte permet de vérifier une version, sans garantir que le producteur en conserve une copie. Pour contrôler le traitement sur des exemples synthétiques hors ligne, exécuter `python -B -m unittest discover -s tests -p test_sources_locales.py`.

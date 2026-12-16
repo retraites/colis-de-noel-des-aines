@@ -32,6 +32,7 @@ export function idMarche(id) {
 
 // Les noms des tables et les limites sont fixés ici, jamais tirés de la requête.
 const services = {
+  rectifications: {table:"instantane_rectifications", parPartie:50, octets:4*1024*1024, erreur:"Rectifications non conformes."},
   marches: {table:"instantane_marches", parPartie:100, octets:8*1024*1024, erreur:"Liste de marchés non conforme."},
   territoires: {table:"instantane_territoires", parPartie:100, octets:8*1024*1024, erreur:"Liste des territoires non conforme."},
   paiements: {table:"instantane_paiements", parPartie:50, octets:16*1024*1024, erreur:"Liste de paiements non conforme."}

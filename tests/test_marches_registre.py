@@ -9,6 +9,10 @@ class MarchesPublies(unittest.TestCase):
     def test_selection_et_manifeste(self):
         racine = Path(__file__).resolve().parents[1]
         source = json.loads((racine / "data/contrats.json").read_bytes())
+        pistes = json.loads((racine / "data/marches-a-relire.json").read_bytes())
+        self.assertEqual(len({x["id"] for x in source + pistes}), len(source) + len(pistes))
+        validations = {p.stem for p in (racine / "data/marches-valides").glob("*.json")}
+        source.extend(m for m in pistes if m["id"] in validations)
         dossier = racine / "public/donnees"
         brut = (dossier / "marches.json").read_bytes()
         lignes = json.loads(brut)

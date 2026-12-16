@@ -39,6 +39,21 @@ SOURCES = {
         "table": "DS_RP_POPULATION_PRINC_COM.csv",
     },
 }
+# Le registre fige chaque révision contrôlée. Les URL, le millésime et les
+# noms des tables restent dans le code, jamais dans une entrée distante.
+def empreintes_publiees():
+    meta = PUBLIC / "population-65-plus-source.json"
+    if not meta.exists():
+        return
+    version = json.loads(meta.read_bytes())["sources"]
+    for cle, s in SOURCES.items():
+        empreinte = version[cle]["sha256"]
+        if not re.fullmatch("[0-9a-f]{64}", empreinte) or version[cle] != {**s, "sha256": empreinte}:
+            raise ValueError("Origine Insee incompatible.")
+        s["sha256"] = empreinte
+
+
+empreintes_publiees()
 FILTRES = dict(TIME_PERIOD="2023", FREQ="A", GEO_OBJECT="COM", SEX="_T", RP_MEASURE="POP", OBS_STATUS="A")
 AGES = {"Y_GE65", "_T", "Y65T79", "Y_GE80"}
 HORS_CHAMP = {"976": 17, "987": 48, "988": 33}

@@ -1,0 +1,39 @@
+name: Reprendre une publication ou une collecte interrompue
+on:
+  workflow_run:
+    workflows:
+      - Actualiser les sources nationales de Noël 2025
+      - Intégrer les dépenses attestées
+      - Publier les marchés réexaminés
+      - Publier les paiements justifiés
+      - Publier les découvertes territoriales vérifiées
+      - Vérifier et publier le registre
+      - Vérifier et publier les rectifications de dépenses
+    types: [completed]
+    branches: [main]
+permissions:
+  actions: write
+  contents: read
+jobs:
+  reprise:
+    if: >-
+      github.repository == 'retraites/colis-de-noel-des-aines' &&
+      github.event.workflow_run.head_repository.full_name == github.repository &&
+      github.event.workflow_run.head_branch == 'main' &&
+      contains(fromJSON('["push","schedule","workflow_dispatch"]'), github.event.workflow_run.event) &&
+      contains(fromJSON('["failure","timed_out"]'), github.event.workflow_run.conclusion) &&
+      github.event.workflow_run.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Réessayer une seule fois sur la même révision de référence
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+          REVISION: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          set -euo pipefail
+          sleep 35
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" -q .sha)" = "$REVISION" || exit 0
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID" -q .run_attempt)" = 1 || exit 0
+          gh api --method POST "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID/rerun"

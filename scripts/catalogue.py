@@ -13,6 +13,7 @@ from couverture import build_coverage
 from depenses_validees import integrer as integrer_depenses
 from marches_valides import appliquer as appliquer_marches
 import paiements_valides
+import rectifications_valides
 import territoires_valides
 from collecte.lexique import mention_senior
 from collecte.perimetre_marches import marche_senior
@@ -154,7 +155,8 @@ def build():
     rattacher_au_millesime(campaigns)
     # Conserver les pièces sources dans data/. Publier exclusivement le périmètre
     # de Noël, avant tout calcul de couverture, de tarif ou de position sur la carte.
-    fonds = appliquer_marches(json.loads((DATA/"contrats.json").read_text()))
+    fonds = appliquer_marches(json.loads((DATA/"contrats.json").read_bytes()),
+                              pistes=json.loads((DATA/"marches-a-relire.json").read_bytes()))
     eligibles=[m for m in fonds if marche_senior(m)]
     selection=json.loads(subprocess.run(
         ["node", str(ROOT/"scripts/selection-noel.mjs")],
@@ -172,6 +174,7 @@ def build():
     csv_table(PUBLIC/"territoires.csv", territoires, territoires_valides.CHAMPS)
     integrer_depenses(campaigns, DATA / "depenses-validees", PUBLIC)
     paiements = paiements_valides.appliquer(campaigns, markets)
+    rectifications_valides.appliquer(campaigns, paiements)
     dump(PUBLIC/"paiements.json", paiements)
     csv_table(PUBLIC/"paiements.csv", paiements, paiements_valides.CHAMPS)
     campaigns.sort(key=lambda r:(-r["year"],r["city"],r["title"]))
