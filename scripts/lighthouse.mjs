@@ -51,7 +51,18 @@ try {
         if(!Number.isFinite(s))throw Error("Catégorie absente");
         return Math.round(100*s);
       });
-      if(scores.some(s=>s<100))ecarts++;
+      if(scores.some(s=>s<100)){
+        ecarts++;
+        for(const cle of criteres){
+          const categorie=lhr.categories[cle];
+          for (const ref of categorie.auditRefs){
+            const test=lhr.audits[ref.id];
+            if(ref.weight>0 && test?.score!=null && test.score<1){
+              console.log(nom,ref.id,test.displayValue||"",test.details?.items?.[0]?.node?.selector||"");
+            }
+          }
+        }
+      }
       const lcp=(lhr.audits["largest-contentful-paint"].numericValue/1000).toFixed(2);
       lignes.push("| ["+titre+"]("+url+") | "+scores.join(" | ")+" | "+lcp+" |");
     } catch (err) {
