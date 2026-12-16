@@ -306,7 +306,8 @@ export default function Page() {
             </p>
             <h3>Comment vérifions-nous le total payé ?</h3>
             <p>
-              Dot recherche le justificatif de la commune ou du CCAS. Avant
+              Dot recherche le justificatif de la commune ou du CCAS, y compris
+              pour les campagnes déjà recensées sans marché identifié. Avant
               publication, un second contrôle relit la page citée du PDF et vérifie
               le payeur, l’année de Noël, les bénéficiaires et le montant total
               réglé pour les colis. Un paiement partiel ou un mandat seul reste
@@ -711,8 +712,8 @@ export default function Page() {
                 ["tarifs.csv", "Tarifs par format et pièces justificatives · CSV"],
                 ["marches.csv", "Marchés · CSV"],
                 ["marches.json", "Marchés · JSON"],
-                ["paiements.csv", "Paiements justifiés des marchés · CSV"],
-                ["paiements.json", "Paiements justifiés des marchés · JSON"],
+                ["paiements.csv", "Paiements justifiés · CSV"],
+                ["paiements.json", "Paiements justifiés · JSON"],
                 ["population-65-plus.csv", "Population de 65 ans ou plus · CSV"],
                 ["population-65-plus.json", "Population de 65 ans ou plus · JSON"],
                 ["communes.json", "Annuaire 2026 · JSON"],

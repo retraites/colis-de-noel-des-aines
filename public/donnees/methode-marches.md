@@ -20,9 +20,11 @@ Les fiches ainsi retrouvées portent une note de rapprochement. Une publication 
 
 ### Paiements documentés
 
-Dot recherche séparément une pièce publique qui donne le total payé pour les colis de Noël des aînés. Le contrôle automatique recoupe la commune, le payeur, le millésime et les références du marché avec la page du PDF. Les plafonds, crédits votés, montants mandatés et règlements partiels restent exclus. Une année sans justificatif conserve un montant inconnu.
+Dot recherche séparément une pièce publique qui donne le total payé pour les colis de Noël des aînés. Le contrôle automatique recoupe la commune, le payeur, le millésime et les éventuelles références de marché avec la page du PDF. Les plafonds, crédits votés, montants mandatés et règlements partiels restent exclus. Une année sans justificatif conserve un montant inconnu.
 
-Les [paiements en CSV](paiements.csv) et [en JSON](paiements.json) associent chaque total en centimes à une commune et à un Noël. Les références des marchés permettent de remonter aux lots concernés. Le total est affiché dans le dossier communal et complète la fiche lorsqu’une seule distribution du même payeur est identifiée sans montant. Il faut alors compter cette dépense une seule fois dans les deux fichiers. Les montants des contrats restent ceux des sources d’origine.
+Les [paiements en CSV](paiements.csv) et [en JSON](paiements.json) associent chaque total en centimes à une commune et à un Noël. Les références des marchés permettent de remonter aux lots concernés. Si aucun marché n’a pu être rattaché à la dépense, le champ `marches` vaut `[]` en JSON. Le registre accepte alors le paiement uniquement si une campagne du même code INSEE et de la même année est déjà publiée.
+
+Le total est affiché dans le dossier communal et complète la fiche lorsqu’une seule distribution du même payeur est identifiée sans montant. Il faut alors compter cette dépense une seule fois dans les deux fichiers. Les montants des contrats restent ceux des sources d’origine.
 
 Un marché regroupant plusieurs saisons exige une ventilation attestée dans le fonds du site. Le relais ne transmet aucun prix. À Clamart, [l’avis 25-3529, pages 1 et 2](https://www.boamp.fr/telechargements/FILES/PDF/2025/01/25-3529.pdf#page=2) sépare le plafond provisoire du lot de décembre de celui du printemps. La fiche de Noël conserve uniquement le premier.
 

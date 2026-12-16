@@ -106,12 +106,14 @@ Le seul champ de premier niveau est `paiements`, un tableau de 0 à 1 000 décis
 | `taxe` | `null`, `HT` ou `TTC` |
 | `source` | URL HTTPS publique canonique de 2 048 caractères au maximum, terminée par `.pdf` sans distinction de casse, sans ancre, paramètre, secret ni coordonnées |
 | `page` | Entier de 1 à 9 999 |
-| `marches` | Tableau de 1 à 40 identifiants distincts au format du relais des marchés, triés dans l’ordre ASCII croissant |
+| `marches` | Tableau obligatoire de 1 à 40 identifiants distincts au format du relais des marchés, triés dans l’ordre ASCII croissant, ou `[]` pour une campagne déjà publiée sans marché associé au paiement |
 | `payeur` | `commune` ou `ccas` |
 
 Le corps est limité à 16 Mio. D1 conserve uniquement les décisions courantes, réparties par groupes de 50 au maximum. Un lot invalide ou une erreur d’écriture laisse intacte la liste précédente. Sérialiser les envois. En cas d’échec de la collecte, suspendre l’envoi. Un envoi volontaire de `{"paiements":[]}` efface la liste courante.
 
-Le Worker vérifie la structure et écarte les liens contenant des secrets ou coordonnées reconnaissables. Il n’ouvre aucun PDF. Les scripts des deux dépôts doivent vérifier la provenance publique du document, la preuve du paiement à la page indiquée et le lien avec les marchés cités. Une consultation ou une attribution seule ne démontre aucun paiement.
+Pour `"marches":[]`, le Worker exige une fiche de campagne du même code INSEE et du même Noël dans son index public. Un marché seul ne suffit pas. Le script de publication vérifie à nouveau cette condition sur le catalogue courant. Une liste vide ne crée aucun lien avec d’autres marchés de la commune. Le champ absent ou nul est refusé.
+
+Le Worker vérifie la structure et écarte les liens contenant des secrets ou coordonnées reconnaissables. Il n’ouvre aucun PDF. Les scripts des deux dépôts doivent vérifier la provenance publique du document, la preuve du paiement à la page indiquée et le lien avec les éventuels marchés cités. Une consultation ou une attribution seule ne démontre aucun paiement.
 
 ## Relecture privée et accès
 
