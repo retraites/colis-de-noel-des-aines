@@ -83,3 +83,15 @@ class PublicationMarches(unittest.TestCase):
                     self.assertRaises(ValueError,edition.confirmer)
             with patch.object(edition,"recevoir",return_value=[d]):
                 edition.confirmer()
+
+    def test_isoler_decembre_et_bloquer_un_conflit(self):
+        fonds = {m["id"]: m for m in mv.charger(mv.FONDS)}
+        clamart = fonds["boamp-25-3529"]
+        d = self.decision(clamart, "https://www.boamp.fr/pages/avis/?q=idweb:25-3529")
+        lot = mv.completer(clamart, d)
+        self.assertEqual(clamart["amount"], 470000)
+        self.assertEqual(lot["amount"], 260000)
+        self.assertIn("Plafond provisoire", lot["amountKind"])
+        self.assertEqual(lot["stage"], "consultation")
+        bloque = dict(self.bron, relectureSuspendue=True)
+        self.assertFalse(mv.selection([bloque], [self.decision(bloque, self.lyon)], []))
