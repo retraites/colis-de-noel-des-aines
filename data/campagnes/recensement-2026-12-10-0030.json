@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Sartrouville",
+    "code": "78586",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Ville de Sartrouville",
+    "title": "Colis gourmands des fêtes pour les seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Retraités et seniors sartrouvillois",
+    "note": "Le magazine municipal revient sur la distribution de colis gourmands aux retraités et seniors pendant les fêtes de fin d’année 2024. Il n’indique pas de nombre de colis pour cette opération.",
+    "sources": [
+      {
+        "url": "https://www.sartrouville.fr/wp-content/uploads/2025/01/Sartrouville-Mag-44-TBD.pdf#page=18",
+        "title": "Sartrouville Mag n°44, janvier-février 2025, Magie de Noël",
+        "publisher": "Ville de Sartrouville",
+        "date": null,
+        "locator": "Le bilan des fêtes cite la distribution de colis gourmands aux seniors parmi les événements réalisés."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Sartrouville",
+    "code": "78586",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Ville de Sartrouville",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 65 ans",
+    "note": "Le magazine municipal rapporte les remises par les élus, notamment au gymnase du Dispensaire le 13 décembre 2021. Le chiffre de près de 3 000 décrit le dispositif annuel et non un total distinct pour cette édition.",
+    "sources": [
+      {
+        "url": "https://www.sartrouville.fr/wp-content/uploads/2022/08/magazine-14.pdf#page=15",
+        "title": "Sartrouville Mag n°14, janvier-février 2022, Les élus jouent les pères Noël",
+        "publisher": "Ville de Sartrouville",
+        "date": null,
+        "locator": "Le bilan municipal daté décrit des remises en mains propres par des élus."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Sartrouville",
+    "code": "78586",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Ville de Sartrouville",
+    "title": "Colis gourmands de Noël aux seniors",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 65 ans",
+    "note": "Le magazine municipal revient sur la distribution de colis gourmands aux seniors en décembre 2019, dont une remise par les élues le 20 décembre au foyer-logement Debenedetti. Le bulletin ne chiffre pas la distribution.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/tous-a-l-honneur-sartrouville-9740045",
+        "title": "Sartrouville Le magazine n°113, janvier-février 2020, Douceurs de saison",
+        "publisher": "Ville de Sartrouville",
+        "date": null,
+        "locator": "Le bulletin décrit des colis livrés, dont la remise de décembre au foyer-logement."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Joseph",
+    "code": "97412",
+    "dept": "974",
+    "region": "La Réunion",
+    "org": "Ville et CCAS de Saint-Joseph (La Réunion), avec le Département",
+    "title": "Distribution locale de paniers de produits frais pendant le confinement",
+    "year": 2020,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 5760,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées et autres publics vulnérables",
+    "note": "La Ville et le CCAS ont réceptionné et distribué avec des bénévoles les paniers de fruits et légumes du Conseil départemental. Le bilan communal indique 5 760 paniers distribués en neuf semaines à Saint-Joseph. Il ne faut pas les additionner à un éventuel total départemental du même programme ni les confondre avec l’aide en colis distincte citée dans le bulletin.",
+    "sources": [
+      {
+        "url": "https://saintjoseph.re/IMG/pdf/sjm_78b_012345.pdf#page=8",
+        "title": "Saint-Jo Mag n°78, novembre 2020, bilan de crise, p. 8",
+        "publisher": "Ville de Saint-Joseph",
+        "date": null,
+        "locator": "Le bulletin atteste la distribution locale effective de paniers frais par l’équipe municipale et le CCAS, et en donne le total pour neuf semaines."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Feytiat",
+    "code": "87065",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Feytiat",
+    "title": "Colis gourmands de Noël aux aînés",
+    "year": 2013,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 800,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 70 ans",
+    "note": "Le bulletin municipal de janvier 2014 situe autour de 800 les colis gourmands de Noël 2013. Les chocolats distribués séparément à la maison de retraite ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.ville-feytiat.fr/download/73/magazines-municipaux/3794/2014-01-bulletin-municipal.pdf#page=12",
+        "title": "Bulletin municipal de janvier 2014, actions du CCAS auprès des aînés",
+        "publisher": "Commune de Feytiat",
+        "date": null,
+        "locator": "Le bulletin du CCAS décrit la remise municipale et chiffre l’édition de Noël 2013 à environ 800 colis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

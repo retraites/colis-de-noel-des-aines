@@ -1,0 +1,164 @@
+[
+  {
+    "city": "Montélimar",
+    "code": "26198",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville et CCAS de Montélimar",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 6200,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés montiliens",
+    "note": "Le reportage constate des remises au Palais des congrès le 8 décembre. Les 6 200 correspondent au volume annoncé pour les 8 et 9, pas au bilan final des colis remis. Le reportage antérieur ne fournissait pas de bilan ; ce reportage du 10 décembre, après les deux jours, fait état de près de 6 200 colis alimentaires distribués les 8 et 9 décembre. Cette estimation n’est pas un décompte exact.",
+    "sources": [
+      {
+        "url": "https://www.ici.fr/emissions/l-info-d-ici-ici-drome-ardeche/noel-c-est-sacre-pour-les-fetes-6-200-colis-offerts-aux-seniors-de-montelimar-4809095",
+        "title": "« Noël, c’est sacré » : pour les fêtes, 6 200 colis offerts aux seniors de Montélimar",
+        "publisher": "ICI Drôme Ardèche (Radio France)",
+        "date": "2026-12-10",
+        "locator": "Reportage libre du 10 décembre 2026, paru après les deux jours de distribution des 8 et 9 décembre."
+      },
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2026/12/08/sous-le-sapin-des-seniors-montiliens-le-traditionnel-colis-gourmand-de-noel",
+        "title": "6 200 colis livrés sous le sapin des seniors montiliens",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2026-12-08",
+        "locator": "Le reportage du mardi 8 décembre décrit des remises effectives par les élus, tandis que le volume de la campagne reste annoncé au futur."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Saint-Nicolas-du-Tertre",
+    "code": "56230",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "Commune de Saint-Nicolas-du-Tertre",
+    "title": "Colis gourmands d’honneur au repas des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Doyens présents au repas des aînés",
+    "note": "Deux personnes ont été honorées lors du repas du 7 décembre. Les 100 convives et les friandises offertes à tous ne sont pas un nombre de colis ; le reportage ne permet pas de confirmer une remise à la doyenne absente.",
+    "sources": [
+      {
+        "url": "https://www.lesinfosdupaysgallo.com/2025/12/08/saint-nicolas-du-tertre-le-repas-des-aines-un-moment-de-convivialite-et-de-partage/",
+        "title": "Le repas des aînés, un moment de convivialité et de partage",
+        "publisher": "Les Infos du Pays Gallo",
+        "date": "2025-12-08",
+        "locator": "Le reportage décrit la remise de colis gourmands lors de l’hommage municipal aux doyens présents, distincte du repas et des friandises."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Balschwiller",
+    "code": "68018",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune de Balschwiller",
+    "title": "Colis de Noël des aînés de Balschwiller",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 139,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Balschwiller",
+    "note": "139 colis de Noël de produits locaux distribués le samedi 12 décembre 2020, en remplacement du repas des aînés.",
+    "sources": [
+      {
+        "url": "https://www.dna.fr/politique/2020/12/23/des-colis-100-locaux",
+        "title": "Des colis 100 % locaux !",
+        "publisher": "Dernières Nouvelles d’Alsace",
+        "date": "2020-12-23",
+        "locator": "L’article situe explicitement les remises au 12 décembre et précise leur nombre, la nature locale des produits et l’implication des élus."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Hindisheim",
+    "code": "67197",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Hindisheim",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de plus de 70 ans",
+    "note": "Le bulletin indique près de 220 colis de produits locaux confectionnés et décrit la distribution de Noël 2020. Il ne donne pas de total exact effectivement remis.",
+    "sources": [
+      {
+        "url": "https://www.hindisheim.fr/images/3-HINDISHEIM/B-Vie-municipale/Publications/BIC_2021_Hindisheim-web.pdf#page=20",
+        "title": "Bulletin communal 2021, distribution des colis de Noël",
+        "publisher": "Commune de Hindisheim",
+        "date": null,
+        "locator": "Le bulletin décrit la mobilisation des élus et du CCAS, les produits locaux et la rencontre avec les bénéficiaires lors de la distribution."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Trondes",
+    "code": "54534",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Trondes",
+    "title": "Colis gourmands des seniors",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 44,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de plus de 70 ans",
+    "note": "L’équipe municipale a distribué 44 colis gourmands à Noël 2020. Le calendrier 2021 était un don séparé.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/politique/2020/12/25/un-colis-gourmand-pour-les-seniors",
+        "title": "Un colis gourmand pour les seniors",
+        "publisher": "L’Est Républicain",
+        "date": "2020-12-25",
+        "locator": "Le reportage de Noël indique le nombre de colis gourmands effectivement distribués par l’équipe municipale."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

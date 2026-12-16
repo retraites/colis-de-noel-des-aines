@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Bligny-sur-Ouche",
+    "code": "21087",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Bligny-sur-Ouche et CCAS",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans.",
+    "note": "Le CCAS et les élus ont distribué des colis gourmands les 11 et 12 décembre 2020, en remplacement du repas de Noël annulé. Nombre et composition précise non indiqués ; le colis de l’Ehpad est distinct.",
+    "sources": [
+      {
+        "url": "https://www.ville-bligny-sur-ouche.fr/static/7c56ea9d50941b4200e5a73db253f925/ndeg-29.pdf#page=15",
+        "title": "Le Petit Bélinéen n° 29, décembre 2020",
+        "publisher": "Commune de Bligny-sur-Ouche",
+        "date": null,
+        "locator": "PDF p. 15, « Repas des aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Mably",
+    "code": "42127",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Mably",
+    "title": "Colis alimentaires de fin d’année remis aux habitants de 70 ans",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans présents à l’Après-midi du Bel Âge.",
+    "note": "Le mardi 24 novembre 2026, le CCAS a remis à chacun des participants un colis de fin d’année contenant notamment un pot de miel et des biscuits. Le total des colis remis n’est pas établi.",
+    "sources": [
+      {
+        "url": "https://www.ville-mably.fr/fr/nw/1917723/2951795/les-2a-encore-un-vif-succes-lors-de-l-apres-midi-du-bel-age",
+        "title": "Les 2A : encore un vif succès lors de l’après-midi du Bel Âge",
+        "publisher": "Commune de Mably",
+        "date": "2026-11-27",
+        "locator": "Bilan du 27 novembre 2026, dernier passage sur la remise."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Euville",
+    "code": "55184",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune d’Euville et CCAS",
+    "title": "Colis de gourmandises de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus du Grand Euville.",
+    "note": "Le CCAS et la mairie ont entamé une tournée de Noël pour remettre des colis festifs de gourmandises aux aînés. L’article indique environ 220 aînés concernés, pas le total des colis effectivement remis.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2022/01/03/du-bonheur-au-foyer-des-aines",
+        "title": "Du bonheur au foyer des aînés",
+        "publisher": "L’Est Républicain",
+        "date": "2022-01-03",
+        "locator": "Bilan de presse publié le 3 janvier 2022."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Luzarches",
+    "code": "95352",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Commune de Luzarches et CCAS",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 480,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus.",
+    "note": "Le bulletin atteste 480 colis remis aux seniors, principalement le jeudi 10 décembre 2020 à la salle Blanche Montel, avec des remises en plus à domicile et en établissement, sans ventilation. Foie gras, confits, chocolats, sablés, financiers, vin et jus de fruits sont notamment mentionnés.",
+    "sources": [
+      {
+        "url": "https://luzarches.net/sites/luzarches/files/document/2021-03/210301_PDF_LUSARECA_Numero2_light.pdf#page=24",
+        "title": "Lusareca, le mag n° 2, mars 2021",
+        "publisher": "Commune de Luzarches",
+        "date": null,
+        "locator": "PDF p. 24, bilan de la remise de Noël."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

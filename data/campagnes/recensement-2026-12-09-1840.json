@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Orange",
+    "code": "84087",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS d’Orange",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 3000,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés orangeois",
+    "note": "Près de 3 000 colis distribués les 2 et 3 décembre 2025. Colis préparés pour le CCAS par un Ésat, avec notamment foie gras, confitures et friandises.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2025/12/05/pres-de-3-000-colis-de-noel-distribues-par-le-ccas",
+        "title": "Près de 3 000 colis de Noël distribués par le CCAS",
+        "publisher": "Le Dauphiné libéré",
+        "date": "2025-12-05",
+        "locator": "L’article du 5 décembre constate la distribution pendant deux jours et précise des mets festifs."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Saint-Denis",
+    "code": "97411",
+    "dept": "974",
+    "region": "La Réunion",
+    "org": "CCAS de Saint-Denis (La Réunion)",
+    "title": "Colis alimentaires du CCAS",
+    "year": 2023,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 7700,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants en situation de précarité",
+    "note": "Le bilan cité dans le communiqué d’avril 2024 indique 7 700 colis alimentaires distribués en 2023. Ne comprend pas la campagne d’avril 2024.",
+    "sources": [
+      {
+        "url": "https://imazpress.com/zoom/saint-denis-800-colis-alimentaires-distribues-par-le-ccas-grace-a-l-engagement-d-unir-oi",
+        "title": "Communiqué diffusé le 16 avril 2024 sur la distribution avec UNIR OI",
+        "publisher": "Imaz Press Réunion (communiqué du CCAS)",
+        "date": "2024-04-16",
+        "locator": "Le communiqué distingue les 7 700 colis effectivement distribués en 2023 de l’opération d’avril 2024."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Saint-Denis",
+    "code": "97411",
+    "dept": "974",
+    "region": "La Réunion",
+    "org": "CCAS de Saint-Denis (La Réunion) et UNIR OI",
+    "title": "Colis alimentaires dans les quartiers avec UNIR OI",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants en situation de précarité",
+    "note": "Des remises ont eu lieu le 16 avril 2024 lors d’un partenariat entre le CCAS et UNIR OI, qui effectuait la distribution. Les 800 concernent la campagne en cours ; le total final n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://imazpress.com/zoom/saint-denis-800-colis-alimentaires-distribues-par-le-ccas-grace-a-l-engagement-d-unir-oi",
+        "title": "Communiqué diffusé le 16 avril 2024 sur la distribution avec UNIR OI",
+        "publisher": "Imaz Press Réunion (communiqué du CCAS)",
+        "date": "2024-04-16",
+        "locator": "Le communiqué relate la distribution constatée dans les quartiers le 16 avril, avec UNIR OI et les élus."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Favières",
+    "code": "77177",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Favières",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village ayant demandé le colis",
+    "note": "Le CCAS indique avoir offert un colis de gourmandises pour Noël 2025. Nombre non précisé ; ne pas confondre avec la rencontre des vœux de janvier.",
+    "sources": [
+      {
+        "url": "https://www.favieres77.fr/wp-content/uploads/2026/01/AAL18-Fevrier-2026V4b.pdf#page=8",
+        "title": "L’Arbre à Lettres nº 18, début 2026, rubrique Centre communal d’action sociale",
+        "publisher": "Commune de Favières",
+        "date": null,
+        "locator": "L’encart de Noël remercie les aînés et indique que le CCAS leur a offert un colis de gourmandises."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Aubessagne",
+    "code": "05039",
+    "dept": "05",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune d’Aubessagne",
+    "title": "Colis gourmands de début d’année aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 130,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "130 colis de produits locaux distribués le samedi 1er février 2025 à Chauffayer, dans la commune d’Aubessagne. Les 170 galettes distribuées séparément ne sont pas incluses.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2025/02/03/chauffayer-galettes-et-colis-pour-les-aines",
+        "title": "Chauffayer : galettes et colis pour les aînés",
+        "publisher": "Le Dauphiné libéré",
+        "date": "2025-02-03",
+        "locator": "La légende indique 130 colis distribués ; l’archive du 3 février précise date et produits locaux, et le retour 2026 confirme le rôle des conseillers municipaux dans la distribution annuelle."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

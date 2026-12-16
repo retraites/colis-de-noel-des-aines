@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Ajaccio",
+    "code": "2A004",
+    "dept": "2A",
+    "region": "Corse",
+    "org": "CCAS d’Ajaccio",
+    "title": "Paniers de la solidarité",
+    "year": 2017,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 6878,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Retraités à faibles revenus",
+    "note": "3 439 paniers frais et 3 439 secs distribués par le CCAS municipal en 2017, soit 6 878 paniers physiques. Le rapport dénombre séparément 181 familles et 212 personnes. Le CIAS intercommunal n’a démarré qu’en 2018.",
+    "sources": [
+      {
+        "url": "https://www.ca-ajaccien.corsica/wp-content/uploads/2018/03/Rapport-dactivit%C3%A9-2017.pdf#page=20",
+        "title": "Rapport d’activité 2017, p. 20",
+        "publisher": "CCAS d’Ajaccio",
+        "date": null,
+        "locator": "Le rapport annuel distingue les deux types de paniers remis ; le transfert de compétence est daté du 1er janvier 2018 p. 8."
+      }
+    ],
+    "canalRecherche": "publication officielle"
+  },
+  {
+    "city": "Élancourt",
+    "code": "78208",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS d’Élancourt",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1400,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Élancourt",
+    "note": "Le CCAS a distribué 1 400 colis du 9 au 13 décembre 2024. Les cartes des élèves sont distinctes et ne sont pas incluses.",
+    "sources": [
+      {
+        "url": "https://elancourt.fr/actualites/noel-a-elancourt-album-photos",
+        "title": "Noël dans nos services : album photos",
+        "publisher": "Commune d’Élancourt",
+        "date": "2024-12-19",
+        "locator": "La rétrospective municipale date et chiffre les remises effectuées."
+      }
+    ],
+    "canalRecherche": "publication officielle"
+  },
+  {
+    "city": "Élancourt",
+    "code": "78208",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS d’Élancourt",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Élancourt",
+    "note": "Le bilan de Noël indique que les aînés ont reçu les colis gourmands du CCAS en décembre 2023 ; le nombre n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://elancourt.fr/files/publications/bm-297-final2-99.pdf#page=5",
+        "title": "Magazine municipal n° 297, janvier 2024, p. 5",
+        "publisher": "Commune d’Élancourt",
+        "date": "2024-01",
+        "locator": "L’album rétrospectif indique la remise effective et l’organisateur."
+      }
+    ],
+    "canalRecherche": "publication officielle"
+  },
+  {
+    "city": "Élancourt",
+    "code": "78208",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune d’Élancourt",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Élancourt",
+    "note": "L’album municipal des fêtes de décembre 2022 présente la remise des colis gourmands aux aînés, sans en donner le nombre.",
+    "sources": [
+      {
+        "url": "https://elancourt.fr/files/publications/bm-286-final-web-86.pdf#page=5",
+        "title": "Magazine municipal n° 286, janvier 2023, p. 5",
+        "publisher": "Commune d’Élancourt",
+        "date": "2023-01",
+        "locator": "L’album photo rétrospectif montre une remise et en précise la nature."
+      }
+    ],
+    "canalRecherche": "publication officielle"
+  },
+  {
+    "city": "Élancourt",
+    "code": "78208",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune d’Élancourt",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Élancourt",
+    "note": "L’équipe municipale a distribué les colis gourmands aux aînés pendant les fêtes de décembre 2019. Aucun total confirmé.",
+    "sources": [
+      {
+        "url": "https://elancourt.fr/files/publications/bm-253-janvier-51.pdf#page=5",
+        "title": "Magazine municipal n° 253, janvier 2020, p. 5",
+        "publisher": "Commune d’Élancourt",
+        "date": "2020-01",
+        "locator": "Le document municipal indique la distribution au passé dans son album de Noël."
+      }
+    ],
+    "canalRecherche": "publication officielle"
+  }
+]

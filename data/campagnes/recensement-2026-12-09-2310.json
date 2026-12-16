@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Le Plan-de-la-Tour",
+    "code": "83094",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Ville et CCAS du Plan-de-la-Tour",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du Plan-de-la-Tour",
+    "note": "L’actualité municipale confirme les premières remises depuis le 8 décembre. Les 330 correspondent au volume mis en avant ; la distribution continuait, aucun total remis n’est confirmé.",
+    "sources": [
+      {
+        "url": "https://mairie.leplandelatour.fr/fr",
+        "title": "330 colis gourmands de Noël pour nos aînés",
+        "publisher": "Mairie du Plan-de-la-Tour",
+        "date": null,
+        "locator": "Le site officiel relaie le compte municipal, confirme que les élus et le CCAS remettent les colis depuis mardi 8 et précise que la distribution continue."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Barby",
+    "code": "73030",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Barby",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Barby",
+    "note": "Le reportage de décembre 2022 atteste la distribution du samedi 17. Les 208 désignent des aînés, pas un nombre distinct de colis.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/environnement/2022/12/20/des-colis-gourmands-distribues-a-208-aines",
+        "title": "Des colis gourmands distribués à 208 aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2022-12-20",
+        "locator": "L’article situe une distribution effective le samedi précédent et décrit les colis comme gourmands."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Berrac",
+    "code": "32047",
+    "dept": "32",
+    "region": "Occitanie",
+    "org": "Commune de Berrac et conseil municipal des jeunes",
+    "title": "Colis gourmands portés à domicile aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Octogénaires et nonagénaires de Berrac",
+    "note": "Les remises ont eu lieu au début de janvier 2022. Les colis contenaient des produits sucrés et salés. Aucun total précis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2022/01/13/des-colis-gourmands-pour-les-aines-10042832.php",
+        "title": "Des colis gourmands pour les aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2022-01-13",
+        "locator": "L’article rapporte la tournée municipale de début janvier et les colis sucrés et salés effectivement portés à domicile."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Vézeronce-Curtin",
+    "code": "38543",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Vézeronce-Curtin",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées absentes du repas du 23 octobre",
+    "note": "Les remises ont eu lieu en décembre 2022, distinctes du repas d’octobre. Le reportage ne donne pas de total distribué.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2022/12/23/un-colis-de-noel-apprecie-par-les-aines",
+        "title": "Un colis de Noël apprécié par les aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2022-12-23",
+        "locator": "La légende confirme que les colis ont été offerts aux absents du repas ; le texte identifie les colis gourmands et le CCAS."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Nomeny",
+    "code": "54400",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Nomeny",
+    "title": "Colis de douceurs de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Nomeny",
+    "note": "La distribution municipale et du CCAS est attestée le samedi précédant Noël 2020. Aucun décompte de distribution n’est donné dans la partie accessible.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/social/2020/12/25/un-colis-de-douceurs-pour-les-aines",
+        "title": "Un colis de douceurs pour les aînés",
+        "publisher": "L’Est Républicain",
+        "date": "2020-12-25",
+        "locator": "Le titre décrit le contenu gourmand et la légende confirme les remises par les élus et le CCAS."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

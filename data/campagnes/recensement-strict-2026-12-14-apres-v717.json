@@ -1,0 +1,226 @@
+[
+  {
+    "city": "Rochetaillée-sur-Saône",
+    "code": "69168",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Rochetaillée-sur-Saône",
+    "title": "Corbeilles gourmandes de Noël remises aux aînés",
+    "year": 2006,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 47,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans ayant reçu une corbeille gourmande.",
+    "note": "Le CCAS indique 31 corbeilles pour des personnes seules et 16 grandes corbeilles pour des couples. Les 13 magnums offerts seuls ne sont pas inclus ; 76 désigne le total des personnes de toutes les catégories et non le nombre de paniers.",
+    "sources": [
+      {
+        "url": "https://www.rochetaillee-sur-saone.fr/images/3_Cote_pratique_/Publications/Bulletins_municipaux/bulletin25-2.pdf#page=21",
+        "title": "Bulletin municipal de Rochetaillée-sur-Saône n° 25, 2007",
+        "publisher": "Commune de Rochetaillée-sur-Saône",
+        "date": null,
+        "locator": "PDF p. 21, bilan du CCAS 2006, « Autres actions financées par le C.C.A.S. »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Moulins",
+    "code": "03190",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Moulins",
+    "title": "Colis de gourmandises de Noël remis aux aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans ayant choisi le colis plutôt que le déjeuner.",
+    "note": "Le journal municipal confirme que les élus ont remis des colis de gourmandises avant Noël à près de 1 000 personnes. Le chiffre est une estimation de bénéficiaires, pas un nombre exact de colis.",
+    "sources": [
+      {
+        "url": "https://www.ville-moulins.fr/fileadmin/user_upload/mediatheque/DRAL/2016/dral_219_janvier_2016_web.pdf#page=11",
+        "title": "Dans les rues de Moulins n° 219, janvier 2016",
+        "publisher": "Commune de Moulins",
+        "date": null,
+        "locator": "PDF p. 11, rétrospective des fêtes."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Sauzé-entre-Bois",
+    "code": "79307",
+    "dept": "79",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Sauzé-Vaussais",
+    "title": "Colis gourmands de Noël remis aux aînés de Sauzé-Vaussais",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 108,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 80 ans et plus de la commune de Sauzé-Vaussais en 2021.",
+    "note": "Le bulletin confirme la distribution à domicile de cadeaux gourmands. Le bilan du conseil de janvier 2022 rectifie le décompte : 125 colis préparés, dont 17 non remis, soit 108 pour la campagne initiale. La décision de réaffecter le reliquat ne vaut pas preuve d’une seconde distribution. L’opération concerne exclusivement la commune de Sauzé-Vaussais telle qu’elle existait en 2021, non les autres communes fusionnées en 2025 dans Sauzé-entre-Bois.",
+    "sources": [
+      {
+        "url": "https://www.mairie-sauze-vaussais.fr/wp-content/uploads/2021/10/Bulletin-N%C2%B0-39-Autour-de-lHorloge-d%C3%A9cembre-2021.pdf#page=16",
+        "title": "Autour de l’Horloge n° 39, décembre 2021",
+        "publisher": "Commune de Sauzé-Vaussais",
+        "date": null,
+        "locator": "PDF p. 16, rubrique « Du côté de nos aînés »."
+      },
+      {
+        "url": "https://www.mairie-sauze-vaussais.fr/wp-content/uploads/2022/02/CR-du-25.01.2022-1.pdf#page=3",
+        "title": "Compte rendu du conseil municipal du 25 janvier 2022",
+        "publisher": "Commune de Sauzé-Vaussais",
+        "locator": "PDF p. 3, point 7 h, bilan des remises.",
+        "date": "2022-01-25"
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Bellegarde-Poussieu",
+    "code": "38037",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Bellegarde-Poussieu",
+    "title": "Paniers de fêtes remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans.",
+    "note": "Le bulletin confirme la distribution le 21 décembre 2021 d’un panier contenant du foie gras et une bouteille de vin. Pas de quantité publiée. Le panier du 17 avril correspond à une opération séparée hors fêtes de fin d’année.",
+    "sources": [
+      {
+        "url": "https://bellegarde-poussieu.fr/wp-content/uploads/sites/371/2018/01/Bulletin-Commune-BP-annuel-decembre-2021-au-5-janvier-2022_compressed.pdf#page=27",
+        "title": "Bulletin annuel 2021 de Bellegarde-Poussieu",
+        "publisher": "Commune de Bellegarde-Poussieu",
+        "date": null,
+        "locator": "PDF p. 27, bilan du CCAS."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Moussy",
+    "code": "95438",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Commune de Moussy",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Moussy (Val-d’Oise) ; âge minimal non indiqué.",
+    "note": "La mairie décrit la tournée effectuée par le conseil municipal et des bénévoles, ainsi que la remise en main propre de colis contenant des douceurs aux aînés. La distribution de jouets aux enfants est distincte. Date de parution vérifiée dans les métadonnées de l’article ; volume non indiqué.",
+    "sources": [
+      {
+        "url": "https://moussy.fr/noel-a-moussy-la-magie-du-partage-et-de-la-lumiere/",
+        "title": "Noël à Moussy : la magie du partage et de la lumière",
+        "publisher": "Commune de Moussy",
+        "date": "2023-12-17",
+        "locator": "Compte rendu municipal, paragraphes sur la tournée et les aînés."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Montchal",
+    "code": "42148",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Montchal",
+    "title": "Colis gourmands de fin d’année remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 80 ans et plus.",
+    "note": "Le bilan indique que 28 personnes ont reçu le colis à domicile à la fin de décembre. Il décrit notamment le miel, les jus, les cardons, les pâtes de fruits, le fromage et la terrine. Le nombre de bénéficiaires ne vaut pas nombre exact de colis.",
+    "sources": [
+      {
+        "url": "https://www.montchal.fr/userfile/fichier-telechargement/1642145992-Bulletin-municipal-2021-MONTCHAL-ok.pdf#page=22",
+        "title": "Bulletin municipal 2021 de Montchal",
+        "publisher": "Commune de Montchal",
+        "date": null,
+        "locator": "PDF p. 22, « CCAS — Vie sociale et culturelle »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Étrembières",
+    "code": "74118",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS d’Étrembières",
+    "title": "Colis de Noël de produits locaux remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 152,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 70 ans et plus.",
+    "note": "Le bulletin indique 152 colis composés de produits locaux, distribués avant Noël 2020. Les catégories publiées par le bulletin ne sont pas utilisées pour décompter les personnes.",
+    "sources": [
+      {
+        "url": "https://etrembieres.fr/wp-content/uploads/2024/05/bime_13.pdf#page=5",
+        "title": "Bulletin d’information municipal d’Étrembières n° 13",
+        "publisher": "Commune d’Étrembières",
+        "date": null,
+        "locator": "PDF p. 5, « Vie sociale », rétrospective du CCAS."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

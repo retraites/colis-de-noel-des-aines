@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Gilles",
+    "code": "30258",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "CCAS de Saint-Gilles",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1400,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Saint-Gilles (Gard) inscrits et absents du repas",
+    "note": "Le bulletin municipal indique 1 400 colis distribués pendant la première partie de décembre 2023. Les élus et le CCAS ont livré les paniers garnis et les douceurs à domicile ; le repas en maison de retraite est présenté séparément.",
+    "sources": [
+      {
+        "url": "https://www.saint-gilles.fr/wp-content/uploads/2025/Hiver-23-Bulletin.pdf#page=9",
+        "title": "Saint-Gilles ma ville, hiver 2023",
+        "publisher": "Commune de Saint-Gilles",
+        "date": null,
+        "locator": "Page 9 : décompte des colis distribués et récit des livraisons"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Savenay",
+    "code": "44195",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Savenay",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 400,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 73 ans ne participant pas au repas des aînés",
+    "note": "Le bulletin municipal de décembre 2023 relate la distribution par les élus, à l’initiative du CCAS, de plus de 400 paniers composés de produits de commerçants locaux. Le total exact n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ville-savenay.fr/ad_attachment/Bulletin_municipal/SAVENAY_MAG_59%20VWEB.pdf#page=24",
+        "title": "Savenay magazine n°59, décembre 2023",
+        "publisher": "Commune de Savenay",
+        "date": null,
+        "locator": "Page 24 : titre chiffré et récit des remises"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Pont-Évêque",
+    "code": "38318",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Pont-Évêque",
+    "title": "Colis gourmands de Noël aux aînés en EHPAD",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés suivis par Pont-Évêque et résidant en EHPAD",
+    "note": "La presse locale décrit les remises par les élus du 6 au 15 décembre 2021 dans dix établissements. Les colis étaient composés de produits salés et sucrés de l’épicerie solidaire. Les 37 sont des personnes visitées ; la quantité distribuée n’est pas explicitée séparément.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2021/12/17/pont-eveque-elus-et-ccas-ont-distribue-des-colis-gourmands-pour-les-aines",
+        "title": "Le Dauphiné Libéré, 17 décembre 2021",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2021-12-17",
+        "locator": "Récit de la remise et description des produits"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Goincourt",
+    "code": "60277",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Mairie de Goincourt",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 108,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans ayant choisi le colis plutôt que le repas",
+    "note": "Le magazine municipal de septembre 2018 rapporte les remises de fin décembre 2017 : 58 colis individuels et 50 colis pour les couples. Le bulletin détaille la composition alimentaire, dont foie gras, confit de figues et chocolat.",
+    "sources": [
+      {
+        "url": "https://cdn1_3.reseaudescommunes.fr/cities/454/documents/l0ug57hlzkt7hxm.pdf#page=17",
+        "title": "Bulletin municipal de Goincourt n°120, septembre 2018",
+        "publisher": "Commune de Goincourt",
+        "date": null,
+        "locator": "Page 17, récit rétrospectif des 108 remises et composition"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Moissy-Cramayel",
+    "code": "77296",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Mairie de Moissy-Cramayel",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Moisséens de plus de 70 ans",
+    "note": "Le journal municipal confirme plus de 600 coffrets gourmands remis dans la matinée du 14 décembre 2024. Un retrait ultérieur était possible jusqu’au 3 février 2025 ; le total de l’opération n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.moissy-cramayel.fr/wp-content/uploads/2025/01/Les-Nouvelles-Janvier.pdf#page=2",
+        "title": "Les Nouvelles de Moissy, janvier 2025",
+        "publisher": "Commune de Moissy-Cramayel",
+        "date": null,
+        "locator": "Page 2, bilan des remises en matinée, sans total de campagne"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

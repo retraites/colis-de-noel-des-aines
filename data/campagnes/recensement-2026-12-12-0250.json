@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Yssingeaux",
+    "code": "43268",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville d’Yssingeaux",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 596,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés yssingelais de plus de 73 ans",
+    "note": "Le bulletin municipal de janvier 2024 consigne 596 colis de Noël en décembre 2023 et décrit leur distribution à domicile et leurs produits principalement locaux.",
+    "sources": [
+      {
+        "url": "https://yssingeaux.fr/ad_attachment/journal_janvier2024_web.pdf#page=2",
+        "title": "Journal municipal, janvier 2024",
+        "publisher": "Ville d’Yssingeaux",
+        "date": "2024-01",
+        "locator": "p. 2, « 596 colis de Noël »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Maslacq",
+    "code": "64367",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Maslacq",
+    "title": "Paniers de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants du village de plus de 70 ans",
+    "note": "Les membres du CCAS ont distribué des paniers garnis de produits locaux achetés auprès de l’office de tourisme Cœur de Béarn. Les cadeaux des écoles font l’objet d’un volet distinct. Nombre de paniers non indiqué.",
+    "sources": [
+      {
+        "url": "https://www.maslacq.fr/mod_turbolead/upload/file/2021-02%20Maslacq%20info.pdf#page=17",
+        "title": "Maslacq info, février 2021",
+        "publisher": "Commune de Maslacq",
+        "date": "2021-02",
+        "locator": "p. 17, « Noël 2020 du CCAS », partie « Pour nos anciens »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Altorf",
+    "code": "67008",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune d’Altorf",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Les 19 et 20 décembre 2020, la commune a remis à domicile des paniers préparés par l’EARL des Acacias avec des produits de producteurs locaux, à la place de la fête de Noël. Nombre non indiqué.",
+    "sources": [
+      {
+        "url": "https://www.altorf.fr/illicomag/pages/decembre2020.pdf#page=11",
+        "title": "Bulletin municipal de décembre 2020",
+        "publisher": "Commune d’Altorf",
+        "date": "2020-12",
+        "locator": "p. 11, « Fête personnes âgées »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bourghelles",
+    "code": "59096",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS de Bourghelles",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 70 ans et plus",
+    "note": "Remises à domicile le 20 décembre 2020 avec les élus, le CCAS et les jeunes conseillers. Le bulletin annonce 192 coquilles et coffrets sans ventilations : ne pas attribuer 192 aux seuls coffrets.",
+    "sources": [
+      {
+        "url": "https://bourghelles.com/wp-content/uploads/2021/06/BM-2021.pdf#page=10",
+        "title": "Bulletin municipal 2021",
+        "publisher": "Commune de Bourghelles",
+        "date": "2021",
+        "locator": "p. 10–11, « Distribution du colis de Noël »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Millonfosse",
+    "code": "59403",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Municipalité et CECAS de Millonfosse",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le 18 décembre 2020, la municipalité et le CECAS ont remis aux aînés des colis de produits régionaux. Le bulletin ne donne pas de total. Les coquilles distribuées à l’école sont distinctes.",
+    "sources": [
+      {
+        "url": "https://www.millonfosse.fr/wp-content/uploads/2019/04/MARS-2021.pdf#page=6",
+        "title": "Millon’Info, mars 2021",
+        "publisher": "Commune de Millonfosse",
+        "date": "2021-03",
+        "locator": "p. 6, « Le colis aux aînés »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

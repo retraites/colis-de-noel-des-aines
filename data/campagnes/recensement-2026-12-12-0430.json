@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Nailloux",
+    "code": "31396",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Nailloux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 140,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "Plus de 140 colis garnis de produits du terroir ont été remis selon le magazine municipal, dont des conserves préparées par l’ESAT du Razès. Le nombre de 140 est un seuil et non un total exact.",
+    "sources": [
+      {
+        "url": "https://nailloux.org/wp-content/uploads/2025/12/20250825-Nailloux-mag-DECEMBRE-VF.pdf#page=3",
+        "title": "Nailloux Ensemble n°9",
+        "publisher": "Commune de Nailloux",
+        "date": "2025-12",
+        "locator": "Page 2 du magazine (3 du PDF), « Le CCAS honore ses aînés pour Noël »."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Montesquieu-Lauragais",
+    "code": "31374",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Montesquieu-Lauragais",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas pu participer au repas communal",
+    "note": "Le bulletin confirme la remise de colis aux aînés empêchés au repas du 13 décembre 2025. Les photos du bulletin documentent des assortiments alimentaires régionaux. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://www.mairie-montesquieu-lauragais.fr/templates/Mairie_Montesquieu_Lauragais/pdf/DernierCamiRoundo.pdf#page=15",
+        "title": "Cami de roundo, janvier 2026",
+        "publisher": "Commune de Montesquieu-Lauragais",
+        "date": "2026-01",
+        "locator": "Page 15 du PDF, compte rendu du repas et photographies des deux assortiments."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bourg-de-Péage",
+    "code": "26057",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Bourg-de-Péage",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1800,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "Le reportage de décembre 2022 atteste 1 800 colis distribués après l’annulation du repas de Noël et montre la remise. Les éditions 2025 et 2026 sont distinctes.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2022/12/09/pour-un-noel-gourmand-1800-colis-ont-ete-distribues-aux-seniors",
+        "title": "Pour un Noël gourmand, 1 800 colis distribués aux seniors",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2022-12-09",
+        "locator": "Titre et légende de la photographie de la remise municipale."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Lons-le-Saunier",
+    "code": "39300",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Lons-le-Saunier",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1400,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans",
+    "note": "Le reportage atteste 1 400 colis remis aux seniors et décrit notamment le crémant, les terrines, les biscuits et les chocolats. Chiffre distinct des campagnes plus récentes.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/edition-jura-sud/2019/12/09/1-400-colis-ont-ete-distribues-aux-seniors-de-lons",
+        "title": "1 400 colis ont été distribués aux seniors de Lons",
+        "publisher": "Le Progrès",
+        "date": "2019-12-09",
+        "locator": "Titre, description du colis et photographie de remise."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Poliénas",
+    "code": "38310",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Poliénas",
+    "title": "Colis de gourmandises de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de la commune",
+    "note": "Le reportage du 7 décembre constate les premières remises de colis de gourmandises par les élus et le CCAS. Le total final n’est pas établi par la partie accessible.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2024/12/07/des-colis-de-gourmandises-sont-distribues-aux-personnes-agees",
+        "title": "Des colis de gourmandises sont distribués aux personnes âgées",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2024-12-07",
+        "locator": "Titre, début du reportage et légende de distribution."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

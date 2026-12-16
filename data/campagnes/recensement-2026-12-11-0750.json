@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Villers-Semeuse",
+    "code": "08480",
+    "dept": "08",
+    "region": "Grand Est",
+    "org": "CCAS de Villers-Semeuse",
+    "title": "Paniers festifs de fin d’année",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 217,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Villers-Semeuse",
+    "note": "Le CCAS indique 217 paniers remis en une matinée, distincts des 321 bons d’achat. Les retraits complémentaires étaient possibles jusqu’au 31 janvier 2023 ; ils ne sont pas chiffrés.",
+    "sources": [
+      {
+        "url": "https://www.villers-semeuse.fr/wp-content/uploads/2022/12/lettre-de-la-ville-janvier2023-web.pdf#page=2",
+        "title": "Lettre de la ville de janvier 2023",
+        "publisher": "Ville de Villers-Semeuse",
+        "date": "2023-01",
+        "locator": "Page 2 : bilan des remises de fin 2022 et photo des paniers avec des produits en bouteilles."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Villers-Semeuse",
+    "code": "08480",
+    "dept": "08",
+    "region": "Grand Est",
+    "org": "CCAS de Villers-Semeuse",
+    "title": "Paniers festifs de fin d’année",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Villers-Semeuse",
+    "note": "Distribution en porte-à-porte du 15 au 17 décembre 2021 par le CCAS et ses partenaires. Les paniers contenaient des produits ardennais. Le bilan mentionne 300 paniers préparés, sans total distinct des remises ; les 450 bons sont exclus.",
+    "sources": [
+      {
+        "url": "https://www.villers-semeuse.fr/wp-content/uploads/2022/01/magazine_90-2022-janvier-web.pdf#page=6",
+        "title": "Magazine municipal de janvier 2022",
+        "publisher": "Ville de Villers-Semeuse",
+        "date": "2022-01",
+        "locator": "Page 6 : composition et dates de la tournée effectuée ; le nombre concerne les paniers confectionnés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Semmadon",
+    "code": "70486",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Semmadon",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 26,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus",
+    "note": "La maire et les conseillers municipaux ont composé les colis avec des produits régionaux. L’Est Républicain confirme 26 colis distribués.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/politique/2020/12/30/les-seniors-ont-tous-recu-un-colis",
+        "title": "Les seniors ont tous reçu un colis",
+        "publisher": "L’Est Républicain",
+        "date": "2020-12-30",
+        "locator": "Le reportage distingue la préparation des colis et les 26 remises aux aînés."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Saint-Jean-de-Bournay",
+    "code": "38399",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Jean-de-Bournay",
+    "title": "Colis de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 380,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 70 ans n’ayant pas participé au repas des aînés",
+    "note": "Le CCAS a remis 380 boîtes les 7 et 8 décembre. Elles contenaient des produits festifs, notamment foie gras, plats cuisinés et douceurs. La tournée en Ehpad annoncée ensuite n’est pas incluse.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2026/12/10/380-colis-de-noel-distribues-aux-aines",
+        "title": "380 colis de Noël distribués aux aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2026-12-10",
+        "locator": "Le corps de l’article attribue les 380 boîtes aux deux jours de distribution et distingue l’Ehpad à venir."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Châtonnay",
+    "code": "38094",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Châtonnay",
+    "title": "Colis de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Châtonnois de 70 ans et plus",
+    "note": "Le CCAS a procédé à la distribution le 7 décembre. Les colis contenaient notamment huile de tournesol, miel, soupe et confiseries. Le texte signale 314 préparés sans isoler le total final remis.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2026/12/10/314-colis-de-noel-distribues-aux-chatonnois-de-70-ans-et-plus",
+        "title": "314 colis de Noël distribués aux Châtonnois de 70 ans et plus",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2026-12-10",
+        "locator": "Remise effective et contenu confirmés dans le texte ; le chiffre du titre n’est pas repris comme décompte."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

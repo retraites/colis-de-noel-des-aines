@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Castillon-du-Gard",
+    "code": "30073",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "CCAS de Castillon-du-Gard",
+    "title": "Colis gourmands de la Semaine Bleue",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 40,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’au moins 80 ans vivant seuls qui n’ont pas participé au repas.",
+    "note": "Le bilan municipal indique 40 colis distribués pour la Semaine Bleue 2018. Ils contenaient des produits locaux et biologiques. Le bulletin distingue cette opération de la campagne de Noël.",
+    "sources": [
+      {
+        "url": "https://www.castillondugard.fr/images/Bulletin_Municipal.pdf#page=7",
+        "title": "Le journal municipal de Castillon-du-Gard, juin 2019",
+        "publisher": "Commune de Castillon-du-Gard",
+        "date": null,
+        "locator": "Rubrique La Semaine Bleue et chiffres du CCAS 2018"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Vincent-de-Barbeyrargues",
+    "code": "34290",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "Commune de Saint-Vincent-de-Barbeyrargues",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 78,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans.",
+    "note": "Le bulletin municipal de février 2021 confirme que les conseillers ont livré 78 colis pour les fêtes 2020, composés de produits locaux dont le miel, du pâté, du chocolat, des biscuits et du fromage.",
+    "sources": [
+      {
+        "url": "https://saintvincentdebarbeyrargues.fr/wp-content/uploads/2021/02/BM_87.pdf#page=1",
+        "title": "Bulletin municipal de Saint-Vincent-de-Barbeyrargues, n° 87",
+        "publisher": "Commune de Saint-Vincent-de-Barbeyrargues",
+        "date": null,
+        "locator": "Mot du maire, livraison des 78 colis"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Treillières",
+    "code": "44209",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Commune et CCAS de Treillières",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 280,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "Le bilan municipal des fêtes de fin 2021 distingue 280 colis remis aux seniors des dons au CCAS, des places de cinéma et des bons d’achat proposés séparément. Le magazine décrit par ailleurs le programme de colis aux produits du terroir.",
+    "sources": [
+      {
+        "url": "https://www.treillieres.fr/fileadmin/images/Treillieres/6-Publications/TREILLIERES_MAG_92_OK.pdf#page=5",
+        "title": "Treillières Ville et villages, n° 92, avril-mai 2022",
+        "publisher": "Commune de Treillières",
+        "date": null,
+        "locator": "Bilan des fêtes de fin d’année"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Magland",
+    "code": "74159",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Magland",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 196,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus, un colis par foyer.",
+    "note": "Le dossier communal confirme la livraison à domicile de 196 colis gourmands par les élus et membres du CCAS à Noël 2021. Ne pas ajouter les boîtes collectées séparément pour le Secours populaire.",
+    "sources": [
+      {
+        "url": "https://www.magland.fr/IMG/pdf/magazine_municipal_2022_n2_page_1_a_44.pdf#page=9",
+        "title": "Magazine municipal de Magland, édition 2022",
+        "publisher": "Commune de Magland",
+        "date": null,
+        "locator": "Rubrique Colis de Noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lherm",
+    "code": "31299",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Lherm (Haute-Garonne)",
+    "title": "Colis gourmands des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le conseil municipal de janvier 2022 confirme la distribution de colis gourmands au cours de l’année 2021. Le comité consultatif a profité de cette remise pour interroger les aînés sur leurs besoins de mobilité. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/54feb55f57ccbe0e6af66b82b1c6a77a",
+        "title": "Conseil municipal de Lherm du 13 janvier 2022",
+        "publisher": "Commune de Lherm (Haute-Garonne)",
+        "date": "2022-01-13",
+        "locator": "Conseil municipal, action en faveur des aînés"
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  }
+]

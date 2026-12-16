@@ -1,0 +1,64 @@
+[
+  {
+    "city": "Offemont",
+    "code": "90075",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune d’Offemont",
+    "title": "Colis et chocolats de Noël remis aux aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus.",
+    "note": "Remise de colis traditionnels et de chocolats pendant la première quinzaine de décembre 2017. Le total de 270 couvre aussi des bons de parfumerie et de librairie et ne peut pas être imputé aux colis alimentaires.",
+    "sources": [
+      {
+        "url": "https://www.mairie-offemont.fr/uploads/images/services/hU2BJtiVsbLo8fdy2gaO9ZMZQ9qPgjcDqdkM1bTjh7E.pdf#page=34",
+        "title": "Offemont Réalités, février 2018",
+        "publisher": "Commune d’Offemont",
+        "date": null,
+        "locator": "PDF p. 34, bilan de la distribution de Noël."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-Paul-de-Tartas",
+    "code": "43215",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Paul-de-Tartas",
+    "title": "Coffrets gastronomiques de fin d’année offerts aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus inscrits sur les listes électorales.",
+    "note": "Le bilan indique que la commune a offert des coffrets gastronomiques individuels ou pour couples aux aînés pour les fêtes de fin d’année, après l’annulation du repas du 9 janvier 2022. Les coffrets venaient de L’Étable à Costaros. Nombre et date exacte non indiqués.",
+    "sources": [
+      {
+        "url": "https://www.saint-paul-de-tartas.fr/userfile/documents/Bulletin2022.pdf#page=14",
+        "title": "Bulletin municipal 2022 de Saint-Paul-de-Tartas",
+        "publisher": "Commune de Saint-Paul-de-Tartas",
+        "date": null,
+        "locator": "PDF p. 14, « Colis des aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Cherisy",
+    "code": "28098",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Chérisy",
+    "title": "Colis gourmands d’anniversaire des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 200,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus.",
+    "note": "Le CCAS indique avoir rendu visite à 200 personnes pour leur anniversaire en 2022 et leur avoir offert à cette occasion un colis de produits locaux comprenant notamment des chocolats.",
+    "sources": [
+      {
+        "url": "https://www.mairie-cherisy.fr/wp-content/uploads/2023/08/BULLETIN-DEFINITIF-AU-24-03-2023.pdf#page=34",
+        "title": "Bulletin municipal de Chérisy, bilan 2022",
+        "publisher": "Commune de Chérisy",
+        "date": null,
+        "locator": "Rubrique CCAS, colis d’anniversaire"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Izon",
+    "code": "33207",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS d’Izon",
+    "title": "Colis gourmands des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Izon.",
+    "note": "Le bulletin rapporte une distribution par les élus et bénévoles du 15 au 22 janvier 2022, en remplacement du repas des aînés. Les colis gourmands ont été offerts par la commune et confectionnés par les commerçants.",
+    "sources": [
+      {
+        "url": "https://www.izon.fr/content/uploads/2023/01/Gazette-Izon-hiver-2022.pdf#page=20",
+        "title": "La Gazette d’Izon, hiver 2022",
+        "publisher": "Commune d’Izon",
+        "date": null,
+        "locator": "Action sociale, Colis des aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Monteaux",
+    "code": "41144",
+    "dept": "41",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Monteaux",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bulletin municipal confirme le retrait de coffrets garnis de produits locaux et d’une bouteille de fines bulles. Le chiffre de 172 bénéficiaires inclut les résidents de la MARPA, qui ont reçu un repas distinct, et ne constitue pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://monteaux.fr/wp-content/uploads/2021/03/Bulletin-BM21-final-32p.pdf#page=19",
+        "title": "Bulletin municipal de Monteaux, n° 21",
+        "publisher": "Commune de Monteaux",
+        "date": null,
+        "locator": "Distribution de colis et repas de Noël pour nos aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Jean-de-Boiseau",
+    "code": "44166",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Saint-Jean-de-Boiseau",
+    "title": "Colis alimentaires de Noël des foyers aidés",
+    "year": 2017,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers suivis par le CCAS.",
+    "note": "Le bulletin de janvier 2018 confirme que 88 personnes ont bénéficié de l’opération de Noël, qui comprenait des colis de denrées alimentaires. Le nombre de personnes ne permet pas de déduire le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.saint-jean-de-boiseau.fr/wp-content/uploads/2021/04/SJDB-161.pdf",
+        "title": "Saint-Jean-de-Boiseau information, n° 161, janvier 2018",
+        "publisher": "Commune de Saint-Jean-de-Boiseau",
+        "date": null,
+        "locator": "Rubrique Social, Colis de Noël du CCAS"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Jouy-le-Moutier",
+    "code": "95323",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Commune de Jouy-le-Moutier",
+    "title": "Colis garnis de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus.",
+    "note": "Le journal municipal de janvier-février 2025 rapporte le retrait des colis de Noël garnis offerts par la commune en décembre 2024, sans total de remises.",
+    "sources": [
+      {
+        "url": "https://www.jouylemoutier.fr/wp-content/uploads/2024/12/VAJ_janvier_fevrier_2025.pdf#page=15",
+        "title": "Vivre à Jouy, n° 122, janvier-février 2025",
+        "publisher": "Commune de Jouy-le-Moutier",
+        "date": null,
+        "locator": "Rubrique Remise des colis"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

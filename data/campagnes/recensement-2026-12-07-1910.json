@@ -1,0 +1,188 @@
+[
+  {
+    "city": "Le Deschaux",
+    "code": "39193",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune du Deschaux",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 85,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans.",
+    "note": "25 colis pour couples et 60 colis individuels, composés de produits locaux ou régionaux.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2025/12/16/les-aines-de-la-commune-ont-recu-leur-colis",
+        "title": "Les aînés de la commune ont reçu leur colis",
+        "publisher": "Le Progrès",
+        "date": "2025-12-16",
+        "locator": "Le reportage relate les remises du 13 décembre et dénombre les deux formats de colis."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Les Gets",
+    "code": "74134",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune des Gets",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 150,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus.",
+    "note": "Plus de 150 colis ; retraits à la salle des fêtes et portage à domicile ou en établissement.",
+    "sources": [
+      {
+        "url": "https://www.lesgets-mairie.fr/img/os_document/967-la-vie-getoise-n51-2020.pdf#page=20",
+        "title": "La Vie Gétoise n°51, p. 20",
+        "publisher": "Commune des Gets",
+        "date": null,
+        "locator": "Le bilan municipal 2020 décrit les remises et le recours à un traiteur local."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Moirans-en-Montagne",
+    "code": "39333",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Moirans-en-Montagne",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "50 colis constituaient le lot dont la distribution était presque achevée le 15 décembre; aucun décompte final explicite.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/7f3bbefe6f15278ec32b3c91dd95ac3b",
+        "title": "Procès-verbal du conseil municipal du 15 décembre 2025",
+        "publisher": "Commune de Moirans-en-Montagne",
+        "date": "2025-12-15",
+        "locator": "Le PV atteste une remise déjà largement effectuée par le CCAS ; le PV du 26 janvier confirme des réceptions."
+      }
+    ],
+    "canalRecherche": "pv"
+  },
+  {
+    "city": "Lons-le-Saunier",
+    "code": "39300",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Ville et CCAS de Lons-le-Saunier",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1200,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Nombre mentionné rétrospectivement dans l’édition de novembre 2024.",
+    "sources": [
+      {
+        "url": "https://lonslesaunier.fr/wp-content/uploads/2024/11/LM_octobre_WEB.pdf#page=7",
+        "title": "Lons Mag n°29, p. 13",
+        "publisher": "Ville de Lons-le-Saunier",
+        "date": null,
+        "locator": "Le magazine municipal confirme 1 200 colis remis en 2023 ; le reste de l’article annonce l’édition 2024."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Lons-le-Saunier",
+    "code": "39300",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Ville et CCAS de Lons-le-Saunier",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bilan de juin 2025 mentionne la participation du conseil des enfants au cours de son mandat commencé en octobre 2024. Aucun total 2024 indiqué dans ce bilan.",
+    "sources": [
+      {
+        "url": "https://lonslesaunier.fr/wp-content/uploads/2025/06/LM_JUIN_25-web.pdf#page=21",
+        "title": "Lons Mag n°31, p. 21",
+        "publisher": "Ville de Lons-le-Saunier",
+        "date": null,
+        "locator": "Le bulletin relève la remise comme une action déjà effectuée pendant le mandat ouvert en octobre 2024."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Georges-les-Bains",
+    "code": "07240",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Georges-les-Bains",
+    "title": "Colis de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "253 colis devaient être remis ; le nombre final n’est pas confirmé dans l’extrait public.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2026/12/05/le-ccas-propose-de-participer-aux-boites-de-noel-des-restos-du-coeur",
+        "title": "Les colis de Noël remis aux aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2026-12-05",
+        "locator": "Le reportage confirme la remise du 5 décembre par le CCAS, distincte de l’opération des Restos du Cœur."
+      }
+    ],
+    "canalRecherche": "presse"
+  }
+]

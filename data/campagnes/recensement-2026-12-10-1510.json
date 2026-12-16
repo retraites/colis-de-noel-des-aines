@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Frontignan",
+    "code": "34108",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "Ville et CCAS de Frontignan la Peyrade",
+    "title": "Boîtes de chocolats de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 2500,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants dès 65 ans ayant choisi la boîte de chocolats.",
+    "note": "La Ville confirme la distribution de 2 500 boîtes les 7 et 8 décembre 2021. Les quelque 5 000 personnes contactées pouvaient aussi choisir le goûter-spectacle ou le don ; elles ne sont pas assimilées à des colis.",
+    "sources": [
+      {
+        "url": "https://www.frontignan.fr/les-aines-ont-recu-la-traditionnelle-boite-de-chocolats-offerte-par-la-ville/",
+        "title": "Les aînés ont reçu la traditionnelle boîte de chocolats offerte par la Ville",
+        "publisher": "Ville de Frontignan la Peyrade",
+        "date": "2021-12-08",
+        "locator": "Bilan municipal de la distribution des 7 et 8 décembre"
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Trédion",
+    "code": "56254",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "Commune et CCAS de Trédion",
+    "title": "Paniers de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 170,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bulletin de janvier 2021 confirme 170 paniers remis fin 2020, composés notamment de chocolats et de terrines. Les chocolats déposés séparément dans les établissements ne sont pas ajoutés.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/ec4fa6ec5bb6c98f3e44dd7df2da2db2",
+        "title": "Bulletin municipal de Trédion, janvier 2021",
+        "publisher": "Commune de Trédion",
+        "date": null,
+        "locator": "Rubrique CCAS, colis de Noël ; millésime de l’édition imprimée"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Aÿ-Champagne",
+    "code": "51030",
+    "dept": "51",
+    "region": "Grand Est",
+    "org": "Commune d’Aÿ-Champagne",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Bisseuil et Mareuil-sur-Aÿ, communes déléguées.",
+    "note": "Le bilan de mars 2025 indique que l’opération de fin d’année comprenait des colis gourmands à Bisseuil et Mareuil-sur-Aÿ. À Aÿ, le soutien prenait la forme de bons cadeaux et n’est pas compté comme une remise de colis. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/f107a783d164dfc40c100a69b6367e80",
+        "title": "AÿC Le Mag n°7, mars 2025",
+        "publisher": "Commune d’Aÿ-Champagne",
+        "date": null,
+        "locator": "Page 4, Ça s’est passé à Aÿ-Champagne, Colis des aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-André-d'Huiriat",
+    "code": "01334",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-André-d’Huiriat",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le compte rendu du 20 janvier 2025 rappelle les colis gourmands offerts par la mairie à Noël 2024. Le goûter de janvier, organisé par le comité des fêtes, est distinct. Aucun total de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2025/01/20/les-aines-de-la-commune-invites-du-comite-des-fetes",
+        "title": "Les aînés de la commune invités du comité des fêtes",
+        "publisher": "Le Progrès",
+        "date": "2025-01-20",
+        "locator": "Rappel de l’opération municipale de Noël 2024 en ouverture"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Vallées en Champagne",
+    "code": "02053",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "Commune de Vallées en Champagne",
+    "title": "Colis de Noël des aînés à La Chapelle-Monthodon",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du bourg de La Chapelle-Monthodon.",
+    "note": "Le reportage du 20 décembre 2023 confirme le portage des colis dans le bourg historique, avec une élue de la commune nouvelle. La photo du contenu montre notamment pâté, terrine et confiture. Rien ne permet d’étendre cette remise aux autres bourgs ni de chiffrer le lot.",
+    "sources": [
+      {
+        "url": "https://www.axomois.fr/2023/12/20/vall%C3%A9es-en-champagne-la-chapelle-monthodon-le-colis-de-no%C3%ABl-des-a%C3%AEn%C3%A9s-distribu%C3%A9-en-porte-%C3%A0-porte/",
+        "title": "Le colis de Noël des aînés distribué en porte-à-porte",
+        "publisher": "Axomois",
+        "date": "2023-12-20",
+        "locator": "Compte rendu du portage et photo légendée de la composition"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

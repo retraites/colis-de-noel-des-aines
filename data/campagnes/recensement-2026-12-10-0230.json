@@ -1,0 +1,219 @@
+[
+  {
+    "city": "Roquemaure",
+    "code": "81228",
+    "dept": "81",
+    "region": "Occitanie",
+    "org": "CCAS de Roquemaure (Tarn)",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Dans son bilan de l’année 2023 publié le 29 décembre, la mairie rapporte la distribution de colis gourmands par le CCAS. Le volume n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.roquemaure-tarn.fr/actualite/les-voeux-du-maire-bonne-annee-2024/",
+        "title": "Les vœux du maire : bonne année 2024",
+        "publisher": "Commune de Roquemaure (Tarn)",
+        "date": "2023-12-29",
+        "locator": "Le bilan daté mentionne la distribution de colis gourmands par le CCAS, distincte du goûter de printemps."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Saint-Laurent-de-Lévézou",
+    "code": "12236",
+    "dept": "12",
+    "region": "Occitanie",
+    "org": "Mairie de Saint-Laurent-de-Lévézou, avec les deux autres communes et Familles Rurales",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans",
+    "note": "Le 18 décembre 2024, des colis gourmands ont été remis au goûter ou portés à domicile. Les trois mairies ont coorganisé l’opération avec Familles Rurales. Le nombre remis dans chaque commune n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.vezins-de-levezou.fr/fr/vie-associative/documents/COEP-NA-95-MP-final-compressed.pdf#page=5",
+        "title": "Quand on en parle, n° 95, p. 5",
+        "publisher": "Familles Rurales, bulletin hébergé par la mairie de Vézins-de-Lévézou",
+        "date": "2025",
+        "locator": "Le bilan rétrospectif distingue les colis remis aux présents et ceux déposés à domicile."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Léons",
+    "code": "12238",
+    "dept": "12",
+    "region": "Occitanie",
+    "org": "Mairie de Saint-Léons, avec les deux autres communes et Familles Rurales",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans",
+    "note": "Le 18 décembre 2024, des colis gourmands ont été remis au goûter ou portés à domicile. Les trois mairies ont coorganisé l’opération avec Familles Rurales. Le nombre remis dans chaque commune n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.vezins-de-levezou.fr/fr/vie-associative/documents/COEP-NA-95-MP-final-compressed.pdf#page=5",
+        "title": "Quand on en parle, n° 95, p. 5",
+        "publisher": "Familles Rurales, bulletin hébergé par la mairie de Vézins-de-Lévézou",
+        "date": "2025",
+        "locator": "Le bilan rétrospectif distingue les colis remis aux présents et ceux déposés à domicile."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Vézins-de-Lévézou",
+    "code": "12294",
+    "dept": "12",
+    "region": "Occitanie",
+    "org": "Mairie de Vézins-de-Lévézou, avec les deux autres communes et Familles Rurales",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans",
+    "note": "Le 18 décembre 2024, des colis gourmands ont été remis au goûter ou portés à domicile. Les trois mairies ont coorganisé l’opération avec Familles Rurales. Le nombre remis dans chaque commune n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.vezins-de-levezou.fr/fr/vie-associative/documents/COEP-NA-95-MP-final-compressed.pdf#page=5",
+        "title": "Quand on en parle, n° 95, p. 5",
+        "publisher": "Familles Rurales, bulletin hébergé par la mairie de Vézins-de-Lévézou",
+        "date": "2025",
+        "locator": "Le bilan rétrospectif distingue les colis remis aux présents et ceux déposés à domicile."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Rocbaron",
+    "code": "83106",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Rocbaron",
+    "title": "Colis de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "Le bulletin du printemps 2025 rapporte que les seniors ont reçu des colis de Noël comprenant un pot de miel de la ferme maraîchère. Aucun nombre de colis indiqué.",
+    "sources": [
+      {
+        "url": "https://mairie-rocbaron.fr/fileadmin/user_upload/Rocbaron/Bulletin_municipal/BM_PRINTEMPS_2025.pdf#page=8",
+        "title": "Vivre à Rocbaron, printemps 2025, p. 8",
+        "publisher": "Commune de Rocbaron",
+        "date": "2025",
+        "locator": "Le retour sur la première récolte indique que le miel de la ferme a été offert dans les colis de Noël aux seniors."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Nucourt",
+    "code": "95459",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "CCAS de Nucourt",
+    "title": "Colis de Noël des aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le 19 décembre 2015, les aînés ont reçu un colis de produits après une collation organisée par le CCAS. Le volume de colis n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://nucourt.fr/wp-content/uploads/2023/02/nucourt-com-info-83.pdf#page=7",
+        "title": "Nucourt Com-Info, n° 83, p. 7",
+        "publisher": "Commune de Nucourt",
+        "date": "2016",
+        "locator": "Le bulletin confirme la remise effective de colis de bons produits à l’issue du rendez-vous."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Chanteloup-les-Vignes",
+    "code": "78138",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Ville de Chanteloup-les-Vignes, réseau Ville Solidaire",
+    "title": "Distribution alimentaire Ville Solidaire",
+    "year": 2025,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 400,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles, seniors et étudiants de la commune",
+    "note": "Environ 400 colis alimentaires ont été distribués le 5 novembre 2025. La Ville a mobilisé son réseau Ville Solidaire ; la Région Île-de-France a financé l’opération. Cette distribution n’est pas celle des colis de Noël aux seniors mi-décembre.",
+    "sources": [
+      {
+        "url": "https://chanteloup-les-vignes.fr/sites/chanteloup-les-vignes/files/document/infoloup66_web.pdf#page=13",
+        "title": "InfoLoup n° 66, novembre-décembre 2025, p. 13",
+        "publisher": "Ville de Chanteloup-les-Vignes",
+        "date": "2025-11",
+        "locator": "La page récapitule la remise du 5 novembre ; l’éditorial donne près de 400 colis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

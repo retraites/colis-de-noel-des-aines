@@ -1,0 +1,271 @@
+[
+  {
+    "city": "Canly",
+    "code": "60125",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Commune de Canly",
+    "title": "Colis gourmands de fin d’année remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 78,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers de Canly comptant au moins une personne de 70 ans ou plus.",
+    "note": "Le bulletin communal atteste la remise du 2 décembre 2023 à 78 foyers. Le ballotin de chocolats et le bon d’achat accompagnaient le colis gourmand et ne sont pas ajoutés au décompte. Le procès-verbal du 24 novembre 2023 indiquait 82 foyers attributaires avant la remise.",
+    "sources": [
+      {
+        "url": "https://www.canly.fr/wp-content/uploads/2024/04/Canly_Info_2023_2024_103_sans_cadre-WEB.pdf#page=10",
+        "title": "Canly’Infos 2023/2024",
+        "publisher": "Commune de Canly",
+        "date": null,
+        "locator": "P. 10, « Colis de nos Aînés »."
+      },
+      {
+        "url": "https://www.canly.fr/wp-content/uploads/2025/01/proces-verbal-du-24-novembre-2023.pdf#page=3",
+        "title": "Procès-verbal du conseil municipal du 24 novembre 2023",
+        "publisher": "Commune de Canly",
+        "date": "2023-11-24",
+        "locator": "P. 3–4, délibérations sur les colis, chocolats et bons."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Versailles",
+    "code": "78646",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS de Versailles",
+    "title": "Ballotins de chocolats de fin d’année remis aux aînés à domicile",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 267,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés versaillais qui ne pouvaient pas venir au repas du maire et l’avaient signalé ou étaient suivis par le CCAS.",
+    "note": "Le rapport 2022 indique 267 ballotins et, distinctement, 54 plateaux pour les établissements. Il confirme les livraisons à domicile par les agents du CCAS. Les 54 plateaux et les convives ne sont pas ajoutés au nombre de ballotins.",
+    "sources": [
+      {
+        "url": "https://www.versailles.fr/fileadmin/www.versailles.fr/MEDIA/solidarites_sante/Rapport_d_activite_CCAS_2022.pdf#page=58",
+        "title": "Rapport d’activité du CCAS 2022",
+        "publisher": "CCAS de Versailles",
+        "date": null,
+        "locator": "P. 58, « Les chocolats en chiffres », rubrique fêtes de fin d’année."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Nîmes",
+    "code": "30189",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Ville de Nîmes",
+    "title": "Boîtes de chocolats de Noël offertes aux aînés à Serre Cavalier",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du centre de gérontologie Serre Cavalier.",
+    "note": "Le CHU atteste la remise d’une boîte à chaque résident par les élus le 8 décembre 2025. Le nombre de boîtes n’est pas publié. Le programme municipal annonçait 16 établissements ; cette fiche ne confirme nommément que Serre Cavalier.",
+    "sources": [
+      {
+        "url": "https://chu-nimes.fr/actualites/douce-attention-pour-residents",
+        "title": "Une douce attention pour les résidents",
+        "publisher": "CHU de Nîmes",
+        "date": "2025-12-08",
+        "locator": "Article daté du 8 décembre 2025, deuxième et troisième paragraphes."
+      },
+      {
+        "url": "https://www.nimes.fr/espace-presse/nimes-offre-un-noel-enchanteur-et-festif-pour-tous-1",
+        "title": "Nîmes offre un Noël enchanteur et festif pour tous",
+        "publisher": "Ville de Nîmes",
+        "date": null,
+        "locator": "Programme des chocolats de Noël, 8, 10, 11 et 12 décembre 2025."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Canly",
+    "code": "60125",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Commune de Canly",
+    "title": "Colis gourmands de Noël remis aux aînés à domicile",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 72,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Canly ; aucun seuil indépendant indiqué pour ce colis.",
+    "note": "Le bulletin confirme que 72 foyers ont reçu un colis de produits gastronomiques à domicile le 10 décembre 2022. Un ballotin et un bon d’achat accompagnaient ce colis sans être décomptés séparément.",
+    "sources": [
+      {
+        "url": "https://www.canly.fr/wp-content/uploads/2024/10/Canly_Info__2022-2023_web.pdf#page=7",
+        "title": "Canly’Infos 2022/2023",
+        "publisher": "Commune de Canly",
+        "date": null,
+        "locator": "P. 7, « Colis de nos Aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Mialet",
+    "code": "30168",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune de Mialet",
+    "title": "Colis gourmands de Noël remis aux aînés à domicile",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Mialet (Gard), seuil d’âge non indiqué.",
+    "note": "Le bulletin de janvier 2021 revient sur la livraison municipale de plus de 100 colis à domicile le samedi 19 décembre 2020. Les produits ont été élaborés localement ; le total exact et le détail du contenu ne sont pas publiés. Le bulletin indique que quelques destinataires ont choisi de faire don de leur colis.",
+    "sources": [
+      {
+        "url": "https://www.mialet.fr/wp-content/uploads/2021/04/Mialet-BM-2.pdf#page=3",
+        "title": "Mialet et ses hameaux n° 2, janvier 2021",
+        "publisher": "Commune de Mialet",
+        "date": null,
+        "locator": "P. 3, « Le colis de Noël »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Grimaud",
+    "code": "83068",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Grimaud",
+    "title": "Ballotins de Noël remis aux aînés en maison de retraite",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de la maison de retraite.",
+    "note": "Le magazine confirme que des ballotins de chocolats ont été remis à chaque résident lors du spectacle du 16 décembre 2014, y compris des chocolats sans sucre. Aucun total n’est indiqué. Les autres colis et le repas mentionnés par le CCAS ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.mairie-grimaud.fr/fr/revues_municipale/pdf/revue-150115-120844hiver-2014-2015.pdf#page=15",
+        "title": "Magazine municipal de Grimaud, hiver 2014–2015",
+        "publisher": "Commune de Grimaud",
+        "date": null,
+        "locator": "PDF p. 15, « Social et Jeunesse », rétrospective 2014."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Pérols",
+    "code": "34198",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "Commune de Pérols",
+    "title": "Paniers garnis de Noël distribués aux aînés",
+    "year": 2008,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 200,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Pérols, avec des paniers pour personnes seules et pour couples.",
+    "note": "Le journal municipal atteste 200 paniers distribués le 11 décembre 2008 et donne des exemples du contenu : saumon fumé, magret, foie gras et chocolats. Le chiffre de plus de 300 concerne les personnes et non le nombre de paniers.",
+    "sources": [
+      {
+        "url": "https://manualzilla.com/doc/6521485/a-propos-n%C2%B02---mairie-de-perols",
+        "title": "À Propos n° 2, journal municipal de Pérols, janvier–mars 2009",
+        "publisher": "Commune de Pérols",
+        "date": null,
+        "locator": "P. 27, « Noël pour nos seniors » (édition municipale reproduite en texte intégral)."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Le Burgaud",
+    "code": "31093",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS du Burgaud",
+    "title": "Colis gourmands de Noël livrés aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 34,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans.",
+    "note": "Le bulletin municipal atteste 34 colis gourmands livrés à domicile par le CCAS et montre le panier alimentaire. La convocation du 13 octobre 2020 identifie l’opération de Noël.",
+    "sources": [
+      {
+        "url": "https://mairie-le-burgaud.fr/_resource/Bulletin%20municipal%20web_2021.pdf?download=true#page=7",
+        "title": "Bulletin municipal du Burgaud, 2021",
+        "publisher": "Commune du Burgaud",
+        "date": null,
+        "locator": "PDF p. 7, rubrique « Vie communale – CCAS », rétrospective 2020."
+      },
+      {
+        "url": "https://mairie-le-burgaud.fr/_content/actualites-copie.pdf#page=1",
+        "title": "Convocation du conseil d’administration du CCAS du 13 octobre 2020",
+        "publisher": "CCAS du Burgaud",
+        "date": "2020-10-05",
+        "locator": "PDF p. 1, premier point à l’ordre du jour : colis de Noël."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

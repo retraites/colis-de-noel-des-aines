@@ -1,0 +1,250 @@
+[
+  {
+    "city": "Boos",
+    "code": "76116",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS de Boos",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 302,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus",
+    "note": "Remise le 6 décembre 2024 : 145 colis couples et 157 colis simples.",
+    "sources": [
+      {
+        "url": "https://www.mairie-boos.com/actualites/elementor-11455/",
+        "title": "Le CCAS a remis les colis aux séniors",
+        "publisher": "Commune de Boos",
+        "date": null,
+        "locator": "Le bilan décrit le contenu festif et indique 302 colis effectivement distribués."
+      }
+    ],
+    "canalRecherche": "publication municipale"
+  },
+  {
+    "city": "Boos",
+    "code": "76116",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS de Boos",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "Le compte rendu est daté du 8 décembre 2025 dans les métadonnées et la liste des actualités ; quantité non précisée.",
+    "sources": [
+      {
+        "url": "https://www.mairie-boos.com/actualites/remise-des-colis-de-noel-aux-seniors/",
+        "title": "Remise des colis de Noël aux Séniors",
+        "publisher": "Commune de Boos",
+        "date": "2025-12-08",
+        "locator": "La mairie rapporte la remise de paniers contenant des douceurs festives."
+      }
+    ],
+    "canalRecherche": "publication municipale"
+  },
+  {
+    "city": "Surtauville",
+    "code": "27623",
+    "dept": "27",
+    "region": "Normandie",
+    "org": "Commune de Surtauville",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La commune confirme le dispositif de Noël 2025 en le reconduisant en juin 2026 ; l’effectif mentionné concerne 2026.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/795551fbb22285a7bd089a27c0e1c525",
+        "title": "Procès-verbal du conseil municipal du 5 juin 2026",
+        "publisher": "Commune de Surtauville",
+        "date": "2026-06-05",
+        "locator": "La délibération décrit la formule réalisée lors de l’arbre de Noël 2025, avec un fournisseur de colis gourmands."
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Brunoy",
+    "code": "91114",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "CCAS de Brunoy",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 904,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 75 ans et plus",
+    "note": "Les 82 livraisons à domicile sont comprises dans les 904.",
+    "sources": [
+      {
+        "url": "https://www.brunoy.fr/wp-content/uploads/2025/10/PV-CA-CCAS-11-02-25.pdf#page=6",
+        "title": "Procès-verbal du conseil d’administration du CCAS du 11 février 2025",
+        "publisher": "CCAS de Brunoy",
+        "date": "2025-02-11",
+        "locator": "Le bilan de 2024 chiffre exactement les colis remis aux seniors."
+      }
+    ],
+    "canalRecherche": "procès-verbal du CCAS"
+  },
+  {
+    "city": "Briis-sous-Forges",
+    "code": "91111",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "CCAS et commune de Briis-sous-Forges",
+    "title": "Colis gourmands des fêtes pour les aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 400,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés choisissant la formule colis",
+    "note": "Le bulletin donne un ordre de grandeur inférieur à 400 ; le nombre exact n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.briis.fr/wp-content/uploads/2025/02/BM116%E2%80%A2decembre2024.pdf#page=17",
+        "title": "Briis Infos n°116, décembre 2024",
+        "publisher": "Commune de Briis-sous-Forges",
+        "date": null,
+        "locator": "Le bulletin confirme la distribution de près de 400 colis gourmands, distincts des quelque 140 convives du repas."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Routot",
+    "code": "27500",
+    "dept": "27",
+    "region": "Normandie",
+    "org": "CCAS de Routot",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "La mairie mentionne 195 colis préparés, sans total final des remises ; les confiseries de l’école constituent une action distincte.",
+    "sources": [
+      {
+        "url": "https://www.routot.fr/colis-de-noel/",
+        "title": "Colis de Noël",
+        "publisher": "Commune de Routot",
+        "date": "2021-12-19",
+        "locator": "Le bilan municipal indique la distribution en cours de colis composés de produits gourmands du commerce local."
+      }
+    ],
+    "canalRecherche": "publication municipale"
+  },
+  {
+    "city": "Le Tréport",
+    "code": "76711",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune du Tréport",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus selon le marché 2026",
+    "note": "Premières remises confirmées en mairie début décembre. Plus de mille aînés sont concernés, sans nombre final de colis. Le marché 2026 précise que les coffrets sont alimentaires.",
+    "sources": [
+      {
+        "url": "https://www.ville-le-treport.fr/#cff_560205094046986_1218155640545377",
+        "title": "Première distribution du colis de Noël des aînés",
+        "publisher": "Commune du Tréport",
+        "date": null,
+        "locator": "Le site officiel affiche la publication municipale attestant la première remise. Lien d’origine : https://www.facebook.com/560205094046986/posts/1218155640545377"
+      }
+    ],
+    "canalRecherche": "publication municipale"
+  },
+  {
+    "city": "Boos",
+    "code": "76116",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS de Boos",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 289,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune ayant choisi le colis",
+    "note": "Décompte : 139 colis pour les couples et 150 pour les personnes seules. Le programme communal annonçait la remise du colis gourmand le 4 décembre.",
+    "sources": [
+      {
+        "url": "https://www.mairie-boos.com/actualites/le-colis-de-noel-remis-aux-aines/",
+        "title": "Le colis de Noël remis aux Aînés",
+        "publisher": "Commune de Boos",
+        "date": "2026-12-07",
+        "locator": "Le bilan municipal daté du 7 décembre confirme 289 colis remis par le CCAS ; la nature gourmande est précisée dans le programme de la commune."
+      }
+    ],
+    "canalRecherche": "publication municipale"
+  }
+]

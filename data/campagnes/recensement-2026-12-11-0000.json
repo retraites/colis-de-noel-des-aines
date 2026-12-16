@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Charny",
+    "code": "77095",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Charny",
+    "title": "Colis de Noël du CCAS",
+    "year": 2013,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Le bulletin de mars 2014 rend compte de la distribution des fêtes précédentes et montre un colis avec des produits alimentaires, notamment des bocaux et des biscuits. Le total n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.charny77.fr/wp-content/uploads/2016/02/n%C2%B0-77-Mars-2014.pdf#page=19",
+        "title": "Regards sur Charny n°77",
+        "publisher": "Commune de Charny",
+        "date": null,
+        "locator": "p. 19, « Distribution des colis du C.C.A.S. »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Charny",
+    "code": "77095",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Charny",
+    "title": "Colis de Noël aux aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Le bulletin de mars 2016 revient sur la distribution et montre les colis de Noël du CCAS, notamment des bocaux, des biscuits et des chocolats. Le total n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.charny77.fr/wp-content/uploads/2016/03/Regards-sur-Charny-83.pdf#page=15",
+        "title": "Regards sur Charny n°83",
+        "publisher": "Commune de Charny",
+        "date": null,
+        "locator": "pp. 14–15, « Distribution des colis aux Aînés »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Charny",
+    "code": "77095",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Charny",
+    "title": "Colis de Noël aux aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Le bulletin de mars 2018 rapporte la tournée du CCAS le samedi 16 décembre 2017 et montre le colis pour deux personnes, avec notamment des bocaux alimentaires. Le total n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.charny77.fr/wp-content/uploads/2018/03/Regards-sur-Charny-n%C2%B089-Mars-2018.pdf#page=12",
+        "title": "Regards sur Charny n°89",
+        "publisher": "Commune de Charny",
+        "date": null,
+        "locator": "p. 12, « Distribution des colis aux Aînés »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Péronne",
+    "code": "80620",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "Ville et CCAS de Péronne",
+    "title": "Colis de fin d’année aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1041,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 70 ans et plus",
+    "note": "Le magazine municipal rapporte 1 041 colis distribués, dont 145 livrés à domicile. Il mentionne aussi des remises en EHPAD ; elles ne sont pas ajoutées au total. L’opération solidaire destinée aux familles est distincte.",
+    "sources": [
+      {
+        "url": "https://www.ville-peronne.fr/sites/default/files/peronnelemagndeg8-mars2023.pdf#page=6",
+        "title": "Péronne le mag n°8 (mars 2023)",
+        "publisher": "Ville de Péronne",
+        "date": null,
+        "locator": "p. 6, « La distribution du colis de fin d’année aux aînés »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Rogny-les-Sept-Écluses",
+    "code": "89324",
+    "dept": "89",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Rogny-les-Sept-Écluses",
+    "title": "Colis de Noël aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 149,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 70 ans et plus",
+    "note": "Les conseillers municipaux ont distribué 149 colis en décembre 2024. Le bulletin illustre les colis avec des produits alimentaires et des bouteilles, distinctement des cadeaux de l’école.",
+    "sources": [
+      {
+        "url": "https://www.rogny-les-7-ecluses.fr/media/2025.pdf#page=27",
+        "title": "Bulletin municipal 2025",
+        "publisher": "Commune de Rogny-les-Sept-Écluses",
+        "date": null,
+        "locator": "p. 27, « Le Noël de nos aînés »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

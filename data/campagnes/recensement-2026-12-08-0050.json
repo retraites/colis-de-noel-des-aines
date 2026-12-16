@@ -1,0 +1,250 @@
+[
+  {
+    "city": "Chanonat",
+    "code": "63084",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Chanonat",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Paniers de douceurs locales distribués par l’équipe municipale et le CCAS, dans le contexte sanitaire de 2020.",
+    "sources": [
+      {
+        "url": "https://www.chanonat.fr/images/journal-88.pdf#page=16",
+        "title": "Les Nouvelles de Chanonat nº 88, p. 16",
+        "publisher": "Commune de Chanonat",
+        "date": null,
+        "locator": "Article de bilan : paniers composés puis distribués."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Chanonat",
+    "code": "63084",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Chanonat",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus ayant choisi le colis",
+    "note": "Distribution de décembre 2022 attestée. Pas de quantité indiquée.",
+    "sources": [
+      {
+        "url": "https://www.chanonat.fr/images/Journal-92.pdf#page=9",
+        "title": "Les Nouvelles de Chanonat nº 92, juin 2023, p. 9",
+        "publisher": "Commune de Chanonat",
+        "date": null,
+        "locator": "Bilan municipal : colis confectionnés et distribués en décembre 2022."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Chanonat",
+    "code": "63084",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Chanonat",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus ayant choisi le colis",
+    "note": "Distribution à domicile avant Noël. Le bilan mentionne 74 personnes ayant choisi le colis et ne donne pas un décompte séparé des unités.",
+    "sources": [
+      {
+        "url": "https://www.chanonat.fr/images/93.pdf#page=15",
+        "title": "Les Nouvelles de Chanonat nº 93, mai 2024, p. 15",
+        "publisher": "Commune de Chanonat",
+        "date": null,
+        "locator": "Le CCAS a livré à domicile des colis gourmands de produits régionaux avant Noël, lors de la campagne 2023–2024."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bressolles",
+    "code": "03040",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Bressolles",
+    "title": "Colis gourmands de fin d’année",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 47,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 70 ans n’ayant pas participé au repas",
+    "note": "Le décompte est distinct des chocolats remis à huit personnes en maison de retraite.",
+    "sources": [
+      {
+        "url": "https://www.mairiebressolles.fr/userfile/fichier-telechargement/1648460452-Bulletin-municipal-2020.pdf#page=8",
+        "title": "Bulletin municipal de Bressolles 2020, p. 8",
+        "publisher": "Commune de Bressolles (Allier)",
+        "date": null,
+        "locator": "Bilan de fin d’année 2019 : 47 colis gourmands distribués."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bressolles",
+    "code": "03040",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Bressolles",
+    "title": "Colis gourmands de fin d’année",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 66,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas",
+    "note": "Le bilan distingue le repas du 4 décembre 2022 et la remise de colis gourmands.",
+    "sources": [
+      {
+        "url": "https://www.mairiebressolles.fr/userfile/fichier-telechargement/1699887655-Bulletin-2022.pdf#page=7",
+        "title": "Bulletin municipal de Bressolles 2023, p. 7",
+        "publisher": "Commune de Bressolles (Allier)",
+        "date": null,
+        "locator": "Bilan 2022 du CCAS : 66 colis gourmands distribués."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bressolles",
+    "code": "03040",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Bressolles",
+    "title": "Colis gourmands de fin d’année",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 61,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas pu participer au repas",
+    "note": "61 colis gourmands distribués, en plus de quatre ballotins de chocolats portés en EHPAD.",
+    "sources": [
+      {
+        "url": "https://www.mairiebressolles.fr/userfile/fichier-telechargement/1707902783-bulletin-municipal-2024.pdf#page=8",
+        "title": "Bulletin municipal de Bressolles 2024, p. 8",
+        "publisher": "Commune de Bressolles (Allier)",
+        "date": null,
+        "locator": "Bilan 2023 du CCAS distinguant précisément les colis et les ballotins."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Travaillan",
+    "code": "84134",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Travaillan",
+    "title": "Valisettes gourmandes de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 90,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Remise par les élus avant Noël 2018 ; colis de produits alimentaires dont chocolats et vins.",
+    "sources": [
+      {
+        "url": "https://www.travaillan.fr/images/icagenda/files/skm-c30818122712160.pdf#page=4",
+        "title": "Bulletin municipal de Travaillan nº 94, janvier 2019, p. 4",
+        "publisher": "Commune de Travaillan",
+        "date": null,
+        "locator": "Le bulletin indique précisément 90 colis distribués aux aînés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Crêts en Belledonne",
+    "code": "38439",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Crêts en Belledonne",
+    "title": "Colis de Noël gourmands des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remis le 17 décembre 2022 en salle, puis à domicile et en EHPAD. Environ 80 pour le porte-à-porte seulement, pas de total consolidé.",
+    "sources": [
+      {
+        "url": "https://www.cretsenbelledonne.fr/sites/default/files/journal/EDC21%20web_compressed.pdf#page=11",
+        "title": "L’écho des Crêts nº 21, rubrique Vie locale, p. 11",
+        "publisher": "Commune de Crêts en Belledonne",
+        "date": null,
+        "locator": "Le bulletin rétrospectif indique la date de remise, le caractère alimentaire et le sous-total à domicile."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

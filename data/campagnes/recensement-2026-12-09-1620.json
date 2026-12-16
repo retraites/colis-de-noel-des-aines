@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Saint-Lyé-la-Forêt",
+    "code": "45289",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Saint-Lyé-la-Forêt",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans inscrits sur les listes électorales",
+    "note": "Le bulletin de janvier 2021 confirme que les aînés ont reçu un colis de fêtes préparé avec l’épicerie Le Petit Marché et la boulangerie. Le nombre de colis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://mairie-saint-lye-la-foret.fr/wp-content/uploads/sites/479/2021/01/Bulletin-janvier-2021.pdf#page=4",
+        "title": "Bulletin municipal de Saint-Lyé-la-Forêt, janvier 2021",
+        "publisher": "Commune de Saint-Lyé-la-Forêt",
+        "date": "2021-01",
+        "locator": "Retour sur Noël 2020 : colis effectivement offerts aux aînés et commerces alimentaires partenaires."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Urcerey",
+    "code": "90098",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune d’Urcerey",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 25,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "La commune a remis 25 colis gourmands composés de produits locaux. Les 33 repas servis séparément à d’autres aînés ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/social/2025/12/23/33-repas-et-25-colis-pour-les-anciens",
+        "title": "33 repas et 25 colis pour les anciens",
+        "publisher": "L’Est Républicain",
+        "date": "2025-12-23",
+        "locator": "Le reportage atteste la distribution des 25 colis, leur composition et l’organisation communale."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Saint-Nabord",
+    "code": "88429",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Saint-Nabord",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 520,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 71 ans et plus qui n’ont pas participé au repas",
+    "note": "Le bulletin municipal confirme 520 paniers de produits locaux distribués en décembre 2024 par les élus. Ils contenaient des produits salés et sucrés.",
+    "sources": [
+      {
+        "url": "https://www.saint-nabord.fr/UserFiles/File/gazette-pdf/2025/bulletin-anneee-2024.pdf#page=39",
+        "title": "Bulletin municipal de Saint-Nabord, année 2024",
+        "publisher": "Commune de Saint-Nabord",
+        "date": "2025",
+        "locator": "Page 39 : bilan, quantité remise et nature des denrées."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Diconne",
+    "code": "71175",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Diconne",
+    "title": "Colis de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La commune a distribué des colis de Noël aux aînés le 6 décembre 2026. Le message municipal qui les accompagnait précise qu’ils contenaient principalement des produits locaux. Le nombre remis n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://mairie-diconne.fr/",
+        "title": "Page locale du dimanche 6 décembre 2026",
+        "publisher": "Commune de Diconne",
+        "date": "2026-12-06",
+        "locator": "La page locale du 6 décembre 2026 relate la distribution et reproduit le message municipal sur la composition."
+      }
+    ],
+    "canalRecherche": "Site communal"
+  }
+]

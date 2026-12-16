@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Montagny",
+    "code": "73161",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Montagny (Savoie)",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus de la commune",
+    "note": "À Noël 2021, la commune a remis aux aînés des colis de produits gourmands d’artisans locaux. Le repas du 7 décembre, organisé par le Club du Soleil, est distinct. Le bulletin ne donne pas de nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.montagny-tarentaise.com/wp-content/uploads/2023/11/Montagny-Infos-janvier-2022.pdf#page=8",
+        "title": "Montagny Infos, janvier 2022",
+        "publisher": "Commune de Montagny (Savoie)",
+        "date": null,
+        "locator": "Page 8, Focus 2021 : composition et remise effective distincte du repas."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Vauhallan",
+    "code": "91635",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Vauhallan",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans absents au banquet",
+    "note": "Les membres du CCAS et les élus ont remis à domicile des colis gourmands le 13 décembre 2025. Ils contenaient notamment des pâtés, des plats cuisinés et des confiseries. La collecte distincte de boîtes solidaires n’est pas comprise.",
+    "sources": [
+      {
+        "url": "https://www.vauhallan.fr/vauhallan/fichiers/mag_vauhallan_n11.pdf#page=8",
+        "title": "Vauhallan Mag’ n° 11, avril 2026",
+        "publisher": "Commune de Vauhallan",
+        "date": null,
+        "locator": "Rubrique Social / CCAS : remise datée et contenu."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Vauhallan",
+    "code": "91635",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Vauhallan",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans absents au banquet",
+    "note": "Le bulletin confirme la remise de colis gourmands le 14 décembre 2024 par les élus et le CCAS. Le banquet du 12 janvier 2025 et l’opération solidaire à Igny du 18 décembre 2024 sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.vauhallan.fr/vauhallan/fichiers/mag_vauhallan_n9.pdf#page=7",
+        "title": "Vauhallan Mag’ n° 9, juin 2025",
+        "publisher": "Commune de Vauhallan",
+        "date": null,
+        "locator": "Page 7 : remise et date précisées."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Oppède",
+    "code": "84086",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune et CCAS d’Oppède",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin municipal de février-mars 2021 confirme que le repas de Noël 2020 des aînés a été remplacé par des colis gourmands. Il ne donne pas de nombre remis.",
+    "sources": [
+      {
+        "url": "https://www.oppede.fr/userfile/fichier-telechargement/1621237331-ECHO-FEV-2021-WEB.pdf#page=1",
+        "title": "L’Écho d’Oppède, février-mars 2021",
+        "publisher": "Commune d’Oppède",
+        "date": null,
+        "locator": "Éditorial : bilan du remplacement du repas de Noël par un colis gourmand."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Mamoudzou",
+    "code": "97611",
+    "dept": "976",
+    "region": "Mayotte",
+    "org": "CCAS de Mamoudzou",
+    "title": "Colis alimentaires de Ramadan",
+    "year": 2019,
+    "family": "festif-solidaire",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 60 ans en situation de précarité",
+    "note": "Le CCAS a entamé ses remises de colis alimentaires du 21 au 24 mai 2019. Le reportage publié pendant la distribution évoque plus de 140 bénéficiaires pour la semaine complète, sans donner de bilan final des colis remis.",
+    "sources": [
+      {
+        "url": "https://www.mayottehebdo.com/actualite/dossier/ramadan-des-colis-alimentaires-pour-les-personnes-agees/",
+        "title": "Ramadan : des colis alimentaires pour les personnes âgées",
+        "publisher": "Mayotte Hebdo",
+        "date": "2019-05-22",
+        "locator": "L’article distingue les premiers bénéficiaires déjà servis des remises prévues et détaille les denrées."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

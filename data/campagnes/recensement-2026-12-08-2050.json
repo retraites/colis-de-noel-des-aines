@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Tourville-la-Rivière",
+    "code": "76705",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS de Tourville-la-Rivière",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 330,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 63 ans",
+    "note": "Près de 330 colis remis les 10 et 11 décembre 2019, avec produits festifs. Le banquet du 7 décembre, auquel ont participé 200 personnes, est distinct.",
+    "sources": [
+      {
+        "url": "https://cities.reseaudesvilles.fr/cities/345/documents/abhc4hfqycl9k4j.pdf#page=12",
+        "title": "Tourville magazine nº 90, janvier-février 2020, p. 12",
+        "publisher": "Commune de Tourville-la-Rivière",
+        "date": "2020-01",
+        "locator": "Le magazine municipal confirme le nombre approximatif, les dates de la campagne et la composition des colis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Amboise",
+    "code": "37003",
+    "dept": "37",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS d’Amboise",
+    "title": "Colis alimentaires d’urgence du CCAS",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 6,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes en précarité alimentaire temporaire",
+    "note": "Le dispositif a commencé le 1er octobre 2024. Six colis ont été remis jusqu’au 31 décembre. Les chèques et l’accès à l’épicerie sont distincts.",
+    "sources": [
+      {
+        "url": "https://publication-actes.fr/OpenData/263700197/Deliberation/2025/46421/0c4e1752a576e85c9c3619b07a634c0c4cbace3840eb276af6d3e951a4051a1b.pdf#page=12",
+        "title": "Rapport d’orientations budgétaires 2025 du CCAS d’Amboise, p. 12",
+        "publisher": "CCAS d’Amboise",
+        "date": "2025",
+        "locator": "Le bilan du lancement donne six colis effectivement distribués en 2024."
+      }
+    ],
+    "canalRecherche": "Rapport officiel du CCAS"
+  },
+  {
+    "city": "Thury-en-Valois",
+    "code": "60637",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Thury-en-Valois",
+    "title": "Colis d’aide alimentaire du CCAS",
+    "year": 2022,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles de la commune ayant besoin d’aide",
+    "note": "Le bulletin de juin dresse le bilan des remises à trois familles. Il ne chiffre pas les colis et distingue les bons d’achat de Pâques.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/c88708d2a2086f136dc821bd2f656c2a",
+        "title": "Bulletin municipal nº 04, juin 2022, rubrique CCAS",
+        "publisher": "Commune de Thury-en-Valois",
+        "date": "2022-06",
+        "locator": "Le bulletin confirme la distribution de colis alimentaires aux familles et le rôle du CCAS."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal archivé"
+  },
+  {
+    "city": "Sainte-Sigolène",
+    "code": "43224",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Sainte-Sigolène",
+    "title": "Colis alimentaires d’urgence du CCAS",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Ménages en difficulté",
+    "note": "Huit colis alimentaires d’urgence sont rapportés dans les décisions prises par délégation au conseil du 4 avril 2024. Ce décompte ponctuel n’est pas un total annuel.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/b055027d2b53e6e1b294f15e0f67392b",
+        "title": "Procès-verbal du conseil d’administration du CCAS du 4 avril 2024",
+        "publisher": "CCAS de Sainte-Sigolène",
+        "date": "2024-04-04",
+        "locator": "Le bilan des décisions par délégation atteste huit colis distribués avant la séance, hors bon d’urgence pour le carburant."
+      }
+    ],
+    "canalRecherche": "Procès-verbal du CCAS archivé"
+  }
+]

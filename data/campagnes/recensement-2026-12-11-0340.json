@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Ham",
+    "code": "80410",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Ham",
+    "title": "Colis de Noël de produits locaux",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 800,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Public accompagné par la Ville et son CCAS",
+    "note": "Le conseil municipal présente le bilan 2023 : plus de 800 colis de Noël garnis de produits locaux ont été distribués. Les bons d’achat et le repas des aînés sont des actions distinctes. Le total exact de colis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://ville-ham.fr/wp-content/uploads/2019/02/PV-20240318.pdf#page=19",
+        "title": "Procès-verbal du conseil municipal du 18 mars 2024",
+        "publisher": "Commune de Ham",
+        "date": "2024-03-18",
+        "locator": "Page 19, bilan Solidarités 2023 avec nombre remis et composition"
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Lugrin",
+    "code": "74154",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Lugrin",
+    "title": "Colis gastronomiques de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 160,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Lugrinois de 70 ans et plus inscrits sur les listes électorales",
+    "note": "Le bulletin municipal 2021 confirme que 160 colis gastronomiques ont été remis en mairie avant Noël 2020 après l’annulation du repas. Les douceurs apportées en établissement ne sont pas ajoutées au total.",
+    "sources": [
+      {
+        "url": "https://data.geopf.fr/annexes/gpu/documents/DU_74154/b66cd7f54d8544cdb0e98bc040dac4de/74154_annexes_B1_20250505.pdf#page=8",
+        "title": "Bulletin municipal de Lugrin 2021",
+        "publisher": "Commune de Lugrin",
+        "date": null,
+        "locator": "Page 15 du bulletin communal reproduit en annexe, bilan des remises"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lugrin",
+    "code": "74154",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Lugrin",
+    "title": "Colis gastronomiques de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 160,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Lugrinois de 70 ans et plus inscrits sur les listes électorales",
+    "note": "Le bulletin 2022 indique que, le repas ayant été annulé pour la deuxième année de suite, 160 colis gastronomiques ont été remis avant Noël 2021 à la mairie. Il relate l’ajout de dessins des enfants aux colis de cette édition.",
+    "sources": [
+      {
+        "url": "https://www.mairie-lugrin.fr/ad_attachment/LUGRIN%20BM%2022.pdf#page=17",
+        "title": "Bulletin municipal de Lugrin 2022",
+        "publisher": "Commune de Lugrin",
+        "date": null,
+        "locator": "Rubrique CCAS, deuxième édition sans repas et décompte des remises"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Prissé",
+    "code": "71360",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Prissé",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui ne participent pas au banquet et souhaitent recevoir un colis",
+    "note": "Le CCAS a remis à domicile des colis alimentaires avec des friandises, fournis par Eymet Village, à l’occasion du repas du 3 décembre 2023. Le nombre remis n’est pas indiqué et la centaine de convives ne constitue pas un décompte de colis.",
+    "sources": [
+      {
+        "url": "https://www.mairie-prisse.fr/static/acd745dc0552ca179914e893a49107ce/bulletin-municipal-119-janvier--24-rectifie-0.pdf#page=16",
+        "title": "Bulletin municipal de Prissé n°119, janvier 2024",
+        "publisher": "Commune de Prissé",
+        "date": "2024-01",
+        "locator": "Page 16, bilan du CCAS : distribution effective et nature alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Prissé",
+    "code": "71360",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Prissé",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui ne participent pas au banquet et souhaitent recevoir un colis",
+    "note": "Le bulletin de janvier 2025 relate le repas du 1er décembre 2024 et les visites à domicile des membres du CCAS pour remettre leurs colis de Noël fournis par Eymet Village aux aînés absents du banquet. Les 105 convives ne sont pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.mairie-prisse.fr/static/96838caf1200ee9bbe55749878b20c40/bulletin-municipal-prisse-nr-1---25-01.pdf#page=16",
+        "title": "Bulletin municipal de Prissé n°120, janvier 2025",
+        "publisher": "Commune de Prissé",
+        "date": "2025-01",
+        "locator": "Page 16, compte rendu du repas de décembre et de la remise de colis à domicile, même fournisseur alimentaire qu’en 2023."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

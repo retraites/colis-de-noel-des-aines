@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Fonsorbes",
+    "code": "31187",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Ville et CCAS de Fonsorbes",
+    "title": "Paniers gourmands des aînés en janvier",
+    "year": 2021,
+    "family": "festif-solidaire",
+    "stage": "distribue",
+    "q": 200,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Fonsorbais de plus de 65 ans non imposables, isolés ou en situation de handicap",
+    "note": "Plus de 200 paniers de produits alimentaires locaux ont été distribués en janvier 2021 à la place du repas annuel des aînés.",
+    "sources": [
+      {
+        "url": "https://www.fonsorbes.fr/wp-content/uploads/2021/04/Le-Fonsorbais-n%C2%B025-Printemps-2021.pdf#page=16",
+        "title": "Le Fonsorbais n° 25, printemps 2021, p. 16",
+        "publisher": "Ville de Fonsorbes",
+        "date": null,
+        "locator": "Le CCAS indique plus de 200 paniers distribués ; la presse d’avril confirme le mois de janvier."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Castelnau-d'Estrétefonds",
+    "code": "31118",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Castelnau-d’Estrétefonds",
+    "title": "Colis gourmands du repas des vétérans",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers d’aînés de 65 ans et plus, absents du repas",
+    "note": "Le bulletin indique que 146 foyers absents du repas du 11 novembre ont pu bénéficier de colis gourmands, sans total distinct des colis remis. Les 177 convives sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.castelnau-estretefonds.fr/wp-content/uploads/2022/01/ECHO-N%C2%B070_janvier_2022_lr.pdf#page=20",
+        "title": "L’Écho de Castelnau, janvier 2022, p. 20",
+        "publisher": "Commune de Castelnau-d’Estrétefonds",
+        "date": null,
+        "locator": "Le bilan du repas sépare les foyers bénéficiaires des convives."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Sancé",
+    "code": "71497",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Sancé et commune de Sancé",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans ayant choisi le colis plutôt que le repas",
+    "note": "Le compte rendu du 11 décembre atteste la remise des colis gourmands lors du week-end festif. Le retrait était prévu le 5 décembre, séparément du repas. Quantité non publiée.",
+    "sources": [
+      {
+        "url": "https://www.macon-infos.com/fr/site-map/164-autour-de-macon/maconnais-nord/51694-sance-un-superbe-moment-place-sous-le-signe-du-partage-et-de-la-magie-de-noel",
+        "title": "Retour sur le week-end festif de Sancé",
+        "publisher": "Mâcon Infos",
+        "date": "2026-12-11",
+        "locator": "Le récit rétrospectif fait état de la remise des colis par le CCAS."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Martres-Tolosane",
+    "code": "31324",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Martres-Tolosane",
+    "title": "Colis de douceurs de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas du 5 décembre",
+    "note": "Le bulletin municipal confirme que les absents du repas ont reçu chez eux un colis de douceurs. Aucun chiffre n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://mairie-martres-tolosane.fr/wp-content/uploads/2025/01/BM_JANVIER-2025-677eb9ea17aab.pdf#page=9",
+        "title": "Bulletin municipal de janvier 2025, p. 9",
+        "publisher": "Commune de Martres-Tolosane",
+        "date": "2025-01",
+        "locator": "Remise à domicile des colis de douceurs confirmée, distincte du repas."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "La Salle",
+    "code": "71494",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commission municipale d’action sociale de La Salle",
+    "title": "Colis gourmands des aînés en décembre",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents du repas",
+    "note": "Après le repas des anciens du 3 décembre, le bulletin relate une distribution de colis gourmands aux personnes qui n’avaient pas pu y participer. Aucun nombre ni date exacte des colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.lasalle71.fr/static/c044499cc044b8a18b4c9185211edbd1/bulletin--25.pdf#page=7",
+        "title": "Bulletin municipal, bilan 2025, p. 7",
+        "publisher": "Commune de La Salle",
+        "date": "2026-01",
+        "locator": "Bilan rétrospectif du CCAS : distribution de colis gourmands en alternative au repas."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,140 @@
+[
+  {
+    "city": "Jouy-Mauvoisin",
+    "code": "78324",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Conseil municipal de Jouy-Mauvoisin",
+    "title": "Colis de gourmandises de Noël remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans selon l’annonce municipale.",
+    "note": "Le bulletin municipal confirme que les aînés réunis à la salle polyvalente le 15 décembre 2024 ont reçu le colis de gourmandises de Noël offert par le conseil municipal. Le buffet consommé sur place était distinct. Ni le nombre de colis ni leur composition précise ne sont indiqués.",
+    "sources": [
+      {
+        "url": "https://jouy-mauvoisin.fr/wp-content/uploads/sites/759/2025/03/BM-155.pdf#page=9",
+        "title": "Bulletin municipal n° 155, Le colis aux aînés",
+        "publisher": "Commune de Jouy-Mauvoisin",
+        "date": null,
+        "locator": "Page 9, retour sur le 15 décembre."
+      },
+      {
+        "url": "https://jouy-mauvoisin.fr/wp-content/uploads/sites/759/2024/10/BM-154TER.pdf#page=7",
+        "title": "Bulletin municipal n° 154",
+        "publisher": "Commune de Jouy-Mauvoisin",
+        "date": null,
+        "locator": "Page 7, annonce du dimanche 15 décembre 2024."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Sermaise",
+    "code": "91593",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Sermaise",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2012,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 112,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de la commune âgés de 70 ans ou plus.",
+    "note": "Le bulletin revient sur les colis de Noël apportés par les conseillers municipaux : 72 colis pour une personne et 40 pour les couples. La rubrique précise que ces colis apportaient de quoi prendre un repas festif ; le repas des anciens en salle est présenté dans une rubrique distincte. L’édition d’avril 2013 revient sur les fêtes de décembre 2012, sans date de remise précise ni composition détaillée.",
+    "sources": [
+      {
+        "url": "https://mairie-sermaise.com/pdf/lemag/lemag-avril-2013.pdf#page=16",
+        "title": "Le Mag, Colis de Noël",
+        "publisher": "Commune de Sermaise",
+        "date": null,
+        "locator": "Avril 2013, page 16."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Nandy",
+    "code": "77326",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Nandy",
+    "title": "Colis alimentaires de Noël remis à domicile aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Nandy ; seuil d’âge non indiqué.",
+    "note": "L’éditorial du bulletin municipal confirme la remise à domicile du colis de Noël aux aînés. La couverture, explicitement consacrée à ces colis, montre un coffret ouvert contenant des produits alimentaires en bocaux et sachets. Nombre de colis, date exacte et composition détaillée non publiés.",
+    "sources": [
+      {
+        "url": "https://www.nandy.fr/wp-content/uploads/2024/11/nandyinfo-204-web_compressed.pdf#page=3",
+        "title": "Nandy Infos n° 204, Éditorial et couverture Colis de Noël des aînés",
+        "publisher": "Commune de Nandy",
+        "date": null,
+        "locator": "Hiver 2020–2021, pages 1 et 3."
+      },
+      {
+        "url": "https://www.nandy.fr/wp-content/uploads/2024/11/nandyinfo-204-web_compressed.pdf#page=1",
+        "title": "Couverture du bulletin Nandy Infos n° 204",
+        "publisher": "Commune de Nandy",
+        "date": null,
+        "locator": "Page 1, photographie du colis alimentaire ouvert."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Chéron",
+    "code": "91540",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Saint-Chéron",
+    "title": "Colis alimentaires de Noël remis par le CCAS aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 486,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Saint-Chéronnais âgés de 70 ans et plus.",
+    "note": "Le bulletin confirme la distribution de 486 colis de Noël le 10 décembre 2022, soit 332 individuels (dont 25 en maison de retraite) et 154 pour les couples. Les élus les ont remis notamment à domicile. La photo montre un colis alimentaire ouvert, avec des produits en bocaux et en bouteille ; le bulletin ne fournit pas de liste détaillée.",
+    "sources": [
+      {
+        "url": "https://saint-cheron.fr/wp-content/uploads/2023/01/202301-SCEB.pdf#page=11",
+        "title": "Saint-Chéron en bref n° 367, Colis de Noël",
+        "publisher": "Commune de Saint-Chéron",
+        "date": null,
+        "locator": "Janvier–février 2023, page 11."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

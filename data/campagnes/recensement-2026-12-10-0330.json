@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Massieux",
+    "code": "01238",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Massieux",
+    "title": "Colis gourmands de fin d’année",
+    "year": 2013,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 120,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants concernés par l’opération",
+    "note": "Le Progrès rapporte en décembre 2013 que le CCAS a distribué 120 colis gourmands à Massieux. Le public exact et la date de remise ne sont pas détaillés dans la partie publique de l’article.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/ain/2013/12/14/120-colis-gourmands-distribues-par-le-centre-communal-d-action-sociale",
+        "title": "120 colis gourmands distribués par le Centre communal d’action sociale",
+        "publisher": "Le Progrès",
+        "date": "2013-12-14",
+        "locator": "Titre de l’article daté et classé dans la rubrique de Massieux : 120 colis distribués par le CCAS."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Pignan",
+    "code": "34202",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "CCAS de Pignan",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 80 ans et plus de la commune",
+    "note": "Le bulletin d’automne 2025 décrit le panier garni alimentaire proposé, et le bulletin d’hiver 2026 confirme les colis distribués par le CCAS en décembre 2025. Les plus de 400 lettres et dessins des élèves ne correspondent pas au nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.pignan.fr/wp-content/uploads/2026/01/Petitpignanais_hiver2026-BD.pdf#page=15",
+        "title": "Le Petit Pignanais, hiver 2026, p. 15",
+        "publisher": "Commune de Pignan",
+        "date": "2026-01",
+        "locator": "Le bilan confirme la remise effective ; le numéro d’automne 2025 documente le panier garni de cette édition."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Pignan",
+    "code": "34202",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "CCAS de Pignan et commune",
+    "title": "Colis gourmands de Noël remis à domicile",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans de la commune",
+    "note": "Le bulletin de l’hiver 2021 confirme les remises à domicile de colis de produits locaux. Le CCAS avait préparé près de 300 colis, mais la source ne donne pas de total final remis.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/pignanais-le-les-pignanais-illuminent-leur-village-p-18-8131304",
+        "title": "Le Petit Pignanais n° 35, hiver 2021, p. 14",
+        "publisher": "Commune de Pignan, bulletin archivé",
+        "date": "2021",
+        "locator": "L’article municipal décrit la distribution commencée à domicile début décembre et le contenu local."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Sablons",
+    "code": "38349",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Sablons (Isère)",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Sablons (Isère)",
+    "note": "Les colis ont été remis en décembre 2021 à la place du repas. Le bulletin décrit notamment des versions sucrées. Il cite 238 colis commandés et 333 bénéficiaires, sans décompte distinct des unités remises.",
+    "sources": [
+      {
+        "url": "https://www.commune-sablons.fr/wp-content/uploads/2022/05/bulletin_sablons_2021_v4.pdf#page=11",
+        "title": "Bulletin municipal de Sablons, année 2021",
+        "publisher": "Commune de Sablons (Isère)",
+        "date": "2022",
+        "locator": "Le bilan du CCAS confirme la distribution de décembre et distingue les variantes sucrées du nombre total commandé."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "L'Horme",
+    "code": "42110",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de L’Horme",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 70,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "En remplacement du spectacle de Noël, la commune a remis 70 paniers gourmands à ses aînés en décembre 2020, comme le rapporte Le Progrès.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2020/12/23/70-paniers-gourmands-pour-les-aines",
+        "title": "70 paniers gourmands pour les aînés",
+        "publisher": "Le Progrès",
+        "date": "2020-12-23",
+        "locator": "L’article et sa légende municipale attestent les remises effectives par l’adjointe au maire."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

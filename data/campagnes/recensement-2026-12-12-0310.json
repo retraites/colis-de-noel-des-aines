@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Orchies",
+    "code": "59449",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune d’Orchies",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin rétrospectif indique que les élus et agents ont remis en mairie un colis gourmand à Noël 2024. Aucun nombre ni détail de composition indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ville-orchies.fr/wp-content/uploads/2025/02/BM-FEVRIER2025.pdf#page=21",
+        "title": "Bulletin municipal de février 2025",
+        "publisher": "Commune d’Orchies",
+        "date": "2025-02",
+        "locator": "p. 21, tribune de la majorité, retour sur les fêtes"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Échillais",
+    "code": "17146",
+    "dept": "17",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS d’Échillais",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le procès-verbal du 4 janvier 2023 atteste les remises par les conseillers et plus de 300 bénéficiaires, pas un nombre de colis. Le PV du 16 novembre 2022 décrit la formule des paniers gourmands ; la tournée était organisée à partir du 17 décembre.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/dd2c01a4110b2a07f71923b8019bf089",
+        "title": "Procès-verbal du conseil municipal du 4 janvier 2023",
+        "publisher": "Commune d’Échillais",
+        "date": "2023-01-04",
+        "locator": "Questions diverses : bilan des colis aux aînés"
+      }
+    ],
+    "canalRecherche": "procès-verbaux municipaux"
+  },
+  {
+    "city": "Boisset-et-Gaujac",
+    "code": "30042",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Municipalité et CCAS de Boisset-et-Gaujac",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 199,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’au moins 70 ans ne participant pas au repas",
+    "note": "199 colis réellement remis du 12 au 16 décembre 2022, en permanence ou à domicile selon la mobilité. Les élus et le CCAS ont assuré la distribution ; les produits venaient d’un commerce local.",
+    "sources": [
+      {
+        "url": "https://boissetetgaujac.fr/wp-content/uploads/2023/03/Pb-n%C2%B025-mars-2023.pdf#page=7",
+        "title": "Le Petit Boissetain n°25",
+        "publisher": "Commune de Boisset-et-Gaujac",
+        "date": "2023-03",
+        "locator": "p. 7, « Colis des aînés »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Boisset-et-Gaujac",
+    "code": "30042",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Municipalité et CCAS de Boisset-et-Gaujac",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 213,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "213 coffrets confectionnés par La Quercynoise Maison Occitane ont été distribués par le CCAS dans la salle du conseil, du 19 au 21 décembre 2023.",
+    "sources": [
+      {
+        "url": "https://boissetetgaujac.fr/wp-content/uploads/2024/03/petit-boissetain-28-mars-2024.pdf#page=6",
+        "title": "Le Petit Boissetain n°28",
+        "publisher": "Commune de Boisset-et-Gaujac",
+        "date": "2024-03",
+        "locator": "p. 6, « 213 colis ont été distribués aux Aînés »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Galmier",
+    "code": "42222",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Galmier",
+    "title": "Colis de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 346,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes seules de plus de 70 ans et couples de plus de 75 ans",
+    "note": "346 colis remis à l’approche des fêtes, avec des produits de commerçants et de producteurs de Saint-Galmier.",
+    "sources": [
+      {
+        "url": "https://www.saint-galmier.fr/wp-content/uploads/2018/12/SAINT-GALMIER-Magazine-n%C2%B031-D%C3%A9cembre-2018.pdf#page=7",
+        "title": "Saint-Galmier Magazine n°31",
+        "publisher": "Ville de Saint-Galmier",
+        "date": "2018-12",
+        "locator": "p. 7, « Les colis de Noël »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

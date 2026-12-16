@@ -1,0 +1,33 @@
+[
+  {
+    "city": "Saint-Jean-sur-Reyssouze",
+    "code": "01364",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Centre communal d’action sociale de Saint-Jean-sur-Reyssouze, avec des conseillers municipaux",
+    "title": "Colis de Noël du CCAS remis à domicile",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Un couple d’aînés empêché d’assister au repas est documenté ; conditions générales non indiquées.",
+    "note": "Deux conseillers municipaux ont remis à domicile un panier de Noël du CCAS à un couple d’aînés qui n’avait pas pu participer au repas. Le panier contenait notamment des papillotes et d’autres douceurs. La source atteste une remise, sans décompte communal.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/ain/2016/12/21/gisele-et-lucien-ont-recu-leur-colis-de-noel",
+        "title": "Reportage sur la remise d’un colis de Noël à Saint-Jean-sur-Reyssouze",
+        "publisher": "Le Progrès",
+        "date": "2016-12-21",
+        "locator": "Article du 21 décembre 2016, paragraphe sur la remise à domicile."
+      }
+    ],
+    "canalRecherche": "presse locale libre"
+  }
+]

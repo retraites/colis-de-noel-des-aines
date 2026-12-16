@@ -1,0 +1,188 @@
+[
+  {
+    "city": "Le Pian-sur-Garonne",
+    "code": "33323",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune du Pian-sur-Garonne",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 200,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "Près de 200 paniers remis le 19 décembre 2020, en remplacement du repas qui n’a pas pu être organisé.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/049504aa00360ef2c8ac4a903e58985b",
+        "title": "Bulletin municipal du Pian-sur-Garonne, édition de début 2021",
+        "publisher": "Commune du Pian-sur-Garonne",
+        "date": "2021",
+        "locator": "Le bulletin rapporte les remises du samedi 19 décembre 2020 ; la date automatique de classement de la copie ne s’applique pas au fait relaté."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Asnières-sur-Nouère",
+    "code": "16019",
+    "dept": "16",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune d’Asnières-sur-Nouère",
+    "title": "Paniers gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 175,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "175 paniers gourmands distribués au pied des sapins installés dans les villages. Le repas de janvier 2020 relève des fêtes 2019 et n’est pas compté ici.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/a03870919dbe5ab7201e823a86434eeb",
+        "title": "Compte rendu du conseil municipal du 11 octobre 2021",
+        "publisher": "Commune d’Asnières-sur-Nouère",
+        "date": "2021-10-11",
+        "locator": "Le bilan distingue explicitement les fêtes 2020, les 175 paniers remis et le repas des fêtes 2019."
+      }
+    ],
+    "canalRecherche": "Compte rendu municipal"
+  },
+  {
+    "city": "Chaville",
+    "code": "92022",
+    "dept": "92",
+    "region": "Île-de-France",
+    "org": "CCAS et commune de Chaville",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2012,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1400,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus",
+    "note": "Près de 1 400 colis remis les 13 et 14 décembre 2012, garnis notamment de terrine, confit de figues, foie gras et nougats.",
+    "sources": [
+      {
+        "url": "https://www.ville-chaville.fr/fileadmin/documents/Kiosque/chaville_magazine/Chaville_Magazine_Fevrier_2013.pdf#page=10",
+        "title": "Chaville Magazine, février 2013, p. 10",
+        "publisher": "Commune de Chaville",
+        "date": "2013-02",
+        "locator": "Le magazine municipal confirme les deux jours de distribution et décrit le contenu des colis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Chaville",
+    "code": "92022",
+    "dept": "92",
+    "region": "Île-de-France",
+    "org": "Commune de Chaville",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2013,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1200,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "1 200 colis remis en mairie les 12 et 13 décembre 2013 selon le corps de l’article. Ne pas confondre avec la galette à la Villa Beausoleil.",
+    "sources": [
+      {
+        "url": "https://www.ville-chaville.fr/fileadmin/documents/Kiosque/chaville_magazine/Chaville_Magazine_Fevrier_2014.pdf#page=10",
+        "title": "Chaville Magazine, février 2014, p. 10",
+        "publisher": "Commune de Chaville",
+        "date": "2014-02",
+        "locator": "Le bilan municipal atteste les remises de colis gourmands en mairie ; le texte donne le nombre de 1 200."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Pomponne",
+    "code": "77372",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Pomponne",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Plus de 100 paniers déjà retirés au 16 décembre. Les 385 avaient été confectionnés et mis à disposition ; le total final remis n’est pas établi.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/f90ef887ee77d7d3c244df9337f48bde",
+        "title": "Procès-verbal du conseil municipal du 16 décembre 2020",
+        "publisher": "Commune de Pomponne",
+        "date": "2020-12-16",
+        "locator": "Le conseil fait état du début effectif des remises et précise séparément le décompte partiel des paniers retirés."
+      }
+    ],
+    "canalRecherche": "Procès-verbal municipal"
+  },
+  {
+    "city": "Nogent-sur-Marne",
+    "code": "94052",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Nogent-sur-Marne",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans et non imposables",
+    "note": "Le titre annonce 325 paniers offerts ; le texte ne chiffre pas le total final remis, mais confirme les premières remises de début décembre.",
+    "sources": [
+      {
+        "url": "https://ville-nogentsurmarne.com/wp-content/uploads/2021/01/fcd5f030cf41ef99f6cc3c0aef743b5f.pdf#page=39",
+        "title": "Magazine municipal de Nogent-sur-Marne, janvier 2021, p. 39",
+        "publisher": "Commune de Nogent-sur-Marne",
+        "date": "2021-01",
+        "locator": "Le magazine communal confirme que les premiers paniers gourmands ont bien été distribués aux bénéficiaires."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

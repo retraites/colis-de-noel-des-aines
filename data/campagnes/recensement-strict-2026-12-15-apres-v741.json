@@ -1,0 +1,64 @@
+[
+  {
+    "city": "Doissin",
+    "code": "38147",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Doissin",
+    "title": "Colis sucrés et salés de Noël remis aux aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 79,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "Le bulletin confirme que le CCAS a remis 79 colis de produits sucrés et salés aux aînés avant Noël 2019. Date exacte et produits détaillés non indiqués.",
+    "sources": [
+      {
+        "url": "https://doissin.fr/wp-content/uploads/sites/381/2018/10/INFO-DOISSIN-13-corrig%C3%A9-par-Catherine.pdf#page=15",
+        "title": "Info Doissin n° 13",
+        "publisher": "Commune de Doissin",
+        "date": null,
+        "locator": "PDF p. 15, bilan du CCAS."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Riorges",
+    "code": "42184",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Riorges",
+    "title": "Boîtes de chocolats de Noël remises aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 260,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans inscrits à l’opération.",
+    "note": "Le retour en images sur décembre 2023 confirme que les élus municipaux ont distribué 260 boîtes de chocolats aux aînés inscrits. Le jour exact de la distribution n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.riorges.fr/images/N286_JANVIER_2024.pdf#page=5",
+        "title": "Riorges Magazine n° 286, janvier 2024",
+        "publisher": "Commune de Riorges",
+        "date": null,
+        "locator": "PDF p. 5, « Retour en images », point 4."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

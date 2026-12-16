@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Aubergenville",
+    "code": "78029",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Ville et CCAS d’Aubergenville",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 700,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 65 ans inscrits auprès du CCAS",
+    "note": "Le bulletin indique près de 700 coffrets remis le 10 décembre 2024 à la Maison des Associations. Colis comprenant notamment foie gras, plats et friandises.",
+    "sources": [
+      {
+        "url": "https://aubergenville.fr/sites/aubergenville/files/document/d17398-auber-actus-119-tdc.pdf#page=2",
+        "title": "Auber Actus no 119, Temps forts",
+        "publisher": "Ville d’Aubergenville",
+        "date": "2025-01",
+        "locator": "Rubrique des coffrets gourmands : près de 700 effectivement distribués."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "La Gaude",
+    "code": "06065",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de La Gaude",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le magazine municipal confirme plus de 500 colis gourmands remis après annulation du repas. Le nombre exact n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/decembre-2020-votre-magazine-d-information-de-la-commune-8795293",
+        "title": "Alagauda de décembre 2020, Colis de Noël",
+        "publisher": "Commune de La Gaude",
+        "date": "2020-12",
+        "locator": "Page imprimée 12, article « Colis de Noël, une tradition au CCAS »."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Paron",
+    "code": "89287",
+    "dept": "89",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Ville de Paron",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 458,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin distingue 221 paniers remis au goûter du 10 décembre 2024 et 237 aux personnes ne pouvant se déplacer, soit 458. Les 168 convives du banquet du 4 décembre ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.paron.fr/static/85b6007dd177c2482a9089915aa5d7f4/mag-paron-janvier--25.pdf#page=2",
+        "title": "Le Mag de Paron no 54, Retour sur image",
+        "publisher": "Ville de Paron",
+        "date": "2025-01",
+        "locator": "Rubrique Banquet des aînés, deux groupes distincts de paniers remis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Auberives-sur-Varèze",
+    "code": "38019",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune d’Auberives-sur-Varèze",
+    "title": "Colis de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La presse locale atteste des remises en mairie ; les colis comprenaient notamment terrine, chocolats et papillotes. Aucun total n’est établi dans la partie publique.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/edition-vienne-nord-isere/2019/12/16/les-colis-de-noel-aux-aines-distribues",
+        "title": "Les colis de Noël aux aînés distribués",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2019-12-16",
+        "locator": "Titre, légende et début d’article : distribution en mairie et nature alimentaire."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Montoison",
+    "code": "26208",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Montoison",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La presse locale rapporte une tournée des élus pour remettre des paniers garnis aux aînés à la place du repas collectif. Le total n’est pas établi dans l’extrait public.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2020/12/23/des-cadeaux-pour-les-aines-a-la-place-du-repas-de-noel",
+        "title": "Des cadeaux pour les aînés à la place du repas de Noël",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-23",
+        "locator": "Article de Montoison et extrait de l’archive du 23 décembre décrivant la tournée de remise de paniers garnis."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

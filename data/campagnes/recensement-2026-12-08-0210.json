@@ -1,0 +1,219 @@
+[
+  {
+    "city": "Sadirac",
+    "code": "33363",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Sadirac",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Remis les 17 et 18 décembre 2022. Les colis contenaient un plat de canard, du vin moelleux et des chocolats. Effectif distribué non chiffré.",
+    "sources": [
+      {
+        "url": "https://www.mairie-sadirac.fr/wp-content/uploads/2023/11/Sadirac-lessentiel-F%E2%80%9Avrier-2023.pdf#page=6",
+        "title": "Sadirac L’Essentiel, février 2023, p. 6",
+        "publisher": "Commune de Sadirac",
+        "date": null,
+        "locator": "Le bulletin rétrospectif indique les deux jours de distribution et la composition des colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Sadirac",
+    "code": "33363",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Sadirac",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Distribution effective en décembre 2024. Le conseil indique que 9 % n’ont pas été réclamés par le public initial et ont été remis à des bénéficiaires de l’aide alimentaire ; 455 correspond aux personnes recensées et non au nombre d’unités remises.",
+    "sources": [
+      {
+        "url": "https://www.mairie-sadirac.fr/wp-content/uploads/2025/07/PV-CA-du-CCAS-du-07-avril-2025.pdf#page=8",
+        "title": "Procès-verbal du conseil d’administration du CCAS du 7 avril 2025, p. 8",
+        "publisher": "CCAS de Sadirac",
+        "date": "2025-04-07",
+        "locator": "Le conseil revient expressément sur la remise de décembre 2024 et distingue les colis non réclamés du décompte des personnes."
+      }
+    ],
+    "canalRecherche": "procès-verbal CCAS"
+  },
+  {
+    "city": "Le Barp",
+    "code": "33029",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune du Barp",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 130,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Près de 130 colis gourmands distribués lors des fêtes de fin d’année.",
+    "sources": [
+      {
+        "url": "https://www.ville-le-barp.fr/fileadmin/user_upload/demo/documents/Publications/LE_BARP-Mag_45_page__1_.pdf#page=3",
+        "title": "Le Barp & Vous, février 2025, p. 3",
+        "publisher": "Commune du Barp",
+        "date": null,
+        "locator": "Le bulletin de février 2025 indique que près de 130 colis ont été distribués lors des fêtes précédentes."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Chanceaux-sur-Choisille",
+    "code": "37054",
+    "dept": "37",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Chanceaux-sur-Choisille",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remise le 13 décembre 2024. Le bulletin annonce 140 colis préparés (plats et desserts), sans isoler le nombre effectivement remis.",
+    "sources": [
+      {
+        "url": "https://www.chanceaux-sur-choisille.fr/images/PDF_divers/revues-municipales/CHANCEAUX_02-2025_web.pdf#page=19",
+        "title": "Zoom sur Chanceaux-sur-Choisille, février 2025, p. 19",
+        "publisher": "Commune de Chanceaux-sur-Choisille",
+        "date": null,
+        "locator": "Le bulletin rétrospectif date la remise et décrit les préparations alimentaires, sans assimiler le stock préparé au nombre remis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Biganos",
+    "code": "33051",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Ville de Biganos",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1200,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus",
+    "note": "Près de 1 200 coffrets gourmands distribués en fin d’année, distincts du thé dansant et de l’aide alimentaire ordinaire.",
+    "sources": [
+      {
+        "url": "https://villedebiganos.fr/wp-content/uploads/2026/02/BIGANOS-MAG_JANV2026.pdf#page=7",
+        "title": "Biganos Mag, janvier 2026, p. 7",
+        "publisher": "Ville de Biganos",
+        "date": null,
+        "locator": "Le magazine municipal revient sur les fêtes de décembre 2025 et chiffre les remises à près de 1 200 coffrets."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bieujac",
+    "code": "33050",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Bieujac",
+    "title": "Colis gourmands de fin d’année",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de la commune",
+    "note": "Le conseil de janvier 2021 fait état des remerciements de plusieurs habitants pour les colis gourmands distribués à la fin de 2020. Quantité non publiée.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/b8aa64be296c0bcbf175f322424c1f69",
+        "title": "Procès-verbal du conseil municipal du 21 janvier 2021",
+        "publisher": "Commune de Bieujac",
+        "date": "2021-01-21",
+        "locator": "Le conseil de janvier mentionne des remerciements reçus après les colis gourmands de fin d’année ; il ne s’agit pas d’un achat ou d’une annonce."
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Saint-Jean-du-Pin",
+    "code": "30270",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "CCAS de Saint-Jean-du-Pin",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 120,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "120 colis gourmands distribués entre le 18 et le 24 décembre 2021, parmi les opérations de fin d’année du CCAS.",
+    "sources": [
+      {
+        "url": "https://www.saintjeandupin.fr/medias/files/bulletin-janvier-2022.pdf#page=7",
+        "title": "Bulletin municipal de janvier 2022, p. 7",
+        "publisher": "Commune de Saint-Jean-du-Pin",
+        "date": null,
+        "locator": "Le compte rendu municipal atteste 120 colis distribués avec les dates de la campagne."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

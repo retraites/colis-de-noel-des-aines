@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Burgnac",
+    "code": "87025",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Burgnac",
+    "title": "Colis gourmands des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant assister au repas",
+    "note": "Le bulletin rapporte les remises par les élus à la mi-janvier, en marge du repas du 29 janvier 2023. Il recense 12 couples et 16 personnes seules bénéficiaires, sans total distinct de colis.",
+    "sources": [
+      {
+        "url": "https://bulletin.burgnac.fr/pdf/BulletinMunicipal2024_19-01-2024-min.pdf#page=22",
+        "title": "Bulletin municipal de janvier 2024, Colis des aînés",
+        "publisher": "Commune de Burgnac",
+        "date": null,
+        "locator": "Le bulletin municipal confirme la remise effective de colis gourmands."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Burgnac",
+    "code": "87025",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Burgnac",
+    "title": "Colis gourmands des aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant assister au repas",
+    "note": "La mairie rapporte la livraison à domicile d’un colis gourmand aux personnes ne pouvant se rendre au repas des aînés du 24 janvier 2016. Les 70 convives cités dans le bulletin ne sont pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.burgnac.fr/wp-content/uploads/2017/01/BulletinMunicipal2017-min.pdf#page=18",
+        "title": "Bulletin municipal de janvier 2017, événements 2016",
+        "publisher": "Commune de Burgnac",
+        "date": null,
+        "locator": "Le bulletin municipal confirme la remise effective de colis gourmands."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Burgnac",
+    "code": "87025",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Burgnac",
+    "title": "Colis gourmands des aînés",
+    "year": 2012,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant assister au repas",
+    "note": "Le bulletin indique que les aînés de plus de 70 ans ne pouvant assister au repas du 22 janvier 2012 ont reçu un colis gourmand. Aucun total de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://burgnac.fr/wp-content/uploads/2013/02/bulletin_BURGNAC_bd_2013.pdf#page=10",
+        "title": "Bulletin municipal 2013, Le repas des aînés",
+        "publisher": "Commune de Burgnac",
+        "date": null,
+        "locator": "Le bulletin municipal confirme la remise effective de colis gourmands."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Valbonne",
+    "code": "06152",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Valbonne",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 700,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin rapporte près de 700 colis remis, dont 92 en EHPAD déjà inclus dans ce chiffre. Les retraits du 11 décembre 2025 au Pré des Arts sont confirmés.",
+    "sources": [
+      {
+        "url": "https://www.ville-valbonne.fr/wp-content/uploads/sites/6/2025/12/15260-INFO-483.pdf#page=9",
+        "title": "L’Info n°483, janvier 2026, p. 9",
+        "publisher": "Ville de Valbonne Sophia Antipolis",
+        "date": null,
+        "locator": "Le bulletin confirme les remises et décrit notamment le foie gras, la terrine et le chocolat."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Valbonne",
+    "code": "06152",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Valbonne",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 820,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin de janvier 2021 fait état d’environ 820 colis déjà distribués pour les fêtes. Le retrait restait possible jusqu’au 8 janvier 2021 : ce chiffre est celui du bilan publié, pas nécessairement le total final.",
+    "sources": [
+      {
+        "url": "https://www.ville-valbonne.fr/wp-content/uploads/sites/6/2020/12/423-WEB.pdf#page=3",
+        "title": "L’Info n°423, janvier 2021, p. 3",
+        "publisher": "Ville de Valbonne Sophia Antipolis",
+        "date": null,
+        "locator": "Le bulletin décrit les ingrédients festifs et indique le nombre approximatif de colis distribués."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

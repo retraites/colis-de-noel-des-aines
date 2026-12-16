@@ -1,0 +1,219 @@
+[
+  {
+    "city": "Fontainebleau",
+    "code": "77186",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Fontainebleau",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1100,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans ou plus.",
+    "note": "700 colis remis au théâtre lors de la journée puis le reste au CCAS ou à domicile.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/437513fdba7a4c64c71278990ada3699",
+        "title": "Rapport d’activité 2025 du CCAS, p. 31",
+        "publisher": "CCAS de Fontainebleau",
+        "date": "2026-10-06",
+        "locator": "Le rapport d’activité confirme 1 100 colis distribués en décembre 2025."
+      }
+    ],
+    "canalRecherche": "rapport"
+  },
+  {
+    "city": "Lons-le-Saunier",
+    "code": "39300",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Ville et CCAS de Lons-le-Saunier",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1200,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Près de 1 200 colis remis ; ne pas confondre avec les 1 200 de l’édition 2023 ni avec l’annonce 2026.",
+    "sources": [
+      {
+        "url": "https://lonslesaunier.fr/wp-content/uploads/publiacte/PubliActes/exports/conseil%20municipal%20du%20lundi%2015%20decembre%202025/procesverbal.pdf#page=8",
+        "title": "Procès-verbal du conseil municipal du 15 décembre 2025, p. 8",
+        "publisher": "Ville de Lons-le-Saunier",
+        "date": "2025-12-15",
+        "locator": "Le procès-verbal municipal décrit une remise récente et donne un ordre de grandeur."
+      }
+    ],
+    "canalRecherche": "pv"
+  },
+  {
+    "city": "Oissery",
+    "code": "77344",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune d’Oissery",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le PV de janvier 2021 fait le point sur la période des fêtes écoulée.",
+    "sources": [
+      {
+        "url": "https://www.oissery.fr/wp-content/uploads/2023/11/proces-verbal-09-janvier-2021.pdf#page=5",
+        "title": "Procès-verbal du conseil municipal du 9 janvier 2021, p. 5",
+        "publisher": "Commune d’Oissery",
+        "date": "2021-01-09",
+        "locator": "Le PV municipal indique que les colis ont été distribués malgré l’absence de rassemblement."
+      }
+    ],
+    "canalRecherche": "pv"
+  },
+  {
+    "city": "Villeparisis",
+    "code": "77514",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Villeparisis",
+    "title": "Colis gourmands des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1164,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Remise du 15 décembre au centre culturel, dont 380 colis pour couples ; la source évoque séparément une remise en résidence.",
+    "sources": [
+      {
+        "url": "https://villeparisis.fr/sites/villeparisis/files/document/villeparisis_lemag_93_janvierfevrier2019.pdf#page=8",
+        "title": "Villeparisis Le Mag n°93, p. 8",
+        "publisher": "Commune de Villeparisis",
+        "date": null,
+        "locator": "Le magazine de janvier-février 2019 confirme le total remis le 15 décembre 2018 au centre culturel."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Vouneuil-sur-Vienne",
+    "code": "86298",
+    "dept": "86",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Conseil des jeunes de Vouneuil-sur-Vienne",
+    "title": "Colis de Noël solidaires",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires de la banque alimentaire.",
+    "note": "Collecte pour les fêtes 2025 ; remise effective le 2 janvier 2026, en complément de l’aide habituelle.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/22309/2026/maquette_2_26_-_v4.pdf#page=7",
+        "title": "Bulletin municipal de février 2026",
+        "publisher": "Commune de Vouneuil-sur-Vienne",
+        "date": null,
+        "locator": "Le bulletin confirme la distribution de colis festifs par le conseil des jeunes le 2 janvier, sans quantité."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Guillerval",
+    "code": "91294",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Guillerval",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Quantité non indiquée.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/938bf584a6e9540a6379f1ee0acac05b",
+        "title": "Procès-verbal du conseil municipal du 8 décembre 2025",
+        "publisher": "Commune de Guillerval",
+        "date": "2025-12-08",
+        "locator": "Le procès-verbal remercie la commission du CCAS et confirme que les aînés sont effectivement venus retirer les colis."
+      }
+    ],
+    "canalRecherche": "pv"
+  },
+  {
+    "city": "Vert-le-Petit",
+    "code": "91649",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Vert-le-Petit",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Quantité non précisée.",
+    "sources": [
+      {
+        "url": "https://vertlepetit.fr/colis-de-noel/",
+        "title": "Colis de Noël",
+        "publisher": "Commune de Vert-le-Petit",
+        "date": "2025-12-12",
+        "locator": "La commune confirme la remise du 8 décembre par les membres du CCAS auprès des bénéficiaires."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

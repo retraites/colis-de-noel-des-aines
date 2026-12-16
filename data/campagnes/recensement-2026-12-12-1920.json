@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Sainte-Foy-de-Peyrolières",
+    "code": "31481",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Sainte-Foy-de-Peyrolières",
+    "title": "Colis gourmands des aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés présents au thé dansant",
+    "note": "Le CCAS a remis un colis gourmand à chaque participant au thé dansant de fin d’année 2015. Aucun nombre de participants n’est donné.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2015/12/23/2243647-the-dansant-des-aines.html",
+        "title": "Thé dansant des aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2015-12-23",
+        "locator": "Le récit de presse rapporte que le CCAS a offert un colis gourmand à chacun des participants."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Sainte-Foy-de-Peyrolières",
+    "code": "31481",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Sainte-Foy-de-Peyrolières",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 65 ans et plus qui ne participaient pas au repas",
+    "note": "Le rapport annuel du CCAS inscrit 235 personnes pour l’opération. Il ne chiffre pas les colis remis ; la délibération du 12 novembre 2024 prévoyait 220 colis gourmands, un chiffre de commande distinct.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/694d0b933325ecdd6e959cf5c9846b0e",
+        "title": "Rapport d’activité du CCAS 2024 présenté le 25 mars 2025, diap. 56",
+        "publisher": "Commune de Sainte-Foy-de-Peyrolières",
+        "date": "2025-03-25",
+        "locator": "Le rapport annuel présente l’opération réalisée et ses bénéficiaires ; la délibération 015-2024 établit le contenu gourmand et le ciblage."
+      }
+    ],
+    "canalRecherche": "bilan du CCAS et délibération"
+  },
+  {
+    "city": "Nogentel",
+    "code": "02554",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "Commune de Nogentel",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 91,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant pas participer au repas communal",
+    "note": "Le bulletin 2025 revient sur Noël 2024 : 61 colis pour une personne et 30 pour deux personnes, distincts des 67 convives. Les colis contenaient notamment des chocolats nogentellois.",
+    "sources": [
+      {
+        "url": "https://www.nogentel.fr/IMG/pdf/bulletin_2025-compresse.pdf#page=7",
+        "title": "Bulletin municipal 2025 de Nogentel, p. 7",
+        "publisher": "Commune de Nogentel",
+        "date": "2025",
+        "locator": "Le bilan municipal donne 91 colis et distingue leur répartition et le nombre de participants au repas."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Tréogat",
+    "code": "29298",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "Commune de Tréogat",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 20,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 80 ans et plus qui n’ont pas participé au repas communal",
+    "note": "Le bulletin relate la livraison d’une vingtaine de colis de produits locaux à domicile et en EHPAD pour Noël 2023 ; aucune ventilation entre les deux lieux.",
+    "sources": [
+      {
+        "url": "https://app.panneaupocket.com/pdf/sign_pdf/158174702067ebc24e1ceb46.18544846-1743503950.pdf#page=16",
+        "title": "Taol Lagad war Tregad n°38, millésimes 2023–2024, p. 16",
+        "publisher": "Commune de Tréogat",
+        "date": null,
+        "locator": "Le bulletin date l’opération de Noël 2023 et établit la composition alimentaire et les livraisons effectives."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Tréogat",
+    "code": "29298",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "Commune de Tréogat",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 80 ans et plus qui n’ont pas participé au repas du 20 septembre",
+    "note": "La commission sociale a livré à domicile des cabas alimentaires aux aînés absents du repas. Une vingtaine de sacs ont été confectionnés ; le nombre exact de remises n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.treogat.fr/wp-content/uploads/2023/03/Bulletin-municipal-2025.pdf#page=18",
+        "title": "Taol Lagad war Tregad, bulletin municipal millésime 2025, p. 18",
+        "publisher": "Commune de Tréogat",
+        "date": null,
+        "locator": "Le bilan confirme les livraisons de cabas remplis de victuailles après le repas 2025."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Taninges",
+    "code": "74276",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Taninges et commune",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 186,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes seules de 75 ans et plus, couples dont un conjoint a 80 ans",
+    "note": "Le bulletin indique 186 colis à remettre et précise que les élus et le CCAS ont rendu visite à tous les bénéficiaires pour leur remettre leur colis. Les chocolats, petits fours, produits salés et boisson du colis sont distincts des 66 plantes offertes lors du goûter en EHPAD.",
+    "sources": [
+      {
+        "url": "https://www.taninges.fr/images/divers_pdf/112015bulletin.pdf#page=16",
+        "title": "Bulletin municipal de Taninges, p. 30 (p. 16 du PDF)",
+        "publisher": "Commune de Taninges",
+        "date": "2015",
+        "locator": "Article sur Noël 2014 : 186 colis prévus et remise confirmée à tous les bénéficiaires."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Vittel",
+    "code": "88516",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "CCAS de Vittel",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 760,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Vittel",
+    "note": "Le rapport d’orientations budgétaires 2023 rattache expressément à 2022 la réédition des cartes destinées aux 760 coffrets gourmands distribués par le CCAS. Le rapport 2025 reprend ce bilan de 2022. Les statistiques non réconciliées de 2021 sont distinctes.",
+    "sources": [
+      {
+        "url": "https://www.ville-vittel.fr/UserFiles/File/site-2020/la-ville-et-vous/a-vie-municipale/07-finances-communales/2023/7-rapport-d-orientations-budgetaires-2023.pdf#page=63",
+        "title": "Rapport d’orientations budgétaires 2023, p. 63",
+        "publisher": "Ville de Vittel",
+        "date": "2023",
+        "locator": "Dans la chronologie du conseil municipal des jeunes, 760 coffrets sont qualifiés de distribués en 2022 ; le bulletin de février 2022 prévoit le renouvellement des inscriptions au CCAS."
+      }
+    ],
+    "canalRecherche": "rapport municipal"
+  },
+  {
+    "city": "Bonnée",
+    "code": "45039",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Bonnée",
+    "title": "Colis mixtes de Noël aux aînés en maison de retraite",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 4,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Quatre personnes âgées originaires de Bonnée en maison de retraite",
+    "note": "En 2021, quatre personnes en maison de retraite ont reçu un colis incluant des chocolats et des produits de beauté. Les 111 bons d’achat pour des personnes âgées sont distincts et ne sont pas comptés comme des colis.",
+    "sources": [
+      {
+        "url": "https://mairie-bonnee.fr/sites/mairie-bonnee.fr/files/inline-files/Bulletin%20Bonn%C3%A9e%202021.pdf#page=12",
+        "title": "Bulletin municipal de Bonnée 2022, p. 12",
+        "publisher": "Commune de Bonnée",
+        "date": "2022",
+        "locator": "Le bilan du CCAS distingue les quatre remises en maison de retraite des bons d’achat."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bonnée",
+    "code": "45039",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Bonnée",
+    "title": "Colis mixtes de Noël aux aînés en maison de retraite",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 7,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées originaires de Bonnée en maison de retraite",
+    "note": "Sept personnes en maison de retraite ont reçu un colis de chocolats et de produits de toilette. Les 110 bons distribués à d’autres aînés ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://mairie-bonnee.fr/sites/mairie-bonnee.fr/files/inline-files/Bulletin%20n%C2%B0%2040%20Bonn%C3%A9e_0.pdf#page=11",
+        "title": "Bulletin municipal de Bonnée n°40, p. 9 (p. 11 du PDF)",
+        "publisher": "Commune de Bonnée",
+        "date": "2020",
+        "locator": "Le bilan du CCAS décrit les sept remises de colis mixtes et distingue les bons."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Crégy-lès-Meaux",
+    "code": "77143",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Crégy-lès-Meaux",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Crégy-lès-Meaux",
+    "note": "Le bulletin indique que plus de 100 participants ont reçu un coffret gourmand lors du rendez-vous de décembre 2025. Les trois permanences de retrait et les livraisons à domicile sont aussi mentionnées, sans total global.",
+    "sources": [
+      {
+        "url": "https://www.cregylesmeaux.fr/wp-content/uploads/2026/03/ca_58_web.pdf#page=6",
+        "title": "Crégy Actualités n°58, p. 2 et 6",
+        "publisher": "Commune de Crégy-lès-Meaux",
+        "date": "2026-03",
+        "locator": "Plus de 100 personnes ont reçu un coffret au goûter de décembre, chiffre partiel. La p. 2 confirme les autres modalités."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

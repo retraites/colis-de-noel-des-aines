@@ -1,0 +1,33 @@
+[
+  {
+    "city": "Mallemort",
+    "code": "13053",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune et CCAS de Mallemort",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 650,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 70 ans.",
+    "note": "Pendant les fêtes de Noël 2024, les élues et les bénévoles du CCAS ont distribué les 650 colis offerts par la commune, garnis de douceurs et de gourmandises. Les colis spécifiques en maison de retraite et ceux de l’opération départementale sont décrits séparément et ne sont pas ajoutés.",
+    "sources": [
+      {
+        "url": "https://www.mallemortdeprovence.com/public_data/publication/1740645320/mi_15_hiver_2025site.pdf#page=24",
+        "title": "Mallemort Infos n° 15, hiver 2025",
+        "publisher": "Commune de Mallemort",
+        "date": null,
+        "locator": "PDF p. 24, rubrique « Seniors – Colis de Noël »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

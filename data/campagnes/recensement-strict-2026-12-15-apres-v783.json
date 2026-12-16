@@ -1,0 +1,40 @@
+[
+  {
+    "city": "Morteau",
+    "code": "25411",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Morteau",
+    "title": "Colis chocolatés de Noël remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Morteau à partir de 75 ans selon le reportage de Noël.",
+    "note": "Le bilan du CCAS atteste la remise de colis à 465 foyers d’aînés et présente l’opération dans la rubrique sur les distributions de chocolats. Des élus, des membres du CCAS et des bénévoles ont assuré les visites. Le reportage local rattache l’opération à Noël 2024. Le rapport donne un nombre de foyers ; il ne donne pas un décompte séparé des colis.",
+    "sources": [
+      {
+        "url": "https://www.morteau.org/wp-content/uploads/2025/04/Rapport-dactivite-2024.pdf#page=15",
+        "title": "Rapport d’activité 2024 du CCAS de Morteau, p. 15",
+        "publisher": "CCAS de Morteau",
+        "date": null,
+        "locator": "Page 15, section II.8, distribution de chocolats."
+      },
+      {
+        "url": "https://hebdo25.net/le-pere-noel-gate-les-aines-a-morteau/",
+        "title": "Le Père Noël gâte les aînés à Morteau",
+        "publisher": "Hebdo25",
+        "date": "2024-12-22",
+        "locator": "Retour du 22 décembre 2024 sur la tournée de Noël de la Ville et du CCAS."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

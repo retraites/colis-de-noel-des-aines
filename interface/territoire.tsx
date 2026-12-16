@@ -1,0 +1,255 @@
+import {
+  CalendarDays,
+  FileSearch,
+  Landmark,
+  MapPin,
+  Plus,
+} from "lucide-react";
+import {
+  amountNames,
+  deptInfo,
+  euros,
+  fieldLabel,
+  ficheLink,
+  marketStages,
+  montantTarif,
+  naturesTarif,
+  num,
+  stages,
+  unitInfo,
+} from "../lib/catalogue-format";
+import type { Campaign, Market } from "../lib/catalogue";
+import {
+  pageCommune,
+  vueCommunes,
+  libellesEtat,
+  etatCommune,
+} from "../lib/couverture";
+import { ActionsCommune } from "./alertes";
+type Props = {
+  code: string;
+  name: string;
+  dept: string;
+  rows: Campaign[];
+  notices: Market[];
+  total: number;
+  annee: string;
+  historique: boolean;
+  collectivite: boolean;
+  children?: React.ReactNode;
+};
+function quantity(r: Campaign) {
+  return r.q == null
+    ? "Non publié"
+    : num(r.q) +
+        (r.approx ? "*" : "") +
+        " · " +
+        fieldLabel(r.stage, stages).toLowerCase();
+}
+function amount(r: Campaign) {
+  return r.amount == null
+    ? "Non publié"
+    : euros(r.amount) +
+        " " +
+        (r.tax || "") +
+        " · " +
+        fieldLabel(r.amountKind, amountNames);
+}
+function unit(r: Campaign) {
+  const u = unitInfo(r);
+  return u ? euros(u.value) + " " + u.tax + " · " + u.label :
+    r.tarifs?.map(t => t.format + " · " + naturesTarif[t.nature] + " " + montantTarif(t)).join(" / ") || "Non publié";
+}
+export function Territoire({
+  code,
+  name,
+  dept,
+  rows,
+  notices,
+  total,
+  annee,
+  historique,
+  collectivite,
+  children,
+}: Props) {
+  const proposer =
+    "/contribuer?commune=" +
+    encodeURIComponent(name) +
+    (annee ? "&annee=" + annee : "");
+  return (
+    <main className="wrap sub-main" id="contenu">
+      <div className="crumbs">
+        <a href={vueCommunes(annee || "toutes")}>
+          Annuaire{annee ? " " + annee : ""}
+        </a>
+        <span>/</span>
+        <span>{name}</span>
+      </div>
+      <div className="sub-title">
+        <span className="eyebrow rule">DOSSIER TERRITORIAL</span>
+        <h1>
+          {name}
+          <em>.</em>
+        </h1>
+        <p>
+          {deptInfo[dept]?.[0] || dept} · {deptInfo[dept]?.[1] || "France"} ·{" "}
+          {/^([0-9]{5}|2[AB][0-9]{3})$/.test(code)
+            ? "Code INSEE "
+            : "Périmètre "}
+          {code}
+          {annee &&
+            (collectivite ? " · Exercice " : " · Commune au 1ᵉʳ janvier ") +
+              annee}
+        </p>
+      </div>
+      {!collectivite && historique && <ActionsCommune code={code} />}
+      <div className="two-col">
+        <div>
+          {children}
+          <section className="panel detailpanel">
+            <span className="eyebrow">
+              <CalendarDays size={16} /> ARCHIVES
+            </span>
+            <h2>
+              {annee ? "Campagnes de " + annee : "Les campagnes par année"}
+            </h2>
+            {rows.length ? (
+              <div className="town-years">
+                {rows.map((r) => (
+                  <a href={ficheLink(r)} key={r.id}>
+                    <b className="year-chip">{r.year}</b>
+                    <div>
+                      <strong>{r.title}</strong>
+                      <small>
+                        {quantity(r)}
+                        {r.amount != null ? " · " + amount(r) : r.unit != null || r.tarifs?.length ? " · " + unit(r) : ""}
+                      </small>
+                    </div>
+                    <FileSearch size={16} />
+                  </a>
+                ))}
+              </div>
+            ) : (
+              <div className="empty small-empty">
+                <FileSearch size={26} />
+                <h3>Campagnes à documenter</h3>
+                <p>
+                  Aucune fiche de campagne dans le registre pour cette sélection. Les observations et pistes disponibles figurent dans les sources du dossier.
+                </p>
+                <a className="btn light" href={proposer}>
+                  <Plus size={15} /> Proposer une première pièce
+                </a>
+              </div>
+            )}
+          </section>
+          <section className="panel detailpanel">
+            <span className="eyebrow">
+              <Landmark size={15} /> COMMANDE PUBLIQUE
+            </span>
+            <h2>
+              {annee
+                ? "Marchés du territoire en " + annee
+                : "Marchés du territoire"}
+            </h2>
+            {notices.length ? (
+              <>
+                <div className="town-years">
+                  {notices.map((m) => (
+                    <a href={ficheLink(m, true)} key={m.id}>
+                      <b className="year-chip">{m.year}</b>
+                      <div>
+                        <strong>{m.title}</strong>
+                        <small>
+                          {fieldLabel(m.stage, marketStages)}
+                          {m.amount != null
+                            ? " · " + euros(m.amount) + " " + (m.tax || "")
+                            : ""}
+                        </small>
+                      </div>
+                    </a>
+                  ))}
+                </div>
+                {total > notices.length && (
+                  <a
+                    className="btn light"
+                    href={
+                      "/?vue=marches&q=" +
+                      encodeURIComponent(code) +
+                      (annee ? "&annee=" + annee : "") +
+                      "#registre"
+                    }
+                  >
+                    Voir les {num(total)} notices et lots
+                  </a>
+                )}
+              </>
+            ) : (
+              <p className="muted">
+                Aucune notice rattachée à ce territoire dans cette édition.
+              </p>
+            )}
+          </section>
+        </div>
+        <aside>
+          <section className="panel detailpanel side-info">
+            <span className="eyebrow">
+              <MapPin size={15} /> DOCUMENTATION
+            </span>
+            <h3>
+              {annee && !collectivite
+                ? etatCommune(code, annee) === "inconnue"
+                  ? "Campagne à documenter"
+                  : libellesEtat[etatCommune(code, annee)]
+                : rows.length
+                  ? "Territoire documenté"
+                  : notices.length
+                    ? "Marchés identifiés"
+                    : "Registre à compléter"}
+            </h3>
+            <p>
+              {num(rows.length)} fiche{rows.length > 1 ? "s" : ""} de campagne
+              <br />
+              {num(total)} notice{total > 1 ? "s" : ""} ou lot
+              {total > 1 ? "s" : ""} de marché
+            </p>
+            {!collectivite && <p><a className="txt-btn" href="#base">Voir les sources et les résultats</a></p>}
+            {!collectivite && (
+              <p>
+                <a className="txt-btn" href={"/seniors?q=" + encodeURIComponent(code) + "#recherche"}>
+                  Paniers des aînés dans cette commune
+                </a>
+              </p>
+            )}
+            {annee && (
+              <p>
+                <a className="txt-btn" href="#enquete">
+                  Voir la vérification sur pièces
+                </a>
+              </p>
+            )}
+            {!annee && !collectivite && (
+              <p>
+                <a
+                  className="txt-btn"
+                  href={"/enquetes?q=" + encodeURIComponent(code)}
+                >
+                  Consulter les enquêtes annuelles
+                </a>
+              </p>
+            )}
+            {annee && historique && (
+              <p>
+                <a className="txt-btn" href={pageCommune(code, "")}>
+                  Consulter tous les exercices
+                </a>
+              </p>
+            )}
+            <a href={proposer} className="btn green">
+              <Plus size={16} /> Ajouter une source
+            </a>
+          </section>
+        </aside>
+      </div>
+    </main>
+  );
+}

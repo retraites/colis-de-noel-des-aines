@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Thueyts",
+    "code": "07322",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Thueyts",
+    "title": "Colis de Noël aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 106,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 80 ans et plus, dont résidents de l’EHPAD Les Vergers",
+    "note": "Le bulletin indique 106 colis de produits locaux distribués. Les sachets de friandises remis séparément ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.thueyts.fr/uploads/documents/l-athog-lien-n-11-FR-80.pdf#page=7",
+        "title": "Athog’Lien n°11 (janvier 2024)",
+        "publisher": "Commune de Thueyts",
+        "date": null,
+        "locator": "p. 7, retour sur les fêtes de décembre 2023"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Polminhac",
+    "code": "15154",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Polminhac",
+    "title": "Colis de Noël aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 70 ans et plus",
+    "note": "Le bulletin indique les livraisons à domicile les 12 et 13 décembre 2020. Les colis contenaient notamment pâté, croquants, chocolats et Cantal. Le total n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.polminhac.fr/userfile/fichier-telechargement/1677571899-Journal-decembre-2020-valide-1.pdf#page=5",
+        "title": "Journal municipal de décembre 2020",
+        "publisher": "Commune de Polminhac",
+        "date": null,
+        "locator": "p. 5, « CCAS »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal – relance via l’annuaire du collectif"
+  },
+  {
+    "city": "Beaumont-lès-Valence",
+    "code": "26037",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Beaumont-lès-Valence",
+    "title": "Colis d’aide alimentaire",
+    "year": 2025,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Ménages bénéficiaires de l’aide alimentaire",
+    "note": "Le bulletin de juin 2025 atteste une distribution tous les quinze jours par les élus et bénévoles, dans le cadre de la Banque alimentaire. Pas de total annuel.",
+    "sources": [
+      {
+        "url": "https://www.beaumontlesvalence.fr/files/Documents/Bulletin%20Municipaux/L_%C3%A9cho%20Beaumontois%2010.pdf#page=9",
+        "title": "L’Écho beaumontois n°10 (juin 2025)",
+        "publisher": "Commune de Beaumont-lès-Valence",
+        "date": null,
+        "locator": "p. 9 du PDF, entrée « Banque alimentaire »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Fargues-Saint-Hilaire",
+    "code": "33165",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Fargues-Saint-Hilaire",
+    "title": "Colis gourmands de fin d’année",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans",
+    "note": "Le bulletin relate la livraison par le CCAS de colis remplis de douceurs à la fin de 2020, sans total chiffré.",
+    "sources": [
+      {
+        "url": "https://www.fargues-saint-hilaire.fr/images/publications/21-003_BM_FARGUES_n25web.pdf#page=15",
+        "title": "Bulletin municipal n°25",
+        "publisher": "Commune de Fargues-Saint-Hilaire",
+        "date": null,
+        "locator": "p. 15, « Colis de fin d’année »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Marsanne",
+    "code": "26176",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Marsanne",
+    "title": "Colis de Noël du CCAS",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 117,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires du CCAS",
+    "note": "Le retour du CCAS au conseil municipal de janvier 2025 fait état de la préparation et de la distribution de 117 colis ; le montage photographique montre des denrées.",
+    "sources": [
+      {
+        "url": "https://www.mairie-marsanne.fr/media/pdfs/mairie/compterendu/pdf/106/20250128-marsanne-pv.pdf#page=20",
+        "title": "Procès-verbal du conseil municipal (janvier 2025)",
+        "publisher": "Commune de Marsanne",
+        "date": null,
+        "locator": "p. 20, « Point CCAS », montage de la distribution de Noël"
+      }
+    ],
+    "canalRecherche": "procès-verbal communal"
+  }
+]

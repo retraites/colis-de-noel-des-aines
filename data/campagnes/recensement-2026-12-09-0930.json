@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Ruffec",
+    "code": "16292",
+    "dept": "16",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Ruffec (Charente)",
+    "title": "Distributions régulières de colis alimentaires",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers et personnes dont le dossier d’aide est accepté par le CCAS",
+    "note": "Le bulletin publié après la collecte des 22 et 23 novembre 2024 indique que le CCAS distribue des colis alimentaires toutes les trois semaines le jeudi. Aucun nombre de colis communiqué ; le poids collecté n’est pas une quantité de colis remis.",
+    "sources": [
+      {
+        "url": "https://www.mairie-ruffec.fr/wp-content/uploads/2025/01/RUFFEC-JANVIER-2025.pdf#page=13",
+        "title": "Bulletin municipal de janvier 2025, Solidarités",
+        "publisher": "Commune de Ruffec",
+        "date": "2025-01",
+        "locator": "Page 13, Collecte de la Banque alimentaire et rappel de la distribution récurrente assurée par le CCAS fin 2024."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Tallard",
+    "code": "05170",
+    "dept": "05",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Tallard",
+    "title": "Colis de douceurs pour les résidents de Gai Soleil",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents du foyer Gai Soleil",
+    "note": "En décembre 2022, la presse locale rapporte la visite du CCAS auprès des résidents avec des colis de douceurs. La quantité n’est pas indiquée.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2022/12/16/des-colis-de-douceurs-pour-les-residents-de-gai-soleil",
+        "title": "Des colis de douceurs pour les résidents de Gai soleil",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2022-12-16",
+        "locator": "Titre et extrait du reportage sur la visite du CCAS au foyer."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Saint-Albin-de-Vaulserre",
+    "code": "38354",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Albin-de-Vaulserre",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 41,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne participant pas au repas communal",
+    "note": "41 colis remis par les élus en fin d’année 2024. Quatre personnes en EHPAD sont mentionnées séparément ; le reportage n’établit pas si elles font partie du total.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2024/12/02/une-fin-d-annee-pleine-de-gourmandises-pour-les-aines",
+        "title": "Une fin d’année pleine de gourmandises pour les aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2024-12-02",
+        "locator": "Titre, légende et extrait de l’article : 41 remises aux absents du repas."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Tullins",
+    "code": "38517",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Tullins",
+    "title": "Paniers gourmands à la résidence autonomie",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de la résidence autonomie",
+    "note": "Les élus et le CCAS ont remis un colis gourmand à chaque habitant lors de la visite du 13 décembre 2024. Le total n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2024/12/15/les-habitants-de-la-residence-autonomie-ont-eu-leurs-paniers-gourmands",
+        "title": "Les habitants de la résidence autonomie ont eu leurs paniers gourmands",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2024-12-15",
+        "locator": "Titre, légende et extrait : remise en résidence par le CCAS."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Ville-sous-Anjou",
+    "code": "38556",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Ville-sous-Anjou",
+    "title": "Colis de Noël de produits locaux pour les aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Le reportage fait état de la distribution. Les 106 colis correspondent aux préparations et les quatre remises en maison de retraite sont seulement annoncées ; aucun total final retenu.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2025/12/12/un-colis-de-noel-pour-110-aines",
+        "title": "Un colis de Noël pour 110 aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-12",
+        "locator": "Extrait : colis distribués aux plus de 75 ans, composition locale, préparations distinguées des remises."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

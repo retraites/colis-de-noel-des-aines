@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Pavant",
+    "code": "02596",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "Commune de Pavant",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 96,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Pavanais de 70 ans et plus",
+    "note": "Le bulletin communal indique que 96 colis gourmands ont été distribués. Les bénéficiaires pouvaient les recevoir à domicile ou venir les chercher au spectacle et goûter de Noël.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/119f5ded51e6952c7578734da4062b10",
+        "title": "Bulletin municipal de Pavant 2024 – Colis gourmands pour les anciens",
+        "publisher": "Commune de Pavant",
+        "date": null,
+        "locator": "Le bulletin récapitulant 2023 confirme le nombre de colis distribués et les modalités de remise."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Entre-deux-Guiers",
+    "code": "38155",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS d’Entre-deux-Guiers",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 157,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La presse locale rapporte que le CCAS et les bénévoles ont distribué 157 colis gourmands le 20 décembre 2025.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2025/12/23/cette-annee-157-colis-de-noel-ont-ete-distribues-aux-aines",
+        "title": "Cette année, 157 colis de Noël ont été distribués aux aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-23",
+        "locator": "L’article nomme le CCAS, confirme la remise du 20 décembre et présente le nombre remis."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Évry-Courcouronnes",
+    "code": "91228",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune d’Évry-Courcouronnes",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans ayant choisi le colis",
+    "note": "La Ville a remis des cadeaux de fin d’année le 19 décembre 2023. Les habitants pouvaient choisir entre un colis gourmand et un chèque-cadeau ; aucun nombre de colis seul n’est précisé.",
+    "sources": [
+      {
+        "url": "https://evrycourcouronnes.fr/app/uploads/2024/06/La-Quinzaine-n%C2%B071.pdf#page=2",
+        "title": "La Quinzaine n°71 – Cadeaux de fin d’année des seniors",
+        "publisher": "Commune d’Évry-Courcouronnes",
+        "date": "2024-01-19",
+        "locator": "Page 2 : le retour municipal confirme la remise et distingue le colis alimentaire du chèque-cadeau."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Rochechouart",
+    "code": "87126",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Rochechouart",
+    "title": "Colis de Noël des aînés",
+    "year": 2004,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés bénéficiaires du CCAS",
+    "note": "Le magazine municipal confirme qu’en décembre 2004 les services municipaux distribuaient les colis du CCAS composés de chocolats et d’une bouteille de vin. Pas de total publié.",
+    "sources": [
+      {
+        "url": "https://www.rochechouart.com/pdf/cite/cite_17.pdf#page=6",
+        "title": "Cité pratique n°17 – Le colis de Noël",
+        "publisher": "Commune de Rochechouart",
+        "date": null,
+        "locator": "La rubrique municipale confirme la distribution en cours et décrit son contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Le Girouard",
+    "code": "85099",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "Commune du Girouard",
+    "title": "Colis garnis de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 83,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le bulletin indique que 83 colis à base de produits locaux ont été distribués à domicile. Un dessin des écoliers accompagnait le colis.",
+    "sources": [
+      {
+        "url": "https://def773hwqc19t.cloudfront.net/website/uploads/24061/2023/bulletin_girouard_janvier_2021.pdf#page=14",
+        "title": "Bulletin municipal du Girouard – Solidarité, janvier 2021",
+        "publisher": "Commune du Girouard",
+        "date": null,
+        "locator": "Page 14 : bilan des remises de fin 2020, contenu local et nombre effectivement distribué."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

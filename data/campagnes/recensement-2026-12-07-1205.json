@@ -1,0 +1,188 @@
+[
+  {
+    "city": "Fuveau",
+    "code": "13040",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Fuveau et CCAS",
+    "title": "Colis de Noël du Bel Âge",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 498,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.mairiedefuveau.fr/wp-content/uploads/2026/04/Fuveau-34-31-mars-2026.pdf#page=13",
+        "title": "Fuveau et vous n° 34, mars 2026",
+        "publisher": "Commune de Fuveau",
+        "date": null,
+        "locator": "La rubrique Le Bel Âge décompte 498 colis remis en décembre 2025."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Mallemort",
+    "code": "13053",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Mallemort",
+    "title": "Colis de Noël",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 658,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "",
+    "note": "Le bilan ne détaille pas les critères d’attribution.",
+    "sources": [
+      {
+        "url": "https://www.mallemortdeprovence.com/public_data/publication/1753972005/mallemort-infos-printemps-ete-2025-web_compressed.pdf#page=14",
+        "title": "Mallemort Infos, printemps-été 2025, rubrique CCAS",
+        "publisher": "Commune de Mallemort",
+        "date": null,
+        "locator": "L’encadré des chiffres 2024 indique 658 colis de Noël distribués."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Istres",
+    "code": "13047",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune d’Istres et CCAS",
+    "title": "Colis solidaires de fin d’année",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 800,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes en difficulté suivies par la ville, le CCAS ou les associations caritatives partenaires.",
+    "note": "Opération supplémentaire, distincte du colis habituel des seniors.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/1fcf88253d574acadc5d8bc2f7d95de0",
+        "title": "Procès-verbal du conseil municipal du 18 décembre 2024",
+        "publisher": "Commune d’Istres",
+        "date": "2024-12-18",
+        "locator": "En ouverture, le maire rend compte de 800 colis supplémentaires distribués."
+      }
+    ],
+    "canalRecherche": "proces-verbal"
+  },
+  {
+    "city": "Val-Revermont",
+    "code": "01426",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Val-Revermont",
+    "title": "Colis festifs des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 141,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune.",
+    "note": "Paniers de produits locaux.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2025/12/15/141-colis-remplis-de-produits-locaux-ont-ete-distribues-aux-aines-de-la-commune",
+        "title": "141 colis remplis de produits locaux ont été distribués aux aînés de la commune",
+        "publisher": "Le Progrès",
+        "date": "2025-12-15",
+        "locator": "Le titre décompte les colis ; l’article situe la remise le 13 décembre."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Souternon",
+    "code": "42303",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Souternon",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 65,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "Le titre chiffre les colis ; le corps de l’article évoque 70 aînés, sans les confondre avec les colis.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2025/12/21/distribution-de-noel-65-colis-ont-ete-livres-aux-aines-par-le-ccas",
+        "title": "Distribution de Noël : 65 colis ont été livrés aux aînés par le CCAS",
+        "publisher": "Le Progrès",
+        "date": "2025-12-21",
+        "locator": "La distribution est attestée le 20 décembre 2025."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Petit-Noir",
+    "code": "39415",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Petit-Noir",
+    "title": "Colis de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 163,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 75 ans et plus.",
+    "note": "Élus et bénévoles ont participé aux remises.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/politique/2025/12/22/une-attention-pour-les-seniors-163-colis-de-noel-distribues",
+        "title": "Une attention pour les seniors, 163 colis de Noël distribués",
+        "publisher": "Le Progrès",
+        "date": "2025-12-22",
+        "locator": "Le titre décompte les colis et l’article situe la distribution le 20 décembre."
+      }
+    ],
+    "canalRecherche": "presse"
+  }
+]

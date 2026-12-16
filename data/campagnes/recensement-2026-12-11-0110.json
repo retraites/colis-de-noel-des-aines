@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Mottier",
+    "code": "38267",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS du Mottier",
+    "title": "Colis de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus",
+    "note": "Le bulletin décrit le lot de 50 colis de la charcuterie, le retrait en salle le 14 décembre et les livraisons du CCAS le 15.",
+    "sources": [
+      {
+        "url": "https://cdn1_4.reseaudespetitescommunes.fr/cities/668/documents/2bdi9wgf07gbpf.pdf#page=11",
+        "title": "Bulletin municipal du Mottier",
+        "publisher": "Commune du Mottier",
+        "date": null,
+        "locator": "p. 11, rubrique « Vie Locale », colis de Noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Pérols",
+    "code": "34198",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "Ville de Pérols et conseil municipal des jeunes",
+    "title": "Paniers gourmands des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors n’assistant pas au repas communal",
+    "note": "Le magazine municipal dresse le bilan des remises en décembre, entre les activités de septembre 2024 et janvier 2025. L’invitation 2024 précise le panier gourmand et le retrait du 9 au 12 décembre : https://www.ville-perols.fr/wp-content/uploads/2024/10/ACCENT-N%C2%B040.pdf#page=23. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://www.ville-perols.fr/wp-content/uploads/2025/07/ACCENT-43-2-INTERNET.pdf#page=25",
+        "title": "Accent n°43 (juillet à septembre 2025)",
+        "publisher": "Ville de Pérols",
+        "date": null,
+        "locator": "p. 25, bilan du conseil municipal des jeunes"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Villate",
+    "code": "31580",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Mairie et CCAS de Villate",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 65 ans",
+    "note": "La presse locale confirme les remises à domicile de produits gourmands par les membres du CCAS. Elle cite 168 personnes, sans décompte séparé des colis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2020/12/24/distribution-du-colis-de-noel-une-tradition-respectee-a-villate-9275922.php",
+        "title": "Distribution du colis de Noël : une tradition respectée à Villate",
+        "publisher": "La Dépêche du Midi",
+        "date": "2020-12-24",
+        "locator": "Compte rendu des remises à domicile"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Schiltigheim",
+    "code": "67447",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Ville de Schiltigheim",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1400,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants inscrits de 75 ans et plus",
+    "note": "Le procès-verbal du 9 décembre indique 1 400 colis distribués à cette date. Le communiqué du 28 novembre détaille les produits locaux ou biologiques et annonce plus de 1 450 colis, chiffre prévisionnel non substitué aux remises attestées : https://www.ville-schiltigheim.fr/wp-content/uploads/2026/11/28.11.25-cp-schiltigheim-distribution-des-colis-seniors.pdf.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/104c375f9b89619831d084163360f2d7",
+        "title": "Procès-verbal du conseil municipal du 9 décembre 2025",
+        "publisher": "Ville de Schiltigheim",
+        "date": "2025-12-09",
+        "locator": "Débat public, intervention sur les mesures pour les aînés et les 1 400 colis distribués"
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Voulangis",
+    "code": "77529",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Voulangis",
+    "title": "Colis de douceurs de Noël",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors n’ayant pu assister au repas des anciens",
+    "note": "Le bulletin municipal de mars 2015 relate la remise effective de colis de douceurs le samedi 20 décembre 2014 par les membres du CCAS. Le nombre n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://voulangis.fr/IMG/pdf/lpmdv_mars2015.pdf#page=3",
+        "title": "Le petit monde de Voulangis (mars 2015)",
+        "publisher": "Mairie de Voulangis",
+        "date": null,
+        "locator": "p. 3, rubrique « Colis de Noël »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

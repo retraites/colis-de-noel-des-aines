@@ -1,0 +1,95 @@
+[
+  {
+    "city": "Méreau",
+    "code": "18148",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "org": "Centre communal d’action sociale de Méreau",
+    "title": "Colis de Noël du CCAS remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 460,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de plus de 70 ans.",
+    "note": "La gazette indique que le CCAS a confectionné et distribué 460 colis. La photographie de cette opération, légendée « Colis CCAS 2020 », montre le sac « Joyeux Noël », une bouteille et un assortiment de produits emballés dont des bocaux. La date de remise et la liste précise des produits ne sont pas indiquées.",
+    "sources": [
+      {
+        "url": "https://www.ville-mereau.fr/userfile/fichier-telechargement/1632229472-Projet-gazette-2021-3.pdf#page=9",
+        "title": "Gazette de Méreau, 2021",
+        "publisher": "Commune de Méreau",
+        "date": null,
+        "locator": "Page imprimée et PDF 9, rubrique CCAS, photographie légendée Colis CCAS 2020."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Mercus-Garrabet",
+    "code": "09188",
+    "dept": "09",
+    "region": "Occitanie",
+    "org": "Centre communal d’action sociale et commune de Mercus-Garrabet",
+    "title": "Colis de Noël du terroir remis aux aînés",
+    "year": 2012,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; âge minimal non indiqué.",
+    "note": "Quelques jours avant le repas des aînés du 15 décembre 2012, une tournée a remis aux seniors à leur domicile des colis de Noël contenant des denrées et des gourmandises du terroir ariégeois, de l’entrée au dessert. Des membres du CCAS et des agents communaux ont participé à la tournée. Le nombre de colis, la date exacte et le détail du contenu ne sont pas indiqués. Le repas collectif et les cadeaux scolaires sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.mairie-mercus-garrabet.fr/wp-content/uploads/2021/06/LEcho-de-nos-villages-45.pdf#page=5",
+        "title": "L’Écho de nos villages, bulletin municipal de début 2013",
+        "publisher": "Commune de Mercus-Garrabet",
+        "date": null,
+        "locator": "Page PDF 5, « Fêtons Noël – avec les aînés » ; éditorial et année p. 1."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "La Brée-les-Bains",
+    "code": "17486",
+    "dept": "17",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Centre communal d’action sociale et commune de La Brée-les-Bains",
+    "title": "Colis de Noël du CCAS remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidence principale dans la commune et âge de 78 ans ou plus.",
+    "note": "Le 9 décembre 2022, des colis de Noël contenant notamment du foie gras ont été remis aux aînés venus à la salle Morandeau. La municipalité et le CCAS ont organisé ce rendez-vous ; le CCAS a financé les colis. Le nombre remis n’est pas indiqué. Les 113 personnes seules et 20 couples correspondent au public bénéficiaire signalé, pas aux retraits constatés.",
+    "sources": [
+      {
+        "url": "https://www.labreelesbains.com/wp-content/uploads/2023/01/Petit-Brenais70-4-1.pdf#page=6",
+        "title": "Le Petit Brénais n°70, janvier 2023",
+        "publisher": "Commune de La Brée-les-Bains",
+        "date": null,
+        "locator": "Page imprimée et PDF 6, rubrique Animations, retour du 9 décembre."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

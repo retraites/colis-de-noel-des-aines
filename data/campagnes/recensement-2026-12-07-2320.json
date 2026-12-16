@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Dreuil-lès-Amiens",
+    "code": "80256",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "Commune de Dreuil-lès-Amiens",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Retraits organisés les 8 et 9 décembre 2023 ; nombre de colis non établi.",
+    "sources": [
+      {
+        "url": "https://www.ville-dreuil-les-amiens.fr/wp-content/uploads/2024/04/bulletin-N%C2%B033.pdf#page=6",
+        "title": "Bulletin municipal n°33, janvier 2024",
+        "publisher": "Commune de Dreuil-lès-Amiens",
+        "date": null,
+        "locator": "Le bulletin confirme le retrait effectif des colis par les aînés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Vaulx-Milieu",
+    "code": "38530",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Vaulx-Milieu",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Tournée à domicile le 20 décembre 2025.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2025/12/23/les-colis-gourmands-ont-ete-remis-aux-vaulxois-de-70-ans-et-plus",
+        "title": "Les colis gourmands ont été remis aux Vaulxois de 70 ans et plus",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-23",
+        "locator": "Le compte rendu et la photo attestent les remises."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Diémoz",
+    "code": "38144",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Diémoz",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Remise le 14 décembre 2024.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2024/12/15/des-colis-gourmands-pour-les-aines",
+        "title": "Des colis gourmands pour les aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2024-12-16",
+        "locator": "Le compte rendu et la photo attestent une distribution effective."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Vizille",
+    "code": "38562",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Vizille",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 700,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Distribution du 14 au 17 décembre 2020, y compris en EHPAD. La page municipale décrit l’opération annuelle comme gourmande.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2020/12/20/700-colis-de-noel-distribues",
+        "title": "700 colis de Noël distribués",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-20",
+        "locator": "Le reportage donne 700 colis remis, et la ville décrit le format gourmand de sa distribution de Noël."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Saint-Just",
+    "code": "34272",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "Commune de Saint-Just et commission d’action sociale",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants isolés de 80 ans et plus",
+    "note": "Remises à domicile la semaine avant Noël, quantité non précisée.",
+    "sources": [
+      {
+        "url": "https://saintjust34.com/wp-content/uploads/2025/01/Mag-2024.pdf#page=12",
+        "title": "Magazine Saint-Just notre ville 2025",
+        "publisher": "Commune de Saint-Just",
+        "date": null,
+        "locator": "Le bilan municipal de janvier 2025 revient sur les remises et décrit le contenu sucré et salé."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Le Port",
+    "code": "97407",
+    "dept": "974",
+    "region": "La Réunion",
+    "org": "CCAS du Port",
+    "title": "Colis alimentaires du CCAS",
+    "year": 2021,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 1920,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes en situation de précarité alimentaire",
+    "note": "Le rapport d’activité 2021 présente 1 920 colis alimentaires délivrés par le CCAS. Les chèques et les repas relèvent d’autres indicateurs.",
+    "sources": [
+      {
+        "url": "https://file.ville-port.re/app/actes/contenu/D%C3%A9lib%C3%A9rations/Ville/2022/%28CM06%20JUIN%29%2007-06-2022/2022-070%20RAPPORT%20D%27ACTIVITES%20DES%20SERVICES%202021.pdf#page=42",
+        "title": "Rapport d’activité des services 2021, CCAS",
+        "publisher": "Commune du Port",
+        "date": null,
+        "locator": "Les chiffres clés annuels du CCAS donnent 1 920 colis alimentaires délivrés."
+      }
+    ],
+    "canalRecherche": "rapport"
+  },
+  {
+    "city": "Vigny",
+    "code": "95658",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "CCAS de Vigny",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus",
+    "note": "Le bulletin municipal confirme la remise de valisettes de produits régionaux le 14 décembre 2024. Il ne chiffre pas les colis remis ; les 89 convives concernent le repas, une action distincte.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/35bd3e80c3fde6435312290599e9a48c",
+        "title": "Échos de Vigny n°37, avril 2025, p. 27",
+        "publisher": "Commune de Vigny",
+        "date": null,
+        "locator": "Le bulletin atteste que les aînés ont reçu le colis préparé à partir de produits régionaux."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Malicorne",
+    "code": "03159",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Malicorne",
+    "title": "Colis de produits locaux pour les aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin indique que 83 personnes ont reçu un colis de produits locaux, à côté du repas des aînés du 19 janvier 2025. Les 83 désignent les bénéficiaires ; aucun décompte distinct de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://malicorneallier.e-monsite.com/medias/files/bulletin-malicorne-2026.pdf#page=18",
+        "title": "Bulletin municipal 2026, rubrique Soutien aux aînés, p. 18",
+        "publisher": "Commune de Malicorne",
+        "date": null,
+        "locator": "Le bilan décrit des colis effectivement reçus et détaille les produits alimentaires qu’ils contenaient."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Le Port",
+    "code": "97407",
+    "dept": "974",
+    "region": "La Réunion",
+    "org": "Ville du Port (plan communal de sauvegarde)",
+    "title": "Colis alimentaires livrés pendant le confinement",
+    "year": 2020,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 1254,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants du Port en situation de précarité",
+    "note": "Le bilan du plan communal de sauvegarde présenté le 2 juin 2020 fait état de 1 254 colis alimentaires livrés en deux mois. Les paniers de fruits et légumes, recensés par foyers, sont présentés séparément. La Ville a aussi documenté le rôle du CCAS dans la livraison des colis préparés avec la Banque Alimentaire des Mascareignes.",
+    "sources": [
+      {
+        "url": "https://www.ville-port.re/principales-decisions-du-conseil-municipal-juin-2020/",
+        "title": "Principales décisions du conseil municipal du 2 juin 2020, bilan du plan communal de sauvegarde",
+        "publisher": "Commune du Port",
+        "date": "2020-06-03",
+        "locator": "Le bilan du plan communal comptabilise explicitement 1 254 colis alimentaires déjà livrés."
+      }
+    ],
+    "canalRecherche": "bilan"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Dangé-Saint-Romain",
+    "code": "86092",
+    "dept": "86",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Mairie de Dangé-Saint-Romain",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes inscrites de plus de 75 ans",
+    "note": "Remises en mairie les 3 et 4 décembre, portage à domicile et pour les résidents d’établissements. La photo de la rubrique montre le coffret ouvert, avec bocaux alimentaires et gourmandises. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://www.dangesaintromain.fr/content/uploads/2026/02/LM-Janvier-2026.pdf#page=31",
+        "title": "Lettre municipale, janvier 2026",
+        "publisher": "Mairie de Dangé-Saint-Romain",
+        "date": null,
+        "locator": "p. 30 imprimée, « Colis des aînés », compte rendu et photo du colis"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Fréthun",
+    "code": "62360",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS de Fréthun",
+    "title": "Colis de Noël des aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 126,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Le bulletin indique 126 colis effectivement distribués à domicile le 23 décembre 2016, préparés avec les commerçants locaux. Les photos de la rubrique montrent les denrées du colis.",
+    "sources": [
+      {
+        "url": "https://www.frethun.fr/wp-content/uploads/2014/08/Merging-Result_reduce.pdf#page=37",
+        "title": "Info Fréthun, janvier 2017",
+        "publisher": "Ville de Fréthun",
+        "date": null,
+        "locator": "p. 37, « Distribution du colis des aînés »"
+      }
+    ],
+    "canalRecherche": "archives municipales"
+  },
+  {
+    "city": "Saint-Just-le-Martel",
+    "code": "87156",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Mairie de Saint-Just-le-Martel",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus qui ont choisi le colis",
+    "note": "Le bulletin de février 2026 confirme un colis de produits gourmands porté à domicile par les élus pour les fêtes. Le repas du 11 janvier 2026 était l’alternative, pas la date de remise du colis.",
+    "sources": [
+      {
+        "url": "https://saintjustlemartel.fr/wp-content/uploads/2026/02/BULLETIN-SAINT-JUST-Fe%CC%81vrier-2026_internet.pdf#page=7",
+        "title": "Vivre à Saint-Just-le-Martel, février 2026",
+        "publisher": "Mairie de Saint-Just-le-Martel",
+        "date": null,
+        "locator": "p. 7, « Noël des aînés »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Just-le-Martel",
+    "code": "87156",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Mairie de Saint-Just-le-Martel",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus qui ont choisi le colis",
+    "note": "Le bulletin municipal de février 2025 atteste les portages à domicile par les élus. Le repas du 12 janvier 2025 était distinct. Le programme communal précise que le colis est distribué en décembre.",
+    "sources": [
+      {
+        "url": "https://saintjustlemartel.fr/wp-content/uploads/2025/02/BULLETIN-SAINT-JUST-Fe%CC%81vrier-2025-vf.pdf#page=7",
+        "title": "Vivre à Saint-Just-le-Martel, février 2025",
+        "publisher": "Mairie de Saint-Just-le-Martel",
+        "date": null,
+        "locator": "p. 7, « Repas des aînés et colis de Noël »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Stains",
+    "code": "93072",
+    "dept": "93",
+    "region": "Île-de-France",
+    "org": "Ville et CCAS de Stains",
+    "title": "Colis gourmands des seniors",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors stanois",
+    "note": "La ville relate le 9 décembre la distribution de coffrets garnis par les services Solidarité/Seniors et le CCAS. L’article ne donne pas de nombre.",
+    "sources": [
+      {
+        "url": "https://www.stains.fr/actualites/fetes-de-fin-dannee-solidarite-des-colis-gourmands-pour-les-seniors-stanois/",
+        "title": "Des colis gourmands pour les seniors stanois",
+        "publisher": "Ville de Stains",
+        "date": "2026-12-09",
+        "locator": "Compte rendu municipal du 9 décembre, bénéficiaires déjà accueillis"
+      }
+    ],
+    "canalRecherche": "actualité municipale"
+  }
+]

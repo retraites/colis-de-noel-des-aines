@@ -1,0 +1,40 @@
+[
+  {
+    "city": "Noyon",
+    "code": "60471",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Ville de Noyon et CCAS",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 2000,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Noyonnais âgés de 67 ans et plus.",
+    "note": "Le bulletin de janvier 2023 confirme que 2 000 colis ont été remis en décembre 2022 aux aînés par les élus, les agents et les bénévoles du CCAS. Le bulletin de novembre 2022 identifie les colis de cette même opération comme gourmands. Les quelque 2 400 habitants concernés désignent le public potentiel, et les dates du 9 au 11 décembre correspondent au programme de retrait annoncé, pas à un relevé des remises.",
+    "sources": [
+      {
+        "url": "https://www.ville-noyon.fr/app/uploads/2023/11/van_janvier_2023.pdf#page=2",
+        "title": "Vivre à Noyon n° 134, janvier 2023",
+        "publisher": "Ville de Noyon",
+        "date": null,
+        "locator": "Page 2, « Décembre, colis de nos aînés »."
+      },
+      {
+        "url": "https://www.ville-noyon.fr/app/uploads/2023/11/van_novembre_2022.pdf#page=14",
+        "title": "Vivre à Noyon n° 132, novembre 2022",
+        "publisher": "Ville de Noyon",
+        "date": null,
+        "locator": "Page 14, rubrique « Solidarité », annonce de la nature des colis de Noël et des critères de la campagne 2022."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

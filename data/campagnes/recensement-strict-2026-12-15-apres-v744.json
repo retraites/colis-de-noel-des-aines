@@ -1,0 +1,95 @@
+[
+  {
+    "city": "Dracy-Saint-Loup",
+    "code": "71184",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Dracy-Saint-Loup",
+    "title": "Colis alimentaires de fin d’année remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants à partir de 75 ans.",
+    "note": "Les élus ont remis des colis de Noël les 10 et 11 décembre 2022, confectionnés avec des produits de fournisseurs locaux de l’Autunois, dont un confiturier. Le bulletin dénombre 60 bénéficiaires, sans total distinct de colis.",
+    "sources": [
+      {
+        "url": "https://www.mairie-dracy-saint-loup.fr/static/5390d97834e7ef6f06d0265fbdbb6963/les-echos-du-ptit-loup-ndeg21-compressed.pdf#page=19",
+        "title": "Les Échos du P’tit Loup n° 21",
+        "publisher": "Commune de Dracy-Saint-Loup",
+        "date": null,
+        "locator": "PDF p. 19, bilan des colis des aînés."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Dracy-Saint-Loup",
+    "code": "71184",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Dracy-Saint-Loup",
+    "title": "Colis alimentaires de fin d’année remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Les élus ont remis les colis de fin d’année les 12 et 13 décembre 2020. Les produits alimentaires provenaient de la boulangerie du village. Le bulletin dénombre 52 bénéficiaires, sans total distinct de colis.",
+    "sources": [
+      {
+        "url": "https://www.mairie-dracy-saint-loup.fr/static/6d5c4d005cf51b3d3db1a84a675bfc50/les-echos-du-ptit-loup-ndeg19-compressed.pdf#page=19",
+        "title": "Les Échos du P’tit Loup n° 19",
+        "publisher": "Commune de Dracy-Saint-Loup",
+        "date": null,
+        "locator": "PDF p. 19, bilan des colis des aînés."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Dracy-Saint-Loup",
+    "code": "71184",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Dracy-Saint-Loup",
+    "title": "Colis alimentaires de fin d’année remis aux aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; le bulletin indique un seuil de 71 ans en 2016 et le maintien des droits des personnes déjà bénéficiaires en 2015.",
+    "note": "Les élus ont remis les colis alimentaires de fin d’année les 17 et 18 décembre 2016. Les produits venaient de la boulangerie locale. Le bulletin dénombre 67 bénéficiaires, sans total distinct de colis.",
+    "sources": [
+      {
+        "url": "https://www.mairie-dracy-saint-loup.fr/static/b505f053e2e93ebb9c80595038657735/les-echos-du-ptit-loup-ndeg13-ilovepdf-compressed.pdf#page=17",
+        "title": "Les Échos du P’tit Loup n° 13",
+        "publisher": "Commune de Dracy-Saint-Loup",
+        "date": null,
+        "locator": "PDF p. 17, bilan des colis des aînés."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

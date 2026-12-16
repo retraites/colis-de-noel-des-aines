@@ -1,0 +1,157 @@
+[
+  {
+    "city": "La Foa",
+    "code": "98813",
+    "dept": "988",
+    "region": "Nouvelle-Calédonie",
+    "org": "Mairie de La Foa",
+    "title": "Paniers solidaires de la crise de mai et juin 2024",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles et personnes âgées touchées par les difficultés d’approvisionnement",
+    "note": "Le magazine municipal récapitule des actions de paniers solidaires la semaine du 22 mai, début juin et la semaine du 24 juin, menées avec le Secours catholique, la Banque alimentaire et les pompiers du SIVM selon la tournée. Le chiffre de plus de 70 familles indique des bénéficiaires par action, pas le total de paniers. Opération distincte des distributions de Noël.",
+    "sources": [
+      {
+        "url": "https://www.lafoa.nc/images/passerellen38.pdf#page=8",
+        "title": "Passerelle magazine n°38, septembre 2024",
+        "publisher": "Commune de La Foa",
+        "date": null,
+        "locator": "Page 8, retour sur les actions sociales de la crise ; bilan municipal recoupé par la presse de juillet"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Moissy-Cramayel",
+    "code": "77296",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Mairie de Moissy-Cramayel",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Moisséens de plus de 70 ans",
+    "note": "Le journal municipal confirme les remises par les élus en décembre 2023. Les 297 colis simples et 276 doubles mentionnés ont été commandés ; les retraits continuaient après la première distribution et aucun total effectivement remis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.moissy-cramayel.fr/wp-content/uploads/2023/12/Les-Nouvelles-janvier.pdf#page=2",
+        "title": "Les Nouvelles de Moissy n°329, janvier 2024",
+        "publisher": "Commune de Moissy-Cramayel",
+        "date": null,
+        "locator": "Page 2, bilan municipal distinguant commande et distribution"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Pont-Évêque",
+    "code": "38318",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Pont-Évêque",
+    "title": "Colis gourmands de Noël aux aînés en établissement",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 38,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés natifs de Pont-Évêque en maison de retraite ou à l’hôpital",
+    "note": "Le bulletin de février 2016 décrit le bilan du Noël 2015 : un colis de produits gourmands a été offert à chacune des 38 personnes concernées, en main propre par les élus du CCAS. Le repas de Noël est présenté séparément.",
+    "sources": [
+      {
+        "url": "https://ponteveque.fr/photos_site/GaleriePDF/Mags/Annee-2016/tdu-02-2016-1747662323.pdf#page=14",
+        "title": "Pont-Évêque Trait d’union, février 2016",
+        "publisher": "Commune de Pont-Évêque",
+        "date": null,
+        "locator": "Page 14 : repas et colis de Noël ; bilan des remises en établissement"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Sainte-Sigolène",
+    "code": "43224",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Sainte-Sigolène",
+    "title": "Colis alimentaires d’urgence du CCAS",
+    "year": 2026,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 26,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers en difficulté",
+    "note": "Le conseil d’administration rend compte de 26 colis alimentaires distribués à 10 foyers du 22 juin au 28 septembre 2026. C’est le total de cette période, distinct des bons d’urgence, de la permanence mensuelle et d’un éventuel bilan annuel.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/a519383a3689461ee3c94f3c747bc7c1",
+        "title": "Conseil d’administration du CCAS du 28 septembre 2026",
+        "publisher": "CCAS de Sainte-Sigolène",
+        "date": "2026-09-28",
+        "locator": "Rubrique des aides depuis le conseil d’administration du 22 juin, colis d’urgence"
+      }
+    ],
+    "canalRecherche": "procès-verbal du CCAS"
+  },
+  {
+    "city": "Sainte-Gemmes-sur-Loire",
+    "code": "49278",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Sainte-Gemmes-sur-Loire",
+    "title": "Colis d’aide alimentaire du CCAS",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers accompagnés par le CCAS",
+    "note": "Le rapport annuel atteste 22 dates de distribution au bénéfice de 13 foyers en 2024. Les denrées provenaient de la Banque alimentaire et les distributions étaient assurées localement. Le total de colis n’est pas indiqué : 22 compte les dates, pas les colis.",
+    "sources": [
+      {
+        "url": "https://www.sainte-gemmes-sur-loire.fr/medias/2025/06/AR-02-CCAS-Rapport-dactivites-2024.pdf#page=17",
+        "title": "Rapport d’activités du CCAS 2024",
+        "publisher": "CCAS de Sainte-Gemmes-sur-Loire",
+        "date": null,
+        "locator": "Page 17, bilan annuel des distributions et décompte des foyers"
+      }
+    ],
+    "canalRecherche": "rapport du CCAS"
+  }
+]

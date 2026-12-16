@@ -1,0 +1,374 @@
+[
+  {
+    "city": "Parmain",
+    "code": "95480",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Parmain",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 380,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans ayant choisi le colis plutôt que le repas.",
+    "note": "190 colis individuels et 190 pour couples. Retrait les 18 et 19 décembre ou remise ultérieure.",
+    "sources": [
+      {
+        "url": "https://ville-parmain.fr/sites/parmain/files/document/delib.2026-01_r.o.b.-ccas.pdf#page=5",
+        "title": "Rapport d’orientations budgétaires 2026 du CCAS",
+        "publisher": "CCAS de Parmain",
+        "date": null,
+        "locator": "Le bilan distingue et chiffre les deux formats distribués en 2025."
+      }
+    ],
+    "canalRecherche": "rapport"
+  },
+  {
+    "city": "Parmain",
+    "code": "95480",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Parmain",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 365,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans ayant choisi le colis plutôt que le repas.",
+    "note": "175 colis individuels et 190 pour couples. Retrait les 19 et 20 décembre ou remise ultérieure.",
+    "sources": [
+      {
+        "url": "https://ville-parmain.fr/sites/parmain/files/document/delib.-2025-02-bis_r.o.b.-2025-p.j.-ccas.pdf#page=5",
+        "title": "Rapport d’orientations budgétaires 2025 du CCAS",
+        "publisher": "CCAS de Parmain",
+        "date": null,
+        "locator": "Le bilan distingue et chiffre les deux formats distribués en 2024."
+      }
+    ],
+    "canalRecherche": "rapport"
+  },
+  {
+    "city": "Épône",
+    "code": "78217",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS d’Épône",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 447,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "270 simples et 177 doubles ; le texte mentionne 27 portages sans préciser s’ils s’ajoutent, ne pas les additionner.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/b255f01283d0300693a7cdd4d40a2718",
+        "title": "Procès-verbal du conseil municipal du 8 février 2024",
+        "publisher": "Commune d’Épône",
+        "date": "2024-02-08",
+        "locator": "Le bilan précise les 447 colis de repas festif distribués en décembre 2023."
+      }
+    ],
+    "canalRecherche": "pv"
+  },
+  {
+    "city": "Bois-d'Arcy",
+    "code": "78073",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune de Bois-d’Arcy",
+    "title": "Colis gourmands des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "La remise du 23 janvier relève de l’année 2025, non de l’année précédente.",
+    "sources": [
+      {
+        "url": "https://www.boisdarcy.fr/retour-en-images.aspx",
+        "title": "Retour en images : distribution des colis gourmands",
+        "publisher": "Commune de Bois-d’Arcy",
+        "date": null,
+        "locator": "La galerie municipale classe cette distribution parmi les évènements effectivement tenus et la date du 23 janvier 2025."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Bois-d'Arcy",
+    "code": "78073",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Bois-d’Arcy",
+    "title": "Colis gourmands des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 67 ans ou plus ne participant pas au repas des vœux.",
+    "note": "Remise à la salle des fêtes de la Tremblaye le 22 janvier ; pas de décompte indiqué.",
+    "sources": [
+      {
+        "url": "https://www.boisdarcy.fr/retour-en-images.aspx",
+        "title": "Retour en images : distribution des colis des aînés",
+        "publisher": "Commune de Bois-d’Arcy",
+        "date": null,
+        "locator": "Galerie municipale : remise du 22 janvier 2026. Le magazine de novembre 2025 précise qu’il s’agit de colis gourmands."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Le Mesnil-Aubry",
+    "code": "95395",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Commune du Mesnil-Aubry",
+    "title": "Paniers gourmands des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Plus de 70 foyers ont reçu un panier ; le journal ne donne pas de nombre final de paniers.",
+    "sources": [
+      {
+        "url": "https://www.le-mesnil-aubry.fr/wp-content/uploads/2021/04/LE-PETIT-MESNILOIS-JanvFevMars-BAT.pdf#page=3",
+        "title": "Le Petit Mesnilois, janvier à mars 2021, p. 3",
+        "publisher": "Commune du Mesnil-Aubry",
+        "date": null,
+        "locator": "Le bulletin confirme la remise du 12 décembre 2020, en remplacement du repas des seniors."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Champagne-sur-Oise",
+    "code": "95134",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Commune de Champagne-sur-Oise",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 580,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Les élus et des bénévoles ont remis les colis du 11 au 14 décembre 2020.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/le-mag-champagne-sur-oise-magazine-d-informations-6840653",
+        "title": "Le Mag Champagne-sur-Oise, bilan 2020",
+        "publisher": "Commune de Champagne-sur-Oise",
+        "date": null,
+        "locator": "Le bulletin municipal confirme 580 colis distribués."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Épône",
+    "code": "78217",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS d’Épône",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 427,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Quantité indiquée par le bulletin de janvier-février 2021.",
+    "sources": [
+      {
+        "url": "https://epone.fr/sites/epone/files/document/2021-02/EPONE_MAGAZINE_N19_WEB.pdf#page=11",
+        "title": "Épône Magazine n°19, p. 11",
+        "publisher": "Commune d’Épône",
+        "date": null,
+        "locator": "Le compte rendu des fêtes confirme 427 paniers gourmands remis par les élus et le CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Épône",
+    "code": "78217",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune d’Épône",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 420,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Plus de 420 colis ; pas de total exact.",
+    "sources": [
+      {
+        "url": "https://epone.fr/sites/epone/files/document/2023-03/epone-magazine-n28.pdf#page=11",
+        "title": "Épône Magazine n°28, p. 11",
+        "publisher": "Commune d’Épône",
+        "date": null,
+        "locator": "Le magazine de février-mars 2023 confirme les remises par les élus au Noël précédent."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Houdan",
+    "code": "78310",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Houdan",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 385,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Une distribution distincte à l’EHPAD est indiquée comme prévue et n’est pas comprise dans le chiffre retenu.",
+    "sources": [
+      {
+        "url": "https://www.villehoudan.fr/articles/distribution-des-colis-de-noel-2/",
+        "title": "Distribution des colis de Noël",
+        "publisher": "Commune de Houdan",
+        "date": "2020-12-14",
+        "locator": "L’article municipal confirme 385 remises à domicile en décembre 2020."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Houdan",
+    "code": "78310",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Houdan",
+    "title": "Colis de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 398,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "251 colis individuels et 137 doubles, plus 10 colis de douceurs remis en maison de retraite.",
+    "sources": [
+      {
+        "url": "https://www.villehoudan.fr/articles/actualites-vivre/distribution-des-colis-de-noel/",
+        "title": "Distribution des colis de Noël",
+        "publisher": "Commune de Houdan",
+        "date": "2020-01-08",
+        "locator": "Le bilan indique que les trois catégories ont été remises ; le 14 décembre correspond à 2019."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Auteuil",
+    "code": "78034",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS d’Auteuil",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 62 ans.",
+    "note": "Le site indique 130 colis en cours de distribution ; le nombre déjà remis n’est pas chiffré.",
+    "sources": [
+      {
+        "url": "https://www.auteuil-le-roi.fr/distribution-des-colis-de-noel-pour-nos-seniors/",
+        "title": "Distribution des colis de Noël pour nos séniors",
+        "publisher": "Commune d’Auteuil",
+        "date": "2020-12-19",
+        "locator": "La mairie confirme que la distribution des paniers en remplacement du repas a déjà commencé."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

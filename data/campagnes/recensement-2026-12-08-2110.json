@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Colombiers-du-Plessis",
+    "code": "53071",
+    "dept": "53",
+    "region": "Pays de la Loire",
+    "org": "Commission d’action sociale de Colombiers-du-Plessis",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 65,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 68 ans et plus.",
+    "note": "Cidre, palets et bolognaise figurent parmi les produits. Le bulletin de janvier 2026 fait le bilan de 2025.",
+    "sources": [
+      {
+        "url": "https://cdnc.heyzine.com/files/uploaded/d6e84686ccc1ba615780d623c913a0bb1b54ad3d.pdf#page=19",
+        "title": "Bulletin municipal de janvier 2026",
+        "publisher": "Commune de Colombiers-du-Plessis",
+        "date": "2026-01",
+        "locator": "Page 19, article sur les paniers de Noël et chiffre des remises effectives."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Colombiers-du-Plessis",
+    "code": "53071",
+    "dept": "53",
+    "region": "Pays de la Loire",
+    "org": "Commission d’action sociale de Colombiers-du-Plessis",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 66,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 68 ans et plus.",
+    "note": "Poiré, rillettes, biscuits, lentilles et chocolats. Le bulletin de janvier 2025 fait le bilan de 2024.",
+    "sources": [
+      {
+        "url": "https://cdnc.heyzine.com/files/uploaded/be885af9054931494ca417288e147f3d14f1407b.pdf#page=31",
+        "title": "Bulletin municipal de janvier 2025",
+        "publisher": "Commune de Colombiers-du-Plessis",
+        "date": "2025-01",
+        "locator": "Page 31, article sur les paniers de Noël et chiffre des remises effectives."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Colombiers-du-Plessis",
+    "code": "53071",
+    "dept": "53",
+    "region": "Pays de la Loire",
+    "org": "Commission d’action sociale de Colombiers-du-Plessis",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 63,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 68 ans et plus.",
+    "note": "Les paniers de produits locaux ont été distribués la semaine précédant Noël 2022, avec une carte et un seul panier par couple.",
+    "sources": [
+      {
+        "url": "https://def773hwqc19t.cloudfront.net/website/uploads/11663/2023/mairie_colombiers_bulletin2023_17janvier_99df8b29.pdf#page=27",
+        "title": "Bulletin municipal de janvier 2023",
+        "publisher": "Commune de Colombiers-du-Plessis",
+        "date": "2023-01",
+        "locator": "Page 27, article sur les paniers de Noël et chiffre des remises effectives."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Alban-Leysse",
+    "code": "73222",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Saint-Alban-Leysse",
+    "title": "Paniers gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Saint-Alban-Leysse.",
+    "note": "Le reportage de fin décembre confirme plus de 400 paniers repas distribués à la place du repas collectif annulé. Le total exact n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/politique/2020/12/30/plus-de-400-paniers-repas-de-fetes-distribues-aux-aines-de-la-commune",
+        "title": "Plus de 400 paniers repas de fêtes distribués aux aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-30",
+        "locator": "Titre et reportage datés sur la remise effective, avec mention des élus et du CCAS."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Saint-Alban-Leysse",
+    "code": "73222",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Saint-Alban-Leysse",
+    "title": "Paniers gourmands de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Saint-Alban-Leysse.",
+    "note": "Les élus ont assuré les permanences de remise. Le reportage confirme plus de 450 paniers remis ; le total exact n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/politique/2021/12/12/plus-de-450-paniers-gourmands-distribues-aux-aines",
+        "title": "Plus de 450 paniers gourmands distribués aux aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2021-12-12",
+        "locator": "Titre et reportage datés sur la remise effective, avec mention des élus et du CCAS."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

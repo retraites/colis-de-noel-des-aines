@@ -1,0 +1,40 @@
+[
+  {
+    "city": "Peyrole",
+    "code": "81208",
+    "dept": "81",
+    "region": "Occitanie",
+    "org": "Conseil intermunicipal des jeunes de Parisot et Peyrole, avec les élus des deux communes",
+    "title": "Colis gourmands de Noël remis aux aînés par le conseil des jeunes",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Peyrole ; aucun seuil d’âge précisé.",
+    "note": "Le bulletin de janvier 2025 confirme la remise de colis de Noël par les jeunes et les élus des deux communes. Le bilan officiel du même mandat les qualifie de colis gourmands. Le conseil municipal de Peyrole du 2 décembre 2024 prévoyait 28 colis de produits locaux pour cette opération ; ce nombre prévisionnel n’est pas un décompte des remises.",
+    "sources": [
+      {
+        "url": "https://www.parisot-tarn.fr/userfile/fichier-telechargement/1754033616-Petit-journal-JANV-2025.pdf#page=2",
+        "title": "Le Petit Journal de Parisot, bilan des activités du conseil intermunicipal des jeunes",
+        "publisher": "Commune de Parisot",
+        "date": null,
+        "locator": "Janvier 2025, p. 2, bilan des activités de fin 2024."
+      },
+      {
+        "url": "https://www.parisot-tarn.fr/projets-realises-mairie-81-tarn-gaillacois",
+        "title": "Projets réalisés par le conseil intermunicipal des jeunes",
+        "publisher": "Commune de Parisot",
+        "date": null,
+        "locator": "Mandat 2024–2025, rubrique des colis gourmands préparés et distribués."
+      }
+    ],
+    "canalRecherche": "bulletin municipal et bilan intercommunal"
+  }
+]

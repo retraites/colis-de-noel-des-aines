@@ -1,0 +1,71 @@
+[
+  {
+    "city": "Saint-Loubès",
+    "code": "33433",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Saint-Loubès",
+    "title": "Colis de Noël de boulangeries et vignobles locaux remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de Saint-Loubès de 67 ans et plus, nés avant 1954 selon l’annonce municipale.",
+    "note": "Le colis de Noël 2021 remplaçait le repas des aînés prévu en décembre. Plus de 700 colis de produits de boulangeries-pâtisseries et de vignobles de la commune ont été remis le 14 janvier 2022. La distribution a eu lieu à la Coupole avec le CCAS et les agents, avec aussi des livraisons à domicile par les élus. Le nombre exact n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.saint-loubes.fr/wp-content/uploads/2022/02/StLoubMag-47-final.pdf#page=4",
+        "title": "St Loub Mag n°47, Des colis pour nos aînés",
+        "publisher": "Commune de Saint-Loubès",
+        "date": null,
+        "locator": "Page 4 : bilan de la remise du 14 janvier 2022."
+      },
+      {
+        "url": "https://www.saint-loubes.fr/wp-content/uploads/2022/02/StLoubMag-46-Internet.pdf#page=5",
+        "title": "St Loub Mag n°46, Coupon Colis de Noël à destination des aînés",
+        "publisher": "Commune de Saint-Loubès",
+        "date": null,
+        "locator": "Décembre 2021, page 5 : lien à Noël et critères d’attribution."
+      }
+    ],
+    "canalRecherche": "bulletins municipaux recoupés"
+  },
+  {
+    "city": "Gruissan",
+    "code": "11170",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Gruissan",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 770,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors n’ayant pas pu participer au repas de Noël.",
+    "note": "La commune a offert des colis gourmands de Noël aux aînés n’ayant pas pu participer au repas. Le CCAS et les bénévoles ont distribué 770 colis. Le 16 décembre est la date du repas distinct, pas une date établie pour la remise des colis. Leur composition précise n’est pas indiquée.",
+    "sources": [
+      {
+        "url": "https://ville-gruissan.fr/wp-content/uploads/2024/01/Grussanot_216_web.pdf#page=7",
+        "title": "Grussanòt n°216, Colis de Noël",
+        "publisher": "Commune de Gruissan",
+        "date": null,
+        "locator": "Janvier 2024, page PDF 7, rubrique Colis de Noël."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

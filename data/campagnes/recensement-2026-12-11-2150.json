@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Béligneux",
+    "code": "01032",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Béligneux",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 180,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le CCAS a distribué 180 colis comprenant principalement des produits de l’Ain et du Rhône, en remplacement du repas annuel.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/politique/2020/12/24/180-colis-du-ccas-distribues-aux-plus-de-70-ans",
+        "title": "180 colis du CCAS distribués aux plus de 70 ans",
+        "publisher": "Le Progrès",
+        "date": "2020-12-24",
+        "locator": "Titre, légende et début de l’article : 180 colis distribués aux plus de 70 ans et produits locaux."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Les Trois-Pierres",
+    "code": "76714",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune des Trois-Pierres",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le conseil remercie, après l’événement, les participants à la distribution. Le procès-verbal de septembre actait la commande de colis simples et doubles auprès du fournisseur gastronomique Eymet Village ; modèle et quantité non précisés.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/4f15e0b3879ce6297cee518ffb0112d0",
+        "title": "Conseil municipal du 16 décembre 2024, informations du maire",
+        "publisher": "Commune des Trois-Pierres",
+        "date": "2024-12-16",
+        "locator": "Remerciements distincts pour le repas et la remise. Commande municipale : https://www.lestroispierres.fr/sites/default/files/media/downloads/cr_cm_16092024_1.pdf#page=3 ; catalogue du fournisseur : https://www.eymet-village.com/files/eymet_village/catalogues/Catalogue-Eymet-Village_2024-2025.pdf#page=1"
+      }
+    ],
+    "canalRecherche": "PV communaux et catalogue du fournisseur"
+  },
+  {
+    "city": "Bormes-les-Mimosas",
+    "code": "83019",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Ville et CCAS de Bormes-les-Mimosas",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1205,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "725 colis simples et 480 doubles effectivement distribués, donc 1 205 colis physiques. Les 315 inscriptions au repas sont distinctes. Le bulletin annonce encore 2023 ; le dossier 2025 de l’URL n’est pas le millésime de distribution.",
+    "sources": [
+      {
+        "url": "https://www.ville-bormes.fr/wp-content/uploads/2025/02/Mag26.pdf#page=3",
+        "title": "Mag municipal n°26, p. 3",
+        "publisher": "Ville de Bormes-les-Mimosas",
+        "date": "2022",
+        "locator": "Édito et encadré « Solidarité » : paniers gourmands distribués, 725 simples et 480 doubles."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Fréjus",
+    "code": "83061",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Ville et CCAS de Fréjus",
+    "title": "Colis gourmands de Noël aux seniors",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1500,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Dès 70 ans sous conditions de ressources ; dès 80 ans sans condition de ressources.",
+    "note": "Le bilan de janvier indique quelque 1 500 colis et explique leur remise à domicile par les élus et agents. La Ville détaille des produits gourmands dans son compte rendu de décembre.",
+    "sources": [
+      {
+        "url": "https://www.ville-frejus.fr/wp-content/uploads/2021/02/frejus-le-magazine-n62-janvier-2021.pdf#page=5",
+        "title": "Fréjus le Magazine n°62, janvier 2021 p. 5",
+        "publisher": "Ville de Fréjus",
+        "date": "2021-01",
+        "locator": "Bilan de Noël 2020, environ 1 500 colis. Composition : https://www.ville-frejus.fr/ma-ville/actualites/2020/12/les-colis-de-noel-distribues-a-nos-seniors/"
+      }
+    ],
+    "canalRecherche": "Bulletin et site municipaux"
+  },
+  {
+    "city": "Vaulnaveys-le-Haut",
+    "code": "38529",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Vaulnaveys-le-Haut",
+    "title": "Colis de gourmandises de fin d’année",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 325,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le CCAS a distribué 325 colis, à domicile, en mairie ou lors de trois permanences. Le repas des aînés avait été annulé du fait de la pandémie.",
+    "sources": [
+      {
+        "url": "https://vaulnaveys-le-haut.fr/uploads/1093/bm89.pdf#page=4",
+        "title": "Le Bulletin n°89 (janvier 2021), p. 4",
+        "publisher": "Commune de Vaulnaveys-le-Haut",
+        "date": "2021-01",
+        "locator": "Bilan de Noël 2020 : nature gourmande et 325 remises effectives."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Duingt",
+    "code": "74108",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Duingt",
+    "title": "Paniers garnis de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les paniers ont été livrés à domicile en remplacement du repas de fin d’année. Quantité non indiquée dans la partie accessible.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2020/12/20/un-panier-garni-livre-a-domicile-pour-les-aines",
+        "title": "Un panier garni livré à domicile pour les aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-20",
+        "locator": "Le reportage de décembre 2020 atteste des livraisons à domicile de paniers garnis offerts par la commune."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Travaillan",
+    "code": "84134",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Travaillan",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 90,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés âgés de 70 ans et plus",
+    "note": "Le titre donne 90 colis distribués. Les 35 participants au goûter ne sont pas le total des colis.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2023/12/17/90-colis-gourmands-distribues-aux-aines",
+        "title": "90 colis gourmands distribués aux aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2023-12-17",
+        "locator": "Le reportage confirme la distribution municipale de 90 colis gourmands en décembre 2023."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Danjoutin",
+    "code": "90032",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Danjoutin",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 247,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 75 ans et plus",
+    "note": "Le chiffre de 247 correspond aux colis offerts et 299 au nombre de personnes de la tranche d’âge mentionnée.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2021/12/08/247",
+        "title": "247 colis gourmands offerts",
+        "publisher": "L’Est Républicain",
+        "date": "2021-12-08",
+        "locator": "Le titre et les archives du 8 décembre attestent 247 colis gourmands offerts par le CCAS ; la légende confirme la distribution."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Moivrons",
+    "code": "54372",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Moivrons",
+    "title": "Colis de douceurs de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La partie accessible du reportage ne donne pas de quantité.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/culture-loisirs/2024/12/27/un-instant-de-partage-entre-les-elus-et-les-aines",
+        "title": "Un instant de partage entre les élus et les aînés",
+        "publisher": "L’Est Républicain",
+        "date": "2024-12-27",
+        "locator": "Le reportage du 27 décembre 2024 décrit la remise des colis de douceurs aux aînés par les élus."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Sermérieu",
+    "code": "38483",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Sermérieu",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remise réalisée par les élus et le CCAS avec le concours du conseil municipal des enfants. Quantité non accessible.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2025/12/17/les-colis-de-noel-ont-ete-distribues-aux-aines-ce-week-end",
+        "title": "Les colis de Noël ont été distribués aux aînés ce week-end",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-17",
+        "locator": "Le reportage confirme que la distribution des colis garnis s’est achevée le samedi 13 décembre 2025."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

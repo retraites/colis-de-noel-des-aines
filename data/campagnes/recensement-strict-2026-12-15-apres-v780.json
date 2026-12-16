@@ -1,0 +1,64 @@
+[
+  {
+    "city": "Fontenay-le-Pesnel",
+    "code": "14278",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune de Fontenay-le-Pesnel",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 65 ans.",
+    "note": "Pendant les fêtes de fin d’année 2020, l’équipe municipale a remplacé le repas annulé par la remise de plus de 200 colis de Noël. Les aînés ont pu retirer leur colis lors de permanences. Les colis comprenaient des produits artisanaux sucrés et salés, dont des produits préparés par l’ESAT de Colombelles. Le bulletin ne donne ni le nombre exact ni les dates des retraits.",
+    "sources": [
+      {
+        "url": "https://www.fontenaylepesnel.fr/wp-content/uploads/2021/02/BM-Fontenay-le-Pesnel-2020_V7_BassDef-1.pdf#page=19",
+        "title": "Bulletin municipal de Fontenay-le-Pesnel, p. 19",
+        "publisher": "Commune de Fontenay-le-Pesnel",
+        "date": null,
+        "locator": "Page 19, rubrique sur les colis de Noël, reprise du reportage de La Manche Libre."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Lautenbach",
+    "code": "68177",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune de Lautenbach",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 180,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune de Lautenbach, dont le village de Schweighouse.",
+    "note": "Le bulletin communal du début de 2021 confirme que les élus ont préparé et remis 180 colis de Noël aux aînés. Ils comprenaient notamment du chocolat, des petits biscuits alsaciens et du miel ou de la confiture. Du crémant accompagnait les colis des couples. L’opération des boîtes solidaires évoquée à la même page est distincte.",
+    "sources": [
+      {
+        "url": "https://storage.e.jimdo.com/file/6b1c288d-c473-4da5-b35a-d1c6bc17a035/journal%20janvier%20%289%29.pdf#page=12",
+        "title": "Trait d’union Lautenbach–Schweighouse n° 54, janvier–avril 2021",
+        "publisher": "Commune de Lautenbach",
+        "date": null,
+        "locator": "Page 11 imprimée (page 12 du PDF), rubrique « Colis de Noël des aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

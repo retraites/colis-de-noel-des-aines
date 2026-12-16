@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Ottmarsheim",
+    "code": "68253",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune d’Ottmarsheim",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de 65 ans et plus",
+    "note": "Le bulletin municipal confirme la distribution de colis gourmands par les Ambassadeurs de Noël en décembre 2024. Aucun nombre de colis indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ottmarsheim.fr/images/publications/OttMagNews/OMN-JANVIER_2025-web.pdf#page=2",
+        "title": "OttMag News, janvier 2025, Les temps forts de décembre",
+        "publisher": "Commune d’Ottmarsheim",
+        "date": null,
+        "locator": "Le retour en images sur décembre confirme les remises aux seniors de 65 ans et plus."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Roche-lez-Beaupré",
+    "code": "25495",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Roche-lez-Beaupré",
+    "title": "Colis de douceurs de fin d’année",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 278,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 67 ans et plus",
+    "note": "Le CCAS a confectionné et distribué 278 colis, alternative au repas du 28 novembre 2024. Les 126 personnes inscrites au repas ne sont pas incluses dans ce total.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/13577d9830fb7bc66ea5ce4a9b71b3d2",
+        "title": "Bulletin municipal de janvier 2025, Les aînés",
+        "publisher": "Commune de Roche-lez-Beaupré",
+        "date": "2025-01-07",
+        "locator": "La rubrique du CCAS établit le nombre de colis de douceurs salées et sucrées effectivement distribués."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Traînou",
+    "code": "45327",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Traînou",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus",
+    "note": "Le guide rétrospectif 2025 confirme la tournée de décembre et les paniers essentiellement composés de produits locaux. Le total n’est pas publié. Les 51 boîtes solidaires sont une autre opération.",
+    "sources": [
+      {
+        "url": "https://www.mairie-trainou.fr/wp-content/uploads/2026/01/GUIDE-2025-2026.pdf#page=20",
+        "title": "Guide pratique 2025–2026, bilan 2025, p. 18",
+        "publisher": "Commune de Traînou",
+        "date": null,
+        "locator": "Le bilan 2025 cite les colis des aînés et la rubrique sociale décrit les visites et les paniers locaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Fay-aux-Loges",
+    "code": "45142",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Fay-aux-Loges",
+    "title": "Colis ou chocolats de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne participant pas au repas",
+    "note": "Le bulletin 2020 rapporte la distribution de colis ou de chocolats aux absents du repas de décembre 2019. Il confirme l’offre de chocolats sans décrire les autres colis ni en donner le nombre.",
+    "sources": [
+      {
+        "url": "https://www.mairie-fayauxloges.fr/images/livresfp/10/pdf/fay37-2020-web.pdf#page=15",
+        "title": "Bulletin municipal 2020 n° 37, repas des aînés",
+        "publisher": "Commune de Fay-aux-Loges",
+        "date": null,
+        "locator": "Le retour du CCAS sur le repas et les remises aux personnes qui n’y assistaient pas précise les chocolats."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Ligny-le-Ribault",
+    "code": "45182",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Ligny-le-Ribault",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 80 ans et plus",
+    "note": "Le procès-verbal de décembre 2022 décrit les colis alimentaires prévus les 21 et 22 décembre. Le bulletin 2023 confirme rétrospectivement la distribution d’avant les fêtes de l’année précédente. Le bon pour la galette est distinct.",
+    "sources": [
+      {
+        "url": "https://www.lignyleribault.fr/images/stories/file/Gibelotte/Gibelotte-n56-VD.pdf#page=7",
+        "title": "La Gibelotte n° 56, p. 7 et PV du 5 décembre 2022",
+        "publisher": "Commune de Ligny-le-Ribault",
+        "date": null,
+        "locator": "Le bulletin rappelle la distribution d’avant les fêtes de 2022 ; le PV du 5 décembre 2022 décrit les mets des colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

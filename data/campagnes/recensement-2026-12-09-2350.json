@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Locmalo",
+    "code": "56113",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS de Locmalo",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans empêchés pour raisons de santé",
+    "note": "Le CCAS indique que 59 personnes ont reçu une visite et un sac de produits festifs le 14 décembre 2024. Le chiffre dénombre les personnes ; aucun total distinct de sacs n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://locmalo.bzh/sites/locmalo/files/2025-02/LOCMALO%20BULLETIN%2002-2025-1.pdf#page=10",
+        "title": "Bulletin municipal de février 2025, bilan du CCAS",
+        "publisher": "Commune de Locmalo",
+        "date": null,
+        "locator": "Le bulletin décrit les remises de sacs garnis lors des visites du 14 décembre 2024."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Locmalo",
+    "code": "56113",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS de Locmalo",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans empêchés pour raisons de santé",
+    "note": "Le 16 décembre 2023, le CCAS a rendu visite à 54 personnes à domicile ou en EHPAD pour remettre des sacs garnis de produits de fête. Le chiffre dénombre les personnes et non un total distinct de sacs.",
+    "sources": [
+      {
+        "url": "https://locmalo.bzh/sites/locmalo/files/2024-03/LOCMALO%20BULLETIN%2002-2024.pdf#page=5",
+        "title": "Bulletin municipal de février 2024, bilan du CCAS",
+        "publisher": "Commune de Locmalo",
+        "date": null,
+        "locator": "Le bulletin confirme les visites du samedi 16 décembre et les sacs garnis de produits offerts aux aînés."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Lucinges",
+    "code": "74153",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Lucinges",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans n’ayant pas assisté au repas",
+    "note": "Le bulletin indique que les aînés de plus de 80 ans absents du repas du 27 novembre 2022 ont reçu un colis garni de produits. Aucun total de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://lucinges.fr/wp-content/uploads/2023/01/lucinges-bulletin-2023-web.pdf#page=6",
+        "title": "Bulletin municipal de janvier 2023, bilan du CCAS",
+        "publisher": "Commune de Lucinges",
+        "date": null,
+        "locator": "Le bilan du repas de novembre 2022 distingue les colis effectivement reçus par les absents."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Le Port",
+    "code": "97407",
+    "dept": "974",
+    "region": "La Réunion",
+    "org": "CCAS du Port",
+    "title": "Colis alimentaires du CCAS",
+    "year": 2023,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 761,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes en situation de précarité alimentaire",
+    "note": "Le bilan 2023 de l’urgence sociale indique 761 colis alimentaires distribués par le CCAS du Port. Ce total ne comprend pas les autres prestations listées séparément.",
+    "sources": [
+      {
+        "url": "https://file.ville-port.re/DIVERS/Images/2025/janvier-2025/le-port-komela-n-19.pdf#page=15",
+        "title": "Le Port Koméla n°19, bilan de l’urgence sociale 2023",
+        "publisher": "Commune du Port",
+        "date": null,
+        "locator": "L’encadré des chiffres 2023 du CCAS indique le nombre de colis alimentaires distribués."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

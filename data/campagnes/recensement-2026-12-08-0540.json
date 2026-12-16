@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Cloyes-les-Trois-Rivières",
+    "code": "28103",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "Commune et CCAS de Cloyes-les-Trois-Rivières",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le bulletin de février 2021 confirme les remises de colis alimentaires de produits locaux en décembre 2020. L’EHPAD a reçu des coffrets de toilette distincts ; le total de 900 du titre n’est pas repris sans distinction chiffrée claire.",
+    "sources": [
+      {
+        "url": "https://www.cloyeslestroisrivieres.fr/wp-content/uploads/2021/02/Mag-Cloyes_3R_N16-1er-trimestre-2021-ebook-180dpi.pdf#page=9",
+        "title": "Le MAG, février–avril 2021, p. 9",
+        "publisher": "Commune de Cloyes-les-Trois-Rivières",
+        "date": null,
+        "locator": "Le bulletin de février 2021 confirme les remises de colis alimentaires de produits locaux en décembre 2020. L’EHPAD a reçu des coffrets de toilette distincts ; le total de 900 du titre n’est pas repris sans distinction chiffrée claire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal (pilote DILA)"
+  },
+  {
+    "city": "Valzin en Petite Montagne",
+    "code": "39290",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Valzin en Petite Montagne",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Dans ses vœux de janvier 2021, la commune rend compte du remplacement du repas des aînés de fin 2020 par des colis de producteurs locaux, notamment terrines, fromage, miel et saucissons. Aucun décompte publié.",
+    "sources": [
+      {
+        "url": "https://www.valzinenpetitemontagne.fr/vie-pratique/vie-municipale/evenements-et-ceremonies/manifestations-2020/voeux-2021/",
+        "title": "Vœux 2021",
+        "publisher": "Commune de Valzin en Petite Montagne",
+        "date": null,
+        "locator": "Dans ses vœux de janvier 2021, la commune rend compte du remplacement du repas des aînés de fin 2020 par des colis de producteurs locaux, notamment terrines, fromage, miel et saucissons. Aucun décompte publié."
+      }
+    ],
+    "canalRecherche": "site municipal (pilote DILA)"
+  },
+  {
+    "city": "Le Merzer",
+    "code": "22150",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune du Merzer",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 31,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 80 ans et plus, à domicile",
+    "note": "Le bulletin indique 41 cadeaux distribués : 31 colis gourmands remis à domicile et 10 coffrets de beauté remis en établissement, exclus du total alimentaire.",
+    "sources": [
+      {
+        "url": "https://www.lemerzer.fr/images/bulletins-communaux/N-44-hiver-2022.pdf#page=4",
+        "title": "Bulletin municipal n°44, hiver 2022, p. 4",
+        "publisher": "Commune du Merzer",
+        "date": null,
+        "locator": "Le bulletin indique 41 cadeaux distribués : 31 colis gourmands remis à domicile et 10 coffrets de beauté remis en établissement, exclus du total alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Le Merzer",
+    "code": "22150",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune du Merzer",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 80 ans et plus, à domicile",
+    "note": "Le bulletin confirme la tournée du 11 au 18 décembre 2021 et la remise de colis gourmands aux aînés à domicile. Les 41 cadeaux comprennent également les coffrets beauté et chocolat en établissement, sans total séparé pour le volet alimentaire.",
+    "sources": [
+      {
+        "url": "https://www.lemerzer.fr/images/bulletins-communaux/N-42-hiver-2021-r.pdf#page=6",
+        "title": "Bulletin municipal n°42, hiver 2021, p. 6",
+        "publisher": "Commune du Merzer",
+        "date": null,
+        "locator": "Le bulletin confirme la tournée du 11 au 18 décembre 2021 et la remise de colis gourmands aux aînés à domicile. Les 41 cadeaux comprennent également les coffrets beauté et chocolat en établissement, sans total séparé pour le volet alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Le Merzer",
+    "code": "22150",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune du Merzer",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 29,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 80 ans et plus, à domicile",
+    "note": "Le bulletin détaille 40 cadeaux distribués : 29 colis gourmands remis à domicile et 11 coffrets de beauté remis en établissement, exclus du total alimentaire.",
+    "sources": [
+      {
+        "url": "https://www.lemerzer.fr/images/mesimages/mairie/Bulletins_/Bulletin_Le_Merzer_n46-1.pdf#page=11",
+        "title": "Bulletin municipal n°46, hiver 2023, p. 11",
+        "publisher": "Commune du Merzer",
+        "date": null,
+        "locator": "Le bulletin détaille 40 cadeaux distribués : 29 colis gourmands remis à domicile et 11 coffrets de beauté remis en établissement, exclus du total alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

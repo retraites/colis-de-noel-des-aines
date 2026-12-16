@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Préfailles",
+    "code": "44136",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Préfailles",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 80 ans et plus",
+    "note": "136 personnes ont bénéficié d’un panier gourmand remis en mairie les 3, 4, 10 et 11 décembre 2019, selon le bulletin municipal.",
+    "sources": [
+      {
+        "url": "https://www.prefailles.fr/medias/2020/02/Prefinfos-janvier-et-fevrier-2020.pdf#page=2",
+        "title": "Préfinfos, janvier-février 2020",
+        "publisher": "Commune de Préfailles",
+        "date": "2020-01",
+        "locator": "p. 2 — Distribution de colis"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Ozenx-Montestrucq",
+    "code": "64440",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune d’Ozenx-Montestrucq",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin municipal de début 2023 confirme le don de colis gourmands de produits artisanaux aux aînés pour les fêtes de fin d’année 2022. Aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://fliphtml5.com/wwpgp/mjzy/Bulletin_Michel/",
+        "title": "Bulletin municipal d’Ozenx-Montestrucq, bilan 2022",
+        "publisher": "Commune d’Ozenx-Montestrucq",
+        "date": "2023",
+        "locator": "Rubrique « Les petites attentions »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Ozenx-Montestrucq",
+    "code": "64440",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune d’Ozenx-Montestrucq",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village",
+    "note": "Le bulletin municipal confirme que les élus ont remis des colis garnis de gourmandises locales aux aînés à Noël 2024. Aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://fliphtml5.com/zvhtv/mryp/Bulletin_Municipal_2024_2025_-_Copie/",
+        "title": "Bulletin municipal d’Ozenx-Montestrucq 2024–2025",
+        "publisher": "Commune d’Ozenx-Montestrucq",
+        "date": "2025",
+        "locator": "Rubrique « Les petites attentions »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Pia",
+    "code": "66141",
+    "dept": "66",
+    "region": "Occitanie",
+    "org": "CCAS de Pia",
+    "title": "Colis festifs de Noël des aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 261,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 80 ans et plus",
+    "note": "Le bulletin d’hiver 2017 confirme la remise de 261 colis la semaine avant Noël. Ils contenaient notamment terrines, foie gras, muscat, plats préparés et biscuits. Le repas est distinct.",
+    "sources": [
+      {
+        "url": "https://pia.fr/wp-content/uploads/2016/10/ensemble-6-web-avec-correction.pdf#page=14",
+        "title": "Ensemble n°6, hiver 2017",
+        "publisher": "Ville de Pia",
+        "date": "2017",
+        "locator": "p. 14 — Seniors"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Étival-Clairefontaine",
+    "code": "88165",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "CCAS d’Étival-Clairefontaine",
+    "title": "Colis de gourmandises de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 70 ans",
+    "note": "Le bulletin de décembre retrace les visites des bénévoles du CCAS auprès des aînés à l’approche de Noël pour remettre un colis de gourmandises. Aucun total de colis indiqué.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/stiv-actus-etival-clairefontaine-4504449",
+        "title": "Stiv’Actus n°22, décembre 2019",
+        "publisher": "Ville d’Étival-Clairefontaine",
+        "date": "2019-12",
+        "locator": "Clin d’œil sur la ville — Repas du CCAS et visite aux aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Vaulx-Milieu",
+    "code": "38530",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Vaulx-Milieu et commune",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus de la commune",
+    "note": "Le 21 décembre 2024, les membres du CCAS et les élus ont distribué des colis gourmands. L’article indique un objectif de 55 colis pour la tournée, sans confirmer le bilan final dans la partie publique.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2024/12/23/55-colis-gourmands-pour-les-vaulxois-de-70-ans-et-plus",
+        "title": "55 colis gourmands pour les Vaulxois de 70 ans et plus",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2024-12-23",
+        "locator": "L’extrait public confirme l’action des élus et du CCAS ; la légende constate la distribution effective."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Aubusson",
+    "code": "23008",
+    "dept": "23",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS d’Aubusson",
+    "title": "Colis de Noël du CCAS",
+    "year": 2025,
+    "family": "festif-solidaire",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires du CCAS",
+    "note": "La ville confirme que le CCAS a remis à ses bénéficiaires des colis de produits festifs et de douceurs avant Noël 2025. Elle ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://www.aubusson.fr/actualites/distribution-des-colis-de-noel-par-le-ccas/",
+        "title": "Distribution des colis de Noël par le CCAS",
+        "publisher": "Ville d’Aubusson",
+        "date": "2025-12-23",
+        "locator": "Bilan municipal : remise effective et contenu alimentaire précisés."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Holtzheim",
+    "code": "67212",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune de Holtzheim",
+    "title": "Colis gourmands des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 130,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant assister au repas",
+    "note": "La gazette municipale confirme 130 colis gourmands remis à domicile le week-end du 18 janvier 2025. Les 155 convives du repas organisé le 12 janvier sont un groupe distinct.",
+    "sources": [
+      {
+        "url": "https://www.holtzheim.alsace/wp-content/uploads/2017/06/gazette-n%C2%B0-69-web2.pdf#page=7",
+        "title": "La Gazette de Holtzheim, n° 69",
+        "publisher": "Commune de Holtzheim",
+        "date": null,
+        "locator": "Page 7 : retour sur la remise effective et nombre de colis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Holtzheim",
+    "code": "67212",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "CCAS de Holtzheim et commune",
+    "title": "Colis gourmands des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits au repas annulé",
+    "note": "En janvier 2022, les élus et les membres du CCAS ont remis à des aînés des colis de produits locaux comprenant notamment du miel. Le total n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.holtzheim.alsace/wp-content/uploads/2017/06/gazette-holtzheim-n%C2%B051.pdf#page=13",
+        "title": "Le Holtzemer, n° 51",
+        "publisher": "Commune de Holtzheim",
+        "date": null,
+        "locator": "Page 13 : tournée des élus et du CCAS en janvier 2022 après annulation du repas."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Le Bono",
+    "code": "56262",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS du Bono",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 239,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans",
+    "note": "Le bilan de 2021 indique que le CCAS a distribué 239 colis, au domicile des aînés ou à la mairie. Il distingue cette remise festive de l’aide alimentaire mensuelle.",
+    "sources": [
+      {
+        "url": "https://www.lebono.fr/wp-content/uploads/2022/04/Bulletin-Municipal_Fevrier-2022.pdf#page=12",
+        "title": "Le Bon’Écho, février 2022",
+        "publisher": "Commune du Bono",
+        "date": null,
+        "locator": "Page 12 : bilan, nombre distribué et produits alimentaires visibles."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

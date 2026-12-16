@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Fonsorbes",
+    "code": "31187",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Ville et CCAS de Fonsorbes",
+    "title": "Paniers gourmands des aînés en janvier",
+    "year": 2022,
+    "family": "festif-solidaire",
+    "stage": "distribue",
+    "q": 250,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Fonsorbais de plus de 65 ans non imposables, isolés ou en situation de handicap",
+    "note": "Le bulletin indique plus de 250 paniers distribués. Ils remplaçaient le repas des aînés et comprenaient notamment de la charcuterie, un plat cuisiné et des chocolats. La distribution de janvier 2022 avait été annoncée en décembre 2021.",
+    "sources": [
+      {
+        "url": "https://www.fonsorbes.fr/wp-content/uploads/2022/03/Le-Fonsorbais-n%C2%B029-Printemps-2022.pdf#page=13",
+        "title": "Le Fonsorbais n° 29, printemps 2022, p. 13",
+        "publisher": "Ville de Fonsorbes",
+        "date": null,
+        "locator": "Le bilan confirme plus de 250 paniers remis et leur composition."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Castelnau-d'Estrétefonds",
+    "code": "31118",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Castelnau-d’Estrétefonds",
+    "title": "Colis gourmands des aînés en EHPAD",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de l’EHPAD Notre-Dame du Bon Accueil",
+    "note": "Le bilan confirme que les résidents de l’EHPAD ont reçu un colis de produits locaux. Pour les aînés absents du repas du 11 novembre, il indique seulement la possibilité de recevoir un colis. Aucun total confirmé.",
+    "sources": [
+      {
+        "url": "https://www.castelnau-estretefonds.fr/wp-content/uploads/2023/01/ECHO-N%C2%B072-janvier-2023_web.pdf#page=23",
+        "title": "L’Écho de Castelnau, janvier 2023, p. 23",
+        "publisher": "Commune de Castelnau-d’Estrétefonds",
+        "date": null,
+        "locator": "La rubrique Les aînés du CCAS confirme la remise de colis de produits locaux aux résidents de l’EHPAD."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Castelnau-d'Estrétefonds",
+    "code": "31118",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Castelnau-d’Estrétefonds",
+    "title": "Colis gourmands du repas des vétérans",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 324,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 65 ans et plus, absents du repas",
+    "note": "324 aînés qui n’ont pas participé au repas du 11 novembre ont chacun bénéficié d’un colis gourmand. Les 270 convives et les colis distincts aux résidents en EHPAD ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.castelnau-estretefonds.fr/wp-content/uploads/2023/06/ECHO-N%C2%B074_janvier_2024_lr.pdf#page=20",
+        "title": "L’Écho de Castelnau, janvier 2024, p. 20",
+        "publisher": "Commune de Castelnau-d’Estrétefonds",
+        "date": null,
+        "locator": "Le bilan du CCAS distingue les 324 destinataires des colis des 270 convives."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Langrune-sur-Mer",
+    "code": "14354",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "CCAS de Langrune-sur-Mer",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 90,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "Le bulletin rapporte près de 90 colis garnis distribués à domicile le samedi 13 décembre 2014, en alternative au repas.",
+    "sources": [
+      {
+        "url": "https://www.mairie-langrune-sur-mer.fr/wp-content/uploads/2021/08/bulletin-55.pdf#page=10",
+        "title": "Bulletin municipal n° 55, p. 10",
+        "publisher": "Commune de Langrune-sur-Mer",
+        "date": null,
+        "locator": "Le bulletin municipal confirme la tournée et indique près de 90 colis effectivement distribués."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Langrune-sur-Mer",
+    "code": "14354",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "CCAS de Langrune-sur-Mer",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 150,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le CCAS a distribué environ 100 colis individuels et 50 colis pour couples le 16 décembre 2023. Environ 150 colis physiques, contenant des produits régionaux et des douceurs.",
+    "sources": [
+      {
+        "url": "https://www.mairie-langrune-sur-mer.fr/wp-content/uploads/2024/01/Bulletin-2024-langrune-bd.pdf#page=12",
+        "title": "Bulletin municipal 2024, p. 12",
+        "publisher": "Commune de Langrune-sur-Mer",
+        "date": null,
+        "locator": "Le bilan municipal sépare colis individuels et couples et décrit les denrées."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

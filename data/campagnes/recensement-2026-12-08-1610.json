@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Isigny-sur-Mer",
+    "code": "14342",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune d’Isigny-sur-Mer",
+    "title": "Colis de Noël de produits régionaux des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés concernés par le repas communal",
+    "note": "Colis exceptionnel en remplacement du repas des aînés 2020, annulé pour raison sanitaire. Quantité non indiquée.",
+    "sources": [
+      {
+        "url": "https://www.isigny-sur-mer.fr/images/2021/isimag/ISIGNY-Bulletin_2021.pdf#page=11",
+        "title": "Magazine de la commune nouvelle n°3, janvier 2021, p. 21",
+        "publisher": "Commune d’Isigny-sur-Mer",
+        "date": "2021-01",
+        "locator": "Le bilan de janvier indique que les aînés ont pu déguster les produits régionaux des colis pendant les fêtes précédentes."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Alban-Leysse",
+    "code": "73222",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Alban-Leysse et Relais Seniors",
+    "title": "Paniers gourmands de fin d’année des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 450,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 74 ans et plus",
+    "note": "Le corps du bilan et la légende comptent 450 paniers remis durant trois permanences ; le titre arrondit à « plus de 450 ». Le repas distinct est prévu en janvier 2027.",
+    "sources": [
+      {
+        "url": "https://www.saintalbanleysse.fr/toutes-les-actualites/plus-de-450-paniers-gourmands-offerts-par-la-commune-pour-les-seniors-st-albanais",
+        "title": "Plus de 450 paniers gourmands offerts par la commune pour les seniors",
+        "publisher": "Commune de Saint-Alban-Leysse",
+        "date": "2026-12-07",
+        "locator": "La commune atteste les remises par les élus au centre de culture et de loisirs et détaille le contenu du colis."
+      }
+    ],
+    "canalRecherche": "Bilan municipal"
+  },
+  {
+    "city": "Brasles",
+    "code": "02114",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "Commune de Brasles",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants à partir de 70 ans",
+    "note": "Remis en mairie et au domicile des personnes ne pouvant se déplacer. La sortie du 14 décembre était une autre action.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/6e3e911e632fdba591cd4dfa1ff9c7a9",
+        "title": "Brasles Infos Le Flash no 118 du 7 janvier 2025",
+        "publisher": "Commune de Brasles",
+        "date": "2025-01-07",
+        "locator": "Le bulletin revient sur les festivités de fin 2024 et décrit les remises de colis gourmands, sans total."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Conliège",
+    "code": "39164",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Conliège",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 97,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Distribution en remplacement du repas des aînés qui devait avoir lieu le 4 décembre.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2021/12/12/97-colis-gourmands-distribues-aux-aines",
+        "title": "97 colis gourmands distribués aux aînés",
+        "publisher": "Le Progrès",
+        "date": "2021-12-12",
+        "locator": "Le titre atteste 97 colis gourmands distribués, et la légende identifie les membres du CCAS chargés de la tournée."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Villars-Colmars",
+    "code": "04240",
+    "dept": "04",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Villars-Colmars",
+    "title": "Paniers garnis de la Saint-Blaise",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Distribution à l’occasion de la Saint-Blaise et des vœux du maire en début d’année ; paniers confectionnés par l’épicerie fine du village, nombre non indiqué.",
+    "sources": [
+      {
+        "url": "https://www.villars-colmars.fr/wp-content/uploads/2024/07/Petit-villarois-ete-2024-web.pdf#page=4",
+        "title": "Le Petit Villarois no 56, été 2024",
+        "publisher": "Commune de Villars-Colmars",
+        "date": "2024-07",
+        "locator": "Le bulletin municipal décrit la remise effective aux aînés et identifie l’épicerie qui a confectionné les paniers."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Catenay",
+    "code": "76163",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS de Catenay",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 98,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "98 colis remis : 48 individuels et 50 doubles. Le nombre de personnes et celui des colis ne sont pas confondus.",
+    "sources": [
+      {
+        "url": "https://catenay.fr/upload/63803a2c684680.33198927.pdf#page=10",
+        "title": "Bulletin municipal de Catenay, rubrique CCAS, p. 10",
+        "publisher": "Commune de Catenay",
+        "date": null,
+        "locator": "Bilan du CCAS : gourmandises et ventilation des colis réellement distribués."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Catenay",
+    "code": "76163",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS de Catenay",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 102,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "102 colis remis : 47 individuels et 55 doubles. Le nombre de personnes et celui des colis ne sont pas confondus.",
+    "sources": [
+      {
+        "url": "https://catenay.fr/upload/63803a2c684680.33198927.pdf#page=10",
+        "title": "Bulletin municipal de Catenay, rubrique CCAS, p. 10",
+        "publisher": "Commune de Catenay",
+        "date": null,
+        "locator": "Bilan du CCAS : gourmandises et ventilation des colis réellement distribués."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Catenay",
+    "code": "76163",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS de Catenay",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 107,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "107 colis remis : 46 individuels et 61 doubles. Le nombre de personnes et celui des colis ne sont pas confondus.",
+    "sources": [
+      {
+        "url": "https://www.catenay.fr/upload/63fdc012026840.40573122.pdf#page=8",
+        "title": "Bulletin municipal de Catenay, rubrique CCAS, p. 8",
+        "publisher": "Commune de Catenay",
+        "date": null,
+        "locator": "Bilan du CCAS : gourmandises et ventilation des colis réellement distribués."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Catenay",
+    "code": "76163",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS de Catenay",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 105,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "105 colis remis : 42 individuels et 63 doubles. Le nombre de personnes et celui des colis ne sont pas confondus.",
+    "sources": [
+      {
+        "url": "https://catenay.fr/upload/6617ad6f5c90f9.64780320.pdf#page=7",
+        "title": "Bulletin municipal de Catenay, rubrique CCAS, p. 7",
+        "publisher": "Commune de Catenay",
+        "date": null,
+        "locator": "Bilan du CCAS : gourmandises et ventilation des colis réellement distribués."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Bréauté",
+    "code": "76141",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune de Bréauté",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le conseil de janvier remercie les élus pour les remises. En octobre la commission avait retenu des produits locaux ; le bulletin suivant confirme le mode de remise au marché. Quantité non indiquée.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/476ead954e8e2696ade54af02686ae3e",
+        "title": "Compte rendu du conseil municipal du 9 janvier 2024",
+        "publisher": "Commune de Bréauté",
+        "date": "2024-01-09",
+        "locator": "Remerciements après distribution ; choix des produits locaux au PV du 10 octobre 2023 : https://commune-de-breaute.e-monsite.com/medias/files/compte-rendu-du-10-10-2023.pdf#page=6"
+      }
+    ],
+    "canalRecherche": "PV et bulletin municipaux"
+  }
+]

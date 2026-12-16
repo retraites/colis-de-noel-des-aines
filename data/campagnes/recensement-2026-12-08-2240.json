@@ -1,0 +1,176 @@
+[
+  {
+    "city": "Bollène",
+    "code": "84019",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS et Ville de Bollène",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bollénois de 65 ans et plus, avec livraison pour ceux qui ne pouvaient pas se déplacer.",
+    "note": "Le CCAS atteste les retraits en salle et 116 livraisons à domicile. Les 2 034 colis réservés ne constituent pas un décompte des retraits ; le total effectivement remis est inconnu. Les colis étaient confectionnés par Gourmets de Provence.",
+    "sources": [
+      {
+        "url": "https://ville-bollene.fr/uploads/conseilccas/9/1e701928663db15e2c7cc38ea7faa9cf.pdf#page=19",
+        "title": "Rapport d’orientations budgétaires 2025, bilan 2024",
+        "publisher": "CCAS de Bollène",
+        "date": "2025-03-10",
+        "locator": "Rubrique Colis de Noël : distribution, livraisons réalisées et fournisseur désigné."
+      },
+      {
+        "url": "https://gourmetsdeprovence.com/presentation/",
+        "title": "Présentation : colis gourmands",
+        "publisher": "Gourmets de Provence",
+        "locator": "Composition alimentaire de l’offre du fournisseur nommé au bilan du CCAS."
+      },
+      {
+        "url": "https://www.e-marchespublics.com/donnee-essentielle/provence-alpes-cote-d-azur/vaucluse/vaucluse/AZKzNYo-duAByhJoKa7g",
+        "title": "Données essentielles du marché 2024/14",
+        "publisher": "Ville de Bollène",
+        "locator": "Attribution à Générations Versio Gourmets de Provence."
+      }
+    ],
+    "canalRecherche": "Rapport du CCAS et catalogue de Gourmets de Provence"
+  },
+  {
+    "city": "Bollène",
+    "code": "84019",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS et Ville de Bollène",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bollénois de 65 ans et plus, avec livraison pour ceux qui ne pouvaient pas se déplacer.",
+    "note": "Les retraits ont eu lieu à la salle Ripert et 122 colis ont été livrés à domicile. Les 2 115 colis réservés ne constituent pas un total remis. Le marché 2025 porte sur des colis alimentaires.",
+    "sources": [
+      {
+        "url": "https://ville-bollene.fr/uploads/conseils/89/11-rob-ccas-2025.pdf#page=14",
+        "title": "Rapport d’orientations budgétaires du CCAS, bilan 2025",
+        "publisher": "CCAS de Bollène",
+        "date": "2026-05-19",
+        "locator": "Rubrique Colis de Noël : retraits, 122 livraisons à domicile et 2 115 réservations."
+      },
+      {
+        "url": "https://publiradar.fr/marche/2184001900001125-111934515890000",
+        "title": "Fourniture, confection et livraison de colis de Noël pour les seniors bollénois",
+        "publisher": "Ville de Bollène, données essentielles reprises par PubliRadar",
+        "date": "2025-09-17",
+        "locator": "Objet et nomenclature des produits alimentaires du marché attribué à Fleurons de Lomagne."
+      }
+    ],
+    "canalRecherche": "Rapport du CCAS et marché public"
+  },
+  {
+    "city": "Estrablin",
+    "code": "38157",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS d’Estrablin",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le reportage du 12 décembre documente la distribution avec le CCAS et les élus. Le titre mentionne 304 colis gourmands, sans préciser combien ont effectivement été remis.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2020/12/12/304-colis-gourmands-pour-les-seniors",
+        "title": "304 colis gourmands pour les seniors",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-12",
+        "locator": "Titre et légende du reportage lors de la distribution."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  },
+  {
+    "city": "Faverges-Seythenex",
+    "code": "74123",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Faverges-Seythenex",
+    "title": "Cadeaux gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "La presse locale a rendu compte de la remise de cadeaux gourmands en remplacement du repas de fin d’année. Le décompte et les produits précis ne sont pas indiqués dans la partie publique de l’article.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2020/12/12/cadeaux-gourmands-pour-les-aines-de-la-commune",
+        "title": "Cadeaux gourmands pour les aînés de la commune",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-12",
+        "locator": "Titre et légende de la remise effective, contexte municipal."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  },
+  {
+    "city": "La Tour-du-Pin",
+    "code": "38509",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville de La Tour-du-Pin",
+    "title": "Colis gourmands aux seniors",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 650,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "Le bulletin municipal de février 2021 confirme près de 650 paquets de produits locaux distribués en décembre 2020, en remplacement du repas. Les 789 premières demandes signalées dans la presse ne sont pas le nombre de paquets remis.",
+    "sources": [
+      {
+        "url": "https://www.latourdupin.fr/wp-content/uploads/Les-Actus-37-Fevrier-2021-Web.pdf#page=5",
+        "title": "Les Actus n° 37, rétro 2020",
+        "publisher": "Ville de La Tour-du-Pin",
+        "date": "2021-02",
+        "locator": "Page 5, « Des colis gourmands pour nos seniors » : remise et quantité approximative."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

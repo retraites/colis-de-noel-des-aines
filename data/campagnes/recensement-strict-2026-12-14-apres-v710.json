@@ -1,0 +1,295 @@
+[
+  {
+    "city": "Saint-Cloud",
+    "code": "92064",
+    "dept": "92",
+    "region": "Île-de-France",
+    "org": "Bureau d’aide sociale de Saint-Cloud",
+    "title": "220 colis de denrées de fin d’année remis à domicile",
+    "year": 1956,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 220,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Public du bureau d’aide sociale, dont personnes âgées de condition modeste, et titulaires de la carte sociale d’économiquement faible.",
+    "note": "Le Bureau d’aide sociale a décidé le 22 décembre d’offrir un colis de denrées pour les fêtes. Le bulletin confirme 220 remises à domicile. Ce total n’est pas ventilé par âge. Les distributions de charbon et l’envoi aux soldats sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.saintcloud.fr/sites/st-cloud/files/archives/bulletins_minicipaux/BM_65.pdf#page=10",
+        "title": "Bulletin municipal officiel de Saint-Cloud n° 65, octobre–décembre 1956",
+        "publisher": "Ville de Saint-Cloud",
+        "date": null,
+        "locator": "PDF p. 10, « Au Bureau d’Aide Sociale », fac-similé contrôlé ; datation vérifiée p. 3."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Saint-Cloud",
+    "code": "92064",
+    "dept": "92",
+    "region": "Île-de-France",
+    "org": "Bureau d’aide sociale de Saint-Cloud",
+    "title": "Colis de Noël du Bureau d’aide sociale remis aux aînés modestes",
+    "year": 1957,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées ou nécessiteuses ; ventilation par âge non publiée.",
+    "note": "Le bilan attribue la remise de Noël à plus de 200 personnes au Bureau d’aide sociale et au service social. Les bulletins voisins décrivent les colis de cette opération du bureau comme des colis de denrées et de friandises. Le chiffre exact et le détail des produits de cette édition ne sont pas publiés. Le charbon est un secours distinct.",
+    "sources": [
+      {
+        "url": "https://www.saintcloud.fr/sites/st-cloud/files/archives/bulletins_minicipaux/BM_69.pdf#page=9",
+        "title": "Bulletin municipal officiel de Saint-Cloud n° 69, octobre–décembre 1957",
+        "publisher": "Ville de Saint-Cloud",
+        "date": null,
+        "locator": "PDF p. 9, article « Bureau d’aide sociale », et p. 3 pour le millésime ; fac-similés contrôlés."
+      },
+      {
+        "url": "https://www.saintcloud.fr/sites/st-cloud/files/archives/bulletins_minicipaux/BM_65.pdf#page=10",
+        "title": "Bulletin municipal officiel de Saint-Cloud n° 65",
+        "publisher": "Ville de Saint-Cloud",
+        "date": null,
+        "locator": "PDF p. 10 : nature alimentaire du colis annuel du Bureau d’aide sociale."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Les Molières",
+    "code": "91411",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "CCAS et commune des Molières",
+    "title": "Colis alimentaires de Noël envoyés aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bulletin municipal confirme l’envoi à Noël 2020, en remplacement du repas commun. La photographie montre notamment des bocaux, des produits emballés et des bouteilles ; un livret préparé par le conseil municipal des enfants et un savon accompagnaient le colis. Quantité non publiée. L’envoi est attesté, sans décompte de réceptions individuelles.",
+    "sources": [
+      {
+        "url": "https://www.lesmolieres.fr/wp-content/uploads/2021/01/BM146-1.pdf#page=13",
+        "title": "Les Molières, bulletin municipal n° 146, janvier–février 2021",
+        "publisher": "Commune des Molières",
+        "date": null,
+        "locator": "PDF p. 13, page imprimée 24, rubrique « Colis de Noël des Aînés » ; texte et photo vérifiés."
+      },
+      {
+        "url": "https://www.lesmolieres.fr/wp-content/uploads/2021/08/BM149.pdf#page=14",
+        "title": "Les Molières, bulletin municipal n° 149, été 2021",
+        "publisher": "Commune des Molières",
+        "date": null,
+        "locator": "PDF p. 14 : le bilan de la commune identifie le CCAS et ses membres pour la distribution à domicile."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-Loup-Géanges",
+    "code": "71443",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Saint-Loup-Géanges",
+    "title": "Colis de Noël aux aînés absents du banquet",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 75 ans qui n’ont pas pu assister au banquet.",
+    "note": "Les membres du CCAS ont distribué en décembre 2022 des colis préparés avec un réseau de producteurs locaux : plats cuisinés, vins et friandises. Des boîtes de chocolats ont également été remises en maison de retraite. Aucun total n’est donné.",
+    "sources": [
+      {
+        "url": "https://www.saint-loup-geanges.fr/static/c8aecf12196a108bbfe75d48c27fcd8c/bm37-janvier--23-96-dpi.pdf#page=25",
+        "title": "Saint-Loup-Géanges, le mag’, n° 37, janvier 2023",
+        "publisher": "Commune de Saint-Loup-Géanges",
+        "date": null,
+        "locator": "PDF p. 25, rubrique Solidarité – C.C.A.S., « Colis de fin d’année »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Veigy-Foncenex",
+    "code": "74293",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Veigy-Foncenex",
+    "title": "Boîtes de chocolats de fin d’année offertes aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits empêchés et résidents des Érables.",
+    "note": "Le CCAS a remis de grandes boîtes de chocolats aux aînés inscrits qui ne pouvaient venir, et des chocolats aux aînés de la résidence avec la commune. Le chiffre de 181 concerne des repas à emporter, pas les boîtes ; il n’est pas compté ici.",
+    "sources": [
+      {
+        "url": "https://www.veigy-foncenex.fr/app/uploads/2022/01/Echo-204.pdf#page=10",
+        "title": "L’Écho de Veigy-Foncenex n° 204, mars 2022",
+        "publisher": "Commune de Veigy-Foncenex",
+        "date": null,
+        "locator": "PDF p. 10, bilan « Le CCAS »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Talmas",
+    "code": "80746",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Talmas",
+    "title": "Coffrets de chocolats de Noël distribués aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune, y compris les personnes accueillies en EHPAD.",
+    "note": "Le CCAS et les élus ont effectivement distribué des boîtes de chocolats en complément des cartes cadeaux. Seules les boîtes alimentaires sont recensées. Aucun nombre de boîtes n’est publié.",
+    "sources": [
+      {
+        "url": "https://def773hwqc19t.cloudfront.net/website/uploads/23517/2023/bm_dec_2023.pdf#page=14",
+        "title": "Talmas, bulletin d’informations municipales, juin à décembre 2023",
+        "publisher": "Commune de Talmas",
+        "date": null,
+        "locator": "PDF p. 14, rubrique « Noël pour nos aînés » ; couverture et page contrôlées."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-Loup-Géanges",
+    "code": "71443",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Saint-Loup-Géanges",
+    "title": "Colis de Noël garnis distribués aux aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 78 ans absentes du banquet.",
+    "note": "Le bilan indique 31 personnes seules et cinq couples ; il ne donne pas un nombre distinct de colis. Les colis contenaient friandises, foie gras, cassoulet et châtaignes. Des chocolats ont aussi été offerts à 12 personnes en maison de retraite.",
+    "sources": [
+      {
+        "url": "https://www.saint-loup-geanges.fr/static/8378fa441fd2817f794ec93cbae2cc8a/bulletin-n-28-96-dpi-v2.pdf#page=25",
+        "title": "Saint-Loup-Géanges, bulletin municipal n° 28, janvier 2018",
+        "publisher": "Commune de Saint-Loup-Géanges",
+        "date": null,
+        "locator": "PDF p. 25, rubrique C.C.A.S., « Banquet des Anciens 2017 »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-Loup-Géanges",
+    "code": "71443",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Saint-Loup-Géanges",
+    "title": "Colis de douceurs locales remis à domicile à Noël",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus.",
+    "note": "Le CCAS, accompagné par le conseil municipal des jeunes, a remis les colis à domicile à la mi-décembre 2021. Le bulletin indique plus de 130 personnes ; pas de décompte séparé des colis.",
+    "sources": [
+      {
+        "url": "https://www.saint-loup-geanges.fr/static/289dfff53d6caeb2d0a7c5c75d74acb0/bm35-janvier--22-site.pdf#page=25",
+        "title": "Saint-Loup-Géanges, bulletin municipal n° 35, janvier 2022",
+        "publisher": "Commune de Saint-Loup-Géanges",
+        "date": null,
+        "locator": "PDF p. 25, rubrique C.C.A.S., « Colis de Noël »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Veigy-Foncenex",
+    "code": "74293",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Veigy-Foncenex",
+    "title": "Sacs de produits gourmands de fin d’année remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans inscrits sur les listes électorales, un sac par couple au maximum.",
+    "note": "Le CCAS et la mairie ont remis des sacs de produits locaux, contenant notamment vin et chocolats, à la place du repas de fin d’année 2020. Retrait lors de permanences ou livraison à domicile ; total non publié.",
+    "sources": [
+      {
+        "url": "https://www.veigy-foncenex.fr/app/uploads/2022/01/Echo-200.pdf#page=14",
+        "title": "L’Écho de Veigy-Foncenex n° 200, mars 2021",
+        "publisher": "Commune de Veigy-Foncenex",
+        "date": null,
+        "locator": "PDF p. 14, bilan du CCAS."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

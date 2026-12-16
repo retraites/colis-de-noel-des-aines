@@ -1,0 +1,188 @@
+[
+  {
+    "city": "Charly-sur-Marne",
+    "code": "02163",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Charly-sur-Marne",
+    "title": "Colis de fêtes des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 241,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Mi-décembre 2020, le CCAS, les élus et des bénévoles ont remis 173 colis individuels et 68 colis pour couples, à base de produits locaux ou régionaux.",
+    "sources": [
+      {
+        "url": "https://www.charly-sur-marne.fr/IMG/pdf/journal_charly-no44.pdf#page=23",
+        "title": "L’Écho de la Cité n°44, p. 23",
+        "publisher": "Commune de Charly-sur-Marne",
+        "date": null,
+        "locator": "Mi-décembre 2020, le CCAS, les élus et des bénévoles ont remis 173 colis individuels et 68 colis pour couples, à base de produits locaux ou régionaux."
+      }
+    ],
+    "canalRecherche": "source municipale"
+  },
+  {
+    "city": "Charly-sur-Marne",
+    "code": "02163",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Charly-sur-Marne",
+    "title": "Colis de fêtes des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 247,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin indique 182 colis individuels et 65 colis pour couples remis avec champagne et une fleur. Le goûter distinct en maison de retraite n’est pas compté.",
+    "sources": [
+      {
+        "url": "https://www.charly-sur-marne.fr/IMG/pdf/bat-echo-de-la-cite-n47.pdf#page=9",
+        "title": "L’Écho de la Cité n°47, p. 9",
+        "publisher": "Commune de Charly-sur-Marne",
+        "date": null,
+        "locator": "Le bulletin indique 182 colis individuels et 65 colis pour couples remis avec champagne et une fleur. Le goûter distinct en maison de retraite n’est pas compté."
+      }
+    ],
+    "canalRecherche": "source municipale"
+  },
+  {
+    "city": "Charly-sur-Marne",
+    "code": "02163",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Charly-sur-Marne",
+    "title": "Colis de fêtes des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 239,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan du goûter de décembre 2024 décompte 170 colis individuels et 69 colis pour couples remis avec champagne et une fleur.",
+    "sources": [
+      {
+        "url": "https://www.charly-sur-marne.fr/IMG/pdf/echo-de-la-cite-n48.pdf#page=13",
+        "title": "L’Écho de la Cité n°48, p. 13",
+        "publisher": "Commune de Charly-sur-Marne",
+        "date": null,
+        "locator": "Le bilan du goûter de décembre 2024 décompte 170 colis individuels et 69 colis pour couples remis avec champagne et une fleur."
+      }
+    ],
+    "canalRecherche": "source municipale"
+  },
+  {
+    "city": "Charly-sur-Marne",
+    "code": "02163",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Charly-sur-Marne",
+    "title": "Colis de fêtes des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 267,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan de décembre 2025 décompte 202 colis individuels et 65 colis pour couples remis avec champagne et une fleur. Le goûter distinct en maison de retraite n’est pas compté.",
+    "sources": [
+      {
+        "url": "https://www.charly-sur-marne.fr/IMG/pdf/bat-echo-de-la-cite-n49.pdf#page=9",
+        "title": "L’Écho de la Cité n°49, p. 9",
+        "publisher": "Commune de Charly-sur-Marne",
+        "date": null,
+        "locator": "Le bilan de décembre 2025 décompte 202 colis individuels et 65 colis pour couples remis avec champagne et une fleur. Le goûter distinct en maison de retraite n’est pas compté."
+      }
+    ],
+    "canalRecherche": "source municipale"
+  },
+  {
+    "city": "Sartilly-Baie-Bocage",
+    "code": "50565",
+    "dept": "50",
+    "region": "Normandie",
+    "org": "Commune de Sartilly-Baie-Bocage",
+    "title": "Colis de fêtes des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le site municipal rend compte de la remise de paniers garnis le samedi 9 janvier 2021, après l’annulation des repas en 2020. Les nombres de foyers visités et de bénéficiaires ne sont pas repris comme décompte des paniers effectivement remis.",
+    "sources": [
+      {
+        "url": "https://www.sartilly-baie-bocage.fr/social-sante-solidarite/services-aux-personnes/",
+        "title": "Services aux personnes : distribution de paniers garnis aux aînés",
+        "publisher": "Commune de Sartilly-Baie-Bocage",
+        "date": null,
+        "locator": "Le site municipal rend compte de la remise de paniers garnis le samedi 9 janvier 2021, après l’annulation des repas en 2020. Les nombres de foyers visités et de bénéficiaires ne sont pas repris comme décompte des paniers effectivement remis."
+      }
+    ],
+    "canalRecherche": "source municipale"
+  },
+  {
+    "city": "Naives-Rosières",
+    "code": "55369",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune de Naives-Rosières",
+    "title": "Colis de fêtes des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 72 ans",
+    "note": "Le journal rapporte la remise à domicile de paniers garnis de terrines, de pétillant et de chocolats le 19 décembre 2021. Le nombre de personnes visées n’est pas repris comme nombre de paniers.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/social/2021/12/20/les-elus-ont-rendu-visite-aux-aines-du-village",
+        "title": "Les élus ont rendu visite aux aînés du village",
+        "publisher": "L’Est Républicain",
+        "date": null,
+        "locator": "Le journal rapporte la remise à domicile de paniers garnis de terrines, de pétillant et de chocolats le 19 décembre 2021. Le nombre de personnes visées n’est pas repris comme nombre de paniers."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

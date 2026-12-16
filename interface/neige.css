@@ -1,0 +1,75 @@
+.bouton-neige {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: var(--forest);
+  background: #e6f1ed;
+}
+.bouton-neige[aria-pressed="false"] {
+  background: var(--paper);
+  color: var(--muted);
+}
+.bouton-neige[aria-pressed="false"]::after {
+  content: "";
+  position: absolute;
+  width: 24px;
+  height: 2px;
+  background: currentColor;
+  box-shadow: 0 2px var(--paper);
+  transform: rotate(45deg);
+}
+.bouton-neige:hover { color: var(--rust); }
+
+.chute-neige {
+  position: fixed;
+  inset: 0;
+  z-index: 3;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+  contain: strict;
+  color: #f5fcff;
+  transition: opacity .4s ease;
+}
+.chute-neige > span {
+  position: absolute;
+  top: -20px;
+  animation: tomber linear infinite, balancer ease-in-out infinite alternate;
+}
+.chute-neige > span:empty {
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 3px #8fbecb80, 0 0 1px #fff;
+}
+.chute-neige svg {
+  display: block;
+  filter: drop-shadow(0 1px 1px #528b9f70);
+}
+@keyframes tomber {
+  from { transform: translateY(0) rotate(0deg); }
+  to { transform: translateY(calc(100vh + 40px)) rotate(168deg); }
+}
+@keyframes balancer {
+  from { translate: 0 0; }
+  to { translate: var(--brise) 0; }
+}
+
+/* Libérer le champ de lecture pendant la saisie et l’exploration de la carte. */
+body:has(input:focus, textarea:focus, select:focus, .atlas-frame:focus-within, dialog[open]) .chute-neige {
+  opacity: .16;
+}
+@media (hover: hover) {
+  body:has(.atlas-frame:hover) .chute-neige { opacity: .16; }
+}
+@media (max-width: 950px) {
+  .chute-neige > span:nth-child(n + 41) { display: none; }
+}
+@media (max-width: 600px) {
+  .chute-neige > span:nth-child(n + 27) { display: none; }
+}
+@media print, (prefers-reduced-motion: reduce), (forced-colors: active) {
+  .chute-neige, .bouton-neige { display: none; }
+}

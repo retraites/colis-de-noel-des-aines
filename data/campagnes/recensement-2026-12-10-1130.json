@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Salins-Fontaine",
+    "code": "73284",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Salins-Fontaine",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 80 ans et plus",
+    "note": "Le reportage de décembre 2020 documente le début de la distribution des paniers gourmands par les élues, en remplacement du repas. Une option de 50 colis apparaît dans le procès-verbal préparatoire ; elle ne permet pas de fixer le total remis.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2020/12/24/un-panier-gourmand-offert-au-plus-de-80-ans",
+        "title": "Un panier gourmand offert au plus de 80 ans",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-24",
+        "locator": "Le reportage et sa légende distinguent la préparation en mairie du démarrage de la distribution."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Saint-Chaffrey",
+    "code": "05133",
+    "dept": "05",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Saint-Chaffrey",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans ne participant pas au repas",
+    "note": "Le CCAS a remis un colis garni de produits locaux aux aînés absents du repas du 30 novembre 2024. Le bulletin ne donne pas le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://saint-chaffrey.fr/wp-content/uploads/2024/12/TELEPHERIQUE7_BD.pdf#page=2",
+        "title": "Le Téléphérique n°7 – Solidarités",
+        "publisher": "Commune de Saint-Chaffrey",
+        "date": null,
+        "locator": "Page 2 : retour du CCAS sur le repas et la remise distincte de colis de produits locaux."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Glisy",
+    "code": "80379",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Glisy",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin de janvier 2026 revient sur la distribution de fin d’année 2025 par les membres du CCAS. Le déjeuner de fête, proposé comme option distincte, était prévu le 11 janvier 2026. Aucun total de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/06f5c327079307ffb505dccf948d0e28",
+        "title": "Bulletin municipal de Glisy n°18, janvier 2026 – Le CCAS",
+        "publisher": "Commune de Glisy",
+        "date": null,
+        "locator": "La rubrique du CCAS distingue les colis gourmands de fin 2025 du déjeuner de janvier 2026."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Thin-le-Moutier",
+    "code": "08449",
+    "dept": "08",
+    "region": "Grand Est",
+    "org": "Commune de Thin-le-Moutier",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 67,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 70 ans et plus, dont certains en EHPAD",
+    "note": "Le 18 décembre 2021, les élus ont distribué 67 colis composés de produits de commerces ou activités du village, dont trois pour des résidents en EHPAD. Le repas du 12 décembre constituait l’autre option.",
+    "sources": [
+      {
+        "url": "https://www.commune-thin-le-moutier-08.com/images-et-comptes-rendus-devenements-2020-1.php",
+        "title": "Confection et distribution des colis de Noël aux aînés",
+        "publisher": "Commune de Thin-le-Moutier",
+        "date": null,
+        "locator": "Le compte rendu municipal de décembre 2021 précise le nombre de colis effectivement distribués, dont trois en EHPAD."
+      }
+    ],
+    "canalRecherche": "site-mairie"
+  },
+  {
+    "city": "Sainte-Pazanne",
+    "code": "44186",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Commune et CCAS de Sainte-Pazanne",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 215,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les 16 et 17 décembre 2022, 215 colis de produits locaux ont été distribués à domicile ou retirés en mairie. Le repas festif du 13 décembre constituait un autre volet de l’opération.",
+    "sources": [
+      {
+        "url": "https://www.sainte-pazanne.fr/wp-content/uploads/2023/10/STE-PAZANNE_LE-MAG_N81_260123.pdf#page=17",
+        "title": "Sainte-Pazanne, le mag n°81 – Retour sur le Noël des aînés",
+        "publisher": "Commune de Sainte-Pazanne",
+        "date": null,
+        "locator": "Page 17 : bilan municipal des deux journées de remise, avec total et composition."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

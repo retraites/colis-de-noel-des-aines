@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Carrières-sous-Poissy",
+    "code": "78123",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS et Ville de Carrières-sous-Poissy",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Carrières-sous-Poissy",
+    "note": "La ville rapporte plus de 650 colis effectivement distribués en 2024 par les élus, le CCAS et les conseils locaux. Le programme municipal de Noël 2024 précise qu’il s’agissait de colis gourmands. Pas de total exact publié.",
+    "sources": [
+      {
+        "url": "https://www.carrieres-sous-poissy.fr/images/Actualite/2025/CV37.pdf#page=18",
+        "title": "Carrières & Vous n° 37, hiver 2025",
+        "publisher": "Ville de Carrières-sous-Poissy",
+        "date": "2025",
+        "locator": "Page 18 : bilan des remises en 2024. Composition confirmée par le programme : https://www.carrieres-sous-poissy.fr/images/Actualite/2024/FETONS-NOEL-2024.pdf#page=1"
+      }
+    ],
+    "canalRecherche": "Bulletin municipal et programme officiel"
+  },
+  {
+    "city": "Burgnac",
+    "code": "87025",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Burgnac",
+    "title": "Colis gourmands des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 75,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 70 ans et plus, y compris en établissement",
+    "note": "Les élus ont remis 75 colis gourmands du 4 au 13 janvier 2021 : 42 pour couples, 30 individuels et trois adaptés aux aînés en maison de retraite ou résidence.",
+    "sources": [
+      {
+        "url": "https://bulletin.burgnac.fr/pdf/BulletinMunicipal2022_OK-min_compressed.pdf#page=20",
+        "title": "Bulletin municipal de Burgnac, janvier 2022",
+        "publisher": "Commune de Burgnac",
+        "date": "2022-01",
+        "locator": "Page de bilan social : dates, total des colis livrés et composition artisanale."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Burgnac",
+    "code": "87025",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Burgnac",
+    "title": "Colis gourmands des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 77,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 70 ans et plus",
+    "note": "Les élus indiquent avoir livré les colis gourmands à la mi-janvier 2022, à 47 couples et 30 personnes seules. Le bulletin distingue les deux types de panier.",
+    "sources": [
+      {
+        "url": "https://www.burgnac.fr/wp-content/uploads/2023/02/BulletinMunicipal2023-min.pdf#page=18",
+        "title": "Bulletin municipal de Burgnac, janvier 2023",
+        "publisher": "Commune de Burgnac",
+        "date": "2023-01",
+        "locator": "Page 18 : année 2022, livraison à la mi-janvier, nombres et produits alimentaires."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Truyes",
+    "code": "37263",
+    "dept": "37",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Truyes",
+    "title": "Colis gourmands des fêtes de fin d’année",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Truyes",
+    "note": "En novembre 2020, des colis gourmands du CCAS ont été remis à domicile à la place du repas dansant. Ils contenaient des produits des producteurs locaux. Aucun nombre final vérifié.",
+    "sources": [
+      {
+        "url": "https://www.mairie-truyes.fr/wp-content/uploads/2014/08/2021_Bulletin_Municipal_Web.pdf#page=20",
+        "title": "Bulletin municipal de Truyes 2021",
+        "publisher": "Commune de Truyes",
+        "date": "2021",
+        "locator": "La rubrique sur les fêtes décrit les remises et les produits, distincts du portage de courses de la Charrette."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Claude",
+    "code": "97124",
+    "dept": "971",
+    "region": "Guadeloupe",
+    "org": "Familles Rurales Saint-Claude La Soufrière, avec le CCAS et la Banque Alimentaire",
+    "title": "Colis alimentaires durant le confinement",
+    "year": 2020,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles en situation de précarité, seniors et personnes en situation de handicap",
+    "note": "L’association Familles Rurales de Saint-Claude indique avoir préparé et remis des colis alimentaires en partenariat avec le CCAS de la ville et la Banque Alimentaire durant le premier confinement. Les bénévoles ont assuré les remises. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.famillesrurales.org/1474/covid-19-familles-rurales-mobilise-actions-solidaires-de-proximite",
+        "title": "Familles Rurales mobilisé : actions solidaires de proximité",
+        "publisher": "Familles Rurales",
+        "date": "2020",
+        "locator": "Rubrique Guadeloupe : remises par les bénévoles, appui du CCAS et produits alimentaires précisés."
+      }
+    ],
+    "canalRecherche": "Bilan officiel de l’association organisatrice"
+  }
+]

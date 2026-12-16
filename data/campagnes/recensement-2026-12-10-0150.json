@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Savigny-sur-Orge",
+    "code": "91589",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Savigny-sur-Orge",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 600,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant assister au banquet",
+    "note": "Le guide municipal dénombre explicitement 600 colis gourmands distribués en 2023. C’est une édition distincte de 2024, dont le bilan donne le même total.",
+    "sources": [
+      {
+        "url": "https://www.savigny.org/wp-content/uploads/2024/08/Internet_GuideDesSeniorsEtHandicap_2024.pdf#page=9",
+        "title": "Guide des seniors et du handicap 2024, chiffres 2023",
+        "publisher": "Ville de Savigny-sur-Orge",
+        "date": null,
+        "locator": "Le bilan municipal affiche le nombre de colis gourmands distribués pour cette année."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Savigny-lès-Beaune",
+    "code": "21590",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Savigny-lès-Beaune",
+    "title": "Colis gourmands de Noël des aînés à domicile",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 69,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 80 ans et plus vivant à domicile",
+    "note": "Le bulletin confirme 69 colis de douceurs distribués à domicile. Les 26 colis distincts remis en maison de retraite ne sont pas inclus, leur contenu n’est pas détaillé.",
+    "sources": [
+      {
+        "url": "https://www.mairie-savignylesbeaune.fr/static/e64b4a8fdff7e77a90ae7e0e2a9a79d2/echos-hq-compresse.pdf#page=21",
+        "title": "Échos de Savigny n°165, décembre 2022 à mars 2023, p. 21",
+        "publisher": "Commune de Savigny-lès-Beaune",
+        "date": null,
+        "locator": "Le bulletin attribue 69 remises à domicile au CCAS et décrit le contenu gourmand."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Sainte-Foy-d'Aigrefeuille",
+    "code": "31480",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Sainte-Foy-d’Aigrefeuille",
+    "title": "Paniers garnis des fêtes de fin d’année",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "Le bulletin rapporte une distribution aux plus de 65 ans fin 2021. Les produits ont été choisis auprès de fournisseurs locaux et en circuit court. Aucun nombre de paniers n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.mairiesaintefoydaigrefeuille.fr/wp-content/uploads/2022/01/SFA-BULLETIN-MUNICIPAL_JANV2022_IND1.pdf#page=3",
+        "title": "Bulletin municipal de janvier 2022, Distribution paniers garnis",
+        "publisher": "Commune de Sainte-Foy-d’Aigrefeuille",
+        "date": null,
+        "locator": "Le bulletin confirme la distribution de fin d’année et montre les produits alimentaires du panier."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Houilles",
+    "code": "78311",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS de Houilles",
+    "title": "Colis gastronomiques de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan municipal documente des remises en décembre 2025 et indique que 1 200 personnes avaient choisi le colis gastronomique. Ce chiffre n’est pas repris comme décompte final des colis remis dans le bulletin.",
+    "sources": [
+      {
+        "url": "https://www.ville-houilles.fr/wp-content/uploads/2026/01/LOvillois-Mag-54.pdf#page=5",
+        "title": "L’Ovillois Mag’ n°54, janvier 2026, Noël pour tous",
+        "publisher": "Ville de Houilles",
+        "date": null,
+        "locator": "Le bulletin rapporte le choix du colis gastronomique et illustre la remise effective."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Souzay-Champigny",
+    "code": "49341",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Souzay-Champigny",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 74,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Dans le bilan 2024, le CCAS indique avoir préparé et distribué 74 colis alimentaires avant les fêtes.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/25120/2025/bulletin_2025.pdf",
+        "title": "Bulletin municipal 2025, bilan Coopération et action sociale",
+        "publisher": "Commune de Souzay-Champigny",
+        "date": null,
+        "locator": "Le bilan de l’action sociale confirme la remise de 74 colis contenant des mets."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

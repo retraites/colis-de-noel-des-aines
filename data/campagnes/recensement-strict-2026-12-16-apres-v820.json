@@ -1,0 +1,33 @@
+[
+  {
+    "city": "Bourron-Marlotte",
+    "code": "77048",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS et commune de Bourron-Marlotte",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Bourron-Marlotte.",
+    "note": "Le bulletin municipal indique qu’environ cent aînés ont été accueillis le 16 décembre 2018 par le CCAS et les élus, et que chacun est reparti avec un colis gourmand. La page des vœux identifie les colis du goûter musical comme des colis de Noël. Le goûter est distinct. Le contenu détaillé et le nombre exact de colis ne sont pas donnés.",
+    "sources": [
+      {
+        "url": "https://bourronmarlotte.fr/wp-content/uploads/2019/03/bulletin-BM70.pdf#page=6",
+        "title": "Bourron-Marlotte actualités n° 70",
+        "publisher": "Commune de Bourron-Marlotte",
+        "date": null,
+        "locator": "Page 6 « Goûter des seniors » et page 2 (vœux et colis de Noël)."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

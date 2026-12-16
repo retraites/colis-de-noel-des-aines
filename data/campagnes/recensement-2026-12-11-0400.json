@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Maizières-la-Grande-Paroisse",
+    "code": "10220",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "CCAS de Maizières-la-Grande-Paroisse",
+    "title": "Colis de friandises de Noël pour les aînés hospitalisés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 10,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées hospitalisées couvertes par l’action du CCAS",
+    "note": "Le bulletin municipal de décembre 2025 confirme la remise de 10 colis de friandises aux personnes hospitalisées. Les 45 couples et 108 personnes seules qui avaient choisi le colis ordinaire ne sont pas ajoutés, le nombre exact de ces autres retraits n’étant pas établi par le bilan.",
+    "sources": [
+      {
+        "url": "https://www.maiziereslagrandeparoisse.fr/sites/default/files/quoi_de_neuf_decembre_2025.pdf#page=6",
+        "title": "Quoi de neuf ? Bulletin municipal n°51, décembre 2025",
+        "publisher": "Commune de Maizières-la-Grande-Paroisse",
+        "date": "2025-12",
+        "locator": "Page 6, rubrique « Et pour nos aînés, un colis de Noël ! » : remises des dix colis de friandises."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Torvilliers",
+    "code": "10381",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "CCAS de Torvilliers",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 76,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans qui n’ont pas participé au repas",
+    "note": "Le bulletin municipal confirme 36 colis doubles et 40 colis simples offerts le 14 décembre 2024, soit 76 colis. Le CCAS a livré à domicile ceux qui ne pouvaient pas se déplacer.",
+    "sources": [
+      {
+        "url": "https://www.torvilliers.fr/sites/default/files/documents/bulletin1220242.pdf",
+        "title": "Bulletin municipal de Torvilliers, bilan 2024",
+        "publisher": "Commune de Torvilliers",
+        "date": null,
+        "locator": "Rubrique « Distribution des colis pour les aînés » : nature gourmande, quantités et remise."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Hardifort",
+    "code": "59282",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Hardifort",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 87,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Hardifort",
+    "note": "Le bulletin municipal confirme 87 colis gourmands remis au marché de Noël le 23 décembre 2022. Le bistrot du Klock-Huis les a confectionnés ; le bulletin en détaille les produits alimentaires.",
+    "sources": [
+      {
+        "url": "https://www.hardifort.fr/app/uploads/2023/11/HARDIFORT-bulletin-municipal-juin-2023-6.pdf#page=6",
+        "title": "Bulletin municipal de Hardifort, juin 2023",
+        "publisher": "Commune de Hardifort",
+        "date": "2023-06",
+        "locator": "Page 6 (p.5 imprimée), bilan du nombre distribué et détail des produits."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Feignies",
+    "code": "59225",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Ville de Feignies",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1378,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Feignies",
+    "note": "Le bulletin municipal atteste 1 378 colis avec douceurs salées et sucrées distribués à domicile début décembre 2025. Les visites aux résidents des maisons de retraite, mentionnées séparément, ne sont pas ajoutées à ce chiffre.",
+    "sources": [
+      {
+        "url": "https://www.ville-feignies.fr/wp-content/uploads/2025/12/Feignies-Infos-178-oct-nov-2025-WEB.pdf#page=5",
+        "title": "Feignies Infos n°178, édition de fin 2025",
+        "publisher": "Ville de Feignies",
+        "date": "2025-12",
+        "locator": "Page 5, « Colis des aînés » : remises à domicile et composition gourmande."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Feignies",
+    "code": "59225",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Ville de Feignies",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1346,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Finésiens de plus de 65 ans",
+    "note": "Pour Noël 2024, les élus et agents ont livré à domicile 1 346 colis contenant des biscuits, conserves et boissons. La vingtaine de cadeaux remis en EHPAD est mentionnée à part et non ajoutée à ce chiffre.",
+    "sources": [
+      {
+        "url": "https://www.ville-feignies.fr/wp-content/uploads/2025/01/FEIGNIES-INFOS-173-Impression.pdf#page=6",
+        "title": "Feignies Infos n°173, décembre 2024–janvier 2025",
+        "publisher": "Ville de Feignies",
+        "date": null,
+        "locator": "Page 6, décompte distinct des colis livrés à domicile et des cadeaux en établissement."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

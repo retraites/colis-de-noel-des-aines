@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Vittel",
+    "code": "88516",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "CCAS de Vittel",
+    "title": "Coffrets gourmands de Noël du CCAS",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 760,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires de la distribution de Noël du CCAS",
+    "note": "Le compte rendu de février 2022 atteste 760 coffrets gourmands distribués par le CCAS en 2021. Le conseil municipal des jeunes a réalisé les cartes destinées aux coffrets.",
+    "sources": [
+      {
+        "url": "https://www.ville-vittel.fr/UserFiles/File/site-2020/la-ville-et-vous/a-vie-municipale/02-conseils-municipaux/2022/1-compte-rendu-de-la-seance-du-conseil-municipal-du-24-fevrier-2022.pdf#page=48",
+        "title": "Compte rendu du conseil municipal du 24 février 2022, bilan du conseil municipal des jeunes",
+        "publisher": "Ville de Vittel",
+        "date": "2022-02-24",
+        "locator": "Le conseil municipal dénombre les coffrets gourmands effectivement remis par le CCAS."
+      }
+    ],
+    "canalRecherche": "compte rendu municipal"
+  },
+  {
+    "city": "Vittel",
+    "code": "88516",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "CCAS de Vittel",
+    "title": "Coffrets gourmands de Noël du CCAS",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 760,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires de la distribution de Noël du CCAS",
+    "note": "Le bilan distingue l’édition de 2022 de celle de 2021 et indique de nouveau 760 coffrets gourmands distribués par le CCAS. Le conseil municipal des jeunes a réédité les cartes destinées aux coffrets.",
+    "sources": [
+      {
+        "url": "https://www.ville-vittel.fr/UserFiles/File/site-2020/la-ville-et-vous/a-vie-municipale/02-conseils-municipaux/2023/1-compte-rendu-de-la-seance-du-09-mars-2023.pdf#page=58",
+        "title": "Compte rendu du conseil municipal du 9 mars 2023, bilan du conseil municipal des jeunes",
+        "publisher": "Ville de Vittel",
+        "date": "2023-03-09",
+        "locator": "Le conseil municipal dénombre sous le millésime 2022 les coffrets gourmands effectivement remis."
+      }
+    ],
+    "canalRecherche": "compte rendu municipal"
+  },
+  {
+    "city": "Moustoir-Ac",
+    "code": "56141",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS de Moustoir-Ac",
+    "title": "Paniers gourmands de fin d’année des aînés",
+    "year": 2010,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 85 ans",
+    "note": "Les membres du CCAS ont distribué les paniers pendant les vacances de Noël 2010. Le bulletin cite notamment chocolats, confitures, pâtes de fruits et gâteaux. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://moustoir-ac.fr/wp-content/uploads/2022/01/bulletin-2011.pdf#page=10",
+        "title": "Moustoir-Ac Infos 2011, « Distribution de colis de fin d’année »",
+        "publisher": "Commune de Moustoir-Ac",
+        "date": null,
+        "locator": "Le bulletin rétrospectif atteste les remises et détaille les produits alimentaires locaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Tomblaine",
+    "code": "54526",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "CCAS de Tomblaine et Ville de Tomblaine",
+    "title": "Colis gourmands de fin d’année",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1470,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Tomblainois de plus de 65 ans",
+    "note": "Le bulletin chiffre 1 470 colis effectivement remis à domicile en décembre 2021. La tournée associait le CCAS, les élus et des bénévoles.",
+    "sources": [
+      {
+        "url": "https://www.tomblaine.fr/sites/default/files/bulletin_janvier_2022.pdf#page=48",
+        "title": "Bulletin municipal de Tomblaine, janvier 2022, « Solidarité »",
+        "publisher": "Ville de Tomblaine",
+        "date": null,
+        "locator": "Le bulletin indique les denrées et douceurs contenues dans les colis et le nombre distribué à domicile."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Tomblaine",
+    "code": "54526",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Ville et CCAS de Tomblaine",
+    "title": "Colis gourmands de fin d’année",
+    "year": 2012,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Tomblainois de 62 ans et plus",
+    "note": "Remises à domicile en décembre 2012 par la Ville et le CCAS. Le bulletin illustre le coffret ouvert avec des friandises ; aucun total de colis n’est publié.",
+    "sources": [
+      {
+        "url": "https://www.tomblaine.fr/sites/default/files/tomblainois_janvier_2013.pdf#page=2",
+        "title": "Le Tomblainois, janvier 2013, « Colis de fin d’année »",
+        "publisher": "Ville de Tomblaine",
+        "date": null,
+        "locator": "Le bulletin atteste la distribution et l’illustre par le coffret gourmand de cette édition."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

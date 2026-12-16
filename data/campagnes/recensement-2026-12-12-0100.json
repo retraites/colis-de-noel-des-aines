@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Crèvecœur-le-Grand",
+    "code": "60178",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Crèvecœur-le-Grand",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Crépicordiens de plus de 65 ans (conditions du CCAS)",
+    "note": "La distribution de colis composés de produits locaux a eu lieu le 12 décembre 2025. Plus de 700 personnes avaient été conviées ; le nombre de colis effectivement retirés n’est pas indiqué. Le panier garni du tirage au sort est une remise distincte.",
+    "sources": [
+      {
+        "url": "https://crevecoeur-le-grand.fr/wp-content/uploads/2026/01/Le-Crepicordien-Janvier-2026-VF-compressed.pdf#page=8",
+        "title": "Le Crépicordien de janvier 2026",
+        "publisher": "Commune de Crèvecœur-le-Grand",
+        "date": "2026-01",
+        "locator": "Page 8, rubrique « Un moment attendu pour les aînés crépicordiens »."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel"
+  },
+  {
+    "city": "Pringy",
+    "code": "77378",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Pringy",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans de Pringy (Seine-et-Marne)",
+    "note": "Le bulletin relate les remises par les élus, commencées le 3 décembre et poursuivies pendant le week-end. La photo montre un colis ouvert contenant des denrées. Les 400 bénéficiaires, dont près de 200 personnes seules, ne sont pas un décompte de colis.",
+    "sources": [
+      {
+        "url": "https://pringy77.com/wp-content/uploads/2023/10/Echo-PRINGY-4.pdf#page=11",
+        "title": "L’Écho de Pringy, décembre 2021",
+        "publisher": "Commune de Pringy",
+        "date": "2021-12",
+        "locator": "Page 11 : récit de la distribution et photographie d’un colis ouvert."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel"
+  },
+  {
+    "city": "Boissise-le-Roi",
+    "code": "77040",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Boissise-le-Roi",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Boissise-le-Roi",
+    "note": "Le CCAS a distribué les colis les 6 et 7 décembre, contenant notamment un pétillant à la fraise local. La maison de retraite a offert une douceur en complément. Le bilan ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://www.mairie-boissise-le-roi.fr/wp-content/uploads/2024/12/Bulletin-N%C2%B0-19-janvier-2025.pdf#page=26",
+        "title": "Le Mag n° 19, janvier 2025",
+        "publisher": "Commune de Boissise-le-Roi",
+        "date": "2025-01",
+        "locator": "Page 26 : rubrique « Colis de Noël 2024 »."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel"
+  },
+  {
+    "city": "Deûlémont",
+    "code": "59173",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Deûlémont",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 200,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Deûlémont ayant 65 ans révolus au 31 décembre 2024",
+    "note": "Le bulletin atteste plus de 200 colis remis par les élus le 30 novembre 2024 lors de l’apéritif des aînés. 200 est un seuil, pas le total exact. La délibération DCM 2024.079 du 26 novembre, p. 73–74 du registre municipal, classe les colis en alimentation et boissons. Les autres publics ne sont pas inclus dans ce chiffre.",
+    "sources": [
+      {
+        "url": "https://www.deulemont.fr/wp-content/uploads/2025/06/Le-Petit-Deulemontois_22-juin2025.pdf#page=7",
+        "title": "Le Petit Deûlémontois n° 22, juin 2025",
+        "publisher": "Commune de Deûlémont",
+        "date": "2025-06",
+        "locator": "Page 7 : plus de 200 colis distribués aux aînés le 30 novembre."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel"
+  },
+  {
+    "city": "Arnouville",
+    "code": "95019",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Ville et CCAS d’Arnouville",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Retraités arnouvillois de plus de 70 ans",
+    "note": "La Ville date les remises des 14 et 15 décembre à la salle Garvarentz et les attribue à la municipalité et au CCAS. Le bilan décrit des paniers garnis, sans chiffre de colis.",
+    "sources": [
+      {
+        "url": "https://arnouville95.fr/sites/arnouville/files/document/magazine_decembre_2023.pdf#page=9",
+        "title": "Arnouville Magazine, décembre 2023",
+        "publisher": "Ville d’Arnouville",
+        "date": "2023-12",
+        "locator": "Page 9 : édition 2023, remises et caractère alimentaire."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel"
+  }
+]

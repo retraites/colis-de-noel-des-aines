@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Gourbeyre",
+    "code": "97109",
+    "dept": "971",
+    "region": "Guadeloupe",
+    "org": "CCAS de Gourbeyre",
+    "title": "Paniers de Noël solidaire",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 20,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors en situation d’isolement.",
+    "note": "La distribution de cadeaux aux enfants est distincte.",
+    "sources": [
+      {
+        "url": "https://ville-gourbeyre.fr/les-actions-du-ccas/",
+        "title": "Les actions du CCAS : Noël solidaire",
+        "publisher": "Ville de Gourbeyre",
+        "date": null,
+        "locator": "La mairie indique un panier remis à chacun de 20 seniors le 20 décembre 2023."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Gourbeyre",
+    "code": "97109",
+    "dept": "971",
+    "region": "Guadeloupe",
+    "org": "CCAS de Gourbeyre",
+    "title": "Paniers de Noël solidaires",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes en situation de précarité.",
+    "note": "Le rapport distingue aussi le portage de repas, sans décompter les paniers de Noël.",
+    "sources": [
+      {
+        "url": "https://www.udaf971.fr/app/uploads/sites/73/2024/12/ra-udaf-971-2022-d-v6.pdf#page=16",
+        "title": "Rapport d’activité 2022, Vie des CCAS",
+        "publisher": "UDAF de Guadeloupe",
+        "date": null,
+        "locator": "Dans son bilan de l’année 2022, la représentante au CCAS de Gourbeyre confirme la distribution de paniers de Noël."
+      }
+    ],
+    "canalRecherche": "rapport"
+  },
+  {
+    "city": "Carros",
+    "code": "06033",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Carros",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 538,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 72 ans.",
+    "note": "538 remis à la date du bilan ; les retraits restaient possibles jusqu’au 9 janvier, hors de ce décompte.",
+    "sources": [
+      {
+        "url": "https://www.ville-carros.fr/images/bulletins/2025/CI-novembre-decembre.pdf#page=7",
+        "title": "Carros Infos n° 307, novembre-décembre 2025",
+        "publisher": "Ville de Carros",
+        "date": null,
+        "locator": "Le bulletin décrit la remise du 4 décembre et indique le nombre de colis déjà distribués."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Les Avenières Veyrins-Thuellin",
+    "code": "38022",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS des Avenières Veyrins-Thuellin",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 590,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 75 ans.",
+    "note": "Le bulletin décompte également 45 colis en EHPAD et à l’hôpital, distincts des 590 indiqués ici.",
+    "sources": [
+      {
+        "url": "https://www.lesavenieres.fr/app/uploads/2025/02/Vie-cie-36-jan25.pdf#page=6",
+        "title": "Vie citoyenne n° 36, janvier 2025",
+        "publisher": "Commune des Avenières Veyrins-Thuellin",
+        "date": null,
+        "locator": "Le bilan du CCAS indique les quantités effectivement remises pour les fêtes 2024."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Héand",
+    "code": "42234",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Héand",
+    "title": "Colis de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Héandais de plus de 74 ans.",
+    "note": "Le nombre de colis n’est pas précisé dans l’extrait consultable.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/culture-loisirs/2025/12/14/les-colis-de-noel-ont-ete-distribues-aux-seniors",
+        "title": "Les colis de Noël ont été distribués aux séniors",
+        "publisher": "Le Progrès",
+        "date": "2025-12-14",
+        "locator": "Le journal confirme la distribution et montre une remise en mairie."
+      }
+    ],
+    "canalRecherche": "presse"
+  }
+]

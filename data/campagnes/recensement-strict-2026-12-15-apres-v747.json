@@ -1,0 +1,164 @@
+[
+  {
+    "city": "Saint-Colomban",
+    "code": "44155",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Commune de Saint-Colomban, commission Affaires sociales",
+    "title": "Colis gourmands de fin d’année remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; âge minimal non indiqué.",
+    "note": "Le bulletin indique près de 230 colis gourmands remis à partir du 17 décembre. La plupart ont été retirés à la salle des Tilleuls ; des colis adaptés sont mentionnés pour les personnes empêchées ou en EHPAD. Pas de composition détaillée.",
+    "sources": [
+      {
+        "url": "https://st-colomban.fr/wp-content/uploads/2023/02/2023_01_MAIRIE_STCOLOMBAN_STCO_MAG_compressed.pdf#page=7",
+        "title": "Magazine d’informations municipales de Saint-Colomban n° 45, janvier 2023",
+        "publisher": "Commune de Saint-Colomban",
+        "date": null,
+        "locator": "PDF p. 7, « Colis des aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "La Geneytouse",
+    "code": "87070",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de La Geneytouse",
+    "title": "Colis gourmands de fin d’année remis aux aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "Les conseillers municipaux ont distribué les colis gourmands à la fin de décembre 2017. L’épicerie du village a préparé 105 colis ; le bulletin ne distingue pas le nombre effectivement remis ni ne détaille les aliments.",
+    "sources": [
+      {
+        "url": "https://lageneytouse.fr/wp-content/uploads/2024/07/BULLETIN-2018-V2.pdf#page=15",
+        "title": "Bulletin municipal de La Geneytouse 2018",
+        "publisher": "Commune de La Geneytouse",
+        "date": null,
+        "locator": "PDF p. 15, « Colis des aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "La Geneytouse",
+    "code": "87070",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de La Geneytouse",
+    "title": "Colis gourmands de fin d’année remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus.",
+    "note": "La mairie a maintenu la distribution de colis gourmands des fêtes de fin d’année alors que le repas était annulé. Ils ont été préparés par l’épicerie du village ; quantité et composition précise non indiquées.",
+    "sources": [
+      {
+        "url": "https://lageneytouse.fr/wp-content/uploads/2024/07/Bulletin-municipal-2022-V3.pdf#page=22",
+        "title": "Bulletin municipal de La Geneytouse, juin 2022",
+        "publisher": "Commune de La Geneytouse",
+        "date": null,
+        "locator": "PDF p. 22 (p. 20 imprimée), « Colis des aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Venterol",
+    "code": "04234",
+    "dept": "04",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Venterol",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans.",
+    "note": "Les élus ont remis des colis de Noël le 12 décembre 2020. La photographie municipale montre du foie gras, des chocolats et des boissons, notamment du vin. Quantité non indiquée.",
+    "sources": [
+      {
+        "url": "https://venterol-04.fr/mairie/posts/cadeaux-aux-anciens-19.php",
+        "title": "Cadeaux aux anciens",
+        "publisher": "Commune de Venterol",
+        "date": "2020-12-14",
+        "locator": "Actualité du 14 décembre 2020 et photographie du contenu liée dans l’article."
+      },
+      {
+        "url": "https://venterol-04.fr/media/actualites/colis_anciens.jpg",
+        "title": "Photographie municipale des colis des anciens",
+        "publisher": "Commune de Venterol",
+        "date": null,
+        "locator": "Photographie liée à l’article du 14 décembre 2020 ; emballages alimentaires visibles."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Nailloux",
+    "code": "31396",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Nailloux",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans qui ont participé à la rencontre de Noël.",
+    "note": "Le CCAS a remis à tous les participants un colis de conserves d’un établissement local, de friandises et de jus de fruits. L’article indique environ 80 participants, sans décompte distinct des colis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2024/12/27/le-centre-social-joue-les-peres-noel-pour-les-aines-12414855.php",
+        "title": "Le centre social joue les Pères Noël pour les aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2024-12-27",
+        "locator": "Article du 27 décembre 2024, compte rendu de la rencontre au Trait d’union."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  }
+]

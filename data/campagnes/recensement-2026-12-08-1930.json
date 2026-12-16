@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Mûrs-Erigné",
+    "code": "49223",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Mûrs-Erigné",
+    "title": "Colis hebdomadaires d’aide alimentaire",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 1427,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers bénéficiaires de l’aide alimentaire du CCAS",
+    "note": "Le rapport annuel compte 1 427 colis distribués. La Banque Alimentaire de Maine-et-Loire fournit l’essentiel des denrées ; le CCAS et ses bénévoles préparent et distribuent les colis. Les bons d’urgence sont comptés séparément.",
+    "sources": [
+      {
+        "url": "https://www.murs-erigne.fr/app/uploads/2025/05/2024_CCAS_RapportActivite.pdf#page=25",
+        "title": "Rapport d’activité du CCAS 2024, p. 25",
+        "publisher": "CCAS de Mûrs-Erigné",
+        "date": "2025",
+        "locator": "La rubrique Approvisionnement et distribution donne le total des colis alimentaires réellement distribués en 2024."
+      }
+    ],
+    "canalRecherche": "Rapport public du CCAS"
+  },
+  {
+    "city": "Baud",
+    "code": "56010",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "Commune de Baud",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 397,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 72 ans et plus n’ayant pas participé au repas",
+    "note": "Le bulletin indique qu’en décembre les élus ont remis des coffrets gourmands au domicile des aînés n’ayant pas assisté au repas du 14 octobre 2018.",
+    "sources": [
+      {
+        "url": "https://www.mairie-baud.fr/wp-content/uploads/2018/12/Bulletin-Municipal-2019-web.pdf#page=7",
+        "title": "Baud, bulletin municipal 2019, p. 7",
+        "publisher": "Commune de Baud",
+        "date": "2019",
+        "locator": "Le bilan Action sociale donne 397 colis distribués et les situe après le repas des aînés de 2018."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Frossay",
+    "code": "44061",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Commune de Frossay",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 130,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus absents du repas",
+    "note": "La mairie fait état de 130 colis remis à domicile en décembre 2022. Les 140 participants au repas du 3 décembre sont comptés séparément.",
+    "sources": [
+      {
+        "url": "https://www.frossay.fr/images/au-fil-des-jours/AFDJ_JanFev2023.pdf#page=2",
+        "title": "Au fil des jours, janvier–février 2023, p. 2",
+        "publisher": "Commune de Frossay",
+        "date": "2023-01",
+        "locator": "Les vœux de début 2023 confirment 130 colis gourmands remis au domicile des personnes absentes au repas."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Baziège",
+    "code": "31048",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Baziège",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "Des colis ont été remis sous la halle lors du petit-déjeuner de Noël du 10 décembre 2022. L’article indique que les personnes absentes devaient être livrées plus tard, sans bilan de ces livraisons ni total.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2022/12/23/des-colis-de-noel-pour-les-seniors-10885213.php",
+        "title": "Baziège : des colis de Noël pour les seniors",
+        "publisher": "La Dépêche du Midi",
+        "date": "2022-12-23",
+        "locator": "L’article confirme que le CCAS et l’équipe municipale ont effectivement remis des colis gourmands lors de l’événement."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Lectoure",
+    "code": "32208",
+    "dept": "32",
+    "region": "Occitanie",
+    "org": "Commune de Lectoure",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 88 ans et plus",
+    "note": "Les élus ont distribué les colis à la place du repas prévu par la municipalité et financé par le CCAS. Le bilan ne donne pas de nombre.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2020/12/30/lectoure-des-coffrets-gourmands-pour-les-aines-9284214.php",
+        "title": "Lectoure : des coffrets gourmands pour les aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2020-12-30",
+        "locator": "Le compte rendu du 30 décembre confirme des remises réalisées par l’équipe municipale."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

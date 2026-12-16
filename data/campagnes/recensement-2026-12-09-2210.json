@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Peyruis",
+    "code": "04149",
+    "dept": "04",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Ville et CCAS de Peyruis",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Peyruisiens de plus de 80 ans, dont résidents d’EHPAD proches",
+    "note": "Le bilan indique plus de 160 colis remis en décembre 2021, sans total exact. La tournée a commencé à la mi-décembre. Un colis double comptait pour une unité par couple, et des colis ont été déposés à l’accueil des EHPAD.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/pour-tous-journal-d-informations-municipales-janvier-2022-4044770",
+        "title": "Peyruis pour tous, janvier 2022, p. 14",
+        "publisher": "Ville de Peyruis",
+        "date": null,
+        "locator": "Le CCAS et les élus ont remis des colis comprenant des produits locaux, dont des confitures, conserves et confiseries ; le bulletin en donne une borne basse."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Pontfaverger-Moronvilliers",
+    "code": "51440",
+    "dept": "51",
+    "region": "Grand Est",
+    "org": "CCAS de Pontfaverger-Moronvilliers",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 130,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "130 colis distribués à domicile le samedi 17 décembre 2016 par le CCAS et des bénévoles. Les 96 convives du repas du lendemain ne sont pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://mairiepontfavergerm.fr/wp-content/uploads/2017/08/2017-1.pdf#page=4",
+        "title": "Bulletin municipal de janvier 2017, « Noël intergénérationnel »",
+        "publisher": "Commune de Pontfaverger-Moronvilliers",
+        "date": null,
+        "locator": "Le bulletin publié début 2017 relate les remises de décembre 2016 et en donne le nombre."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Plonéour-Lanvern",
+    "code": "29174",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Plonéour-Lanvern",
+    "title": "Colis de Noël du CCAS",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants en maisons de retraite et personnes accompagnées à domicile ou par portage de repas",
+    "note": "Distribution par la municipalité de colis du CCAS comprenant notamment petits gâteaux et chocolats. Le bulletin ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://fr.scribd.com/document/717901096/Journal-municipal-de-Ploneour-Lanvern-n68-fevrier-2024",
+        "title": "Keleier n° 68, février 2024, « Colis de Noël »",
+        "publisher": "Commune de Plonéour-Lanvern",
+        "date": null,
+        "locator": "Le bulletin municipal de février 2024 rend compte des remises et décrit leur contenu."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Plouhinec",
+    "code": "29197",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "Commune et CCAS de Plouhinec (Finistère)",
+    "title": "Colis gourmands de Noël remis à domicile",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 387,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans n’ayant pas participé au repas des aînés",
+    "note": "387 colis remis à domicile pour Noël 2022. Le bulletin mentionne aussi 89 personnes en EHPAD ayant reçu un colis distinct, sans confirmer une composition identique ; elles ne sont pas ajoutées à ce total.",
+    "sources": [
+      {
+        "url": "https://www.plouhinec.bzh/wp-content/uploads/2025/06/Ploeneg-10-janvier-2023.pdf#page=14",
+        "title": "Ploeneg n° 10, janvier 2023, « Colis de Noël aux aînés »",
+        "publisher": "Commune de Plouhinec (Finistère)",
+        "date": null,
+        "locator": "Bilan municipal des 387 remises à domicile, illustré par le colis alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

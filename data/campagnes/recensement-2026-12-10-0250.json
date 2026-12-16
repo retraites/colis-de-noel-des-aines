@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Diou",
+    "code": "03100",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Diou (Allier)",
+    "title": "Colis gourmands pour les absents au repas des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ne pouvant assister au repas",
+    "note": "Le bulletin municipal 2020 rapporte que les aînés qui n’avaient pu assister au repas du dimanche 27 octobre 2019 ont reçu un colis gourmand. Les 102 convives cités ne sont pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.diou03.fr/userfile/fichier-telechargement/1628176031-DIOU-Bulletin-Mun.-2020.pdf#page=6",
+        "title": "Bulletin municipal de Diou 2020, p. 6 du PDF",
+        "publisher": "Commune de Diou (Allier)",
+        "date": "2020",
+        "locator": "Retour sur le repas du dimanche 27 octobre et les colis gourmands remis aux autres bénéficiaires."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Marcilly-le-Châtel",
+    "code": "42134",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Marcilly-le-Châtel",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 80 ans et plus de la commune",
+    "note": "Le CCAS a remis des colis comprenant des produits locaux à déguster, à domicile ou en établissement. Le bulletin indique environ 57 foyers visités dont 17 couples, et non le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.marcillylechatel.eu/wp-content/uploads/2026/01/Ecureuil-Janvier-2026.pdf#page=4",
+        "title": "L’Écureuil, janvier 2026",
+        "publisher": "Commune de Marcilly-le-Châtel",
+        "date": "2026-01",
+        "locator": "Le bilan du CCAS confirme la remise en main propre et la présence de produits locaux à déguster."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Bouvron",
+    "code": "44023",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Commune de Bouvron et CCAS",
+    "title": "Colis gourmands pour les absents au repas des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 92,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune n’ayant pas participé au repas",
+    "note": "Le 6 décembre 2025, 92 colis de produits locaux ont été distribués aux aînés absents au repas, dont du miel du rucher municipal.",
+    "sources": [
+      {
+        "url": "https://www.bouvron.eu/app/uploads/2026/01/MAGAZINE-JV26-BD.pdf#page=25",
+        "title": "Bouvron, magazine municipal, hiver 2026",
+        "publisher": "Commune de Bouvron",
+        "date": "2026-01",
+        "locator": "Le magazine précise la date effective, les 92 colis et leur composition."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Bouvron",
+    "code": "44023",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Commune de Bouvron et CCAS",
+    "title": "Colis de fin d’année des aînés absents au repas",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 124,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune n’ayant pas participé au repas",
+    "note": "Le 9 décembre 2023, 124 colis préparés avec des produits des ESAT de Vay et de Carentoir ont été remis aux aînés absents au repas.",
+    "sources": [
+      {
+        "url": "https://www.bouvron.eu/app/uploads/2024/01/MAIBOUV_JV2024-BD.pdf#page=29",
+        "title": "Bouvron, bulletin municipal, janvier 2024, p. 29",
+        "publisher": "Commune de Bouvron",
+        "date": "2024-01",
+        "locator": "Le retour sur l’édition 2023 indique que 124 colis ont effectivement été remis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Cahors",
+    "code": "46042",
+    "dept": "46",
+    "region": "Occitanie",
+    "org": "Ville de Cahors et Grand Cahors, avec la Banque alimentaire et le Secours populaire",
+    "title": "Colis alimentaires aux jeunes aux Docks",
+    "year": 2020,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Jeunes et étudiants en difficulté à Cahors",
+    "note": "Une opération mise en place par la Ville et le Grand Cahors, avec les associations et dans le cadre du programme régional Bien manger pour tous, a donné lieu à des retraits effectifs aux Docks en décembre 2020. Les plus de 80 étudiants déjà servis avant le 8 décembre ne constituent pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2020/12/15/cahors-des-colis-alimentaires-distribues-aux-etudiants-9258276.php",
+        "title": "Cahors : des colis alimentaires distribués aux étudiants",
+        "publisher": "La Dépêche du Midi",
+        "date": "2020-12-15",
+        "locator": "Le compte rendu du 8 décembre distingue les premières distributions des permanences suivantes ; l’article du 8 décembre précise la coorganisation municipale."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

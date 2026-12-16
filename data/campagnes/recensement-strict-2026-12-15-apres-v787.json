@@ -1,0 +1,64 @@
+[
+  {
+    "city": "Cayenne",
+    "code": "97302",
+    "dept": "973",
+    "region": "Guyane",
+    "org": "Collectivité territoriale de Guyane",
+    "title": "Sachets de chocolats de Noël remis aux aînés en EHPAD",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés résidant dans les EHPAD Ébène et Edmard Lama à Cayenne.",
+    "note": "Le 20 décembre 2019, la Collectivité territoriale de Guyane a remis des chocolats de Noël aux résidents des EHPAD Ébène et Edmard Lama. La galerie du reportage officiel montre la remise des chocolats en sachets individuels. Le nombre remis n’est pas publié. L’autre tournée évoquée dans l’article n’est pas incluse.",
+    "sources": [
+      {
+        "url": "https://www.ctguyane.fr/chocolats-et-chante-nwel-pour-les-seniors-des-ehpad/",
+        "title": "Chocolats et chanté nwel pour les séniors des Ehpad",
+        "publisher": "Collectivité territoriale de Guyane",
+        "date": "2019-12-22",
+        "locator": "Récit de la remise du 20 décembre et première galerie, consacrée aux EHPAD Ébène et Edmard Lama."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Coincy",
+    "code": "57145",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune de Coincy",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans.",
+    "note": "Les membres du conseil municipal ont remis des colis garnis de produits gourmands le lundi 5 décembre 2022, en remplacement du repas des aînés. Les dates internes du bulletin, dont le calendrier municipal et les annonces pour 2023, établissent que cette distribution relève de Noël 2022 malgré le nom du fichier. Aucun nombre ni détail des produits n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://mairie-de-coincy.e-monsite.com/medias/files/bulletin-municipal-decembre-2024.pdf#page=4",
+        "title": "Bulletin municipal de Coincy (Moselle), décembre 2022, p. 6 imprimée",
+        "publisher": "Commune de Coincy (Moselle)",
+        "date": null,
+        "locator": "Page 6 imprimée, page 4 du PDF, rubrique sur les colis des aînés."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

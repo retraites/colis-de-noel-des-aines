@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Le Monastier-sur-Gazeille",
+    "code": "43135",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS du Monastier-sur-Gazeille",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans absents du repas des aînés",
+    "note": "Le CCAS indique s’être rendu auprès de 230 aînés en décembre 2025. Colis de produits gourmands avec un chèque-cadeau. Le bulletin ne donne pas de total distinct de colis remis.",
+    "sources": [
+      {
+        "url": "https://lemonastiersurgazeille.fr/wp-content/uploads/2026/02/Le-Monastier-01-2026_web.pdf#page=10",
+        "title": "Bulletin d’informations communales nº 60, janvier 2026, rubrique « Colis des Aînés »",
+        "publisher": "Commune du Monastier-sur-Gazeille",
+        "date": null,
+        "locator": "Le bulletin revient sur les visites de décembre 2025 dans la rubrique « Colis des Aînés » et décrit le contenu des colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Mayme-de-Péreyrol",
+    "code": "24459",
+    "dept": "24",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Saint-Mayme-de-Péreyrol",
+    "title": "Colis gourmands de Noël",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés et nouveaux arrivants de la commune",
+    "note": "Tournée à domicile par les conseillers municipaux, avec des produits d’artisans locaux. La publication figure avant les vœux de janvier 2025 ; l’annonce de fermeture voisine comporte une coquille d’année mais précise la réouverture vendredi 3 janvier 2025. Nombre non précisé.",
+    "sources": [
+      {
+        "url": "https://www.saint-mayme-de-pereyrol.fr/",
+        "title": "Actualités municipales, « Colis aux aînés ! »",
+        "publisher": "Commune de Saint-Mayme-de-Péreyrol",
+        "date": null,
+        "locator": "Rubrique archivée immédiatement avant les vœux de 2025, distincte de l’article de décembre 2025 : tournée engagée et colis garnis de douceurs locales."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Les Salles",
+    "code": "42295",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS des Salles",
+    "title": "Colis de friandises de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 66,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "66 colis de friandises préparés et remis avant les fêtes de fin d’année 2021.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2021/12/18/66-colis-prepares-et-distribues-aux-seniors",
+        "title": "66 colis préparés et distribués aux seniors",
+        "publisher": "Le Progrès",
+        "date": "2021-12-18",
+        "locator": "Le titre indique 66 colis distribués ; le début de l’article précise qu’ils contenaient des friandises et étaient destinés aux aînés."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "La Chapelle-Longueville",
+    "code": "27554",
+    "dept": "27",
+    "region": "Normandie",
+    "org": "CCAS de La Chapelle-Longueville",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 67 ans",
+    "note": "Le bulletin communal revient sur la distribution du 16 décembre 2023 ; nombre de colis non précisé. Le repas du 3 décembre est distinct.",
+    "sources": [
+      {
+        "url": "https://www.lachapellelongueville.fr/wp-content/uploads/2024/02/BROCH-CHAP-JANV24.pdf#page=9",
+        "title": "L’actualité de votre commune, janvier 2024, p. 9",
+        "publisher": "Commune de La Chapelle-Longueville",
+        "date": null,
+        "locator": "Le bulletin publie un retour sur la distribution du 16 décembre et qualifie les colis de gourmands."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Landaul",
+    "code": "56096",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS de Landaul",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas",
+    "note": "Le bulletin de décembre 2022 confirme la distribution de colis garnis de produits alimentaires aux personnes qui n’avaient pas pu assister au repas des seniors. Nombre non précisé.",
+    "sources": [
+      {
+        "url": "https://www.landaul.fr/wp-content/uploads/2023/07/bulletin-municipal-decembre-2022v5.pdf#page=19",
+        "title": "Bulletin municipal de Landaul, décembre 2022, p. 19",
+        "publisher": "Commune de Landaul",
+        "date": null,
+        "locator": "Rubrique « Repas / colis séniors » : remises rétrospectives, contenu pour les repas des fêtes et photo d’un colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

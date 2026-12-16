@@ -1,0 +1,164 @@
+[
+  {
+    "city": "Montfort-sur-Meu",
+    "code": "35188",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "CCAS de Montfort-sur-Meu",
+    "title": "Paniers de produits locaux aux doyens",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Doyens présents au repas des aînés",
+    "note": "Le 29 mars 2025, le CCAS a remis des paniers garnis de produits locaux aux doyens présents. Le nombre de paniers n’est pas indiqué et ne se confond pas avec le nombre de convives.",
+    "sources": [
+      {
+        "url": "https://data.megalis.bretagne.bzh/OpenData/263501751/Deliberation/2025/918328/ffe8947d639107cf0de31181731adde48d71522598bbac8975055ee5ea64fd64.pdf#page=9",
+        "title": "Bilan du repas annuel des aînés (délibération du CCAS), p. 9",
+        "publisher": "CCAS de Montfort-sur-Meu",
+        "date": "2025",
+        "locator": "Le compte rendu du CCAS indique une remise de paniers de produits locaux aux doyens à la date du repas."
+      }
+    ],
+    "canalRecherche": "Délibération officielle"
+  },
+  {
+    "city": "Allauch",
+    "code": "13002",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS d’Allauch",
+    "title": "Colis gourmands de Noël du CCAS",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires du CCAS",
+    "note": "Le magazine municipal relate une remise de colis sucrés et salés aux bénéficiaires du CCAS. Les colis remis par le Département à l’Entraide d’Allauch sont distincts et ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.allauch.com/fileadmin/medias/Publications/bim121.pdf#page=47",
+        "title": "Allauch Actualités nº 121, mars 2016, p. 47",
+        "publisher": "Commune d’Allauch",
+        "date": "2016-03",
+        "locator": "Le magazine revient sur les remises de Noël 2015 et distingue leurs organisateurs."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Peyruis",
+    "code": "04149",
+    "dept": "04",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Peyruis",
+    "title": "Colis de Noël de produits locaux",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans",
+    "note": "Plus de 200 colis de produits locaux ont été distribués à domicile ou en maison de retraite, en remplacement du repas des aînés. Pas de total exact.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/peyruis-pour-tous-journal-d-informations-municipales-4658243",
+        "title": "Peyruis pour tous, janvier 2021, p. 13",
+        "publisher": "Commune de Peyruis",
+        "date": "2021-01",
+        "locator": "La rétrospective communale confirme les remises et les produits locaux."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal archivé"
+  },
+  {
+    "city": "Cantaron",
+    "code": "06031",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Cantaron",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus pour les paniers",
+    "note": "Les élus ont aussi livré à domicile. Les boîtes de chocolats destinées aux habitants de 70 à 74 ans sont distinctes et ne sont pas des paniers ; aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://cantaron.fr/telechargements/Cantaron-N%C2%B012-ecran-62.pdf#page=10",
+        "title": "Bulletin municipal de Cantaron nº 12, action sociale",
+        "publisher": "Commune de Cantaron",
+        "date": "2021-01",
+        "locator": "Le bulletin décrit rétrospectivement la distribution de décembre 2020 et distingue paniers et boîtes de chocolats."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Nice",
+    "code": "06088",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Ville de Nice et CCAS",
+    "title": "Paniers de Noël des seniors isolés et des résidences autonomie",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors inscrits au Registre des Personnes Fragiles Isolées et résidents des résidences autonomie",
+    "note": "Selon le rapport du CCAS, plus de 2 500 seniors ont reçu un colis pour les fêtes. Le marché de colis d’épicerie du même CCAS pour le service Seniors confirme la nature du lot, mais n’est pas le bilan de remise. Le nombre de bénéficiaires n’est pas saisi comme un total exact de colis.",
+    "sources": [
+      {
+        "url": "https://www.nice.fr/ressources/rapport-dactivite-du-ccas/#page=19",
+        "title": "Rapport d’activité du CCAS de Nice 2024, évènements marquants",
+        "publisher": "CCAS de Nice",
+        "date": "2025",
+        "locator": "Le rapport annuel confirme les remises ; l’avis BOAMP nº 24-97439 de 2024, CPV 15897300, précise la catégorie alimentaire et le service Seniors."
+      },
+      {
+        "url": "https://www.boamp.fr/telechargements/FILES/PDF/2024/08/24-97439.pdf#page=2",
+        "title": "Marché de fourniture de colis festifs, avis nº 24-97439",
+        "publisher": "BOAMP / CCAS de Nice",
+        "date": "2024-08-26",
+        "locator": "Avis 2024, CPV 15897300, pour les publics du service Seniors : confirme la nature alimentaire, non la remise."
+      }
+    ],
+    "canalRecherche": "Rapport CCAS"
+  }
+]

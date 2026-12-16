@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Boyer",
+    "code": "71052",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Boyer",
+    "title": "Paniers gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 40,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ayant choisi le panier",
+    "note": "En remplacement du repas des aînés annulé, les conseillers municipaux ont distribué 40 colis de gourmandises salées et sucrées. Le bulletin mentionne aussi les personnes en structures adaptées sans chiffrage séparé.",
+    "sources": [
+      {
+        "url": "https://www.boyer71.fr/wp-content/uploads/2021/04/LPB-Janvier-2021-2-1.pdf#page=4",
+        "title": "Le Petit Boétrat, janvier 2021, p. 4",
+        "publisher": "Commune de Boyer (Saône-et-Loire)",
+        "date": "2021-01",
+        "locator": "Bilan municipal de fin 2020 : quarante colis distribués effectivement, composition décrite et panier photographié."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Sendets",
+    "code": "64518",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Sendets",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Sendets",
+    "note": "Les élus et bénévoles ont remis les colis le 27 décembre 2025. Les coffrets contenaient des chocolats, biscuits et madeleines de producteurs locaux. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://sendets-64.fr/noel-aines/",
+        "title": "Douceurs de fin d’année : nos aînés gâtés avec des produits locaux !",
+        "publisher": "Commune de Sendets",
+        "date": "2026-01-02",
+        "locator": "Reportage municipal : date, organisateur, public et composition des coffrets."
+      }
+    ],
+    "canalRecherche": "Site communal"
+  },
+  {
+    "city": "Pardies",
+    "code": "64443",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS et commune de Pardies",
+    "title": "Colis gourmands des aînés à l’occasion du Nouvel An",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 265,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 64 ans et plus",
+    "note": "Le repas du 16 janvier 2022 a été annulé pour raisons sanitaires. Le CCAS a assuré la distribution de 265 colis gourmands sur deux après-midi.",
+    "sources": [
+      {
+        "url": "https://www.pardies.fr/images/bulletin.municipal.2022.pdf#page=4",
+        "title": "Bulletin municipal 2022, p. 4",
+        "publisher": "Commune de Pardies",
+        "date": "2022",
+        "locator": "Bilan du CCAS : distribution effective de colis gourmands aux aînés."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Pardies",
+    "code": "64443",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS et commune de Pardies",
+    "title": "Colis gourmands des aînés à l’occasion du Nouvel An",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 135,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans n’ayant pas participé au repas",
+    "note": "Le CCAS a remis 135 colis gourmands en mairie. Les 115 personnes au repas du 15 janvier ne sont pas incluses dans ce chiffre.",
+    "sources": [
+      {
+        "url": "https://www.pardies.fr/images/bulletin.municipal.2023.pdf#page=5",
+        "title": "Bulletin municipal 2023, p. 5",
+        "publisher": "Commune de Pardies",
+        "date": "2023",
+        "locator": "Bilan du CCAS : distribution effective de colis gourmands aux aînés."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Pardies",
+    "code": "64443",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS et commune de Pardies",
+    "title": "Colis gourmands des aînés à l’occasion du Nouvel An",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus n’ayant pas participé au repas",
+    "note": "Le CCAS a distribué les colis gourmands lors de permanences en mairie, séparément du repas des aînés. Le bulletin ne donne pas de total de colis.",
+    "sources": [
+      {
+        "url": "https://www.pardies.fr/images/bulletin.municipal.2024.pdf#page=5",
+        "title": "Bulletin municipal 2024, p. 5",
+        "publisher": "Commune de Pardies",
+        "date": "2024",
+        "locator": "Bilan du CCAS : distribution effective de colis gourmands aux aînés."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

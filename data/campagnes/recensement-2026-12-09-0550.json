@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Saint-Tropez",
+    "code": "83119",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Saint-Tropez",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2011,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Tropéziens de plus de 70 ans.",
+    "note": "La distribution à la Maison des aînés a commencé le 9 décembre. Les 510 correspondent au volume prévu jusqu’au 15 janvier. Ne pas ajouter les repas sur place ou en livraison, ni les cadeaux de l’EHPAD dont la composition n’est pas détaillée.",
+    "sources": [
+      {
+        "url": "https://www.saint-tropez.fr/le-pere-noel-est-passe-chez-les-aines/",
+        "title": "Le père Noël est passé chez les aînés",
+        "publisher": "Ville de Saint-Tropez",
+        "date": "2011-12-15",
+        "locator": "La Ville confirme le début des remises et précise la composition alimentaire du colis destiné aux aînés de la commune."
+      }
+    ],
+    "canalRecherche": "Site communal"
+  },
+  {
+    "city": "Saint-Tropez",
+    "code": "83119",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Saint-Tropez",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans inscrits au CCAS ; une action distincte touche la résidence Les Platanes.",
+    "note": "L’article du 21 décembre confirme les retraits à la Maison des aînés et cite plus de 500 colis prévus, sans décompte final. L’article indique aussi que 62 résidents des Platanes ont reçu un colis de douceurs, sans permettre de cumuler les deux opérations.",
+    "sources": [
+      {
+        "url": "https://www.saint-tropez.fr/ville-de-saint-tropez-bichonne-aines-fetes/",
+        "title": "La Ville de Saint-Tropez bichonne ses aînés pour les fêtes",
+        "publisher": "Ville de Saint-Tropez",
+        "date": "2017-12-21",
+        "locator": "L’article municipal relate la distribution déjà ouverte aux aînés et les remises de douceurs aux résidents des Platanes."
+      }
+    ],
+    "canalRecherche": "Site communal"
+  },
+  {
+    "city": "Épinay-sur-Seine",
+    "code": "93031",
+    "dept": "93",
+    "region": "Île-de-France",
+    "org": "Ville d’Épinay-sur-Seine",
+    "title": "Colis festifs et ballotins des seniors",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors spinassiens.",
+    "note": "Le magazine municipal annonce un total de 4 697 colis et ballotins remis, sans ventilation. Le nombre de colis festifs seuls n’est pas établi.",
+    "sources": [
+      {
+        "url": "https://www.epinay-sur-seine.fr/app/uploads/2025/12/Epinay-en-scene-n%C2%B0170.pdf#page=6",
+        "title": "Épinay en scène n° 170, janvier 2017, p. 6",
+        "publisher": "Ville d’Épinay-sur-Seine",
+        "date": "2017-01",
+        "locator": "Le bulletin de janvier 2017 relate les remises de début décembre 2016 à l’Espace Lumière, sous forme de colis festifs et de ballotins."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Épinay-sur-Seine",
+    "code": "93031",
+    "dept": "93",
+    "region": "Île-de-France",
+    "org": "Ville d’Épinay-sur-Seine",
+    "title": "Colis festifs de Noël des seniors",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Retraités spinassiens.",
+    "note": "La Ville relate les remises des 6 et 7 décembre à l’Espace Lumière. Le nombre n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.epinay-sur-seine.fr/app/uploads/2025/09/EES_235_web.pdf.pdf#page=7",
+        "title": "Épinay en scène n° 235, janvier 2023, p. 7",
+        "publisher": "Ville d’Épinay-sur-Seine",
+        "date": "2023-01",
+        "locator": "Le magazine municipal confirme que les retraités ont reçu des colis sucrés et salés lors des deux dates en décembre 2022."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

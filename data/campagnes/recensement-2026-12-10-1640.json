@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Châtillon",
+    "code": "92020",
+    "dept": "92",
+    "region": "Île-de-France",
+    "org": "Ville de Châtillon, Maison des seniors",
+    "title": "Colis alimentaires festifs de Noël",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors inscrits à la Maison des seniors",
+    "note": "Le conseil municipal du 18 décembre confirme la remise du vendredi précédent. Le conseil de juin 2025 identifie les colis de cette campagne comme alimentaires et isole les 48 colis non remis, exclus du décompte. Le total distribué n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.ville-chatillon.fr/app/uploads/2024/11/PV-du-18.12.2024.pdf#page=4",
+        "title": "Procès-verbal du conseil municipal du 18 décembre 2024",
+        "publisher": "Ville de Châtillon (Hauts-de-Seine)",
+        "date": "2024-12-18",
+        "locator": "p. 4 — Retour sur les festivités et la distribution aux seniors"
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Saint-Laurent-en-Royans",
+    "code": "26311",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Laurent-en-Royans",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin de janvier 2022 revient sur le retrait des colis à la mairie pendant les fêtes et décrit des produits de producteurs fermiers du Vercors. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://www.saintlaurentenroyans.fr/wp-content/uploads/2025/01/Petit-journal-JANVIER-2022.pdf#page=6",
+        "title": "Petit journal municipal, janvier 2022",
+        "publisher": "Commune de Saint-Laurent-en-Royans",
+        "date": "2022-01",
+        "locator": "p. 6 — Distribution des colis de Noël aux Anciens du village"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Sainte-Colombe",
+    "code": "69189",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Sainte-Colombe (Rhône)",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 350,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le repas n’ayant pas pu se tenir, le CCAS et la commune ont distribué près de 350 colis de produits du terroir en décembre. Le nombre est un ordre de grandeur.",
+    "sources": [
+      {
+        "url": "https://www.ste-colombe.fr/photos_site/GaleriePDF/STE-COLOMBE-MAG%20JUIN%202021.pdf#page=24",
+        "title": "Sainte-Colombe, le journal, n°2, printemps 2021",
+        "publisher": "Commune de Sainte-Colombe",
+        "date": "2021",
+        "locator": "Près de 350 colis de Noël offerts aux aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Montmagny",
+    "code": "95427",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "CCAS de Montmagny",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors",
+    "note": "La page de la mairie montre les remises par le CCAS en décembre 2025. Le diagnostic du PLU d’octobre 2025 décrit l’action comme une distribution de colis gourmands à Noël. Le total n’est pas publié dans ces sources.",
+    "sources": [
+      {
+        "url": "https://www.villedemontmagny.fr/retour-en-image/remise-des-colis-de-noel-decembre-2025/",
+        "title": "Remise des colis de Noël, décembre 2025",
+        "publisher": "Ville de Montmagny",
+        "date": "2025-12",
+        "locator": "Retour en images sur la remise en mairie"
+      }
+    ],
+    "canalRecherche": "actualités municipales"
+  },
+  {
+    "city": "Saint-Symphorien-d'Ozon",
+    "code": "69291",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Symphorien-d’Ozon",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors",
+    "note": "Le bulletin de janvier 2024 confirme plus de 500 colis gourmands remis début décembre pendant cinq jours de permanence. Pas de total exact publié.",
+    "sources": [
+      {
+        "url": "https://www.saintsymphoriendozon.fr/wp-content/uploads/SSI-0124.pdf#page=5",
+        "title": "Saint-Sym’info n°103, janvier 2024",
+        "publisher": "Ville de Saint-Symphorien-d’Ozon",
+        "date": "2024-01",
+        "locator": "p. 5 — Partage : les colis du CCAS"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

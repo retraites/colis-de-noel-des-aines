@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Bourg-en-Bresse",
+    "code": "01053",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville de Bourg-en-Bresse",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 2230,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés à partir de 71 ans",
+    "note": "Les agents et élus ont remis 2 230 colis comprenant des mets sucrés et salés et du miel du rucher municipal.",
+    "sources": [
+      {
+        "url": "https://www.bourgenbresse.fr/uploads/Publication/42/142_358_CAB2021n265complet.pdf#page=13",
+        "title": "C’est à Bourg, n° 265, PDF p. 13",
+        "publisher": "Ville de Bourg-en-Bresse",
+        "date": "2021-01",
+        "locator": "Le magazine municipal confirme le nombre de colis effectivement distribués pour Noël 2020."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Cuxac-d'Aude",
+    "code": "11116",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Cuxac-d’Aude",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Les élus et le CCAS ont remis en décembre des colis avec une boîte de chocolats et une bouteille de vin de la cave coopérative. Le bulletin indique 600 colis prévus, sans donner le nombre remis.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/trait-d-union-l-information-municipale-de-cuxac-d-aude-9420745",
+        "title": "Trait d’union, mai 2021, rétrospective 2020",
+        "publisher": "Commune de Cuxac-d’Aude",
+        "date": "2021-05",
+        "locator": "La rétrospective confirme la distribution de décembre 2020 ; le nombre prévisionnel est distingué des remises."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Jassans-Riottier",
+    "code": "01194",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Jassans-Riottier",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 110,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits de 85 ans et plus n’ayant pas assisté au banquet et résidents du foyer autonomie",
+    "note": "Le bilan municipal compte 110 colis remis à la salle des fêtes, à domicile ou au foyer autonomie. Le banquet est distinct. Le Progrès du 30 novembre 2022 confirme le millésime et le décompte.",
+    "sources": [
+      {
+        "url": "https://www.jassansriottier.fr/cadre-de-vie/social/seniors/",
+        "title": "Seniors, bilan du banquet et des colis de Noël",
+        "publisher": "Commune de Jassans-Riottier",
+        "date": "2022",
+        "locator": "La mairie confirme 110 colis gourmands remis ; la presse locale datée corrobore l’année."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Podensac",
+    "code": "33327",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Podensac",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "En décembre 2023 les membres du CCAS ont livré les colis à domicile. Les paniers contenaient notamment du Lillet, du vin blanc, des chocolats et du pâté. Le bulletin ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://www.podensac.fr/wp-content/uploads/2024/01/Mascaret-104-web.pdf#page=9",
+        "title": "Les échos du Mascaret n° 104, p. 9",
+        "publisher": "Commune de Podensac",
+        "date": "2024-01",
+        "locator": "Le bulletin municipal de janvier 2024 confirme les livraisons de décembre et décrit les produits locaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Podensac",
+    "code": "33327",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Podensac",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 70 ans inscrits sur la liste électorale",
+    "note": "Les membres du CCAS ont rendu visite aux aînés et leur ont remis un colis gourmand composé de produits du terroir. Le bulletin ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://www.podensac.fr/wp-content/uploads/2025/01/Mascaret-108-web.pdf#page=9",
+        "title": "Les échos du Mascaret n° 108, p. 9",
+        "publisher": "Commune de Podensac",
+        "date": "2025-01",
+        "locator": "Le bulletin de janvier 2025 atteste les remises et précise que la distribution clôt l’année 2024."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

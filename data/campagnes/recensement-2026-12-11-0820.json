@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Guebwiller",
+    "code": "68112",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Ville et CCAS de Guebwiller",
+    "title": "Colis de Noël de commerçants locaux",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Guebwiller de plus de 70 ans",
+    "note": "Les élus ont entamé la tournée le 6 décembre 2021, avec des paniers de produits de commerçants et artisans locaux confectionnés avec le Forum du Local de Soultz. Le procès-verbal mentionne plus de 1 300 colis à distribuer, mais ne donne pas un bilan final.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/4552540a893eaf181263d09e5bc41ecf",
+        "title": "Procès-verbal du conseil municipal du 13 décembre 2021",
+        "publisher": "Ville de Guebwiller",
+        "date": "2021-12-13",
+        "locator": "Page 2 : tournée commencée, organisateur et composition corroborés."
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Coubert",
+    "code": "77127",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS et commune de Coubert",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Coubert à partir de 70 ans",
+    "note": "Les membres du CCAS et les élus ont apporté des colis contenant des produits festifs aux personnes seules et aux couples le 14 décembre 2024. Le bulletin ne donne pas de nombre.",
+    "sources": [
+      {
+        "url": "https://cdnc.heyzine.com/files/uploaded/v3/75802116c50fd16b6a950adb7ad83c60eee27c76.pdf#page=15",
+        "title": "Coubert Infos n° 36",
+        "publisher": "Commune de Coubert",
+        "date": "2025-06",
+        "locator": "Page 15 : date et bilan des remises, avec mention explicite de produits à déguster."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lizy-sur-Ourcq",
+    "code": "77257",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Lizy-sur-Ourcq",
+    "title": "Colis de Noël des aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 254,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Lizy-sur-Ourcq de plus de 70 ans",
+    "note": "Le magazine municipal revient sur 185 colis pour personnes seules et 69 pour couples livrés à domicile en 2015 par le CCAS et les élus. Ils contenaient des produits du terroir. Le calendrier 2016, annoncé dans le même article, est distinct.",
+    "sources": [
+      {
+        "url": "https://www.lizy-sur-ourcq.fr/sites/default/files/2017-02/LIZY%20MAG%20JANVIER%202017.pdf#page=17",
+        "title": "Lizy Mag de janvier 2017",
+        "publisher": "Ville de Lizy-sur-Ourcq",
+        "date": "2017-01",
+        "locator": "Page 17 : bilan 185 + 69 ; le texte situe ce bilan un an avant la tournée de décembre 2016."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Vaux-le-Pénil",
+    "code": "77487",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS et ville de Vaux-le-Pénil",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 570,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Vaux-le-Pénil de 75 ans et plus",
+    "note": "Le service social de la Ville a remis 570 colis le 14 décembre 2024 à la Buissonnière. Le bulletin de juin qualifie de gourmand le colis de cette édition. Les 300 personnes du goûter qui a suivi ne constituent pas un décompte de colis.",
+    "sources": [
+      {
+        "url": "https://mairie-vaux-le-penil.fr/app/uploads/2025/01/reflets294_janvier2025WEB.pdf#page=9",
+        "title": "Reflets n° 294, janvier 2025",
+        "publisher": "Ville de Vaux-le-Pénil",
+        "date": "2025-01",
+        "locator": "Page 9 : 570 remises effectives. Nature alimentaire rapprochée du même rendez-vous dans Reflets n° 288, juin 2024, p. 10."
+      }
+    ],
+    "canalRecherche": "bulletins municipaux"
+  },
+  {
+    "city": "Vaux-le-Pénil",
+    "code": "77487",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS et ville de Vaux-le-Pénil",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Vaux-le-Pénil de 75 ans et plus",
+    "note": "Le service social de la Ville a distribué le colis de Noël des aînés le 16 décembre 2023 à la Buissonnière. La municipalité l’avait décrit comme gourmand dans le bulletin de juillet-août. Pas de total dans le retour publié.",
+    "sources": [
+      {
+        "url": "https://mairie-vaux-le-penil.fr/app/uploads/2024/07/reflets283_janvier_2024WEB.pdf#page=5",
+        "title": "Reflets n° 283, janvier 2024",
+        "publisher": "Ville de Vaux-le-Pénil",
+        "date": "2024-01",
+        "locator": "Page 5 : atteste la remise. Nature alimentaire confirmée par Reflets n° 278, juillet-août 2023, p. 4."
+      }
+    ],
+    "canalRecherche": "bulletins municipaux"
+  }
+]

@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Épouville",
+    "code": "76238",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS d’Épouville",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remises le 20 décembre 2025 avec un café et des chouquettes sur place. L’article ne donne ni décompte ni composition des colis.",
+    "sources": [
+      {
+        "url": "https://www.epouville.com/sites/default/files/media/downloads/lepouvillette_janvier_2026_0.pdf#page=4",
+        "title": "L’Épouvillette, janvier 2026",
+        "publisher": "Commune d’Épouville",
+        "date": "2026-01",
+        "locator": "p. 4, Distribution du colis des Aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Quettehou",
+    "code": "50417",
+    "dept": "50",
+    "region": "Normandie",
+    "org": "Commune de Quettehou (avant la fusion)",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 70 ans",
+    "note": "Le conseil municipal remercie pour la remise du colis de Noël. Ni chiffre ni composition. Cette édition ne s’étend pas à l’ancienne commune de Morsalines, la fusion date de 2019.",
+    "sources": [
+      {
+        "url": "https://quettehou.fr/wp-content/uploads/sites/508/2018/02/CRCM-du-23.01.2018-1.pdf#page=6",
+        "title": "Compte rendu du 23 janvier 2018",
+        "publisher": "Commune de Quettehou",
+        "date": "2018-01-23",
+        "locator": "p. 6, questions diverses"
+      }
+    ],
+    "canalRecherche": "PV municipal"
+  },
+  {
+    "city": "Montézic",
+    "code": "12151",
+    "dept": "12",
+    "region": "Occitanie",
+    "org": "Commune de Montézic",
+    "title": "Colis de Noël confort et douceurs remis aux absents",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas communal",
+    "note": "Le récit distingue le colis de Noël 2024 déjà remis et le repas de janvier 2025 à la Capelette. Il s’agit d’un assortiment de produits d’Aveyron, notamment des chocolats et des cosmétiques. Pas de total.",
+    "sources": [
+      {
+        "url": "https://www.centrepresseaveyron.fr/2025/01/24/les-aines-se-retrouvent-a-la-capelette-12468166.php",
+        "title": "Les aînés se retrouvent à la Capelette",
+        "publisher": "Centre Presse Aveyron",
+        "date": "2025-01-24",
+        "locator": "Bilan du repas des aînés de Montézic et mention des colis de Noël déjà remis"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Diesen",
+    "code": "57765",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune de Diesen",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 67 ans et plus",
+    "note": "Distribution le 8 décembre 2024 au foyer communal et goûter proposé sur place. Ni quantité ni composition des colis documentées.",
+    "sources": [
+      {
+        "url": "https://www.mairiediesen.com/media/351ro_2_2024_comp__070441700_1221_30012025.pdf#page=33",
+        "title": "Diesen Infos n°2, édition 2024",
+        "publisher": "Commune de Diesen",
+        "date": "2025-01",
+        "locator": "p. 33, Distribution des colis de Noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

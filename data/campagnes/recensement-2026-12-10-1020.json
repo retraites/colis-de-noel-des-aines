@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Orvault",
+    "code": "44114",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS d’Orvault",
+    "title": "Colis alimentaires d’urgence",
+    "year": 2025,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Ménages orientés vers l’aide alimentaire d’urgence",
+    "note": "Le bilan d’activité confirme que 9 ménages ont bénéficié de colis alimentaires d’urgence en 2025. Le nombre de colis remis n’est pas détaillé.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/a74669c4ff52d5c402bc4f4e8ce4ffc4",
+        "title": "Rapport d’activité 2025 du CCAS, examiné le 25 juin 2026",
+        "publisher": "CCAS d’Orvault",
+        "date": null,
+        "locator": "Rubrique aide alimentaire : 9 ménages ont bénéficié de colis en 2025."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Orvault",
+    "code": "44114",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS d’Orvault",
+    "title": "Colis alimentaires d’urgence",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Ménages orientés vers l’aide alimentaire d’urgence",
+    "note": "Le bilan d’activité confirme que 14 ménages ont bénéficié de colis alimentaires d’urgence en 2024. Le nombre de colis remis n’est pas détaillé.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/a74669c4ff52d5c402bc4f4e8ce4ffc4",
+        "title": "Rapport d’activité 2025 du CCAS, comparaison 2024",
+        "publisher": "CCAS d’Orvault",
+        "date": null,
+        "locator": "Rubrique aide alimentaire : 14 ménages ont bénéficié de colis en 2024."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Orvault",
+    "code": "44114",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS d’Orvault",
+    "title": "Colis alimentaires d’urgence",
+    "year": 2023,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Ménages orientés vers l’aide alimentaire d’urgence",
+    "note": "Le bilan d’activité confirme que 10 ménages ont bénéficié de colis alimentaires d’urgence en 2023. Le nombre de colis remis n’est pas détaillé.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/9327d3920407c15b77096ee502edbb63",
+        "title": "Rapport d’activité 2023 du CCAS, examiné le 14 mai 2024",
+        "publisher": "CCAS d’Orvault",
+        "date": null,
+        "locator": "Rubrique aide alimentaire : 10 ménages ont bénéficié de colis en 2023."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Orvault",
+    "code": "44114",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS d’Orvault",
+    "title": "Colis alimentaires d’urgence",
+    "year": 2022,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Ménages orientés vers l’aide alimentaire d’urgence",
+    "note": "Le bilan d’activité confirme que 11 ménages ont bénéficié de colis alimentaires d’urgence en 2022. Le nombre de colis remis n’est pas détaillé.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/9327d3920407c15b77096ee502edbb63",
+        "title": "Rapport d’activité 2023 du CCAS, comparaison 2022",
+        "publisher": "CCAS d’Orvault",
+        "date": null,
+        "locator": "Rubrique aide alimentaire : 11 ménages ont bénéficié de colis en 2022."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Arcisses",
+    "code": "28236",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS d’Arcisses",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 336,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Arcisses",
+    "note": "Le bulletin communal indique 202 colis pour une personne seule et 134 pour un couple, soit 336 colis distribués. Il détaille le contenu gourmand.",
+    "sources": [
+      {
+        "url": "https://www.arcisses.fr/userfile/fichier-telechargement/1722924997-ARCISSES-INFOS-fevrier-2024-1.pdf#page=15",
+        "title": "Arcisses Infos, février 2024 – Colis des aînés",
+        "publisher": "Commune d’Arcisses",
+        "date": null,
+        "locator": "Page 15 : compte rendu de fin d’année et volumes distribués."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

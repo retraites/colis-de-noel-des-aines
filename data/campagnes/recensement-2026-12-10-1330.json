@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Eyzin-Pinet",
+    "code": "38160",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune d’Eyzin-Pinet",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 98,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 77 ans et plus ayant choisi le colis plutôt que le repas.",
+    "note": "Le bulletin indique que 98 colis ont été préparés puis distribués par le CCAS et les élus le week-end du 16 décembre 2023, dont cinq destinés à des personnes en EHPAD ou à l’hôpital. Ils contenaient notamment pâtés, confiture et gâteaux.",
+    "sources": [
+      {
+        "url": "https://www.eyzin-pinet.fr/wp-content/uploads/2024/09/Bulletin-Mars-2024-version-23-02-24.pdf#page=27",
+        "title": "Bulletin municipal d’Eyzin-Pinet, mars 2024",
+        "publisher": "Commune d’Eyzin-Pinet",
+        "date": null,
+        "locator": "Page 27, Distribution des colis"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Villeneuve-l'Archevêque",
+    "code": "89461",
+    "dept": "89",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Villeneuve-l’Archevêque",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui ne pouvaient pas assister au repas communal.",
+    "note": "Le CCAS a livré à domicile des colis de producteurs locaux, avec notamment cidre, lentilles cuisinées, saucisse et miel. Le procès-verbal ne donne pas le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.villeneuve-larcheveque.fr/static/3e815857527f270b3549319361f3b206/pv-cm-171225.pdf#page=5",
+        "title": "Procès-verbal du conseil municipal du 17 décembre 2025",
+        "publisher": "Commune de Villeneuve-l’Archevêque",
+        "date": "2025-12-17",
+        "locator": "Section VIII, Informations"
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Ploubezre",
+    "code": "22211",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune de Ploubezre et bénévoles",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés à domicile ou hébergés en structure.",
+    "note": "Le bulletin raconte les visites de décembre 2024 et les colis de Noël qui les accompagnaient, notamment garnis de gâteaux et de chocolats. Le texte distingue personnes et couples mais ne donne pas de total de colis.",
+    "sources": [
+      {
+        "url": "https://ploubezre.fr/IMG/pdf/kelou_no_113.pdf#page=9",
+        "title": "Kelou n° 113, bulletin municipal de Ploubezre",
+        "publisher": "Commune de Ploubezre",
+        "date": null,
+        "locator": "Rubrique Colis des ainés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Marlieux",
+    "code": "01235",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Marlieux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 25,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 70 ans visitées au village.",
+    "note": "La commune indique que 25 habitants ont reçu chacun un colis alimentaire. Les boîtes de chocolats remises séparément à la MARPA ne sont pas incluses.",
+    "sources": [
+      {
+        "url": "https://marlieux.com/articles/1170",
+        "title": "Remise des colis aux Anciens par l’équipe du CCAS",
+        "publisher": "Commune de Marlieux",
+        "date": "2019-12-21",
+        "locator": "Compte rendu, distribution au domicile"
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Marlieux",
+    "code": "01235",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Marlieux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui n’avaient pas participé au repas.",
+    "note": "La commune confirme la remise de colis gourmands le 17 décembre 2022 par les membres du CCAS. Le nombre de colis n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://marlieux.com/articles/1502",
+        "title": "CCAS : après le repas aux Anciens, la distribution des colis",
+        "publisher": "Commune de Marlieux",
+        "date": "2022-12-20",
+        "locator": "Paragraphe Les colis"
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

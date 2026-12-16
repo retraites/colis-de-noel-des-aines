@@ -1,0 +1,33 @@
+[
+  {
+    "city": "Le Thoronet",
+    "code": "83136",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune du Thoronet",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; âge minimal non indiqué.",
+    "note": "La municipalité a distribué à la salle de l’écomusée des colis de Noël composés de gourmandises et de produits du territoire, en remplacement du repas des aînés. Le nombre de colis et le jour exact ne sont pas publiés.",
+    "sources": [
+      {
+        "url": "https://www.lethoronet.org/wp-content/uploads/2024/07/bulletin_n%C2%B03_hiver_2021.pdf#page=3",
+        "title": "Bulletin municipal du Thoronet n° 3, hiver 2021",
+        "publisher": "Commune du Thoronet",
+        "date": null,
+        "locator": "PDF p. 3, « Noël 2020 au Thoronet »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

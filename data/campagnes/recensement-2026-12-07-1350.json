@@ -1,0 +1,467 @@
+[
+  {
+    "city": "Sinceny",
+    "code": "02719",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Sinceny",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 268,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "88 colis doubles et 180 simples. Les bons d’achat ne sont pas inclus dans le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://sinceny.fr/2026/01/05/colis-du-ccas-aux-personnes-agees/",
+        "title": "Colis du CCAS aux personnes agées",
+        "publisher": "Commune de Sinceny",
+        "date": "2026-01-05",
+        "locator": "L’article revient sur la tournée du samedi 20 décembre 2025 et compte 268 colis physiques remis."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Cremeaux",
+    "code": "42076",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Cremeaux",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "154 bénéficiaires au total, incluant des bons repas et 7 coffrets de bien-être en EHPAD ; impossible d’isoler le nombre de colis gourmands.",
+    "sources": [
+      {
+        "url": "https://cremeaux.fr/actualites/2025/12/distribution-2025-des-colis-aux-a%C3%AEn%C3%A9s/",
+        "title": "Distribution 2025 des colis aux aînés",
+        "publisher": "Commune de Cremeaux",
+        "date": "2025-12-23",
+        "locator": "Le bilan municipal atteste la distribution du 20 décembre et décrit les produits alimentaires."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Niherne",
+    "code": "36142",
+    "dept": "36",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Niherne",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Les sachets de chocolat pour les enfants relèvent d’une action séparée.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/b7423ecf83b6094f5fff039fb1d0237b",
+        "title": "Procès-verbal du 22 décembre 2025",
+        "publisher": "Commune de Niherne",
+        "date": "2025-12-22",
+        "locator": "Le procès-verbal municipal indique que les élus ont distribué les colis le dimanche 21 décembre."
+      }
+    ],
+    "canalRecherche": "proces-verbal"
+  },
+  {
+    "city": "Leigné-les-Bois",
+    "code": "86125",
+    "dept": "86",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Leigné-les-Bois",
+    "title": "Colis de Noël",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "",
+    "note": "Le procès-verbal mentionne trois colis restant à remettre sans décompte total.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/70133fefbdf76816486cd2a781197612",
+        "title": "Procès-verbal du 20 décembre 2024",
+        "publisher": "Commune de Leigné-les-Bois",
+        "date": "2024-12-20",
+        "locator": "La rubrique CCAS page 8 confirme que la distribution des colis de Noël a eu lieu."
+      }
+    ],
+    "canalRecherche": "proces-verbal"
+  },
+  {
+    "city": "Cormeilles-en-Parisis",
+    "code": "95176",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "CCAS de Cormeilles-en-Parisis",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 250,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 70 ans non imposables.",
+    "note": "Décompte distinct de la participation au repas des aînés.",
+    "sources": [
+      {
+        "url": "https://www.ville-cormeilles95.fr/wp-content/uploads/2026/02/Cormeilles-mag-n%C2%B0296.pdf#page=4",
+        "title": "Cormeilles Magazine nº 296",
+        "publisher": "Commune de Cormeilles-en-Parisis",
+        "date": null,
+        "locator": "Le bulletin rapporte une distribution de 250 colis le mercredi 17 décembre 2025."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Étrepigney",
+    "code": "39218",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS d’Étrepigney",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 31,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 70 ans qui n'avaient pas pu assister au repas du 11 novembre.",
+    "note": "Remise en porte-à-porte avec l’équipe municipale.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2025/12/16/les-anciens-de-la-commune-ont-recu-leur-colis-de-noel",
+        "title": "Les anciens de la commune ont reçu leur colis de Noël",
+        "publisher": "Le Progrès",
+        "date": "2025-12-16",
+        "locator": "Le reportage sur la tournée du 13 décembre indique une remise individuelle aux 31 personnes visitées."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Cuffies",
+    "code": "02245",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Cuffies",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 65 ans au 31 décembre 2020.",
+    "note": "Un colis garni remplaçait le repas de fin d’année durant la pandémie.",
+    "sources": [
+      {
+        "url": "https://www.cuffies.fr/le-noel-des-anciens/",
+        "title": "Le Noël des Anciens",
+        "publisher": "Commune de Cuffies",
+        "date": "2020-12-06",
+        "locator": "Le bilan de la mairie confirme que la distribution s’est déroulée la première semaine de décembre."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Mont-Saint-Père",
+    "code": "02524",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Mont-Saint-Père",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le repas avait été annulé du fait du contexte sanitaire.",
+    "sources": [
+      {
+        "url": "https://mont-saint-pere.fr/actualites/colis-des-aines/",
+        "title": "Colis des ainés",
+        "publisher": "Commune de Mont-Saint-Père",
+        "date": "2020-12-14",
+        "locator": "La municipalité rend compte de la remise de colis par les membres du CCAS."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Péronne",
+    "code": "80620",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "Ville et CCAS de Péronne",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1100,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus.",
+    "note": "145 livraisons à domicile incluses. Les cadeaux aux résidents d’EHPAD sont cités séparément.",
+    "sources": [
+      {
+        "url": "https://www.ville-peronne.fr/sites/default/files/peronnelemagndeg12.pdf#page=17",
+        "title": "Péronne Le Mag nº 12",
+        "publisher": "Ville de Péronne",
+        "date": null,
+        "locator": "Le bulletin publié en 2024 revient sur le jeudi 21 décembre 2023 et établit environ 1 100 colis distribués."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Rosny-sur-Seine",
+    "code": "78531",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS de Rosny-sur-Seine",
+    "title": "Colis de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 411,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus inscrits auprès du CCAS.",
+    "note": "213 colis individuels et 198 pour les couples ; 50 cadeaux distincts ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.govserv.org/FR/Rosny-sur-Seine/1430716063833507/Ville-de-Rosny-sur-Seine#:~:text=411%20colis",
+        "title": "Un avant-goût de Noël pour nos seniors",
+        "publisher": "Ville de Rosny-sur-Seine, publication municipale reproduite par GovServ",
+        "date": "2026-12-03",
+        "locator": "Le bilan reproduit précise les remises en mairie le 3 décembre et à domicile le 2 décembre."
+      }
+    ],
+    "canalRecherche": "reseau-social"
+  },
+  {
+    "city": "Roclincourt",
+    "code": "62714",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Roclincourt",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bilan indique plus d’une centaine sans décompte exact.",
+    "sources": [
+      {
+        "url": "https://app.panneaupocket.com/ville/1709281396-roclincourt-62223?panneau=1771100139#:~:text=plus%20d%27une%20centaine",
+        "title": "Distribution du colis des aînés",
+        "publisher": "Commune de Roclincourt, PanneauPocket",
+        "date": "2025-12-19",
+        "locator": "L’avis municipal daté du 19 décembre 2025 confirme la remise par le CCAS et les élus."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-Geoire-en-Valdaine",
+    "code": "38386",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Geoire-en-Valdaine",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires du CCAS.",
+    "note": "Deux permanences à la résidence autonomie, puis remise à domicile des colis restants.",
+    "sources": [
+      {
+        "url": "https://www.saint-geoire-en-valdaine.com/wp-content/uploads/2026/01/Janvier_fevrier_2026_LM106-vf-bd-v2.pdf#page=6",
+        "title": "La Lettre Municipale nº 106",
+        "publisher": "Commune de Saint-Geoire-en-Valdaine",
+        "date": null,
+        "locator": "La page 6 du numéro de début 2026 revient sur la distribution des fêtes 2025."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Aussois",
+    "code": "73023",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune d’Aussois",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 30,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village.",
+    "note": "Remise à domicile avec la participation des élèves de l’école primaire.",
+    "sources": [
+      {
+        "url": "https://panneau-pocket.s3.gra.perf.cloud.ovh.net/source/sign_pdf/30143687694bad09b8d433.91425253-1766567177.pdf#page=21",
+        "title": "L’Oérin, décembre 2025",
+        "publisher": "Commune d’Aussois",
+        "date": null,
+        "locator": "La rubrique Colis de Noël 2024 atteste 30 colis distribués."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Lablachère",
+    "code": "07117",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Lablachère",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 189,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires du CCAS et habitants résidant en EHPAD.",
+    "note": "170 colis plus 19 colis aux habitants en EHPAD à Lablachère, Joyeuse et Les Vans.",
+    "sources": [
+      {
+        "url": "https://www.lablachere.fr/uploads/documents/bulletin-municipal-budgets-mai-2025-FR-511.pdf?1753234407=#page=8",
+        "title": "Bulletin municipal des finances 2025",
+        "publisher": "Commune de Lablachère",
+        "date": null,
+        "locator": "Le bilan du CCAS page 8 rattache explicitement les deux groupes de colis à l’exercice 2024."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Ingré",
+    "code": "45169",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "Ville d’Ingré",
+    "title": "Colis de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 936,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune.",
+    "note": "Remise du 7 décembre, distincte de l’opération 2026 déjà recensée.",
+    "sources": [
+      {
+        "url": "https://www.ingre.fr/sites/default/files/public/media/im-janvier-2025_copie.pdf#page=4",
+        "title": "Ingré Magazine nº 23",
+        "publisher": "Ville d’Ingré",
+        "date": null,
+        "locator": "La rétrospective publiée en janvier 2025 indique 936 colis remis le 7 décembre 2024."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

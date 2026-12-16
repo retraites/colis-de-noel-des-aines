@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Leers",
+    "code": "59339",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Ville de Leers",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 890,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin indique 890 colis simples et doubles offerts à Noël 2024. Plus de 1 200 personnes en ont bénéficié : le chiffre de bénéficiaires n’est pas celui des colis.",
+    "sources": [
+      {
+        "url": "https://ville-leers.fr/download/file/9855?key=yjPr81%2BbM00ahHN0xbZ7JQ%3D%3D#page=5",
+        "title": "Leers Infos n°84, janvier 2025 – Des colis pour les gourmands aînés",
+        "publisher": "Ville de Leers",
+        "date": null,
+        "locator": "Page 5 : compte rendu municipal et nombre de colis simples et doubles effectivement offerts."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Bouin-Plumoison",
+    "code": "62661",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Bouin-Plumoison",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ayant choisi le colis",
+    "note": "Le 12 décembre 2020, le maire et les élus ont livré les paniers de produits de commerces locaux. Le repas livré en novembre et le bon restaurant étaient deux autres options. Aucun total de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.bouin-plumoison.fr/wp-content/uploads/2021/06/BM-Janvier-2021.pdf#page=6",
+        "title": "Bulletin municipal de janvier 2021 – Les aînés",
+        "publisher": "Commune de Bouin-Plumoison",
+        "date": null,
+        "locator": "Page 6 : compte rendu des livraisons du 12 décembre et photographie du panier alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Cruzille",
+    "code": "71156",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Cruzille",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors ayant choisi le colis",
+    "note": "Les membres du CCAS ont remis en décembre 2024 les colis de produits gourmands aux seniors qui avaient choisi cette formule. Le repas au restaurant et le bon de librairie étaient distincts. Trois paniers en établissement sont évoqués au futur sans confirmer leur remise ; aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://cruzille.fr/category/pages-annexes/",
+        "title": "Noël pour les seniors !",
+        "publisher": "Commune de Cruzille",
+        "date": "2024-12-31",
+        "locator": "L’entrée municipale du 31 décembre 2024 confirme les remises de colis gourmands durant le mois."
+      }
+    ],
+    "canalRecherche": "site-mairie"
+  },
+  {
+    "city": "Émerainville",
+    "code": "77169",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS d’Émerainville",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 450,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 72 ans et plus",
+    "note": "450 colis gourmands ont été distribués en deux temps, le 8 décembre à la résidence Le Parc d’Émeraude et le 10 décembre en mairie. La collation et les spectacles de la petite enfance sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.mairie-emerainville.fr/wp-content/uploads/2025/12/lien179.pdf#page=3",
+        "title": "Le Lien n°179, décembre 2025 – Des colis gourmands pour les seniors émerainvillois",
+        "publisher": "Commune d’Émerainville",
+        "date": null,
+        "locator": "Page 3 : bilan des deux distributions de décembre 2025 et total des colis effectivement remis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Villers-Saint-Paul",
+    "code": "60684",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Villers-Saint-Paul",
+    "title": "Colis alimentaires de fin d’année des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 450,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 65 ans",
+    "note": "Près de 450 colis permettant de préparer un repas de fête ont été remis en un après-midi par le CCAS et ses bénévoles, salle Georges Brassens.",
+    "sources": [
+      {
+        "url": "https://www.villers-saint-paul.fr/sites/default/files/BM%2084_OK_2bdf.pdf#page=21",
+        "title": "Villers-Saint-Paul Informations n°84, janvier 2018 – En un clin d’œil",
+        "publisher": "Commune de Villers-Saint-Paul",
+        "date": null,
+        "locator": "Page 21 : bilan de la remise de fin 2017, composition alimentaire et total approximatif."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

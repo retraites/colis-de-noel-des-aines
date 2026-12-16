@@ -1,0 +1,33 @@
+[
+  {
+    "city": "Saint-Pol-sur-Ternoise",
+    "code": "62767",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Conseil municipal et conseil d’administration du CCAS de Saint-Pol-sur-Ternoise",
+    "title": "Coffrets de chocolats de Noël remis aux aînés à domicile",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 180,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés âgés de 75 à 79 ans pour les boîtes de chocolats.",
+    "note": "Le bulletin municipal confirme 180 boîtes de chocolats de Noël portées aux aînés à domicile à compter du 12 décembre 2022. Les 250 colis distincts pour les 80 ans et plus ne sont pas inclus dans le chiffre, leur composition n’étant pas établie par le bulletin.",
+    "sources": [
+      {
+        "url": "https://www.saintpolsurternoise.fr/wp-content/uploads/sites/35/koba-documents/Le-Saint-Polois-n-9-juin-2023_07899cf4.pdf#page=14",
+        "title": "Le Saint-Polois n° 9, bilan des colis des aînés 2022",
+        "publisher": "Ville de Saint-Pol-sur-Ternoise",
+        "date": null,
+        "locator": "Juin 2023, p. 14."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

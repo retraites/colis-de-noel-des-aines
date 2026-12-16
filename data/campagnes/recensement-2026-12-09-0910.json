@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Beaumont-de-Lomagne",
+    "code": "82013",
+    "dept": "82",
+    "region": "Occitanie",
+    "org": "CCAS de Beaumont-de-Lomagne",
+    "title": "Colis de Noël gourmands aux aînés isolés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés isolés suivis par le CCAS",
+    "note": "Le bulletin indique qu’environ quarante personnes étaient concernées et atteste la remise de colis avec des gourmandises ; pas de décompte final de colis.",
+    "sources": [
+      {
+        "url": "https://www.beaumontdelomagne.fr/fileadmin/Bulletin_municipal/Bulletin_janvier_2025/Bulletin_198.pdf#page=10",
+        "title": "Bulletin municipal n° 198, janvier 2025",
+        "publisher": "Commune de Beaumont-de-Lomagne",
+        "date": "2025-01",
+        "locator": "Page 10, Les colis de Noël : remise effective et contenu gourmand."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Anthy-sur-Léman",
+    "code": "74013",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS d’Anthy-sur-Léman",
+    "title": "Colis gourmands de Noël remis en mairie",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 70 ans",
+    "note": "La remise a eu lieu le 14 décembre 2024 avec le conseil municipal des jeunes. Le bulletin annonce plus de 300 colis disponibles sans préciser le nombre effectivement remis.",
+    "sources": [
+      {
+        "url": "https://www.anthy-sur-leman.fr/images/ANTHY_BM_32.pdf#page=8",
+        "title": "Anthy Mag’ n° 32, février 2025",
+        "publisher": "Commune d’Anthy-sur-Léman",
+        "date": "2025-02",
+        "locator": "Page 8, Distribution des colis de Noël : nature et remise du 14 décembre."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Le Lavandou",
+    "code": "83070",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS du Lavandou",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans ayant choisi le colis ; résidents de la maison de retraite pour la remise distincte",
+    "note": "Retraits en mairie du 3 au 6 décembre, puis remise en établissement le 11 décembre. Le titre annonce 1 200 remis, mais le texte indique 1 200 personnes ayant choisi le colis ; pas de total consolidé retenu.",
+    "sources": [
+      {
+        "url": "https://le-lavandou.fr/wp-content/uploads/2019/12/gazette-141-A4-web-bon3.pdf#page=6",
+        "title": "Bulletin municipal n° 142, automne 2019",
+        "publisher": "Commune du Lavandou",
+        "date": "2019-12",
+        "locator": "Pages 10–11, article sur les remises de colis, détail du contenu et des retraits."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Servon",
+    "code": "77450",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Servon (Seine-et-Marne)",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Servonnais âgés de 65 ans et plus",
+    "note": "Le rapport annuel indique que 365 personnes ont reçu un colis de Noël et décrit le colis gourmand. Ce nombre mesure les bénéficiaires, pas les colis.",
+    "sources": [
+      {
+        "url": "https://www.servon.fr/wp-content/uploads/2025/07/CCAS-2024.pdf#page=20",
+        "title": "Rapport d’activité 2024 du CCAS de Servon",
+        "publisher": "Commune de Servon",
+        "date": "2025-07-07",
+        "locator": "Synthèse du rapport d’activité 2024 et section Le repas ou le colis de Noël (p. 20)."
+      }
+    ],
+    "canalRecherche": "Rapport du CCAS"
+  },
+  {
+    "city": "Baillet-en-France",
+    "code": "95042",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "CCAS de Baillet-en-France",
+    "title": "Colis de Noël gourmands des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 65 ans et plus",
+    "note": "Le bulletin de janvier 2025 revient sur les colis garnis de produits gourmands remis pour les fêtes. Aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://s375e3b85bbe8cec4.jimcontent.com/download/version/1742123811/module/12426337793/name/Ptit_Baillotais-janv_2025.pdf#page=4",
+        "title": "Le P’tit Baillotais, janvier 2025",
+        "publisher": "Commune de Baillet-en-France",
+        "date": "2025-01",
+        "locator": "Page 4, Colis des anciens : bilan du CCAS et contenu des colis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

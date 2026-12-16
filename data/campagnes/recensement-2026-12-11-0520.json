@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Larçay",
+    "code": "37124",
+    "dept": "37",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Larçay",
+    "title": "Colis de Noël de produits locaux pour les aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Le bulletin municipal de janvier à mars 2023 confirme la distribution pendant les fêtes de fin d’année 2022. Les colis étaient composés de produits locaux par La Charrette à Chambray-lès-Tours. Aucun nombre de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ville-larcay.fr/fileadmin/www.ville-larcay.fr/MEDIA/_Publications/Larcay_Infos/2023/LarcayInfos028_Janvier2023.pdf#page=7",
+        "title": "Larçay Infos n°28, janvier–mars 2023",
+        "publisher": "Commune de Larçay",
+        "date": "2023-01",
+        "locator": "Page 7 : remise confirmée et produits locaux, à distinguer du don lié aux colis de 2021 non distribués."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lapeyrouse",
+    "code": "63187",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Lapeyrouse (Puy-de-Dôme), avec le Foyer laïc",
+    "title": "Colis garnis de fin d’année des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 110,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Le bulletin municipal confirme la distribution de 110 colis du troisième âge les 26 et 27 décembre 2019. La photographie de la rubrique montre le panier avec des produits alimentaires.",
+    "sources": [
+      {
+        "url": "https://www.63lapeyrouse.fr/wp-content/uploads/2021/06/Bulletin_Lapeyrouse_2020_WEB.pdf#page=45",
+        "title": "Bulletin municipal de Lapeyrouse 2020",
+        "publisher": "Commune de Lapeyrouse (Puy-de-Dôme)",
+        "date": "2020",
+        "locator": "Page 45, rubrique Colis du troisième âge, à distinguer de Lapeyrouse dans l’Ain."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Esbly",
+    "code": "77171",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS d’Esbly",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 350,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 68 ans",
+    "note": "Le magazine municipal confirme 350 colis gourmands distribués les 5, 6 et 7 décembre 2017 par les membres du conseil d’administration du CCAS. Le repas festif est une opération distincte.",
+    "sources": [
+      {
+        "url": "https://www.esbly.fr/wp-content/uploads/2022/06/vivre-a-esbly-41.pdf#page=3",
+        "title": "Vivre à Esbly n°41",
+        "publisher": "Commune d’Esbly",
+        "date": null,
+        "locator": "Page 3, bilan de décembre 2017 et chiffre de remises."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bourg-Blanc",
+    "code": "29015",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Bourg-Blanc",
+    "title": "Colis gourmands des aînés en remplacement du repas",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Le bulletin communal du 11 décembre 2020 annonce les colis gourmands en remplacement du repas annulé. Le bulletin annuel confirme la distribution par les membres du CCAS et le retrait en mairie en cas d’absence, sans indiquer de total.",
+    "sources": [
+      {
+        "url": "https://bourg-blanc.fr/wp-content/uploads/2021/04/ge_2021.pdf#page=21",
+        "title": "Bulletin municipal de Bourg-Blanc, bilan 2020",
+        "publisher": "Commune de Bourg-Blanc",
+        "date": null,
+        "locator": "Page 21, remise confirmée. L’Écho Blanc-Bourgeois du 11 décembre 2020 date l’opération."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lusignan",
+    "code": "86139",
+    "dept": "86",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Lusignan",
+    "title": "Colis gourmands des aînés en remplacement du repas",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 310,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le magazine municipal de mai 2022 indique que 310 colis gourmands de produits de commerçants locaux ont été distribués par le CCAS en lieu et place du repas annuel. Le jour exact n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://lusignan.fr/wp-content/uploads/2022/08/Lusignan-Magazine-Mai-2022.pdf#page=9",
+        "title": "Lusignan Magazine, mai 2022",
+        "publisher": "Commune de Lusignan",
+        "date": "2022-05",
+        "locator": "Page 9, bilan de l’édition de cette année et distinction de l’édition précédente."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Féricy",
+    "code": "77179",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Féricy",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 40,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Féricy",
+    "note": "Le bulletin municipal de février 2022 atteste qu’environ quarante colis de gourmandises locales ont été remis le 18 décembre 2021. Les bénévoles ont confectionné les colis pour la distribution de la commune.",
+    "sources": [
+      {
+        "url": "https://fericy.fr/fericy77/wp-content/uploads/2022/02/LETTRE-DE-FERICY-FEVRIER-2022.pdf#page=7",
+        "title": "La Lettre de Féricy, février 2022",
+        "publisher": "Commune de Féricy",
+        "date": "2022-02",
+        "locator": "Page 7, bilan de la remise par la commune, du nombre approximatif et de la composition."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Touquin",
+    "code": "77469",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Touquin",
+    "title": "Colis de Noël du terroir pour les aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Touquin",
+    "note": "Le compte rendu du 7 décembre 2020 indique que les aînés ont reçu un colis de produits du terroir début décembre, en remplacement du repas habituel. Aucun nombre de colis remis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/d0014e32ea89bf2d0c3249b9875c4e80",
+        "title": "Conseil municipal de Touquin du 7 décembre 2020",
+        "publisher": "Commune de Touquin",
+        "date": "2020-12-07",
+        "locator": "Rubrique Divers : constat des remises et description de produits du terroir."
+      }
+    ],
+    "canalRecherche": "compte rendu du conseil municipal"
+  },
+  {
+    "city": "Feignies",
+    "code": "59225",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Ville de Feignies",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Finésiens de plus de 65 ans",
+    "note": "Le bulletin de janvier 2022 retrace les visites à domicile de décembre 2021 avec un colis permettant de préparer un repas festif, ou une variante sucrée sur inscription. Le bon pour retirer une coquille est distinct. Aucun décompte de remises n’est donné.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/feignies-infos-heureux-comme-un-senior-a-feignies-8133373",
+        "title": "Feignies Infos, janvier 2022",
+        "publisher": "Ville de Feignies",
+        "date": "2022-01",
+        "locator": "Rubrique « Le colis des aînés », description des produits et des remises par les élus."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Faremoutiers",
+    "code": "77176",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Faremoutiers",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 194,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Faremoutiers",
+    "note": "Le magazine municipal n°26 indique que le CCAS a remis 194 colis aux aînés le 29 novembre 2024, avec une collation. La rubrique consacrée au même dispositif du CCAS dans ce numéro montre le colis garni de denrées ; elle ne détaille pas le contenu de chaque colis.",
+    "sources": [
+      {
+        "url": "https://www.faremoutiers.org/wp-content/uploads/2025/05/Magazine_municipal_26_Internet.pdf#page=3",
+        "title": "Magazine municipal de Faremoutiers n°26",
+        "publisher": "Commune de Faremoutiers",
+        "date": null,
+        "locator": "Page 3 : remises et quantité ; page 9 du même numéro : illustration alimentaire dans la rubrique « Colis séniors »."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Granges-le-Bourg",
+    "code": "70277",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Granges-le-Bourg",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 60,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin municipal 2021 confirme que 60 colis de produits locaux ont été distribués aux aînés lors des fêtes de fin d’année 2020, dans le contexte des manifestations annulées en 2020. Ce bilan est distinct des éditions ultérieures.",
+    "sources": [
+      {
+        "url": "https://www.granges-le-bourg.fr/userfile/fichier-telechargement/1644928722-Bulletin-municipal-2021-V2.doc.pdf#page=4",
+        "title": "Bulletin municipal 2021 de Granges-le-Bourg",
+        "publisher": "Commune de Granges-le-Bourg",
+        "date": null,
+        "locator": "Page 4, compte rendu des fêtes de fin d’année et contexte de 2020."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

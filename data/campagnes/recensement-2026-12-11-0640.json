@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Cléguer",
+    "code": "56040",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS et commune de Cléguer",
+    "title": "Colis gourmands des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Cléguer",
+    "note": "Le bulletin de janvier 2022 atteste que les aînés empêchés pour raisons de santé ont reçu un colis gourmand à domicile début décembre 2021. Les coffrets mixtes remis en établissement sont décrits à part. Nombre de colis gourmands non indiqué.",
+    "sources": [
+      {
+        "url": "https://www.cleguer.fr/wp-content/uploads/2023/04/2022-01-janvier-2022.pdf#page=6",
+        "title": "Le Cléguérois, janvier 2022",
+        "publisher": "Commune de Cléguer",
+        "date": "2022-01",
+        "locator": "Page 6 : remise effective à domicile."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Cléguer",
+    "code": "56040",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS et commune de Cléguer",
+    "title": "Colis gourmands des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Cléguer",
+    "note": "Le bulletin confirme deux colis gourmands remis aux doyens présents au repas du 5 octobre 2024. D’autres colis sont signalés pour les absents ou résidents en établissement, sans détail de composition ni total alimentaire.",
+    "sources": [
+      {
+        "url": "https://www.cleguer.fr/wp-content/uploads/2025/01/le-cleguerois-janvier2025-bd.pdf#page=11",
+        "title": "Le Cléguérois, janvier 2025",
+        "publisher": "Commune de Cléguer",
+        "date": "2025-01",
+        "locator": "Remise des deux colis gourmands au repas ; autres colis non comptés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Cléguer",
+    "code": "56040",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS et commune de Cléguer",
+    "title": "Colis gourmands des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Cléguer",
+    "note": "Le bulletin confirme deux colis gourmands remis aux doyens présents au repas du 15 novembre 2025. Les paniers livrés à domicile étaient encore annoncés dans ce numéro ; leur remise n’est pas incluse.",
+    "sources": [
+      {
+        "url": "https://www.cleguer.fr/wp-content/uploads/2026/01/le-cleguerois-decembre2025-bd-opti.pdf#page=10",
+        "title": "Le Cléguérois, décembre 2025",
+        "publisher": "Commune de Cléguer",
+        "date": "2025-12",
+        "locator": "Page 10 : deux remises certaines au repas, sans extrapolation au portage."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Cléguer",
+    "code": "56040",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS et commune de Cléguer",
+    "title": "Colis gourmands des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Cléguer",
+    "note": "Le bulletin municipal confirme deux colis gourmands remis aux doyens du repas du 15 octobre 2022. Le CCAS a aussi livré des colis aux personnes empêchées, et des coffrets mixtes en établissement ; le nombre total de colis gourmands n’est pas détaillé.",
+    "sources": [
+      {
+        "url": "https://www.cleguer.fr/wp-content/uploads/2023/04/2023-01-janvier-2023.pdf#page=13",
+        "title": "Le Cléguérois, janvier 2023",
+        "publisher": "Commune de Cléguer",
+        "date": "2023-01",
+        "locator": "Page 13 : remises au repas, portage et cadeaux mixtes distingués."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Aromas",
+    "code": "39018",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune d’Aromas",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Aromas",
+    "note": "Le reportage de fin décembre 2024 confirme que la municipalité a remis des colis aux anciens lors de l’opération de Noël. Le titre les décrit comme gourmands ; l’extrait public ne donne ni composition ni total.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2024/12/30/un-noel-solidaire-et-gourmand-pour-les-anciens-du-village",
+        "title": "Un Noël solidaire et gourmand pour les anciens du village",
+        "publisher": "Le Progrès",
+        "date": "2024-12-30",
+        "locator": "Titre de l’article et légende de la photo attestant la remise par la municipalité, année 2024 distincte de 2023 et 2025."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

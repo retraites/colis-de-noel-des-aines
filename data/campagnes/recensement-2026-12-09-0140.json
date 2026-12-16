@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Thoras",
+    "code": "43245",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Thoras",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans absents du repas communal.",
+    "note": "Le bulletin municipal de 2025 atteste une remise de colis de douceurs de saison à la veille de Noël lors de visites du CCAS. Le nombre de colis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.thorasenmargeride.fr/wp-content/uploads/2026/02/Bulletin-Municipal-2025.pdf#page=28",
+        "title": "Bulletin municipal 2025 n°17, p. 28",
+        "publisher": "Commune de Thoras",
+        "date": null,
+        "locator": "Le bulletin municipal de 2025 atteste une remise de colis de douceurs de saison à la veille de Noël lors de visites du CCAS. Le nombre de colis n’est pas indiqué."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Les Salles",
+    "code": "42295",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS des Salles",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans.",
+    "note": "La rétrospective communale 2025 du bulletin 2026 relate la tournée du CCAS et les colis garnis apportés aux aînés. Le nombre de colis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.lessalles42.fr/userfile/fichier-telechargement/1767690116-Bulletin-municipal-2026-f.pdf#page=26",
+        "title": "Bulletin municipal 2026, bilan 2025, p. 24",
+        "publisher": "Commune des Salles",
+        "date": null,
+        "locator": "La rétrospective communale 2025 du bulletin 2026 relate la tournée du CCAS et les colis garnis apportés aux aînés. Le nombre de colis n’est pas indiqué."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Pointis-Inard",
+    "code": "31427",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Pointis-Inard",
+    "title": "Colis de Noël remis aux aînés en janvier",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 63 ans et plus.",
+    "note": "Le reportage du 24 janvier 2024 décrit 218 sacs préparés pour la tournée municipale, puis la tournée par secteurs et les étapes chez les habitants. Les sacs contenaient notamment du pâté, du jus de pomme et des boissons locales. 218 sacs préparés, total livré non chiffré séparément.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2024/01/24/un-colis-de-noel-pour-les-anciens-11716621.php",
+        "title": "Un colis de Noël pour les anciens",
+        "publisher": "La Dépêche du Midi",
+        "date": "2024-01-24",
+        "locator": "Le reportage du 24 janvier 2024 décrit 218 sacs préparés pour la tournée municipale, puis la tournée par secteurs et les étapes chez les habitants. Les sacs contenaient notamment du pâté, du jus de pomme et des boissons locales."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  },
+  {
+    "city": "Piriac-sur-Mer",
+    "code": "44125",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Piriac-sur-Mer",
+    "title": "Colis gourmands des aînés remis en janvier",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 210,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans.",
+    "note": "Le bulletin de mars 2022 atteste 210 colis gourmands remis. Les remises des 15 et 22 janvier sont indiquées dans la chronologie. Les 97 bons d’achat sont une aide distincte. Le bulletin mentionne aussi 44 livraisons à domicile sans ventilation par forme d’aide.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/le-piriacais-mars-2022-numero-4-vie-municipale-8041459",
+        "title": "Le Piriacais n°4, mars 2022",
+        "publisher": "Commune de Piriac-sur-Mer",
+        "date": null,
+        "locator": "Le bulletin de mars 2022 atteste 210 colis gourmands remis. Les remises des 15 et 22 janvier sont indiquées dans la chronologie. Les 97 bons d’achat sont une aide distincte. Le bulletin mentionne aussi 44 livraisons à domicile sans ventilation par forme d’aide."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu (copie indexée)"
+  },
+  {
+    "city": "Gresswiller",
+    "code": "67168",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Gresswiller",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 61,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents du repas et résidents en maison de retraite.",
+    "note": "Le bulletin municipal de janvier 2025 atteste 61 colis distribués pour la fête des aînés du 7 décembre 2024 : 27 pour des couples, 20 pour des personnes seules et 14 en établissement. Les colis provenaient du commerce Jean dénicheur de Crus ; leur liste d’articles n’est pas donnée. Les 107 convives sont distincts.",
+    "sources": [
+      {
+        "url": "https://gresswiller.fr/bulletin-d-information-na-61-janvier-2025.pdf#page=17",
+        "title": "Bulletin d’information n°61, janvier 2025, fête des aînés",
+        "publisher": "Commune de Gresswiller",
+        "date": null,
+        "locator": "Le bulletin indique les trois lots distincts effectivement distribués et le commerce qui les a confectionnés."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  }
+]

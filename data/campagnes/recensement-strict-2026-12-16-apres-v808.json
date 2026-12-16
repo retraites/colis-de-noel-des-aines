@@ -1,0 +1,33 @@
+[
+  {
+    "city": "Les Gets",
+    "code": "74134",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune des Gets — commission d’actions sociales",
+    "title": "Paniers gourmands de Noël remis aux aînés à domicile",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui n’ont pas pu se rendre au repas communal ; les invitations au repas visaient les 70 ans et plus.",
+    "note": "Le bulletin municipal confirme que les élus et les membres de la commission ont déposé à domicile les paniers gourmands de Noël en décembre 2017. Ils contenaient des produits régionaux. Le menu du repas du 4 décembre est distinct et ne décrit pas le contenu des paniers.",
+    "sources": [
+      {
+        "url": "https://www.lesgets-mairie.fr/img/os_document/942-la-vie-getoise-n48-2017.pdf#page=28",
+        "title": "La Vie Gétoise n° 48, Repas des aînés et colis de Noël",
+        "publisher": "Commune des Gets",
+        "date": null,
+        "locator": "N° 48, édition 2017, page 28."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Nantes",
+    "code": "44109",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Ville et CCAS de Nantes",
+    "title": "Paniers de légumes solidaires « Paysages nourriciers »",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers nantais en situation de précarité alimentaire",
+    "note": "La première saison a touché plus de 2 500 foyers. Le bilan communal indique 22 tonnes de légumes redistribuées de juillet à novembre ; ni les foyers ni le tonnage ne donnent un nombre de paniers.",
+    "sources": [
+      {
+        "url": "https://metropole.nantes.fr/actualites/l-essentiel-du-conseil-municipal-du-25-juin-2021",
+        "title": "Conseil municipal du 25 juin 2021, bilan 2020 du CCAS",
+        "publisher": "Ville de Nantes",
+        "date": "2021-06-25",
+        "locator": "Le CCAS présente la remise de paniers de légumes frais et locaux réalisée en 2020."
+      }
+    ],
+    "canalRecherche": "bilan municipal"
+  },
+  {
+    "city": "Nantes",
+    "code": "44109",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Ville et CCAS de Nantes",
+    "title": "Paniers de légumes solidaires « Paysages nourriciers »",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers nantais en situation de précarité alimentaire",
+    "note": "Le rapport distingue 200 distributions organisées et 1 200 foyers bénéficiaires dans le volet de distribution détaillé. Aucun de ces nombres n’est un total de paniers.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/d09f7b0e228e72480ce51e34d6be5c19#L2853",
+        "title": "Rapport d’activité 2022 de la Ville, section Paysages nourriciers",
+        "publisher": "Ville de Nantes",
+        "date": null,
+        "locator": "La mairie documente la troisième saison et le rapport mentionne les remises de paniers de légumes."
+      }
+    ],
+    "canalRecherche": "rapport d’activité municipal"
+  },
+  {
+    "city": "Nantes",
+    "code": "44109",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Ville et CCAS de Nantes",
+    "title": "Paniers de légumes solidaires « Paysages nourriciers »",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers nantais en situation de précarité alimentaire",
+    "note": "À l’issue de la quatrième saison, le compte rendu décrit des remises en paniers de légumes à environ 1 000 foyers. Aucun total de paniers n’est publié.",
+    "sources": [
+      {
+        "url": "https://metropole.nantes.fr/actualites/paysage-nourriciers-des-legumes-et-bien-plus",
+        "title": "Paysage nourriciers : des légumes… et bien plus !",
+        "publisher": "Ville de Nantes",
+        "date": "2023-10-06",
+        "locator": "L’article concluant la saison 2023 confirme la distribution sous forme de paniers."
+      }
+    ],
+    "canalRecherche": "bilan municipal"
+  },
+  {
+    "city": "Nantes",
+    "code": "44109",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Ville et CCAS de Nantes",
+    "title": "Paniers de légumes solidaires « Paysages nourriciers »",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers nantais en situation de précarité alimentaire",
+    "note": "Le rapport décrit la sixième saison et plus de 200 livraisons effectuées par les jardiniers et le service municipal. Il mentionne les légumes qui composent les paniers ; aucun nombre total d’unités n’est publié.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/15a4ca11f3cbfe2854c1b03aadd2ef1f#L1861",
+        "title": "Rapport d’activité 2025 de la Ville, section Paysages nourriciers",
+        "publisher": "Ville de Nantes",
+        "date": null,
+        "locator": "Le rapport annuel confirme les livraisons aux habitants et le format des paniers."
+      }
+    ],
+    "canalRecherche": "rapport d’activité municipal"
+  }
+]

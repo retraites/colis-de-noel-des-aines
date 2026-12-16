@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Perpezac-le-Noir",
+    "code": "19162",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Perpezac-le-Noir",
+    "title": "Colis de Noël alimentaires aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 115,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus, seuls ou en couple",
+    "note": "84 colis individuels et 31 colis pour des couples. Les 7 colis de soins de confort en établissement sont distincts et exclus.",
+    "sources": [
+      {
+        "url": "https://www.perpezaclenoir.fr/-u/bulletin2020-2.pdf#page=33",
+        "title": "Bulletin municipal de janvier 2021",
+        "publisher": "Commune de Perpezac-le-Noir",
+        "date": "2021-01",
+        "locator": "Commission sociale, colis de Noël : produits alimentaires locaux et ventilation des colis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal – recherche complémentaire"
+  },
+  {
+    "city": "Perpezac-le-Noir",
+    "code": "19162",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Perpezac-le-Noir",
+    "title": "Colis de Noël alimentaires aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 121,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés seuls ou en couple",
+    "note": "88 colis individuels et 33 colis pour des couples. Les 15 colis de soins de confort en établissement sont distincts et exclus.",
+    "sources": [
+      {
+        "url": "https://www.perpezaclenoir.fr/-u/BULLETIN-MUNICIPAL-2023.pdf#page=14",
+        "title": "Bulletin municipal de janvier 2023",
+        "publisher": "Commune de Perpezac-le-Noir",
+        "date": "2023-01",
+        "locator": "Page 14 : remise des 10 et 11 décembre, composition alimentaire et ventilation."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal – recherche complémentaire"
+  },
+  {
+    "city": "Saint-Sulpice-le-Dunois",
+    "code": "23244",
+    "dept": "23",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Saint-Sulpice-le-Dunois",
+    "title": "Colis de Noël aux aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Terrine de sanglier dans les colis individuels. Le bulletin dénombre des personnes, pas un total de colis.",
+    "sources": [
+      {
+        "url": "https://paysdunois.fr/IMG/pdf/magazine_201712.pdf#page=14",
+        "title": "Magazine municipal, édition de fin 2017",
+        "publisher": "Commune de Saint-Sulpice-le-Dunois",
+        "date": "2017-12",
+        "locator": "Pages 14–15, CCAS : remise documentée et confirmation du contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal – recherche complémentaire"
+  },
+  {
+    "city": "Saint-Sulpice-le-Dunois",
+    "code": "23244",
+    "dept": "23",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Saint-Sulpice-le-Dunois",
+    "title": "Colis de Noël de produits locaux aux aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés à domicile ou en établissement",
+    "note": "Tournée de la commission sociale et de bénévoles. Gâteaux creusois, meringues, terrines et plats cuisinés. Pas de total de colis publié.",
+    "sources": [
+      {
+        "url": "https://paysdunois.fr/IMG/pdf/magazine_hiver_61.pdf#page=17",
+        "title": "Magazine municipal n° 61, janvier 2020",
+        "publisher": "Commune de Saint-Sulpice-le-Dunois",
+        "date": "2020-01",
+        "locator": "Pages 17–18 : tournée réalisée, produits des colis et remises illustrées."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal – recherche complémentaire"
+  },
+  {
+    "city": "Saint-Sulpice-le-Dunois",
+    "code": "23244",
+    "dept": "23",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Saint-Sulpice-le-Dunois",
+    "title": "Colis de Noël alimentaires aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 78 ans et plus à domicile",
+    "note": "Les colis remis début décembre comprenaient notamment des gâteaux creusois et des meringues. Les cadeaux mixtes en maison de retraite ne sont pas assimilés aux colis à domicile.",
+    "sources": [
+      {
+        "url": "https://www.paysdunois.fr/IMG/pdf/magazine_no_63_hiver_reduit.pdf#page=16",
+        "title": "Magazine municipal n° 63, janvier 2021",
+        "publisher": "Commune de Saint-Sulpice-le-Dunois",
+        "date": "2021-01",
+        "locator": "Page 16 : distribution début décembre par la commission sociale et contenu des colis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal – recherche complémentaire"
+  }
+]

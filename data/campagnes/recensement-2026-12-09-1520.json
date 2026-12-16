@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Koungou",
+    "code": "97610",
+    "dept": "976",
+    "region": "Mayotte",
+    "org": "Commune et CCAS de Koungou",
+    "title": "Colis alimentaires d’urgence pendant le confinement",
+    "year": 2020,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 600,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers en difficulté",
+    "note": "Les services municipaux et le CCAS ont distribué 600 colis alimentaires dans les six villages de Koungou au début d’avril 2020, avec des bénévoles. Le bilan ne comprend pas les sachets-repas destinés aux collégiens, qui relevaient d’une opération séparée.",
+    "sources": [
+      {
+        "url": "https://old.lejournaldemayotte.fr/2020/04/04/lannulation-de-la-distribution-alimentaire-par-la-prefecture-implique-les-communes-qui-sen-sont-bien-sorties/",
+        "title": "L’annulation de la distribution alimentaire par la préfecture implique les communes qui s’en sont bien sorties",
+        "publisher": "Le Journal de Mayotte",
+        "date": "2020-04-04",
+        "locator": "Bilan municipal reproduit dans le reportage : 600 colis assurés dans les six villages ; premières remises le 2 avril."
+      }
+    ],
+    "canalRecherche": "Presse locale citant le bilan municipal"
+  },
+  {
+    "city": "Berzé-la-Ville",
+    "code": "71032",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Berzé-la-Ville",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 33,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans",
+    "note": "Le conseil municipal confirme que 21 paniers individuels, 10 pour couples et 2 destinés à des résidents d’EHPAD ont été remis avant Noël 2022. Les paniers contenaient des produits locaux.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/49cd360358a90e981d8679589fd1593b",
+        "title": "Procès-verbal du conseil municipal du 17 janvier 2023",
+        "publisher": "Commune de Berzé-la-Ville",
+        "date": "2023-01-17",
+        "locator": "Bilan du CCAS dans les informations municipales : paniers distribués, trois catégories et composition."
+      }
+    ],
+    "canalRecherche": "Compte rendu municipal"
+  },
+  {
+    "city": "Renage",
+    "code": "38332",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Renage",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 208,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Renage et résidents en maison de retraite",
+    "note": "Le CCAS indique 125 colis individuels, 55 pour deux personnes, 6 adaptés aux personnes diabétiques, 7 végétariens et 15 en maison de retraite. Les chèques et les dons du même bilan sont exclus du total.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/fb862c174886c0bf46fc6960f6521678",
+        "title": "Compte rendu du conseil d’administration du CCAS, 18 décembre 2024",
+        "publisher": "CCAS de Renage",
+        "date": "2024-12-18",
+        "locator": "Rubrique Colis de Noël : remises effectuées et ventilation par catégorie, dont variantes alimentaires."
+      }
+    ],
+    "canalRecherche": "Compte rendu du CCAS"
+  },
+  {
+    "city": "Coulaines",
+    "code": "72095",
+    "dept": "72",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Coulaines",
+    "title": "Colis alimentaires d’urgence",
+    "year": 2023,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 76,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants en difficulté",
+    "note": "Le débat d’orientation budgétaire de mars 2024 indique que le CCAS a distribué 76 colis alimentaires d’urgence en 2023. Ces colis sont distingués des paniers de l’épicerie sociale et des bons d’aide.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/9f91b8e092837c8ee9da815bc22b21d2",
+        "title": "Conseil municipal du 28 mars 2024, débat d’orientation budgétaire du CCAS",
+        "publisher": "Commune de Coulaines",
+        "date": "2024-03-28",
+        "locator": "Section Colis alimentaires d’urgence : nombre effectivement distribué en 2023."
+      }
+    ],
+    "canalRecherche": "Délibération municipale"
+  }
+]

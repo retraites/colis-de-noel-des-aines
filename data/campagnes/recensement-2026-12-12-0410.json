@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Brenouille",
+    "code": "60102",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "CCAS et commune de Brenouille",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 69 ans et plus",
+    "note": "Le 17 décembre, le CCAS et les élus ont remis des valisettes de produits d’épicerie fine en mairie et au domicile des personnes empêchées. Le bulletin ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://www.brenouille.fr/wp-content/uploads/2023/07/PTB31Web.pdf#page=6",
+        "title": "Le P’tit Brenouillois n°31",
+        "publisher": "Commune de Brenouille",
+        "date": "2023",
+        "locator": "Page 6, « Colis du C.C.A.S. »."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Tain-l'Hermitage",
+    "code": "26347",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Tain-l’Hermitage",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 490,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin municipal confirme au moins 490 colis gourmands remis les 1er et 2 décembre à l’Espace Charles-Trenet. Ce chiffre est distinct des 450 colis du millésime 2022.",
+    "sources": [
+      {
+        "url": "https://media.ville-tain.fr/filer_public/d4/76/d476d23d-ee89-4c42-ac09-d78d907f352d/tain_infos_41.pdf#page=12",
+        "title": "Tain Infos n°41",
+        "publisher": "Commune de Tain-l’Hermitage",
+        "date": "2022",
+        "locator": "Dossier « Colis gourmand – Noël à domicile », page 22 du bulletin."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Oberhausbergen",
+    "code": "67343",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune d’Oberhausbergen",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 261,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 73 ans et plus",
+    "note": "Après l’annulation du repas de Noël, la municipalité a remis 261 colis de produits locaux aux seniors. Le reportage documente notamment la remise dans la résidence Domitys.",
+    "sources": [
+      {
+        "url": "https://www.dna.fr/societe/2020/12/23/261-colis-pour-les-seniors",
+        "title": "Oberhausbergen : 261 colis pour les seniors",
+        "publisher": "Dernières Nouvelles d’Alsace",
+        "date": "2020-12-23",
+        "locator": "Titre, introduction et légende de la remise à la résidence."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Chenôve",
+    "code": "21166",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Chenôve",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 900,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 71 ans et plus, sans condition de ressources",
+    "note": "900 colis ont été remis les 19 et 20 décembre au Tremplin selon le bulletin. Les paniers contenaient notamment du miel, de la confiture et des gaufrettes. Le bilan ne donne pas de décompte séparé des livraisons à domicile ou en établissement.",
+    "sources": [
+      {
+        "url": "https://chenove.fr/sites/default/files/2020-05/Mag-mars%25202020%2520-final-calam%25C3%25A9o.pdf#page=10",
+        "title": "Chenôve Mag, mars–mai 2020",
+        "publisher": "Commune de Chenôve",
+        "date": "2020-03",
+        "locator": "Page 10, bilan « Une distribution de colis réussie ! »."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Chenôve",
+    "code": "21166",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Chenôve",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1000,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 71 ans",
+    "note": "Le bilan municipal situe la distribution d’environ 1 000 colis alimentaires à domicile du 7 au 18 décembre. Les équipes ont remis notamment des préparations en verrine, du pain d’épice et du chocolat.",
+    "sources": [
+      {
+        "url": "https://chenove.fr/sites/default/files/2021-01/MAG%20HIVER%202020%202021%20final-web.pdf#page=19",
+        "title": "Chenôve Mag, hiver 2021",
+        "publisher": "Commune de Chenôve",
+        "date": "2021",
+        "locator": "Page 19, « Chenôve, bienveillante et solidaire »."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

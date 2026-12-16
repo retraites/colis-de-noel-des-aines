@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Palaja",
+    "code": "11272",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Palaja",
+    "title": "Colis de Noël de produits locaux pour les aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le reportage du 20 décembre confirme que la distribution des colis de produits locaux a commencé. Les 350 foyers et 500 personnes concernés ne constituent pas un décompte des colis déjà remis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2024/12/20/un-colis-pour-chaque-senior-de-palaja-12404111.php",
+        "title": "Un colis pour chaque sénior de Palaja",
+        "publisher": "La Dépêche du Midi",
+        "date": "2024-12-20",
+        "locator": "Paragraphes publics : tournée commencée, colis préparés avec l’épicerie, la boucherie et les vignerons locaux."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Val-de-Dagne",
+    "code": "11251",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune de Val-de-Dagne",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le reportage de début janvier 2022 rend compte de la distribution de fin d’année 2021, en remplacement du repas. Il décrit des colis de produits locaux sans total et sans date exacte de remise.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2022/01/09/colis-gourmand-pour-les-aines-du-val-de-dagne-10035035.php",
+        "title": "Colis gourmand pour les aînés du Val-de-Dagne",
+        "publisher": "La Dépêche du Midi",
+        "date": "2022-01-09",
+        "locator": "Récit et légende : distribution effective d’un colis de produits du terroir pour les fêtes 2021."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Vandoncourt",
+    "code": "25586",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Vandoncourt",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 149,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Les élus et des membres du CCAS ont remis à domicile 149 paniers gourmands à l’approche des fêtes.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2023/12/19/la-commune-a-gate-ses-aines-avec-ses-colis-de-noel",
+        "title": "La commune a gâté ses aînés avec ses colis de Noël",
+        "publisher": "L’Est Républicain",
+        "date": "2023-12-19",
+        "locator": "Chapeau et récit publics : produit gourmand, tournées à domicile et total confirmé de 149."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Chuzelles",
+    "code": "38110",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Chuzelles",
+    "title": "Colis de Noël de spécialités régionales des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 65,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Le bulletin indique explicitement 65 colis de spécialités régionales remis à la fin de 2017 pour 93 personnes. Le détail couples/personnes seules ne s’utilise pas comme un décompte de colis.",
+    "sources": [
+      {
+        "url": "https://chuzelles.fr/images/bulletins/bm_134_2018-03.pdf#page=5",
+        "title": "Chuzelles’ Info n°134, p. 5",
+        "publisher": "Commune de Chuzelles",
+        "date": "2018-03",
+        "locator": "Rubrique Colis des aînés : 65 colis distribués par les élus et le CCAS et spécialités régionales."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Mottier",
+    "code": "38267",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS du Mottier",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "La permanence du 12 décembre est confirmée. Le procès-verbal communal identifie la boucherie du village comme préparatrice. Le chiffre de 73 concerne les bénéficiaires, dont certains devaient encore recevoir leur colis à domicile.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2025/12/13/les-colis-de-noel-distribues-aux-aines",
+        "title": "Les colis de Noël distribués aux aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-13",
+        "locator": "Reportage de la permanence du 12 décembre ; préparation alimentaire confirmée par le PV communal : https://politique.pappers.fr/commune/document/32142986aaa27ac8dabc80a94478e342"
+      }
+    ],
+    "canalRecherche": "presse locale et PV municipal"
+  }
+]

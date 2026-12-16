@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Choisy",
+    "code": "74076",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Choisy",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 55,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans",
+    "note": "Le 16 décembre 2022, les élus et bénévoles du CCAS ont remis à domicile un panier de produits gourmands et friandises à chacun des 55 aînés visités. Almanach offert en plus.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2022/12/17/le-ccas-part-a-la-rencontre-des-aines-du-village",
+        "title": "Le CCAS part à la rencontre des aînés du village",
+        "publisher": "Le Dauphiné libéré",
+        "date": "2022-12-17",
+        "locator": "L’article du 17 décembre relate les visites auprès des 55 aînés et précise qu’un panier garni leur a été offert."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Allinges",
+    "code": "74005",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS d’Allinges",
+    "title": "Sacs gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 200,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Allingeois de 75 ans et plus inscrits",
+    "note": "200 sacs en tissu garnis de produits alimentaires pour les fêtes remis le 10 décembre 2022, à la salle d’exposition de l’Aérospatiale.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2022/12/12/le-ccas-a-distribue-200-tote-bags-garnis-aux-aines",
+        "title": "Le CCAS a distribué 200 tote bags garnis aux aînés",
+        "publisher": "Le Dauphiné libéré",
+        "date": "2022-12-12",
+        "locator": "L’article constate une distribution de 200 sacs le 10 décembre et précise leur contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Jaujac",
+    "code": "07107",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Jaujac",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 150,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Jaujac",
+    "note": "Livrés à domicile par les élus, avec des produits des commerçants locaux. Des colis adaptés ont été remis en établissement. Le site communal parle de près de 150 colis.",
+    "sources": [
+      {
+        "url": "https://www.jaujac.fr/vivre-a-jaujac/actus/actu/distribution-du-colis-de-noel-aux-aines",
+        "title": "Distribution du colis de Noël aux aînés",
+        "publisher": "Mairie de Jaujac",
+        "date": "2020-12-07",
+        "locator": "Bilan municipal du 7 décembre : près de 150 colis distribués après les livraisons à domicile et en établissement."
+      }
+    ],
+    "canalRecherche": "site communal"
+  },
+  {
+    "city": "Jaujac",
+    "code": "07107",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Jaujac",
+    "title": "Colis festifs de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 200,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Jaujac",
+    "note": "En décembre 2021, près de 200 colis comprenant des produits locaux et des papillotes ont remplacé le repas des aînés annulé.",
+    "sources": [
+      {
+        "url": "https://www.jaujac.fr/media/pdfs/mairie/bulletin/pdf/13/lechoduvolcanmai22.pdf#page=10",
+        "title": "L’Écho du volcan, mai 2022",
+        "publisher": "Mairie de Jaujac",
+        "date": null,
+        "locator": "Page 10 : bilan de décembre 2021, près de 200 colis offerts par la commune et le CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "La Gaude",
+    "code": "06065",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de La Gaude",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 520,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents principaux de 75 ans et plus",
+    "note": "Le bilan 2023 dénombre 520 colis distribués, dont 106 livraisons à domicile. Le magazine communal d’octobre 2023 (p. 9) décrit terrines, velouté, mets sucrés et papillotes, en alternative au repas.",
+    "sources": [
+      {
+        "url": "https://www.lagaude.fr/app/uploads/2024/04/CA-CCAS-1-01-RAPPORT-DORIENTATION-BUDGETAIRE-2024-PJ.pdf#page=2",
+        "title": "Rapport d’orientation budgétaire 2024 du CCAS",
+        "publisher": "CCAS de La Gaude",
+        "date": null,
+        "locator": "Page 2, bilan 2023 : 520 colis distribués, dont 106 livraisons à domicile."
+      }
+    ],
+    "canalRecherche": "rapport du CCAS"
+  }
+]

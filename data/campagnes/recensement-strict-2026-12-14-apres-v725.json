@@ -1,0 +1,256 @@
+[
+  {
+    "city": "Thaon",
+    "code": "14685",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "CCAS de Thaon",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 80 ans n’ayant pas participé au voyage des aînés.",
+    "note": "Le CCAS rapporte des remises à 19 personnes seules et 12 couples. La photographie de l’opération montre un coffret de denrées. Le nombre de colis n’est pas indiqué séparément.",
+    "sources": [
+      {
+        "url": "https://www.mairiethaon14.fr/wp-content/uploads/2023/06/bulletin_thaon_2016.pdf#page=8",
+        "title": "Bulletin municipal de Thaon, janvier 2016",
+        "publisher": "Commune de Thaon",
+        "date": null,
+        "locator": "PDF p. 8, rubrique CCAS : texte et photographie du coffret ouvert."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Anjeux",
+    "code": "70023",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune d’Anjeux, conseil municipal",
+    "title": "Colis gourmands de fin d’année remis aux aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune, présents au goûter ou visités à domicile.",
+    "note": "Le bilan montre que les aînés présents sont repartis avec un colis gourmand de produits artisanaux locaux et que les absents ont reçu la visite des conseillers pour la remise. Le bulletin précédent situe le goûter au 19 décembre 2015.",
+    "sources": [
+      {
+        "url": "https://api-politique.pappers.fr/territoire/document/59252917fb501bbda2e3e9223f025282/pdf#page=7",
+        "title": "Bulletin d’information municipal d’Anjeux n° 15, février 2016",
+        "publisher": "Commune d’Anjeux",
+        "date": null,
+        "locator": "PDF p. 7, rétrospective Anjeux 2015, article « Les agapes des aînés »."
+      },
+      {
+        "url": "https://api-politique.pappers.fr/territoire/document/99daf1d25f5c8ee219df2b78921f65f3/pdf#page=4",
+        "title": "Bulletin municipal d’Anjeux, novembre 2015",
+        "publisher": "Commune d’Anjeux",
+        "locator": "PDF p. 4 : date et produits régionaux prévus pour le colis de fin d’année."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Le Pêchereau",
+    "code": "36154",
+    "dept": "36",
+    "region": "Centre-Val de Loire",
+    "org": "Commune du Pêchereau, conseil municipal",
+    "title": "Colis de Noël de produits locaux remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 251,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans visés par le repas de fin d’année annulé.",
+    "note": "Le bulletin confirme que les conseillers municipaux ont distribué, pour Noël 2020, 251 colis de produits locaux composant un repas de fête. Les sacs remis séparément à sept résidents en EHPAD ne sont pas inclus : leur contenu n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.lepechereau.fr/wp-content/uploads/2023/05/BM-LE-PECHEREAU-25-11-2021.pdf#page=24",
+        "title": "Bulletin municipal du Pêchereau, édition 2022",
+        "publisher": "Commune du Pêchereau",
+        "date": null,
+        "locator": "PDF p. 24, « Distribution des colis de Noël aux aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Prémanon",
+    "code": "39441",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Prémanon",
+    "title": "Colis de Noël de produits locaux remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans.",
+    "note": "Le bilan de fin d’année du CCAS décrit les colis de Noël de produits locaux reçus par les aînés. Ni le nombre ni le jour exact de remise ne sont précisés.",
+    "sources": [
+      {
+        "url": "https://premanon.com/wp-content/uploads/2024/11/BM57-web.pdf#page=9",
+        "title": "Bulletin municipal de Prémanon n° 57, été 2025",
+        "publisher": "Commune de Prémanon",
+        "date": null,
+        "locator": "PDF p. 9, retour du CCAS sur la fin d’année 2024."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Recloses",
+    "code": "77386",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Recloses",
+    "title": "Colis de gourmandises de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ayant choisi le colis plutôt que le restaurant.",
+    "note": "L’équipe municipale a rendu visite aux aînés ayant choisi le colis de fin d’année. Le bulletin montre les produits emballés devant une bénéficiaire, à distinguer du repas au restaurant. Ni nombre ni âge minimum publiés.",
+    "sources": [
+      {
+        "url": "https://recloses.fr/wp-content/uploads/2025/08/2022_05_recloses-infos.pdf#page=21",
+        "title": "Recloses Infos, mai 2022",
+        "publisher": "Commune de Recloses",
+        "date": null,
+        "locator": "PDF p. 21, « Le Noël de nos aînés », compte rendu et photographies."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Chavelot",
+    "code": "88099",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "Commune de Chavelot",
+    "title": "Colis de Noël de produits locaux remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 112,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Les conseillers municipaux, aidés d’une bénévole, ont remis à domicile 112 colis contenant notamment terrine, parmentier, pâtes aux cèpes, pâtisserie et confiture. Le compte rendu ne précise pas le jour exact de la tournée.",
+    "sources": [
+      {
+        "url": "https://chavelot.fr/wp-content/uploads/sites/284/2023/12/Bulletin-n%C2%B04-PDF.pdf#page=5",
+        "title": "Bulletin municipal de Chavelot n° 4, janvier 2022",
+        "publisher": "Commune de Chavelot",
+        "date": null,
+        "locator": "PDF p. 5, bilan de la remise des colis de Noël."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Chavelot",
+    "code": "88099",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "Commune de Chavelot",
+    "title": "Colis de Noël au miel remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 125,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bulletin distingue 125 colis et 165 bénéficiaires. Il indique que le miel préparé par le périscolaire faisait partie des colis, et que des enfants et des bénévoles ont contribué à la distribution.",
+    "sources": [
+      {
+        "url": "https://chavelot.fr/wp-content/uploads/sites/284/2024/01/Bulletin-n%C2%B08-Janvier-2024.pdf#page=5",
+        "title": "Bulletin municipal de Chavelot n° 8, janvier 2024",
+        "publisher": "Commune de Chavelot",
+        "date": null,
+        "locator": "PDF p. 5, « La distribution des colis de Noël aux anciens »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Chavelot",
+    "code": "88099",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "Commune de Chavelot",
+    "title": "Colis de fin d’année de produits locaux remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 140,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "La municipalité indique que 140 colis de produits locaux ont été remis le 11 décembre 2024 à la Maison de Chavelot, avec l’aide de bénévoles et d’enfants. Le nombre de 181 aînés ne désigne pas le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://chavelot.fr/wp-content/uploads/sites/284/2026/06/Bulletin-n%C2%B010-Janvier-2025.pdf#page=3",
+        "title": "Bulletin municipal de Chavelot n° 10, janvier 2025",
+        "publisher": "Commune de Chavelot",
+        "date": null,
+        "locator": "PDF p. 3, « Le colis de Noël »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

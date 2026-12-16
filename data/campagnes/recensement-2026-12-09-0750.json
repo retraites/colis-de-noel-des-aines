@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Le Coudray-Macouard",
+    "code": "49112",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "Commune du Coudray-Macouard",
+    "title": "Paniers garnis pour les aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La mairie confirme la remise en décembre 2020, sans publier un nombre de paniers.",
+    "sources": [
+      {
+        "url": "https://www.lecoudraymacouard.fr/actualites/5",
+        "title": "Paniers garnis pour nos anciens",
+        "publisher": "Commune du Coudray-Macouard",
+        "date": "2020-12-11",
+        "locator": "Actualité du 11 décembre 2020 : distribution des paniers garnis aux aînés."
+      }
+    ],
+    "canalRecherche": "Site communal"
+  },
+  {
+    "city": "Fagnières",
+    "code": "51242",
+    "dept": "51",
+    "region": "Grand Est",
+    "org": "Commune de Fagnières",
+    "title": "Colis de Noël à la salle Jean Gabin",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus inscrits",
+    "note": "La distribution a eu lieu le 12 décembre 2024. Le colis contient des produits alimentaires ; le total des colis n’est pas publié pour cette édition.",
+    "sources": [
+      {
+        "url": "https://www.fagnieres.fr/documents/article/284/FAG_117_site.pdf#page=4",
+        "title": "FAG n° 117",
+        "publisher": "Commune de Fagnières",
+        "date": "2025-03",
+        "locator": "Arrêt sur image : bilan de la remise et présentation des articles alimentaires du colis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Pageas",
+    "code": "87112",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Pageas",
+    "title": "Colis de Noël de produits locaux",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "Les élus ont remis des sacs réutilisables garnis de produits locaux. Le repas de Mardi Gras est un autre événement.",
+    "sources": [
+      {
+        "url": "https://www.pageas.fr/userfile/documents/Bulletins/BM%2045%20JUILLET%202025.pdf#page=11",
+        "title": "Bulletin municipal n° 45 de juillet 2025",
+        "publisher": "Commune de Pageas",
+        "date": "2025-07",
+        "locator": "Le moment des aînés : retour sur les colis de la précédente fin d’année."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Sept-Saulx",
+    "code": "51530",
+    "dept": "51",
+    "region": "Grand Est",
+    "org": "Commune de Sept-Saulx",
+    "title": "Colis sucrés et salés de fin d’année",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus inscrits sur les listes électorales",
+    "note": "Le bulletin publié en avril 2025 atteste la remise des colis des fêtes 2024 sans décompte.",
+    "sources": [
+      {
+        "url": "https://www.sept-saulx.fr/app/download/27081677/7Saulx%2BFlash%2Bn%C2%B013-avec%2Bcompression.pdf#page=11",
+        "title": "Le 7-Saulx Flash n° 13",
+        "publisher": "Commune de Sept-Saulx",
+        "date": "2025-04",
+        "locator": "Rétrospective p. 11 : colis garnis de produits sucrés et salés remis aux aînés."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Clichy-sous-Bois",
+    "code": "93014",
+    "dept": "93",
+    "region": "Île-de-France",
+    "org": "Commune de Clichy-sous-Bois",
+    "title": "Colis de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "La mairie et les élus ont remis des colis garnis de douceurs à la Maison des Seniors. Aucun nombre de colis n’est publié dans ce retour.",
+    "sources": [
+      {
+        "url": "https://www.clichy-sous-bois.fr/wp-content/uploads/2025/01/CSB-148_BAT_WEB_pageapage.pdf#page=4",
+        "title": "Clichy-sous-Bois Magazine n° 148",
+        "publisher": "Commune de Clichy-sous-Bois",
+        "date": "2025-01",
+        "locator": "Retour en images : remise effective à la Maison des Seniors pour les fêtes 2024."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

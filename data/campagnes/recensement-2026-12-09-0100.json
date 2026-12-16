@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Jean",
+    "code": "31488",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Saint-Jean (Haute-Garonne)",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1200,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 65 ans.",
+    "note": "La commune confirme 1 200 colis gourmands remis à Noël 2021, aux plus de 65 ans. La plupart ont été retirés le 11 décembre à l’Espace Seniors des Granges ; les élus ont livré les aînés ne pouvant se déplacer.",
+    "sources": [
+      {
+        "url": "https://www.mairie-saintjean.fr/wp-content/uploads/2021/12/SJMV105-BAT.pdf#page=7",
+        "title": "Saint-Jean ma ville n°105, janvier 2022",
+        "publisher": "Commune de Saint-Jean",
+        "date": null,
+        "locator": "La commune confirme 1 200 colis gourmands remis à Noël 2021, aux plus de 65 ans. La plupart ont été retirés le 11 décembre à l’Espace Seniors des Granges ; les élus ont livré les aînés ne pouvant se déplacer."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Saint-Jean",
+    "code": "31488",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Saint-Jean (Haute-Garonne)",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés bénéficiaires du portage de repas à domicile, absents du repas.",
+    "note": "Le bulletin confirme la livraison de colis gourmands aux bénéficiaires du portage de repas à domicile qui n’ont pu participer au repas des aînés. Les boîtes de chocolats retirées le 10 décembre par d’autres bénéficiaires sont distinctes.",
+    "sources": [
+      {
+        "url": "https://www.mairie-saintjean.fr/wp-content/uploads/2023/01/SJMV-109.pdf#page=6",
+        "title": "Saint-Jean ma ville n°109, janvier 2023",
+        "publisher": "Commune de Saint-Jean",
+        "date": null,
+        "locator": "Le bulletin confirme la livraison de colis gourmands aux bénéficiaires du portage de repas à domicile qui n’ont pu participer au repas des aînés. Les boîtes de chocolats retirées le 10 décembre par d’autres bénéficiaires sont distinctes."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Le Favril",
+    "code": "28148",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS et conseil municipal du Favril",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune du Favril en Eure-et-Loir.",
+    "note": "Le site municipal atteste la distribution des colis gourmands aux aînés lors du goûter de Noël du 4 décembre 2016, avec la participation des enfants. Le nombre remis n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://le-favril-28.fr/actualite-de-lannee-2016/",
+        "title": "Actualité de l’année 2016",
+        "publisher": "Commune du Favril",
+        "date": null,
+        "locator": "Le site municipal atteste la distribution des colis gourmands aux aînés lors du goûter de Noël du 4 décembre 2016, avec la participation des enfants. Le nombre remis n’est pas publié."
+      }
+    ],
+    "canalRecherche": "Source municipale relue"
+  },
+  {
+    "city": "Le Favril",
+    "code": "28148",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "Commune du Favril",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune du Favril en Eure-et-Loir.",
+    "note": "Au conseil du 22 janvier 2021, le maire relate des remerciements de bénéficiaires pour le colis de Noël et ses produits locaux, ce qui confirme des remises en fin d’année 2020. Le total n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://le-favril-28.fr/wp-content/uploads/sites/102/2020/01/2021-01-22-PV-Conseil-Municipal-du-22.01.2021.pdf#page=3",
+        "title": "Procès-verbal du conseil municipal du 22 janvier 2021",
+        "publisher": "Commune du Favril",
+        "date": "2021-01-22",
+        "locator": "Au conseil du 22 janvier 2021, le maire relate des remerciements de bénéficiaires pour le colis de Noël et ses produits locaux, ce qui confirme des remises en fin d’année 2020. Le total n’est pas précisé."
+      }
+    ],
+    "canalRecherche": "Source municipale relue"
+  },
+  {
+    "city": "Le Favril",
+    "code": "28148",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "Commune du Favril",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune du Favril en Eure-et-Loir.",
+    "note": "Le compte rendu du 31 janvier 2025 confirme que les aînés sont venus retirer leurs colis gourmands de produits locaux. Le total n’est pas indiqué et les bons d’achat pour les enfants sont distincts.",
+    "sources": [
+      {
+        "url": "https://le-favril-28.fr/wp-content/uploads/sites/102/2025/04/2025-01-31-PV-Conseil-Municipal.pdf#page=5",
+        "title": "Procès-verbal du conseil municipal du 31 janvier 2025",
+        "publisher": "Commune du Favril",
+        "date": "2025-01-31",
+        "locator": "Le compte rendu du 31 janvier 2025 confirme que les aînés sont venus retirer leurs colis gourmands de produits locaux. Le total n’est pas indiqué et les bons d’achat pour les enfants sont distincts."
+      }
+    ],
+    "canalRecherche": "Source municipale relue"
+  }
+]

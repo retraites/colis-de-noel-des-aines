@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Gainneville",
+    "code": "76296",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune de Gainneville",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le magazine municipal de janvier 2022 revient sur la distribution par les élus des colis de fin d’année aux seniors le jeudi 16 décembre 2021 dans sa rubrique consacrée aux gourmandises des fêtes. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/martial-galopin-maire-de-gainneville-et-le-conseil-2220529",
+        "title": "Gainneville le Mag n°90, janvier 2022",
+        "publisher": "Commune de Gainneville",
+        "date": "2022-01",
+        "locator": "Brève Des gourmandises pour les fêtes."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Gainneville",
+    "code": "76296",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune de Gainneville",
+    "title": "Colis garnis de fin d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le magazine municipal de janvier 2023 confirme que la municipalité a offert un colis garni aux seniors à la fin de 2022. Les chocolats des enfants et les gourmandises du personnel sont des remises distinctes.",
+    "sources": [
+      {
+        "url": "https://gainneville.fr/wp-content/uploads/2023/01/Le-maG-8-web.pdf#page=4",
+        "title": "Gainneville le Mag n°8, janvier 2023",
+        "publisher": "Commune de Gainneville",
+        "date": "2023-01",
+        "locator": "Page 4, rétrospective des fêtes et distinction des publics."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Fresnes",
+    "code": "41094",
+    "dept": "41",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Fresnes (Loir-et-Cher)",
+    "title": "Colis alimentaires de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Fresnes",
+    "note": "Le procès-verbal de février 2022 revient sur les colis des fêtes 2021 effectivement reçus par les aînés. Il mentionne notamment les haricots blancs et ne fournit aucun total.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/d998c5f6a5b613a3647de157ffbd975a",
+        "title": "Compte rendu du conseil municipal du 17 février 2022",
+        "publisher": "Commune de Fresnes (Loir-et-Cher)",
+        "date": "2022-02-17",
+        "locator": "Questions diverses, retour des aînés sur le contenu des colis de fin d’année."
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Sassay",
+    "code": "41237",
+    "dept": "41",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Sassay",
+    "title": "Colis de friandises du Nouvel An des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 97,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Le bulletin municipal de Sassay confirme que 97 colis de friandises ont été distribués aux plus de 75 ans pour la nouvelle année 2025. Le jour exact n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.sassay41.fr/wp-content/uploads/2025/03/SassayBulletin-communale-2025-2.pdf#page=15",
+        "title": "Bulletin municipal de Sassay, bilan 2024 et calendrier 2025",
+        "publisher": "Commune de Sassay",
+        "date": "2025",
+        "locator": "Page 15, rubrique Pêle-mêle sur les 97 colis du Nouvel An."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bonnemain",
+    "code": "35029",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "CCAS et commune de Bonnemain",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus, anciens bénéficiaires de 70 ans et plus maintenus",
+    "note": "Le bulletin municipal de décembre 2020 confirme le portage des colis de Noël par le CCAS et les élus. Il décrit des sacs garnis pour personnes seules et couples sans préciser le nombre distribué.",
+    "sources": [
+      {
+        "url": "https://www.bonnemain.fr/wp-content/uploads/2024/07/bulletin_bonnemain_dec2020-pour-site.pdf#page=11",
+        "title": "Bulletin municipal de Bonnemain, décembre 2020",
+        "publisher": "Commune de Bonnemain",
+        "date": "2020-12",
+        "locator": "Page 11, rubrique Portage des colis de Noël."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

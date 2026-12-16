@@ -1,0 +1,980 @@
+{
+  "64284-2026-coffrets-de-noel-des-aines": [
+    {
+      "format": "Individuel",
+      "montant": 16,
+      "nature": "plafond",
+      "tax": "TTC",
+      "sourceIndex": 2
+    },
+    {
+      "format": "Couple",
+      "montant": 22,
+      "nature": "plafond",
+      "tax": "TTC",
+      "sourceIndex": 2
+    }
+  ],
+  "35177-2026-colis-gourmands-des-seniors": [
+    {
+      "format": "Individuel",
+      "montant": 30,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 1
+    },
+    {
+      "format": "Couple",
+      "montant": 50,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 1
+    }
+  ],
+  "35177-2025-colis-gourmands-des-seniors": [
+    {
+      "format": "Individuel",
+      "montant": 30,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    },
+    {
+      "format": "Couple",
+      "montant": 50,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "35177-2024-colis-gourmands-des-seniors": [
+    {
+      "format": "Individuel",
+      "montant": 30,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    },
+    {
+      "format": "Couple",
+      "montant": 50,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "35177-2023-colis-gourmands-des-seniors": [
+    {
+      "format": "Individuel",
+      "montant": 30,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    },
+    {
+      "format": "Couple",
+      "montant": 50,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "29153-2026-coffrets-de-noel-des-aines": [
+    {
+      "format": "Individuel",
+      "montant": 27.5,
+      "nature": "prix",
+      "tax": null,
+      "sourceIndex": 0
+    },
+    {
+      "format": "Couple",
+      "montant": 39.5,
+      "nature": "prix",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "35222-2026-colis-gourmand-en-alternative-au-repas-des-aines": [
+    {
+      "format": "Par colis",
+      "montant": 19,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "35222-2025-colis-gourmand-en-alternative-au-repas-des-aines": [
+    {
+      "format": "Par colis",
+      "montant": 19,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "29169-2026-colis-de-noel-des-aines": [
+    {
+      "format": "Par colis",
+      "montant": 17,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "29169-2024-colis-de-noel-des-aines": [
+    {
+      "format": "Par colis",
+      "montant": 17,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "22234-2026-colis-de-noel-prepares-par-lepicerie": [
+    {
+      "format": "Par colis",
+      "montant": 33,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "29230-2026-colis-de-noel-du-ccas": [
+    {
+      "format": "Domicile",
+      "montant": 19,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    },
+    {
+      "format": "Établissement",
+      "montant": 27,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    },
+    {
+      "format": "Handicap",
+      "montant": 21,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    },
+    {
+      "format": "Corbeille collective",
+      "montant": 90,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "22281-2026-paniers-garnis-de-fin-dannee": [
+    {
+      "format": "Par panier",
+      "montant": 25,
+      "nature": "budget",
+      "tax": null,
+      "sourceIndex": 0,
+      "maximum": 30
+    }
+  ],
+  "22281-2025-paniers-garnis-de-fin-dannee": [
+    {
+      "format": "Par panier",
+      "montant": 25,
+      "nature": "budget",
+      "tax": null,
+      "sourceIndex": 0,
+      "maximum": 30
+    }
+  ],
+  "22281-2024-paniers-garnis-de-fin-dannee": [
+    {
+      "format": "Par panier",
+      "montant": 25,
+      "nature": "budget",
+      "tax": null,
+      "sourceIndex": 0,
+      "maximum": 30
+    }
+  ],
+  "22281-2023-paniers-garnis-de-fin-dannee": [
+    {
+      "format": "Par panier",
+      "montant": 25,
+      "nature": "budget",
+      "tax": null,
+      "sourceIndex": 0,
+      "maximum": 30
+    }
+  ],
+  "35273-2026-colis-de-friandises-et-de-toilette-en-maison-de-retraite": [
+    {
+      "format": "Colis mixte avec produits de toilette",
+      "montant": 25,
+      "nature": "valeur",
+      "tax": null,
+      "sourceIndex": 0,
+      "maximum": 30
+    }
+  ],
+  "35273-2025-colis-de-friandises-et-de-toilette-en-maison-de-retraite": [
+    {
+      "format": "Colis mixte avec produits de toilette",
+      "montant": 25,
+      "nature": "valeur",
+      "tax": null,
+      "sourceIndex": 0,
+      "maximum": 30
+    }
+  ],
+  "35273-2024-colis-de-friandises-et-de-toilette-en-maison-de-retraite": [
+    {
+      "format": "Colis mixte avec produits de toilette",
+      "montant": 25,
+      "nature": "valeur",
+      "tax": null,
+      "sourceIndex": 0,
+      "maximum": 30
+    }
+  ],
+  "35273-2023-colis-de-friandises-et-de-toilette-en-maison-de-retraite": [
+    {
+      "format": "Colis mixte avec produits de toilette",
+      "montant": 30,
+      "nature": "valeur",
+      "tax": null,
+      "sourceIndex": 0,
+      "maximum": 35
+    }
+  ],
+  "35273-2022-colis-de-friandises-et-de-toilette-en-maison-de-retraite": [
+    {
+      "format": "Colis mixte avec produits de toilette",
+      "montant": 30,
+      "nature": "valeur",
+      "tax": null,
+      "sourceIndex": 0,
+      "maximum": 35
+    }
+  ],
+  "35273-2026-paniers-de-noel-a-domicile": [
+    {
+      "format": "Par panier",
+      "montant": 30,
+      "nature": "budget",
+      "tax": null,
+      "sourceIndex": 0,
+      "maximum": 35
+    }
+  ],
+  "35273-2025-paniers-de-noel-a-domicile": [
+    {
+      "format": "Par panier",
+      "montant": 30,
+      "nature": "budget",
+      "tax": null,
+      "sourceIndex": 0,
+      "maximum": 35
+    }
+  ],
+  "35273-2024-paniers-de-noel-a-domicile": [
+    {
+      "format": "Par panier",
+      "montant": 30,
+      "nature": "budget",
+      "tax": null,
+      "sourceIndex": 0,
+      "maximum": 35
+    }
+  ],
+  "35273-2023-paniers-de-noel-a-domicile": [
+    {
+      "format": "Par panier",
+      "montant": 20,
+      "nature": "budget",
+      "tax": null,
+      "sourceIndex": 0,
+      "maximum": 25
+    }
+  ],
+  "35273-2022-paniers-de-noel-a-domicile": [
+    {
+      "format": "Par panier",
+      "montant": 20,
+      "nature": "budget",
+      "tax": null,
+      "sourceIndex": 0,
+      "maximum": 25
+    }
+  ],
+  "22281-2022-paniers-garnis-de-fin-dannee": [
+    {
+      "format": "Par panier",
+      "montant": 20,
+      "nature": "budget",
+      "tax": null,
+      "sourceIndex": 0,
+      "maximum": 25
+    }
+  ],
+  "22281-2021-paniers-garnis-de-fin-dannee": [
+    {
+      "format": "Par panier",
+      "montant": 20,
+      "nature": "budget",
+      "tax": null,
+      "sourceIndex": 0,
+      "maximum": 25
+    }
+  ],
+  "83132-2026-colis-festifs-de-fin-dannee": [
+    {
+      "format": "Individuel",
+      "montant": 25,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    },
+    {
+      "format": "Couple",
+      "montant": 35,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "35345-2026-colis-de-noel-des-aines": [
+    {
+      "format": "Individuel",
+      "montant": 20,
+      "nature": "budget",
+      "tax": null,
+      "sourceIndex": 0
+    },
+    {
+      "format": "Couple",
+      "montant": 30,
+      "nature": "budget",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "35345-2025-colis-de-noel-des-aines": [
+    {
+      "format": "Individuel",
+      "montant": 20,
+      "nature": "budget",
+      "tax": null,
+      "sourceIndex": 0
+    },
+    {
+      "format": "Couple",
+      "montant": 30,
+      "nature": "budget",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "35016-2025-colis-de-noel-de-lepicerie": [
+    {
+      "format": "Maison de retraite",
+      "montant": 29.55,
+      "nature": "devis",
+      "tax": null,
+      "sourceIndex": 1
+    },
+    {
+      "format": "Individuel à domicile",
+      "montant": 32,
+      "nature": "devis",
+      "tax": null,
+      "sourceIndex": 1
+    },
+    {
+      "format": "Couple à domicile",
+      "montant": 55,
+      "nature": "devis",
+      "tax": null,
+      "sourceIndex": 1,
+      "maximum": 60
+    }
+  ],
+  "87021-2025-colis-de-fin-dannee-des-aines": [
+    {
+      "format": "Individuel",
+      "montant": 30,
+      "nature": "prix",
+      "tax": "HT",
+      "sourceIndex": 1
+    },
+    {
+      "format": "Couple",
+      "montant": 40,
+      "nature": "prix",
+      "tax": "HT",
+      "sourceIndex": 1
+    }
+  ],
+  "56052-2025-colis-gourmand-des-aines-isoles": [
+    {
+      "format": "Par colis",
+      "montant": 20,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "29057-2025-colis-de-noel-des-aines": [
+    {
+      "format": "Individuel",
+      "montant": 16,
+      "nature": "prix",
+      "tax": null,
+      "sourceIndex": 0
+    },
+    {
+      "format": "Couple",
+      "montant": 23,
+      "nature": "prix",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "22114-2025-colis-de-noel-de-lepicerie-du-village": [
+    {
+      "format": "Individuel",
+      "montant": 25.95,
+      "nature": "prix",
+      "tax": "TTC",
+      "sourceIndex": 0
+    },
+    {
+      "format": "Couple",
+      "montant": 42.6,
+      "nature": "prix",
+      "tax": "TTC",
+      "sourceIndex": 0
+    },
+    {
+      "format": "EHPAD",
+      "montant": 10.25,
+      "nature": "prix",
+      "tax": "TTC",
+      "sourceIndex": 0
+    }
+  ],
+  "22114-2024-colis-de-noel-de-lepicerie-du-village": [
+    {
+      "format": "Individuel",
+      "montant": 25.95,
+      "nature": "prix",
+      "tax": "TTC",
+      "sourceIndex": 0
+    },
+    {
+      "format": "Couple",
+      "montant": 42.6,
+      "nature": "prix",
+      "tax": "TTC",
+      "sourceIndex": 0
+    },
+    {
+      "format": "EHPAD",
+      "montant": 10.25,
+      "nature": "prix",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "13056-2025-colis-de-noel-aux-aines": [
+    {
+      "format": "Par colis",
+      "montant": 15,
+      "nature": "estime",
+      "tax": "TTC",
+      "sourceIndex": 1,
+      "maximum": 16
+    }
+  ],
+  "29153-2025-coffrets-de-noel-des-aines": [
+    {
+      "format": "Individuel",
+      "montant": 31.7,
+      "nature": "prix",
+      "tax": null,
+      "sourceIndex": 0
+    },
+    {
+      "format": "Couple",
+      "montant": 43.3,
+      "nature": "prix",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "22234-2025-colis-de-noel-prepares-par-lepicerie": [
+    {
+      "format": "Par colis",
+      "montant": 32,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "22234-2024-colis-de-noel-prepares-par-lepicerie": [
+    {
+      "format": "Par colis",
+      "montant": 32,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "22234-2023-colis-de-noel-prepares-par-lepicerie": [
+    {
+      "format": "Par colis",
+      "montant": 32,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "22023-2022-colis-de-noel-des-aines": [
+    {
+      "format": "Par colis",
+      "montant": 32,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "94073-2025-colis-et-corbeilles-de-noel": [
+    {
+      "format": "Simple",
+      "montant": 20,
+      "nature": "prix",
+      "tax": null,
+      "sourceIndex": 0
+    },
+    {
+      "format": "Double",
+      "montant": 28,
+      "nature": "prix",
+      "tax": null,
+      "sourceIndex": 0
+    },
+    {
+      "format": "Corbeille",
+      "montant": 11,
+      "nature": "prix",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "37014-2024-colis-de-noel-des-seniors": [
+    {
+      "format": "Individuel",
+      "montant": 22,
+      "nature": "prix",
+      "tax": null,
+      "sourceIndex": 0
+    },
+    {
+      "format": "Couple",
+      "montant": 31,
+      "nature": "prix",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "56052-2024-colis-gourmand-des-aines-isoles": [
+    {
+      "format": "Par colis",
+      "montant": 15,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "29057-2024-colis-de-noel-des-aines": [
+    {
+      "format": "Individuel",
+      "montant": 20.4,
+      "nature": "prix",
+      "tax": null,
+      "sourceIndex": 0
+    },
+    {
+      "format": "Couple",
+      "montant": 30.45,
+      "nature": "prix",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "30155-2024-colis-de-noel-des-aines": [
+    {
+      "format": "Individuel",
+      "montant": 18,
+      "nature": "prix",
+      "tax": "TTC",
+      "sourceIndex": 0
+    },
+    {
+      "format": "Couple",
+      "montant": 25,
+      "nature": "prix",
+      "tax": "TTC",
+      "sourceIndex": 0
+    }
+  ],
+  "34169-2024-colis-de-noel-des-aines": [
+    {
+      "format": "Par colis",
+      "montant": 30,
+      "nature": "valeur",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "29153-2024-coffrets-de-noel-des-aines": [
+    {
+      "format": "Individuel",
+      "montant": 25.5,
+      "nature": "prix",
+      "tax": null,
+      "sourceIndex": 0
+    },
+    {
+      "format": "Couple",
+      "montant": 39.65,
+      "nature": "prix",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "29230-2024-colis-de-noel-du-ccas": [
+    {
+      "format": "Domicile ou établissement",
+      "montant": 36,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    },
+    {
+      "format": "Handicap à domicile",
+      "montant": 10,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    },
+    {
+      "format": "Corbeille collective",
+      "montant": 110,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "35029-2023-colis-de-noel-du-ccas": [
+    {
+      "format": "Individuel",
+      "montant": 25,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 1
+    },
+    {
+      "format": "Couple",
+      "montant": 30,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 1
+    }
+  ],
+  "59165-2023-colis-de-noel-des-aines": [
+    {
+      "format": "Par panier",
+      "montant": 15,
+      "nature": "estime",
+      "tax": null,
+      "sourceIndex": 0,
+      "maximum": 20
+    }
+  ],
+  "64284-2023-colis-de-noel-des-aines": [
+    {
+      "format": "Individuel",
+      "montant": 14,
+      "nature": "plafond",
+      "tax": "TTC",
+      "sourceIndex": 0
+    },
+    {
+      "format": "Couple",
+      "montant": 20,
+      "nature": "plafond",
+      "tax": "TTC",
+      "sourceIndex": 0
+    }
+  ],
+  "35031-2023-colis-des-aines-absents-du-repas": [
+    {
+      "format": "Individuel",
+      "montant": 18,
+      "nature": "devis",
+      "tax": null,
+      "sourceIndex": 0
+    },
+    {
+      "format": "Couple",
+      "montant": 23,
+      "nature": "devis",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "29057-2023-colis-de-noel-des-aines": [
+    {
+      "format": "Individuel",
+      "montant": 22.5,
+      "nature": "prix",
+      "tax": null,
+      "sourceIndex": 0
+    },
+    {
+      "format": "Couple",
+      "montant": 31.9,
+      "nature": "prix",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "29153-2023-coffrets-de-noel-des-aines": [
+    {
+      "format": "Individuel",
+      "montant": 23.75,
+      "nature": "prix",
+      "tax": "TTC",
+      "sourceIndex": 0
+    },
+    {
+      "format": "Couple",
+      "montant": 28.8,
+      "nature": "prix",
+      "tax": "TTC",
+      "sourceIndex": 0
+    }
+  ],
+  "29169-2023-colis-de-noel-des-aines": [
+    {
+      "format": "Par colis",
+      "montant": 16.5,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "56193-2023-colis-gourmand-des-aines": [
+    {
+      "format": "Par personne",
+      "montant": 18,
+      "nature": "budget",
+      "tax": null,
+      "sourceIndex": 0,
+      "maximum": 20
+    }
+  ],
+  "35282-2023-colis-de-noel-en-etablissement-et-a-domicile": [
+    {
+      "format": "Premier format",
+      "montant": 27.09,
+      "nature": "prix",
+      "tax": null,
+      "sourceIndex": 2
+    },
+    {
+      "format": "Deuxième format",
+      "montant": 27.29,
+      "nature": "prix",
+      "tax": null,
+      "sourceIndex": 2
+    }
+  ],
+  "22283-2023-colis-de-fin-dannee-des-aines": [
+    {
+      "format": "Par colis",
+      "montant": 35,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "22283-2022-colis-de-fin-dannee-des-aines": [
+    {
+      "format": "Par colis",
+      "montant": 35,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "35016-2022-colis-de-noel-de-lepicerie": [
+    {
+      "format": "Individuel",
+      "montant": 25.15,
+      "nature": "prix",
+      "tax": null,
+      "sourceIndex": 0
+    },
+    {
+      "format": "Couple",
+      "montant": 38.25,
+      "nature": "prix",
+      "tax": null,
+      "sourceIndex": 0
+    },
+    {
+      "format": "Établissement",
+      "montant": 26.1,
+      "nature": "prix",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "29057-2022-colis-de-noel-des-aines": [
+    {
+      "format": "Individuel",
+      "montant": 23,
+      "nature": "prix",
+      "tax": null,
+      "sourceIndex": 0
+    },
+    {
+      "format": "Couple",
+      "montant": 30,
+      "nature": "prix",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "22234-2022-colis-de-noel-prepares-par-lepicerie": [
+    {
+      "format": "Par colis",
+      "montant": 30,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "22283-2021-colis-de-fin-dannee-des-aines": [
+    {
+      "format": "Par colis",
+      "montant": 30,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "29230-2022-colis-de-noel-du-ccas": [
+    {
+      "format": "Domicile ou établissement",
+      "montant": 27,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    },
+    {
+      "format": "Ti Ma Bro",
+      "montant": 20,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    },
+    {
+      "format": "Handicap, public plus jeune",
+      "montant": 8,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "35279-2022-paniers-garnis-des-aines": [
+    {
+      "format": "Sucré",
+      "montant": 24.46,
+      "nature": "prix",
+      "tax": "TTC",
+      "sourceIndex": 0
+    },
+    {
+      "format": "Salé",
+      "montant": 23,
+      "nature": "prix",
+      "tax": "TTC",
+      "sourceIndex": 0
+    }
+  ],
+  "29230-2021-colis-de-noel-du-ccas": [
+    {
+      "format": "Par colis",
+      "montant": 25,
+      "nature": "plafond",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "56243-2021-colis-de-fin-dannee-a-domicile": [
+    {
+      "format": "Par colis",
+      "montant": 16,
+      "nature": "plafond",
+      "tax": "TTC",
+      "sourceIndex": 0
+    }
+  ],
+  "56249-2021-colis-alimentaires-a-domicile": [
+    {
+      "format": "Individuel",
+      "montant": 15,
+      "nature": "participation",
+      "tax": null,
+      "sourceIndex": 0
+    },
+    {
+      "format": "Couple",
+      "montant": 22,
+      "nature": "participation",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "92020-2017-colis-de-noel-des-seniors": [
+    {
+      "format": "Par personne",
+      "montant": 18,
+      "nature": "budget",
+      "tax": null,
+      "sourceIndex": 0
+    }
+  ],
+  "38421-2025-paniers-gourmands-des-retraites": [
+    {
+      "format": "Individuel",
+      "montant": 14.97,
+      "nature": "prix",
+      "tax": "TTC",
+      "sourceIndex": 0
+    },
+    {
+      "format": "Couple",
+      "montant": 23.1,
+      "nature": "prix",
+      "tax": "TTC",
+      "sourceIndex": 0
+    }
+  ]
+}

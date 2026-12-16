@@ -1,0 +1,102 @@
+[
+  {
+    "city": "Saze",
+    "code": "30315",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune de Saze",
+    "title": "Paniers gourmands de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 224,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 71 ans et plus.",
+    "note": "Le bulletin municipal confirme la distribution de 224 paniers gourmands de Noël le 17 décembre 2022 au Préau des Arts. La photo de l’opération montre notamment des bocaux ; le détail des produits n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.mairie-saze.fr/ad_attachment/BD1-V2-saze.pdf#page=17",
+        "title": "Saze Mag n° 1, Colis de Noël",
+        "publisher": "Commune de Saze",
+        "date": null,
+        "locator": "Mars 2023, p. 17."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Vallorcine",
+    "code": "74290",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et équipe municipale de Vallorcine",
+    "title": "Colis alimentaires de Noël des aînés retirés en mairie",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Vallorcins de plus de 70 ans.",
+    "note": "Après l’annulation du repas intercommunal des aînés, le CCAS et l’équipe municipale ont proposé un colis de Noël retiré en mairie. La photo de la même opération montre un coffret alimentaire ouvert, avec une bouteille et des produits emballés. Le bulletin ne donne pas de nombre.",
+    "sources": [
+      {
+        "url": "https://www.vallorcine.fr/IMG/pdf/bulletin_municipal_2022-5_.pdf#page=9",
+        "title": "Bulletin municipal 2022, Des colis de Noël pour nos aînés",
+        "publisher": "Commune de Vallorcine",
+        "date": null,
+        "locator": "Bulletin municipal 2022, PDF p. 9, rubrique CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Jean-de-Védas",
+    "code": "34270",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "Commune de Saint-Jean-de-Védas",
+    "title": "Colis-repas de Noël remis aux aînés à domicile",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1098,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 67 ans domiciliés dans la commune.",
+    "note": "À la place du repas-spectacle annulé, les élus municipaux ont distribué 1 098 colis-repas de Noël. Le bilan atteste la distribution ; l’annonce municipale de la même opération précise le public et la livraison à domicile. Le menu n’est pas renseigné.",
+    "sources": [
+      {
+        "url": "https://saintjeandevedas.fr/abc/5d3d7fa6ca15a/media/publications/vedazine/vedazine-56-janvier-2021.pdf#page=5",
+        "title": "Védazine n° 56, Noël des seniors",
+        "publisher": "Commune de Saint-Jean-de-Védas",
+        "date": null,
+        "locator": "Janvier 2021, p. 5."
+      },
+      {
+        "url": "https://saintjeandevedas.fr/actualites/actu-2020/noel-des-seniors-2020",
+        "title": "Noël des Seniors 2020",
+        "publisher": "Commune de Saint-Jean-de-Védas",
+        "date": "2020-10-27",
+        "locator": "Annonce municipale et conditions de la même opération."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Barville",
+    "code": "61026",
+    "dept": "61",
+    "region": "Normandie",
+    "org": "Commune de Barville (Orne)",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Barville",
+    "note": "Les membres du conseil municipal ont distribué les paniers garnis aux aînés les deux après-midi précédant l’article du 23 décembre 2020. Le texte accessible ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://www.ouest-france.fr/normandie/barville-61170/barville-des-paniers-garnis-pour-reconforter-les-aines-7097754",
+        "title": "Des paniers garnis pour réconforter les aînés",
+        "publisher": "Ouest-France",
+        "date": "2020-12-23",
+        "locator": "L’index local du journal confirme la distribution effectuée, l’organisateur, le type de panier et la date de publication."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Avrainville",
+    "code": "54034",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune d’Avrainville (Meurthe-et-Moselle)",
+    "title": "Colis repas de début d’année aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 39,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants d’Avrainville de 65 ans et plus",
+    "note": "Le reportage de janvier 2024 confirme 39 colis repas livrés aux aînés par la municipalité. Il s’agit d’une remise de début d’année, pas d’un total de repas sur l’année.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/culture-loisirs/2024/01/25/des-colis-repas-livres-aux-aines-du-village",
+        "title": "Des colis repas livrés aux aînés du village",
+        "publisher": "L’Est Républicain",
+        "date": "2024-01-25",
+        "locator": "L’article distingue 39 colis repas livrés et renvoie à la commune d’Avrainville (54034)."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Dinozé",
+    "code": "88134",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "Commune de Dinozé",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents au repas de fin d’année",
+    "note": "La commune a distribué des paniers garnis de douceurs le samedi 13 décembre 2025 aux aînés qui n’avaient pas participé au repas. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://dinoze.fr/la-commune-gate-ses-aines/",
+        "title": "La commune gâte ses aînés",
+        "publisher": "Mairie de Dinozé",
+        "date": "2025-12-13",
+        "locator": "Le compte rendu communal confirme la distribution réalisée et le contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Dinozé",
+    "code": "88134",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "Commune de Dinozé et commission sociale",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans absents au repas de fin d’année",
+    "note": "La mairie confirme une distribution par l’équipe municipale et la commission sociale. Le colis contient des douceurs et produits gourmands ; aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://dinoze.fr/distribution-des-colis-de-noel-aux-aines-2/",
+        "title": "Distribution des colis de Noël aux aînés",
+        "publisher": "Mairie de Dinozé",
+        "date": "2024-12-16",
+        "locator": "Le compte rendu et la légende du colis établissent la remise et son contenu gourmand."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Dinozé",
+    "code": "88134",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "Commune de Dinozé et commission sociale",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents au repas de fin d’année",
+    "note": "La commission sociale et le conseil municipal ont remis des colis simples ou doubles de produits agricoles vosgiens, dont pâtes, conserves et boissons. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://dinoze.fr/distribution-des-colis-de-noel-aux-aines/",
+        "title": "Distribution des colis de Noël aux aînés",
+        "publisher": "Mairie de Dinozé",
+        "date": "2023-12-17",
+        "locator": "Le compte rendu municipal distingue les colis simples et doubles effectivement distribués."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

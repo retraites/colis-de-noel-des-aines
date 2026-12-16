@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Pernes-les-Fontaines",
+    "code": "84088",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Pernes-les-Fontaines",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 250,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Pernes-les-Fontaines et résidents de la maison de retraite Le Crillon",
+    "note": "Le bilan du printemps 2019 indique 50 remises aux résidents du Crillon et 200 coffrets identiques aux autres aînés, soit 250 coffrets gourmands fin 2018. Les convives du repas de Noël ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.perneslesfontaines.fr/uploads/journal/journpern-96-bassedef.pdf#page=22",
+        "title": "Pernes le journal n°96, mars-juin 2019, p. 22",
+        "publisher": "Commune de Pernes-les-Fontaines",
+        "date": null,
+        "locator": "Le bulletin municipal indique les deux groupes de colis effectivement distribués et détaille des produits alimentaires."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Meyreuil",
+    "code": "13060",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Ville et CCAS de Meyreuil",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 825,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas choisi le repas",
+    "note": "Le magazine municipal fait état de 825 colis de douceurs remis les 9, 10, 11 et 14 décembre 2025, à la salle des Mariages et place de la Poste.",
+    "sources": [
+      {
+        "url": "https://www.ville-meyreuil.fr/upload/Nouvelles-de-Meyreuil/Meyreuil-147-Internet.pdf#page=13",
+        "title": "Les Nouvelles de Meyreuil n°147, retour sur les fêtes de décembre 2025, p. 13",
+        "publisher": "Commune de Meyreuil",
+        "date": null,
+        "locator": "Le bilan communal précise les quatre dates de remise et le total effectivement distribué."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Mouriès",
+    "code": "13065",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Ville et CCAS de Mouriès",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 90,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas",
+    "note": "Le 17 décembre 2021, 90 colis préparés par le CCAS et constitués de produits des commerçants et producteurs locaux ont été offerts par la municipalité aux absents du repas.",
+    "sources": [
+      {
+        "url": "https://www.mouries.fr/wp-content/uploads/2023/06/MOURIES-BM19-FEVRIER2022WEB.pdf#page=10",
+        "title": "Bulletin municipal de Mouriès n°19, hiver-printemps 2022, p. 10",
+        "publisher": "Commune de Mouriès",
+        "date": null,
+        "locator": "Le bulletin indique les 90 colis déjà distribués et leur composition en produits locaux."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Mouriès",
+    "code": "13065",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Mouriès",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 160,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin relate la distribution de 160 colis au centre culturel le 18 décembre 2020 et cite notamment du foie gras et des clémentines parmi les produits.",
+    "sources": [
+      {
+        "url": "https://www.mouries.fr/wp-content/uploads/2023/06/MOURIES-BM18-JANV2021.pdf#page=9",
+        "title": "Bulletin municipal de Mouriès n°18, janvier 2021, p. 9",
+        "publisher": "Commune de Mouriès",
+        "date": null,
+        "locator": "Le compte rendu communal indique le nombre de colis et les produits alimentaires qu’ils contenaient."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Mouriès",
+    "code": "13065",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Ville et CCAS de Mouriès",
+    "title": "Colis de Noël des aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 330,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin municipal de l’hiver 2015 rapporte que 330 colis commandés à des commerces alimentaires locaux par le CCAS ont été remis au centre culturel en fin d’année 2014 par les élus et des bénévoles. Les 160 convives du repas concernent une action distincte.",
+    "sources": [
+      {
+        "url": "https://www.mouries.fr/wp-content/uploads/2023/07/MOURIES-BM3.pdf#page=19",
+        "title": "Bulletin municipal de Mouriès n°3, hiver 2015, p. 19",
+        "publisher": "Commune de Mouriès",
+        "date": null,
+        "locator": "Le bilan de Noël dénombre les colis remis et identifie les fournisseurs locaux, dont un commerce d’alimentation."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

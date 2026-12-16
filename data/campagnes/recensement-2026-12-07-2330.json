@@ -1,0 +1,250 @@
+[
+  {
+    "city": "Marboz",
+    "code": "01232",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Marboz",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 185,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus n’ayant pas participé au repas des seniors",
+    "note": "Distribution le 13 décembre 2025 à la résidence autonomie.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2025/12/14/le-ccas-a-distribue-185-colis-gourmands",
+        "title": "Le CCAS a distribué 185 colis gourmands",
+        "publisher": "Le Progrès",
+        "date": "2025-12-14",
+        "locator": "Le compte rendu confirme 185 colis remis par le CCAS."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Aromas",
+    "code": "39018",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune d’Aromas",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 30,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Aromas et de ses hameaux",
+    "note": "Remise le 17 décembre 2025.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2025/12/20/des-colis-gourmands-pour-les-aines-de-la-commune",
+        "title": "Des colis gourmands pour les aînés de la commune",
+        "publisher": "Le Progrès",
+        "date": "2025-12-20",
+        "locator": "L’introduction confirme les 30 remises par la commune d’Aromas."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Malakoff",
+    "code": "92046",
+    "dept": "92",
+    "region": "Île-de-France",
+    "org": "CCAS de Malakoff",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Le compte rendu indique 200 seniors bénéficiaires ; pas de décompte distinct des colis.",
+    "sources": [
+      {
+        "url": "https://www.malakoff.fr/Statics/pdf/1_A_propos_pdf/Malakoff_infos/2025/malakoffinfos367-fevrier-2025.pdf#page=4",
+        "title": "Malakoff infos n°367, février 2025",
+        "publisher": "Commune de Malakoff",
+        "date": null,
+        "locator": "Le bulletin confirme la remise effective des colis le 4 décembre 2024."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lumbin",
+    "code": "38214",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Lumbin",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 97,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas",
+    "note": "Remise le 13 décembre 2025 au cours d’une matinée organisée par le CCAS.",
+    "sources": [
+      {
+        "url": "https://lumbin.fr/wp-content/uploads/2026/01/Lumbinfo_75_BAT.pdf#page=16",
+        "title": "Lumb’infos n°75, janvier 2026",
+        "publisher": "Commune de Lumbin",
+        "date": null,
+        "locator": "Le bulletin décrit et chiffre les 97 remises."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Isneauville",
+    "code": "76377",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS d’Isneauville",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 510,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 67 ans",
+    "note": "Remises les 17 et 18 décembre 2021.",
+    "sources": [
+      {
+        "url": "https://www.isneauville.fr/wp-content/uploads/2023/03/BULLETIN-N%C2%B092.pdf#page=23",
+        "title": "Bulletin municipal n°92, Colis de Noël 2021",
+        "publisher": "Commune d’Isneauville",
+        "date": null,
+        "locator": "Le bulletin identifie le millésime et indique 510 colis remis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Villers-lès-Luxeuil",
+    "code": "70564",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS et commune de Villers-lès-Luxeuil",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 50,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "Coffrets de produits locaux. Année déterminée par le bilan 2025 et les vœux de janvier 2026 dans le bulletin.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/6c0c64c25bbf124f7b59bc371118e5f0",
+        "title": "Journal de Villers-lès-Luxeuil, bilan 2025",
+        "publisher": "Commune de Villers-lès-Luxeuil",
+        "date": null,
+        "locator": "Le journal municipal indique expressément 50 colis gourmands remis par les élus et le CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Warlus",
+    "code": "62878",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Warlus",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "Remise à domicile le 14 décembre 2024. Le bulletin dénombre 43 foyers visités et non des colis.",
+    "sources": [
+      {
+        "url": "https://warlus.fr/wp-content/uploads/2025/02/Warlus_infos-N%C2%B0-44.pdf#page=1",
+        "title": "Warlus infos n°44, retour sur Noël 2024",
+        "publisher": "Commune de Warlus",
+        "date": "2025-02-03",
+        "locator": "Le bulletin atteste la distribution et présente en photo les coffrets de produits locaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Warlus",
+    "code": "62878",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Warlus",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "Remise à domicile le 13 décembre 2025. La commune dénombre 48 foyers et non des colis.",
+    "sources": [
+      {
+        "url": "https://warlus.fr/2025/12/20/pour-noel-les-aines-et-les-enfants-ont-ete-gates/",
+        "title": "Pour Noël, les aînés et les enfants ont été gâtés",
+        "publisher": "Commune de Warlus",
+        "date": "2025-12-20",
+        "locator": "Le compte rendu municipal atteste les remises et précise que les produits locaux composent de nouveau le colis."
+      }
+    ],
+    "canalRecherche": "publication municipale"
+  }
+]

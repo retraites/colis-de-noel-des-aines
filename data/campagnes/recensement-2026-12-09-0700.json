@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Trémentines",
+    "code": "49355",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Trémentines",
+    "title": "Colis de janvier aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 244,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le repas d’octobre 2020 a été annulé. Les colis avec des produits de commerces locaux ont été remis à la mi-janvier 2021.",
+    "sources": [
+      {
+        "url": "https://trementines.com/wp-content/uploads/2023/09/TREMENTINES-FEV-20213.pdf#page=3",
+        "title": "Vue sur Trémentines n° 58",
+        "publisher": "Commune de Trémentines",
+        "date": "2021-02",
+        "locator": "Colis aux aînés : nombre et remise en janvier, avec présentation du panier."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Achen",
+    "code": "57006",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune d’Achen",
+    "title": "Paniers garnis aux seniors",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 220,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans et résidents des maisons de retraite visitées",
+    "note": "Les élus ont porté environ 220 paniers composés de produits de commerçants locaux début février.",
+    "sources": [
+      {
+        "url": "https://halle-verriere.fr/wp-content/uploads/2022/06/revuedepresse2020.pdf#page=80",
+        "title": "Des colis pour tous les seniors du village",
+        "publisher": "Le Républicain Lorrain",
+        "date": "2021-02-10",
+        "locator": "Article local du 10 février 2021, distribution déjà réalisée et composition des paniers."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Saint-Germain-au-Mont-d'Or",
+    "code": "69207",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Germain-au-Mont-d’Or",
+    "title": "Colis de Noël de produits locaux",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin annonce deux cents colis en titre et confirme que les destinataires ont reçu les paniers ; aucun décompte distinct des retraits et livraisons n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.saintgermainaumontdor.org/pdf/petit_potin/PP_2021-01.pdf#page=2",
+        "title": "Le Petit Potin de janvier 2021",
+        "publisher": "Commune de Saint-Germain-au-Mont-d’Or",
+        "date": "2021-01",
+        "locator": "Rubrique Solidarité : colis aux aînés, livraisons et produits locaux, à distinguer des boîtes solidaires."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Jean-d'Avelanne",
+    "code": "38398",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Jean-d’Avelanne",
+    "title": "Colis gourmands aux seniors",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le compte rendu confirme la distribution de colis gourmands ; le nombre n’est pas précisé dans le passage accessible.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2021/12/21/des-colis-gourmands-distribues-aux-seniors-du-village",
+        "title": "Des colis gourmands distribués aux seniors du village",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2021-12-21",
+        "locator": "Titre du compte rendu et description de l’opération menée par les bénévoles du CCAS."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Chalaines",
+    "code": "55097",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune de Chalaines",
+    "title": "Colis gourmands de fin d’année",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "Le compte rendu de janvier concerne les fêtes de fin d’année 2024 ; il distingue les colis des seniors des étrennes offertes à chaque foyer.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/culture-loisirs/2025/01/12/des-colis-gourmands-pour-les-seniors-et-des-etrennes-pour-chaque-foyer",
+        "title": "Des colis gourmands pour les seniors et des étrennes pour chaque foyer",
+        "publisher": "L’Est Républicain",
+        "date": "2025-01-12",
+        "locator": "Remise des colis de Noël aux plus de 65 ans confirmée par le compte rendu."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

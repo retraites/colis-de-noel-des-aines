@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Loctudy",
+    "code": "29135",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Loctudy",
+    "title": "Colis de gourmandises des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans n’ayant pu prendre part au repas pour raison de santé.",
+    "note": "Le bulletin de février 2026 confirme les remises à domicile avant les fêtes 2025. Il indique 115 colis au moins ; les vœux de janvier font état de 113 colis à domicile et de 65 en établissements. Le total à domicile reste donc non consolidé, et les envois en établissements ne sont pas ajoutés.",
+    "sources": [
+      {
+        "url": "https://www.loctudy.fr/wp-content/uploads/2026/02/Estran-94-Fevrier-2026.pdf#page=8",
+        "title": "L’Estran n°94, février 2026",
+        "publisher": "Ville de Loctudy",
+        "date": null,
+        "locator": "Page 8 : remise effective à domicile de colis de gourmandises avant les fêtes 2025."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Loctudy",
+    "code": "29135",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Loctudy",
+    "title": "Colis gourmands des aînés",
+    "year": 2008,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 210,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans n’ayant pu prendre part au repas pour raison de santé.",
+    "note": "Pour l’édition de l’automne 2008, 210 personnes ont chacune reçu un colis gourmand des membres du CCAS. Les 270 convives du repas au Dourdy sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.loctudy.fr/wp-content/uploads/2019/06/Estran-44.pdf#page=11",
+        "title": "L’Estran n°44, février 2009",
+        "publisher": "Ville de Loctudy",
+        "date": null,
+        "locator": "Page 11, bilan du repas des aînés et des colis aux personnes empêchées."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Feneu",
+    "code": "49135",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "Ville et CCAS de Feneu",
+    "title": "Colis de gourmandises des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers dont un membre a plus de 72 ans.",
+    "note": "Les élus et les membres du CCAS ont remis à domicile, du 5 au 15 janvier 2022, des colis contenant des gâteries préparés avec les commerçants. Cette action remplaçait la galette annulée. Le bulletin ne donne pas le total de remises.",
+    "sources": [
+      {
+        "url": "https://www.feneu.fr/media/bulletin_feneu_janvier_2022__001543200_0953_05022022.pdf#page=4",
+        "title": "Bulletin municipal de Feneu, janvier 2022",
+        "publisher": "Ville de Feneu",
+        "date": null,
+        "locator": "Page 4 : composition gourmande et dates des remises effectives."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Brissac Loire Aubance",
+    "code": "49050",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Brissac Loire Aubance",
+    "title": "Colis alimentaires durant le premier confinement",
+    "year": 2020,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles de la commune bénéficiant de l’aide alimentaire.",
+    "note": "La commune indique que les colis alimentaires du CCAS ont été remis chaque mois pendant le premier confinement. Une vingtaine de familles en ont bénéficié ; le nombre total de colis n’est pas indiqué. Les repas cuisinés en parallèle par un restaurateur sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.brissacloireaubance.fr/medias/2020/06/magazine-BLA-N10.pdf#page=23",
+        "title": "Magazine de Brissac Loire Aubance n°10, dossier Covid-19",
+        "publisher": "Ville de Brissac Loire Aubance",
+        "date": null,
+        "locator": "Page 23 : remises effectuées chaque mois pendant le confinement et bénéficiaires."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

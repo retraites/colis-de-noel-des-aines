@@ -1,0 +1,11 @@
+.gen/
+.wrangler/
+wrangler.local.jsonc
+.dev.vars*
+.env*
+*.log
+*.sqlite*
+*.db
+*.csv
+*.json
+node_modules/

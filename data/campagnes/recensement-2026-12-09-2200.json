@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Mussidan",
+    "code": "24299",
+    "dept": "24",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Mussidan avec la Banque alimentaire Dordogne",
+    "title": "Colis de la banque alimentaire",
+    "year": 2021,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 183,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Mussidan",
+    "note": "Le bilan 2021 recense 183 colis distribués dans un dispositif mensuel au foyer restaurant. Programme distinct de l’aide régionale aux jeunes, mentionnée dans un autre paragraphe.",
+    "sources": [
+      {
+        "url": "https://www.mussidan.fr/wp-content/uploads/2022/03/BM-PDF.pdf#page=3",
+        "title": "Bulletin municipal de Mussidan, rubrique CCAS, « La banque alimentaire »",
+        "publisher": "Ville de Mussidan",
+        "date": null,
+        "locator": "Le bulletin compte les colis remis et précise le partenariat avec la banque alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Panazol",
+    "code": "87114",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Ville et CCAS de Panazol",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Panazolais de 70 ans et plus",
+    "note": "635 colis remis le premier jour, le 15 décembre 2025. Les 1 750 préparés ne sont pas un bilan final : la distribution devait continuer jusqu’au 18 décembre. Dispositif distinct des colis d’aide alimentaire sur demande.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/8906ffdceb5489ebf73ac92daa8c8ee0",
+        "title": "Procès-verbal du conseil municipal du 15 décembre 2025, fin de séance",
+        "publisher": "Ville de Panazol",
+        "date": "2025-12-15",
+        "locator": "Le PV municipal atteste les premières remises et fait état de plats dans les colis des aînés."
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Epagny Metz-Tessy",
+    "code": "74112",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS d’Epagny Metz-Tessy",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 161,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 85 ans et habitants en EHPAD",
+    "note": "Le bilan dénombre 127 colis individuels et 18 colis couples remis à domicile, et 16 colis portés en EHPAD, soit 161 au total. Paniers confectionnés par la Ferme de Chosal.",
+    "sources": [
+      {
+        "url": "https://www.epagnymetztessy.fr/wp-content/uploads/2026/01/Epatessran-janvier26-BD-2.pdf#page=8",
+        "title": "L’Epatess’ran, janvier 2026, p. 8",
+        "publisher": "Commune d’Epagny Metz-Tessy",
+        "date": null,
+        "locator": "Le bulletin confirme les remises et compte les trois formats ou modes de distribution."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Velaux",
+    "code": "13112",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Ville de Velaux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Velauxiens de plus de 80 ans",
+    "note": "La Ville a tenu des permanences du 7 au 18 décembre 2020 pour remettre les colis composés par la Boutique du Moulin. Quelque 450 colis étaient destinés à la campagne, mais le bulletin ne distingue pas le nombre effectivement retiré.",
+    "sources": [
+      {
+        "url": "https://www.velaux.fr/wp-content/uploads/2021/01/velauxien-103_BD.pdf#page=3",
+        "title": "Le Velauxien n° 103, février 2021, « Arrêt sur image »",
+        "publisher": "Ville de Velaux",
+        "date": null,
+        "locator": "Le bulletin revient sur les permanences et les remises de colis alimentaires de décembre 2020."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Condamine",
+    "code": "39162",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Condamine (Jura)",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Condamine",
+    "note": "La presse locale rend compte du portage des colis gourmands par les élus en décembre 2020. Les colis avaient été préparés le 18 décembre ; aucun total vérifié.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/culture-loisirs/2020/12/19/les-aines-ne-sont-pas-oublies",
+        "title": "Les aînés ne sont pas oubliés",
+        "publisher": "Le Progrès",
+        "date": "2020-12-19",
+        "locator": "L’article présente la tournée des élus et qualifie les colis de gourmands. Son lien géographique renvoie à Condamine (Jura), code 39162."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

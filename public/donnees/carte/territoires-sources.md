@@ -1,0 +1,17 @@
+# Territoires des campagnes de Noël
+
+Les contours identifient le ressort de la collectivité organisatrice. Ils ne permettent pas de conclure que des colis ont été remis dans chacune de ses communes. Les fiches de toutes les années utilisent le même fond géographique de 2026.
+
+## Origine et licence
+
+Les quatre géométries proviennent de [Contours administratifs, data.gouv.fr](https://www.data.gouv.fr/datasets/contours-administratifs), millésime 2026, mise à jour du 4 mai 2026, consulté le 13 décembre 2026. Elles sont issues d’ADMIN EXPRESS de l’IGN pour la métropole et des données des [contributeurs d’OpenStreetMap](https://www.openstreetmap.org/copyright) pour Saint-Martin.
+
+L’extrait est diffusé sous [licence Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Les coordonnées des polygones d’origine sont conservées au niveau de généralisation de 100 mètres, en longitude et latitude WGS 84. Les codes du registre servent de clés.
+
+## Sélection des géométries
+
+Le [fichier des départements et collectivités](https://etalab-datasets.geo.data.gouv.fr/contours-administratifs/2026/geojson/departements-100m.geojson.gz) fournit les Bouches-du-Rhône (13, clé CD-13) et Saint-Martin (978, clé CT-978), uniquement dans sa partie française.
+
+Le [fichier des intercommunalités](https://etalab-datasets.geo.data.gouv.fr/contours-administratifs/2026/geojson/epci-100m.geojson.gz) fournit le contour de la [vallée de Chamonix-Mont-Blanc](https://www.insee.fr/fr/metadonnees/geographie/commune/74056-chamonix-mont-blanc) (200023372, clé EPCI-200023372) et celui de [Cap Sizun – Pointe du Raz](https://www.insee.fr/fr/metadonnees/geographie/intercommunalite/242900629-cap-sizun---pointe-du-raz) (242900629, clé CIAS-262904113).
+
+Pour le Cap Sizun, le périmètre est celui de la communauté de communes de rattachement du centre intercommunal d’action sociale, comme l’indique la [chambre régionale des comptes de Bretagne](https://www.ccomptes.fr/fr/publications/centre-intercommunal-daction-sociale-cias-du-cap-sizun-finistere). Les colis recensés pour le CIAS concernent les résidents d’établissements du territoire.

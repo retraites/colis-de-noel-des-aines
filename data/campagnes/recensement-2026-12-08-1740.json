@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saumur",
+    "code": "49328",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Saumur",
+    "title": "Colis alimentaires des fêtes solidaires",
+    "year": 2020,
+    "family": "festif-solidaire",
+    "stage": "distribue",
+    "q": 370,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers saumurois bénéficiaires de l’opération",
+    "note": "Le 10 décembre 2020, 370 colis alimentaires d’une valeur unitaire de 25 € ont été distribués à 327 foyers par le CCAS et ses bénévoles.",
+    "sources": [
+      {
+        "url": "https://www.ville-saumur.fr/actualites/fetes-solidaires-370-colis-distribues",
+        "title": "Fêtes solidaires du CCAS : 370 colis distribués",
+        "publisher": "Ville de Saumur",
+        "date": "2020-12-15",
+        "locator": "La mairie donne la date de remise relative à la publication du mardi 15 décembre et distingue les colis des foyers."
+      }
+    ],
+    "canalRecherche": "Site municipal"
+  },
+  {
+    "city": "Gruchet-le-Valasse",
+    "code": "76329",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS de Gruchet-le-Valasse",
+    "title": "Colis gastronomiques de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants inscrits de 70 ans et plus, et résidents selon le bulletin",
+    "note": "Le bulletin indique que 270 personnes sont venues retirer leur colis en mairie les 12 et 13 décembre. Le bon d’achat joint n’est pas compté comme colis et le total final n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://www.gruchet-le-valasse.fr/wp-content/uploads/2025/01/BULLETIN-1-2025.pdf#page=23",
+        "title": "Bulletin municipal de janvier 2025, rubrique Solidarité",
+        "publisher": "Commune de Gruchet-le-Valasse",
+        "date": "2025-01",
+        "locator": "Le bulletin confirme les retraits en mairie et décrit le contenu sucré d’origine locale."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Gruchet-le-Valasse",
+    "code": "76329",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS de Gruchet-le-Valasse",
+    "title": "Colis gastronomiques de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants inscrits de 70 ans et plus, et résidents selon le bulletin",
+    "note": "Les résidents de Guy de Maupassant ont reçu un colis le 6 décembre. Pour les autres aînés inscrits, la remise a eu lieu les 7 et 8 décembre à la salle Pierre-Meurice. Le bon d’achat est distinct.",
+    "sources": [
+      {
+        "url": "https://www.gruchet-le-valasse.fr/wp-content/uploads/2024/01/BULLETIN-1-2024.pdf#page=27",
+        "title": "Bulletin municipal de janvier 2024, rubrique Solidarité",
+        "publisher": "Commune de Gruchet-le-Valasse",
+        "date": "2024-01",
+        "locator": "Bilan rétrospectif des remises et photographies des colis gastronomiques. Aucun total publié."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Thomery",
+    "code": "77463",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Thomery",
+    "title": "Coffrets gourmands de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors bénéficiaires du CCAS",
+    "note": "Les coffrets ont été remis en mairie le 5 décembre. Aucun décompte publié.",
+    "sources": [
+      {
+        "url": "https://www.thomery.fr/ad_attachment/BM_Thomery/86_bd_mag_thomery_janv_2026.pdf#page=8",
+        "title": "Magazine municipal n° 86, janvier 2026",
+        "publisher": "Commune de Thomery",
+        "date": "2026-01",
+        "locator": "Le retour en images identifie la remise du 5 décembre ; l’agenda municipal de décembre 2025 avait annoncé les coffrets gourmands destinés aux seniors du CCAS."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Mercurey",
+    "code": "71294",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Mercurey",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les élus ont remis des colis comprenant des produits sucrés et salés et du crémant le 23 novembre. Près d’une centaine d’aînés en ont bénéficié, sans décompte distinct de colis.",
+    "sources": [
+      {
+        "url": "https://www.info-chalon.com/articles/2024/11/23/95040/les-elus-de-mercurey-ont-distribue-les-colis-aux-aines-de-la-commune/",
+        "title": "Les élus de Mercurey ont distribué les colis aux aînés de la commune",
+        "publisher": "Info Chalon",
+        "date": "2024-11-23",
+        "locator": "Le reportage relate les remises effectuées dans la matinée et précise le contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

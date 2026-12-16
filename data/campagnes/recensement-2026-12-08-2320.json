@@ -1,0 +1,157 @@
+[
+  {
+    "city": "La Courneuve",
+    "code": "93027",
+    "dept": "93",
+    "region": "Île-de-France",
+    "org": "Ville de La Courneuve",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2012,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Retraités et seniors de la commune.",
+    "note": "Le magazine municipal rapporte plus de 2 000 colis gourmands remis aux seniors pendant les fêtes de décembre 2012. Il ne donne pas de total exact. Cette opération est distincte de l’aide alimentaire du Secours populaire citée dans le même dossier.",
+    "sources": [
+      {
+        "url": "https://www.lacourneuve.fr/sites/default/files/publications/pdf/2020/REGARDS%20372%20Bdef.pdf#page=8",
+        "title": "Regards n°372",
+        "publisher": "Ville de La Courneuve",
+        "date": "2012-12-20",
+        "locator": "Page 8 du numéro daté de décembre 2012 : plus de 2 000 colis gourmands offerts."
+      }
+    ],
+    "canalRecherche": "Magazine municipal"
+  },
+  {
+    "city": "Yffiniac",
+    "code": "22389",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune et CCAS d’Yffiniac",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 300,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans n’ayant pas pu participer au repas du CCAS.",
+    "note": "Le bulletin municipal confirme 300 paniers remis par les élus autour de Noël 2021. Préparés par des producteurs locaux, ils contenaient notamment des chocolats, galettes bretonnes et terrines.",
+    "sources": [
+      {
+        "url": "https://www.yffiniac.bzh/wp-content/uploads/2022/01/Sillon-Janvier-2022-1.pdf#page=6",
+        "title": "Le Sillon, janvier 2022",
+        "publisher": "Commune d’Yffiniac",
+        "date": "2022-01",
+        "locator": "Page 6 : quantité remise, distribution par les élus et composition."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Georges-les-Bains",
+    "code": "07240",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Georges-les-Bains",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le reportage du 12 décembre atteste le début des remises par les élus et le CCAS. Le total remis n’est pas indiqué dans l’extrait public.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2020/12/12/la-distribution-des-colis-gourmands-a-debute",
+        "title": "La distribution des colis gourmands a débuté",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-12",
+        "locator": "Titre et légende : distribution commencée, caractère gourmand, CCAS et élus mobilisés."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  },
+  {
+    "city": "Veauchette",
+    "code": "42324",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Veauchette",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans, y compris les habitants en EHPAD.",
+    "note": "Le reportage atteste la remise de coffrets gourmands lors de deux permanences. Le titre mentionne 83 coffrets, le texte recense 37 couples et 43 personnes seules et évoque cinq résidents en EHPAD, sans expliquer comment les décomptes s’articulent. Pas de total consolidé retenu.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/politique/2025/12/25/83-coffrets-gourmands-pour-les-aines",
+        "title": "83 coffrets gourmands pour les aînés",
+        "publisher": "Le Progrès",
+        "date": "2025-12-25",
+        "locator": "Paragraphe décrivant les coffrets remis, les permanences et les décomptes."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  },
+  {
+    "city": "Tresserve",
+    "code": "73300",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Tresserve",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le reportage du 23 décembre 2019 confirme le début de la remise de coffrets gourmands, après le repas des anciens. Le nombre remis n’est pas indiqué dans l’extrait public.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/edition-chambery-aix-les-bains/2019/12/23/les-coffrets-gourmands-distribues-aux-aines",
+        "title": "Les coffrets gourmands distribués aux aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2019-12-23",
+        "locator": "Titre et légende d’une remise déjà effectuée, chapeau indiquant la distribution en cours."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  }
+]

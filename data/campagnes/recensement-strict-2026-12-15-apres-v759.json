@@ -1,0 +1,64 @@
+[
+  {
+    "city": "Saulxures-lès-Nancy",
+    "code": "54495",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "CCAS de Saulxures-lès-Nancy",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés concernés par l’annulation des activités ; âge minimal non indiqué dans le bilan.",
+    "note": "Les membres du CCAS se sont déplacés pour remettre les colis de Noël. Le reportage indique que 80 personnes ont reçu un sac contenant un repas complet à emporter, sans décompte distinct des colis ni date exacte. Il ne s’agissait pas d’un repas collectif.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/culture-loisirs/2020/12/23/80",
+        "title": "Le chiffre : Saulxures-lès-Nancy, 80",
+        "publisher": "L’Est Républicain",
+        "date": "2020-12-23",
+        "locator": "Article du 23 décembre 2020, bilan de la remise des colis de Noël."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Saint-Vit",
+    "code": "25527",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Saint-Vit",
+    "title": "Corbeilles de fruits de Noël remises à des aînés en EHPAD",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de l’EHPAD Les Jardins d’Athena, pour les corbeilles de fruits.",
+    "note": "Des représentantes du CCAS ont remis à l’occasion de la fête de Noël des corbeilles de fruits frais aux résidents de l’EHPAD. Le nombre de corbeilles n’est pas publié. Les colis remis à domicile aux personnes de 90 ans et plus sont distincts et leur composition n’est pas établie.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/culture-loisirs/2022/12/26/doubs-les-fetes-de-noel-des-aines",
+        "title": "Doubs : les joyeuses agapes des aînés",
+        "publisher": "L’Est Républicain",
+        "date": "2022-12-26",
+        "locator": "Galerie du 26 décembre 2022, légende Saint-Vit (5/21)."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  }
+]

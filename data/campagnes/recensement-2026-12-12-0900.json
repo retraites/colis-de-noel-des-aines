@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Erre",
+    "code": "59203",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS d’Erre",
+    "title": "Colis alimentaires de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Erre",
+    "note": "Plus de 265 colis ont été remis le 18 décembre. Le bulletin montre les produits alimentaires dans un colis ouvert ; aucun total exact indiqué.",
+    "sources": [
+      {
+        "url": "https://www.mairieerre.com/app/download/33308544/Janvier%2B2022.pdf#page=17",
+        "title": "La Vie Erroise, janvier 2022, p. 17",
+        "publisher": "Commune d’Erre",
+        "date": "2022-01",
+        "locator": "Le bilan municipal et ses illustrations attestent les remises et le contenu du colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Erre",
+    "code": "59203",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune d’Erre",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Erre",
+    "note": "La rétrospective communale confirme la remise du colis gourmand et festif lors des fêtes de décembre 2023. Les présents des enfants sont distincts et le total des colis n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://www.mairieerre.com/app/download/34635307/Mars%2B2024.pdf#page=15",
+        "title": "La Vie Erroise n°100, mars 2024, p. 14",
+        "publisher": "Commune d’Erre",
+        "date": "2024-03",
+        "locator": "Le bulletin municipal confirme la remise des colis gourmands aux aînés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Gravelines",
+    "code": "59273",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Ville de Gravelines",
+    "title": "Cabas garnis de Noël des aînés",
+    "year": 2011,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Gravelines, dont les 80 ans et plus à domicile",
+    "note": "Le magazine municipal annonce plus de 2 000 colis distribués. Il détaille 360 remises à domicile et 1 573 aux points de distribution, puis distingue 158 cadeaux en établissement et les colis à d’autres publics. Cabas avec terrines, vin et chocolat ; boîte en plus pour les plus âgés, non additionnée au total.",
+    "sources": [
+      {
+        "url": "https://www.ville-gravelines.fr/sites/default/files/grav_mag117.pdf#page=6",
+        "title": "Gravelines Mag n°117, p. 5",
+        "publisher": "Ville de Gravelines",
+        "date": "2012-01",
+        "locator": "Le bilan municipal de Noël 2011 confirme les remises effectives et précise le contenu gourmand du cabas."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bouafles",
+    "code": "27097",
+    "dept": "27",
+    "region": "Normandie",
+    "org": "Commission d’action sociale et commune de Bouafles",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 65 ans et plus absents du repas ou ne pouvant se déplacer",
+    "note": "Des coffrets avec terrines, navarin, biscuits, chocolats et vin ont été remis à domicile le 14 décembre 2024. Un repas était proposé séparément en octobre ; aucun total des coffrets.",
+    "sources": [
+      {
+        "url": "https://panneau-pocket.s3.gra.perf.cloud.ovh.net/source/sign_pdf/11857284567d015c70ee415.96397332-1741690311.pdf#page=7",
+        "title": "L’Écho de Bouafles, février 2025, pp. 7–8",
+        "publisher": "Commune de Bouafles",
+        "date": "2025-02",
+        "locator": "Le bilan municipal décrit la tournée et détaille les produits remis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Montendre",
+    "code": "17240",
+    "dept": "17",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Montendre",
+    "title": "Paniers gourmands d’hiver des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 197,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus inscrits à Montendre, Chardes et Vallet",
+    "note": "Les élus ont remis à domicile fin février 117 colis individuels et 80 doubles, soit 197 colis. Les paniers contenaient des sucreries, des conserves salées et du vin, en remplacement du repas du CCAS annulé. Chardes et Vallet sont des communes associées et ne sont pas recomptées.",
+    "sources": [
+      {
+        "url": "https://www.ville-montendre.fr/sites/ville-montendre.fr/files/bulletins-municipaux/bm_n_2_avril_2022_version_web.pdf#page=9",
+        "title": "Bulletin municipal n°2, avril 2022, p. 9",
+        "publisher": "Ville de Montendre",
+        "date": "2022-04",
+        "locator": "Bilan municipal : remises à domicile fin février et total par formule."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Pleumeur-Gautier",
+    "code": "22199",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune de Pleumeur-Gautier et commission communale d’aide sociale",
+    "title": "Colis de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 150,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 75 ans et plus, à domicile ou en établissement",
+    "note": "Le bulletin confirme 150 colis effectivement remis le 15 décembre 2018. Ils contenaient notamment des chocolats et des madeleines.",
+    "sources": [
+      {
+        "url": "https://www.pleumeur-gautier.bzh/IMG/pdf/bulletin-n35-janvier_2019.pdf#page=17",
+        "title": "Bulletin municipal n°35, janvier 2019, p. 17",
+        "publisher": "Commune de Pleumeur-Gautier",
+        "date": "2019-01",
+        "locator": "Le bulletin indique les remises, le nombre exact, l’organisateur et le contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Dompaire",
+    "code": "88151",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "CCAS de Dompaire et bénévoles",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 70 ans absentes au repas des aînés",
+    "note": "Dans la rubrique Dompaire, le bilan de janvier indique que le CCAS et des bénévoles ont distribué 69 sacs garnis de douceurs. La ventilation entre communes n’est pas donnée dans cet extrait ; le total n’est pas imputé à Dompaire seul.",
+    "sources": [
+      {
+        "url": "https://www.dompaire.fr/UserFiles/File/bulletins-mensuels/bulletin-janvier-bat.pdf#page=8",
+        "title": "Bulletin commun de janvier 2023, p. 8",
+        "publisher": "Communes de Dompaire et Madonne-et-Lamerey",
+        "date": "2023-01",
+        "locator": "Le bulletin annuel 2022 confirme les remises alimentaires ; le bulletin commun de janvier en précise la nature et les bénéficiaires."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Argenton-sur-Creuse",
+    "code": "36006",
+    "dept": "36",
+    "region": "Centre-Val de Loire",
+    "org": "Commune et CCAS d’Argenton-sur-Creuse",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 675,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 70 ans et plus",
+    "note": "La mairie et le CCAS ont distribué les colis durant la première quinzaine de décembre 2023. Le bulletin indique 675 colis composés de produits d’artisans locaux, dont chocolats, gâteaux et vins.",
+    "sources": [
+      {
+        "url": "https://www.argentonsurcreuse.fr/wp-content/uploads/2024/08/BM25_fevrier_2024.pdf#page=4",
+        "title": "Bulletin municipal n°25, février 2024, p. 4",
+        "publisher": "Commune d’Argenton-sur-Creuse",
+        "date": "2024-02",
+        "locator": "Le bilan municipal indique la période, le nombre de colis et leur composition."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Le Theil-de-Bretagne",
+    "code": "35333",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "CCAS du Theil-de-Bretagne",
+    "title": "Colis du Nouvel An des seniors",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 77 ans et plus",
+    "note": "Le 5 janvier 2023, le CCAS a distribué des colis comprenant un ballotin de chocolat et une galette briochée, préparés par la boulangerie locale. Aucun total n’est indiqué dans cette rubrique.",
+    "sources": [
+      {
+        "url": "https://letheildebretagne.fr/sites/letheildebretagne.fr/IMG/pdf/bulletin_2023.pdf#page=9",
+        "title": "Bulletin municipal 2023, p. 9",
+        "publisher": "Commune du Theil-de-Bretagne",
+        "date": "2023",
+        "locator": "La rétrospective municipale date et décrit les remises et précise la composition."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bléré",
+    "code": "37027",
+    "dept": "37",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Bléré",
+    "title": "Distribution régulière de colis alimentaires",
+    "year": 2025,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers orientés par les services sociaux",
+    "note": "Le procès-verbal de décembre 2025 décrit des distributions de colis alimentaires les premier et troisième vendredis du mois, organisées par le CCAS de Bléré. Il ne chiffre pas les colis de l’année. Chenonceaux participe à la convention, sans remise à une famille de cette commune attestée dans ce bilan.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/772657267589893d05d97662f533b115",
+        "title": "Procès-verbal du 2 décembre 2025, convention de mutualisation",
+        "publisher": "Commune de Chenonceaux",
+        "date": "2025-12-02",
+        "locator": "Le procès-verbal décrit le service en fonctionnement et identifie l’organisateur effectif."
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  }
+]

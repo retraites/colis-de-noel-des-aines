@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Ménil-la-Tour",
+    "code": "54360",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Ménil-la-Tour",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "51 personnes ont reçu des gourmandises salées et sucrées de Lorraine. Le nombre de colis physiques n’est pas publié séparément ; l’édition de 2025 est déjà au registre.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2021/12/28/un-noel-tout-en-douceurs",
+        "title": "Un Noël tout en douceurs",
+        "publisher": "L’Est Républicain",
+        "date": "2021-12-28",
+        "locator": "Le reportage constate des visites de remise et décrit les produits reçus."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Fossoy",
+    "code": "02328",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Fossoy",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 65 ans et plus inscrites sur la liste électorale de Fossoy",
+    "note": "Le 21 novembre 2020, remise de paniers gourmands ou de bons d’achat après l’annulation du repas. Le choix du bon en commerces à Crézancy ne signifie pas que Crézancy a organisé la distribution. Aucun total de colis publié.",
+    "sources": [
+      {
+        "url": "https://www.communedefossoy.fr/IMG/pdf/bulletin_dec_2020.pdf#page=7",
+        "title": "Bulletin municipal de Fossoy, décembre 2020, p. 7",
+        "publisher": "Commune de Fossoy",
+        "date": "2020-12",
+        "locator": "Le bulletin constate la distribution et montre le panier composé de produits alimentaires."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Fontaine-Française",
+    "code": "21277",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Fontaine-Française et comité du Panier de Noël",
+    "title": "Colis de Noël des aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 58,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne souhaitant pas participer au repas de fin d’année",
+    "note": "58 colis effectivement remis par le comité grâce au financement communal. Chacun associait une boîte de chocolats et un bon d’achat, qui ne constitue pas un second colis.",
+    "sources": [
+      {
+        "url": "https://remydelavingeanneblog.home.blog/2016/12/16/58-colis-distribues-pour-les-aines-a-fontaine-francaise/",
+        "title": "58 colis distribués pour les aînés à Fontaine-Française",
+        "publisher": "Mythes au logis, chronique locale",
+        "date": "2016-12-16",
+        "locator": "La chronique locale datée indique le nombre remis et décrit la boîte de chocolats avec le bon d’achat."
+      }
+    ],
+    "canalRecherche": "Chronique locale"
+  },
+  {
+    "city": "Anzin-Saint-Aubin",
+    "code": "62037",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune d’Anzin-Saint-Aubin",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis plutôt que le repas",
+    "note": "Plus de 100 colis effectivement remis au début du mois de décembre 2024. Le total exact n’est pas publié, et les 250 colis d’un autre bilan concernent l’édition 2023.",
+    "sources": [
+      {
+        "url": "https://www.ville-anzin-saint-aubin.fr/wp-content/uploads/2025/01/DASA-n%C2%B0131-vdef-web.pdf#page=12",
+        "title": "DASA n°131, rétrospective, p. 12",
+        "publisher": "Commune d’Anzin-Saint-Aubin",
+        "date": "2025-01",
+        "locator": "La rétrospective identifie le colis gourmand et confirme un bilan de plus de cent remises."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Aubin-lès-Elbeuf",
+    "code": "76561",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Ville de Saint-Aubin-lès-Elbeuf",
+    "title": "Colis de Noël des aînés",
+    "year": 2005,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les colis de produits du terroir ont été remis lors du goûter du 10 décembre 2005. Le chiffre de 432 concerne les participants au goûter ; les colis de confiseries en maison de retraite étaient annoncés séparément.",
+    "sources": [
+      {
+        "url": "https://www.ville-saint-aubin-les-elbeuf.fr/07-Actuacite/Actua43.pdf#page=8",
+        "title": "Actua Cité n°43, janvier 2006, p. 8",
+        "publisher": "Ville de Saint-Aubin-lès-Elbeuf",
+        "date": "2006-01",
+        "locator": "Le bulletin relate la remise effective des colis de terroir lors du goûter."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

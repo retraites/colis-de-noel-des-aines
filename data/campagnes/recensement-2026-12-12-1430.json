@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Villiers-en-Désœuvre",
+    "code": "27696",
+    "dept": "27",
+    "region": "Normandie",
+    "org": "Commune de Villiers-en-Désœuvre",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "En remplacement du repas prévu habituellement le 11 novembre, la mairie confirme avoir distribué des colis de produits locaux pour Noël. Aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://www.mairievilliersendesoeuvre.fr/Mairie/Bulletins_Municipaux/2021-01_Bulletins_Municipaux.html",
+        "title": "Bulletin municipal de janvier 2021",
+        "publisher": "Commune de Villiers-en-Désœuvre",
+        "date": "2021-01",
+        "locator": "Éditorial municipal : remise et nature alimentaire."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Germain-sur-Avre",
+    "code": "27548",
+    "dept": "27",
+    "region": "Normandie",
+    "org": "Commune de Saint-Germain-sur-Avre",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin indique que les aînés ont reçu un colis pour agrémenter leurs repas de fête. Le Foyer rural a participé à l’achat ; pas de total indiqué.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/15e13f1b40f02e54d6e3441ffb0846e6",
+        "title": "Mon Village, n° 27, quatrième trimestre 2016, p. 4",
+        "publisher": "Commune de Saint-Germain-sur-Avre",
+        "date": "2017-01-18",
+        "locator": "Bulletin municipal rétrospectif de fin 2016, rubrique colis des aînés."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Germain-sur-Avre",
+    "code": "27548",
+    "dept": "27",
+    "region": "Normandie",
+    "org": "Commune de Saint-Germain-sur-Avre",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les conseillers municipaux ont distribué les colis pour agrémenter les repas de fin d’année, avec un soutien du Foyer rural. Pas de quantité indiquée.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/4013c70d498d3cf10d2ff50861e13f22",
+        "title": "Mon Village, n° 35, quatrième trimestre 2018",
+        "publisher": "Commune de Saint-Germain-sur-Avre",
+        "date": "2018-12-28",
+        "locator": "Le bulletin de fin 2018 confirme la remise et l’usage alimentaire du cadeau."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Rieux",
+    "code": "60539",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Commune de Rieux",
+    "title": "Colis de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Rieux (Oise)",
+    "note": "La gazette de janvier 2019 confirme les remises de fin 2018 et présente en photo une caisse garnie de produits alimentaires. Pas de quantité indiquée.",
+    "sources": [
+      {
+        "url": "https://mairie-rieux.fr/oise/wp-content/uploads/2019/03/gazette-rieux-13.pdf#page=6",
+        "title": "La Gazette Riolenne, janvier 2019, p. 6",
+        "publisher": "Commune de Rieux (Oise)",
+        "date": "2019-01",
+        "locator": "Bilan municipal et photo du contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Rieux",
+    "code": "60539",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Commune de Rieux",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Rieux (Oise)",
+    "note": "Le bulletin confirme la distribution le 17 décembre 2023 et montre le contenu alimentaire, notamment des bocaux et friandises. Pas de quantité indiquée.",
+    "sources": [
+      {
+        "url": "https://mairie-rieux.fr/oise/wp-content/uploads/2024/01/gazette-rieux-26.pdf#page=14",
+        "title": "La Gazette Riolenne, n° 26, janvier 2024, p. 14",
+        "publisher": "Commune de Rieux (Oise)",
+        "date": "2024-01",
+        "locator": "Bilan municipal avec date, photo de la distribution et contenu des colis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

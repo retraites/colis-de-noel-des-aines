@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Moncoutant-sur-Sèvre",
+    "code": "79179",
+    "dept": "79",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Moncoutant-sur-Sèvre",
+    "title": "Colis de fin d’année de produits locaux",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas pu prendre part aux repas des aînés",
+    "note": "La lettre municipale de janvier 2025 atteste la remise de colis de produits locaux en fin d’année 2024. Les créations des élèves complétaient le colis ; aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://www.moncoutantsursevre.fr/medias/2025/01/Lettre-info-n6-web.pdf#page=1",
+        "title": "Lettre info, janvier 2025, n° 6",
+        "publisher": "Commune de Moncoutant-sur-Sèvre",
+        "date": "2025-01",
+        "locator": "Page 1, rubrique Distribution des colis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Barby",
+    "code": "73030",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Barby",
+    "title": "Colis gourmands de Noël",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 75 ans de la commune",
+    "note": "Remis le 16 décembre par les élus et le conseil municipal des jeunes. Aucun total dans les sources consultées.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/environnement/2023/12/18/c-etait-noel-avant-l-heure-pour-les-aines-de-la-commune",
+        "title": "C’était Noël avant l’heure pour les aînés de la commune",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2023-12-18",
+        "locator": "Article du 18 décembre, recoupé avec le procès-verbal communal du 18 décembre, p. 14."
+      }
+    ],
+    "canalRecherche": "Presse locale et procès-verbal municipal"
+  },
+  {
+    "city": "Saint-Montan",
+    "code": "07279",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Montan",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 70 ans inscrites sur les listes électorales communales",
+    "note": "Le reportage de décembre atteste la remise des colis gourmands, proposée en alternative au repas. Les 97 personnes mentionnées ont pris le repas, pas le colis.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2023/12/17/c-etait-le-noel-des-aines",
+        "title": "C’était le Noël des aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2023-12-17",
+        "locator": "Légende et extrait de l’article : remise et attribution au CCAS."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Bagard",
+    "code": "30027",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Bagard",
+    "title": "Paniers gourmands de fin d’année",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 200,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ayant choisi le panier plutôt que le repas",
+    "note": "200 paniers gourmands remis à domicile par l’équipe municipale et le CCAS en décembre 2023. Les 12 cadeaux bien-être en EHPAD sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.ales.fr/wp-content/uploads/2024/01/journal-ales-agglo-n118-fevrier-2024.pdf#page=15",
+        "title": "Le Journal d’Alès Agglomération n° 118, février 2024",
+        "publisher": "Alès Agglomération",
+        "date": "2024-02",
+        "locator": "Page 15, section Bagard : 200 paniers effectivement distribués."
+      }
+    ],
+    "canalRecherche": "Bulletin intercommunal"
+  },
+  {
+    "city": "Saint-Agnant",
+    "code": "17308",
+    "dept": "17",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Saint-Agnant",
+    "title": "Colis gourmands des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas communal",
+    "note": "Des bénévoles ont distribué les colis les 14 et 15 décembre 2022. Le bulletin ne donne pas de quantité.",
+    "sources": [
+      {
+        "url": "https://www.saint-agnant.fr/wp-content/uploads/2024/01/StA-Bulletin-0123-BD.pdf#page=4",
+        "title": "Saint-Agnant MAG n° 5, janvier 2023",
+        "publisher": "Commune de Saint-Agnant",
+        "date": "2023-01",
+        "locator": "Page 4, Colis gourmands aux aînés : remises les 14 et 15 décembre."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

@@ -1,0 +1,885 @@
+[
+  {
+    "city": "Brive-la-Gaillarde",
+    "code": "19031",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "year": 2009,
+    "org": "CCAS de Brive-la-Gaillarde",
+    "title": "Colis de Noël des aînés",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 3332,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Brive-la-Gaillarde.",
+    "note": "Coût annuel de l’action indiqué par le CCAS. Le personnel extérieur commun aux repas et aux colis figure déjà dans le budget d’animation. Le rapport ne ventile pas ces charges.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/EzPublish/JF00150458_JF_INTERNET1.pdf#page=42",
+        "title": "Contrôle du centre communal d’action sociale de Brive-la-Gaillarde",
+        "publisher": "Chambre régionale des comptes du Centre, Limousin",
+        "date": "2015-04-28",
+        "locator": "Tableau 36, ligne « Colis de Noël », p. 43 imprimée (p. 42 du PDF). Le tableau 37 précise le périmètre des charges de personnel."
+      }
+    ]
+  },
+  {
+    "city": "Brive-la-Gaillarde",
+    "code": "19031",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "year": 2010,
+    "org": "CCAS de Brive-la-Gaillarde",
+    "title": "Colis de Noël des aînés",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 4752,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Brive-la-Gaillarde.",
+    "note": "Coût annuel de l’action indiqué par le CCAS. Le personnel extérieur commun aux repas et aux colis figure déjà dans le budget d’animation. Le rapport ne ventile pas ces charges.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/EzPublish/JF00150458_JF_INTERNET1.pdf#page=42",
+        "title": "Contrôle du centre communal d’action sociale de Brive-la-Gaillarde",
+        "publisher": "Chambre régionale des comptes du Centre, Limousin",
+        "date": "2015-04-28",
+        "locator": "Tableau 36, ligne « Colis de Noël », p. 43 imprimée (p. 42 du PDF). Le tableau 37 précise le périmètre des charges de personnel."
+      }
+    ]
+  },
+  {
+    "city": "Brive-la-Gaillarde",
+    "code": "19031",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "year": 2011,
+    "org": "CCAS de Brive-la-Gaillarde",
+    "title": "Colis de Noël des aînés",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 5520,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Brive-la-Gaillarde.",
+    "note": "Coût annuel de l’action indiqué par le CCAS. Le personnel extérieur commun aux repas et aux colis figure déjà dans le budget d’animation. Le rapport ne ventile pas ces charges.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/EzPublish/JF00150458_JF_INTERNET1.pdf#page=42",
+        "title": "Contrôle du centre communal d’action sociale de Brive-la-Gaillarde",
+        "publisher": "Chambre régionale des comptes du Centre, Limousin",
+        "date": "2015-04-28",
+        "locator": "Tableau 36, ligne « Colis de Noël », p. 43 imprimée (p. 42 du PDF). Le tableau 37 précise le périmètre des charges de personnel."
+      }
+    ]
+  },
+  {
+    "city": "Brive-la-Gaillarde",
+    "code": "19031",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "year": 2012,
+    "org": "CCAS de Brive-la-Gaillarde",
+    "title": "Colis de Noël des aînés",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 6448,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Brive-la-Gaillarde.",
+    "note": "Coût annuel de l’action indiqué par le CCAS. Le personnel extérieur commun aux repas et aux colis figure déjà dans le budget d’animation. Le rapport ne ventile pas ces charges.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/EzPublish/JF00150458_JF_INTERNET1.pdf#page=42",
+        "title": "Contrôle du centre communal d’action sociale de Brive-la-Gaillarde",
+        "publisher": "Chambre régionale des comptes du Centre, Limousin",
+        "date": "2015-04-28",
+        "locator": "Tableau 36, ligne « Colis de Noël », p. 43 imprimée (p. 42 du PDF). Le tableau 37 précise le périmètre des charges de personnel."
+      }
+    ]
+  },
+  {
+    "city": "Brive-la-Gaillarde",
+    "code": "19031",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "year": 2013,
+    "org": "CCAS de Brive-la-Gaillarde",
+    "title": "Colis de Noël des aînés",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 8250,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Brive-la-Gaillarde.",
+    "note": "Coût annuel de l’action indiqué par le CCAS. Le personnel extérieur commun aux repas et aux colis figure déjà dans le budget d’animation. Le rapport ne ventile pas ces charges.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/EzPublish/JF00150458_JF_INTERNET1.pdf#page=42",
+        "title": "Contrôle du centre communal d’action sociale de Brive-la-Gaillarde",
+        "publisher": "Chambre régionale des comptes du Centre, Limousin",
+        "date": "2015-04-28",
+        "locator": "Tableau 36, ligne « Colis de Noël », p. 43 imprimée (p. 42 du PDF). Le tableau 37 précise le périmètre des charges de personnel."
+      }
+    ]
+  },
+  {
+    "city": "Douai",
+    "code": "59178",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "year": 2009,
+    "org": "CCAS de Douai",
+    "title": "Colis de Noël des seniors",
+    "q": 5000,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 49779,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": 9.96,
+    "unitKind": "estime",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de Douai.",
+    "note": "Le tableau du CCAS publie séparément le coût total et le montant moyen par colis pour chaque public. Le montant unitaire repris ici est cette moyenne publiée.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/EzPublish/NPR201511.pdf#page=10",
+        "title": "Contrôle du centre communal d’action sociale de Douai, exercices 2009 et suivants",
+        "publisher": "Chambre régionale des comptes de Nord-Pas-de-Calais, Picardie",
+        "date": "2014-12-09",
+        "locator": "P. 10, section sur les prestations en nature, tableau des quantités, des montants totaux et moyens par public."
+      }
+    ]
+  },
+  {
+    "city": "Douai",
+    "code": "59178",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "year": 2010,
+    "org": "CCAS de Douai",
+    "title": "Colis de Noël des seniors",
+    "q": 4650,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 52316,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": 11.25,
+    "unitKind": "estime",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de Douai.",
+    "note": "Le tableau du CCAS publie séparément le coût total et le montant moyen par colis pour chaque public. Le montant unitaire repris ici est cette moyenne publiée. En 2010, les trois lignes totalisent 81 417 €, alors que le total imprimé est de 81 066 €. L’écart de 351 € correspond à la ligne des personnes sans domicile.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/EzPublish/NPR201511.pdf#page=10",
+        "title": "Contrôle du centre communal d’action sociale de Douai, exercices 2009 et suivants",
+        "publisher": "Chambre régionale des comptes de Nord-Pas-de-Calais, Picardie",
+        "date": "2014-12-09",
+        "locator": "P. 10, section sur les prestations en nature, tableau des quantités, des montants totaux et moyens par public."
+      }
+    ]
+  },
+  {
+    "city": "Douai",
+    "code": "59178",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "year": 2011,
+    "org": "CCAS de Douai",
+    "title": "Colis de Noël des seniors",
+    "q": 5150,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 58864,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": 11.43,
+    "unitKind": "estime",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de Douai.",
+    "note": "Le tableau du CCAS publie séparément le coût total et le montant moyen par colis pour chaque public. Le montant unitaire repris ici est cette moyenne publiée.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/EzPublish/NPR201511.pdf#page=10",
+        "title": "Contrôle du centre communal d’action sociale de Douai, exercices 2009 et suivants",
+        "publisher": "Chambre régionale des comptes de Nord-Pas-de-Calais, Picardie",
+        "date": "2014-12-09",
+        "locator": "P. 10, section sur les prestations en nature, tableau des quantités, des montants totaux et moyens par public."
+      }
+    ]
+  },
+  {
+    "city": "Douai",
+    "code": "59178",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "year": 2012,
+    "org": "CCAS de Douai",
+    "title": "Colis de Noël des seniors",
+    "q": 5150,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 57793,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": 11.22,
+    "unitKind": "estime",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de Douai.",
+    "note": "Le tableau du CCAS publie séparément le coût total et le montant moyen par colis pour chaque public. Le montant unitaire repris ici est cette moyenne publiée.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/EzPublish/NPR201511.pdf#page=10",
+        "title": "Contrôle du centre communal d’action sociale de Douai, exercices 2009 et suivants",
+        "publisher": "Chambre régionale des comptes de Nord-Pas-de-Calais, Picardie",
+        "date": "2014-12-09",
+        "locator": "P. 10, section sur les prestations en nature, tableau des quantités, des montants totaux et moyens par public."
+      }
+    ]
+  },
+  {
+    "city": "Douai",
+    "code": "59178",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "year": 2013,
+    "org": "CCAS de Douai",
+    "title": "Colis de Noël des seniors",
+    "q": 5000,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 61317,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": 12.26,
+    "unitKind": "estime",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de Douai.",
+    "note": "Le tableau du CCAS publie séparément le coût total et le montant moyen par colis pour chaque public. Le montant unitaire repris ici est cette moyenne publiée.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/EzPublish/NPR201511.pdf#page=10",
+        "title": "Contrôle du centre communal d’action sociale de Douai, exercices 2009 et suivants",
+        "publisher": "Chambre régionale des comptes de Nord-Pas-de-Calais, Picardie",
+        "date": "2014-12-09",
+        "locator": "P. 10, section sur les prestations en nature, tableau des quantités, des montants totaux et moyens par public."
+      }
+    ]
+  },
+  {
+    "city": "Douai",
+    "code": "59178",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "year": 2009,
+    "org": "CCAS de Douai",
+    "title": "Colis de Noël des allocataires du RSA",
+    "q": 1712,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 26740,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": 15.62,
+    "unitKind": "estime",
+    "unitTax": null,
+    "eligibility": "Allocataires du revenu de solidarité active suivis par le CCAS.",
+    "note": "Le tableau du CCAS publie séparément le coût total et le montant moyen par colis pour chaque public. Le montant unitaire repris ici est cette moyenne publiée.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/EzPublish/NPR201511.pdf#page=10",
+        "title": "Contrôle du centre communal d’action sociale de Douai, exercices 2009 et suivants",
+        "publisher": "Chambre régionale des comptes de Nord-Pas-de-Calais, Picardie",
+        "date": "2014-12-09",
+        "locator": "P. 10, section sur les prestations en nature, tableau des quantités, des montants totaux et moyens par public."
+      }
+    ],
+    "family": "festif-solidaire"
+  },
+  {
+    "city": "Douai",
+    "code": "59178",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "year": 2010,
+    "org": "CCAS de Douai",
+    "title": "Colis de Noël des allocataires du RSA",
+    "q": 2000,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 28750,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": 14.38,
+    "unitKind": "estime",
+    "unitTax": null,
+    "eligibility": "Allocataires du revenu de solidarité active suivis par le CCAS.",
+    "note": "Le tableau du CCAS publie séparément le coût total et le montant moyen par colis pour chaque public. Le montant unitaire repris ici est cette moyenne publiée. En 2010, les trois lignes totalisent 81 417 €, alors que le total imprimé est de 81 066 €. L’écart de 351 € correspond à la ligne des personnes sans domicile.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/EzPublish/NPR201511.pdf#page=10",
+        "title": "Contrôle du centre communal d’action sociale de Douai, exercices 2009 et suivants",
+        "publisher": "Chambre régionale des comptes de Nord-Pas-de-Calais, Picardie",
+        "date": "2014-12-09",
+        "locator": "P. 10, section sur les prestations en nature, tableau des quantités, des montants totaux et moyens par public."
+      }
+    ],
+    "family": "festif-solidaire"
+  },
+  {
+    "city": "Douai",
+    "code": "59178",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "year": 2011,
+    "org": "CCAS de Douai",
+    "title": "Colis de Noël des allocataires du RSA",
+    "q": 2000,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 24958,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": 12.48,
+    "unitKind": "estime",
+    "unitTax": null,
+    "eligibility": "Allocataires du revenu de solidarité active suivis par le CCAS.",
+    "note": "Le tableau du CCAS publie séparément le coût total et le montant moyen par colis pour chaque public. Le montant unitaire repris ici est cette moyenne publiée.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/EzPublish/NPR201511.pdf#page=10",
+        "title": "Contrôle du centre communal d’action sociale de Douai, exercices 2009 et suivants",
+        "publisher": "Chambre régionale des comptes de Nord-Pas-de-Calais, Picardie",
+        "date": "2014-12-09",
+        "locator": "P. 10, section sur les prestations en nature, tableau des quantités, des montants totaux et moyens par public."
+      }
+    ],
+    "family": "festif-solidaire"
+  },
+  {
+    "city": "Douai",
+    "code": "59178",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "year": 2012,
+    "org": "CCAS de Douai",
+    "title": "Colis de Noël des allocataires du RSA",
+    "q": 1000,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 17210,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": 17.21,
+    "unitKind": "estime",
+    "unitTax": null,
+    "eligibility": "Allocataires du revenu de solidarité active suivis par le CCAS.",
+    "note": "Le tableau du CCAS publie séparément le coût total et le montant moyen par colis pour chaque public. Le montant unitaire repris ici est cette moyenne publiée.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/EzPublish/NPR201511.pdf#page=10",
+        "title": "Contrôle du centre communal d’action sociale de Douai, exercices 2009 et suivants",
+        "publisher": "Chambre régionale des comptes de Nord-Pas-de-Calais, Picardie",
+        "date": "2014-12-09",
+        "locator": "P. 10, section sur les prestations en nature, tableau des quantités, des montants totaux et moyens par public."
+      }
+    ],
+    "family": "festif-solidaire"
+  },
+  {
+    "city": "Douai",
+    "code": "59178",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "year": 2013,
+    "org": "CCAS de Douai",
+    "title": "Colis de Noël des allocataires du RSA",
+    "q": 1200,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 20813,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": 17.34,
+    "unitKind": "estime",
+    "unitTax": null,
+    "eligibility": "Allocataires du revenu de solidarité active suivis par le CCAS.",
+    "note": "Le tableau du CCAS publie séparément le coût total et le montant moyen par colis pour chaque public. Le montant unitaire repris ici est cette moyenne publiée.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/EzPublish/NPR201511.pdf#page=10",
+        "title": "Contrôle du centre communal d’action sociale de Douai, exercices 2009 et suivants",
+        "publisher": "Chambre régionale des comptes de Nord-Pas-de-Calais, Picardie",
+        "date": "2014-12-09",
+        "locator": "P. 10, section sur les prestations en nature, tableau des quantités, des montants totaux et moyens par public."
+      }
+    ],
+    "family": "festif-solidaire"
+  },
+  {
+    "city": "Douai",
+    "code": "59178",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "year": 2010,
+    "org": "CCAS de Douai",
+    "title": "Colis de Noël des personnes sans domicile",
+    "q": 40,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 351,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": 8.78,
+    "unitKind": "estime",
+    "unitTax": null,
+    "eligibility": "Personnes sans domicile fixe. Le dispositif s’ouvre à ce public en 2010.",
+    "note": "Le tableau du CCAS publie séparément le coût total et le montant moyen par colis pour chaque public. Le montant unitaire repris ici est cette moyenne publiée. En 2010, les trois lignes totalisent 81 417 €, alors que le total imprimé est de 81 066 €. L’écart de 351 € correspond à la ligne des personnes sans domicile.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/EzPublish/NPR201511.pdf#page=10",
+        "title": "Contrôle du centre communal d’action sociale de Douai, exercices 2009 et suivants",
+        "publisher": "Chambre régionale des comptes de Nord-Pas-de-Calais, Picardie",
+        "date": "2014-12-09",
+        "locator": "P. 10, section sur les prestations en nature, tableau des quantités, des montants totaux et moyens par public."
+      }
+    ],
+    "family": "festif-solidaire"
+  },
+  {
+    "city": "Douai",
+    "code": "59178",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "year": 2011,
+    "org": "CCAS de Douai",
+    "title": "Colis de Noël des personnes sans domicile",
+    "q": 40,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 434,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": 10.85,
+    "unitKind": "estime",
+    "unitTax": null,
+    "eligibility": "Personnes sans domicile fixe. Le dispositif s’ouvre à ce public en 2010.",
+    "note": "Le tableau du CCAS publie séparément le coût total et le montant moyen par colis pour chaque public. Le montant unitaire repris ici est cette moyenne publiée.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/EzPublish/NPR201511.pdf#page=10",
+        "title": "Contrôle du centre communal d’action sociale de Douai, exercices 2009 et suivants",
+        "publisher": "Chambre régionale des comptes de Nord-Pas-de-Calais, Picardie",
+        "date": "2014-12-09",
+        "locator": "P. 10, section sur les prestations en nature, tableau des quantités, des montants totaux et moyens par public."
+      }
+    ],
+    "family": "festif-solidaire"
+  },
+  {
+    "city": "Douai",
+    "code": "59178",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "year": 2012,
+    "org": "CCAS de Douai",
+    "title": "Colis de Noël des personnes sans domicile",
+    "q": 40,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 425,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": 10.63,
+    "unitKind": "estime",
+    "unitTax": null,
+    "eligibility": "Personnes sans domicile fixe. Le dispositif s’ouvre à ce public en 2010.",
+    "note": "Le tableau du CCAS publie séparément le coût total et le montant moyen par colis pour chaque public. Le montant unitaire repris ici est cette moyenne publiée.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/EzPublish/NPR201511.pdf#page=10",
+        "title": "Contrôle du centre communal d’action sociale de Douai, exercices 2009 et suivants",
+        "publisher": "Chambre régionale des comptes de Nord-Pas-de-Calais, Picardie",
+        "date": "2014-12-09",
+        "locator": "P. 10, section sur les prestations en nature, tableau des quantités, des montants totaux et moyens par public."
+      }
+    ],
+    "family": "festif-solidaire"
+  },
+  {
+    "city": "Douai",
+    "code": "59178",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "year": 2013,
+    "org": "CCAS de Douai",
+    "title": "Colis de Noël des personnes sans domicile",
+    "q": 40,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 384,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": 9.6,
+    "unitKind": "estime",
+    "unitTax": null,
+    "eligibility": "Personnes sans domicile fixe. Le dispositif s’ouvre à ce public en 2010.",
+    "note": "Le tableau du CCAS publie séparément le coût total et le montant moyen par colis pour chaque public. Le montant unitaire repris ici est cette moyenne publiée.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/EzPublish/NPR201511.pdf#page=10",
+        "title": "Contrôle du centre communal d’action sociale de Douai, exercices 2009 et suivants",
+        "publisher": "Chambre régionale des comptes de Nord-Pas-de-Calais, Picardie",
+        "date": "2014-12-09",
+        "locator": "P. 10, section sur les prestations en nature, tableau des quantités, des montants totaux et moyens par public."
+      }
+    ],
+    "family": "festif-solidaire"
+  },
+  {
+    "city": "Tarascon",
+    "code": "13108",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "year": 2015,
+    "org": "CCAS de Tarascon",
+    "title": "Colis de Noël des aînés",
+    "q": 330,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 8910,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": 27.0,
+    "unitKind": "estime",
+    "unitTax": null,
+    "eligibility": "Colis sur demande pour les plus de 80 ans ou pour les personnes empêchées de se déplacer pour raison de santé. Le dispositif de Noël vise les habitants de 70 ans et plus établis depuis au moins un an.",
+    "note": "Le CCAS publie le coût et le nombre des colis séparément des repas. Le montant unitaire est la dépense divisée par le nombre de colis, arrondie au centime.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2021-12/PAR2020-0137.pdf#page=14",
+        "title": "Contrôle du centre communal d’action sociale de Tarascon",
+        "publisher": "Chambre régionale des comptes Provence-Alpes-Côte d’Azur",
+        "date": "2021-07-13",
+        "locator": "P. 13 et 14, section 2.4.2, tableau sur les colis et le repas de Noël. Les deux dernières lignes isolent les colis."
+      }
+    ]
+  },
+  {
+    "city": "Tarascon",
+    "code": "13108",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "year": 2016,
+    "org": "CCAS de Tarascon",
+    "title": "Colis de Noël des aînés",
+    "q": 390,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 10948,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": 28.07,
+    "unitKind": "estime",
+    "unitTax": null,
+    "eligibility": "Colis sur demande pour les plus de 80 ans ou pour les personnes empêchées de se déplacer pour raison de santé. Le dispositif de Noël vise les habitants de 70 ans et plus établis depuis au moins un an.",
+    "note": "Le CCAS publie le coût et le nombre des colis séparément des repas. Le montant unitaire est la dépense divisée par le nombre de colis, arrondie au centime.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2021-12/PAR2020-0137.pdf#page=14",
+        "title": "Contrôle du centre communal d’action sociale de Tarascon",
+        "publisher": "Chambre régionale des comptes Provence-Alpes-Côte d’Azur",
+        "date": "2021-07-13",
+        "locator": "P. 13 et 14, section 2.4.2, tableau sur les colis et le repas de Noël. Les deux dernières lignes isolent les colis."
+      }
+    ]
+  },
+  {
+    "city": "Tarascon",
+    "code": "13108",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "year": 2017,
+    "org": "CCAS de Tarascon",
+    "title": "Colis de Noël des aînés",
+    "q": 400,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 10000,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": 25.0,
+    "unitKind": "estime",
+    "unitTax": null,
+    "eligibility": "Colis sur demande pour les plus de 80 ans ou pour les personnes empêchées de se déplacer pour raison de santé. Le dispositif de Noël vise les habitants de 70 ans et plus établis depuis au moins un an.",
+    "note": "Le CCAS publie le coût et le nombre des colis séparément des repas. Le montant unitaire est la dépense divisée par le nombre de colis, arrondie au centime.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2021-12/PAR2020-0137.pdf#page=14",
+        "title": "Contrôle du centre communal d’action sociale de Tarascon",
+        "publisher": "Chambre régionale des comptes Provence-Alpes-Côte d’Azur",
+        "date": "2021-07-13",
+        "locator": "P. 13 et 14, section 2.4.2, tableau sur les colis et le repas de Noël. Les deux dernières lignes isolent les colis."
+      }
+    ]
+  },
+  {
+    "city": "Tarascon",
+    "code": "13108",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "year": 2018,
+    "org": "CCAS de Tarascon",
+    "title": "Colis de Noël des aînés",
+    "q": 470,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 11750,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": 25.0,
+    "unitKind": "estime",
+    "unitTax": null,
+    "eligibility": "Colis sur demande pour les plus de 80 ans ou pour les personnes empêchées de se déplacer pour raison de santé. Le dispositif de Noël vise les habitants de 70 ans et plus établis depuis au moins un an.",
+    "note": "Le CCAS publie le coût et le nombre des colis séparément des repas. Le montant unitaire est la dépense divisée par le nombre de colis, arrondie au centime.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2021-12/PAR2020-0137.pdf#page=14",
+        "title": "Contrôle du centre communal d’action sociale de Tarascon",
+        "publisher": "Chambre régionale des comptes Provence-Alpes-Côte d’Azur",
+        "date": "2021-07-13",
+        "locator": "P. 13 et 14, section 2.4.2, tableau sur les colis et le repas de Noël. Les deux dernières lignes isolent les colis."
+      }
+    ]
+  },
+  {
+    "city": "Tarascon",
+    "code": "13108",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "year": 2019,
+    "org": "CCAS de Tarascon",
+    "title": "Colis de Noël des aînés",
+    "q": 470,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 11750,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": 25.0,
+    "unitKind": "estime",
+    "unitTax": null,
+    "eligibility": "Colis sur demande pour les plus de 80 ans ou pour les personnes empêchées de se déplacer pour raison de santé. Le dispositif de Noël vise les habitants de 70 ans et plus établis depuis au moins un an.",
+    "note": "Le CCAS publie le coût et le nombre des colis séparément des repas. Le montant unitaire est la dépense divisée par le nombre de colis, arrondie au centime.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2021-12/PAR2020-0137.pdf#page=14",
+        "title": "Contrôle du centre communal d’action sociale de Tarascon",
+        "publisher": "Chambre régionale des comptes Provence-Alpes-Côte d’Azur",
+        "date": "2021-07-13",
+        "locator": "P. 13 et 14, section 2.4.2, tableau sur les colis et le repas de Noël. Les deux dernières lignes isolent les colis."
+      }
+    ]
+  },
+  {
+    "city": "Morhange",
+    "code": "57483",
+    "dept": "57",
+    "region": "Grand Est",
+    "year": 2008,
+    "org": "Ville de Morhange",
+    "title": "Paniers garnis de Noël des habitants",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 32000,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Ensemble des habitants de Morhange.",
+    "note": "L’ordonnateur indique 32 000 € pour l’opération. La chambre décrit l’imputation au compte des fêtes et cérémonies et examine les conditions d’attribution.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/EzPublish/LOR201017.pdf#page=17",
+        "title": "Contrôle de la commune de Morhange",
+        "publisher": "Chambre régionale des comptes de Lorraine",
+        "date": "2010-05-21",
+        "locator": "P. 17, observations sur le compte 6232 et coût de l’opération en 2008. Rapport communiqué par courrier du 21 mai 2010."
+      }
+    ]
+  },
+  {
+    "city": "Tourcoing",
+    "code": "59599",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "year": 2020,
+    "org": "CCAS de Tourcoing",
+    "title": "Colis de fin d’année des aînés",
+    "q": 11000,
+    "stage": "distribue",
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de Tourcoing.",
+    "note": "La chambre indique que plus de 11 000 colis ont été livrés fin 2020. Le chiffre de 11 000 est la borne inférieure publiée.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2023-10/HFR2022-038_0.pdf#page=22",
+        "title": "Contrôle du centre communal d’action sociale de Tourcoing",
+        "publisher": "Chambre régionale des comptes Hauts-de-France",
+        "date": "2022-04-12",
+        "locator": "P. 22 du PDF, paragraphe sur les colis de fin d’année et note de bas de page 62."
+      }
+    ]
+  },
+  {
+    "city": "Sainte-Marie",
+    "code": "97418",
+    "dept": "974",
+    "region": "La Réunion",
+    "year": 2014,
+    "org": "CCAS de Sainte-Marie",
+    "title": "Colis alimentaires de première nécessité",
+    "q": 636,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes fragiles accompagnées par le CCAS.",
+    "note": "Aide alimentaire de solidarité. Les denrées proviennent de la Banque alimentaire et le CCAS peut les compléter. Le rapport ne chiffre pas la seule distribution des colis.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2023-10/RER2019600.pdf#page=24",
+        "title": "Contrôle du centre communal d’action sociale de Sainte-Marie",
+        "publisher": "Chambre régionale des comptes La Réunion",
+        "date": "2019-09-23",
+        "locator": "P. 20 et 21 imprimées (p. 24 et 25 du PDF). Volumes annuels et provenance de l’aide, note 56."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Sainte-Marie",
+    "code": "97418",
+    "dept": "974",
+    "region": "La Réunion",
+    "year": 2018,
+    "org": "CCAS de Sainte-Marie",
+    "title": "Colis alimentaires de première nécessité",
+    "q": 211,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes fragiles accompagnées par le CCAS.",
+    "note": "Aide alimentaire de solidarité. Les denrées proviennent de la Banque alimentaire et le CCAS peut les compléter. Le rapport ne chiffre pas la seule distribution des colis.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2023-10/RER2019600.pdf#page=24",
+        "title": "Contrôle du centre communal d’action sociale de Sainte-Marie",
+        "publisher": "Chambre régionale des comptes La Réunion",
+        "date": "2019-09-23",
+        "locator": "P. 20 et 21 imprimées (p. 24 et 25 du PDF). Volumes annuels et provenance de l’aide, note 56."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "La Riche",
+    "code": "37195",
+    "dept": "37",
+    "region": "Centre-Val de Loire",
+    "year": 2021,
+    "org": "CCAS de La Riche",
+    "title": "Colis alimentaires d’urgence",
+    "q": 210,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de La Riche en difficulté et orientés vers le CCAS par un travailleur social.",
+    "note": "Aide alimentaire de solidarité fournie par la Banque alimentaire de Touraine. Les 210 colis ont atteint 935 bénéficiaires. Les valeurs de 8 € et 24 € publiées concernent les chèques d’accompagnement.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2023-10/CVLR-2023-018-CCAS-LA-RICHE.pdf#page=18",
+        "title": "Contrôle du centre communal d’action sociale de La Riche",
+        "publisher": "Chambre régionale des comptes Centre-Val de Loire",
+        "date": "2023-04-19",
+        "locator": "P. 18, section 1.4.4, nature de l’aide, suivi des distributions et bilan 2021."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Saint-Pierre",
+    "code": "97416",
+    "dept": "974",
+    "region": "La Réunion",
+    "year": 2020,
+    "org": "CCAS de Saint-Pierre et Département de La Réunion",
+    "title": "Paniers solidaires de fruits et légumes du premier confinement",
+    "q": 13540,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Publics fragiles pendant la crise sanitaire à La Réunion.",
+    "note": "Aide alimentaire de solidarité. Le rapport du CCAS indique 13 540 colis distribués dans le cadre du dispositif départemental. La fiche correspond au bilan cité dans le contrôle de Saint-Pierre.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2023-10/RER2021482.pdf#page=7",
+        "title": "Contrôle du centre communal d’action sociale de Saint-Pierre",
+        "publisher": "Chambre régionale des comptes La Réunion",
+        "date": "2021-07-20",
+        "locator": "P. 7 du PDF, encadré « La gestion de la crise sanitaire » et note 3."
+      }
+    ],
+    "family": "solidarite"
+  }
+]

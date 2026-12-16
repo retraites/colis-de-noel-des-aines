@@ -1,0 +1,171 @@
+[
+  {
+    "city": "Courbevoie",
+    "code": "92026",
+    "dept": "92",
+    "region": "Île-de-France",
+    "org": "CCAS de Courbevoie",
+    "title": "Coffrets gourmands remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 3000,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Courbevoie",
+    "note": "Le rapport annuel indique près de 3 000 coffrets. Il ne précise pas les dates de la campagne.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/7c5ec2f7559cb233558a516bd372d7d6",
+        "title": "Rapport de développement durable 2022, p. 35",
+        "publisher": "Ville de Courbevoie",
+        "date": "2023-11-29",
+        "locator": "Le rapport municipal au conseil du 29 novembre revient sur les coffrets gourmands distribués par le CCAS en 2022."
+      }
+    ],
+    "canalRecherche": "Rapport municipal archivé"
+  },
+  {
+    "city": "Sivry-Courtry",
+    "code": "77453",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Sivry-Courtry",
+    "title": "Colis gourmands des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Faute de goûter en commun, les élus ont apporté les colis gourmands le 5 décembre. Total non indiqué.",
+    "sources": [
+      {
+        "url": "https://www.sivry-courtry.fr/ad_attachment/Gazette%20version%20finale-web.pdf#page=14",
+        "title": "La Gazette de Sivry-Courtry, rétrospective, p. 14",
+        "publisher": "Commune de Sivry-Courtry",
+        "date": "2021",
+        "locator": "La rétrospective municipale date la remise des colis gourmands du 5 décembre 2020."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Fresnes",
+    "code": "94034",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "Commune de Fresnes et CCAS",
+    "title": "Paniers gourmands de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Fresnes",
+    "note": "Le magazine municipal atteste la distribution du 20 décembre 2025 sans donner de total. La fiche de la ville décrit des paniers de produits sucrés et salés.",
+    "sources": [
+      {
+        "url": "https://www.fresnes94.fr/app/uploads/1/2026/01/Fevrier-2026-Panorama-n%C2%B0240.pdf#page=11",
+        "title": "Panorama nº 240, février 2026, p. 11",
+        "publisher": "Ville de Fresnes",
+        "date": "2026-02",
+        "locator": "Le retour en images confirme la distribution de Noël ; composition décrite dans la rubrique Événements et activités du site de la ville."
+      },
+      {
+        "url": "https://www.fresnes94.fr/vos-services/seniors/vos-services-seniors-evenements-et-activites/",
+        "title": "Événements et activités des seniors",
+        "publisher": "Ville de Fresnes",
+        "date": null,
+        "locator": "Description municipale de l’opération annuelle : panier composé de douceurs salées et sucrées."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Fresnes",
+    "code": "94034",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "Commune de Fresnes et CCAS",
+    "title": "Paniers gourmands de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Fresnes",
+    "note": "Le magazine municipal revient sur la remise du 19 décembre 2024, sans total. La rubrique seniors décrit l’opération annuelle comme un panier de douceurs salées et sucrées.",
+    "sources": [
+      {
+        "url": "https://www.fresnes94.fr/app/uploads/2025/01/Fevrier-2025-Panorama-n%C2%B0230.pdf#page=9",
+        "title": "Panorama nº 230, février 2025, p. 9",
+        "publisher": "Ville de Fresnes",
+        "date": "2025-02",
+        "locator": "La rétrospective municipale confirme la distribution aux seniors le 19 décembre."
+      },
+      {
+        "url": "https://www.fresnes94.fr/vos-services/seniors/vos-services-seniors-evenements-et-activites/",
+        "title": "Événements et activités des seniors",
+        "publisher": "Ville de Fresnes",
+        "date": null,
+        "locator": "Description municipale de l’opération annuelle : panier composé de douceurs salées et sucrées."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Fresnes",
+    "code": "94034",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "Commune de Fresnes et CCAS",
+    "title": "Paniers gourmands de Noël des seniors",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 948,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Fresnes",
+    "note": "662 colis simples et 286 colis couples ont été remis le 16 décembre 2021, soit 948 colis.",
+    "sources": [
+      {
+        "url": "https://www.fresnes94.fr/app/uploads/2022/02/panorama_200.pdf#page=12",
+        "title": "Panorama nº 200, février 2022, p. 12",
+        "publisher": "Ville de Fresnes",
+        "date": "2022-02",
+        "locator": "Le bilan municipal donne les deux volumes de colis effectivement distribués."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

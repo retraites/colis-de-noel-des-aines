@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Le Coteau",
+    "code": "42071",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS du Coteau",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Costellois de plus de 65 ans inscrits auprès du CCAS et répondant aux conditions de ressources.",
+    "note": "Le bulletin municipal de janvier 2022 atteste la distribution des colis en décembre 2021 par la Ville. Les paniers contenaient notamment de la terrine, de la dinde aux marrons, des chocolats et de la tisane. Le total n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/echos-le-coteau-d-croche-la-troisi-me-fleur-bonne-annee-8259920",
+        "title": "Les Échos du Coteau, janvier 2022",
+        "publisher": "Ville du Coteau",
+        "date": null,
+        "locator": "Compte rendu municipal de la distribution de décembre 2021 indiquant le contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu (copie indexée)"
+  },
+  {
+    "city": "Le Coteau",
+    "code": "42071",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS du Coteau",
+    "title": "Colis de Noël livrés aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 135,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés concernés par le dispositif du CCAS.",
+    "note": "Le bulletin municipal de janvier 2024 atteste 135 colis de Noël portés à domicile en décembre 2023 par les élus et les bénévoles. Ils contenaient entre autres biscuits, chocolats, terrine et plat mijoté.",
+    "sources": [
+      {
+        "url": "https://www.lecoteau.fr/wp-content/uploads/2024/01/les_echos_janvier_2024_56_POerbYer8.pdf#page=5",
+        "title": "Les Échos du Coteau, janvier 2024",
+        "publisher": "Ville du Coteau",
+        "date": null,
+        "locator": "Bilan municipal : 135 colis portés à domicile en décembre 2023."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Le Coteau",
+    "code": "42071",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS du Coteau",
+    "title": "Colis de Noël livrés aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 135,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant répondu à l’appel du CCAS.",
+    "note": "Les Échos de janvier 2025 attestent 135 colis remis à domicile avant les fêtes de fin d’année 2024. Le bulletin décrit notamment du café, de la confiture, un plat cuisiné et des chocolats.",
+    "sources": [
+      {
+        "url": "https://www.lecoteau.fr/wp-content/uploads/2024/12/les_echos_janvier_2025_jhzpO025GhtkDr568.pdf#page=9",
+        "title": "Les Échos du Coteau, janvier 2025",
+        "publisher": "Ville du Coteau",
+        "date": null,
+        "locator": "Bilan municipal : 135 colis remis à domicile en décembre 2024 ; année distincte de l’édition de même volume en 2023."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Ver-lès-Chartres",
+    "code": "28403",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Ver-lès-Chartres",
+    "title": "Colis gourmands des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans n’ayant pas participé au repas des aînés.",
+    "note": "La rétrospective communale 2025 du bulletin 2026 relate la remise de colis gourmands par les conseillers municipaux aux absents du repas des aînés. Le nombre remis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.mairie-verleschartres.com/medias/files/bull-ver-les-chartres-26-web-1.pdf",
+        "title": "Bulletin municipal 2026, rétrospective 2025",
+        "publisher": "Commune de Ver-lès-Chartres",
+        "date": null,
+        "locator": "Rétrospective 2025 : remise de colis gourmands par les élus."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Fay-de-Bretagne",
+    "code": "44056",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Fay-de-Bretagne",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 74 ans n’ayant pas participé au repas des aînés.",
+    "note": "Le bulletin d’hiver 2024 relate la visite à domicile des membres du CCAS, qui ont livré des colis gourmands préparés par une épicerie de Saint-Étienne-de-Montluc. Le colis aux résidents de l’EHPAD mentionné à part n’est pas compté ici.",
+    "sources": [
+      {
+        "url": "https://faydebretagne.fr/fileadmin/documents/Fay-de-Bretagne/Documents/Bulletins_d_informations_municipales/BM_Hiver_2024.pdf#page=8",
+        "title": "Bulletin municipal Hiver 2024, vie municipale",
+        "publisher": "Commune de Fay-de-Bretagne",
+        "date": null,
+        "locator": "Le bulletin rétrospectif atteste la remise à domicile du colis gourmand de Noël 2023."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Bondues",
+    "code": "59090",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Ville de Bondues",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 700,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus, et certaines personnes en difficulté",
+    "note": "Le magazine municipal indique que près de 700 colis ont été préparés et distribués. Quantité approximative.",
+    "sources": [
+      {
+        "url": "https://ville-bondues.fr/download/file/13679?key=W8XW7iN87FjkntiBDprbfQ%3D%3D#page=2",
+        "title": "Magazine de Bondues n°113, décembre 2024",
+        "publisher": "Ville de Bondues",
+        "date": null,
+        "locator": "Magazine municipal p. 2"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Pannes",
+    "code": "54416",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Mairie et CCAS de Pannes",
+    "title": "Corbeilles gourmandes des fêtes",
+    "year": 2010,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Pannes",
+    "note": "La gazette atteste les visites et les remises de corbeilles de gourmandises le samedi 18 décembre 2010. Les hommes, femmes et couples visités ne constituent pas un décompte explicite de colis. Une visite ultérieure à la maison de retraite n’est pas incluse.",
+    "sources": [
+      {
+        "url": "https://www.pannesenlorraine.com/UserFiles/493/File/gazettes/gazette-6.pdf#page=1",
+        "title": "La Gazette de Pannes n°6",
+        "publisher": "Commune de Pannes",
+        "date": null,
+        "locator": "Page 1, « Une corbeille de gourmandise »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Ghyvelde",
+    "code": "59260",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Mairie de Ghyvelde",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Ghyvelde–Les Moëres",
+    "note": "Le magazine municipal revient sur les remises de fin 2024. Les élus ont livré de porte à porte des cabas garnis de douceurs sucrées locales. Aucun total de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ghyvelde.fr/wp-content/uploads/2025/01/mag-janvier-web-1.pdf#page=21",
+        "title": "Le Mag, janvier 2025",
+        "publisher": "Ville de Ghyvelde",
+        "date": null,
+        "locator": "Page 21, « Un colis au petit soin », daté par l’éditorial p. 3"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Benfeld",
+    "code": "67028",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "CCAS de Benfeld",
+    "title": "Paniers de l’aide alimentaire",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers orientés après évaluation sociale",
+    "note": "Le bulletin décrit des distributions de paniers de produits secs et frais tous les quinze jours. En 2024, 53 foyers distincts ont bénéficié de l’aide et 18 345 kg de denrées ont été distribués. Ni ces chiffres ni les bons d’urgence ne sont comptés comme un total de paniers.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/27423/2025/benfeld.com_1-2025.pdf#page=4",
+        "title": "Bulletin municipal d’informations n°01/25",
+        "publisher": "Ville de Benfeld",
+        "date": null,
+        "locator": "Page 4, bilan de l’aide alimentaire"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Ernolsheim-Bruche",
+    "code": "67128",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Mairie et CCAS d’Ernolsheim-Bruche",
+    "title": "Paniers gourmands des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus, avec maintien pour les anciens bénéficiaires",
+    "note": "Le bulletin revient sur les livraisons effectuées le 15 janvier 2022 avec le CCAS et des bénévoles. Près de 160 paniers de produits du terroir avaient été préparés, sans total effectivement remis isolé. Les 112 repas prévus sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.ernolsheim-bruche.fr/ged/na--08----avril-2022.pdf#page=6",
+        "title": "L’info à Erno, n°08, avril 2022",
+        "publisher": "Commune d’Ernolsheim-Bruche",
+        "date": null,
+        "locator": "Page 6, compte rendu des livraisons du 15 janvier"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

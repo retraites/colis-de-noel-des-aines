@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Auzielle",
+    "code": "31036",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS d’Auzielle",
+    "title": "Paniers gourmands de fin d’année",
+    "year": 2013,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de la commune",
+    "note": "Paniers gourmands d’un artisan local remis par le CCAS entre Noël et le Nouvel An. La presse locale du 1er janvier 2014 recoupe le millésime.",
+    "sources": [
+      {
+        "url": "https://s90b7a37cbc107b4b.jimcontent.com/download/version/1746984085/module/13397238849/name/Echos%20179_2014%2002.pdf#page=3",
+        "title": "Les Échos de la Marcaissonne n°179, février 2014, p. 3",
+        "publisher": "Commune d’Auzielle",
+        "date": "2014-02",
+        "locator": "Le bulletin atteste la distribution et identifie le préparateur, sans décompte."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Auzielle",
+    "code": "31036",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS d’Auzielle",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le CCAS a fait remettre des sacs garnis de douceurs locales, avec des cartes préparées par les élèves.",
+    "sources": [
+      {
+        "url": "https://s90b7a37cbc107b4b.jimcontent.com/download/version/1707342007/module/13388275749/name/Echos%20234_2021%2001.pdf#page=6",
+        "title": "Les Échos de la Marcaissonne n°234, janvier 2021, p. 6",
+        "publisher": "Commune d’Auzielle",
+        "date": "2021-01",
+        "locator": "Le bulletin confirme la remise effective et précise explicitement le millésime 2020."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Auzielle",
+    "code": "31036",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS d’Auzielle",
+    "title": "Paniers gourmands de fin d’année",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le panier",
+    "note": "Paniers offerts à la fin de 2024. L’après-midi dansant du 18 janvier 2025 est distinct et n’est pas compté.",
+    "sources": [
+      {
+        "url": "https://s90b7a37cbc107b4b.jimcontent.com/download/version/1754599785/module/13466394149/name/Echos%20255_2025%2001.pdf#page=3",
+        "title": "Les Échos de la Marcaissonne n°255, janvier 2025, p. 3",
+        "publisher": "Commune d’Auzielle",
+        "date": "2025-01-23",
+        "locator": "Le bilan municipal indique que des aînés ont bénéficié d’un panier gourmand en fin d’année."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Castanet-Tolosan",
+    "code": "31113",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Ville de Castanet-Tolosan",
+    "title": "Colis gourmands des Fééries d’hiver",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 950,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 68 ans",
+    "note": "Colis remis lors des Fééries d’hiver repensées, en remplacement du repas de nouvelle année annulé. Des dessins d’écoliers accompagnaient les produits.",
+    "sources": [
+      {
+        "url": "https://www.castanet-tolosan.fr/fileadmin/Publications/PDF/Castanet-Lien_118.pdf#page=6",
+        "title": "Castanet Lien n°118, avril–juin 2021, p. 6",
+        "publisher": "Ville de Castanet-Tolosan",
+        "date": "2021-04",
+        "locator": "Le magazine communal confirme l’opération réalisée et annonce un total de 950 colis gourmands."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Charpey",
+    "code": "26079",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Charpey",
+    "title": "Colis-repas de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits au repas de fin d’année",
+    "note": "Le repas annulé en décembre 2021 a été remplacé par un colis-repas préparé par un traiteur puis remis à la salle d’Orfeuille. Hors autre colis des non-inscrits, dont le contenu n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://www.charpey.fr/wp-content/uploads/CHARPEY-VILLAGE-num5-web.pdf#page=16",
+        "title": "Charpey Village n°5, p. 16",
+        "publisher": "Commune de Charpey",
+        "date": "2022-01",
+        "locator": "Le bulletin rétrospectif atteste la remise de colis physiques de repas et précise la préparation par un traiteur."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

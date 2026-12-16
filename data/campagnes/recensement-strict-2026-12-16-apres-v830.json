@@ -1,0 +1,171 @@
+[
+  {
+    "city": "Les Andelys",
+    "code": "27016",
+    "dept": "27",
+    "region": "Normandie",
+    "org": "CCAS des Andelys",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 760,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés concernés par le dispositif du CCAS, autour du seuil de 70 ans indiqué dans les pièces.",
+    "note": "Le bilan du CCAS recense 760 colis gourmands pour 2022, dont 430 simples et 330 doubles. Le procès-verbal de février 2023 fait état des retours sur les colis de Noël et confirme qu’ils contenaient de la nourriture. La date précise de remise et la composition détaillée ne sont pas établies.",
+    "sources": [
+      {
+        "url": "https://www.ville-andelys.fr/wp-content/uploads/Rapport-Activite-2023-CCAS.pdf#page=26",
+        "title": "Rapport d’activité 2023 du CCAS, Les colis gourmands",
+        "publisher": "CCAS des Andelys",
+        "date": null,
+        "locator": "Page 26, colonne 2022 du tableau comparatif."
+      },
+      {
+        "url": "https://www.ville-andelys.fr/wp-content/uploads/PV-CA-02.02.2023.pdf#page=8",
+        "title": "Procès-verbal du conseil d’administration du CCAS du 2 février 2023",
+        "publisher": "CCAS des Andelys",
+        "date": "2023-02-02",
+        "locator": "Pages 7–8, retours sur les colis de Noël qui venaient d’être remis."
+      }
+    ],
+    "canalRecherche": "bilan CCAS"
+  },
+  {
+    "city": "Les Andelys",
+    "code": "27016",
+    "dept": "27",
+    "region": "Normandie",
+    "org": "CCAS des Andelys",
+    "title": "Colis gourmands de Noël remis par le CCAS",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 760,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans selon le rapport d’activité.",
+    "note": "L’avis du CCAS identifie l’opération de Noël des 11 et 12 décembre 2023. Le rapport d’activité recense 760 colis gourmands (430 simples et 330 doubles), deux jours de distribution et 44 livraisons à domicile par les élus. Il montre un colis ouvert contenant des produits alimentaires. Les sachets de chocolats distribués à l’hôpital relèvent d’une opération distincte.",
+    "sources": [
+      {
+        "url": "https://www.ville-andelys.fr/wp-content/uploads/Rapport-Activite-2023-CCAS.pdf#page=26",
+        "title": "Rapport d’activité 2023 du CCAS, Les colis gourmands",
+        "publisher": "CCAS des Andelys",
+        "date": null,
+        "locator": "Page 26, colonne 2023 et bilan des remises."
+      },
+      {
+        "url": "https://www.ville-andelys.fr/wp-content/uploads/3-PV-CA-11.10.2023.pdf",
+        "title": "Procès-verbal du conseil d’administration du CCAS du 11 octobre 2023",
+        "publisher": "CCAS des Andelys",
+        "date": "2023-10-11",
+        "locator": "Questions diverses, dates prévues pour les colis de Noël."
+      }
+    ],
+    "canalRecherche": "bilan CCAS"
+  },
+  {
+    "city": "Bulle",
+    "code": "25100",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Bulle",
+    "title": "Colis alimentaires remis aux aînés pour Noël",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus.",
+    "note": "Le bulletin indique que 31 aînés ont bénéficié du colis de Noël 2022 offert par le CCAS et la commune. La Fromagerie des Monts de Joux a confectionné ces colis ; les photographies du bulletin montrent des produits alimentaires. Le nombre de colis et la date précise de remise ne sont pas indiqués séparément.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/32249/2025/bulletin_2023_site_internet.pdf#page=8",
+        "title": "Bulletin municipal de Bulle, rubrique CCAS, Colis de Noël",
+        "publisher": "Commune de Bulle",
+        "date": null,
+        "locator": "Édition de mars 2023, page imprimée 14, page PDF 8."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Marange-Silvange",
+    "code": "57443",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "CCAS et commune de Marange-Silvange",
+    "title": "Colis alimentaires de Noël distribués aux seniors",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 604,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune ; âge minimal non précisé pour cette édition.",
+    "note": "Le bilan indique que les élus, le CCAS, des agents et des bénévoles ont distribué le 4 décembre 2021 à la salle André Malraux 604 colis de Noël, dont 207 colis couple et 397 colis individuels. Le rapport décrit une dégustation des produits du même marché avant le choix du prestataire. La composition détaillée et la provenance des produits ne sont pas établies.",
+    "sources": [
+      {
+        "url": "https://ville-marange-silvange.fr/wp-content/uploads/2026/03/2.-ANNEXE_1_ROB_-2022.pdf#page=5",
+        "title": "Rapport d’orientations budgétaires 2022, Colis de Noël",
+        "publisher": "Commune de Marange-Silvange",
+        "date": null,
+        "locator": "Page 5, bilan de la distribution du 4 décembre 2021."
+      }
+    ],
+    "canalRecherche": "budget municipal"
+  },
+  {
+    "city": "Laplume",
+    "code": "47137",
+    "dept": "47",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Laplume",
+    "title": "Colis de Noël gourmands remis à domicile aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 80 ans et plus résidant à Laplume.",
+    "note": "Le journal rapporte la remise à domicile le samedi 12 décembre 2020 de colis contenant du crémant, du pâté de canard, des pruneaux, des clémentines et des chocolats. Il dénombre 96 personnes visitées, dont 17 couples, et ne distingue pas un total de colis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2020/12/16/avec-la-municipalite-noel-sera-gourmand-9260441.php",
+        "title": "Avec la municipalité, Noël sera gourmand",
+        "publisher": "La Dépêche du Midi",
+        "date": "2020-12-16",
+        "locator": "Article du 16 décembre 2020, première partie consacrée aux aînés de Laplume."
+      }
+    ],
+    "canalRecherche": "presse locale libre"
+  }
+]

@@ -1,0 +1,189 @@
+[
+  {
+    "city": "Colombier-Saugnieu",
+    "code": "69299",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville et CCAS de Colombier-Saugnieu",
+    "title": "Colis de Noël distribués à domicile aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le reportage du 22 décembre confirme le début de la tournée à domicile le 18 décembre. Les 258 correspondent aux portes ciblées, pas au nombre de remises finales attestées.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/culture-loisirs/2021/12/22/colombier-saugnieu-258-colis-de-noel-pour-les-aines",
+        "title": "Colombier-Saugnieu : 258 colis de Noël pour les aînés",
+        "publisher": "Le Progrès",
+        "date": "2021-12-22",
+        "locator": "Reportage de la tournée débutée le 18 décembre"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Heudebouville",
+    "code": "27332",
+    "dept": "27",
+    "region": "Normandie",
+    "org": "Commune de Heudebouville",
+    "title": "Colis festifs de Noël remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 57,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le 13 décembre 2025, la mairie a remis 57 colis festifs et, séparément, 56 bons d’achat. Les jouets distribués aux enfants et le goûter sont distincts. Le bulletin ne détaille pas le contenu des colis.",
+    "sources": [
+      {
+        "url": "https://heudebouville.fr/wp-content/uploads/2026/06/Journal-decembre-2025.pdf#page=6",
+        "title": "Bulletin municipal de décembre 2025",
+        "publisher": "Commune de Heudebouville",
+        "date": "2025-12",
+        "locator": "Page 4 imprimée, 6 du PDF : remise et nombre distinct des bons"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Heudebouville",
+    "code": "27332",
+    "dept": "27",
+    "region": "Normandie",
+    "org": "Commune de Heudebouville",
+    "title": "Colis de Noël de la ferme de la Sente aux Ânes remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le 14 décembre 2024, les aînés ont eu le choix entre un colis provenant de la ferme de la Sente aux Ânes à Sylvains-lès-Moulins et un bon d’achat dans les commerces de la commune. Le bilan ne chiffre pas les colis.",
+    "sources": [
+      {
+        "url": "https://heudebouville.fr/wp-content/uploads/2025/04/Journal-decembre-2024.pdf#page=23",
+        "title": "Bulletin municipal de décembre 2024",
+        "publisher": "Commune de Heudebouville",
+        "date": "2024-12",
+        "locator": "Page 23 du PDF : retour sur la remise du 14 décembre"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Heudebouville",
+    "code": "27332",
+    "dept": "27",
+    "region": "Normandie",
+    "org": "Commune de Heudebouville",
+    "title": "Colis de Noël de la ferme de la Sente aux Ânes remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le 9 décembre 2023, les aînés ont eu le choix entre un panier de la ferme de la Sente aux Ânes à Sylvains-lès-Moulins et des bons d’achat locaux. Aucun total de colis publié.",
+    "sources": [
+      {
+        "url": "https://heudebouville.fr/wp-content/uploads/2024/01/Bulletin-2023.pdf#page=10",
+        "title": "Bulletin municipal 2023",
+        "publisher": "Commune de Heudebouville",
+        "date": null,
+        "locator": "Page 8 imprimée, 10 du PDF : compte rendu de la distribution"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Marzan",
+    "code": "56126",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "Commune et CCAS de Marzan",
+    "title": "Colis de Noël remis aux seniors en remplacement du repas",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 230,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Le bilan indique 230 colis remis ; retrait les 11 et 12 décembre 2020, livraisons à domicile et remise au personnel des EHPAD pour les résidents. Colis commandés au Vivéco de Marzan. Ne pas ajouter de sous-total EHPAD non publié.",
+    "sources": [
+      {
+        "url": "https://www.marzan.fr/medias/2021/01/WEB_V2_MARZANNONCES_N44_JANVIER_2021.pdf#page=5",
+        "title": "Marz’Annonces n°42, janvier 2021",
+        "publisher": "Commune de Marzan",
+        "date": "2021-01",
+        "locator": "Page 5 : compte rendu municipal, total de 230 colis"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "id": "78138-2025-colis-de-noel-des-seniors",
+    "city": "Chanteloup-les-Vignes",
+    "code": "78138",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Chanteloup-les-Vignes",
+    "title": "Colis de Noël remis aux seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Chanteloup-les-Vignes",
+    "note": "Les colis de Noël ont été remis le 16 décembre 2025 à l’Espace culturel Paul Gauguin. Le bilan ne donne ni volume ni composition ; la distribution Ville Solidaire de novembre est distincte.",
+    "sources": [
+      {
+        "url": "https://chanteloup-les-vignes.fr/sites/chanteloup-les-vignes/files/document/infoloup67_web_0.pdf#page=10",
+        "title": "Infoloup n°67, retour en images",
+        "publisher": "Ville de Chanteloup-les-Vignes",
+        "date": null,
+        "locator": "Page 10 : retour municipal sur la remise du 16 décembre 2025"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Plougoumelen",
+    "code": "56167",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "Ville de Plougoumelen et CCAS",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Plougoumelen inscrits.",
+    "note": "Les élus et le CCAS ont distribué les coffrets, préparés avec des produits de la commune. Le bulletin compte 133 coffrets confectionnés, mais ne précise pas le nombre remis.",
+    "sources": [
+      {
+        "url": "https://www.plougoumelen.bzh/wp-content/uploads/2021/01/bulletin-communal-janvier-2021.pdf#page=10",
+        "title": "Bulletin communal n° 14, janvier 2021, p. 10",
+        "publisher": "Ville de Plougoumelen",
+        "date": "2021-01",
+        "locator": "Le bulletin municipal confirme la distribution de coffrets de produits gourmands locaux en remplacement du repas de fin d’année 2020."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Villers-en-Haye",
+    "code": "54573",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Ville de Villers-en-Haye et CCAS",
+    "title": "Colis de chocolats et friandises de la Saint-Nicolas",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 20,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Enfants de 2 à 10 ans de la commune.",
+    "note": "La distribution s’est déroulée à la mairie, avec l’organisation du CCAS. Le reportage donne une vingtaine de colis.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2020/12/08/la-ronde-de-saint-nicolas-dans-le-bassin-mussipontain",
+        "title": "La ronde de saint Nicolas dans le Bassin mussipontain",
+        "publisher": "L’Est Républicain",
+        "date": "2020-12-08",
+        "locator": "Le reportage relate la remise de colis de chocolats et friandises aux enfants à la mairie."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Prény",
+    "code": "54435",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Ville de Prény",
+    "title": "Sachets gourmands de la Saint-Nicolas",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Enfants de la commune.",
+    "note": "L’équipe municipale a porté les sachets à domicile. Ils contenaient des bonbons, un gâteau et un mannele. Le livre remis en plus est distinct.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2020/12/08/la-ronde-de-saint-nicolas-dans-le-bassin-mussipontain",
+        "title": "La ronde de saint Nicolas dans le Bassin mussipontain",
+        "publisher": "L’Est Républicain",
+        "date": "2020-12-08",
+        "locator": "Le reportage confirme la tournée de l’équipe municipale et la remise des sachets, sans total chiffré."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Montauville",
+    "code": "54375",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Ville de Montauville",
+    "title": "Paquets de friandises de la Saint-Nicolas",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 200,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Enfants de la commune inscrits à la tournée.",
+    "note": "Un premier volet a suivi un itinéraire dans les rues avec l’équipe municipale. Le reportage mentionne aussi une autre remise au périscolaire, non incluse dans cette estimation.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2020/12/08/la-ronde-de-saint-nicolas-dans-le-bassin-mussipontain",
+        "title": "La ronde de saint Nicolas dans le Bassin mussipontain",
+        "publisher": "L’Est Républicain",
+        "date": "2020-12-08",
+        "locator": "Le reportage décrit environ 200 paquets de friandises locales déjà distribués lors de la tournée."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

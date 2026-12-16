@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Avermes",
+    "code": "03013",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS d’Avermes",
+    "title": "Colis gourmands des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 100,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Avermois de 80 ans et plus qui ne pouvaient venir au repas",
+    "note": "Le CCAS a livré à domicile environ 100 colis gourmands confectionnés avec des produits locaux. Les 194 personnes conviées au repas du 18 novembre ne sont pas un comptage de colis.",
+    "sources": [
+      {
+        "url": "https://www.avermes.fr/media/attachments/2024/04/16/avermes-ensemble_fevrier-2024_ok-print_compressed.pdf#page=11",
+        "title": "Avermes Ensemble, février 2024, p. 11",
+        "publisher": "Commune d’Avermes",
+        "date": null,
+        "locator": "Le retour sur les fêtes de 2023 confirme une centaine de livraisons à domicile par les administrateurs du CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Domme",
+    "code": "24152",
+    "dept": "24",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Domme",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Dommois de plus de 70 ans",
+    "note": "Le bilan municipal de 2024 confirme la distribution de colis aux aînés. La rubrique dédiée montre un colis comprenant des produits alimentaires, sans en donner le nombre total.",
+    "sources": [
+      {
+        "url": "https://www.domme.fr/bulletins-mairie-domme/fevrier-2025.pdf#page=6",
+        "title": "La Vie Dommoise, février 2025, bilan 2024 et « Colis de Noël 2024 »",
+        "publisher": "Commune de Domme",
+        "date": null,
+        "locator": "Le bilan des événements de 2024 confirme la remise ; le même numéro illustre la composition du colis dans la rubrique dédiée."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Barret-sur-Méouge",
+    "code": "05014",
+    "dept": "05",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commission du village de Barret-sur-Méouge et comité des fêtes",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 80 ans",
+    "note": "Les personnes de plus de 80 ans ont reçu des paniers avec des produits faits maison : pain d’épice, pâtés, biscuits et friandises. L’école a réalisé les cartes. Nombre non publié.",
+    "sources": [
+      {
+        "url": "https://barret-sur-meouge.fr/vie-municipale_fr/communication-d-infos/#:~:text=Ils%20ne%20croyaient%20plus",
+        "title": "Les brèves municipales, Noël 2020",
+        "publisher": "Commune de Barret-sur-Méouge",
+        "date": null,
+        "locator": "La rétrospective autour des vœux de janvier 2021 confirme que les plus de 80 ans ont reçu un panier et donne sa composition."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Barret-sur-Méouge",
+    "code": "05014",
+    "dept": "05",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Conseil municipal de Barret-sur-Méouge et comité des fêtes",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La mairie et le comité des fêtes ont distribué des assiettes garnies de produits salés et sucrés, dont terrine et truffes au chocolat. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://barret-sur-meouge.fr/vie-municipale_fr/communication-d-infos/#:~:text=Le%20panier%20de%20Noël",
+        "title": "Les brèves municipales, Le panier de Noël à nos aînés, décembre 2021",
+        "publisher": "Commune de Barret-sur-Méouge",
+        "date": null,
+        "locator": "L’article, entre les actualités de décembre 2021, rapporte la distribution effective par le conseil municipal et le comité des fêtes."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Dennevy",
+    "code": "71171",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Dennevy",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 40,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Quarante colis ont été remis le 12 décembre 2021, lors d’un accueil par le maire puis à domicile pour les personnes empêchées.",
+    "sources": [
+      {
+        "url": "https://www.dennevy.fr/static/c7a847ded01c0b75ebeb081b423c881b/bulletin-municipal--21-compressed.pdf#page=11",
+        "title": "Bulletin municipal de Dennevy 2021, Remise de paniers garnis, p. 11",
+        "publisher": "Commune de Dennevy",
+        "date": null,
+        "locator": "Le bilan municipal reproduit le compte rendu du 22 décembre : après les remises sur place, les conseillers ont livré le reste des quarante paniers ; la photographie montre les paniers garnis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

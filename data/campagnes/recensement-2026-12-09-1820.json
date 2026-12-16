@@ -1,0 +1,157 @@
+[
+  {
+    "city": "La Roche-Posay",
+    "code": "86207",
+    "dept": "86",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de La Roche-Posay",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 177,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 73 ans ne pouvant assister au repas",
+    "note": "177 colis composés de produits festifs remis par les élus début décembre 2025. Les 163 participants au repas ne sont pas inclus dans le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.larocheposay.com/wp-content/uploads/2026/01/BM-janvier-Fevrier-2026.SITEpdf.pdf#page=11",
+        "title": "Les Échos du Donjon nº 410, janvier–février 2026, p. 11",
+        "publisher": "Commune de La Roche-Posay",
+        "date": null,
+        "locator": "P. 11, rubrique « Un repas de Noël pour les seniors » : le bulletin indique 177 colis distribués début décembre et précise leur contenu festif."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Mons",
+    "code": "30173",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "CCAS de Mons",
+    "title": "Paniers garnis remis lors du repas des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Doyens du repas des aînés",
+    "note": "Le CCAS a offert un panier garni aux doyens lors du repas du 5 décembre 2021. Le compte rendu ne précise pas le nombre de paniers. Les 115 convives ne sont pas un nombre de paniers.",
+    "sources": [
+      {
+        "url": "https://www.ales.fr/wp-content/uploads/2022/01/journal-ales-agglo-n96-fevrier-2022.pdf",
+        "title": "Alès Agglo nº 96, février 2022, « Franc succès pour le repas des aînés »",
+        "publisher": "Alès Agglomération",
+        "date": null,
+        "locator": "Rubrique « Mons » : repas du 5 décembre 2021, remise de paniers garnis aux doyens par le CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin intercommunal"
+  },
+  {
+    "city": "Feyzin",
+    "code": "69276",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Feyzin",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 524,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés feyzinois inscrits",
+    "note": "524 colis gourmands remis du 13 au 17 décembre 2021 à la salle des Fêtes selon le bilan municipal.",
+    "sources": [
+      {
+        "url": "https://www.ville-feyzin.fr/images/publications/pdf-calameo/EchoFeyzinJanvier2022.pdf#page=2",
+        "title": "L’Écho de Feyzin nº 216, janvier 2022, p. 2",
+        "publisher": "Ville de Feyzin",
+        "date": null,
+        "locator": "Rubrique « 524 colis de Noël distribués », remises du 13 au 17 décembre, paniers gourmands."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Feyzin",
+    "code": "69276",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Feyzin",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 540,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Feyzinois de plus de 73 ans ayant choisi le colis",
+    "note": "540 colis remplis de gourmandises distribués du 11 au 15 décembre 2023 par le CCAS et les élus.",
+    "sources": [
+      {
+        "url": "https://www.ville-feyzin.fr/images/actualites/2023/%C3%A9cho_en_ligne/Echo_Feyzin_238-WEB.pdf#page=3",
+        "title": "L’Écho de Feyzin nº 238, janvier 2024, p. 3",
+        "publisher": "Ville de Feyzin",
+        "date": null,
+        "locator": "Le bulletin indique 540 colis distribués du lundi 11 au vendredi 15 décembre et décrit leur contenu gourmand."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Cruzille",
+    "code": "71156",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS et commune de Cruzille",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 70 ans et plus ayant choisi le colis",
+    "note": "Remis à domicile en fin d’année, avec une carte de vœux. Bons d’achat et repas de septembre étaient des options distinctes. Pas de total dans le retour municipal.",
+    "sources": [
+      {
+        "url": "https://cruzille.fr/des-colis-distribues-aux-seniors/",
+        "title": "Des colis distribués aux seniors ; bulletin municipal nº 38, décembre 2023",
+        "publisher": "Commune de Cruzille",
+        "date": null,
+        "locator": "Retour sur la distribution à domicile de produits festifs ; le repas de septembre correspond à celui du 20 septembre 2023 dans le bulletin communal et la rubrique d’archives place l’article avant les vœux 2024."
+      }
+    ],
+    "canalRecherche": "mairie"
+  }
+]

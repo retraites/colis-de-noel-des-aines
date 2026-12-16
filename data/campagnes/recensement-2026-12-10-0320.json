@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Demi-Quartier",
+    "code": "74099",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Demi-Quartier, commission sociale",
+    "title": "Colis de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 136,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 69 ans",
+    "note": "La commission sociale a remis 136 colis de Noël comprenant un assortiment sucré et salé d’Auvergne-Rhône-Alpes. Le bilan communal distingue cette action des sorties et du repas.",
+    "sources": [
+      {
+        "url": "https://www.demi-quartier.fr/wp-content/uploads/2025/02/210057_DemiQuartier_Bulletin2024_WEB.pdf#page=15",
+        "title": "Bulletin municipal de Demi-Quartier, janvier 2025",
+        "publisher": "Commune de Demi-Quartier",
+        "date": "2025-01",
+        "locator": "Le retour de fin d’année confirme 136 colis effectivement remis et décrit le panier alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Demi-Quartier",
+    "code": "74099",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Demi-Quartier, commission sociale",
+    "title": "Colis de Noël des seniors",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 141,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 69 ans",
+    "note": "Entre fin novembre et début décembre 2023, la commission sociale a remis 141 colis de produits sucrés et salés de Nouvelle-Aquitaine. Les convives du repas d’octobre constituent un chiffre différent.",
+    "sources": [
+      {
+        "url": "https://www.demi-quartier.fr/wp-content/uploads/2025/02/Bulletin-2024.pdf#page=13",
+        "title": "Bulletin municipal n° 35, janvier 2024",
+        "publisher": "Commune de Demi-Quartier",
+        "date": "2024-01",
+        "locator": "Le bulletin indique les 141 colis remis, leur composition et la période de remise."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saulx-les-Chartreux",
+    "code": "91587",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "CCAS de Saulx-les-Chartreux",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le 10 décembre 2024, le CCAS a distribué des colis gourmands dans la salle Boris Vian. Les élus en ont également portés chez les personnes ne pouvant se déplacer. Le total n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.saulxleschartreux.fr/wp-content/uploads/2024/12/Le-Saluceen-N%C2%B0-124-Decembre-2024.pdf#page=14",
+        "title": "Le Salucéen n° 124, décembre 2024, p. 14",
+        "publisher": "Commune de Saulx-les-Chartreux",
+        "date": "2024-12",
+        "locator": "Le bulletin confirme les remises de colis gourmands en salle et à domicile."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saulx-les-Chartreux",
+    "code": "91587",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "CCAS de Saulx-les-Chartreux et commune",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les élus et le CCAS ont remis des colis comprenant vin, foie gras, pain d’épices et chocolats, à la salle Boris Vian, à domicile ou en établissement, à la place du banquet de fin d’année 2020. Total de colis non indiqué.",
+    "sources": [
+      {
+        "url": "https://www.saulxleschartreux.fr/wp-content/uploads/2022/06/Le-Saluce%CC%81en-107-fe%CC%81vrier-2021-DEF-WEB.pdf#page=14",
+        "title": "Le Salucéen n° 107, février 2021, p. 14",
+        "publisher": "Commune de Saulx-les-Chartreux",
+        "date": "2021-02",
+        "locator": "Le retour sur la distribution décrit l’assortiment alimentaire et les remises effectives."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Plan-de-Cuques",
+    "code": "13075",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Plan-de-Cuques et CCAS",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 65 ans de la commune",
+    "note": "En remplacement du banquet de Noël annulé en 2020, la mairie et le CCAS ont accueilli les aînés durant une semaine pour leur remettre un colis gourmand. La brochure rétrospective ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://www.plandecuques.fr/sites/default/files/media/downloads/mon_noel_a_plan_de_cuques_2021.pdf#page=18",
+        "title": "Mon Noël à Plan-de-Cuques 2021, p. 18",
+        "publisher": "Commune de Plan-de-Cuques",
+        "date": "2021",
+        "locator": "Le programme 2021 rappelle les remises qui ont effectivement eu lieu l’année précédente, distinctes de la nouvelle édition."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

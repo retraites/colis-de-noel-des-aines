@@ -1,0 +1,164 @@
+[
+  {
+    "city": "Sury-aux-Bois",
+    "code": "45316",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Sury-aux-Bois",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin mentionne 16 couples et 43 personnes seules bénéficiaires ; il ne donne pas un décompte indépendant des colis. Foie gras, volaille, truffes au chocolat et Bergerac figurent au menu.",
+    "sources": [
+      {
+        "url": "https://www.suryauxbois.fr/userfile/fichier-telechargement/1531832776-SURY-N81-JENNY-entier.pdf#page=9",
+        "title": "Bulletin municipal de Sury-aux-Bois n°81, p. 9",
+        "publisher": "Commune de Sury-aux-Bois",
+        "date": "2018",
+        "locator": "Le bilan Noël 2017 détaille le contenu du colis et les bénéficiaires."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Rosières-aux-Salines",
+    "code": "54462",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "CCAS et commune de Rosières-aux-Salines",
+    "title": "Colis de douceurs de Noël des aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans inscrits sur les listes électorales",
+    "note": "Le bulletin de janvier 2015 décrit la tournée de Noël 2014 et les produits régionaux (vin, plats cuisinés, gâteaux, confitures, chocolats). Il indique 178 personnes bénéficiaires, dont 39 couples et 100 personnes seules, et propose un retrait aux absents. Aucun bilan des colis réellement retirés ou livrés ne permet d’afficher un total physique.",
+    "sources": [
+      {
+        "url": "https://cities.reseaudesvilles.fr/cities/159/documents/wdqbh43h0aye7qh.pdf#page=4",
+        "title": "Bulletin municipal n°21, p. 4",
+        "publisher": "Ville de Rosières-aux-Salines",
+        "date": "2015-01",
+        "locator": "Le bilan et la photo du colis ouvert confirment les remises et le contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Wasnes-au-Bac",
+    "code": "59645",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Wasnes-au-Bac",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 65 ans et plus",
+    "note": "Le bulletin de janvier 2025 relate les remises des 20 et 21 décembre 2024, à la mairie ou à domicile. Les photos et l’éditorial documentent les denrées ; le nombre final de colis n’est pas indiqué. Les 48 colis solo et 34 duo évoqués au conseil en septembre 2025 concernent la campagne suivante et sont des prévisions.",
+    "sources": [
+      {
+        "url": "https://www.wasnesaubac.fr/IMG/pdf/gustine_janvier_2025.pdf#page=1",
+        "title": "Les Brèves de Gustine, janvier 2025, éditorial et rétrospective de décembre",
+        "publisher": "Commune de Wasnes-au-Bac",
+        "date": "2025-01",
+        "locator": "La maire confirme que les 65 ans et plus ont reçu le colis ; la rétrospective montre les paniers de produits alimentaires."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Amand-les-Eaux",
+    "code": "59526",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Ville de Saint-Amand-les-Eaux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La Vie Amandinoise du 10 décembre rapporte les premières remises à domicile le samedi 5 décembre 2026. Des destinataires décrivent des produits régionaux et une bouteille de champagne. La seconde tournée du 12 décembre est annoncée, sans quantité finale attestée.",
+    "sources": [
+      {
+        "url": "https://saint-amand-les-eaux.fr/sites/default/files/2026-12/LVA%201386%20-%2010%2012%202026%20web_0.pdf#page=5",
+        "title": "La Vie Amandinoise n°1386, p. 5",
+        "publisher": "Ville de Saint-Amand-les-Eaux",
+        "date": "2026-12-10",
+        "locator": "Le reportage municipal constate des remises et détaille des produits reçus."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Amand-les-Eaux",
+    "code": "59526",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Ville de Saint-Amand-les-Eaux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 3700,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune et titulaires d’une carte mobilité inclusion",
+    "note": "Le n°1104 annonce un bilan de 3 700 colis de Noël distribués aux seniors. Le n°1101 du 26 novembre présente les produits locaux et la préparation par l’ESAT, avec 3 038 annoncés avant la tournée. Le chèque de solidarité de 20 euros est un complément distinct du colis.",
+    "sources": [
+      {
+        "url": "https://saint-amand-les-eaux.fr/sites/default/files/2020-12/LVA%201104%20-%2017%2012%202020%20web.pdf#page=1",
+        "title": "La Vie Amandinoise n°1104, couverture : bilan des remises",
+        "publisher": "Ville de Saint-Amand-les-Eaux",
+        "date": "2020-12-17",
+        "locator": "Couverture : 3 700 colis distribués. Contenu alimentaire documenté à la page 5 du n°1101 du 26 novembre."
+      },
+      {
+        "url": "https://saint-amand-les-eaux.fr/sites/default/files/2020-11/LVA%201101%20-%2026%2011%202020%20web.pdf#page=5",
+        "title": "La Vie Amandinoise n°1101, p. 5 : produits locaux et préparation par l’ESAT",
+        "publisher": "Ville de Saint-Amand-les-Eaux",
+        "date": "2020-11-26",
+        "locator": "Composition du colis et bon distinct de 20 euros. Prévision, pas bilan."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

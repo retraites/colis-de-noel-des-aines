@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Chuzelles",
+    "code": "38110",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Chuzelles",
+    "title": "Colis de Noël de produits régionaux des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans ayant choisi le colis",
+    "note": "Colis de produits régionaux confectionnés par un atelier d’insertion à Pont-Évêque ; la commune n’indique pas de quantité.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/0f7161ba62e412a7701208cc24f45eed",
+        "title": "Bulletin municipal de Chuzelles no 144, mars 2022, p. 11",
+        "publisher": "Commune de Chuzelles",
+        "date": "2022-03",
+        "locator": "Le bulletin indique que les aînés ont reçu leurs colis pour les fêtes précédentes, séparément des boîtes collectées pour le Secours populaire."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Chuzelles",
+    "code": "38110",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Chuzelles",
+    "title": "Colis de Noël de produits régionaux des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 81,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans ayant choisi le colis",
+    "note": "30 colis simples et 51 doubles ont été livrés avant le 25 décembre 2022.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/8c6c770a3b482c6e417b2f7cde470df9",
+        "title": "Bulletin municipal de Chuzelles no 146, février 2023, p. 13",
+        "publisher": "Commune de Chuzelles",
+        "date": "2023-02",
+        "locator": "Le bulletin atteste la livraison et détaille les produits régionaux ainsi que les quantités."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Chuzelles",
+    "code": "38110",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Chuzelles",
+    "title": "Colis de Noël de produits régionaux des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 81,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans ayant choisi le colis",
+    "note": "Bilan distinct du Noël 2022 malgré le même total de 81, et distinct du repas de février 2024.",
+    "sources": [
+      {
+        "url": "https://chuzelles.fr/images/bulletins/bm_148_2024-03.pdf#page=17",
+        "title": "Bulletin municipal de Chuzelles no 148, mars 2024, p. 17",
+        "publisher": "Commune de Chuzelles",
+        "date": "2024-03",
+        "locator": "Le bulletin de mars 2024 indique que les 81 colis régionaux pour Noël ont été confectionnés et distribués."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Chuzelles",
+    "code": "38110",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Chuzelles",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 219,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Chuzelles",
+    "note": "En remplacement du repas des aînés prévu en 2021, les élus ont livré les colis durant décembre 2020. Opération distincte des boîtes solidaires également décrites.",
+    "sources": [
+      {
+        "url": "https://chuzelles.fr/images/bulletins/bm_142_2021-01.pdf#page=10",
+        "title": "Bulletin municipal de Chuzelles n°142, janvier 2021, p. 10",
+        "publisher": "Commune de Chuzelles",
+        "date": "2021-01",
+        "locator": "Le bulletin atteste la livraison en décembre de 219 colis gourmands après l’annulation du repas."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Marssac-sur-Tarn",
+    "code": "81156",
+    "dept": "81",
+    "region": "Occitanie",
+    "org": "CCAS de Marssac-sur-Tarn",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus",
+    "note": "Plus de 500 colis de produits tarnais remis en porte-à-porte ; nombre exact non indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2023/12/30/des-colis-gourmands-pour-le-noel-des-aines-11669647.php",
+        "title": "Des colis gourmands pour le Noël des aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2023-12-30",
+        "locator": "Le reportage attribue la distribution réalisée aux élus du CCAS et détaille le contenu local des colis."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

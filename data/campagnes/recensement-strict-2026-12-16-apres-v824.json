@@ -1,0 +1,95 @@
+[
+  {
+    "city": "Ginals",
+    "code": "82069",
+    "dept": "82",
+    "region": "Occitanie",
+    "org": "Commune de Ginals",
+    "title": "Colis gourmands distribués aux anciens à Noël",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Ginals.",
+    "note": "Le bulletin communal relate la fête de Noël du 11 décembre 2016, qui s’est achevée par la distribution de colis gourmands aux aînés. Le goûter servi sur place est distinct. Ni les aliments précis ni le nombre de colis ne sont donnés.",
+    "sources": [
+      {
+        "url": "https://www.ginals82.fr/fileadmin/sites/la_mairie/bulletin_municipal/BM/2017_01_BM_23.pdf#page=9",
+        "title": "Ginals à l’affiche n° 23, La fête de Noël",
+        "publisher": "Commune de Ginals",
+        "date": null,
+        "locator": "Janvier 2017, page 9, rubrique L’Action Sociale."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Roquevaire",
+    "code": "13086",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune et CCAS de Roquevaire",
+    "title": "Colis gourmands de Noël remis notamment aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans sous conditions de ressources, ainsi que d’autres publics éligibles.",
+    "note": "Le magazine municipal confirme une distribution par le CCAS le 1er décembre 2021 de 166 colis gourmands offerts par la ville à plusieurs publics, dont les plus de 65 ans sous conditions de ressources. Ce total ne peut pas être attribué aux seuls aînés ; la ventilation et la composition détaillée ne sont pas publiées.",
+    "sources": [
+      {
+        "url": "https://ville-de-roquevaire.fr/wp-content/uploads/2025/02/2021-roquevaire-magazine-45.pdf#page=6",
+        "title": "Roquevaire Magazine n° 45, Noël solidaire",
+        "publisher": "Commune de Roquevaire",
+        "date": null,
+        "locator": "Hiver 2021–2022, p. 10 imprimée (p. 6 du PDF)."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Cléguer",
+    "code": "56040",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS de Cléguer",
+    "title": "Colis gourmands de Noël portés aux aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés empêchés pour raisons de santé de participer au repas communal.",
+    "note": "Le bulletin confirme que le CCAS a livré début décembre 2019 des colis gourmands de Noël aux aînés qui n’avaient pas pu assister au repas communal. Il mentionne aussi des colis de linge et de gourmandises pour les aînés en établissement, sans décompte.",
+    "sources": [
+      {
+        "url": "https://www.cleguer.fr/wp-content/uploads/2023/04/2020-01janvier-2020.pdf#page=7",
+        "title": "Bulletin municipal de Cléguer, rubrique CCAS",
+        "publisher": "Commune de Cléguer",
+        "date": null,
+        "locator": "Janvier 2020, page 7, rubrique Repas des 72 ans et plus, légende Confection des colis de Noël."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

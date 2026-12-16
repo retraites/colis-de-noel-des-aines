@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Grézieu-la-Varenne",
+    "code": "69094",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Grézieu-la-Varenne",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans",
+    "note": "Le 14 décembre 2024, les élus et le conseil municipal des enfants ont remis des colis garnis de produits festifs aux aînés les moins mobiles. Le bulletin indique 226 choix du colis, sans confirmer le bilan final des remises.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/19977d4dd9aec3f5a9cd73026a7f4b75",
+        "title": "Vivre Grézieu, hiver 2025",
+        "publisher": "Commune de Grézieu-la-Varenne",
+        "date": null,
+        "locator": "Pages 14–15 : distribution à domicile et composition, choix et retraits distingués."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Coussegrey",
+    "code": "10112",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "CCAS de Coussegrey",
+    "title": "Colis de produits locaux des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le compte rendu du 8 décembre 2025 confirme la remise à domicile de colis de produits locaux et régionaux. Il n’indique pas de total. Le repas des aînés s’était tenu séparément le 4 octobre.",
+    "sources": [
+      {
+        "url": "https://www.coussegrey.fr/mairie/cr_conseil/conseil081225.pdf#page=4",
+        "title": "Conseil municipal du 8 décembre 2025",
+        "publisher": "Commune de Coussegrey",
+        "date": "2025-12-08",
+        "locator": "Page 4, rubrique CCAS : distribution à domicile au passé."
+      }
+    ],
+    "canalRecherche": "PV municipal"
+  },
+  {
+    "city": "Châtel",
+    "code": "74063",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Châtel",
+    "title": "Corbeilles gourmandes de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "À Noël 2020, le conseil municipal a distribué un cadeau comprenant une corbeille gourmande et une écharpe en remplacement du repas annulé. Le bulletin ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://www.mairie-chatel.com/IMG/pdf/chatel_bm_21_bd.pdf#page=79",
+        "title": "Mémo, bulletin municipal n° 21",
+        "publisher": "Commune de Châtel",
+        "date": null,
+        "locator": "Retour sur l’hiver 2020 : composition du cadeau et distribution par le conseil municipal."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Maurecourt",
+    "code": "78382",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune de Maurecourt",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "Le bilan municipal indique que la commune a mis en place la distribution de coffrets gourmands de Noël en 2021, en remplacement du repas des anciens. Il ne donne pas de total pour cette édition.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/26227/2025/maurecourt_les_nouvelles_2025.pdf#page=6",
+        "title": "Maurecourt, les nouvelles 2025",
+        "publisher": "Commune de Maurecourt",
+        "date": null,
+        "locator": "Bilan municipal, encadré Colis et galettes : début de l’opération et nature des coffrets."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Fontenay-le-Vicomte",
+    "code": "91244",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune de Fontenay-le-Vicomte",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "En remplacement du repas de Noël 2020 annulé, les élus ont remis des sacs de produits et de friandises dans la salle du conseil municipal. Le bulletin ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://www.fontenaylevicomte.fr/mod_turbolead/upload/file/Blongios%20juin2021%20N74.pdf#page=18",
+        "title": "Le Blongios Nain n° 74, juin 2021",
+        "publisher": "Commune de Fontenay-le-Vicomte",
+        "date": null,
+        "locator": "Page 18, Repas de Noël 2020 : remise effective et contenu."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

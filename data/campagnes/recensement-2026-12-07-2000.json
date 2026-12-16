@@ -1,0 +1,312 @@
+[
+  {
+    "city": "Rodez",
+    "code": "12202",
+    "dept": "12",
+    "region": "Occitanie",
+    "org": "CCAS de Rodez",
+    "title": "Colis de Noël de l’épicerie solidaire",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 64,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Ménages accompagnés par l’épicerie solidaire",
+    "note": "Le CCAS indique un colis de fin d’année par ménage ; cette opération est distincte du Noël des aînés et des bons 2026.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/4f43b19307da4ebc0355e4f43196fc1c",
+        "title": "Bilan d’activité 2024 présenté le 24 juin 2025",
+        "publisher": "CCAS de Rodez",
+        "date": "2025-06-24",
+        "locator": "Le bilan indique un colis par foyer et 64 familles concernées en 2024."
+      }
+    ],
+    "canalRecherche": "rapport CCAS"
+  },
+  {
+    "city": "Montrozier",
+    "code": "12157",
+    "dept": "12",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Montrozier",
+    "title": "Colis de Noël aux aînés de Montrozier",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 60,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant se déplacer",
+    "note": "Remise à domicile aux absents du repas organisé à Gages, village de Montrozier.",
+    "sources": [
+      {
+        "url": "https://www.centrepresseaveyron.fr/2024/12/12/au-repas-de-noel-des-aines-12388136.php",
+        "title": "Au repas de Noël des aînés",
+        "publisher": "Centre Presse Aveyron",
+        "date": "2024-12-12",
+        "locator": "L’article indique que 60 aînés ont reçu chacun leur colis."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Cagnac-les-Mines",
+    "code": "81048",
+    "dept": "81",
+    "region": "Occitanie",
+    "org": "Commune de Cagnac-les-Mines",
+    "title": "Colis de bonne année aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Plus de 150 colis effectivement distribués début 2025 ; pas de total exact. Les convives du repas ne sont pas inclus dans ce chiffre.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2025/01/28/repas-des-aines-et-voeux-a-la-population-12474319.php",
+        "title": "Repas des aînés et vœux à la population",
+        "publisher": "La Dépêche du Midi",
+        "date": "2025-01-28",
+        "locator": "L’article indique que plus de 150 colis ont été distribués aux anciens du village."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Moissac",
+    "code": "82112",
+    "dept": "82",
+    "region": "Occitanie",
+    "org": "CCAS de Moissac",
+    "title": "Colis de Noël aux anciens de Moissac",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 112,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de condition modeste",
+    "note": "112 colis confectionnés par les agents du CCAS et effectivement remis avant Noël.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2016/12/24/2484883-les-colis-de-noel-remis-aux-anciens.html",
+        "title": "Les colis de Noël remis aux anciens",
+        "publisher": "La Dépêche du Midi",
+        "date": "2016-12-24",
+        "locator": "Le reportage indique que 112 paquets ont été remis aux anciens."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Choisy-la-Victoire",
+    "code": "60152",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Commune de Choisy-la-Victoire",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Le bulletin distingue les colis des aînés des chèques offerts aux enfants. Quantité non publiée.",
+    "sources": [
+      {
+        "url": "https://www.choisylavictoire.fr/wp-content/uploads/2026/01/33_Bull_Janvier-2026.pdf#page=9",
+        "title": "Mon Village no 33, janvier 2026, p. 9",
+        "publisher": "Commune de Choisy-la-Victoire",
+        "date": "2026-01",
+        "locator": "Le bulletin confirme la distribution des colis de Noël aux aînés pendant les fêtes 2025."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Éloy-les-Mines",
+    "code": "63338",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville et CCAS de Saint-Éloy-les-Mines",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 550,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "550 colis remis dans la matinée du 29 novembre 2026, à distinguer du repas.",
+    "sources": [
+      {
+        "url": "https://sainteloylesmines.fr/le-repas-des-aines/",
+        "title": "Distribution des colis et repas des aînés",
+        "publisher": "Ville de Saint-Éloy-les-Mines",
+        "date": "2026-11-30",
+        "locator": "La ville confirme que 550 colis ont été distribués."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Alrance",
+    "code": "12006",
+    "dept": "12",
+    "region": "Occitanie",
+    "org": "CCAS d’Alrance",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 62,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus",
+    "note": "Bilan direct du CCAS : 37 femmes et 25 hommes ont reçu chacun leur panier. Ne pas substituer le chiffre du bilan rétrospectif non ventilé.",
+    "sources": [
+      {
+        "url": "https://www.levezou.fr/uploads/2021/06/bm-alrance-2020.pdf#page=32",
+        "title": "Bulletin municipal, bilan du CCAS 2020, p. 32",
+        "publisher": "Commune et CCAS d’Alrance",
+        "date": "2021",
+        "locator": "Le bilan 2020 distingue les paniers reçus par 37 femmes et 25 hommes."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Alrance",
+    "code": "12006",
+    "dept": "12",
+    "region": "Occitanie",
+    "org": "CCAS d’Alrance",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Le total de 57 est mentionné après les deux millésimes sans ventilation. Aucun total annuel retenu.",
+    "sources": [
+      {
+        "url": "https://www.levezou.fr/uploads/2023/02/2022-bm-alrance.pdf#page=40",
+        "title": "Bulletin municipal 2022, p. 40",
+        "publisher": "Commune et CCAS d’Alrance",
+        "date": "2023",
+        "locator": "Le bilan rétrospectif confirme les livraisons à domicile en 2021."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Alrance",
+    "code": "12006",
+    "dept": "12",
+    "region": "Occitanie",
+    "org": "CCAS d’Alrance",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 30,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Trente aînés absents du repas ont chacun reçu un colis à domicile.",
+    "sources": [
+      {
+        "url": "https://www.levezou.fr/uploads/2023/02/2022-bm-alrance.pdf#page=40",
+        "title": "Bulletin municipal 2022, p. 40",
+        "publisher": "Commune et CCAS d’Alrance",
+        "date": "2023",
+        "locator": "Le reportage indique que les trente absents ont reçu leur colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Alrance",
+    "code": "12006",
+    "dept": "12",
+    "region": "Occitanie",
+    "org": "CCAS d’Alrance",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents du repas",
+    "note": "Les quelque cinquante convives ne sont pas un chiffre de colis.",
+    "sources": [
+      {
+        "url": "https://www.centrepresseaveyron.fr/2024/12/17/au-repas-de-noel-des-aines-12398252.php",
+        "title": "Au repas de Noël des aînés",
+        "publisher": "Centre Presse Aveyron",
+        "date": "2024-12-17",
+        "locator": "Le reportage confirme la remise d’un colis gourmand à domicile aux absents."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

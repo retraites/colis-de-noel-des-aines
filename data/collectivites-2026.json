@@ -1,0 +1,740 @@
+[
+  {
+    "id": "ctcd:01D",
+    "code": "01D",
+    "nom": "Conseil départemental de L'Ain",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:02D",
+    "code": "02D",
+    "nom": "Conseil départemental de L'Aisne",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:03D",
+    "code": "03D",
+    "nom": "Conseil départemental de L'Allier",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:04D",
+    "code": "04D",
+    "nom": "Conseil départemental des Alpes-de-Haute-Provence",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:05D",
+    "code": "05D",
+    "nom": "Conseil départemental des Hautes-Alpes",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:06D",
+    "code": "06D",
+    "nom": "Conseil départemental des Alpes-Maritimes",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:07D",
+    "code": "07D",
+    "nom": "Conseil départemental de L'Ardèche",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:08D",
+    "code": "08D",
+    "nom": "Conseil départemental des Ardennes",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:09D",
+    "code": "09D",
+    "nom": "Conseil départemental de L'Ariège",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:10D",
+    "code": "10D",
+    "nom": "Conseil départemental de L'Aube",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:11D",
+    "code": "11D",
+    "nom": "Conseil départemental de L'Aude",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:12D",
+    "code": "12D",
+    "nom": "Conseil départemental de L'Aveyron",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:13D",
+    "code": "13D",
+    "nom": "Conseil départemental des Bouches-du-Rhône",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:14D",
+    "code": "14D",
+    "nom": "Conseil départemental du Calvados",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:15D",
+    "code": "15D",
+    "nom": "Conseil départemental du Cantal",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:16D",
+    "code": "16D",
+    "nom": "Conseil départemental de La Charente",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:17D",
+    "code": "17D",
+    "nom": "Conseil départemental de La Charente-Maritime",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:18D",
+    "code": "18D",
+    "nom": "Conseil départemental du Cher",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:19D",
+    "code": "19D",
+    "nom": "Conseil départemental de La Corrèze",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:20R",
+    "code": "20R",
+    "nom": "Collectivité de Corse",
+    "type": "statut_particulier"
+  },
+  {
+    "id": "ctcd:21D",
+    "code": "21D",
+    "nom": "Conseil départemental de La Côte-d'Or",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:22D",
+    "code": "22D",
+    "nom": "Conseil départemental des Côtes-d'Armor",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:23D",
+    "code": "23D",
+    "nom": "Conseil départemental de La Creuse",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:24D",
+    "code": "24D",
+    "nom": "Conseil départemental de La Dordogne",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:25D",
+    "code": "25D",
+    "nom": "Conseil départemental du Doubs",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:26D",
+    "code": "26D",
+    "nom": "Conseil départemental de La Drôme",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:27D",
+    "code": "27D",
+    "nom": "Conseil départemental de L'Eure",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:28D",
+    "code": "28D",
+    "nom": "Conseil départemental d'Eure-et-Loir",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:29D",
+    "code": "29D",
+    "nom": "Conseil départemental du Finistère",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:30D",
+    "code": "30D",
+    "nom": "Conseil départemental du Gard",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:31D",
+    "code": "31D",
+    "nom": "Conseil départemental de La Haute-Garonne",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:32D",
+    "code": "32D",
+    "nom": "Conseil départemental du Gers",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:33D",
+    "code": "33D",
+    "nom": "Conseil départemental de La Gironde",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:34D",
+    "code": "34D",
+    "nom": "Conseil départemental de L'Hérault",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:35D",
+    "code": "35D",
+    "nom": "Conseil départemental d'Ille-et-Vilaine",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:36D",
+    "code": "36D",
+    "nom": "Conseil départemental de L'Indre",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:37D",
+    "code": "37D",
+    "nom": "Conseil départemental d'Indre-et-Loire",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:38D",
+    "code": "38D",
+    "nom": "Conseil départemental de L'Isère",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:39D",
+    "code": "39D",
+    "nom": "Conseil départemental du Jura",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:40D",
+    "code": "40D",
+    "nom": "Conseil départemental des Landes",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:41D",
+    "code": "41D",
+    "nom": "Conseil départemental du Loir-et-Cher",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:42D",
+    "code": "42D",
+    "nom": "Conseil départemental de La Loire",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:43D",
+    "code": "43D",
+    "nom": "Conseil départemental de La Haute-Loire",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:44D",
+    "code": "44D",
+    "nom": "Conseil départemental de La Loire-Atlantique",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:45D",
+    "code": "45D",
+    "nom": "Conseil départemental du Loiret",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:46D",
+    "code": "46D",
+    "nom": "Conseil départemental du Lot",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:47D",
+    "code": "47D",
+    "nom": "Conseil départemental du Lot-et-Garonne",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:48D",
+    "code": "48D",
+    "nom": "Conseil départemental de La Lozère",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:49D",
+    "code": "49D",
+    "nom": "Conseil départemental du Maine-et-Loire",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:50D",
+    "code": "50D",
+    "nom": "Conseil départemental de La Manche",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:51D",
+    "code": "51D",
+    "nom": "Conseil départemental de La Marne",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:52D",
+    "code": "52D",
+    "nom": "Conseil départemental de La Haute-Marne",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:53D",
+    "code": "53D",
+    "nom": "Conseil départemental de La Mayenne",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:54D",
+    "code": "54D",
+    "nom": "Conseil départemental de Meurthe-et-Moselle",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:55D",
+    "code": "55D",
+    "nom": "Conseil départemental de La Meuse",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:56D",
+    "code": "56D",
+    "nom": "Conseil départemental du Morbihan",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:57D",
+    "code": "57D",
+    "nom": "Conseil départemental de La Moselle",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:58D",
+    "code": "58D",
+    "nom": "Conseil départemental de La Nièvre",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:59D",
+    "code": "59D",
+    "nom": "Conseil départemental du Nord",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:60D",
+    "code": "60D",
+    "nom": "Conseil départemental de L'Oise",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:61D",
+    "code": "61D",
+    "nom": "Conseil départemental de L'Orne",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:62D",
+    "code": "62D",
+    "nom": "Conseil départemental du Pas-de-Calais",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:63D",
+    "code": "63D",
+    "nom": "Conseil départemental du Puy-de-Dôme",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:64D",
+    "code": "64D",
+    "nom": "Conseil départemental des Pyrénées-Atlantiques",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:65D",
+    "code": "65D",
+    "nom": "Conseil départemental des Hautes-Pyrénées",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:66D",
+    "code": "66D",
+    "nom": "Conseil départemental des Pyrénées-Orientales",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:69D",
+    "code": "69D",
+    "nom": "Conseil départemental du Rhône",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:69M",
+    "code": "69M",
+    "nom": "Métropole de Lyon",
+    "type": "statut_particulier"
+  },
+  {
+    "id": "ctcd:6AE",
+    "code": "6AE",
+    "nom": "Collectivité européenne d'Alsace",
+    "type": "statut_particulier"
+  },
+  {
+    "id": "ctcd:70D",
+    "code": "70D",
+    "nom": "Conseil départemental de La Haute-Saône",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:71D",
+    "code": "71D",
+    "nom": "Conseil départemental de Saône-et-Loire",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:72D",
+    "code": "72D",
+    "nom": "Conseil départemental de La Sarthe",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:73D",
+    "code": "73D",
+    "nom": "Conseil départemental de La Savoie",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:74D",
+    "code": "74D",
+    "nom": "Conseil départemental de La Haute-Savoie",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:75C",
+    "code": "75C",
+    "nom": "Ville de Paris",
+    "type": "statut_particulier"
+  },
+  {
+    "id": "ctcd:76D",
+    "code": "76D",
+    "nom": "Conseil départemental de La Seine-Maritime",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:77D",
+    "code": "77D",
+    "nom": "Conseil départemental de Seine-et-Marne",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:78D",
+    "code": "78D",
+    "nom": "Conseil départemental des Yvelines",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:79D",
+    "code": "79D",
+    "nom": "Conseil départemental des Deux-Sèvres",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:80D",
+    "code": "80D",
+    "nom": "Conseil départemental de La Somme",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:81D",
+    "code": "81D",
+    "nom": "Conseil départemental du Tarn",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:82D",
+    "code": "82D",
+    "nom": "Conseil départemental du Tarn-et-Garonne",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:83D",
+    "code": "83D",
+    "nom": "Conseil départemental du Var",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:84D",
+    "code": "84D",
+    "nom": "Conseil départemental du Vaucluse",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:85D",
+    "code": "85D",
+    "nom": "Conseil départemental de La Vendée",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:86D",
+    "code": "86D",
+    "nom": "Conseil départemental de La Vienne",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:87D",
+    "code": "87D",
+    "nom": "Conseil départemental de La Haute-Vienne",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:88D",
+    "code": "88D",
+    "nom": "Conseil départemental des Vosges",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:89D",
+    "code": "89D",
+    "nom": "Conseil départemental de L'Yonne",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:90D",
+    "code": "90D",
+    "nom": "Conseil départemental du Territoire de Belfort",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:91D",
+    "code": "91D",
+    "nom": "Conseil départemental de L'Essonne",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:92D",
+    "code": "92D",
+    "nom": "Conseil départemental des Hauts-de-Seine",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:93D",
+    "code": "93D",
+    "nom": "Conseil départemental de La Seine-Saint-Denis",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:94D",
+    "code": "94D",
+    "nom": "Conseil départemental du Val-de-Marne",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:95D",
+    "code": "95D",
+    "nom": "Conseil départemental du Val-d'Oise",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:971D",
+    "code": "971D",
+    "nom": "Conseil départemental de La Guadeloupe",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:972R",
+    "code": "972R",
+    "nom": "Collectivité territoriale unique de La Martinique",
+    "type": "statut_particulier"
+  },
+  {
+    "id": "ctcd:973R",
+    "code": "973R",
+    "nom": "Collectivité territoriale unique de La Guyane",
+    "type": "statut_particulier"
+  },
+  {
+    "id": "ctcd:974D",
+    "code": "974D",
+    "nom": "Conseil départemental de La Réunion",
+    "type": "departement"
+  },
+  {
+    "id": "ctcd:976R",
+    "code": "976R",
+    "nom": "Département-Région de Mayotte",
+    "type": "statut_particulier"
+  },
+  {
+    "id": "reg:01",
+    "code": "01",
+    "nom": "Région Guadeloupe",
+    "type": "region"
+  },
+  {
+    "id": "reg:04",
+    "code": "04",
+    "nom": "Région La Réunion",
+    "type": "region"
+  },
+  {
+    "id": "reg:11",
+    "code": "11",
+    "nom": "Région Île-de-France",
+    "type": "region"
+  },
+  {
+    "id": "reg:24",
+    "code": "24",
+    "nom": "Région Centre-Val de Loire",
+    "type": "region"
+  },
+  {
+    "id": "reg:27",
+    "code": "27",
+    "nom": "Région Bourgogne-Franche-Comté",
+    "type": "region"
+  },
+  {
+    "id": "reg:28",
+    "code": "28",
+    "nom": "Région Normandie",
+    "type": "region"
+  },
+  {
+    "id": "reg:32",
+    "code": "32",
+    "nom": "Région Hauts-de-France",
+    "type": "region"
+  },
+  {
+    "id": "reg:44",
+    "code": "44",
+    "nom": "Région Grand Est",
+    "type": "region"
+  },
+  {
+    "id": "reg:52",
+    "code": "52",
+    "nom": "Région Pays de la Loire",
+    "type": "region"
+  },
+  {
+    "id": "reg:53",
+    "code": "53",
+    "nom": "Région Bretagne",
+    "type": "region"
+  },
+  {
+    "id": "reg:75",
+    "code": "75",
+    "nom": "Région Nouvelle-Aquitaine",
+    "type": "region"
+  },
+  {
+    "id": "reg:76",
+    "code": "76",
+    "nom": "Région Occitanie",
+    "type": "region"
+  },
+  {
+    "id": "reg:84",
+    "code": "84",
+    "nom": "Région Auvergne-Rhône-Alpes",
+    "type": "region"
+  },
+  {
+    "id": "reg:93",
+    "code": "93",
+    "nom": "Région Provence-Alpes-Côte d'Azur",
+    "type": "region"
+  },
+  {
+    "id": "comer:975",
+    "code": "975",
+    "nom": "Saint-Pierre-et-Miquelon",
+    "type": "outre_mer"
+  },
+  {
+    "id": "comer:977",
+    "code": "977",
+    "nom": "Saint-Barthélemy",
+    "type": "outre_mer"
+  },
+  {
+    "id": "comer:978",
+    "code": "978",
+    "nom": "Saint-Martin",
+    "type": "outre_mer"
+  },
+  {
+    "id": "comer:986",
+    "code": "986",
+    "nom": "Wallis-et-Futuna",
+    "type": "outre_mer"
+  },
+  {
+    "id": "comer:987",
+    "code": "987",
+    "nom": "Polynésie française",
+    "type": "outre_mer"
+  },
+  {
+    "id": "comer:988",
+    "code": "988",
+    "nom": "Nouvelle-Calédonie",
+    "type": "nouvelle_caledonie"
+  },
+  {
+    "id": "siren:200012656",
+    "code": "200012656",
+    "nom": "Province Nord",
+    "type": "province_nc"
+  },
+  {
+    "id": "siren:200012490",
+    "code": "200012490",
+    "nom": "Province Sud",
+    "type": "province_nc"
+  },
+  {
+    "id": "siren:200012979",
+    "code": "200012979",
+    "nom": "Province des Îles Loyauté",
+    "type": "province_nc"
+  }
+]

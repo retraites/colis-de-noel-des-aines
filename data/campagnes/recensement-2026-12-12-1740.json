@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Brionne",
+    "code": "27116",
+    "dept": "27",
+    "region": "Normandie",
+    "org": "CCAS de Brionne",
+    "title": "Colis gourmands de Noël des aînés de Brionne",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 150,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors sous conditions de ressources",
+    "note": "Le bulletin de janvier 2020 indique 150 colis effectivement distribués pour Noël 2019 par le CCAS et les bénévoles. La photographie officielle identifie le panier de denrées.",
+    "sources": [
+      {
+        "url": "https://www.ville-brionne.fr/wp-content/uploads/2020/01/bul-7-brionne_janvier-2020_web.pdf#page=20",
+        "title": "Le Brionnais n°7, janvier 2020, p. 20",
+        "publisher": "Ville de Brionne",
+        "date": "2020-01",
+        "locator": "Bilan avec total distribué et photo du colis alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bouafles",
+    "code": "27097",
+    "dept": "27",
+    "region": "Normandie",
+    "org": "CCAS de Bouafles",
+    "title": "Coffrets gourmands de Noël des aînés de Bouafles",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 65 ans et plus",
+    "note": "Des aînés ont retiré en mairie du 7 au 14 décembre 2020 leur coffret gourmand en remplacement du repas. Les 157 coffrets correspondent à une commande, pas à un total certain de remises.",
+    "sources": [
+      {
+        "url": "https://v-assets.cdnsw.com/fs/Bulletins/eryk8-VF-edition-Janv-2021.pdf#page=4",
+        "title": "L’Écho de Bouafles, janvier 2021, p. 4",
+        "publisher": "Commune de Bouafles",
+        "date": "2021-01",
+        "locator": "Bilan des retraits en mairie, avec distinction entre commande et remise."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Le Neubourg",
+    "code": "27428",
+    "dept": "27",
+    "region": "Normandie",
+    "org": "CCAS du Neubourg",
+    "title": "Colis gourmands de Noël des aînés du Neubourg",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 397,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus, remises à domicile",
+    "note": "Le magazine municipal rapporte 397 colis de spécialités normandes remis à domicile du 3 au 22 décembre 2018. Les 177 paniers de produits de toilette en maison de retraite sont exclus.",
+    "sources": [
+      {
+        "url": "https://www.leneubourg.fr/wp-content/uploads/2018/12/Vivre-70-web.pdf#page=11",
+        "title": "Vivre ensemble – Le Neubourg n°70, janvier 2019, p. 11",
+        "publisher": "Ville du Neubourg",
+        "date": "2019-01",
+        "locator": "Bilan distinguant les colis alimentaires à domicile et les paniers non alimentaires en maison de retraite."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Venette",
+    "code": "60665",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Commune de Venette",
+    "title": "Colis gourmands de Noël des aînés de Venette",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus",
+    "note": "Le bilan de mars 2021 confirme plus de 500 colis remis à domicile à Noël 2020, comprenant notamment moutarde de Ribécourt, terrine et miel. La valeur minimale n’est pas présentée comme un nombre exact.",
+    "sources": [
+      {
+        "url": "https://www.venette.fr/wp-content/uploads/2021/03/Mars-2021.pdf#page=3",
+        "title": "Venette en action, mars 2021, p. 3",
+        "publisher": "Ville de Venette",
+        "date": "2021-03",
+        "locator": "Bilan communal : plus de 500 remises à domicile, et description du contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Grémévillers",
+    "code": "60288",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Commune de Grémévillers",
+    "title": "Colis gourmands de Noël des aînés de Grémévillers",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 47,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 70 ans et plus inscrites sur la liste électorale",
+    "note": "Le 16 décembre 2017, 47 colis de produits locaux ont été distribués au domicile des aînés. Les prix offerts lors du repas annuel sont une action distincte.",
+    "sources": [
+      {
+        "url": "https://dev.gremevillers.fr/wp-content/uploads/2022/05/Gazette_n__22_Janvier_2018.pdf#page=12",
+        "title": "Grémévillers Infos n°22, janvier 2018, p. 12",
+        "publisher": "Commune de Grémévillers",
+        "date": "2018-01",
+        "locator": "Le bulletin donne le total des colis effectivement distribués et leur composition."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

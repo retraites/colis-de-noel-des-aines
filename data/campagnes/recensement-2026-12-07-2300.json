@@ -1,0 +1,498 @@
+[
+  {
+    "city": "Labaroche",
+    "code": "68173",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune de Labaroche",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Colis de Noël en remplacement du repas ; le bulletin évoque des cadeaux distincts en EHPAD.",
+    "sources": [
+      {
+        "url": "https://www.labaroche.fr/wp-content/uploads/2021/02/Barotch%C3%A9-F%C3%A9vrier-2021.pdf#page=6",
+        "title": "Le Barotché, février 2021",
+        "publisher": "Commune de Labaroche",
+        "date": null,
+        "locator": "Bilan municipal de la remise et description des présents gourmands."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lutterbach",
+    "code": "68195",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Lutterbach",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Tournée de janvier remplaçant la fête de Noël annulée ; 900 personnes concernées, sans total confirmé.",
+    "sources": [
+      {
+        "url": "https://www.dna.fr/culture-loisirs/2021/01/27/des-colis-gourmands-pour-900-personnes-agees",
+        "title": "Des colis gourmands pour 900 personnes âgées",
+        "publisher": "Dernières Nouvelles d’Alsace",
+        "date": "2021-01-27",
+        "locator": "Le reportage décrit la première permanence, déjà fréquentée, lors de la distribution des colis gourmands."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Zillisheim",
+    "code": "68384",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune de Zillisheim",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "210 colis indiqués dans le reportage, mais le total effectivement retiré n’est pas précisé dans l’extrait public.",
+    "sources": [
+      {
+        "url": "https://www.dna.fr/social/2022/01/17/des-colis-pour-les-aines",
+        "title": "Des colis pour les aînés",
+        "publisher": "Dernières Nouvelles d’Alsace",
+        "date": "2022-01-17",
+        "locator": "La légende établit la distribution et l’introduction décrit les produits alimentaires."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Beuvillers",
+    "code": "54069",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Beuvillers",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 26,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 65 ans et plus",
+    "note": "17 colis simples et 9 doubles.",
+    "sources": [
+      {
+        "url": "https://www.beuvillers.mairie54.fr/UserFiles/150/File/decembre-2023.pdf#page=28",
+        "title": "Bulletin municipal de décembre 2023",
+        "publisher": "Commune de Beuvillers",
+        "date": null,
+        "locator": "Le bulletin indique les colis remis et décrit leur composition."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Beuvillers",
+    "code": "54069",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Beuvillers",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 31,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "20 colis individuels et 11 pour deux, remis le 30 novembre.",
+    "sources": [
+      {
+        "url": "https://www.beuvillers.mairie54.fr/UserFiles/150/File/decembre-2024.pdf#page=28",
+        "title": "Bulletin municipal de décembre 2024",
+        "publisher": "Commune de Beuvillers",
+        "date": null,
+        "locator": "Le bulletin donne le total des deux formats et décrit leur contenu."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Quincieux",
+    "code": "69163",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Quincieux",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 236,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Produits locaux, portés à domicile en remplacement du repas.",
+    "sources": [
+      {
+        "url": "https://www.quincieux.fr/wp-content/uploads/2021/01/2021-janvier-infomairie.pdf#page=4",
+        "title": "Info Mairie, janvier 2021",
+        "publisher": "Commune de Quincieux",
+        "date": null,
+        "locator": "Le bulletin atteste que les 236 colis ont été apportés à domicile en décembre 2020."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bron",
+    "code": "69029",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville et CCAS de Bron",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Brondillants de plus de 70 ans",
+    "note": "Le bilan indique plus de 3 800 remis en salle et plus de 350 en résidence ; chacun est un ordre de grandeur.",
+    "sources": [
+      {
+        "url": "https://www.ville-bron.fr/sites/default/files/publications/2021/01_BRONJOUR-2021-01-accessible.pdf#page=3",
+        "title": "Bron Jour, janvier 2021",
+        "publisher": "Ville de Bron",
+        "date": null,
+        "locator": "Le bulletin atteste les remises et livraisons du mois de décembre 2020."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bron",
+    "code": "69029",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville et CCAS de Bron",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 4000,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Brondillants de plus de 70 ans",
+    "note": "Distribution à l’Espace Roger Pestourie et dans les maisons de retraite.",
+    "sources": [
+      {
+        "url": "https://www.ville-bron.fr/sites/default/files/publications/2022/BJRN11janv2022WEBaccessible-2.pdf#page=5",
+        "title": "Bron Jour n°11, janvier 2022",
+        "publisher": "Ville de Bron",
+        "date": null,
+        "locator": "Le magazine municipal annonce ces 4 000 comme déjà distribués, dans son retour sur les fêtes de décembre."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bron",
+    "code": "69029",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville et CCAS de Bron",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Bron",
+    "note": "Plus de 4 000 remis d’après la presse, sans nombre exact.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2025/12/15/plus-de-4-000-colis-gourmands-remis-aux-aines-de-la-commune-ce-vendredi",
+        "title": "Plus de 4 000 colis gourmands remis aux aînés de la commune ce vendredi",
+        "publisher": "Le Progrès",
+        "date": "2025-12-15",
+        "locator": "Le reportage atteste la distribution du vendredi 12 décembre 2025 à l’espace Pestourie."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Dampierre-sur-le-Doubs",
+    "code": "25191",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Dampierre-sur-le-Doubs",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 41,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Distribués à domicile par les conseillers municipaux.",
+    "sources": [
+      {
+        "url": "https://dampierre-sur-le-doubs.fr/userfiles/Comptes_rendus_du_conseil_municipal/Vivre_a_Dampierre_1.pdf#page=17",
+        "title": "Vivre à Dampierre, rétrospective 2020",
+        "publisher": "Commune de Dampierre-sur-le-Doubs",
+        "date": null,
+        "locator": "Le bulletin distingue la préparation du 12 décembre et les 41 remises du 17."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Sainte-Reine",
+    "code": "73277",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Sainte-Reine",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents permanents âgés de 60 ans et plus",
+    "note": "Distribution à domicile le 22 décembre, produits locaux salés et sucrés et un savon ajouté.",
+    "sources": [
+      {
+        "url": "https://www.saintereine73.fr/wp-content/uploads/2021/01/echo-du-griot-janvier-2021-n-22.pdf#page=19",
+        "title": "L’Écho du Griot n°22, janvier 2021",
+        "publisher": "Commune de Sainte-Reine",
+        "date": null,
+        "locator": "Le bulletin décrit et illustre la distribution festive à domicile le 22 décembre 2020."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Berthecourt",
+    "code": "60065",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Commune de Berthecourt",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 200,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 65 ans et plus",
+    "note": "Près de 200 colis remis : environ 160 retirés sur place et une quarantaine livrés à domicile.",
+    "sources": [
+      {
+        "url": "https://www.ville-berthecourt.fr/wp-content/uploads/2021/11/BM94-web.pdf#page=7",
+        "title": "Bulletin municipal de Berthecourt n°94",
+        "publisher": "Commune de Berthecourt",
+        "date": null,
+        "locator": "Le bulletin confirme les retraits de mi-décembre 2020 et les livraisons à domicile."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Durtal",
+    "code": "49127",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Durtal",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "En remplacement du repas de fin d’année ; distinct de la collecte de boîtes solidaires.",
+    "sources": [
+      {
+        "url": "https://www.ville-durtal.fr/wp-content/uploads/2016/09/20210112-linfo_n115_hiver-web.pdf#page=7",
+        "title": "L’Info n°115, hiver 2021",
+        "publisher": "Commune de Durtal",
+        "date": null,
+        "locator": "Le bulletin confirme les remises par le CCAS et précise que le contenu sert à préparer un dîner festif."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Pierre-d'Irube",
+    "code": "64496",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Saint-Pierre-d’Irube",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Coffret offert alors que le repas des aînés était reporté au printemps.",
+    "sources": [
+      {
+        "url": "https://www.saintpierredirube.fr/wp-content/uploads/2022/10/st-pierre-bul-55-1.pdf#page=15",
+        "title": "Begiz Begi n°55, p. 15",
+        "publisher": "Commune de Saint-Pierre-d’Irube",
+        "date": null,
+        "locator": "Le magazine municipal revient sur les remises et les illustre dans la rétrospective des fêtes de décembre 2021."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lège-Cap-Ferret",
+    "code": "33236",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Lège-Cap-Ferret",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 75 ans",
+    "note": "Remise à domicile commencée le 4 décembre. Les 1 200 colis cités ne sont pas un bilan final ; ne pas ajouter les paniers de l’épicerie sociale.",
+    "sources": [
+      {
+        "url": "https://www.ville-lege-capferret.fr/wp-content/uploads/2021/12/LCF-Presquile-84-211220-Corrig%C3%A9e2212.pdf#page=29",
+        "title": "Presqu’île n°84, décembre 2021",
+        "publisher": "Commune de Lège-Cap-Ferret",
+        "date": null,
+        "locator": "Le CCAS confirme le début des remises et détaille les produits de réveillon."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Rontignon",
+    "code": "64467",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Rontignon",
+    "title": "Paniers gourmands de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remis par des membres du CCAS lors des fêtes de fin d’année 2023 ; pas de total annoncé.",
+    "sources": [
+      {
+        "url": "https://rontignon.fr/wp-content/uploads/2024/01/Reflets23-Janvier-2024-A4.pdf#page=3",
+        "title": "Reflets n°23, hiver 2023, p. 3",
+        "publisher": "Commune de Rontignon",
+        "date": null,
+        "locator": "Le bulletin décrit et illustre la remise de colis contenant des gourmandises par le CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

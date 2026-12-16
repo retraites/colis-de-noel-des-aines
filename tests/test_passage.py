@@ -1,0 +1,130 @@
+"""Rejeu local et incidents simulés. Aucun accès réseau."""
+from collections import deque
+import datetime as dt
+import json
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+import unittest
+from unittest.mock import patch
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts/collecte"))
+import passage as p
+from mairies import composer_lot, fusionner_passage
+from priorites import priorites
+
+
+class RotationTest(unittest.TestCase):
+    def test_equite(self):
+        def lot(jour):
+            groupes = {pr: [deque([(f"{pr}-{d}", "")]) for d in range(5)] for pr in (True, False)}
+            return [code for code, _ in composer_lot(groupes, 3, jour)]
+        date = dt.date(2026, 12, 12)
+        self.assertNotEqual(lot(date)[0], lot(date + dt.timedelta(days=1))[0])
+        self.assertEqual([x.startswith("True") for x in lot(date)], [True, True, False])
+
+    def test_relecture_reussie_conserve_les_archives_et_actualise_les_liens(self):
+        lien = "https://mairie.fr/article"
+        avant = {"etat": "parcouru", "pistes": [{"url": lien}, {"url": lien + "/archives"}]}
+        apres = {"etat": "parcouru", "pistes": [{"url": lien + "?utm_source=lettre", "titre": "Maj"}]}
+        fusion = fusionner_passage(avant, apres)
+        self.assertEqual(len(fusion["pistes"]), 2)
+        self.assertEqual(fusion["pistes"][0]["titre"], "Maj")
+        self.assertNotIn("derniereErreur", fusion)
+
+    def test_creneaux(self):
+        jour = dt.date(2026, 12, 12)
+        remises = {(r["code"], r["year"]) for r in p.lire(ROOT / p.PUBLIC / "campagnes.json")
+                   if r["stage"] == "distribue"}
+        for heure in (2, 8, 14, 20):
+            choix = priorites(jour, heure)
+            self.assertTrue(choix)
+            self.assertEqual(choix, priorites(jour, heure))
+            for r in choix:
+                if heure == 14:
+                    self.assertTrue(r["url"].startswith(("http://", "https://")))
+                else:
+                    self.assertNotIn((r["code"], r["annee_cible"]), remises)
+                    if heure in (2, 20):
+                        self.assertEqual(r["departement"].startswith(("97", "98")), heure == 20)
+
+
+class PassageTest(unittest.TestCase):
+    def setUp(self):
+        t = tempfile.TemporaryDirectory()
+        self.addCleanup(t.cleanup)
+        self.root = Path(t.name)
+        p.preparer(ROOT, self.root)
+        (self.root / "work").mkdir()
+        self.date = "2026-12-13"
+        self.original = p.executer
+
+    def simuler(self, dossier, script, arguments):
+        if script == "indexer_recherches":
+            return self.original(dossier, script, arguments)
+        if script == "mairies":
+            chemin = dossier / p.COLLECTE / "mairies.json"
+            visites = p.lire(chemin)
+            visites.append({"code": "45191", "date": self.date, "site": "https://mairie.example.fr",
+                            "etat": "parcouru", "examines": 1, "pistes": [
+                                {"url": "https://mairie.example.fr/nouvelle", "date": self.date,
+                                 "titre": "Colis des aînés distribués ce week-end"}]})
+            p.enregistrer(chemin, visites)
+        else:
+            raise subprocess.TimeoutExpired(script, 300)
+
+    def test_rejeu_stable_et_decisions_preservees(self):
+        p.passage(self.root, self.date, [], True)
+        fichier = self.root / p.FILE
+        edition = fichier.read_bytes()
+        p.passage(self.root, self.date, [], True)
+        self.assertEqual(fichier.read_bytes(), edition)
+        lignes = {p.cle_url(r["url"]): r for r in p.lire(fichier)}
+        for r in p.lire(ROOT / p.FILE):
+            if r["statut"] in {"a_recouper", "ecarte"}:
+                self.assertEqual(lignes[p.cle_url(r["url"])]["statut"], r["statut"])
+            for doc in r["documents"]:
+                if doc.startswith("/veille-seniors#"):
+                    self.assertIn(doc, lignes[p.cle_url(r["url"])]["documents"])
+        self.assertFalse((self.root / p.SUIVI).exists())
+
+    def test_echec_isole_reprise_et_registre_inchange(self):
+        registre = self.root / p.PUBLIC / "campagnes.json"
+        avant = registre.read_bytes()
+        with patch("passage.executer", side_effect=self.simuler) as appels:
+            rapport = p.passage(self.root, self.date, ["mairies", "videos"])
+            self.assertEqual(rapport["nouvelles_urls"], 1)
+            self.assertEqual(rapport["etat"], "partiel")
+            self.assertEqual(rapport["canaux"]["videos"]["etat"], "echec")
+            appels.reset_mock()
+            reprise = p.passage(self.root, self.date, ["mairies", "videos"])
+            self.assertEqual(reprise["etat"], "echec")
+            self.assertEqual(list(reprise["canaux"]), ["videos"])
+            self.assertEqual(appels.call_count, 1)
+            self.assertEqual(p.passage(self.root, self.date, ["mairies"])["etat"], "deja_effectue")
+        self.assertEqual(avant, registre.read_bytes())
+
+    def test_erreur_signalee_par_un_collecteur_sans_exception(self):
+        chemin = self.root / p.COLLECTE / "mairies.json"
+        avant = chemin.read_bytes()
+
+        def erreur(dossier, *args):
+            f = dossier / p.COLLECTE / "mairies.json"
+            appels = p.lire(f)
+            appels.append({"code": "99999", "date": self.date, "etat": "indisponible", "pistes": []})
+            p.enregistrer(f, appels)
+
+        with patch("passage.executer", side_effect=erreur):
+            rapport = p.passage(self.root, self.date, ["mairies"])
+        self.assertEqual(rapport["etat"], "echec")
+        self.assertEqual(chemin.read_bytes(), avant)
+        self.assertFalse((self.root / p.SUIVI).exists())
+
+    def test_perte_de_piece_refusee(self):
+        with self.assertRaises(ValueError):
+            p.verifier([{"url": "https://mairie.fr/lien"}], [], {"statuts": {}})
+        with self.assertRaises(ValueError):
+            p.verifier([], [{"url": "https://mairie.fr/lien"}, {"url": "https://mairie.fr/lien?utm_source=x"}],
+                       {"statuts": {"a_lire": 2}})

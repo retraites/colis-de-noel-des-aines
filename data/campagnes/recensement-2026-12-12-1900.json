@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Lingolsheim",
+    "code": "67267",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "CCAS de Lingolsheim",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 900,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas de Noël",
+    "note": "Le CCAS a distribué 900 paniers garnis pour l’édition de Noël 2024. Les 1 700 invitations et les 500 convives du repas du 14 décembre ne sont pas un total de paniers.",
+    "sources": [
+      {
+        "url": "https://www.lingolsheim.fr/wp-content/uploads/2025/02/lingomag-172def-planches.pdf#page=11",
+        "title": "Lingomag n°172, février 2025, dossier Nos aînés (PDF p. 11)",
+        "publisher": "Ville de Lingolsheim",
+        "date": "2025-02",
+        "locator": "Le bilan du magazine communal attribue expressément les 900 paniers garnis au CCAS et à Noël 2024."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lingolsheim",
+    "code": "67267",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "CCAS et commune de Lingolsheim",
+    "title": "Coffrets gourmands de Noël des seniors",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1600,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Lingolsheim",
+    "note": "Noël 2021 : 1 600 coffrets gourmands préparés par le CCAS et effectivement distribués par les élus, la fête habituelle n’ayant pas pu se tenir.",
+    "sources": [
+      {
+        "url": "https://www.lingolsheim.fr/wp-content/uploads/2022/02/jm-160-fevrier-avril2022.pdf#page=6",
+        "title": "Votre journal n°160, février–avril 2022, p. 6",
+        "publisher": "Ville de Lingolsheim",
+        "date": "2022-02",
+        "locator": "Le récit municipal dénombre les coffrets préparés et distribués ; les boîtes de solidarité destinées à d’autres publics sont distinctes."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lingolsheim",
+    "code": "67267",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Lingolsheim",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors répondant au critère d’âge de la commune",
+    "note": "Tournée municipale du 14 au 22 décembre 2020. Le bulletin décrit 1 300 seniors répondant au critère d’âge et visés par la tournée ; pas de décompte séparé des remises.",
+    "sources": [
+      {
+        "url": "https://www.lingolsheim.fr/wp-content/uploads/2021/01/jm-156-janvier-mars2021-bd.pdf#page=4",
+        "title": "Votre journal n°156, janvier–mars 2021, p. 4",
+        "publisher": "Ville de Lingolsheim",
+        "date": "2021-01",
+        "locator": "La municipalité relate la tournée avec les colis, composés de crémant, miel, chocolat et gâteaux de Noël."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Conflans-Sainte-Honorine",
+    "code": "78172",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune de Conflans-Sainte-Honorine",
+    "title": "Colis gastronomiques de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1455,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de 70 ans et plus qui ne pouvaient pas participer au banquet-spectacle de janvier",
+    "note": "Du 9 au 11 décembre 2025, 1 455 colis gastronomiques ont été distribués. Le bilan de janvier 2026 fait foi, pas les 1 435 annoncés en décembre ni le total de l’édition 2024.",
+    "sources": [
+      {
+        "url": "https://www.conflans-sainte-honorine.fr/wp-content/uploads/2025/12/VAC-421-HD.pdf#page=19",
+        "title": "VAC n°421, janvier 2026, p. 19",
+        "publisher": "Ville de Conflans-Sainte-Honorine",
+        "date": "2026-01",
+        "locator": "Le magazine municipal dénombre 1 455 colis distribués et décrit un coffret alimentaire (foie gras, volaille, chocolats et confiture notamment)."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bourogne",
+    "code": "90017",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Bourogne",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés d’au moins 70 ans",
+    "note": "La commune a remis des colis gourmands et des bons restaurant en fin d’année 2020. Le bilan dénombre au moins 130 personnes pour les deux formules réunies, sans ventiler les colis.",
+    "sources": [
+      {
+        "url": "https://www.bourogne.fr/bulletin-municipal-n-3.pdf#page=7",
+        "title": "Bulletin municipal n°3, février 2021, p. 7",
+        "publisher": "Commune de Bourogne",
+        "date": "2021-02",
+        "locator": "Récit et photos des colis de Noël remis ; les bons restaurant ne sont pas comptés comme des paniers."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

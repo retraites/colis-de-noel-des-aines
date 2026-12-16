@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Lillebonne",
+    "code": "76384",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS de Lillebonne",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Lillebonnais de 65 ans et plus inscrits",
+    "note": "L’édition 2025 offrait le choix entre un colis gourmand et un bon d’achat, avec une remise annoncée le 17 décembre. Le bilan confirme les deux types de remise sans décompte séparé. Les remises à l’EHPAD ne sont pas incluses. Formulaire : https://www.lillebonne.fr/media/download/la-voix-romaine-n138-1757578791.pdf#page=29",
+    "sources": [
+      {
+        "url": "https://www.lillebonne.fr/media/download/la-voix-rmaine-n140-1767695653.pdf#page=12",
+        "title": "La Voix romaine n°140, janvier–février 2026, p. 12",
+        "publisher": "Ville de Lillebonne",
+        "date": "2026-01-30",
+        "locator": "Le dossier social confirme la distribution de fin 2025 ; l’annonce municipale de la même édition établit le caractère gourmand du colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Boussens",
+    "code": "31084",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Boussens",
+    "title": "Colis de produits locaux pour les aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants d’au moins 70 ans n’ayant pas participé au repas des aînés",
+    "note": "Colis de produits locaux distribués par des conseillers municipaux, dans le cadre des fêtes de fin d’année 2022. Le repas du 10 décembre est distinct. Pas de total dans ce bilan.",
+    "sources": [
+      {
+        "url": "https://mairie-boussens.fr/_attachment/nouvel-article-15/Vivre%20%C3%A0%20boussens%202022%20semestre%202%20visuel.pdf?download=true#page=4",
+        "title": "Vivre à Boussens, deuxième semestre 2022, p. 4",
+        "publisher": "Commune de Boussens",
+        "date": "2023-01",
+        "locator": "Le bulletin atteste la remise des colis, leur composition locale et le public concerné."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Toufflers",
+    "code": "59598",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS de Toufflers",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Tournée du 14 décembre 2024 par les élus et le CCAS : produits festifs, coquille de Noël et lettre des écoliers. La source ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://toufflers.fr/wp-content/uploads/2025/02/janvier-2025-mairie.pdf#page=6",
+        "title": "Les Infos de Toufflers, janvier 2025, p. 6",
+        "publisher": "Commune de Toufflers",
+        "date": "2025-01",
+        "locator": "Le bulletin municipal décrit la remise effective et le contenu du colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Toufflers",
+    "code": "59598",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS de Toufflers",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La mairie et les bénévoles ont remis les colis et les coquilles de Noël à domicile. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://toufflers.fr/wp-content/uploads/2026/01/janvier-2026-version-mairie.pdf#page=6",
+        "title": "Les Infos de Toufflers, janvier 2026, retour en images et p. 6",
+        "publisher": "Commune de Toufflers",
+        "date": "2026-01",
+        "locator": "Le retour en images du bulletin confirme l’opération de fin 2025 ; le récit confirme les coquilles remises conjointement."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Meilhaud",
+    "code": "63222",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Meilhaud",
+    "title": "Colis gourmands des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le repas annuel a été annulé pour raisons sanitaires. La municipalité indique que les colis gourmands ont été remis au domicile des personnes concernées le 29 janvier 2022.",
+    "sources": [
+      {
+        "url": "https://mairie-meilhaud.jimdofree.com/archive-%C3%A9v%C3%A9nements/",
+        "title": "Archives des événements municipaux de Meilhaud",
+        "publisher": "Commune de Meilhaud",
+        "date": "2022",
+        "locator": "Le compte rendu municipal atteste la distribution et précise le jour de remise."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

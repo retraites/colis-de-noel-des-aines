@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Bachy",
+    "code": "59042",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Bachy",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 170,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin indique qu’un colis alimentaire de Noël a été remis à chacun des 170 bénéficiaires présents.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/1facb851a22efd04e283ca50c6d75e29",
+        "title": "Bachy magazine, vie de la commune en 2017",
+        "publisher": "Commune de Bachy",
+        "date": "2017",
+        "locator": "Goûter de Noël des aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bachy",
+    "code": "59042",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Bachy",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 184,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le 15 décembre, 184 bénéficiaires sont repartis avec un colis, notamment composé de foie gras, confit de canard, terrine et biscuits.",
+    "sources": [
+      {
+        "url": "https://www.mairie-bachy.fr/IMG/pdf/mensuel_194_dec_2018-presse.pdf#page=1",
+        "title": "Le Petit Bachynois n°194, décembre 2018",
+        "publisher": "Commune de Bachy",
+        "date": "2018-12",
+        "locator": "p. 1 — Goûter de Noël des aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bachy",
+    "code": "59042",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Bachy",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 186,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin confirme que 186 bénéficiaires sont repartis avec un colis gourmand, notamment garni de produits de la mer, de confit et de biscuits.",
+    "sources": [
+      {
+        "url": "https://www.mairie-bachy.fr/IMG/pdf/bachy-magazine-2019.pdf#page=22",
+        "title": "Bachy magazine, vie de la commune en 2019",
+        "publisher": "Commune de Bachy",
+        "date": "2019",
+        "locator": "p. 22 — Goûter de Noël des aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bachy",
+    "code": "59042",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Bachy",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 218,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin communal de l’année 2021 confirme 218 colis gourmands remis par le CCAS avec le concours du conseil municipal des jeunes.",
+    "sources": [
+      {
+        "url": "https://www.mairie-bachy.fr/IMG/pdf/bachy-magazine-2021.pdf#page=10",
+        "title": "Bachy magazine, vie de la commune en 2021",
+        "publisher": "Commune de Bachy",
+        "date": "2021",
+        "locator": "p. 10 — Colis de Noël des aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bachy",
+    "code": "59042",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Bachy",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 218,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan de 2022 décompte séparément 218 remises. Les colis contenaient notamment gâteaux, chocolat et coquille de la boulangerie locale.",
+    "sources": [
+      {
+        "url": "https://mairie-bachy.fr/IMG/pdf/mag_janvier_2023.pdf#page=10",
+        "title": "Bachy magazine, janvier 2023",
+        "publisher": "Commune de Bachy",
+        "date": "2023-01",
+        "locator": "p. 10 — Vie de la commune en 2022"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

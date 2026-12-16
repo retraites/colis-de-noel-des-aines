@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Tressange",
+    "code": "57678",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "CCAS de Tressange",
+    "title": "Colis gourmands de Noël du CCAS",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 97,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Tressange.",
+    "note": "Le bulletin de janvier 2025 rend compte des remises de fin d’année par le CCAS. Le questionnaire des 233 personnes de plus de 75 ans est distinct.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/9506d3819d2b9cc06d835628d1171c7f",
+        "title": "Bulletin municipal de janvier 2025, p. 12",
+        "publisher": "Ville de Tressange (copie du bulletin)",
+        "date": "2025-01",
+        "locator": "Le bulletin municipal de janvier 2025 indique que le CCAS a distribué 97 colis gourmands pour les fêtes."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Mérignies",
+    "code": "59398",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Ville de Mérignies et CCAS",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Mérignies.",
+    "note": "Le colis contenait des produits locaux de la Pévèle. Le seuil de plus de 70 ans cité dans le bulletin concerne l’édition suivante.",
+    "sources": [
+      {
+        "url": "https://merignies.fr/sites/default/files/2025-01/Merignies-Bulletin-01-2025-Web.pdf#page=15",
+        "title": "Noël en partage, bulletin de janvier 2025",
+        "publisher": "Ville de Mérignies",
+        "date": "2025-01",
+        "locator": "Le bulletin communal relate le retrait des colis par les aînés lors du goûter de Noël 2024."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Mérignies",
+    "code": "59398",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Ville de Mérignies",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 456,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Mérignisiens de 68 ans et plus.",
+    "note": "Élus et bénévoles ont livré 456 colis à domicile, avec le concours du conseil municipal des enfants. Le bilan municipal de janvier 2023 documente le nombre et le caractère alimentaire.",
+    "sources": [
+      {
+        "url": "https://merignies.fr/sites/default/files/2023-01/Voeux_Maire_2023.pdf#page=38",
+        "title": "Vœux du maire 2023, bilan de Noël 2022",
+        "publisher": "Ville de Mérignies",
+        "date": "2023-01",
+        "locator": "Le bilan municipal atteste 456 colis de Noël distribués aux 68 ans et plus en 2022. Le bulletin municipal de janvier 2023 confirme les livraisons à domicile."
+      }
+    ],
+    "canalRecherche": "Bilan municipal"
+  },
+  {
+    "city": "Pont-à-Mousson",
+    "code": "54431",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Ville de Pont-à-Mousson et CCAS",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 350,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Mussipontains de plus de 65 ans, sous condition de ressources.",
+    "note": "Environ 300 remis à l’hôtel de ville et 50 déjà remis à la résidence Philippe-de-Gueldre. D’autres retraits restaient possibles. Les coffrets d’eau de toilette en maisons de retraite sont exclus.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2019/12/12/c-est-noel-avant-l-heure-pour-les-aines-mussipontains",
+        "title": "C’est Noël avant l’heure pour les aînés mussipontains",
+        "publisher": "L’Est Républicain",
+        "date": "2019-12-12",
+        "locator": "Le reportage relate les remises des 10 et 11 décembre 2019 et précise la composition alimentaire des paniers."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Blénod-lès-Pont-à-Mousson",
+    "code": "54079",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "CCAS de Blénod-lès-Pont-à-Mousson",
+    "title": "Colis de douceurs de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Blénod-lès-Pont-à-Mousson.",
+    "note": "Le reportage du 13 décembre 2023 confirme que les aînés ont retiré leur colis de douceurs, sans préciser le nombre ni la composition détaillée.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2023/12/13/aux-petits-soins-pour-les-seniors-a-l-approche-des-fetes",
+        "title": "Aux petits soins pour les seniors à l’approche des fêtes",
+        "publisher": "L’Est Républicain",
+        "date": "2023-12-13",
+        "locator": "Le reportage confirme le retrait effectif des colis de douceurs offerts par le CCAS pour les fêtes de 2023."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

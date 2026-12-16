@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Buno-Bonnevaux",
+    "code": "91121",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune de Buno-Bonnevaux",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin communal publié en février 2020 rapporte la remise de colis aux aînés lors de la fête du 7 décembre 2019. Ils contenaient notamment des pâtés, des bouteilles, des gâteaux et des chocolats. Le total n’est pas indiqué. Opération distincte : cadeaux des enfants.",
+    "sources": [
+      {
+        "url": "https://buno-bonnevaux.fr/wp-content/uploads/2020/07/Lepetitbuno-N%C2%B06-V5DEF-.pdf#page=10",
+        "title": "Le Petit Buno n°6, février 2020",
+        "publisher": "Commune de Buno-Bonnevaux",
+        "date": null,
+        "locator": "Page 10, Père Noël de Buno"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Malay",
+    "code": "71272",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Malay",
+    "title": "Paniers gourmands de Noël offerts aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés empêchés de se déplacer",
+    "note": "Le bulletin de Malay relate que les aînés ne pouvant se déplacer pour le repas du 10 décembre ont reçu un panier gourmand offert par l’équipe municipale le 15 décembre 2023. La commune ne donne pas le total des paniers.",
+    "sources": [
+      {
+        "url": "https://www.malay.fr/static/665c2ee952230b51fdac9b1a03e9e277/bulletin-malay--23-bd.pdf#page=14",
+        "title": "Bulletin municipal de Malay, bilan 2023",
+        "publisher": "Commune de Malay",
+        "date": null,
+        "locator": "Page PDF 14, Vie de la commune"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Montreuil-sur-Mer",
+    "code": "62588",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "CCAS et Ville de Montreuil-sur-Mer",
+    "title": "Colis garnis de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "L’éditorial municipal de janvier 2023 confirme la remise effective de colis de Noël garnis par la Ville et le CCAS en fin d’année 2022. Les bons d’achat mentionnés sont une prestation distincte. Total non indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ville-montreuil-sur-mer.fr/wp-content/uploads/2023/01/Le-Mag-Janvier-2023-web.pdf#page=2",
+        "title": "Le Mag de Montreuil-sur-Mer, janvier 2023",
+        "publisher": "Commune de Montreuil-sur-Mer",
+        "date": null,
+        "locator": "Page 2, éditorial"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Montreuil-sur-Mer",
+    "code": "62588",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "CCAS et Ville de Montreuil-sur-Mer",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 68 ans",
+    "note": "Le bulletin de janvier 2024 confirme les remises de Noël 2023. Les colis étaient disponibles en mairie et valaient 28 € par personne selon le magazine ; ils contenaient notamment des rillettes de saumon, du foie gras, des douceurs et du vin. Les trois bons d’achat de 10 € sont distincts. Pas de total des remises.",
+    "sources": [
+      {
+        "url": "https://www.ville-montreuil-sur-mer.fr/wp-content/uploads/2024/01/Le-Mag-JANVIER-2024-web-1.pdf#page=9",
+        "title": "Le Mag de Montreuil-sur-Mer, janvier 2024",
+        "publisher": "Commune de Montreuil-sur-Mer",
+        "date": null,
+        "locator": "Page 9, Vie quotidienne ; éditorial p. 2"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

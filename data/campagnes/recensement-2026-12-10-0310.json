@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Solesmes",
+    "code": "72336",
+    "dept": "72",
+    "region": "Pays de la Loire",
+    "org": "Commune de Solesmes (Sarthe)",
+    "title": "Paniers gourmands de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le conseil municipal de décembre 2022 confirme que des paniers gourmands avaient été distribués en 2020 et 2021 pendant la suspension du repas des aînés. Le volume de 2021 n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/a5b77884750299c8e3a6bb1b66e35e10",
+        "title": "Conseil municipal de Solesmes, 12 décembre 2022",
+        "publisher": "Commune de Solesmes (Sarthe)",
+        "date": "2022-12-12",
+        "locator": "Le bilan rappelle les paniers distribués pendant les deux années précédentes et précise que le repas était suspendu en 2020 et 2021."
+      }
+    ],
+    "canalRecherche": "PV municipal"
+  },
+  {
+    "city": "Solesmes",
+    "code": "72336",
+    "dept": "72",
+    "region": "Pays de la Loire",
+    "org": "Commune de Solesmes (Sarthe)",
+    "title": "Paniers gourmands de fin d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ayant choisi le panier",
+    "note": "Le procès-verbal de décembre 2022 fait le bilan de la distribution. Cette année-là, les aînés avaient le choix entre reprendre le repas communal ou recevoir un panier. Aucun volume de paniers n’est publié.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/a5b77884750299c8e3a6bb1b66e35e10",
+        "title": "Conseil municipal de Solesmes, 12 décembre 2022",
+        "publisher": "Commune de Solesmes (Sarthe)",
+        "date": "2022-12-12",
+        "locator": "Le maire fait un bilan des remises et le bulletin communal de 2023 illustre l’opération de décembre 2022."
+      }
+    ],
+    "canalRecherche": "PV municipal"
+  },
+  {
+    "city": "Colomiers",
+    "code": "31149",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Ville de Colomiers",
+    "title": "Paniers gourmands de fin d’année des seniors",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de 65 ans et plus de la commune",
+    "note": "Des paniers gourmands individuels ou pour couples ont été offerts par la mairie aux seniors ayant répondu. Les paniers destinés aux résidents des EHPAD de la ville ont été livrés dans les établissements. Les bons d’achat constituaient une aide distincte. Total de paniers non indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2020/12/23/bons-dachat-dans-les-commerces-columerins-9273671.php",
+        "title": "Colomiers : bons d’achat dans les commerces columérins",
+        "publisher": "La Dépêche du Midi",
+        "date": "2020-12-23",
+        "locator": "Le compte rendu confirme les paniers offerts aux seniors et les livraisons effectuées dans les EHPAD."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Colomiers",
+    "code": "31149",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Ville de Colomiers",
+    "title": "Paniers gourmands de fin d’année des seniors",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de 65 ans et plus de la commune",
+    "note": "L’édition 2021 s’est tenue du 1er au 3 décembre au Hall Comminges, avec des paniers de produits locaux. Le compte rendu confirme les remises en établissement. Les près de 5 000 personnes invitées ne sont pas un nombre d’unités distribuées.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2021/12/02/distribution-des-paniers-gourmands-aux-seniors-9965165.php",
+        "title": "Colomiers : distribution des paniers gourmands aux seniors",
+        "publisher": "La Dépêche du Midi",
+        "date": "2021-12-02",
+        "locator": "L’article décrit l’opération en cours et les remises déjà effectuées en EHPAD."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Colomiers",
+    "code": "31149",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Ville de Colomiers",
+    "title": "Paniers gourmands de fin d’année des seniors",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de 65 ans et plus de la commune",
+    "note": "Les agents municipaux ont distribué au Hall Comminges des paniers de produits locaux les 30 novembre et 1er décembre 2022. Des formats pour une ou deux personnes étaient proposés, sans total de paniers publié.",
+    "sources": [
+      {
+        "url": "https://www.ambitions-colomiers.fr/actualites/articles/distribution-de-paniers-goumands-aux-seniors-de-colomiers",
+        "title": "Distribution de paniers gourmands aux seniors de Colomiers",
+        "publisher": "Ambitions Colomiers, compte rendu de terrain",
+        "date": "2023",
+        "locator": "Le compte rendu décrit la remise effective sur les deux journées, corroborée pour le dispositif par le bilan municipal."
+      }
+    ],
+    "canalRecherche": "compte rendu public"
+  }
+]

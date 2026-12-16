@@ -1,0 +1,281 @@
+[
+  {
+    "city": "Nogent",
+    "code": "52353",
+    "dept": "52",
+    "region": "Grand Est",
+    "org": "Ville de Nogent et CCAS",
+    "title": "Colis de Noël des seniors à Odival",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune associée d’Odival.",
+    "note": "Remise locale le 10 décembre 2025. Environ 30 personnes rencontrées, quantité de colis non précisée.",
+    "sources": [
+      {
+        "url": "https://www.villedenogent52.fr/m-ma-ville?catid=40&id=574%3Acmj-distribution-colis-seniors&view=article",
+        "title": "CMJ : distribution des colis seniors",
+        "publisher": "Ville de Nogent",
+        "date": null,
+        "locator": "Retour municipal sur la tournée effective à Odival par les élus, le CMJ et le CCAS."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Bologne",
+    "code": "52058",
+    "dept": "52",
+    "region": "Grand Est",
+    "org": "CCAS de Bologne",
+    "title": "Colis des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 195,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Bologne, Marault et Roôcourt-la-Côte.",
+    "note": "Le bilan compte séparément 29 sacs de douceurs distribués à des résidents en EHPAD ; non additionnés aux 195 colis.",
+    "sources": [
+      {
+        "url": "https://www.mairie-bologne.fr/wp-content/uploads/2022/11/ECHO_1.pdf#page=9",
+        "title": "Les Échos, p. 9",
+        "publisher": "Commune de Bologne",
+        "date": null,
+        "locator": "Le bulletin rétrospectif 2020 compte 195 colis remis en deux jours en remplacement du repas des aînés."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Verrières",
+    "code": "10406",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "Commune de Verrières et CCAS",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis plutôt que le repas.",
+    "note": "Le total de 145 correspond aux convives du repas, pas aux colis.",
+    "sources": [
+      {
+        "url": "https://verrieres-aube.com/images/pdf/le-mag/LMDV-04-2024-verrieres.pdf#page=25",
+        "title": "Le Mag des Verrichons, mars 2024, p. 25",
+        "publisher": "Commune de Verrières",
+        "date": null,
+        "locator": "Le bulletin atteste la distribution de colis garnis en mairie le 9 décembre 2023."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Verrières",
+    "code": "10406",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "Commune de Verrières",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas dansant.",
+    "note": "Le chiffre de 107 concerne le repas, pas les colis.",
+    "sources": [
+      {
+        "url": "https://verrieres-aube.com/medias/documents/LMDV2_compressed.pdf#page=21",
+        "title": "Le Mag des Verrichons, numéro 2, p. 21",
+        "publisher": "Commune de Verrières",
+        "date": null,
+        "locator": "Dans le bilan de Noël 2021, les aînés qui n’ont pas participé au repas ont reçu un colis de gourmandises."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Gye",
+    "code": "54242",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Gye",
+    "title": "Paniers gourmands des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 30,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans.",
+    "note": "12 colis doubles et 18 simples, pour 42 bénéficiaires ; produits régionaux.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/10303/bulletin_municipal_2025.pdf#page=19",
+        "title": "Bulletin municipal, rétrospective 2025, section g",
+        "publisher": "Commune de Gye",
+        "date": null,
+        "locator": "Le bilan communal atteste les 30 paniers gourmands effectivement distribués."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Arcisses",
+    "code": "28236",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS d’Arcisses",
+    "title": "Colis gourmands de la fin d’année",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 359,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune et résidents de la MARPA.",
+    "note": "194 colis pour une personne, 141 pour deux et 24 pour la MARPA.",
+    "sources": [
+      {
+        "url": "https://www.arcisses.fr/userfile/fichier-telechargement/1742212202-ARCISSES-INFOS-fevrier-2025-VERSION-SANS-VOS-ELUS-ter.pdf#page=13",
+        "title": "Arcisses Infos, février 2025, dossier CCAS",
+        "publisher": "Commune d’Arcisses",
+        "date": null,
+        "locator": "Le bulletin confirme les 359 colis distribués aux fêtes de fin 2024 et décrit leur composition alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Forgeux-Lespinasse",
+    "code": "42220",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Forgeux-Lespinasse et CCAS",
+    "title": "Colis de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune.",
+    "note": "La légende mentionne 77 colis au futur ; le bilan final n’est pas accessible et la quantité reste inconnue.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/economie/2025/12/20/des-colis-ont-ete-distribues-aux-seniors-de-la-commune-par-le-ccas",
+        "title": "Des colis ont été distribués aux séniors par le CCAS",
+        "publisher": "Le Progrès",
+        "date": "2025-12-20",
+        "locator": "Le chapeau indique explicitement que des élus ont distribué les colis de Noël aux seniors."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Eurville-Bienville",
+    "code": "52194",
+    "dept": "52",
+    "region": "Grand Est",
+    "org": "Commune d’Eurville-Bienville",
+    "title": "Colis festifs des seniors",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant assister au repas de la commune.",
+    "note": "Les 133 convives du repas ne donnent pas la quantité remise.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/e0ed115f7e2ef18db54e451b88877d52",
+        "title": "Bulletin municipal n° 91 de décembre 2023",
+        "publisher": "Commune d’Eurville-Bienville",
+        "date": null,
+        "locator": "Le bulletin indique la remise de colis par les élus et la commission le samedi 25 novembre 2023."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Sorlin-en-Valloire",
+    "code": "26330",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Sorlin-en-Valloire",
+    "title": "Colis des aînés de fin d’année",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Total constaté au 10 décembre, sans les 17 colis à venir en résidence ; quantité de la campagne complète non établie.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/5f444b9128d7c6141683cc9ff4a65cf6",
+        "title": "Projet de procès-verbal du conseil municipal du 10 décembre 2025",
+        "publisher": "Commune de Saint-Sorlin-en-Valloire",
+        "date": "2025-12-10",
+        "locator": "La section « Colis des aînés » distingue 86 déjà remis et 17 restant à distribuer."
+      }
+    ],
+    "canalRecherche": "pv"
+  }
+]

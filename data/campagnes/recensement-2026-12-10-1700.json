@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Mellac",
+    "code": "29147",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Mellac",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants inscrits de 70 ans et plus",
+    "note": "Le CCAS a distribué 202 colis au total en mairie ou à domicile, avec le choix entre un colis gourmand et un colis bien-être. La part gourmande n’est pas chiffrée ; le total mixte n’est pas repris comme quantité alimentaire.",
+    "sources": [
+      {
+        "url": "https://mellac.bzh/wp-content/uploads/2021/09/Bulletin-Municipal-Juin-2021.pdf#page=17",
+        "title": "Bulletin municipal de Mellac, juin 2021",
+        "publisher": "Commune de Mellac",
+        "date": "2021-06",
+        "locator": "Les colis de Noël — bilan du CCAS"
+      }
+    ],
+    "canalRecherche": "archives municipales"
+  },
+  {
+    "city": "Mellac",
+    "code": "29147",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Mellac",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin confirme la remise des colis, dont certains ont été livrés. Les 202 colis comprennent les deux catégories, gourmand et bien-être, sans décompte séparé.",
+    "sources": [
+      {
+        "url": "https://www.mellac.bzh/wp-content/uploads/2022/02/newsletter_03_print.pdf#page=2",
+        "title": "Lettre municipale, janvier–février 2022, n°3",
+        "publisher": "Commune de Mellac",
+        "date": "2022-01",
+        "locator": "p. 2 — Retour sur les colis des aînés"
+      }
+    ],
+    "canalRecherche": "archives municipales"
+  },
+  {
+    "city": "Mellac",
+    "code": "29147",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Mellac",
+    "title": "Distribution mensuelle de colis alimentaires",
+    "year": 2025,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires de l’aide alimentaire du CCAS",
+    "note": "Le panorama municipal de juin décrit des paniers confectionnés et remis chaque mois dans les locaux de la mairie. Il ne chiffre pas les colis remis ; les kilos mentionnés relèvent de la collecte, pas de la distribution.",
+    "sources": [
+      {
+        "url": "https://mellac.bzh/wp-content/uploads/2025/06/Panorama-Mellac-2025.pdf#page=20",
+        "title": "Panorama Mellac 2025",
+        "publisher": "Commune de Mellac",
+        "date": "2025-06",
+        "locator": "p. 20 — Vie sociale, aide alimentaire"
+      }
+    ],
+    "canalRecherche": "archives municipales"
+  },
+  {
+    "city": "Lesparre-Médoc",
+    "code": "33240",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Lesparre-Médoc",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors inscrits ou résidant dans les établissements mentionnés",
+    "note": "Les colis ont été remis le 19 décembre en salle puis à des résidents de la Villa Louise Michel et de l’EHPAD Saint-Léonard. La photo montre les produits alimentaires. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://medias.lesparre-medoc.fr/ComLesparre_Janvier2026_web.pdf#page=5",
+        "title": "Magazine de Lesparre-Médoc, janvier 2026",
+        "publisher": "Ville de Lesparre-Médoc",
+        "date": "2026-01",
+        "locator": "Actualités du CCAS — colis de Noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Diémoz",
+    "code": "38144",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Diémoz",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 430,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants à partir de 70 ans",
+    "note": "Le Dauphiné Libéré confirme 430 colis lors de la tournée du CCAS. L’édition précédente du même dispositif est décrite comme gourmande ; la composition détaillée de 2025 n’est pas publiée dans l’article accessible.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2025/12/17/430-colis-offerts-aux-aines-par-le-centre-communal-d-action-sociale",
+        "title": "430 colis offerts aux aînés par le centre communal d’action sociale",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-17",
+        "locator": "Bilan de la tournée de décembre"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Champagne",
+    "code": "07051",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Champagne (Ardèche)",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 36,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le CCAS a distribué 36 colis de douceurs préparés par Gamm Vert de Saint-Vallier avant Noël 2023.",
+    "sources": [
+      {
+        "url": "https://champagne-ardeche.fr/wp-content/uploads/sites/242/2024/03/Bulletin-municipal-Champagne-2-3.pdf#page=23",
+        "title": "Bulletin municipal de Champagne, bilan 2023, rubrique CCAS",
+        "publisher": "Commune de Champagne (Ardèche)",
+        "date": null,
+        "locator": "Le bulletin indique expressément 36 colis distribués avant Noël dans le bilan rétrospectif de 2023."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Cravanche",
+    "code": "90029",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Cravanche",
+    "title": "Colis gastronomiques de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits de plus de 67 ans et résidents en maison de retraite",
+    "note": "Le bulletin montre des livraisons à domicile en décembre et confirme la remise en établissement. Le nombre de 189 est celui de la campagne à domicile, pas un décompte final distinct ; les 12 en établissement ne lui sont pas additionnés.",
+    "sources": [
+      {
+        "url": "https://www.mairie-de-cravanche.fr/wp-content/uploads/a-poster-sur-le-site-mag-3.pdf#page=6",
+        "title": "Cravanche Le Mag’, distribution des colis de Noël",
+        "publisher": "Commune de Cravanche",
+        "date": null,
+        "locator": "Rétrospective de décembre 2020 : livraisons à domicile photographiées, composition gastronomique détaillée, douze remises en maison de retraite."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Essert",
+    "code": "90039",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS d’Essert",
+    "title": "Colis gourmands de Noël à la maison Âge et Vie",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 12,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de la maison Âge et Vie",
+    "note": "Le 17 décembre 2024, douze colis du CCAS contenant des douceurs ont été déposés sous le sapin de la maison Âge et Vie. Ne pas ajouter les retraits en salle, traités séparément dans le bulletin.",
+    "sources": [
+      {
+        "url": "https://www.essert.fr/wp-content/uploads/2023/10/www-ESSERT-ACTU-HIVER-2025.pdf#page=6",
+        "title": "Essert Actu, hiver 2025, rubrique CCAS",
+        "publisher": "Commune d’Essert",
+        "date": null,
+        "locator": "La rubrique indique 12 colis déposés le 17 décembre et cite notamment chocolats et biscuits de Noël."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Nicolas-de-la-Balerme",
+    "code": "47262",
+    "dept": "47",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Saint-Nicolas-de-la-Balerme",
+    "title": "Corbeilles garnies de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 25,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans",
+    "note": "Deux conseillers municipaux ont livré une corbeille à chacun des 25 aînés visités. Elles contenaient notamment du foie gras, des chocolats, des bonbons et des fruits.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2020/12/30/saint-nicolas-de-la-balerme-la-municipalite-a-pense-aux-anciens-9284327.php",
+        "title": "Saint-Nicolas-de-la-Balerme : la municipalité a pensé aux anciens",
+        "publisher": "La Dépêche du Midi",
+        "date": "2020-12-30",
+        "locator": "Le reportage décrit la visite de 25 aînés par les élus, la remise individuelle et le contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Lavelanet",
+    "code": "09160",
+    "dept": "09",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Lavelanet",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 470,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le CCAS offre les colis et les élus les livrent à domicile quelques jours avant Noël 2020. Les 470 incluent les paniers classiques de produits locaux et la variante végétarienne.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2020/12/30/la-mairie-distribue-470-colis-de-noel-aux-aines-9284486.php",
+        "title": "La mairie distribue 470 colis de Noël aux aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2020-12-30",
+        "locator": "L’article confirme 470 colis effectivement distribués à domicile et décrit les variantes alimentaires."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

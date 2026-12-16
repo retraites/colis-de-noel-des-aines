@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Morillon",
+    "code": "33454",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Saint-Morillon",
+    "title": "Coffrets garnis de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus de la commune",
+    "note": "Le bulletin atteste la remise, fin 2023, d’un coffret de produits locaux et d’une bouteille de vin rouge aux aînés. Aucun total n’est indiqué. Les colis solidaires aux familles, décrits séparément, ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://saint-morillon.fr/images/kiosque/BM119web.pdf#page=8",
+        "title": "Bulletin municipal n°119, p. 8",
+        "publisher": "Commune de Saint-Morillon",
+        "date": null,
+        "locator": "Cadeau des aînés : coffret garni de produits locaux remis par les membres du CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Morillon",
+    "code": "33454",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Saint-Morillon",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Hommes de 75 ans et plus, selon le bulletin",
+    "note": "Le bulletin de début 2020 confirme une remise de coffrets gourmands de produits locaux à Noël 2019. Les coffrets de cosmétiques remis aux dames ne sont pas inclus. Aucun total de coffrets gourmands publié.",
+    "sources": [
+      {
+        "url": "https://saint-morillon.fr/images/kiosque/BM108.pdf#page=11",
+        "title": "Bulletin municipal n°108, p. 11",
+        "publisher": "Commune de Saint-Morillon",
+        "date": null,
+        "locator": "Le bilan d’hiver 2019–2020 atteste des coffrets alimentaires remis et les distingue des coffrets cosmétiques."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Pont-Évêque",
+    "code": "38318",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Pont-Évêque",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 255,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants imposables de plus de 70 ans",
+    "note": "Le bulletin de février 2024 compte 255 colis salés ou sucrés distribués au Clos des Roses ou à domicile pour les bénéficiaires de la téléalarme. Les visites aux 47 résidents d’EHPAD sont décrites séparément.",
+    "sources": [
+      {
+        "url": "https://ponteveque.fr/photos_site/GaleriePDF/Mags/Annee-2024/tdu-02-2024-1742984527.pdf#page=9",
+        "title": "Trait d’Union n°47, février 2024, p. 9",
+        "publisher": "Commune de Pont-Évêque",
+        "date": "2024-02",
+        "locator": "Rubrique « Des colis gourmands pour les aînés » : 255 colis, hors visites en EHPAD."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Le Boulou",
+    "code": "66024",
+    "dept": "66",
+    "region": "Occitanie",
+    "org": "CCAS du Boulou et bénévoles",
+    "title": "Colis alimentaires de Noël des familles accompagnées",
+    "year": 2023,
+    "family": "festif-solidaire",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles accompagnées par l’aide alimentaire du CCAS",
+    "note": "Le journal communal indique que le 22 décembre 2023, les bénévoles du dispositif alimentaire du CCAS ont distribué des colis de Noël permettant de composer un repas festif. Le nombre de colis de cette édition n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.mairie-leboulou.fr/epublications/3626-bulletin-municipal.htm?download=3118#page=8",
+        "title": "Le Boulou, magazine municipal 2024, rubrique « Le CCAS fête Noël »",
+        "publisher": "Commune du Boulou",
+        "date": null,
+        "locator": "Le bilan décrit des colis alimentaires effectivement distribués le vendredi 22 décembre, distincts du repas des seniors."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Blancs-Coteaux",
+    "code": "51612",
+    "dept": "51",
+    "region": "Grand Est",
+    "org": "Commune de Blancs-Coteaux",
+    "title": "Colis gourmands de Noël des aînés, secteur de Vertus",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 130,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 80 ans et plus, secteur de Vertus",
+    "note": "Le journal municipal confirme que 130 colis gourmands ont été distribués à Vertus le samedi 14 décembre 2024, à 101 personnes seules et 29 couples. Ne pas étendre le chiffre aux autres communes déléguées.",
+    "sources": [
+      {
+        "url": "https://blancs-coteaux.fr/sites/epernay-agglo/files/document/finalise-trait_dunion_17_site1_compressed.pdf#page=8",
+        "title": "Trait d’Union Blancs-Coteaux n°17, 2025, p. 8",
+        "publisher": "Commune de Blancs-Coteaux",
+        "date": null,
+        "locator": "Le bulletin atteste 130 colis distribués le 14 décembre à Vertus."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

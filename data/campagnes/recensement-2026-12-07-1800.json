@@ -1,0 +1,219 @@
+[
+  {
+    "city": "Agde",
+    "code": "34003",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "Ville d’Agde",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 720,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Retraités agathois résidant à l’année, sous conditions de ressources.",
+    "note": "560 colis duo et 160 solo sur trois lieux de remise.",
+    "sources": [
+      {
+        "url": "https://www.lagathois.fr/articles/50657/colis-de-noel-paniers-distribues-par-la-ville-d-agde",
+        "title": "Colis de Noël : 720 paniers distribués par la Ville d’Agde",
+        "publisher": "L’Agathois",
+        "date": "2025-12-11",
+        "locator": "Le journal a assisté à la troisième remise et donne le bilan des trois sites."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Mudaison",
+    "code": "34176",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Mudaison",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant se rendre au repas communal.",
+    "note": "Tournée à domicile du 16 décembre.",
+    "sources": [
+      {
+        "url": "https://mudaison.fr/des.colis.distribues.aux.aines.pour.les.rechauffer.a.l.approche.de.noel-33-182.php",
+        "title": "Des colis distribués aux aînés pour les réchauffer à l’approche de Noël",
+        "publisher": "Mairie de Mudaison",
+        "date": "2023-12-19",
+        "locator": "La mairie rend compte de la tournée de distribution du CCAS dans la commune."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Bompas",
+    "code": "66021",
+    "dept": "66",
+    "region": "Occitanie",
+    "org": "Commune de Bompas",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 463,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Les 50 coffrets beauté en établissement sont distincts et ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://bompas.fr/app/uploads/2021/08/BM-Fevrier-2025-reduit.pdf#page=10",
+        "title": "Bulletin municipal de février 2025",
+        "publisher": "Mairie de Bompas",
+        "date": "2025-02",
+        "locator": "Le bulletin confirme le nombre de colis gourmands remis pour les fêtes 2024."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Trouillas",
+    "code": "66217",
+    "dept": "66",
+    "region": "Occitanie",
+    "org": "Commune de Trouillas",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 230,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus.",
+    "note": "Les boîtes de chocolats encore prévues en EHPAD sont distinctes.",
+    "sources": [
+      {
+        "url": "https://trouillas.fr/wp-content/uploads/2024/07/PROCES-VERBAL-DE-LA-SEANCE-DU-20-DECEMBRE.pdf#page=8",
+        "title": "Procès-verbal du conseil municipal du 20 décembre 2021",
+        "publisher": "Mairie de Trouillas",
+        "date": "2021-12-20",
+        "locator": "Le conseil municipal confirme la distribution après l’annulation du repas."
+      }
+    ],
+    "canalRecherche": "proces-verbal"
+  },
+  {
+    "city": "Montferrier-sur-Lez",
+    "code": "34169",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Montferrier-sur-Lez",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans.",
+    "note": "Bon d’achat de 30 € ou colis de valeur équivalente ; seuls les colis sont recensés.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/8e7e86e06728abc46380d3acd253a59e",
+        "title": "Bulletin municipal n°169, mars 2025",
+        "publisher": "Mairie de Montferrier-sur-Lez",
+        "date": "2025-03",
+        "locator": "Le bulletin relate la distribution des colis par les élus le 16 décembre 2024."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Châteauneuf",
+    "code": "73079",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Châteauneuf (Savoie)",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus.",
+    "note": "La livraison est attribuée aux conseillers municipaux, non à l’intercommunalité.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/fbacc3556b153107da6b0bba8662d064",
+        "title": "Bulletin municipal de janvier 2026",
+        "publisher": "Mairie de Châteauneuf (Savoie)",
+        "date": "2026-01",
+        "locator": "Le bulletin confirme la tournée de décembre auprès des aînés."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Bompas",
+    "code": "66021",
+    "dept": "66",
+    "region": "Occitanie",
+    "org": "Commune de Bompas",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 463,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans.",
+    "note": "Les coffrets cadeaux des résidents de l’Oliveraie sont signalés à part.",
+    "sources": [
+      {
+        "url": "https://bompas.fr/le-pere-noel-chez-les-seniors/",
+        "title": "Le Père Noël chez les séniors",
+        "publisher": "Mairie de Bompas",
+        "date": "2023-12-22",
+        "locator": "La mairie confirme 463 colis gourmands remis en main propre par les élus."
+      }
+    ],
+    "canalRecherche": "mairie"
+  }
+]

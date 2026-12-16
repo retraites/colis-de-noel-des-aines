@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Versonnex",
+    "code": "01435",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Versonnex (Ain)",
+    "title": "Colis de douceurs pour les aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans ne pouvant assister au repas",
+    "note": "Le journal municipal confirme que les membres du CCAS ont remis à domicile des colis de douceurs. La distribution de Versonnex est distincte du repas commun avec Grilly et Sauverny.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/cbf950f03767c47b0e3ee2af859b5a0a",
+        "title": "Journal municipal de printemps 2026, Repas de Noël 2025",
+        "publisher": "Commune de Versonnex",
+        "date": "2026-03",
+        "locator": "Rubrique CCAS, remise en porte-à-porte confirmée."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal (copie indexée)"
+  },
+  {
+    "city": "Chézy",
+    "code": "03076",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Chézy (Allier)",
+    "title": "Colis de décembre pour les aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans de Chézy",
+    "note": "Le bulletin confirme la tournée du 15 décembre 2024 avec des biscuits apéritifs et du chocolat. La boulangerie de Chevagnes a préparé les colis, mais la distribution était celle de Chézy.",
+    "sources": [
+      {
+        "url": "https://www.chezy-allier.fr/docs/Bulletin_Municipal_Chezy_01_01_2025.pdf#page=9",
+        "title": "Bulletin municipal 2025, Centre Communal d’Action Sociale",
+        "publisher": "Commune de Chézy",
+        "date": "2025-01",
+        "locator": "Rubrique CCAS, remise du dimanche 15 décembre 2024 et contenu."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Isneauville",
+    "code": "76377",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS d’Isneauville",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 505,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le procès-verbal d’octobre 2024 mentionne le bilan de 505 colis distribués en 2023 ; les dates et critères annoncés pour 2024 ne sont pas transposés à cette édition.",
+    "sources": [
+      {
+        "url": "https://www.isneauville.fr/wp-content/uploads/2024/12/PV-DU-CCAS-DU-11-OCTOBRE-2024.pdf#page=6",
+        "title": "PV du CCAS du 11 octobre 2024",
+        "publisher": "CCAS d’Isneauville",
+        "date": "2024-10-11",
+        "locator": "Point 8, rappel explicite du nombre distribué en 2023."
+      }
+    ],
+    "canalRecherche": "Procès-verbal du CCAS"
+  },
+  {
+    "city": "Vouillé",
+    "code": "86294",
+    "dept": "86",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Vouillé (Vienne)",
+    "title": "Colis gourmands livrés aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés empêchés pour raisons de santé, d’hospitalisation ou de handicap",
+    "note": "Le bilan du repas du 13 décembre 2023 indique que les aînés empêchés ont reçu des colis gourmands à domicile. Le dessert offert dans l’EHPAD est une autre action.",
+    "sources": [
+      {
+        "url": "https://vouille86.fr/mairie/wp-content/depot-dossiers/Bulletins%20municipaux/Bulletin%20municipal%20annuel/BM_Vouill%C3%A9_2024.pdf#page=8",
+        "title": "Bulletin municipal 2024, Centre Communal d’Action Sociale",
+        "publisher": "Commune de Vouillé",
+        "date": "2024-01",
+        "locator": "Page 8, bilan du repas des aînés et distribution à domicile."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Cavaillon",
+    "code": "84035",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Cavaillon",
+    "title": "Colis de Noël gourmands aux aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Cavaillonnais de plus de 78 ans concernés par l’opération",
+    "note": "Le reportage confirme la remise de colis gourmands. Les 1 048 du titre désignent ceux confectionnés, pas le total nécessairement remis.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/edition-vaucluse/2019/12/12/1048-colis-de-noel-confectionnes-pour-les-aines",
+        "title": "1 048 colis de Noël confectionnés pour les aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2019-12-12",
+        "locator": "Chapô et texte du reportage, colis remis par le CCAS et quantité préparée seulement."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

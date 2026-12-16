@@ -1,0 +1,333 @@
+[
+  {
+    "city": "Fréthun",
+    "code": "62360",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Fréthun",
+    "title": "Environ 100 colis gourmands de Noël remis aux aînés",
+    "year": 2012,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans, y compris les aînés de la résidence des Coquelicots.",
+    "note": "Le journal rapporte la tournée effective du CCAS et des élus, avec une centaine de colis (quantité approximative). Les remises comprenaient notamment une bûche, une brioche, un plat traiteur, des spécialités et du vin.",
+    "sources": [
+      {
+        "url": "https://www.fichier-pdf.fr/2012/12/26/nl/nl.pdf#page=20",
+        "title": "Nord Littoral, « Du bonheur multiplié »",
+        "publisher": "Nord Littoral",
+        "date": "2012-12-26",
+        "locator": "Édition du 26 décembre 2012, p. 21 imprimée, PDF p. 20 ; page contrôlée visuellement."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Boeil-Bezing",
+    "code": "64133",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Boeil-Bezing",
+    "title": "99 colis de Noël remis aux aînés",
+    "year": 2003,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 99,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 70 ans et plus.",
+    "note": "Le bilan municipal 2003 atteste 99 colis remis ; la trentaine de convives ayant choisi le repas n’est pas incluse. Le même dispositif communal est décrit en 2001 comme un colis de spécialités régionales et en 2004 comme un panier garni. Les ingrédients de l’édition 2003 ne sont pas détaillés.",
+    "sources": [
+      {
+        "url": "https://www.boeil-bezing.fr/wp-content/uploads/2022/07/Bulletin-Municipal-BOEIL-BEZING-2003-1.pdf#page=7",
+        "title": "Bulletin municipal de Boeil-Bezing, bilan 2003",
+        "publisher": "Commune de Boeil-Bezing",
+        "date": null,
+        "locator": "PDF p. 7, p. 10 imprimée, « Colis de Noël et repas » ; fac-similé contrôlé et datation corroborée par les vœux de 2004."
+      },
+      {
+        "url": "https://www.boeil-bezing.fr/wp-content/uploads/2022/07/Bulletin-Municipal-BOEIL-BEZING-2001-1.pdf#page=7",
+        "title": "Bulletin municipal de Boeil-Bezing 2001, « Colis de Noël et repas »",
+        "publisher": "Commune de Boeil-Bezing",
+        "date": null,
+        "locator": "PDF p. 7, p. 11 imprimée : le CCAS et le conseil municipal décrivent le colis de spécialités régionales proposé aux 70 ans et plus, distinct du repas."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-Brice",
+    "code": "77403",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Saint-Brice",
+    "title": "Colis gourmands du terroir remis aux aînés pour Noël",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de 65 ans et plus.",
+    "note": "Le bulletin municipal atteste la distribution du samedi 13 décembre 2025 par le CCAS. Les colis contenaient des produits du terroir. Les bons d’achat proposés séparément ne sont pas comptés et le nombre de colis alimentaires n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://saint-brice77.fr/sites/saint-brice.fr/files/media/downloads/journal-21.pdf#page=18",
+        "title": "Le Saint-Briçois n° 21, deuxième semestre 2025",
+        "publisher": "Commune de Saint-Brice (Seine-et-Marne)",
+        "date": null,
+        "locator": "PDF p. 18, « Distribution des colis et bon d’achat »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Annay",
+    "code": "62033",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune d’Annay",
+    "title": "Colis de Noël gourmands remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "Le bulletin confirme le retrait de colis gourmands pour les fêtes de décembre 2024 et les visites d’élus pour remettre le colis aux aînés ne pouvant venir. Ni quantité ni détail des produits ne sont publiés.",
+    "sources": [
+      {
+        "url": "https://www.annaysouslens.fr/wp-content/uploads/2025/01/Hechter-Janvier-Fevrier-Mars-2025.pdf#page=6",
+        "title": "La Vie Annaysienne, janvier–mars 2025",
+        "publisher": "Commune d’Annay (Pas-de-Calais)",
+        "date": null,
+        "locator": "PDF p. 6, « Festivités de fin d’année », encadré « Colis des aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Oye-Plage",
+    "code": "62645",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "CCAS d’Oye-Plage",
+    "title": "Sachets de chocolats de Noël remis aux aînés de l’EHPAD",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de l’EHPAD.",
+    "note": "Le bulletin confirme la remise d’un sachet de chocolats du Jardin de la Cave Gourmande, accompagné d’une jacinthe. Pas de quantité du volet EHPAD. Les 1 170 colis de la tournée à domicile sont un volet distinct, sans composition confirmée dans le bilan, et ne sont donc pas comptés ici.",
+    "sources": [
+      {
+        "url": "https://www.oye-plage.fr/wp-content/uploads/sites/60/koba-documents/Gazette-78.pdf#page=23",
+        "title": "La Gazette ansérienne n° 78",
+        "publisher": "Commune d’Oye-Plage",
+        "date": null,
+        "locator": "PDF p. 23, « Réception des cadeaux de Noël à l’EHPAD » ; p. 22 pour la période."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Bornel",
+    "code": "60088",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Bornel",
+    "title": "750 colis sucrés et salés de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 750,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 65 ans et plus de la commune nouvelle.",
+    "note": "Le bilan municipal atteste 750 colis garnis de douceurs sucrées et salées remis à Noël 2021 par le CCAS, dans trois lieux à Bornel, Fosseuse et Anserville. Le total est celui de l’opération communale, sans répartition par village.",
+    "sources": [
+      {
+        "url": "https://www.bornel.fr/wp-content/uploads/2023/01/totalite-du-bulletin-n%C2%B021.pdf#page=6",
+        "title": "Bulletin municipal de Bornel n° 21, mars 2022",
+        "publisher": "Commune de Bornel",
+        "date": null,
+        "locator": "PDF p. 6, « Distribution des colis des anciens » ; couverture datée mars 2022."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Vanves",
+    "code": "92075",
+    "dept": "92",
+    "region": "Île-de-France",
+    "org": "Ville de Vanves et son CCAS",
+    "title": "Ballotins de chocolats de Noël remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de 65 ans et plus.",
+    "note": "Le bilan municipal indique que plus de 3 000 seniors ont récupéré leur ballotin de chocolats le 19 décembre 2024, en présence de la Ville et du CCAS. Le chiffre exact n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.vanves.fr/app/uploads/2025/01/VANVES-LE-MAG_390-v6-PAGE.pdf#page=8",
+        "title": "Vanves le mag n° 390, janvier-février 2025",
+        "publisher": "Commune de Vanves",
+        "date": null,
+        "locator": "PDF p. 8, rubrique « Un Noël chocolaté pour les seniors »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-Cyr-sur-Loire",
+    "code": "37214",
+    "dept": "37",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS et Ville de Saint-Cyr-sur-Loire",
+    "title": "Ballotins de chocolats de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 3700,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de Saint-Cyr-sur-Loire.",
+    "note": "Le compte rendu atteste l’opération de Noël 2021. Le magazine municipal de février 2022 précise que près de 3 700 seniors ont reçu un ballotin de chocolats.",
+    "sources": [
+      {
+        "url": "https://www.saint-cyr-sur-loire.com/content/download/16125/252964/version/3/file/Compte-rendu%20du%20conseil%20municipal%20du%2031-01-2022.pdf#page=9",
+        "title": "Compte rendu du conseil municipal du 31 janvier 2022",
+        "publisher": "Commune de Saint-Cyr-sur-Loire",
+        "date": "2022-01-31",
+        "locator": "PDF p. 9, retour du conseil d’administration du CCAS du 17 janvier 2022."
+      },
+      {
+        "url": "https://www.saint-cyr-sur-loire.com/content/download/16227/254754/version/2/file/SAINTCYRMAG_%2304_FEVRIER_2022_BD_PLANCHE.pdf#page=9",
+        "title": "Saint-Cyr Mag n° 4, février 2022",
+        "publisher": "Commune de Saint-Cyr-sur-Loire",
+        "date": null,
+        "locator": "PDF p. 9, pages imprimées 16–17, dossier « Seniors, vivre heureux à Saint-Cyr »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Rayol-Canadel-sur-Mer",
+    "code": "83152",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Rayol-Canadel-sur-Mer",
+    "title": "Paniers gourmands de Noël livrés aux aînés empêchés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits ne pouvant se déplacer pour la livraison à domicile attestée.",
+    "note": "Le bulletin confirme des livraisons à domicile du 12 au 16 décembre 2022. Les paniers contenaient notamment foie gras, terrines, vin et chocolats. Les 122 paniers cités correspondent à l’opération générale, pas au nombre de livraisons attestées.",
+    "sources": [
+      {
+        "url": "https://www.rayol-canadel.fr/photo/img/mairie/La_Voix_du_Rayol_hiver_2022_18.12.2022_VF_pour_site.pdf?time=1675089020188#page=22",
+        "title": "La Voix du Rayol-Canadel, hiver 2022",
+        "publisher": "Commune de Rayol-Canadel-sur-Mer",
+        "date": null,
+        "locator": "Page imprimée 22, « Un peu de douceur pour nos séniors »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Palavas-les-Flots",
+    "code": "34192",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "CCAS de Palavas-les-Flots",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de Palavas-les-Flots à partir de 70 ans.",
+    "note": "Le bilan confirme les remises du 7 au 14 décembre 2022. L’avis d’attribution précise le caractère alimentaire des colis. Les 1 571 colis cités (1 120 solo et 451 duo) ont été commandés ; le nombre exact remis n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://palavaslesflots.com/app/uploads/2023/03/CCAS_REGISTRE_DES_DELIBERATIONS_2023.pdf#page=3",
+        "title": "Registre 2023 du conseil d’administration du CCAS, délibération 3/2023",
+        "publisher": "CCAS de Palavas-les-Flots",
+        "date": "2023-02-01",
+        "locator": "PDF p. 3, question n° 3, bilan des colis de Noël."
+      },
+      {
+        "url": "https://www.beziers-actualites.fr/2022/10/13/fourniture-de-colis-alimentaires-de-noel-pour-le-ccas/",
+        "title": "Avis d’attribution, fourniture de colis alimentaires de Noël pour le CCAS de Palavas-les-Flots",
+        "publisher": "Commune de Palavas-les-Flots (avis reproduit par Béziers Actualités)",
+        "date": "2022-10-13",
+        "locator": "Sections 3 à 5 de l’avis de la mairie, reproduit en accès libre."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

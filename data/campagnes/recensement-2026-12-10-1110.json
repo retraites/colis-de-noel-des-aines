@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Vieux-Reng",
+    "code": "59618",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Vieux-Reng",
+    "title": "Colis gourmands de Pâques des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 213,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le 3 avril 2026, les élus ont distribué 213 colis de Pâques aux aînés. La mairie mentionne séparément quatre colis spéciaux en maisons de retraite, non ajoutés au chiffre de cette fiche. Les colis contenaient de quoi préparer un repas complet et des douceurs.",
+    "sources": [
+      {
+        "url": "https://www.vieux-reng.fr/index.php/infos?start=15",
+        "title": "Distribution des colis de Pâques",
+        "publisher": "Commune de Vieux-Reng",
+        "date": null,
+        "locator": "Article municipal : remises effectuées le 3 avril, compte des colis et composition."
+      }
+    ],
+    "canalRecherche": "site-mairie"
+  },
+  {
+    "city": "Berné",
+    "code": "56014",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS de Berné",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans",
+    "note": "En décembre 2020, les aînés ont reçu des colis de produits locaux. Le bulletin ne précise pas le nombre distribué ; les cartes préparées par les écoliers accompagnaient les colis.",
+    "sources": [
+      {
+        "url": "https://berne.bzh/sites/berne/files/2023-01/01_Bulletin%20Berne%CC%81%20printemps%20%C3%A9t%C3%A9%202021.pdf#page=4",
+        "title": "Vivre à Berné, printemps-été 2021 – Colis de Noël pour nos aînés",
+        "publisher": "Commune de Berné",
+        "date": null,
+        "locator": "Page 4 : retour sur les remises réelles de décembre 2020 et contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "La Guérinière",
+    "code": "85106",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "Commune de La Guérinière",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La lettre municipale confirme deux matinées de remise, les 4 et 11 décembre 2025, de colis de produits français. Les absents pouvaient encore retirer leur colis en mairie. Aucun nombre de colis effectivement remis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/b4b92a321e7eb6cc27b3b63f1b3546b2",
+        "title": "Lettre guernerine, décembre 2025 – Colis de Noël",
+        "publisher": "Commune de La Guérinière",
+        "date": null,
+        "locator": "Le bulletin municipal décrit les deux distributions passées et le contenu du colis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Épinal",
+    "code": "88160",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "CCAS d’Épinal",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1600,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Spinaliens âgés de plus de 80 ans",
+    "note": "Le CCAS indique que près de 1 600 colis de denrées festives ont été remis en 2024. Les aînés pouvaient les retirer à l’hôtel de ville ou demander une livraison à domicile.",
+    "sources": [
+      {
+        "url": "https://www.epinal.fr/wp-content/uploads/2025/04/rapport-dactivite-ccas---2024-vf.pdf#page=22",
+        "title": "Rapport d’activité 2024 du CCAS d’Épinal – Le Colis des Aînés",
+        "publisher": "CCAS d’Épinal",
+        "date": null,
+        "locator": "Page 22 : nature des colis et nombre approximatif de remises effectuées en 2024."
+      }
+    ],
+    "canalRecherche": "rapport"
+  },
+  {
+    "city": "Épinal",
+    "code": "88160",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "CCAS d’Épinal",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Spinaliens âgés de 80 ans et plus",
+    "note": "Le rapport annuel fait état de paniers garnis remis à l’hôtel de ville à près de 1 700 personnes, et de remises à domicile par les agents du CCAS pour les personnes ne pouvant se déplacer. Le total de colis, tous modes de remise confondus, n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/96893576c9d83aeef9f1a16b5fdb4edd",
+        "title": "Rapport d’activité 2025 du CCAS d’Épinal – Colis des aînés",
+        "publisher": "CCAS d’Épinal",
+        "date": null,
+        "locator": "Page 31 : bilan 2025 des remises en mairie et à domicile."
+      }
+    ],
+    "canalRecherche": "rapport"
+  }
+]

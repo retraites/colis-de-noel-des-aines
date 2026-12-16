@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Carentan-les-Marais",
+    "code": "50099",
+    "dept": "50",
+    "region": "Normandie",
+    "org": "CCAS de Carentan-les-Marais",
+    "title": "Colis alimentaires du CCAS",
+    "year": 2021,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles accompagnées au titre des aides sociales facultatives.",
+    "note": "L’analyse des besoins sociaux recense 63 familles aidées par des colis alimentaires en 2021, sans donner le nombre de colis. Ce dispositif est distinct de l’épicerie sociale et du Noël des enfants.",
+    "sources": [
+      {
+        "url": "https://carentanlesmarais.fr/wp-content/uploads/2024/08/Redaction-ABS-Document-final.pdf#page=56",
+        "title": "Analyse des besoins sociaux, CCAS de Carentan-les-Marais",
+        "publisher": "Commune de Carentan-les-Marais",
+        "date": null,
+        "locator": "Tableau Nombre de familles aidées par an, rubrique Colis alimentaire"
+      }
+    ],
+    "canalRecherche": "bilan CCAS"
+  },
+  {
+    "city": "Carentan-les-Marais",
+    "code": "50099",
+    "dept": "50",
+    "region": "Normandie",
+    "org": "CCAS de Carentan-les-Marais",
+    "title": "Colis alimentaires du CCAS",
+    "year": 2020,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles accompagnées au titre des aides sociales facultatives.",
+    "note": "L’analyse des besoins sociaux recense 124 familles aidées par des colis alimentaires en 2020, sans donner le nombre de colis. Ce dispositif est distinct de l’épicerie sociale et du Noël des enfants.",
+    "sources": [
+      {
+        "url": "https://carentanlesmarais.fr/wp-content/uploads/2024/08/Redaction-ABS-Document-final.pdf#page=56",
+        "title": "Analyse des besoins sociaux, CCAS de Carentan-les-Marais",
+        "publisher": "Commune de Carentan-les-Marais",
+        "date": null,
+        "locator": "Tableau Nombre de familles aidées par an, rubrique Colis alimentaire"
+      }
+    ],
+    "canalRecherche": "bilan CCAS"
+  },
+  {
+    "city": "Buc",
+    "code": "78117",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS de Buc",
+    "title": "Paniers gourmands de Noël des seniors",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 42,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors en situation d’isolement ou de précarité.",
+    "note": "Le conseil d’administration du CCAS indique dans son bilan que 37 paniers individuels et 5 colis pour deux personnes ont été remis en 2023, soit 42 colis physiques. Les 41 prévus pour 2024 ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.villedebuc.fr/Statics/Pages/A_votre_service/Solidarite/CCAS/CA-CCAS/2025/2025-02-13/AR-PV_CA_05_12_24__1_.PDF#page=3",
+        "title": "Procès-verbal du conseil d’administration du CCAS du 5 décembre 2024",
+        "publisher": "CCAS de Buc",
+        "date": "2024-12-05",
+        "locator": "Rubrique Dispositif paniers gourmands aux seniors"
+      }
+    ],
+    "canalRecherche": "procès-verbal du CCAS"
+  },
+  {
+    "city": "Marignier",
+    "code": "74164",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Marignier",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune, y compris les résidents originaires de Marignier en EHPAD.",
+    "note": "Le conseil d’administration revient sur la distribution 2022 de colis de produits locaux. Le compte rendu confirme notamment la remise de colis à l’entrée des EHPAD, les visites aux résidents étant limitées. Il ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/f9cb51b900d882079480ced882e181e5",
+        "title": "Procès-verbal du conseil d’administration du CCAS du 2 mars 2023",
+        "publisher": "CCAS de Marignier",
+        "date": "2023-03-02",
+        "locator": "Orientations budgétaires, bilan de la distribution 2022"
+      }
+    ],
+    "canalRecherche": "procès-verbal du CCAS"
+  }
+]

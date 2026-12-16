@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Carqueiranne",
+    "code": "83034",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Carqueiranne",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents principaux âgés de 70 ans et plus, inscrits au CCAS.",
+    "note": "La Ville confirme que les remises ont commencé le 30 novembre à l’ancien CCAS. Les retraits jusqu’au 3 décembre sont annoncés, sans total de remise. Le communiqué d’inscription du 26 octobre qualifie cette même campagne de gourmande : https://www.carqueiranne.fr/actualites-109/inscriptions-au-colis-de-noel-des-seniors-13347.html?cHash=09ec44dea573b2b2ebfeaf387355b095",
+    "sources": [
+      {
+        "url": "https://www.carqueiranne.fr/actualites-109/distribution-des-colis-de-noel-des-seniors-13393.html?cHash=29f396890714a674567f9b722d6f70b6",
+        "title": "Distribution des colis de Noël des seniors",
+        "publisher": "Ville de Carqueiranne",
+        "date": "2026-11-30",
+        "locator": "Début effectif annoncé le jour même; nature gourmande précisée dans l’annonce de la même campagne."
+      }
+    ],
+    "canalRecherche": "Site municipal"
+  },
+  {
+    "city": "Carqueiranne",
+    "code": "83034",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Carqueiranne",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents principaux âgés de 70 ans et plus.",
+    "note": "Retraits du 4 au 6 décembre 2023 à la Maison des Associations Clair-Val. Le magazine mentionne plus de 1 300 bénéficiaires, pas le nombre de colis. Le colis contenait notamment du foie gras, une soupe de poissons de Carqueiranne et d’autres produits du terroir.",
+    "sources": [
+      {
+        "url": "https://www.carqueiranne.fr/fileadmin/BROCHURES-ACCUEIL/CARQUEIRANNE_MAG_N_9.pdf#page=26",
+        "title": "Carqueiranne Mag n°9",
+        "publisher": "Ville de Carqueiranne",
+        "date": null,
+        "locator": "Page 26 : dates, bénéficiaires et produits du colis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Jouet-sur-l'Aubois",
+    "code": "18118",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Jouet-sur-l’Aubois",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Électeurs de la commune âgés de 70 ans et plus.",
+    "note": "Le bilan de 2023 indique que les aînés ont reçu un colis gourmand de produits achetés auprès des commerçants locaux. Les 53 colis doubles et 144 simples ont été préparés ; le bilan ne donne pas un décompte séparé des remises.",
+    "sources": [
+      {
+        "url": "https://www.mairie-jouetsurlaubois.fr/userfile/documents/bulletin%20municipal%202023.pdf#page=6",
+        "title": "Bulletin municipal 2023",
+        "publisher": "Ville de Jouet-sur-l’Aubois",
+        "date": null,
+        "locator": "Rubrique CCAS, p. 6 : colis gourmands offerts et quantités préparées."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Jouet-sur-l'Aubois",
+    "code": "18118",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Jouet-sur-l’Aubois",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents âgés de 70 ans et plus inscrits sur les listes électorales.",
+    "note": "Le bilan de 2024 confirme le cadeau de fin d’année avec des produits achetés chez les commerçants de la commune. Les 41 colis doubles et 168 simples correspondent à la préparation et non à un total de remises isolé.",
+    "sources": [
+      {
+        "url": "https://www.mairie-jouetsurlaubois.fr/userfile/documents/BULLETIN%20MUNICIPAL%202024.pdf#page=11",
+        "title": "Bulletin municipal 2024",
+        "publisher": "Ville de Jouet-sur-l’Aubois",
+        "date": null,
+        "locator": "Rubrique CCAS, p. 11 : colis gourmands offerts ; 41 doubles et 168 simples préparés."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Sauveur",
+    "code": "31516",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Saint-Sauveur (Haute-Garonne)",
+    "title": "Colis gourmands solidaires de Noël",
+    "year": 2024,
+    "family": "festif-solidaire",
+    "stage": "distribue",
+    "q": 30,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes en situation de précarité.",
+    "note": "Le CCAS indique avoir distribué 30 colis gourmands pour les fêtes. L’édition 2024 comprenait aussi des douceurs pour les plus jeunes. Distribution distincte des paniers de fruits et légumes du partenariat régulier.",
+    "sources": [
+      {
+        "url": "https://mairie-saint-sauveur.fr/_resource/Votre%20commune/Publications/magazine%20n%C2%B022.pdf?download=true#page=16",
+        "title": "Votre magazine à St-Sauveur, n°22, janvier 2025",
+        "publisher": "Ville de Saint-Sauveur",
+        "date": null,
+        "locator": "Page 16, rubrique « Les colis de Noël » : 30 remis pour l’édition 2024."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

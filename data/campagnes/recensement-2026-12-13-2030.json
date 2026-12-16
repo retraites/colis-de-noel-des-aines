@@ -1,0 +1,312 @@
+[
+  {
+    "city": "Venette",
+    "code": "60665",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Venette",
+    "title": "Près de 530 colis de Noël de produits locaux remis aux seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 530,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Venette",
+    "note": "Le bulletin de janvier 2026 fait état de près de 530 colis de Noël remis aux seniors en décembre 2025, composés de produits locaux. Le repas du 6 décembre rassemblait près de 210 convives ; ce n’est pas le nombre de colis. Pas de total exact.",
+    "sources": [
+      {
+        "url": "https://www.venette.fr/wp-content/uploads/2026/10/Janvier-2026.pdf#page=4",
+        "title": "Bulletin municipal de Venette, janvier 2026",
+        "publisher": "Ville de Venette",
+        "date": "2026-01",
+        "locator": "PDF p.4, rubrique Repas des aînés et bilan des colis"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Nersac",
+    "code": "16244",
+    "dept": "16",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Nersac",
+    "title": "187 colis de Noël distribués et 2 retirés en mairie",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 189,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Nersac",
+    "note": "Le conseil du 28 mars 2024 rend compte de 187 colis distribués et de 2 récupérés en mairie, soit 189 remis aux aînés. Les 11 autres (sur 200 commandés) ont été réaffectés par le CCAS aux dons alimentaires d’urgence ; ne pas les additionner. Le conseil de décembre 2023 situe la campagne aux semaines 50 et 51. Les produits ne sont pas détaillés.",
+    "sources": [
+      {
+        "url": "https://mairie-nersac.fr/wp-content/uploads/2024/04/PV-CM-du-28-mars-2024.pdf#page=22",
+        "title": "Procès-verbal du conseil municipal de Nersac, 28 mars 2024",
+        "publisher": "Commune de Nersac",
+        "date": "2024-03-28",
+        "locator": "PDF p.22, question 6 ; campagne annoncée en décembre 2023 : https://mairie-nersac.fr/wp-content/uploads/2024/02/PV-Conseil-Municipal-du-07-12-2023.pdf#page=11"
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Lorgues",
+    "code": "83072",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Lorgues",
+    "title": "Colis de fêtes remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1400,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Lorgues",
+    "note": "Le bulletin Hiver 2022 confirme 1 400 colis livrés par les bénévoles du CCAS pour les fêtes de Noël et du jour de l’An. Une seule campagne saisonnière ; composition non détaillée.",
+    "sources": [
+      {
+        "url": "https://www.mairiedelorgues.fr/wp-content/uploads/Archives/LorguesInfos/pdf_journal52.pdf#page=13",
+        "title": "Lorgues Infos n° 52, hiver 2022",
+        "publisher": "Commune de Lorgues",
+        "date": "2022",
+        "locator": "PDF p.13, rubrique Rétrospective en images : livraisons effectuées."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lorgues",
+    "code": "83072",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Lorgues et bénévoles locaux",
+    "title": "Colis de Noël distribués aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Lorgues",
+    "note": "Le bulletin municipal de l’hiver suivant confirme les remises de colis de Noël par des bénévoles lorguais aux aînés. Aucun total ni détail du contenu. Ne pas confondre avec la collecte du Secours Lorguais décrite p.11.",
+    "sources": [
+      {
+        "url": "https://www.mairiedelorgues.fr/wp-content/uploads/Archives/LorguesInfos/pdf_journal48.pdf#page=13",
+        "title": "Lorgues Infos n° 48, hiver 2021",
+        "publisher": "Commune de Lorgues",
+        "date": "2021",
+        "locator": "PDF p.13, légende du reportage municipal : distribution aux aînés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Pleumeur-Gautier",
+    "code": "22199",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune de Pleumeur-Gautier, Commission Action Sociale",
+    "title": "Colis de Noël distribués à domicile et en structures",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 137,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 75 ans et plus",
+    "note": "Le bulletin municipal confirme 137 colis effectivement distribués le 20 décembre 2025, dont 7 dans différentes structures. Le contenu n’est pas détaillé. Les paniers offerts aux agents et le repas des aînés d’octobre sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.pleumeur-gautier.bzh/IMG/pdf/bulletin_n49.pdf#page=12",
+        "title": "Bulletin de Pleumeur-Gautier n°49, janvier 2026",
+        "publisher": "Commune de Pleumeur-Gautier",
+        "date": "2026-01",
+        "locator": "Page PDF 12, rubrique Colis de Noël : total remis et sous-total en structures."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Coulogne",
+    "code": "62244",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Coulogne",
+    "title": "Colis de Noël du CCAS remis",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 980,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés concernés par le Noël du CCAS (conditions non détaillées par le bilan)",
+    "note": "Le magazine de mars 2025 indique 980 colis distribués pour Noël dans son bilan de l’année précédente. Les 1 170 participants au repas du maire ne sont pas des colis. Le bilan ne détaille ni le contenu ni un décompte par catégorie.",
+    "sources": [
+      {
+        "url": "https://ville-coulogne.fr/wp-content/uploads/2025/06/Coulogne-actu-MARS-25_compressed.pdf#page=5",
+        "title": "Coulogne l’Actu, mars 2025",
+        "publisher": "Ville de Coulogne",
+        "date": "2025-03",
+        "locator": "Page PDF 5 (p.4 imprimée), encadré Indicateurs d’activité, CCAS ; le programme municipal d’octobre 2024 associe inscriptions au repas des aînés et au colis de Noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Busserolles",
+    "code": "24070",
+    "dept": "24",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Busserolles",
+    "title": "Colis de Noël de produits du terroir remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants inscrits sur les listes électorales (ressortissants britanniques précédemment inscrits inclus), 70 ans et plus",
+    "note": "Le repas des aînés avait été annulé pour raison sanitaire. Le compte rendu de janvier confirme la remise et les remerciements, aucun total remis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.busserolles.fr/wp-content/uploads/2021/06/CRCM-29.01.2021.pdf#page=8",
+        "title": "Procès-verbal du conseil municipal du 29 janvier 2021",
+        "publisher": "Commune de Busserolles",
+        "date": "2021-01-29",
+        "locator": "PDF p.8, remerciements pour les colis et composition"
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Argent-sur-Sauldre",
+    "code": "18011",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "org": "Commune d’Argent-sur-Sauldre",
+    "title": "Colis de fin d’année remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 285,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Argent-sur-Sauldre",
+    "note": "Le compte rendu du 29 janvier 2026 confirme 285 colis des aînés distribués le 13 décembre 2025. Le conseil de novembre annonce distinctement leur préparation la veille. Ni contenu ni coût précisé.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/c12cac124823b404392f2f2b83ae28e6",
+        "title": "Compte rendu du conseil municipal du 29 janvier 2026",
+        "publisher": "Commune d’Argent-sur-Sauldre",
+        "date": "2026-01-29",
+        "locator": "Questions diverses, compte rendu de la distribution du 13 décembre"
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Saint-Manvieu-Norrey",
+    "code": "14610",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "CCAS de Saint-Manvieu-Norrey",
+    "title": "Colis de Noël distribués aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 257,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Saint-Manvieu-Norrey",
+    "note": "Le bulletin de février 2026 confirme 257 colis de Noël distribués aux aînés. Un vin chaud a été servi à l’occasion, sans précision sur la composition des colis. Le repas des anciens annoncé à part est distinct.",
+    "sources": [
+      {
+        "url": "https://saintmanvieunorrey.fr/wp-content/uploads/2026/03/La-Bacouette-N%C2%B011-1.pdf#page=16",
+        "title": "La Bacouette n°11, février 2026",
+        "publisher": "Commune de Saint-Manvieu-Norrey",
+        "date": "2026-02",
+        "locator": "Page 16, rubrique CCAS : 257 colis distribués."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Préty",
+    "code": "71359",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commission d’action sociale et élus de Préty",
+    "title": "Colis de Noël de produits bourguignons remis à domicile",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant se rendre au repas",
+    "note": "Le bulletin de 2023 confirme une distribution à domicile par les élus en décembre 2022. Les colis étaient confectionnés par Bourguibox avec des produits du terroir bourguignon. Pas de total de colis à domicile indiqué.",
+    "sources": [
+      {
+        "url": "https://www.commune-prety.fr/uploads/lWpyUdf2/Edition2023.pdf#page=13",
+        "title": "Bulletin municipal de Préty n°52, édition 2023",
+        "publisher": "Commune de Préty",
+        "date": "2023",
+        "locator": "P. 13, retour sur les repas, colis et chocolats des aînés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

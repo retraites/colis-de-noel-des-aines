@@ -1,0 +1,371 @@
+[
+  {
+    "city": "Annœullin",
+    "code": "59011",
+    "year": 2018,
+    "org": "Ville d’Annœullin et CCAS",
+    "title": "Colis de Noël des aînés",
+    "stage": "distribue",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "q": null,
+    "approx": false,
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "amount": 16863,
+    "amountKind": "depense",
+    "eligibility": "Aînés de la commune.",
+    "note": "La commune a mandaté 16 665 € pour les achats et 198 € pour louer des véhicules de distribution. Le total inclut ces deux dépenses.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2024-10/HFR2024-040.pdf#page=11",
+        "title": "Contrôle de la commune d’Annœullin, exercices 2018 et suivants",
+        "publisher": "Chambre régionale des comptes Hauts-de-France",
+        "date": "2024-05-07",
+        "locator": "tableau 1, p. 9 imprimée ; mandats de fonctionnement, achats et location des véhicules"
+      }
+    ]
+  },
+  {
+    "city": "Annœullin",
+    "code": "59011",
+    "year": 2019,
+    "org": "Ville d’Annœullin et CCAS",
+    "title": "Colis de Noël des aînés",
+    "stage": "distribue",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "q": null,
+    "approx": false,
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "amount": 19141,
+    "amountKind": "depense",
+    "eligibility": "Habitants de 70 ans et plus et bénéficiaires de l’allocation aux adultes handicapés à taux plein.",
+    "note": "Le rapport chiffre les achats à 19 141 €. La ligne des locations ne comporte aucun montant pour cet exercice.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2024-10/HFR2024-040.pdf#page=11",
+        "title": "Contrôle de la commune d’Annœullin, exercices 2018 et suivants",
+        "publisher": "Chambre régionale des comptes Hauts-de-France",
+        "date": "2024-05-07",
+        "locator": "tableau 1, p. 9 imprimée ; mandats de fonctionnement, achats et location des véhicules"
+      },
+      {
+        "url": "https://www.annoeullin.fr/sites/default/files/2019-09/lettre-d%27info-annoeullin-octobre2019.pdf#page=2",
+        "title": "Le Trait d’Union, octobre 2019",
+        "publisher": "Ville d’Annœullin",
+        "date": null,
+        "locator": "p. 2, modalités de livraison des colis"
+      }
+    ]
+  },
+  {
+    "city": "Annœullin",
+    "code": "59011",
+    "year": 2020,
+    "org": "Ville d’Annœullin et CCAS",
+    "title": "Colis de Noël des aînés",
+    "stage": "distribue",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "q": null,
+    "approx": false,
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "amount": 22415,
+    "amountKind": "depense",
+    "eligibility": "Habitants de 70 ans et plus et bénéficiaires de l’allocation aux adultes handicapés à taux plein.",
+    "note": "La commune a mandaté 21 585 € pour les achats et 830 € pour louer des véhicules de distribution. Le total inclut ces deux dépenses.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2024-10/HFR2024-040.pdf#page=11",
+        "title": "Contrôle de la commune d’Annœullin, exercices 2018 et suivants",
+        "publisher": "Chambre régionale des comptes Hauts-de-France",
+        "date": "2024-05-07",
+        "locator": "tableau 1, p. 9 imprimée ; mandats de fonctionnement, achats et location des véhicules"
+      },
+      {
+        "url": "https://annoeullin.fr/sites/default/files/2020-11/TU%2099%20FINAL.pdf#page=15",
+        "title": "Le Trait d’Union, novembre 2020",
+        "publisher": "Ville d’Annœullin",
+        "date": null,
+        "locator": "p. 15, communiqué du CCAS"
+      }
+    ]
+  },
+  {
+    "city": "Annœullin",
+    "code": "59011",
+    "year": 2021,
+    "org": "Ville d’Annœullin et CCAS",
+    "title": "Colis de Noël des aînés",
+    "stage": "distribue",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "q": null,
+    "approx": false,
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "amount": 20450,
+    "amountKind": "depense",
+    "eligibility": "Habitants de plus de 70 ans dans l’année.",
+    "note": "La commune a mandaté 19 580 € pour les achats et 870 € pour louer des véhicules de distribution. Le total inclut ces deux dépenses.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2024-10/HFR2024-040.pdf#page=11",
+        "title": "Contrôle de la commune d’Annœullin, exercices 2018 et suivants",
+        "publisher": "Chambre régionale des comptes Hauts-de-France",
+        "date": "2024-05-07",
+        "locator": "tableau 1, p. 9 imprimée ; mandats de fonctionnement, achats et location des véhicules"
+      },
+      {
+        "url": "https://annoeullin.fr/sites/default/files/2022-01/TU%20106%20final.pdf#page=13",
+        "title": "Le Trait d’Union nº 106, janvier 2022",
+        "publisher": "Ville d’Annœullin",
+        "date": null,
+        "locator": "p. 13, bilan de la remise de Noël"
+      }
+    ]
+  },
+  {
+    "city": "Annœullin",
+    "code": "59011",
+    "year": 2022,
+    "org": "Ville d’Annœullin et CCAS",
+    "title": "Colis de Noël des aînés",
+    "stage": "distribue",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "q": null,
+    "approx": false,
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "amount": 23982,
+    "amountKind": "depense",
+    "eligibility": "Aînés de la commune.",
+    "note": "La commune a mandaté 23 185 € pour les achats et 797 € pour louer des véhicules de distribution. Le total inclut ces deux dépenses.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2024-10/HFR2024-040.pdf#page=11",
+        "title": "Contrôle de la commune d’Annœullin, exercices 2018 et suivants",
+        "publisher": "Chambre régionale des comptes Hauts-de-France",
+        "date": "2024-05-07",
+        "locator": "tableau 1, p. 9 imprimée ; mandats de fonctionnement, achats et location des véhicules"
+      }
+    ]
+  },
+  {
+    "city": "Annœullin",
+    "code": "59011",
+    "year": 2023,
+    "org": "Ville d’Annœullin",
+    "title": "Colis de Noël des aînés",
+    "stage": "annonce",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "q": null,
+    "approx": false,
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "amount": null,
+    "amountKind": "inconnu",
+    "eligibility": "Aînés de la commune.",
+    "note": "Le calendrier municipal annonce la distribution de décembre.",
+    "sources": [
+      {
+        "url": "https://annoeullin.fr/sites/default/files/2023-11/lettre%20de%20d%C3%A9cembre%202023.pdf#page=1",
+        "title": "Le Trait d’Union, décembre 2023",
+        "publisher": "Ville d’Annœullin",
+        "date": null,
+        "locator": "agenda municipal, décembre 2023"
+      }
+    ]
+  },
+  {
+    "city": "Annœullin",
+    "code": "59011",
+    "year": 2025,
+    "org": "Ville d’Annœullin",
+    "title": "Colis de Noël des aînés",
+    "stage": "distribue",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "q": 1200,
+    "approx": false,
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "amount": null,
+    "amountKind": "inconnu",
+    "eligibility": "Aînés de la commune.",
+    "note": "La municipalité publie le nombre de colis offerts lors de la distribution du 13 décembre.",
+    "sources": [
+      {
+        "url": "https://annoeullin.fr/sites/default/files/2026-01/TU130%20final.pdf#page=12",
+        "title": "Le Trait d’Union nº 130, janvier 2026",
+        "publisher": "Ville d’Annœullin",
+        "date": null,
+        "locator": "p. 12, action sociale et distribution du 13 décembre 2025"
+      }
+    ]
+  },
+  {
+    "city": "Raimbeaucourt",
+    "code": "59489",
+    "year": 2019,
+    "org": "Ville de Raimbeaucourt",
+    "title": "Colis de printemps et de Noël",
+    "stage": "achete",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "q": null,
+    "approx": false,
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "amount": 16151,
+    "amountKind": "depense",
+    "eligibility": "Aînés de Raimbeaucourt.",
+    "note": "La chambre a relevé les achats des deux opérations dans les mandats du budget communal. Le tableau réunit le printemps et Noël et ne chiffre ni les colis ni leur prix unitaire.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2025-09/HFR2025-051.pdf#page=9",
+        "title": "Contrôle de la commune de Raimbeaucourt, exercices 2019 et suivants",
+        "publisher": "Chambre régionale des comptes Hauts-de-France",
+        "date": "2025-05-13",
+        "locator": "tableau 1, p. 7 imprimée ; mandats de fonctionnement, article 6232"
+      }
+    ]
+  },
+  {
+    "city": "Raimbeaucourt",
+    "code": "59489",
+    "year": 2020,
+    "org": "Ville de Raimbeaucourt",
+    "title": "Colis de printemps et de Noël",
+    "stage": "achete",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "q": null,
+    "approx": false,
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "amount": 17114,
+    "amountKind": "depense",
+    "eligibility": "Aînés de Raimbeaucourt.",
+    "note": "La chambre a relevé les achats des deux opérations dans les mandats du budget communal. Le tableau réunit le printemps et Noël et ne chiffre ni les colis ni leur prix unitaire.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2025-09/HFR2025-051.pdf#page=9",
+        "title": "Contrôle de la commune de Raimbeaucourt, exercices 2019 et suivants",
+        "publisher": "Chambre régionale des comptes Hauts-de-France",
+        "date": "2025-05-13",
+        "locator": "tableau 1, p. 7 imprimée ; mandats de fonctionnement, article 6232"
+      }
+    ]
+  },
+  {
+    "city": "Raimbeaucourt",
+    "code": "59489",
+    "year": 2021,
+    "org": "Ville de Raimbeaucourt",
+    "title": "Colis de printemps et de Noël",
+    "stage": "achete",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "q": null,
+    "approx": false,
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "amount": 24849,
+    "amountKind": "depense",
+    "eligibility": "Aînés de Raimbeaucourt.",
+    "note": "La chambre a relevé les achats des deux opérations dans les mandats du budget communal. Le tableau réunit le printemps et Noël et ne chiffre ni les colis ni leur prix unitaire.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2025-09/HFR2025-051.pdf#page=9",
+        "title": "Contrôle de la commune de Raimbeaucourt, exercices 2019 et suivants",
+        "publisher": "Chambre régionale des comptes Hauts-de-France",
+        "date": "2025-05-13",
+        "locator": "tableau 1, p. 7 imprimée ; mandats de fonctionnement, article 6232"
+      }
+    ]
+  },
+  {
+    "city": "Raimbeaucourt",
+    "code": "59489",
+    "year": 2022,
+    "org": "Ville de Raimbeaucourt",
+    "title": "Colis de printemps et de Noël",
+    "stage": "achete",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "q": null,
+    "approx": false,
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "amount": 5394,
+    "amountKind": "depense",
+    "eligibility": "Aînés de Raimbeaucourt.",
+    "note": "La chambre a relevé les achats des deux opérations dans les mandats du budget communal. Le tableau réunit le printemps et Noël et ne chiffre ni les colis ni leur prix unitaire.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2025-09/HFR2025-051.pdf#page=9",
+        "title": "Contrôle de la commune de Raimbeaucourt, exercices 2019 et suivants",
+        "publisher": "Chambre régionale des comptes Hauts-de-France",
+        "date": "2025-05-13",
+        "locator": "tableau 1, p. 7 imprimée ; mandats de fonctionnement, article 6232"
+      }
+    ]
+  },
+  {
+    "city": "Raimbeaucourt",
+    "code": "59489",
+    "year": 2023,
+    "org": "Ville de Raimbeaucourt",
+    "title": "Colis de printemps et de Noël",
+    "stage": "achete",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "q": null,
+    "approx": false,
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "amount": 4888,
+    "amountKind": "depense",
+    "eligibility": "Aînés de Raimbeaucourt.",
+    "note": "La chambre a relevé les achats des deux opérations dans les mandats du budget communal. Le tableau réunit le printemps et Noël et ne chiffre ni les colis ni leur prix unitaire.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2025-09/HFR2025-051.pdf#page=9",
+        "title": "Contrôle de la commune de Raimbeaucourt, exercices 2019 et suivants",
+        "publisher": "Chambre régionale des comptes Hauts-de-France",
+        "date": "2025-05-13",
+        "locator": "tableau 1, p. 7 imprimée ; mandats de fonctionnement, article 6232"
+      }
+    ]
+  }
+]

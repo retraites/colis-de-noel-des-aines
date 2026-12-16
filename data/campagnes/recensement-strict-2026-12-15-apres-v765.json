@@ -1,0 +1,64 @@
+[
+  {
+    "city": "Jussy-Champagne",
+    "code": "18119",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Jussy-Champagne",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; seuil non précisé.",
+    "note": "Le bulletin rapporte que 9 couples et 20 personnes seules ont bénéficié d’un colis de douceurs fourni par Valette. La commune ne donne pas un décompte séparé de colis. Le repas des aînés constitue une autre action.",
+    "sources": [
+      {
+        "url": "https://mairiejussychampagne.fr/wp-content/uploads/2021/04/20191227-a-9h30-journal-municipal-n%C2%B021-janv-2020-FINAL-.pdf#page=13",
+        "title": "Journal municipal n° 21 de Jussy-Champagne, janvier 2020",
+        "publisher": "Commune de Jussy-Champagne",
+        "date": null,
+        "locator": "PDF p. 13 « Des colis de douceurs » et p. 14, festivités du 15 décembre 2019"
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Peyrat-de-Bellac",
+    "code": "87116",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Peyrat-de-Bellac",
+    "title": "Paniers gourmands de Noël de produits locaux remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; seuil non indiqué.",
+    "note": "Le maire et les adjoints ont remplacé le repas des anciens par la distribution de près de 240 paniers gourmands de produits locaux. Le bulletin ne donne pas de total exact, de date précise ni le détail des produits de chaque panier.",
+    "sources": [
+      {
+        "url": "https://api.neopse.com/rest/site/files/download/848937#page=11",
+        "title": "Entre Gartempe & Vincou, bulletin municipal 2021–2022",
+        "publisher": "Commune de Peyrat-de-Bellac",
+        "date": null,
+        "locator": "PDF p. 11, rubrique « Colis des aînés », dans le bilan 2021."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

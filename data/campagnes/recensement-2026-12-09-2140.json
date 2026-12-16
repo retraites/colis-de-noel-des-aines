@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Paulmy",
+    "code": "37181",
+    "dept": "37",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Paulmy",
+    "title": "Colis gourmands des aînés aux vœux municipaux",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin municipal de 2025 revient sur une distribution de petits colis de gourmandises sucrées et salées dans la rubrique des vœux de janvier. Aucun nombre de colis indiqué.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/dc0cf490507d905a2426274cafc66c24",
+        "title": "Bulletin municipal de Paulmy, année 2025, « Les vœux du maire »",
+        "publisher": "Commune de Paulmy",
+        "date": null,
+        "locator": "Le retour sur les vœux du 11 janvier mentionne la distribution et précise le contenu sucré et salé des colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Rillieux-la-Pape",
+    "code": "69286",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Rillieux-la-Pape",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La tournée des élus a commencé le 22 novembre 2025. Le bulletin constate les premières remises de colis gourmands et indique des retraits prévus ensuite jusqu’au 2 janvier. Aucun total confirmé.",
+    "sources": [
+      {
+        "url": "https://www.rillieuxlapape.fr/fileadmin/medias/Publications/Le_rilliard/121_RILLIARD_decembre_WEB.pdf#page=8",
+        "title": "Le Rilliard n°121, décembre 2025, p. 8",
+        "publisher": "Commune de Rillieux-la-Pape",
+        "date": null,
+        "locator": "Le bulletin indique que la distribution a débuté auprès des aînés et identifie le colis comme gourmand ; l’invitation au spectacle est distincte."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Rillieux-la-Pape",
+    "code": "69286",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Rillieux-la-Pape",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin de janvier 2024 revient sur les colis gourmands remis par les élus en décembre 2023. Pas de total dans le retour en images.",
+    "sources": [
+      {
+        "url": "https://www.rillieuxlapape.fr/fileadmin/medias/Publications/100_RILLIARD_JANVIER_WEB.pdf#page=4",
+        "title": "Le Rilliard n°100, janvier 2024, panorama",
+        "publisher": "Commune de Rillieux-la-Pape",
+        "date": null,
+        "locator": "La rubrique Décembre confirme que les colis gourmands ont été offerts par les élus et présente des photographies de la distribution."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Ver-sur-Mer",
+    "code": "14739",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune et CCAS de Ver-sur-Mer",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant assister au repas",
+    "note": "Des élus et le CCAS ont livré à domicile des colis de produits normands. Les 130 personnes indiquées ont assisté au repas, pas reçu un colis. Aucun total de colis indiqué.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/656658b2b6450b5cc7c26368e6c8f427",
+        "title": "Bulletin municipal de Ver-sur-Mer n°34, hiver 2022",
+        "publisher": "Commune de Ver-sur-Mer",
+        "date": null,
+        "locator": "Le bulletin raconte les livraisons à domicile puis décrit les produits de l’Armoire gourmande, distincts du repas du dimanche 21 novembre 2021."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Savigneux",
+    "code": "01398",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Savigneux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Savigneux dans l’Ain",
+    "note": "La presse locale rend compte de la distribution de colis gourmands aux aînés en décembre 2020. Les livraisons en Ehpad étaient encore prévues dans l’article et ne sont pas ajoutées au bilan.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2020/12/05/des-colis-gourmands-distribues-aux-aines",
+        "title": "Des colis gourmands distribués aux aînés",
+        "publisher": "Le Progrès",
+        "date": "2020-12-05",
+        "locator": "Le titre confirme la remise ; le compte rendu identifie le CCAS et distingue la tournée en Ehpad à venir."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

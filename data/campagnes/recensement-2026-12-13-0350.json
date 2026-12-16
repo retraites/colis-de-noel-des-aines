@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Verel-de-Montbel",
+    "code": "73309",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Verel-de-Montbel",
+    "title": "Colis de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 27,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le CCAS décrit les visites de fin d’année et les friandises offertes. En 2017, 27 colis ont été distribués, dont trois destinés aux aînés résidant en EHPAD. Ces trois colis sont compris dans le total.",
+    "sources": [
+      {
+        "url": "https://www.verel-de-montbel.fr/mairie/social/",
+        "title": "Page municipale Social, rubrique Colis des Aînés",
+        "publisher": "Commune de Verel-de-Montbel",
+        "date": null,
+        "locator": "Le CCAS distingue la remise annuelle des colis et l’arbre de Noël des enfants."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Verel-de-Montbel",
+    "code": "73309",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Verel-de-Montbel",
+    "title": "Colis de Noël des aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 26,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin communal 2017 rend compte des visites de Noël 2016 et de 26 colis de friandises distribués. Deux étaient destinés à des résidents d’EHPAD et sont compris dans le total. Édition distincte de 2018, qui compte également 26 colis.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/21f029805753b7e6b0423da97bacbfb3",
+        "title": "Bulletin communal 2017, rubrique CCAS – Colis des Aînés",
+        "publisher": "Commune de Verel-de-Montbel",
+        "date": null,
+        "locator": "Le bulletin récapitule 2016 et donne rendez-vous en décembre 2017 pour une édition ultérieure."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Blonville-sur-Mer",
+    "code": "14079",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "CCAS et commune de Blonville-sur-Mer",
+    "title": "Colis gourmands des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La Lettre des Blonvillais du premier semestre 2026 relate au moins 130 colis gourmands remis par les élus, en parallèle du repas de 80 convives. Des livraisons à domicile ont eu lieu : ne pas les additionner sans ventilation. Le chiffre de 130 est donné comme seuil par le bulletin.",
+    "sources": [
+      {
+        "url": "https://panneau-pocket.s3.gra.perf.cloud.ovh.net/source/sign_pdf/1998064550697cc4b85d0ce9.11228507-1769784504.pdf#page=11",
+        "title": "La Lettre des Blonvillais, premier semestre 2026, rubrique CCAS",
+        "publisher": "Commune de Blonville-sur-Mer",
+        "date": null,
+        "locator": "Bilan municipal postérieur à Noël 2025, diffusé par le panneau municipal."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Dury",
+    "code": "80261",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "Commune de Dury",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Dury",
+    "note": "Infos Dury n°22 relate les colis de mets sucrés et salés offerts par la maire et des conseillers municipaux le samedi 21 décembre 2024. Cette remise est distincte du Noël des enfants. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/eca3fcc1998603650eb61106296893f9",
+        "title": "Infos Dury n°22, rubrique Vie locale, p. 10",
+        "publisher": "Commune de Dury",
+        "date": null,
+        "locator": "Bulletin municipal revenant sur la remise du 21 décembre."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Parbayse",
+    "code": "64442",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Parbayse",
+    "title": "Paniers gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 60 ans",
+    "note": "Le bulletin de 2021 revient sur l’action du CCAS auprès des habitants de plus de 60 ans en 2020. Après une distribution d’attestations pendant le second confinement, le CCAS leur a offert un panier gourmand pour les fêtes de fin d’année, accompagné de masques. Aucun total de paniers indiqué.",
+    "sources": [
+      {
+        "url": "https://parbayse.fr/wp-content/uploads/2021/03/bulletin_2020.pdf",
+        "title": "Bulletin municipal 2021, rubrique CCAS",
+        "publisher": "Commune de Parbayse",
+        "date": null,
+        "locator": "Rétrospective du CCAS pour 2020 : des paniers ont été offerts, distincts des attestations et de l’édition de 2021."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

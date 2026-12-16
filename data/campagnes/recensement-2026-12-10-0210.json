@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Soliers",
+    "code": "14675",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "CCAS de Soliers",
+    "title": "Colis gourmands des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Après l’annulation du repas, le CCAS a remis des colis de produits locaux et frais à l’occasion de la permanence du 17 décembre 2021. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.soliers.fr/wp-content/uploads/2023/10/Solarien-33-web.pdf#page=45",
+        "title": "Le Solarien n°33, avril 2022, bilan CCAS",
+        "publisher": "Commune de Soliers",
+        "date": null,
+        "locator": "Le bulletin municipal confirme la remise effective d’un colis alimentaire de fin d’année."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Soliers",
+    "code": "14675",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "CCAS de Soliers",
+    "title": "Colis gourmands des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents au repas",
+    "note": "Le CCAS et les jeunes en service civique ont distribué le colis-repas le 14 décembre 2023 aux aînés qui ne pouvaient être présents au repas. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.soliers.fr/wp-content/uploads/2024/06/Solarien-35-web.pdf#page=47",
+        "title": "Le Solarien n°35, juin 2024, Solidarité Seniors",
+        "publisher": "Commune de Soliers",
+        "date": null,
+        "locator": "Le bulletin municipal confirme la remise effective d’un colis alimentaire de fin d’année."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Roquemaure",
+    "code": "30221",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Roquemaure",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 155,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents au repas",
+    "note": "Les élus de Roquemaure (Gard) ont remis 155 colis en fin d’année 2023 aux aînés absents au repas. Le spectacle offert en EHPAD est distinct de ces remises.",
+    "sources": [
+      {
+        "url": "https://s0b53488e0293afa7.jimcontent.com/download/version/1722256452/module/18378715796/name/2024_Roquemaure_bulletin_janvier_HD.pdf#page=8",
+        "title": "Roquemaure Mag, janvier 2024, La distribution de colis made in Roquemaure",
+        "publisher": "Commune de Roquemaure (Gard)",
+        "date": null,
+        "locator": "Le bulletin chiffre 155 colis de produits locaux confectionnés puis remis par les élus."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Beine-Nauroy",
+    "code": "51046",
+    "dept": "51",
+    "region": "Grand Est",
+    "org": "Commune de Beine-Nauroy",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas",
+    "note": "Le bulletin de décembre 2024 confirme la livraison à domicile par les élus de colis de douceurs et produits festifs aux absents au repas du 1er décembre. Le total n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://beine-nauroy.fr/wp-content/uploads/2024/12/beine-nauroy-52_web.pdf#page=6",
+        "title": "L’actu de Beine-Nauroy n°52, décembre 2024",
+        "publisher": "Commune de Beine-Nauroy",
+        "date": null,
+        "locator": "Le bulletin rapporte les livraisons à domicile et précise que les colis contenaient des douceurs."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Beine-Nauroy",
+    "code": "51046",
+    "dept": "51",
+    "region": "Grand Est",
+    "org": "Commune de Beine-Nauroy",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 65 ans et plus",
+    "note": "Le 12 décembre 2020, les élus ont remis des sacs garnis au domicile des aînés. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://mairie-beine-nauroy.fr/storage/2021/06/202102-lactudebeinenauroy41-web-compresse.pdf#page=7",
+        "title": "L’actu de Beine-Nauroy n°41, février 2021, Colis de Noël pour nos aînés",
+        "publisher": "Commune de Beine-Nauroy",
+        "date": null,
+        "locator": "Le bulletin atteste les remises et précise que les colis contenaient notamment des chocolats et des lentilles."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

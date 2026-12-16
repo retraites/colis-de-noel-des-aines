@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Combrit",
+    "code": "29037",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Combrit",
+    "title": "Colis gastronomiques de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 134,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Combrit qui n’avaient pas participé au repas de Noël.",
+    "note": "Le bilan CCAS dénombre 134 colis distribués, principalement à la mairie le 10 décembre et pour certains à domicile. Le reportage municipal confirme le coffret gastronomique et annonçait 135 à retirer, pas le total final. Les 141 convives sont distincts.",
+    "sources": [
+      {
+        "url": "https://data.megalis.bretagne.bzh/OpenData/212900377/Deliberation/2025/781775/ac13041cf11e6b2d3af6712962dde91f2668304724c4458d79722466d58fbf41.pdf#page=4",
+        "title": "Rapport d’orientations budgétaires 2025, CCAS de Combrit",
+        "publisher": "Ville de Combrit",
+        "date": "2025-01-07",
+        "locator": "Page 4, bilan des actions de 2024 : 134 colis distribués."
+      }
+    ],
+    "canalRecherche": "Bilan CCAS"
+  },
+  {
+    "city": "Plouguerneau",
+    "code": "29195",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Plouguerneau",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas.",
+    "note": "Le rapport confirme la remise de colis et indique que l’option coffret gourmand existait en 2023 comme en 2024, en parallèle d’un coffret bien-être. Les 320 colis de 2023 recouvrent les deux options ; le nombre de coffrets gourmands n’est pas ventilé.",
+    "sources": [
+      {
+        "url": "https://data.megalis.bretagne.bzh/OpenData/262900699/Deliberation/2025/818971/4d108dbac634058c243591bf0b2f78eba9ddc236a5224d83195748502a171e8d.pdf#page=13",
+        "title": "Rapport d’orientations budgétaires 2025, CCAS de Plouguerneau",
+        "publisher": "Ville de Plouguerneau",
+        "date": null,
+        "locator": "Page 13 : ventilations annuelles, deux options de coffrets, total non ventilé."
+      }
+    ],
+    "canalRecherche": "Bilan CCAS"
+  },
+  {
+    "city": "Colpo",
+    "code": "56042",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS de Colpo",
+    "title": "Colis de Noël des aînés empêchés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits ne pouvant pas venir au repas pour raison de santé.",
+    "note": "Le bulletin municipal de décembre 2022 confirme la remise de colis réalisés avec des produits des commerçants locaux. Les coffrets offerts aux doyens présents au repas relèvent d’un geste distinct. Pas de total dans le bulletin.",
+    "sources": [
+      {
+        "url": "https://www.colpo.fr/sites/colpo/files/inline-files/COLPO_bulletin_12-2023_BAT5.pdf#page=21",
+        "title": "Bulletin municipal de Colpo, décembre 2022",
+        "publisher": "Ville de Colpo",
+        "date": null,
+        "locator": "Page 21 : les aînés empêchés ont reçu leur colis ; couverture datée décembre 2022."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Briis-sous-Forges",
+    "code": "91111",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "CCAS de Briis-sous-Forges",
+    "title": "Colis de Noël gourmands des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans.",
+    "note": "Le bulletin confirme les retraits en mairie et les livraisons à domicile sur deux dimanches. Il dénombre 275 colis simples et plus de 100 colis doubles, soit plus de 375 colis, sans total exact. Les colis permettaient de faire un repas de l’entrée au dessert.",
+    "sources": [
+      {
+        "url": "https://www.briis.fr/wp-content/uploads/2021/01/briisinfos106.pdf#page=6",
+        "title": "Briis Infos n°106, décembre 2020",
+        "publisher": "Ville de Briis-sous-Forges",
+        "date": null,
+        "locator": "Page 6 : remises et livraisons, 275 simples et plus de 100 doubles."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

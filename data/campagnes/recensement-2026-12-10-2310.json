@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Laurent-de-Mure",
+    "code": "69288",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Laurent-de-Mure",
+    "title": "Colis alimentaires de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 361,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan du CCAS consigne 361 colis distribués en 2022 dans la rubrique des colis alimentaires de Noël.",
+    "sources": [
+      {
+        "url": "https://www.saintlaurentdemure.org/wp-content/uploads/2023/08/SLM-ZOOM-11-bat-06.pdf#page=7",
+        "title": "Zoom municipal n° 11, juillet 2023",
+        "publisher": "Commune de Saint-Laurent-de-Mure",
+        "date": "2023-07",
+        "locator": "p. 7, bilan du CCAS et encadré « 361 colis distribués en 2022 »."
+      }
+    ],
+    "canalRecherche": "Archives municipales – domaine de l’annuaire Service Public"
+  },
+  {
+    "city": "Saint-Laurent-de-Mure",
+    "code": "69288",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Laurent-de-Mure",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus, dont résidents de deux établissements",
+    "note": "Le bilan chiffre environ 50 colis gourmands livrés aux personnes empêchées et aux résidents. Ce sous-total ne comprend pas les retraits à la Concorde, où près de 400 personnes ont été accueillies sans décompte distinct des colis.",
+    "sources": [
+      {
+        "url": "https://www.saintlaurentdemure.org/wp-content/uploads/2024/01/SLM-ZOOM-13-bat-06.pdf#page=4",
+        "title": "Zoom municipal n° 13, janvier 2024",
+        "publisher": "Commune de Saint-Laurent-de-Mure",
+        "date": "2024-01",
+        "locator": "p. 4 : retraits le 12 décembre et sous-total des colis gourmands livrés."
+      }
+    ],
+    "canalRecherche": "Archives municipales – domaine de l’annuaire Service Public"
+  },
+  {
+    "city": "Sourcieux-les-Mines",
+    "code": "69177",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Sourcieux-les-Mines",
+    "title": "Colis gourmands aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 125,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 75 ans",
+    "note": "Remis à domicile le samedi 9 janvier 2021 en remplacement du repas des anciens. Produits locaux. L’année est celle de la remise, malgré l’intitulé colis de Noël.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2021/01/10/sourcieux-les-mines-125-colis-gourmands-distribues-aux-plus-de-75-ans",
+        "title": "125 colis gourmands distribués aux plus de 75 ans",
+        "publisher": "Le Progrès",
+        "date": "2021-01-10",
+        "locator": "Article daté du 10 janvier et bilan de la tournée du samedi précédent."
+      }
+    ],
+    "canalRecherche": "Presse locale – recherche complémentaire"
+  },
+  {
+    "city": "Sourcieux-les-Mines",
+    "code": "69177",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Sourcieux-les-Mines",
+    "title": "Cabas gourmands aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 155,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 75 ans au 1er janvier 2022",
+    "note": "Remis par les élus et des volontaires le samedi 15 janvier 2022, en remplacement du banquet. Les cabas contenaient des produits des artisans locaux.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2022/01/16/155-cabas-gourmands-distribues-aux-plus-de-75-ans-a-sourcieux-les-mines",
+        "title": "155 cabas gourmands distribués aux plus de 75 ans à Sourcieux-les-Mines",
+        "publisher": "Le Progrès",
+        "date": "2022-01-16",
+        "locator": "Fin de l’article : 155 cabas de produits locaux effectivement distribués."
+      }
+    ],
+    "canalRecherche": "Presse locale – recherche complémentaire"
+  },
+  {
+    "city": "Quincieux",
+    "code": "69163",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Quincieux",
+    "title": "Colis gourmands des fêtes aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 138,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus",
+    "note": "Le CCAS et les élus ont remis 138 colis de produits festifs salés et sucrés, en alternative au repas.",
+    "sources": [
+      {
+        "url": "https://www.quincieux.fr/wp-content/uploads/2024/01/2024-01-BD-infomairie-1-1.pdf#page=10",
+        "title": "Info Mairie, janvier 2024",
+        "publisher": "Commune de Quincieux",
+        "date": "2024-01",
+        "locator": "p. 10 : bilan de la fin d’année et 138 colis préparés puis distribués."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal – recherche complémentaire"
+  }
+]

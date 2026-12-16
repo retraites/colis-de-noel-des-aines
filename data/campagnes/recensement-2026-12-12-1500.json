@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Urt",
+    "code": "64546",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS d’Urt",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 59,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de plus de 85 ans",
+    "note": "Les membres du CCAS ont rendu visite aux aînés et distribué quelque 59 colis gourmands à Noël 2024. Le bulletin est paru en janvier 2025.",
+    "sources": [
+      {
+        "url": "https://www.urt.fr/wp-content/uploads/2025/08/Bulletin-13-petit.pdf#page=4",
+        "title": "Bulletin municipal n°13, janvier 2025, p. 4",
+        "publisher": "Commune d’Urt",
+        "date": "2025-01",
+        "locator": "Témoignage rétrospectif du CCAS, public, quantification approximative et nature gourmande."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Curgy",
+    "code": "71162",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Municipalité de Curgy, Le Souffle de l’Amitié et Association du Patrimoine Curgéen",
+    "title": "Repas de Noël en colis portés aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus de la commune",
+    "note": "Le 15 décembre 2024, 124 repas de fête ont été portés aux aînés à domicile. Le bulletin montre les sacs et colis ; 124 est le nombre de repas livrés, pas un nombre isolé de colis. Les 86 convives en salle sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.curgy.fr/static/ec1fd2beb90f334f909bba43626f5736/pr-janvier-25.pdf#page=2",
+        "title": "Bulletin municipal de Curgy, janvier 2025, p. 2",
+        "publisher": "Commune de Curgy",
+        "date": "2025-01",
+        "locator": "Bilan et photographie de la nouvelle formule de repas de Noël des aînés."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Tillenay",
+    "code": "21639",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Tillenay",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 70 ans et plus",
+    "note": "Le conseil municipal a distribué au moins 70 colis de gourmandises le samedi 16 décembre 2023 ; le bulletin écrit « pas moins de 70 », retenu comme borne basse, pas comme total exact.",
+    "sources": [
+      {
+        "url": "https://tillenay.fr/static/c2a384e1ddb2d7af035717ffcb492286/la-feuille-de-tilleul-14.pdf#page=6",
+        "title": "La Feuille de Tilleul n°14, p. 6",
+        "publisher": "Commune de Tillenay",
+        "date": "2024",
+        "locator": "Bilan municipal : date, seuil d’âge et nature gourmande."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Réméréville",
+    "code": "54456",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Réméréville et bénévoles",
+    "title": "Ballotins de chocolats de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de plus de 65 ans",
+    "note": "La brève du 6 décembre rapporte une remise de ballotins aux aînés. Le chiffre évoqué par son titre concerne les bénévoles, pas les ballotins ; pas de total confirmé.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/edition-de-nancy-agglomeration/2018/12/06/remereville-c-est-le-nombre-de-benevoles-ont-distribue-les-ballotins-de-chocolats-aux-plus-de-65-ans",
+        "title": "Brève sur la distribution de chocolats à Réméréville",
+        "publisher": "L’Est Républicain",
+        "date": "2018-12-06",
+        "locator": "Le titre et l’archive datée attestent la distribution des ballotins aux plus de 65 ans."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Réméréville",
+    "code": "54456",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Réméréville",
+    "title": "Ballotins de chocolats de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village",
+    "note": "Le reportage de décembre atteste la tournée des élus pour remettre les ballotins de Noël. Les 94 personnes citées sont les bénéficiaires, pas un décompte explicite de colis.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2023/12/14/distribution-de-chocolats-aux-aines-du-village",
+        "title": "Distribution de chocolats aux aînés du village",
+        "publisher": "L’Est Républicain",
+        "date": "2023-12-14",
+        "locator": "Le reportage décrit la tournée et distingue le total de personnes du nombre inconnu de ballotins."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

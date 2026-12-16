@@ -1,0 +1,298 @@
+[
+  {
+    "city": "Limoges",
+    "code": "87085",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "year": 2017,
+    "org": "CCAS de Limoges",
+    "title": "Colis de Noël des seniors",
+    "q": null,
+    "stage": "inconnu",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": 12.5,
+    "unitKind": "prix",
+    "unitTax": "TTC",
+    "eligibility": null,
+    "note": "Les 208 434 € cités pour 2017 englobent les colis et les festivités. Le rapport isole seulement le prix d’un colis.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2021-02/NAR2020-067.pdf#page=87",
+        "title": "Rapport d’observations définitives sur le CCAS de Limoges",
+        "publisher": "Chambre régionale des comptes Nouvelle-Aquitaine",
+        "date": "2020-10-22",
+        "locator": "p. 85 imprimée, note 127 (p. 87 du PDF)"
+      }
+    ],
+    "observations": []
+  },
+  {
+    "city": "Limoges",
+    "code": "87085",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "year": 2018,
+    "org": "CCAS de Limoges",
+    "title": "Colis de Noël des seniors",
+    "q": null,
+    "stage": "inconnu",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": 12.5,
+    "unitKind": "prix",
+    "unitTax": "TTC",
+    "eligibility": null,
+    "note": "La chambre indique le même prix unitaire en 2017 et en 2018. Le montant annuel affecté aux seuls colis reste à établir.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2021-02/NAR2020-067.pdf#page=87",
+        "title": "Rapport d’observations définitives sur le CCAS de Limoges",
+        "publisher": "Chambre régionale des comptes Nouvelle-Aquitaine",
+        "date": "2020-10-22",
+        "locator": "p. 85 imprimée, note 127 (p. 87 du PDF)"
+      }
+    ],
+    "observations": []
+  },
+  {
+    "city": "Limoges",
+    "code": "87085",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "year": 2020,
+    "org": "CCAS de Limoges",
+    "title": "Colis de Noël des seniors",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Limoges de 75 ans et plus.",
+    "note": "Le magazine municipal revient sur les livraisons à domicile de 2020, sur inscription. Le nombre remis reste à documenter.",
+    "sources": [
+      {
+        "url": "https://www.limoges.fr/sites/default/files/media/downloads/VAL162-Internet-1.pdf#page=32",
+        "title": "Vivre à Limoges, septembre 2021",
+        "publisher": "Ville de Limoges",
+        "date": null,
+        "locator": "p. 32, « Colis des seniors 2021 »"
+      }
+    ],
+    "observations": []
+  },
+  {
+    "city": "Limoges",
+    "code": "87085",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "year": 2021,
+    "org": "CCAS de Limoges",
+    "title": "Colis de Noël des seniors",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Limoges de 75 ans et plus.",
+    "note": "Les inscriptions ouvrent pour une livraison à domicile ou un retrait en club municipal. La publication ne chiffre pas la campagne.",
+    "sources": [
+      {
+        "url": "https://www.limoges.fr/sites/default/files/media/downloads/VAL162-Internet-1.pdf#page=32",
+        "title": "Vivre à Limoges, septembre 2021",
+        "publisher": "Ville de Limoges",
+        "date": null,
+        "locator": "p. 32, « Colis des seniors 2021 »"
+      }
+    ],
+    "observations": []
+  },
+  {
+    "city": "Limoges",
+    "code": "87085",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "year": 2022,
+    "org": "CCAS de Limoges",
+    "title": "Colis de Noël des seniors",
+    "q": 7041,
+    "stage": "distribue",
+    "approx": true,
+    "amount": 106000,
+    "amountKind": "budget",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Limoges de 75 ans et plus.",
+    "note": "La Ville fait état de 7 041 colis remis au 15 décembre. Ce pointage est une borne basse pour la campagne. L’annonce portait sur 9 000 colis, dont 1 000 en établissement. Le montant de 106 000 € correspond au budget du dispositif annoncé.",
+    "sources": [
+      {
+        "url": "https://www.limoges.fr/sites/default/files/espace_presse/2022/festivitesseniorsnoel2022.pdf",
+        "title": "Festivités de fin d’année pour les seniors",
+        "publisher": "Ville de Limoges",
+        "date": "2022-11-14",
+        "locator": "p. 1, rubrique Colis de Noël"
+      },
+      {
+        "url": "https://www.limoges.fr/sites/default/files/media/downloads/VAL%20N%C2%B0%20177%20Janvier%202023%20-%20Internet.pdf#page=37",
+        "title": "Vivre à Limoges, janvier 2023",
+        "publisher": "Ville de Limoges",
+        "date": null,
+        "locator": "p. 37, pointage au 15 décembre"
+      }
+    ],
+    "observations": [
+      {
+        "label": "Objectif communiqué avant la distribution",
+        "value": "9 000 colis annoncés, dont 1 000 en établissement.",
+        "sourceIndex": 0
+      },
+      {
+        "label": "Pointage municipal au 15 décembre 2022",
+        "value": "7 041 colis distribués à cette date.",
+        "sourceIndex": 1
+      }
+    ]
+  },
+  {
+    "city": "Limoges",
+    "code": "87085",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "year": 2023,
+    "org": "CCAS de Limoges",
+    "title": "Colis de Noël des seniors",
+    "q": 9000,
+    "stage": "annonce",
+    "approx": false,
+    "amount": 116000,
+    "amountKind": "budget",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Limoges de 75 ans et plus.",
+    "note": "Flash FM reprend le volume et le montant annoncés, dont 1 000 colis en établissement. La Ville confirme le public et la distribution.",
+    "sources": [
+      {
+        "url": "https://www.flashfm.fr/post/a-la-une/colis-de-noel-appel-a-la-vigilance-aux-faux-agents-municipaux-1699885381",
+        "title": "Colis de Noël et appel à la vigilance",
+        "publisher": "Flash FM",
+        "date": "2023-11-13",
+        "locator": "Dernier paragraphe, annonces de la municipalité"
+      },
+      {
+        "url": "https://www.limoges.fr/galleries/distribution-des-colis-de-noel-limoges-chez-les-75-ans-et-plus",
+        "title": "Distribution des colis de Noël chez les 75 ans et plus",
+        "publisher": "Ville de Limoges",
+        "date": null,
+        "locator": "Présentation de la distribution"
+      }
+    ],
+    "observations": []
+  },
+  {
+    "city": "Limoges",
+    "code": "87085",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "year": 2024,
+    "org": "CCAS de Limoges",
+    "title": "Colis de Noël des seniors",
+    "q": 12000,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Limoges de 70 ans et plus.",
+    "note": "Le communiqué prévoit 1 000 colis en EHPAD, inclus dans les 12 000. Le seuil d’âge passe de 75 à 70 ans.",
+    "sources": [
+      {
+        "url": "https://www.limoges.fr/sites/default/files/espace_presse/2024/2024%20CP%20festivit%C3%A9s%20fin%20ann%C3%A9e%20seniors-2.pdf",
+        "title": "Festivités de fin d’année pour les seniors",
+        "publisher": "Ville de Limoges",
+        "date": "2024-11-05",
+        "locator": "p. 1, rubrique Colis de Noël"
+      }
+    ],
+    "observations": []
+  },
+  {
+    "city": "Limoges",
+    "code": "87085",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "year": 2025,
+    "org": "CCAS de Limoges",
+    "title": "Colis de Noël des seniors",
+    "q": 12200,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Limoges de 70 ans et plus.",
+    "note": "Le chiffre annoncé inclut 1 000 colis pour les résidents des EHPAD de la commune.",
+    "sources": [
+      {
+        "url": "https://www.limoges.fr/sites/default/files/espace_presse/2025/2025%20CP%20festivit%C3%A9s%20fin%20ann%C3%A9e%20seniors.pdf",
+        "title": "Festivités de fin d’année pour les seniors",
+        "publisher": "Ville de Limoges",
+        "date": "2025-11-05",
+        "locator": "p. 1, rubrique Colis de Noël"
+      }
+    ],
+    "observations": []
+  },
+  {
+    "city": "Limoges",
+    "code": "87085",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "year": 2026,
+    "org": "CCAS de Limoges",
+    "title": "Colis de Noël des seniors",
+    "q": 14000,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Limoges de 70 ans et plus.",
+    "note": "Le communiqué précède la campagne, avec des retraits prévus jusqu’au 18 décembre. Les 1 000 colis en EHPAD sont compris dans le volume annoncé.",
+    "sources": [
+      {
+        "url": "https://www.limoges.fr/actualites/festivites-de-fin-dannee-pour-les-seniors-colis-de-noel-et-spectacle-lopera-de-limoges",
+        "title": "Colis de Noël et spectacle à l’Opéra de Limoges",
+        "publisher": "Ville de Limoges",
+        "date": "2026-11-03",
+        "locator": "Rubrique « En chiffres »"
+      }
+    ],
+    "observations": [],
+    "signalUrl": "https://www.lepopulaire.fr/limoges-87000/actualites/14-000-colis-distribues-aux-seniors-de-limoges-pour-noel_15078363/"
+  }
+]

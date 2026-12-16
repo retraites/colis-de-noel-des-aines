@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Behren-lès-Forbach",
+    "code": "57058",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "CCAS de Behren-lès-Forbach et commune",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les remises ont eu lieu les 10 et 13 décembre 2023 ; le retour municipal n’indique pas de total.",
+    "sources": [
+      {
+        "url": "https://www.ville-behren.fr/phototheque/remise-des-colis-de-noel-aux-seniors-2023-451",
+        "title": "Behren-lès-Forbach, retour municipal sur la remise 2023",
+        "publisher": "Commune de Behren-lès-Forbach",
+        "date": "2023-12",
+        "locator": "La municipalité atteste la remise de colis gourmands aux aînés par les élus et le CCAS."
+      }
+    ],
+    "canalRecherche": "Site municipal"
+  },
+  {
+    "city": "Behren-lès-Forbach",
+    "code": "57058",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "CCAS de Behren-lès-Forbach et commune",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1250,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan du 21 décembre indique près de 1 250 coffrets sucrés et salés remis les 12 et 15 décembre 2021.",
+    "sources": [
+      {
+        "url": "https://www.ville-behren.fr/actualites/remise-des-colis-de-noel-aux-seniors-416",
+        "title": "Remise des colis de Noël aux séniors",
+        "publisher": "Commune de Behren-lès-Forbach",
+        "date": "2021-12-21",
+        "locator": "Le compte rendu municipal atteste les remises et donne un total approximatif de 1 250."
+      }
+    ],
+    "canalRecherche": "Site municipal"
+  },
+  {
+    "city": "Behren-lès-Forbach",
+    "code": "57058",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "CCAS de Behren-lès-Forbach et commune",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus",
+    "note": "Plus de 1 200 colis gourmands ont été remis à la Maison des Associations. Les boîtes solidaires sont une opération distincte.",
+    "sources": [
+      {
+        "url": "https://www.ville-behren.fr/behren-les-forbach/fichiers/mairie-behren-lettre-infos-n-13.pdf#page=3",
+        "title": "Lettre d’informations de la mairie de Behren, n° 13, p. 3",
+        "publisher": "Commune de Behren-lès-Forbach",
+        "date": null,
+        "locator": "Le bilan des fêtes 2020 fait état d’une distribution effective de plus de 1 200 colis gourmands."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Épinay-sur-Seine",
+    "code": "93031",
+    "dept": "93",
+    "region": "Île-de-France",
+    "org": "Ville d’Épinay-sur-Seine",
+    "title": "Colis festifs de Noël des aînés",
+    "year": 2011,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 2800,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La Ville a remis près de 2 800 colis festifs le 14 décembre 2011 à l’Espace Lumière. Le nombre exclut 1 650 ballotins de chocolats distribués séparément.",
+    "sources": [
+      {
+        "url": "https://www.epinay-sur-seine.fr/app/uploads/2025/12/Epinay-en-scene-n%C2%B0115.pdf#page=6",
+        "title": "Épinay en scène n° 115, janvier 2012, p. 6",
+        "publisher": "Ville d’Épinay-sur-Seine",
+        "date": "2012-01",
+        "locator": "La rétrospective communale sépare les colis effectivement remis des ballotins de chocolats."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Beaucaire",
+    "code": "30032",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Ville et CCAS de Beaucaire",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2012,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Le 14 décembre 2012, les élus et le CCAS ont distribué plus de 1 150 colis de produits régionaux, au casino municipal et à domicile. Aucun total exact n’est publié.",
+    "sources": [
+      {
+        "url": "https://www.yumpu.com/fr/document/view/48611088/beaucaire-mag-39/6",
+        "title": "Beaucaire Mag n° 39, p. 6",
+        "publisher": "Ville de Beaucaire",
+        "date": null,
+        "locator": "Le magazine municipal rétrospectif indique la composition, le lieu et plus de 1 150 remises effectives."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal archivé"
+  }
+]

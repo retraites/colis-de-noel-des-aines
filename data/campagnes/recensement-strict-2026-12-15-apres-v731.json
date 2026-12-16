@@ -1,0 +1,64 @@
+[
+  {
+    "city": "Wittes",
+    "code": "62901",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Wittes",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 95,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus.",
+    "note": "Les élus ont distribué à domicile 44 colis individuels et 51 colis pour couples, avec notamment des biscuits, sablés et confitures artisanaux.",
+    "sources": [
+      {
+        "url": "https://www.mairie-wittes.fr/medias/files/bulletin-municipal-mars-2022.pdf#page=17",
+        "title": "Bulletin municipal de Wittes, mars 2022",
+        "publisher": "Commune de Wittes",
+        "date": null,
+        "locator": "PDF p. 17, « Colis de Noël des aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Wittes",
+    "code": "62901",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Wittes",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans.",
+    "note": "Le conseil municipal a offert des colis de Noël comprenant notamment des gaufres artisanales, du miel et des produits régionaux. Le fournisseur proposait deux formats ; le bilan ne donne pas le nombre remis.",
+    "sources": [
+      {
+        "url": "https://www.mairie-wittes.fr/medias/files/bulletin-municipal-mars-2023-1-.pdf#page=19",
+        "title": "Bulletin municipal de Wittes, mars 2023",
+        "publisher": "Commune de Wittes",
+        "date": null,
+        "locator": "PDF p. 19, « Colis de Noël des aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

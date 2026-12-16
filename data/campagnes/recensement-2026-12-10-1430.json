@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Colombier-Saugnieu",
+    "code": "69299",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Colombier-Saugnieu",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans.",
+    "note": "Le journal rapporte une distribution à domicile le 19 décembre 2020 de colis garnis de produits locaux. Le chiffre de 243 désigne les aînés que l’équipe est allée voir ; il n’est pas repris comme décompte séparé des colis remis.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2020/12/23/les-aines-ont-recu-leur-colis-de-noel-une-selection-de-produits-locaux",
+        "title": "Les aînés ont reçu leur colis de Noël : une sélection de produits locaux",
+        "publisher": "Le Progrès",
+        "date": "2020-12-23",
+        "locator": "Titre et compte rendu du portage par le CCAS"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Sevrey",
+    "code": "71520",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Sevrey",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 48,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans qui n’ont pas pu participer au repas, y compris en établissement.",
+    "note": "Le bulletin rapporte 48 colis gourmands distribués le samedi 16 décembre 2017 par les équipes du CCAS dans la commune et auprès des résidents en maison de retraite ou en EHPAD.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/9dd6a9b284d52f62aadd6374e6b79484",
+        "title": "Le Petit Sévrotin, n° 51",
+        "publisher": "Commune de Sevrey",
+        "date": null,
+        "locator": "Rubrique Remise des colis de fin d’année"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Sevrey",
+    "code": "71520",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Sevrey",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bulletin rapporte le retrait des colis préparés par Légende Gourmande au marché du 8 décembre 2022 et leur livraison par le CCAS aux personnes qui ne pouvaient venir. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/77a0a583eb0188a75a164b005f85d28a",
+        "title": "Bulletin municipal de Sevrey, n° 63, avril 2023",
+        "publisher": "Commune de Sevrey",
+        "date": null,
+        "locator": "Rubrique Colis de Noël, p. 16"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Verel-de-Montbel",
+    "code": "73309",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Verel-de-Montbel",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 26,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune, y compris en EHPAD.",
+    "note": "Le bulletin 2019 confirme 26 colis de friandises distribués en décembre 2018, dont deux destinés à des résidents en EHPAD.",
+    "sources": [
+      {
+        "url": "https://verel-de-montbel.fr/mairie/wp-content/uploads/2019/02/BULLETIN-2019.pdf#page=7",
+        "title": "Bulletin communal de Verel-de-Montbel 2019",
+        "publisher": "Commune de Verel-de-Montbel",
+        "date": null,
+        "locator": "Rubrique Colis de Noël des aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Verel-de-Montbel",
+    "code": "73309",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Verel-de-Montbel",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 23,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune, y compris en EHPAD.",
+    "note": "Le bulletin 2020 confirme 23 colis de friandises distribués aux aînés pour les fêtes 2019, dont un destiné à une résidente en EHPAD.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/7526f4e3273941beb93cbb6f3269b482",
+        "title": "Bulletin communal de Verel-de-Montbel 2020",
+        "publisher": "Commune de Verel-de-Montbel",
+        "date": null,
+        "locator": "Rubrique Colis de Noël des aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

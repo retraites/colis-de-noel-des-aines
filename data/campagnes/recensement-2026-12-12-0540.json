@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Halluin",
+    "code": "59279",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Halluin",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1500,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés halluinois, dont des résidents de deux établissements",
+    "note": "Le bilan indique plus de 1 500 coffrets remis, en salle et dans les résidences Val de Lys et Orée du Mont. Ce seuil est global, sans ventilation.",
+    "sources": [
+      {
+        "url": "https://www.halluin.fr/medias/kiosque/halluin-magazine/HalluinMag-2001.pdf#page=15",
+        "title": "Halluin Magazine, janvier-février 2020",
+        "publisher": "Commune de Halluin",
+        "date": null,
+        "locator": "p. 15 : bilan de Noël 2019, plus de 1 500 coffrets et détail du contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "archives municipales"
+  },
+  {
+    "city": "Eckbolsheim",
+    "code": "67118",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "CCAS d’Eckbolsheim",
+    "title": "Colis de Noël gourmands des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans ayant souhaité un colis",
+    "note": "Le bulletin indique que les aînés ont pu retirer un colis gourmand à la mairie en remplacement du repas. La remise de bredeles en maison de retraite est distincte ; pas de décompte physique publié.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/liaison-n-95-eckbolsheim-soutient-la-vie-economique-2871944",
+        "title": "Liaison n°95, janvier 2021",
+        "publisher": "Commune d’Eckbolsheim",
+        "date": null,
+        "locator": "Rubrique « Fêtes de fin d’année » de la copie du bulletin : retraits des colis gourmands après l’annulation du repas."
+      }
+    ],
+    "canalRecherche": "archives municipales"
+  },
+  {
+    "city": "Palaja",
+    "code": "11272",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Palaja",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2009,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "À l’issue du spectacle et du goûter de Noël 2009, l’équipe municipale a remis des colis garnis de produits du Gers. La centaine approximative de personnes concerne le spectacle, non un décompte de colis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2009/12/15/737140-palaja-jour-de-fete-pour-les-aines.html",
+        "title": "Palaja. Jour de fête pour les aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2009-12-15",
+        "locator": "Compte rendu du spectacle ; le paragraphe final atteste la remise des colis garnis."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Palaja",
+    "code": "11272",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune de Palaja",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2010,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La municipalité a remis un colis gourmand aux aînés à la fin de l’après-midi festif de décembre 2010. Aucun nombre de colis indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2010/12/17/972489-palaja-les-aines-ont-fete-noel.html",
+        "title": "Palaja. Les Aînés ont fêté Noël",
+        "publisher": "La Dépêche du Midi",
+        "date": "2010-12-17",
+        "locator": "Dernier paragraphe : la municipalité a offert le colis gourmand à l’issue de la fête."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Palaja",
+    "code": "11272",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Palaja",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2012,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La distribution de paniers garnis a eu lieu après le goûter de Noël 2012 organisé par la commune. Aucun nombre de paniers indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2012/12/28/1524388-palaja-un-souffle-de-reves-chez-les-aines.html",
+        "title": "Palaja. Un souffle de rêves chez les aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2012-12-28",
+        "locator": "Compte rendu de la fête : les paniers garnis ont été offerts par le CCAS après le goûter."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

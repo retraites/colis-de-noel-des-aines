@@ -1,0 +1,71 @@
+[
+  {
+    "city": "Échillais",
+    "code": "17146",
+    "dept": "17",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS d’Échillais",
+    "title": "Paniers gourmands de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; âge minimal non établi pour 2021.",
+    "note": "Le conseil municipal et le bulletin suivant confirment a posteriori que les aînés ont reçu les paniers gourmands de Noël à domicile en 2021. Le nombre de colis et l’âge minimal propres à cette édition ne sont pas établis.",
+    "sources": [
+      {
+        "url": "https://www.ville-echillais.fr/wp-content/uploads/2023/01/PV.16.11.2022.pdf#page=10",
+        "title": "Conseil municipal d’Échillais du 16 novembre 2022",
+        "publisher": "Commune d’Échillais",
+        "date": "2022-11-16",
+        "locator": "PDF p. 9–10 (bilan rétrospectif des paniers gourmands et des visites)."
+      },
+      {
+        "url": "https://www.ville-echillais.fr/wp-content/uploads/2022/10/Echillais-infos-novembre-Internet.pdf#page=1",
+        "title": "Échillais Infos, novembre 2022",
+        "publisher": "Commune d’Échillais",
+        "date": null,
+        "locator": "PDF p. 1, rubrique Colis de Noël, retour sur l’année précédente."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Jouy-en-Argonne",
+    "code": "55257",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune de Jouy-en-Argonne",
+    "title": "Colis de gourmandises de la Saint-Nicolas remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées du village ; âge minimal non indiqué.",
+    "note": "Pendant la tournée de Saint-Nicolas menée par la maire en décembre, des colis de gourmandises ont été remis aux personnes âgées. Le nombre et la composition exacte ne sont pas publiés. Le goûter et les cadeaux aux enfants sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/culture-loisirs/2024/12/09/saint-nicolas-poursuit-sa-tournee-dans-le-nord-meusien",
+        "title": "Saint Nicolas poursuit sa tournée dans le Nord meusien",
+        "publisher": "L’Est Républicain",
+        "date": "2024-12-09",
+        "locator": "Galerie publiée le 9 décembre 2024, légende « Jouy-en-Argonne »."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  }
+]

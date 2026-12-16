@@ -1,0 +1,64 @@
+[
+  {
+    "city": "Airaines",
+    "code": "80013",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "Commune d’Airaines et CCAS",
+    "title": "Ballotins de chocolats de Noël remis aux aînés en EHPAD",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 100,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de l’EHPAD.",
+    "note": "Le bulletin communal indique qu’un ballotin de chocolats a été remis à chacun des 100 résidents de l’EHPAD lors d’une visite du maire et de son adjointe chargée du CCAS. Le jour n’est pas précisé. Cette remise de Noël est distincte des colis distribués aux autres aînés, dont le bulletin ne précise pas le contenu.",
+    "sources": [
+      {
+        "url": "https://airaines.fr/wp-content/uploads/2015/05/Airaisnes-Notre-Ville-web.pdf#page=10",
+        "title": "Airaines notre ville n° 1, février 2017, p. 10",
+        "publisher": "Commune d’Airaines",
+        "date": null,
+        "locator": "Page 10, dernier paragraphe de l’encadré sur la remise des colis de Noël."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Civray",
+    "code": "18066",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Civray",
+    "title": "Colis alimentaires de fin d’année remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas communal ou ayant préféré recevoir un colis.",
+    "note": "Avant les fêtes de fin d’année 2024, les membres du CCAS ont déposé les colis. La photo du coffret ouvert montre des denrées emballées. Le menu imprimé concerne le repas des aînés, pas le colis. Le bulletin ne donne ni effectif, ni seuil d’âge, ni jour de remise.",
+    "sources": [
+      {
+        "url": "https://www.civray-cher.fr/userfile/fichier-telechargement/1755868822-Bulletin-municipal-2025_01_24.pdf#page=15",
+        "title": "Bulletin municipal de Civray 2025, p. 15",
+        "publisher": "Commune de Civray",
+        "date": null,
+        "locator": "Page 15, rubrique « Repas des aînés et colis de fin d’année » et photo du coffret."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

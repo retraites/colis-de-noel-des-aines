@@ -1,0 +1,226 @@
+[
+  {
+    "city": "Lachapelle-sous-Aubenas",
+    "code": "07122",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Bureau d’aide sociale de Lachapelle-sous-Aubenas",
+    "title": "Colis de friandises de Noël remis aux aînés",
+    "year": 1986,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de la commune âgés de 70 ans et plus, électeurs ou non.",
+    "note": "Le Conseil d’État établit que le bureau d’aide sociale de la commune a fait distribuer des colis de friandises le 20 décembre 1986, dernier samedi avant Noël. Le nombre de colis n’est pas indiqué. La décision écrit aussi « La Chapelle-sous-Aubenas », commune ardéchoise identifiée par le code INSEE 07122.",
+    "sources": [
+      {
+        "url": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000007744558",
+        "title": "Conseil d’État, décision du 4 novembre 1988, n° 86818 et autres",
+        "publisher": "Conseil d’État (Légifrance)",
+        "date": "1988-11-04",
+        "locator": "Considérant « il résulte de l’instruction » sur la remise du 20 décembre 1986."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Ver-sur-Launette",
+    "code": "60666",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS de Ver-sur-Launette",
+    "title": "Paniers gourmands de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bulletin communal indique qu’une centaine de paniers de douceurs offerts par la municipalité ont été remis le 12 décembre 2020 au cours de visites des élus et du CCAS. Le périscolaire a réalisé une carte pour chaque panier.",
+    "sources": [
+      {
+        "url": "https://www.versurlaunette.fr/app/download/25494859/journal%2B012021%2B%282%29.pdf#page=8",
+        "title": "Les Échos de Ver-sur-Launette – Loisy, janvier 2021",
+        "publisher": "Commune de Ver-sur-Launette",
+        "date": null,
+        "locator": "PDF p. 8, rubrique « Distribution du colis des aînés : un Noël gourmand »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Cusy",
+    "code": "74097",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Bureau d’aide sociale de Cusy",
+    "title": "Colis de Noël de friandises et de vin remis aux aînés",
+    "year": 1983,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus.",
+    "note": "Le bulletin rapporte que les délégués du bureau d’aide sociale ont remis lors de visites le colis de Noël comprenant friandises et vin à 68 habitants. Le numéro 1984 revient sur les événements de la fin de 1983 ; le nombre de bénéficiaires n’est pas assimilé à un décompte séparé de colis.",
+    "sources": [
+      {
+        "url": "https://api.neopse.com/rest/site/files/download/1103473#page=6",
+        "title": "Le Chéran, bulletin de Cusy n° 3, 1984",
+        "publisher": "Commune de Cusy",
+        "date": null,
+        "locator": "PDF p. 6 « Le Noël des personnes âgées » ; couverture et pages voisines pour le millésime."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Poncins",
+    "code": "42174",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Comité des anciens et Bureau d’aide sociale de Poncins",
+    "title": "Colis de Noël complétés de friandises pour les aînés",
+    "year": 1983,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "Le bulletin rapporte qu’en 1983, la collecte de verre a financé des friandises ajoutées au colis de Noël que le Comité des anciens a offert aux plus de 70 ans, avec l’appui du Bureau d’aide sociale. Il ne donne pas de décompte exact spécifique à cette édition.",
+    "sources": [
+      {
+        "url": "https://commune-poncins.fr/wp-content/uploads/2023/03/1Lecho-du-Lignon-N%C2%B01-juin-1984.pdf#page=8",
+        "title": "L’Écho du Lignon n° 1, juin 1984",
+        "publisher": "Commune de Poncins",
+        "date": null,
+        "locator": "PDF p. 8, rubrique « Le bureau d’aide sociale »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Châtillon-en-Vendelais",
+    "code": "35072",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "CCAS de Châtillon-en-Vendelais",
+    "title": "Colis de fin d’année remis aux aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 73 ans.",
+    "note": "Le bulletin indique que toutes les personnes présentes sont reparties avec un colis à déguster. Il signale environ 180 personnes invitées, sans décompter les colis remis ni préciser les denrées.",
+    "sources": [
+      {
+        "url": "https://www.chatillon-en-vendelais.fr/wp-content/uploads/2017/03/CHATILLON-V.-bul-dec2016-11janv.pdf#page=8",
+        "title": "Bulletin municipal de Châtillon-en-Vendelais, 2016",
+        "publisher": "Commune de Châtillon-en-Vendelais",
+        "date": null,
+        "locator": "PDF p. 8, rubrique « Colis de fin d’année offert par le CCAS »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Bardouville",
+    "code": "76056",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune et CCAS de Bardouville",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans.",
+    "note": "Le bulletin municipal relate la remise à domicile, par les élus, d’un colis gourmand du CCAS remplaçant le repas annulé à Noël 2020. La date exacte, l’effectif et les denrées ne sont pas publiés.",
+    "sources": [
+      {
+        "url": "https://www.bardouville.fr/sites/bardouville/files/2021-02/corset%2068%20couv%20Pere%20No%C3%ABl%20PDF.pdf#page=11",
+        "title": "Le Corset Rouge n° 68",
+        "publisher": "Commune de Bardouville",
+        "date": null,
+        "locator": "PDF p. 11, « Noël de nos aînés » ; bilan de l’année p. 3."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-Dionisy",
+    "code": "30249",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune de Saint-Dionisy",
+    "title": "Coffrets gourmands de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bilan municipal indique que les aînés ont reçu des coffrets alimentaires à Noël. L’équipe municipale en a assuré la distribution le samedi 12 décembre 2020. Ni le nombre ni les denrées ne sont détaillés.",
+    "sources": [
+      {
+        "url": "https://www.saint-dionisy.fr/DOCUMENTS%3AVie-Municipale/BIM/St-Dionisy-INFOS%203.pdf#page=11",
+        "title": "Saint-Dionisy Infos n° 3",
+        "publisher": "Commune de Saint-Dionisy",
+        "date": null,
+        "locator": "PDF p. 11, « Noël en fête » et encadré « Colis gourmands », texte et photographies."
+      },
+      {
+        "url": "https://www.saint-dionisy.fr/DOCUMENTS%3AVie-Municipale/BIM/St-Dionisy-INFOS%202.pdf#page=1",
+        "title": "Saint-Dionisy Infos n° 2, décembre 2020",
+        "publisher": "Commune de Saint-Dionisy",
+        "date": null,
+        "locator": "PDF p. 1, « Colis gourmands » : édition 2020, date et équipe municipale."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

@@ -1,0 +1,374 @@
+[
+  {
+    "city": "Pailharès",
+    "code": "07170",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Pailharès",
+    "title": "Colis festifs de Noël",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Le CCAS a distribué des colis garnis de produits alimentaires festifs, avec retrait à l’agence postale. Nombre non précisé.",
+    "sources": [
+      {
+        "url": "https://pailhares.fr/wp-content/uploads/2023/01/Pailherou-janvier-2023-FINAL-WEB.pdf#page=1",
+        "title": "Le Pailherou, janvier 2023, p. 1",
+        "publisher": "Commune de Pailharès",
+        "date": null,
+        "locator": "Bilan municipal au passé pour les fêtes de fin 2022."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Vinsobres",
+    "code": "26377",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Vinsobres",
+    "title": "Paniers de douceurs de Noël",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Panier de produits locaux distribué en remplacement du repas des seniors annulé durant la crise sanitaire.",
+    "sources": [
+      {
+        "url": "https://www.vinsobres-mairie.fr/media/bulletin_n91_decembre_2020_definitif__032553100_1551_05012024.pdf#page=10",
+        "title": "Bulletin municipal nº 91, décembre 2020, p. 10",
+        "publisher": "Commune de Vinsobres",
+        "date": null,
+        "locator": "Le bulletin affirme que la municipalité a distribué les paniers."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Arras-sur-Rhône",
+    "code": "07015",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS d’Arras-sur-Rhône",
+    "title": "Colis de Noël de produits régionaux",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 85,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus",
+    "note": "Le CCAS a confectionné et distribué 85 colis avec une carte réalisée par les élèves.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/96fd0e9399945625b31ba8cd33e2b254",
+        "title": "Procès-verbal du 26 janvier 2021",
+        "publisher": "Commune d’Arras-sur-Rhône",
+        "date": null,
+        "locator": "Le procès-verbal de janvier fait le bilan de Noël 2020."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Ardoix",
+    "code": "07013",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS d’Ardoix",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 80 ans et plus n’ayant pu assister au repas, personnes hospitalisées ou en maison de retraite",
+    "note": "33 colis remis le premier week-end de décembre en incluant les colis de produits d’hygiène. Le total des colis gourmands n’est pas détaillé.",
+    "sources": [
+      {
+        "url": "https://www.ardoix.fr/application/files/6417/3762/7518/BM_38_JANVIER_2025.pdf#page=5",
+        "title": "Bulletin municipal nº 38, janvier 2025, p. 5",
+        "publisher": "Commune d’Ardoix",
+        "date": null,
+        "locator": "Le bulletin confirme la remise effective et distingue produits gourmands et d’hygiène."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lablachère",
+    "code": "07117",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Lablachère",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 189,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 80 ans et plus n’ayant pu se joindre au repas, et résidents d’EHPAD",
+    "note": "Le bilan des actions 2025 totalise 170 colis et 19 autres aux résidents de trois EHPAD. Le même bulletin décrit les gourmandises salées et sucrées.",
+    "sources": [
+      {
+        "url": "https://panneau-pocket.s3.gra.perf.cloud.ovh.net/source/sign_pdf/2027899905698dab3bb358e9.67971603-1770892091.pdf#page=13",
+        "title": "Bulletin municipal annuel 2025, p. 13–14",
+        "publisher": "Commune de Lablachère",
+        "date": null,
+        "locator": "La rubrique Actions réalisées du CCAS 2025 décompte les remises, distinctement de l’annonce prévisionnelle."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Vif",
+    "code": "38545",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Vif",
+    "title": "Colis gourmands des Têtes blanches",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 800,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 70 ans et résidents de l’EHPAD",
+    "note": "Friandises sucrées et salées en remplacement du repas annulé. Les 177 dons signalés sont distincts.",
+    "sources": [
+      {
+        "url": "https://ville-vif.fr/wp-content/uploads/2022/02/VifMag_fevrier_2022_BD.pdf#page=4",
+        "title": "Vif Mag nº 25, février 2022, p. 4",
+        "publisher": "Ville de Vif",
+        "date": null,
+        "locator": "Le magazine municipal comptabilise 800 colis distribués."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Vif",
+    "code": "38545",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Vif",
+    "title": "Colis gourmands des Têtes blanches",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Trois jours de distribution en décembre. Près de 400 habitants ont reçu un colis selon le bulletin, sans décompte distinct des unités remises.",
+    "sources": [
+      {
+        "url": "https://ville-vif.fr/wp-content/uploads/2023/02/VifMag_fevrier_2023_BD.pdf#page=5",
+        "title": "Vif Mag nº 28, février 2023, p. 5",
+        "publisher": "Ville de Vif",
+        "date": null,
+        "locator": "Bilan municipal des remises en décembre 2022."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Vif",
+    "code": "38545",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Vif",
+    "title": "Colis gourmands des Têtes blanches",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan mentionne 630 habitants ayant opté pour un colis, mais pas de décompte des unités remises.",
+    "sources": [
+      {
+        "url": "https://ville-vif.fr/wp-content/uploads/2024/12/VifMag_36_2024_BD.pdf#page=6",
+        "title": "Vif Mag nº 36, décembre 2024, p. 6",
+        "publisher": "Ville de Vif",
+        "date": null,
+        "locator": "Bilan municipal confirmant la tenue de la distribution."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Vif",
+    "code": "38545",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Vif",
+    "title": "Colis gourmands des Têtes blanches",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 690,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remises les 8 et 9 décembre. Les dons équivalents à 140 repas sont distincts.",
+    "sources": [
+      {
+        "url": "https://ville-vif.fr/wp-content/uploads/2025/12/VifMag_40_2025_BD.pdf#page=5",
+        "title": "Vif Mag nº 40, rétrospective, p. 5",
+        "publisher": "Ville de Vif",
+        "date": null,
+        "locator": "Bilan municipal : 690 colis de produits gourmands effectivement remis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Pontcarré",
+    "code": "77374",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Pontcarré",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 177,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus",
+    "note": "Remises les 14 et 21 décembre. Colis simples pour les personnes seules et doubles pour les couples.",
+    "sources": [
+      {
+        "url": "https://www.mairiepontcarre.fr/wp-content/uploads/2025/06/Bulletin119-202502-Janvier-Fevrier-Mars-18039.pdf#page=13",
+        "title": "Bulletin municipal nº 119, janvier–mars 2025, p. 13",
+        "publisher": "Commune de Pontcarré",
+        "date": null,
+        "locator": "Le compte rendu confirme 177 colis distribués."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Biguglia",
+    "code": "2B037",
+    "dept": "2B",
+    "region": "Corse",
+    "org": "Commune de Biguglia",
+    "title": "Colis de Noël des anciens",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants au-delà du seuil de 73 ans indiqué par le bulletin",
+    "note": "En décembre, les élus ont remis des colis comprenant charcuterie, fromage et douceurs. Le chiffre de 580 correspond aux administrés, pas à un décompte distinct des colis.",
+    "sources": [
+      {
+        "url": "https://biguglia.corsica/wp-content/uploads/2024/01/Biguglia-15-Janvier-2024.pdf#page=32",
+        "title": "Biguglia nº 15, janvier 2024, p. 32",
+        "publisher": "Commune de Biguglia",
+        "date": null,
+        "locator": "Le bulletin municipal confirme la remise en mains propres des colis alimentaires de décembre 2023."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Privas",
+    "code": "07186",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Privas",
+    "title": "Colis gourmand de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La presse locale a constaté une remise effective ; pas de décompte total vérifié.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2024/12/19/un-colis-gourmand-pour-les-aines",
+        "title": "Un colis gourmand pour les aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2024-12-19",
+        "locator": "Reportage local avec remise constatée et type gourmand explicite."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

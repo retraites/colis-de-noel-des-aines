@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Pleyben",
+    "code": "29162",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Pleyben",
+    "title": "Colis de Noël des aînés à domicile",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 85 ans et plus n’ayant pas participé au repas",
+    "note": "Le bulletin confirme les remises à domicile en fin d’année 2024. Le numéro d’automne illustre le colis de produits alimentaires. Le tableau du bilan donne 100 à domicile sur 220, mais le récit associé évoque plus de 200 sans distinguer le domicile des établissements : aucun total retenu pour cette remise.",
+    "sources": [
+      {
+        "url": "https://www.pleyben.fr/uploads/VAP_fevrier_mars_2025_0b81e379be.pdf#page=15",
+        "title": "Vivre à Pleyben, février-mars 2025, chiffres clés et bilan des visites du CCAS",
+        "publisher": "Commune de Pleyben",
+        "date": null,
+        "locator": "Le bilan confirme les visites et remises ; le bulletin d’octobre-novembre 2024 illustre le colis destiné à cette tournée."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Pleyben",
+    "code": "29162",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Pleyben",
+    "title": "Chocolats de Noël dans les établissements médico-sociaux",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents des structures médico-sociales de la commune",
+    "note": "Le bulletin de février-mars 2026 confirme une distribution de chocolats aux résidents en fin d’année 2025. Les 70 colis indiqués dans le même article correspondent à une remise distincte pour les aînés absents du repas, pas au nombre de chocolats remis.",
+    "sources": [
+      {
+        "url": "https://www.pleyben.fr/uploads/VAP_compresse_Fev_Mars_26_7f3b2ef9af.pdf#page=15",
+        "title": "Vivre à Pleyben, février-mars 2026, bilan social",
+        "publisher": "Commune de Pleyben",
+        "date": null,
+        "locator": "Le bilan distingue explicitement la distribution de chocolats en établissement des colis préparés pour les absents du repas."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Fontevraud-l'Abbaye",
+    "code": "49140",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Fontevraud-l’Abbaye",
+    "title": "Colis de Noël des aînés à domicile",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 81,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans à domicile ou en logement intermédiaire",
+    "note": "Le CCAS indique avoir offert 81 colis de produits régionaux à environ la mi-décembre 2024 pour 100 personnes, dont 19 couples. Les sachets offerts séparément à cinq résidents en maison de retraite ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://fontevraud-abbaye.fr/wp-content/uploads/Echo-de-Fontevraud-n%C2%B08-V5.pdf#page=4",
+        "title": "Écho de Fontevraud n°8, janvier 2025, rubrique Colis des aînés",
+        "publisher": "Commune de Fontevraud-l’Abbaye",
+        "date": null,
+        "locator": "Le bulletin indique les colis offerts et leur total distinct du nombre de personnes."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Fontevraud-l'Abbaye",
+    "code": "49140",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Fontevraud-l’Abbaye",
+    "title": "Colis de Noël des aînés à domicile",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans à domicile ou en logement intermédiaire",
+    "note": "Le CCAS indique avoir remis des colis garnis de produits régionaux vers la mi-décembre 2025 à 106 personnes résidant chez elles ou en logement intermédiaire. Les cinq résidents en maison de retraite ont reçu une variante séparée. Aucun nombre de colis à domicile n’est explicitement indiqué.",
+    "sources": [
+      {
+        "url": "https://ligeriensdecoeur.fr/wp-content/uploads/2026/01/2026_Echo-de-Fontevraud-n%C2%B0-10.pdf#page=10",
+        "title": "Écho de Fontevraud n°10, janvier 2026, rubrique Colis des aînés",
+        "publisher": "Commune de Fontevraud-l’Abbaye",
+        "date": null,
+        "locator": "Le bulletin municipal décrit la remise effective et liste les produits alimentaires."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Claira",
+    "code": "66050",
+    "dept": "66",
+    "region": "Occitanie",
+    "org": "Commune de Claira",
+    "title": "Colis gourmands de la Saint-Vincent",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 65 ans et plus",
+    "note": "Plus de 500 colis gourmands ont été remis les 22 et 23 janvier 2021 dans le cadre de la Saint-Vincent. Cette indication est un seuil et non un total exact ; ne pas y ajouter les aînés ayant choisi le repas.",
+    "sources": [
+      {
+        "url": "https://www.le-journal-catalan.com/colis-de-la-saint-vincent-a-claira-des-douceurs-pour-nos-aines/87845/",
+        "title": "Colis de la Saint-Vincent à Claira : des douceurs pour nos aînés",
+        "publisher": "Le Journal Catalan",
+        "date": "2021-01-25",
+        "locator": "L’article de bilan décrit des colis de produits gourmands déjà offerts sur deux jours."
+      }
+    ],
+    "canalRecherche": "presse"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Preuseville",
+    "code": "76511",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune de Preuseville",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Preuseville",
+    "note": "Le bulletin de janvier 2025 confirme que des colis garnis de douceurs ont été distribués le samedi 14 décembre 2024. Aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://www.comcom-londinieres.fr/fichiers/ComptesRendus/220-LA-PLUME-PREUSEVILLAISE-JANVIER-2025.1.pdf#page=5",
+        "title": "La Plume preusevillaise, janvier 2025, p. 5",
+        "publisher": "Commune de Preuseville",
+        "date": "2025-01",
+        "locator": "Rubrique Un Noël intergénérationnel : remise et nature des colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Yèbles",
+    "code": "77534",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Yèbles",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Yèbles",
+    "note": "Remise en mairie le 10 décembre ou à domicile le 12. Le bulletin décrit notamment des produits à base de coquelicot, des terrines et des chocolats. Aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://www.yebles.fr/wp-content/uploads/sites/6/2021/07/YEBLES-BULLETIN-MUNICIPAL-JANVIER-2021-1.pdf#page=16",
+        "title": "L’Écho ébulien, janvier 2021, p. 16",
+        "publisher": "Commune de Yèbles",
+        "date": "2021-01",
+        "locator": "Article et reportage des remises de 2020, modalités et composition."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Valençay",
+    "code": "36228",
+    "dept": "36",
+    "region": "Centre-Val de Loire",
+    "org": "Commune et CCAS de Valençay",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 180,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne participant pas au déjeuner dansant",
+    "note": "La commune indique près de 180 coffrets garnis de produits locaux livrés à domicile le 20 décembre par le CCAS et les agents et élus. 180 est un ordre de grandeur.",
+    "sources": [
+      {
+        "url": "https://www.valencay.fr/wp-content/uploads/2024/02/LETTRE-INFO-4-janvier-2024.pdf#page=5",
+        "title": "Lettre Info n°4, janvier 2024, p. 5",
+        "publisher": "Commune de Valençay",
+        "date": "2024-01",
+        "locator": "Bilan municipal avec date, produits locaux et quantité approximative livrée."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Valençay",
+    "code": "36228",
+    "dept": "36",
+    "region": "Centre-Val de Loire",
+    "org": "Commune et CCAS de Valençay",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 220,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne participant pas au déjeuner dansant",
+    "note": "Le bulletin indique plus de 220 coffrets de produits locaux livrés à domicile le 23 décembre 2024. 220 est le seuil rapporté, pas un total exact ; d’autres retraits restaient possibles.",
+    "sources": [
+      {
+        "url": "https://www.valencay.fr/wp-content/uploads/2025/06/LETTRE-INFO-6-janvier-2025.pdf#page=5",
+        "title": "Lettre Info n°6, janvier 2025, p. 5",
+        "publisher": "Commune de Valençay",
+        "date": "2025-01",
+        "locator": "Bilan de plus de 220 coffrets livrés, distinct des éventuels retraits complémentaires."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Soupplets",
+    "code": "77437",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Saint-Soupplets",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 65 ans",
+    "note": "Retraits confirmés le 8 décembre à l’espace Claude-Maurice. Colis pour une ou deux personnes : notamment foie gras, chocolats et plat cuisiné. Pas de total indiqué.",
+    "sources": [
+      {
+        "url": "https://www.saint-soupplets.fr/photo2.asp?NumPage=241&NumPhoto=389",
+        "title": "Distribution des colis de Noël, album municipal du 8 décembre 2026",
+        "publisher": "Commune de Saint-Soupplets",
+        "date": "2026-12-08",
+        "locator": "Le texte de l’album confirme les remises par le CCAS, la date et la composition."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

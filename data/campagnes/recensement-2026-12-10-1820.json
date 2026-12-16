@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Montségur",
+    "code": "09211",
+    "dept": "09",
+    "region": "Occitanie",
+    "org": "Commune de Montségur",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le bilan confirme la remise de paniers de produits locaux, notamment confiture de Lavelanet, vin, foie gras, terrine et pain d’épices. Des compléments étaient réservés aux couples. Aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://www.montsegur.fr/wp-content/uploads/2022/07/Bulletin-municipal-mai-2021-260421-1.pdf#page=13",
+        "title": "Montségur, magazine municipal de mai 2021",
+        "publisher": "Commune de Montségur",
+        "date": "2021-05",
+        "locator": "p. 12 imprimée — Des paniers garnis pour les anciens du village"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Montségur",
+    "code": "09211",
+    "dept": "09",
+    "region": "Occitanie",
+    "org": "Commune de Montségur",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan municipal 2021–2022 relate la livraison des paniers garnis de Noël à dos d’âne. Les paniers contenaient notamment terrines, confiture, douceurs, vin et, pour les couples, de la truite fumée. Aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://www.montsegur.fr/wp-content/uploads/2022/07/Bulletin-municipal-juillet-2022-1.pdf#page=10",
+        "title": "Montségur, magazine municipal de juillet 2022",
+        "publisher": "Commune de Montségur",
+        "date": "2022-07",
+        "locator": "p. 10 — Des paniers garnis distribués à dos d’âne"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Montrevel-en-Bresse",
+    "code": "01266",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Montrevel-en-Bresse",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le procès-verbal du 10 décembre rapporte que 80 personnes ont bénéficié d’un colis gourmand. Le nombre de convives au repas et les colis d’hygiène annoncés pour l’EHPAD sont distincts.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/9722ad6488f430da1ce0b089864bd38d",
+        "title": "Procès-verbal du conseil municipal du 10 décembre 2024",
+        "publisher": "Commune de Montrevel-en-Bresse",
+        "date": "2024-12-10",
+        "locator": "Informations au conseil municipal — Repas et colis du CCAS"
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Préfailles",
+    "code": "44136",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Préfailles",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 80 ans et plus",
+    "note": "Le bilan municipal indique que 172 personnes ont bénéficié d’un panier gourmand. Les remises ont eu lieu en mairie les 14 et 17 décembre 2022.",
+    "sources": [
+      {
+        "url": "https://www.prefailles.fr/medias/2015/11/Prefinfos-janvier-fevrier-2023.pdf#page=2",
+        "title": "Préfinfos, janvier-février 2023",
+        "publisher": "Commune de Préfailles",
+        "date": "2023-01",
+        "locator": "p. 2 — Distribution des colis de Noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Les Clayes-sous-Bois",
+    "code": "78165",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS des Clayes-sous-Bois",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "Le magazine municipal confirme que 300 seniors ont reçu un colis gourmand le 5 décembre. L’équipe a également organisé des remises à domicile pour les personnes ne pouvant se déplacer.",
+    "sources": [
+      {
+        "url": "https://www.lesclayessousbois.fr/filesmanager/files/11---Les-Clayes-Le-Mag-Janvier-fevrier-mars-2023.pdf#page=18",
+        "title": "Les Clayes – Le Mag’ n°11, janvier-mars 2023",
+        "publisher": "Ville des Clayes-sous-Bois",
+        "date": "2023-01",
+        "locator": "p. 18 — Des colis gourmands"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,1474 @@
+[
+  {
+    "city": "Maisons-Alfort",
+    "code": "94046",
+    "dept": "94",
+    "region": "Île-de-France",
+    "year": 2021,
+    "org": "CCAS de Maisons-Alfort",
+    "title": "Colis de fin d’année des 80 ans et plus",
+    "q": 1500,
+    "stage": "achete",
+    "approx": false,
+    "amount": 24300,
+    "amountKind": "commande",
+    "tax": "TTC",
+    "unit": 16.2,
+    "unitKind": "prix",
+    "unitTax": "TTC",
+    "eligibility": "Habitants de 80 ans ou plus, sur inscription, sans condition de ressources.",
+    "note": "Le tableau porte sur les colis commandés pour les 80 ans et plus. Le CCAS comptabilise séparément les boîtes de chocolats.",
+    "sources": [
+      {
+        "url": "https://maisons-alfort.fr/wp-content/uploads/2018/12/2025-02-18-01b-rapport-sur-les-orientations-budgetaires-2025.pdf#page=11",
+        "title": "Rapport sur les orientations budgétaires 2025",
+        "publisher": "CCAS de Maisons-Alfort",
+        "date": "2025-02-18",
+        "locator": "p. 11, tableau des colis, exercices 2021 à 2024"
+      }
+    ]
+  },
+  {
+    "city": "Maisons-Alfort",
+    "code": "94046",
+    "dept": "94",
+    "region": "Île-de-France",
+    "year": 2022,
+    "org": "CCAS de Maisons-Alfort",
+    "title": "Colis de fin d’année des 80 ans et plus",
+    "q": 1500,
+    "stage": "achete",
+    "approx": false,
+    "amount": 28350,
+    "amountKind": "commande",
+    "tax": "TTC",
+    "unit": 18.9,
+    "unitKind": "prix",
+    "unitTax": "TTC",
+    "eligibility": "Habitants de 80 ans ou plus, sur inscription, sans condition de ressources.",
+    "note": "Le tableau porte sur les colis commandés pour les 80 ans et plus. Le CCAS comptabilise séparément les boîtes de chocolats.",
+    "sources": [
+      {
+        "url": "https://maisons-alfort.fr/wp-content/uploads/2018/12/2025-02-18-01b-rapport-sur-les-orientations-budgetaires-2025.pdf#page=11",
+        "title": "Rapport sur les orientations budgétaires 2025",
+        "publisher": "CCAS de Maisons-Alfort",
+        "date": "2025-02-18",
+        "locator": "p. 11, tableau des colis, exercices 2021 à 2024"
+      }
+    ]
+  },
+  {
+    "city": "Maisons-Alfort",
+    "code": "94046",
+    "dept": "94",
+    "region": "Île-de-France",
+    "year": 2023,
+    "org": "CCAS de Maisons-Alfort",
+    "title": "Colis de fin d’année des 80 ans et plus",
+    "q": 1500,
+    "stage": "achete",
+    "approx": false,
+    "amount": 29250,
+    "amountKind": "commande",
+    "tax": "TTC",
+    "unit": 19.5,
+    "unitKind": "prix",
+    "unitTax": "TTC",
+    "eligibility": "Habitants de 80 ans ou plus, sur inscription, sans condition de ressources.",
+    "note": "Le tableau porte sur les colis commandés pour les 80 ans et plus. Le CCAS comptabilise séparément les boîtes de chocolats.",
+    "sources": [
+      {
+        "url": "https://maisons-alfort.fr/wp-content/uploads/2018/12/2025-02-18-01b-rapport-sur-les-orientations-budgetaires-2025.pdf#page=11",
+        "title": "Rapport sur les orientations budgétaires 2025",
+        "publisher": "CCAS de Maisons-Alfort",
+        "date": "2025-02-18",
+        "locator": "p. 11, tableau des colis, exercices 2021 à 2024"
+      },
+      {
+        "url": "https://maisons-alfort.fr/wp-content/uploads/2025/08/2026-02-10-01b-rapport-sur-les-orientations-budgetaires-2026.pdf#page=11",
+        "title": "Rapport sur les orientations budgétaires 2026",
+        "publisher": "CCAS de Maisons-Alfort",
+        "date": "2026-02-10",
+        "locator": "p. 10 du rapport, rubrique Colis, tableau des commandes TTC"
+      }
+    ]
+  },
+  {
+    "city": "Maisons-Alfort",
+    "code": "94046",
+    "dept": "94",
+    "region": "Île-de-France",
+    "year": 2024,
+    "org": "CCAS de Maisons-Alfort",
+    "title": "Colis de fin d’année des 80 ans et plus",
+    "q": 1500,
+    "stage": "achete",
+    "approx": false,
+    "amount": 28350,
+    "amountKind": "commande",
+    "tax": "TTC",
+    "unit": 18.9,
+    "unitKind": "prix",
+    "unitTax": "TTC",
+    "eligibility": "Habitants de 80 ans ou plus, sur inscription, sans condition de ressources.",
+    "note": "Le tableau porte sur les colis commandés pour les 80 ans et plus. Le CCAS comptabilise séparément les boîtes de chocolats.",
+    "sources": [
+      {
+        "url": "https://maisons-alfort.fr/wp-content/uploads/2018/12/2025-02-18-01b-rapport-sur-les-orientations-budgetaires-2025.pdf#page=11",
+        "title": "Rapport sur les orientations budgétaires 2025",
+        "publisher": "CCAS de Maisons-Alfort",
+        "date": "2025-02-18",
+        "locator": "p. 11, tableau des colis, exercices 2021 à 2024"
+      },
+      {
+        "url": "https://maisons-alfort.fr/wp-content/uploads/2025/08/2026-02-10-01b-rapport-sur-les-orientations-budgetaires-2026.pdf#page=11",
+        "title": "Rapport sur les orientations budgétaires 2026",
+        "publisher": "CCAS de Maisons-Alfort",
+        "date": "2026-02-10",
+        "locator": "p. 10 du rapport, rubrique Colis, tableau des commandes TTC"
+      }
+    ]
+  },
+  {
+    "city": "Maisons-Alfort",
+    "code": "94046",
+    "dept": "94",
+    "region": "Île-de-France",
+    "year": 2025,
+    "org": "CCAS de Maisons-Alfort",
+    "title": "Colis de fin d’année des 80 ans et plus",
+    "q": 1500,
+    "stage": "achete",
+    "approx": false,
+    "amount": 40800,
+    "amountKind": "commande",
+    "tax": "TTC",
+    "unit": 27.2,
+    "unitKind": "prix",
+    "unitTax": "TTC",
+    "eligibility": "Habitants de 80 ans ou plus, sur inscription, sans condition de ressources.",
+    "note": "Le CCAS indique un reliquat de 29 colis à la fin de la distribution. La commande porte sur 1 500 colis.",
+    "sources": [
+      {
+        "url": "https://maisons-alfort.fr/wp-content/uploads/2025/08/2026-02-10-01b-rapport-sur-les-orientations-budgetaires-2026.pdf#page=11",
+        "title": "Rapport sur les orientations budgétaires 2026",
+        "publisher": "CCAS de Maisons-Alfort",
+        "date": "2026-02-10",
+        "locator": "p. 10 du rapport, rubrique Colis, tableau des commandes TTC"
+      }
+    ]
+  },
+  {
+    "city": "Joinville-le-Pont",
+    "code": "94042",
+    "dept": "94",
+    "region": "Île-de-France",
+    "year": 2021,
+    "org": "CCAS de Joinville-le-Pont",
+    "title": "Colis gourmands d’été et d’hiver",
+    "q": 2300,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 33602,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": 14.61,
+    "unitKind": "estime",
+    "unitTax": null,
+    "eligibility": "Seniors domiciliés à Joinville-le-Pont.",
+    "note": "Le CCAS dénombre 1 340 colis en juin et 960 en décembre. Le compte administratif regroupe les deux distributions. Le compte publie un montant en euros entiers. Le coût moyen est calculé sur l’année.",
+    "sources": [
+      {
+        "url": "https://www.joinville-le-pont.fr/wp-content/uploads/2022/10/221014-4-RAPPORT-DACTIVITE-2021-DU-CCAS-Annexe.pdf#page=26",
+        "title": "Rapport d’activité 2021",
+        "publisher": "CCAS de Joinville-le-Pont",
+        "date": "2022-10-14",
+        "locator": "p. 26, distributions de juin et de décembre"
+      },
+      {
+        "url": "https://www.joinville-le-pont.fr/wp-content/uploads/2023/02/20220629-5-Budget-principal-du-CCAS-approbation-du-CA-2021.pdf#page=2",
+        "title": "Compte administratif du budget principal 2021",
+        "publisher": "CCAS de Joinville-le-Pont",
+        "date": "2022-06-29",
+        "locator": "charges à caractère général, ligne des colis aux personnes âgées"
+      }
+    ]
+  },
+  {
+    "city": "Joinville-le-Pont",
+    "code": "94042",
+    "dept": "94",
+    "region": "Île-de-France",
+    "year": 2022,
+    "org": "CCAS de Joinville-le-Pont",
+    "title": "Colis gourmands d’été et d’hiver",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 32992.66,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors domiciliés à Joinville-le-Pont.",
+    "note": "Le compte administratif chiffre ensemble les distributions d’été et d’hiver. Le volume annuel reste à établir.",
+    "sources": [
+      {
+        "url": "https://www.joinville-le-pont.fr/wp-content/uploads/2023/06/230620-5-Budget-principal-du-CCAS-Approbation-du-compte-administratif-2022.pdf#page=2",
+        "title": "Compte administratif du budget principal 2022",
+        "publisher": "CCAS de Joinville-le-Pont",
+        "date": "2023-06-20",
+        "locator": "charges à caractère général, ligne des colis d’été et d’hiver"
+      }
+    ]
+  },
+  {
+    "city": "Joinville-le-Pont",
+    "code": "94042",
+    "dept": "94",
+    "region": "Île-de-France",
+    "year": 2023,
+    "org": "CCAS de Joinville-le-Pont",
+    "title": "Colis gourmands d’été et d’hiver",
+    "q": 1900,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 36380.91,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": 19.15,
+    "unitKind": "estime",
+    "unitTax": null,
+    "eligibility": "Seniors domiciliés à Joinville-le-Pont.",
+    "note": "Le CCAS dénombre 960 colis en juin et 940 en décembre. Le compte administratif regroupe les deux distributions. Le coût moyen est calculé sur l’année.",
+    "sources": [
+      {
+        "url": "https://www.joinville-le-pont.fr/wp-content/uploads/2024/06/18062024-8-ANNEXE-Rapport-dactivite-2023-du-CCAS-publication.pdf#page=25",
+        "title": "Rapport d’activité 2023",
+        "publisher": "CCAS de Joinville-le-Pont",
+        "date": "2024-06-18",
+        "locator": "p. 25, animations seniors et bilan des deux distributions"
+      },
+      {
+        "url": "https://www.joinville-le-pont.fr/wp-content/uploads/2024/06/18062024-5-Budget-principal-du-CCAS-compte-administratif-2023.pdf#page=3",
+        "title": "Compte administratif du budget principal 2023",
+        "publisher": "CCAS de Joinville-le-Pont",
+        "date": "2024-06-18",
+        "locator": "charges à caractère général, ligne des colis d’été et d’hiver"
+      }
+    ]
+  },
+  {
+    "city": "Joinville-le-Pont",
+    "code": "94042",
+    "dept": "94",
+    "region": "Île-de-France",
+    "year": 2024,
+    "org": "CCAS de Joinville-le-Pont",
+    "title": "Colis gourmands d’été et d’hiver",
+    "q": 2180,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 38674.61,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": 17.74,
+    "unitKind": "estime",
+    "unitTax": null,
+    "eligibility": "Seniors domiciliés à Joinville-le-Pont.",
+    "note": "Le CCAS dénombre 980 colis en juin et 1 200 en décembre. Le compte administratif regroupe les deux distributions. Le coût moyen est calculé sur l’année.",
+    "sources": [
+      {
+        "url": "https://www.joinville-le-pont.fr/wp-content/uploads/2025/06/18062025-11-ANNEXE-Rapport-dactivite-2024-du-CCAS.pdf#page=23",
+        "title": "Rapport d’activité 2024",
+        "publisher": "CCAS de Joinville-le-Pont",
+        "date": "2025-06-18",
+        "locator": "p. 23, bilan des distributions d’été et d’hiver"
+      },
+      {
+        "url": "https://www.joinville-le-pont.fr/wp-content/uploads/2025/06/18062025-5-Budget-principal-du-CCAS-%E2%80%93-approbation-du-compte-administratif.pdf#page=3",
+        "title": "Compte administratif du budget principal 2024",
+        "publisher": "CCAS de Joinville-le-Pont",
+        "date": "2025-06-18",
+        "locator": "charges à caractère général, ligne des colis d’été et d’hiver"
+      }
+    ]
+  },
+  {
+    "city": "Gonesse",
+    "code": "95277",
+    "dept": "95",
+    "region": "Île-de-France",
+    "year": 2016,
+    "org": "CCAS de Gonesse",
+    "title": "Colis de fin d’année",
+    "q": 1400,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Gonesse ayant choisi le colis.",
+    "note": "Les habitants pouvaient choisir entre le colis et le repas de l’Amitié. Les 478 convives relèvent du repas.",
+    "sources": [
+      {
+        "url": "https://www.ville-gonesse.fr/sites/default/files/rapport_activite_2016_vbd.pdf#page=47",
+        "title": "Rapport d’activité de la collectivité 2016",
+        "publisher": "Ville de Gonesse",
+        "date": null,
+        "locator": "p. 47, rubrique CCAS"
+      }
+    ]
+  },
+  {
+    "city": "Gonesse",
+    "code": "95277",
+    "dept": "95",
+    "region": "Île-de-France",
+    "year": 2020,
+    "org": "CCAS de Gonesse",
+    "title": "Colis de Noël à domicile",
+    "q": 1400,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors gonessiens.",
+    "note": "Les agents et les élus ont livré les colis à domicile pendant la crise sanitaire.",
+    "sources": [
+      {
+        "url": "https://www.ville-gonesse.fr/sites/default/files/g272v3_bd.pdf#page=22",
+        "title": "Le Gonessien, février 2021",
+        "publisher": "Ville de Gonesse",
+        "date": null,
+        "locator": "p. 22, retour sur les livraisons de Noël"
+      }
+    ]
+  },
+  {
+    "city": "Gonesse",
+    "code": "95277",
+    "dept": "95",
+    "region": "Île-de-France",
+    "year": 2021,
+    "org": "CCAS de Gonesse",
+    "title": "Colis de fin d’année",
+    "q": 1721,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 45172.27,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": 26.25,
+    "unitKind": "estime",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans inscrits.",
+    "note": "L’annexe budgétaire isole la dépense de 2021 pour les colis et fournit le nombre remis. Le montant unitaire est une moyenne calculée.",
+    "sources": [
+      {
+        "url": "https://www.ville-gonesse.fr/wp-content/uploads/2025/07/budget-primitif-2022-ccas-annexe.pdf#page=21",
+        "title": "Budget primitif du CCAS 2022, annexe",
+        "publisher": "CCAS de Gonesse",
+        "date": null,
+        "locator": "p. 21 du PDF, bilan des dépenses d’animation 2021"
+      }
+    ]
+  },
+  {
+    "city": "Gonesse",
+    "code": "95277",
+    "dept": "95",
+    "region": "Île-de-France",
+    "year": 2023,
+    "org": "Ville de Gonesse",
+    "title": "Colis de Noël des seniors",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors gonessiens.",
+    "note": "Les colis ont été remis dans les quartiers en décembre. Le magazine ne chiffre pas les volumes.",
+    "sources": [
+      {
+        "url": "https://www.ville-gonesse.fr/sites/default/files/g302-bd.pdf#page=6",
+        "title": "Le Gonessien nº 302, janvier 2024",
+        "publisher": "Ville de Gonesse",
+        "date": null,
+        "locator": "p. 6, retour sur les fêtes de décembre"
+      }
+    ]
+  },
+  {
+    "city": "Gonesse",
+    "code": "95277",
+    "dept": "95",
+    "region": "Île-de-France",
+    "year": 2026,
+    "org": "CCAS de Gonesse",
+    "title": "Colis de Noël des seniors",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors inscrits ayant choisi le colis.",
+    "note": "Remise programmée du 8 au 12 décembre 2026.",
+    "sources": [
+      {
+        "url": "https://www.ville-gonesse.fr/evenements/les-activites-du-ccas/",
+        "title": "Les activités du CCAS, hiver 2026–2027",
+        "publisher": "Ville de Gonesse",
+        "date": null,
+        "locator": "rubrique Les colis solidaires"
+      }
+    ]
+  },
+  {
+    "city": "Eaubonne",
+    "code": "95203",
+    "dept": "95",
+    "region": "Île-de-France",
+    "year": 2025,
+    "org": "CCAS d’Eaubonne",
+    "title": "Colis gourmands de Noël",
+    "q": 1200,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors d’Eaubonne.",
+    "note": "Le CCAS a remis des produits sucrés et salés dans un sac isotherme accompagné d’une carte des enfants.",
+    "sources": [
+      {
+        "url": "https://www.eaubonne.fr/actualites/remise-colis-seniors2025/",
+        "title": "Remise des colis de Noël aux seniors",
+        "publisher": "Ville d’Eaubonne",
+        "date": "2025-12-09",
+        "locator": "bilan de la remise en salle des fêtes"
+      }
+    ]
+  },
+  {
+    "city": "Eaubonne",
+    "code": "95203",
+    "dept": "95",
+    "region": "Île-de-France",
+    "year": 2026,
+    "org": "CCAS d’Eaubonne",
+    "title": "Colis gourmands de Noël",
+    "q": 1200,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans ayant choisi le colis de Noël.",
+    "note": "La distribution a concerné la salle des fêtes et la résidence autonomie Gabriel-Dangien.",
+    "sources": [
+      {
+        "url": "https://www.eaubonne.fr/actualites/retour-en-images-sur-la-remise-des-colis-de-noel-aux-seniors/",
+        "title": "Retour sur la remise des colis de Noël",
+        "publisher": "Ville d’Eaubonne",
+        "date": "2026-12-03",
+        "locator": "bilan de distribution et résidence Gabriel-Dangien"
+      },
+      {
+        "url": "https://www.eaubonne.fr/actualites/cadeau-de-noel-des-seniors-colis-ou-banquet-a-vous-de-choisir/",
+        "title": "Choix du cadeau de Noël des seniors",
+        "publisher": "Ville d’Eaubonne",
+        "date": "2026-11-10",
+        "locator": "conditions de la campagne"
+      }
+    ]
+  },
+  {
+    "city": "Vauréal",
+    "code": "95637",
+    "dept": "95",
+    "region": "Île-de-France",
+    "year": 2024,
+    "org": "Ville de Vauréal et CCAS",
+    "title": "Paniers gourmands de Noël",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 13091,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans ou plus.",
+    "note": "Le procès-verbal indique 697 bénéficiaires et 18,78 € par bénéficiaire. Le nombre de paniers distincts reste à confirmer.",
+    "sources": [
+      {
+        "url": "https://vaureal.fr/sites/vaureal/files/document/2026-04/pvcm_20260204.pdf#page=66",
+        "title": "Procès-verbal du conseil municipal du 4 février 2026",
+        "publisher": "Ville de Vauréal",
+        "date": "2026-02-04",
+        "locator": "questions 11 et 13, p. 65–66 imprimées"
+      },
+      {
+        "url": "https://vaureal.fr/sites/vaureal/files/document/2025-02/mag_fevmars-2025-reduit.pdf#page=16",
+        "title": "L’Étincelle, février–mars 2025",
+        "publisher": "Ville de Vauréal",
+        "date": null,
+        "locator": "p. 16, rubrique Colis seniors"
+      }
+    ]
+  },
+  {
+    "city": "Vauréal",
+    "code": "95637",
+    "dept": "95",
+    "region": "Île-de-France",
+    "year": 2025,
+    "org": "Ville de Vauréal et CCAS",
+    "title": "Paniers gourmands de Noël",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 15485,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans ou plus.",
+    "note": "Deux publications municipales divergent. Le procès-verbal retient 795 bénéficiaires et 19,48 € par bénéficiaire. Le magazine municipal en annonce 964. Le nombre de paniers reste à vérifier.",
+    "sources": [
+      {
+        "url": "https://vaureal.fr/sites/vaureal/files/document/2026-04/pvcm_20260204.pdf#page=66",
+        "title": "Procès-verbal du conseil municipal du 4 février 2026",
+        "publisher": "Ville de Vauréal",
+        "date": "2026-02-04",
+        "locator": "questions 11 et 13, p. 65–66 imprimées"
+      },
+      {
+        "url": "https://vaureal.fr/sites/vaureal/files/document/2026-02/mag_fev_mars2026_site-bd.pdf#page=17",
+        "title": "L’Étincelle, février–mars 2026",
+        "publisher": "Ville de Vauréal",
+        "date": null,
+        "locator": "p. 17, rubrique Colis seniors, remise du 15 décembre"
+      }
+    ]
+  },
+  {
+    "city": "Épinay-sur-Orge",
+    "code": "91216",
+    "dept": "91",
+    "region": "Île-de-France",
+    "year": 2022,
+    "org": "CCAS d’Épinay-sur-Orge",
+    "title": "Colis gourmands de Noël",
+    "q": 1000,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 14866.4,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": 14.87,
+    "unitKind": "estime",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune.",
+    "note": "Le bilan chiffre la dépense de distribution. Le coût moyen affiché est le quotient de cette dépense par 1 000 colis.",
+    "sources": [
+      {
+        "url": "https://www.ville-epinay-sur-orge.fr/wp-content/uploads/2023/03/Deliberation-du-7-mars-20234.pdf#page=8",
+        "title": "Délibération budgétaire du CCAS, 7 mars 2023",
+        "publisher": "CCAS d’Épinay-sur-Orge",
+        "date": "2023-03-07",
+        "locator": "p. 8, bilan de l’animation seniors 2022"
+      }
+    ]
+  },
+  {
+    "city": "Épinay-sur-Orge",
+    "code": "91216",
+    "dept": "91",
+    "region": "Île-de-France",
+    "year": 2024,
+    "org": "CCAS d’Épinay-sur-Orge",
+    "title": "Colis gourmands de Noël",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 70 ans, sur inscription.",
+    "note": "Retrait prévu les 19 et 20 décembre à la résidence des Hauts-Graviers.",
+    "sources": [
+      {
+        "url": "https://www.ville-epinay-sur-orge.fr/wp-content/uploads/2024/10/Newsletter-Octobre-2024-1_compressed.pdf#page=4",
+        "title": "Le Spinolien, octobre 2024",
+        "publisher": "Ville d’Épinay-sur-Orge",
+        "date": null,
+        "locator": "p. 4, inscription et dates de retrait"
+      }
+    ]
+  },
+  {
+    "city": "Villiers-sur-Orge",
+    "code": "91685",
+    "dept": "91",
+    "region": "Île-de-France",
+    "year": 2024,
+    "org": "CCAS de Villiers-sur-Orge",
+    "title": "Colis de fin d’année des aînés",
+    "q": 408,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors à domicile et en établissement.",
+    "note": "Le bilan distingue 175 colis simples, 205 doubles et 28 destinés aux EHPAD. Les 11 496 € de la ligne des fêtes couvrent aussi les enfants et la réception de Noël.",
+    "sources": [
+      {
+        "url": "https://www.villiers-sur-orge.fr/wp-content/uploads/2025/09/PV_2025_06_23_CA_CCAS.pdf#page=7",
+        "title": "Procès-verbal du conseil d’administration du CCAS",
+        "publisher": "CCAS de Villiers-sur-Orge",
+        "date": "2025-06-23",
+        "locator": "p. 7, bilan de fonctionnement 2024, fêtes de fin d’année"
+      }
+    ]
+  },
+  {
+    "city": "Thiais",
+    "code": "94073",
+    "dept": "94",
+    "region": "Île-de-France",
+    "year": 2025,
+    "org": "CCAS de Thiais",
+    "title": "Colis et corbeilles de Noël",
+    "q": 947,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Thiaisiens de plus de 65 ans inscrits, y compris les résidents des établissements pour personnes âgées.",
+    "note": "Le conseil détaille 172 colis simples à 20 €, 619 doubles à 28 € et 156 corbeilles à 11 €. Les 947 unités additionnent ces trois formats. Le procès-verbal ne donne pas le total mandaté.",
+    "sources": [
+      {
+        "url": "https://www.ville-thiais.fr/wp-content/uploads/2026/04/PV-CM-du-18122025-signe.pdf#page=63",
+        "title": "Procès-verbal du conseil municipal du 18 décembre 2025",
+        "publisher": "Ville de Thiais",
+        "date": "2025-12-18",
+        "locator": "p. 63, réponse orale sur la distribution et les prix"
+      },
+      {
+        "url": "https://www.ville-thiais.fr/ccas/loisirs/festivites-du-ccas/",
+        "title": "Festivités du CCAS 2025",
+        "publisher": "Ville de Thiais",
+        "date": null,
+        "locator": "rubrique de retrait des colis gourmands"
+      }
+    ],
+    "variants": [
+      {
+        "label": "Colis simple",
+        "q": 172,
+        "unit": 20
+      },
+      {
+        "label": "Colis double",
+        "q": 619,
+        "unit": 28
+      },
+      {
+        "label": "Corbeille",
+        "q": 156,
+        "unit": 11
+      }
+    ]
+  },
+  {
+    "city": "Fontainebleau",
+    "code": "77186",
+    "dept": "77",
+    "region": "Île-de-France",
+    "year": 2022,
+    "org": "CCAS de Fontainebleau",
+    "title": "Colis gourmands de fin d’année",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus.",
+    "note": "Le document confirme la distribution le 8 décembre 2022.",
+    "sources": [
+      {
+        "url": "https://www.fontainebleau.fr/fileadmin/2-SERVICES/CCAS_SOLIDARIT%C3%89_SENIORS/DOB_M22_RA_2023.pdf#page=4",
+        "title": "Débat d’orientations budgétaires 2023, résidences autonomie",
+        "publisher": "CCAS de Fontainebleau",
+        "date": "2023-02-17",
+        "locator": "p. 4, rubrique Colis de fin d’année"
+      }
+    ]
+  },
+  {
+    "city": "Fontainebleau",
+    "code": "77186",
+    "dept": "77",
+    "region": "Île-de-France",
+    "year": 2023,
+    "org": "CCAS de Fontainebleau",
+    "title": "Colis gourmands de fin d’année",
+    "q": 1050,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors bellifontains.",
+    "note": "Le rapport annuel compte 1 050 colis remis.",
+    "sources": [
+      {
+        "url": "https://www.fontainebleau.fr/fileadmin/1-MAIRIE/ANNUAIRE_DES_SERVICES/RAPPORT_DACTIVITE_2023_Ville_de_Fontainebleau_compressed.pdf#page=83",
+        "title": "Rapport d’activité 2023 de la Ville",
+        "publisher": "Ville de Fontainebleau",
+        "date": null,
+        "locator": "p. 83, chiffres du pôle seniors"
+      }
+    ]
+  },
+  {
+    "city": "Fontainebleau",
+    "code": "77186",
+    "dept": "77",
+    "region": "Île-de-France",
+    "year": 2024,
+    "org": "CCAS de Fontainebleau",
+    "title": "Colis gourmands de fin d’année",
+    "q": 1050,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 70 ans.",
+    "note": "700 colis ont été retirés le jour de la remise au théâtre. Le total inclut les retraits ultérieurs et les portages à domicile.",
+    "sources": [
+      {
+        "url": "https://www.fontainebleau.fr/fileadmin/2-SERVICES/CCAS_SOLIDARIT%C3%89_SENIORS/DOB_M57_CCAS_2025.pdf#page=3",
+        "title": "Débat d’orientations budgétaires 2025",
+        "publisher": "CCAS de Fontainebleau",
+        "date": "2025-02-27",
+        "locator": "p. 3, bilan de la remise de décembre 2024"
+      }
+    ]
+  },
+  {
+    "city": "Meaux",
+    "code": "77284",
+    "dept": "77",
+    "region": "Île-de-France",
+    "year": 2023,
+    "org": "Ville de Meaux",
+    "title": "Colis de Noël des seniors",
+    "q": 2889,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Meaux.",
+    "note": "Au Colisée, 2 203 colis pour une personne et 686 colis pour un couple ont été remis. Les colis trimestriels d’urgence relèvent d’un autre dispositif.",
+    "sources": [
+      {
+        "url": "https://www.ville-meaux.fr/fileadmin/VIE_MUNICIPALE/Elu_et_institution/Cab_2024_09_Dossier_de_Presse_13-09-2024.pdf#page=62",
+        "title": "Dossier de presse de la Ville, septembre 2024",
+        "publisher": "Ville de Meaux",
+        "date": "2024-09-13",
+        "locator": "p. 62, rubrique consacrée à l’isolement des seniors"
+      }
+    ]
+  },
+  {
+    "city": "Pontault-Combault",
+    "code": "77373",
+    "dept": "77",
+    "region": "Île-de-France",
+    "year": 2023,
+    "org": "Ville de Pontault-Combault et CCAS",
+    "title": "Colis de Noël des seniors",
+    "q": 1500,
+    "stage": "distribue",
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de 70 ans et plus.",
+    "note": "Plus de 1 500 colis gourmands remis du 7 au 9 décembre 2023, selon le magazine municipal. Le rapport d’activités dénombre séparément 750 colis simples et 638 colis doubles commandés.",
+    "sources": [
+      {
+        "url": "https://www.pontault-combault.fr/sites/default/files/atoms/files/ra_2024_final_corrige.pdf#page=43",
+        "title": "Rapport d’activités 2024 de la direction des solidarités",
+        "publisher": "Ville de Pontault-Combault",
+        "date": null,
+        "locator": "p. 42–43, § 4.4, commandes simples et doubles"
+      },
+      {
+        "url": "https://www.pontault-combault.fr/sites/default/files/mag_014_fev.pdf#page=10",
+        "title": "Le Mag Pontault-Combault nº 014, février 2024",
+        "publisher": "Ville de Pontault-Combault",
+        "date": null,
+        "locator": "Page 10 : plus de 1 500 colis gourmands distribués du 7 au 9 décembre 2023."
+      }
+    ]
+  },
+  {
+    "city": "Pontault-Combault",
+    "code": "77373",
+    "dept": "77",
+    "region": "Île-de-France",
+    "year": 2024,
+    "org": "Ville de Pontault-Combault et CCAS",
+    "title": "Colis de Noël des seniors",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de 70 ans et plus.",
+    "note": "Distribution en salle sur deux jours et demi et livraisons à domicile à 13 foyers. Le rapport dénombre 1 617 colis commandés (821 simples et 796 doubles), mais ne chiffre pas le total effectivement remis.",
+    "sources": [
+      {
+        "url": "https://www.pontault-combault.fr/sites/default/files/atoms/files/ra_2024_final_corrige.pdf#page=43",
+        "title": "Rapport d’activités 2024 de la direction des solidarités",
+        "publisher": "Ville de Pontault-Combault",
+        "date": null,
+        "locator": "Pages 42–43, § 4.4 : 1 617 colis commandés ; remise en salle sur deux jours et demi et livraisons à 13 foyers."
+      }
+    ]
+  },
+  {
+    "city": "Poissy",
+    "code": "78498",
+    "dept": "78",
+    "region": "Île-de-France",
+    "year": 2024,
+    "org": "CCAS de Poissy",
+    "title": "Colis alimentaires de Noël",
+    "q": 800,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 37602.8,
+    "amountKind": "budget",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers fragiles suivis dans le cadre de l’animation senior.",
+    "note": "Dans son bilan de l’exercice, la Ville affecte 37 602,80 € à la ligne colis. Elle présente cette somme comme un budget mobilisé.",
+    "sources": [
+      {
+        "url": "https://www.ville-poissy.fr/publication_actes/uploads/DLB_20250709_086.pdf#page=28",
+        "title": "Rapport d’utilisation de la dotation de solidarité urbaine, exercice 2024",
+        "publisher": "Ville de Poissy",
+        "date": "2025-06-23",
+        "locator": "p. 28 du PDF, tableau de l’animation senior, ligne Colis alimentaires de Noël"
+      }
+    ],
+    "family": "festif-solidaire"
+  },
+  {
+    "city": "Mantes-la-Jolie",
+    "code": "78361",
+    "dept": "78",
+    "region": "Île-de-France",
+    "year": 2024,
+    "org": "Ville de Mantes-la-Jolie",
+    "title": "Colis de fin d’année",
+    "q": 2183,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors mantais.",
+    "note": "Le bilan municipal des actions en faveur des seniors rapporte une hausse de 19 % du volume.",
+    "sources": [
+      {
+        "url": "https://www.manteslajolie.fr/fileadmin/medias/MA_VILLE/Vie_Municipale/R%C3%A9unions_de_quartier/r%C3%A9unions_de_quartier_2025_GASSICOURT.pdf#page=26",
+        "title": "Réunion de quartier de Gassicourt, bilan des actions 2024",
+        "publisher": "Ville de Mantes-la-Jolie",
+        "date": null,
+        "locator": "p. 26, bilan seniors et accompagnement à domicile"
+      }
+    ]
+  },
+  {
+    "city": "Mantes-la-Ville",
+    "code": "78362",
+    "dept": "78",
+    "region": "Île-de-France",
+    "year": 2022,
+    "org": "Ville de Mantes-la-Ville",
+    "title": "Colis de Noël des seniors",
+    "q": 1006,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 70 ans inscrits.",
+    "note": "La Ville chiffre 1 006 colis et mentionne séparément 135 colis sucrés adressés aux établissements. Seul le premier chiffre figure dans cette fiche pour éviter tout recoupement.",
+    "sources": [
+      {
+        "url": "https://www.manteslaville.fr/wp-content/uploads/2025/04/2022_Note_142_HD.pdf#page=4",
+        "title": "Magazine municipal nº 142, janvier–février 2023",
+        "publisher": "Ville de Mantes-la-Ville",
+        "date": null,
+        "locator": "rubrique Colis de Noël, p. 4–5"
+      }
+    ]
+  },
+  {
+    "city": "Puteaux",
+    "code": "92062",
+    "dept": "92",
+    "region": "Île-de-France",
+    "year": 2022,
+    "org": "CCAS de Puteaux",
+    "title": "Colis gourmands de décembre",
+    "q": 1770,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Adhérents à la carte Puteaux Seniors.",
+    "note": "Retrait le 13 décembre sur deux marchés. Les coffrets, assemblés en ESAT, réunissaient notamment champagne, terrine, biscuits et chocolats.",
+    "sources": [
+      {
+        "url": "https://www.puteaux.fr/wp-content/uploads/2024/03/Janvier-2023-.pdf#page=37",
+        "title": "Puteaux Infos, janvier 2023",
+        "publisher": "Ville de Puteaux",
+        "date": null,
+        "locator": "p. 37, remise du 13 décembre"
+      }
+    ]
+  },
+  {
+    "city": "Carrières-sur-Seine",
+    "code": "78124",
+    "dept": "78",
+    "region": "Île-de-France",
+    "year": 2025,
+    "org": "CCAS de Carrières-sur-Seine",
+    "title": "Colis gourmands des vœux",
+    "q": 800,
+    "stage": "distribue",
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Carrières-sur-Seine.",
+    "note": "La Ville arrondit le nombre de paniers remis le 7 janvier 2025 à près de 800.",
+    "sources": [
+      {
+        "url": "https://carrieres-sur-seine.fr/sites/carrieres-sur-seine/files/document/2025-02/cm-114-1302-calameo-avec-compression.pdf#page=11",
+        "title": "Carrières magazine nº 114, février 2025",
+        "publisher": "Ville de Carrières-sur-Seine",
+        "date": null,
+        "locator": "p. 11, remise des colis le 7 janvier"
+      }
+    ]
+  },
+  {
+    "city": "Clamart",
+    "code": "92023",
+    "dept": "92",
+    "region": "Île-de-France",
+    "year": 2024,
+    "org": "CCAS de Clamart",
+    "title": "Colis de Noël des seniors",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Clamart.",
+    "note": "Le CCAS propose le choix entre un colis et un repas festif.",
+    "sources": [
+      {
+        "url": "https://www.clamart.fr/sites/default/files/PUBLICATIONS/programme-esprit-noel-2024-bdf.pdf#page=14",
+        "title": "Programme municipal des fêtes 2024",
+        "publisher": "Ville de Clamart",
+        "date": null,
+        "locator": "p. 14, offre destinée aux seniors"
+      }
+    ]
+  },
+  {
+    "city": "Clamart",
+    "code": "92023",
+    "dept": "92",
+    "region": "Île-de-France",
+    "year": 2025,
+    "org": "CCAS de Clamart",
+    "title": "Colis de Noël des seniors",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de 65 ans et plus, sur inscription.",
+    "note": "La remise des colis est prévue la semaine du 8 décembre, dans quatre lieux de retrait.",
+    "sources": [
+      {
+        "url": "https://www.clamart.fr/sites/default/files/PUBLICATIONS/CLAMART%20INFOS/clamart-infos-ndeg242-octobre-2025.pdf#page=17",
+        "title": "Clamart Infos nº 242, octobre 2025",
+        "publisher": "Ville de Clamart",
+        "date": null,
+        "locator": "p. 17, inscriptions et modalités de retrait"
+      }
+    ]
+  },
+  {
+    "city": "Aubervilliers",
+    "code": "93001",
+    "dept": "93",
+    "region": "Île-de-France",
+    "year": 2024,
+    "org": "Ville d’Aubervilliers",
+    "title": "Colis gourmands des seniors",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Aubervilliers, dont des résidents d’EHPAD.",
+    "note": "Les aînés ont été accueillis à l’Embarcadère le 17 décembre. Le journal signale aussi des visites dans deux EHPAD.",
+    "sources": [
+      {
+        "url": "https://aubervilliers.fr/IMG/pdf/lna_85_bat-web.pdf#page=12",
+        "title": "Les Nouvelles d’Auber nº 85, janvier 2025",
+        "publisher": "Ville d’Aubervilliers",
+        "date": null,
+        "locator": "p. 12, rubriques sur les EHPAD, le réveillon solidaire et les seniors"
+      }
+    ]
+  },
+  {
+    "city": "Aubervilliers",
+    "code": "93001",
+    "dept": "93",
+    "region": "Île-de-France",
+    "year": 2024,
+    "org": "Ville d’Aubervilliers",
+    "title": "Colis du réveillon solidaire",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles à revenus modestes et personnes isolées.",
+    "note": "Le réveillon solidaire à l’Embarcadère associait la remise de colis gourmands à des animations.",
+    "sources": [
+      {
+        "url": "https://aubervilliers.fr/IMG/pdf/lna_85_bat-web.pdf#page=12",
+        "title": "Les Nouvelles d’Auber nº 85, janvier 2025",
+        "publisher": "Ville d’Aubervilliers",
+        "date": null,
+        "locator": "p. 12, rubriques sur les EHPAD, le réveillon solidaire et les seniors"
+      }
+    ],
+    "family": "festif-solidaire"
+  },
+  {
+    "city": "Stains",
+    "code": "93072",
+    "dept": "93",
+    "region": "Île-de-France",
+    "year": 2023,
+    "org": "Ville de Stains et association L’Orée du bois",
+    "title": "Colis gourmands de janvier",
+    "q": 2000,
+    "stage": "annonce",
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Retraités stanois de plus de 60 ans inscrits.",
+    "note": "Au début de la remise, la responsable du service a annoncé au moins 2 000 colis. Les personnes à mobilité réduite pouvaient se faire livrer.",
+    "sources": [
+      {
+        "url": "https://www.stains.fr/actualites/seniors-une-distribution-de-bonne-humeur/",
+        "title": "Une distribution de bonne humeur",
+        "publisher": "Ville de Stains",
+        "date": "2023-01-06",
+        "locator": "gymnase Léo-Lagrange, annonce de la responsable du service seniors"
+      }
+    ]
+  },
+  {
+    "city": "Stains",
+    "code": "93072",
+    "dept": "93",
+    "region": "Île-de-France",
+    "year": 2025,
+    "org": "Ville de Stains et association L’Orée du bois",
+    "title": "Colis gourmands de fin d’année",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Retraités stanois de plus de 60 ans.",
+    "note": "Des bénévoles prêtent main-forte au service municipal. Les retraités peuvent choisir entre viande et poisson, vin et jus de fruits.",
+    "sources": [
+      {
+        "url": "https://www.stains.fr/actualites/retour-en-images-distribution-des-colis-de-fin-dannee-pour-nos-seniors/",
+        "title": "Distribution des colis de fin d’année",
+        "publisher": "Ville de Stains",
+        "date": "2025-12-10",
+        "locator": "compte rendu des remises et livraisons"
+      }
+    ]
+  },
+  {
+    "city": "Bagneux",
+    "code": "92007",
+    "dept": "92",
+    "region": "Île-de-France",
+    "year": 2025,
+    "org": "CCAS de Bagneux",
+    "title": "Colis gastronomiques solidaires",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires du CCAS, notamment retraités et personnes en situation de handicap.",
+    "note": "Le 2 décembre, un colis festif a pris la place des paniers habituels de fruits et légumes. Le bilan ne chiffre pas cette seule remise.",
+    "sources": [
+      {
+        "url": "https://www.bagneux92.fr/fileadmin/www.bagneux92.fr/MEDIA/_Publications/Bagneux_infos/2025/b_m_n__345_-_decembre_2025.pdf#page=28",
+        "title": "Bagneux Infos nº 345, décembre 2025",
+        "publisher": "Ville de Bagneux",
+        "date": null,
+        "locator": "p. 28–29, reportage sur les actions de Noël du CCAS"
+      }
+    ],
+    "family": "festif-solidaire"
+  },
+  {
+    "city": "Lagny-sur-Marne",
+    "code": "77243",
+    "dept": "77",
+    "region": "Île-de-France",
+    "year": 2024,
+    "org": "CCAS de Lagny-sur-Marne",
+    "title": "Colis de Noël des seniors",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans ayant choisi le colis.",
+    "note": "Le CCAS a remis les colis le 12 décembre. Le nombre de participants au déjeuner de janvier ne mesure pas cette distribution.",
+    "sources": [
+      {
+        "url": "https://www.lagny-sur-marne.fr/wp-content/uploads/2025/03/MAG66-mars-avril.pdf#page=8",
+        "title": "Magazine municipal nº 66, mars–avril 2025",
+        "publisher": "Ville de Lagny-sur-Marne",
+        "date": null,
+        "locator": "p. 8, distribution du 12 décembre"
+      }
+    ]
+  },
+  {
+    "city": "Montlhéry",
+    "code": "91425",
+    "dept": "91",
+    "region": "Île-de-France",
+    "year": 2023,
+    "org": "CCAS de Montlhéry",
+    "title": "Colis gourmands de Noël",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus.",
+    "note": "Retrait les 13 et 14 décembre de colis composés de produits du terroir et de gourmandises.",
+    "sources": [
+      {
+        "url": "https://www.montlhery.fr/wp-content/uploads/2024/01/Montlhery-ma-ville-149-bd.pdf#page=4",
+        "title": "Montlhéry ma ville nº 149, janvier 2024",
+        "publisher": "Ville de Montlhéry",
+        "date": null,
+        "locator": "p. 4, retour sur la remise des 13 et 14 décembre"
+      }
+    ]
+  },
+  {
+    "city": "Paris",
+    "code": "75056",
+    "dept": "75",
+    "region": "Île-de-France",
+    "year": 2022,
+    "org": "Ville de Paris et Fabrique de la Solidarité",
+    "title": "Boîtes de Noël solidaires",
+    "q": 6000,
+    "stage": "distribue",
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes en situation de précarité accompagnées par les structures sociales.",
+    "note": "Plus de 6 000 boîtes confiées aux acteurs de la solidarité. Les dons en nature réunissent notamment douceurs, produits d’hygiène et accessoires. Le chiffre correspond aux remises aux relais.",
+    "sources": [
+      {
+        "url": "https://mairie11.paris.fr/pages/des-boites-de-noel-solidaires-dans-le-11e-25648",
+        "title": "Des boîtes de Noël solidaires dans le 11ᵉ",
+        "publisher": "Mairie du 11ᵉ arrondissement de Paris",
+        "date": "2023-11-29",
+        "locator": "rappel de l’opération parisienne 2022"
+      }
+    ],
+    "family": "festif-solidaire"
+  },
+  {
+    "city": "Paris",
+    "code": "75056",
+    "dept": "75",
+    "region": "Île-de-France",
+    "year": 2023,
+    "org": "Ville de Paris et Fabrique de la Solidarité",
+    "title": "Boîtes de Noël solidaires",
+    "q": 8000,
+    "stage": "distribue",
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes en situation de précarité.",
+    "note": "Le rapport parisien indique près de 8 000 boîtes distribuées. La mairie du 11ᵉ parle de plus de 8 000 remises aux acteurs de la solidarité. Les dons comprenaient des produits neufs ou d’occasion.",
+    "sources": [
+      {
+        "url": "https://cdn.paris.fr/paris/2024/09/19/rapport_annuel_transition_ecologique_et_sociale_2023-3dvI.pdf#page=25",
+        "title": "Rapport annuel de la transition écologique et sociale 2023",
+        "publisher": "Ville de Paris",
+        "date": null,
+        "locator": "p. 25, actions de la Fabrique de la Solidarité"
+      },
+      {
+        "url": "https://mairie11.paris.fr/pages/nouvelle-operation-des-boites-solidaires-de-noel-29152",
+        "title": "Nouvelle opération des boîtes solidaires de Noël",
+        "publisher": "Mairie du 11ᵉ arrondissement de Paris",
+        "date": "2024-11-05",
+        "locator": "rappel du bilan parisien de 2023"
+      }
+    ],
+    "family": "festif-solidaire"
+  },
+  {
+    "city": "Paris",
+    "code": "75056",
+    "dept": "75",
+    "region": "Île-de-France",
+    "year": 2024,
+    "org": "Ville de Paris et Fabrique de la Solidarité",
+    "title": "Boîtes de Noël solidaires",
+    "q": 10000,
+    "stage": "prepare",
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes en situation de précarité.",
+    "note": "Plus de 10 000 boîtes collectées dans Paris, dont plus de 600 dans le 10ᵉ. La quantité renseigne la collecte en amont de la redistribution.",
+    "sources": [
+      {
+        "url": "https://cdn.paris.fr/paris/2026/01/09/infos-du-10-54-bat-WK4k.pdf#page=11",
+        "title": "Les Infos du 10ᵉ nº 54, janvier 2026",
+        "publisher": "Mairie du 10ᵉ arrondissement de Paris",
+        "date": null,
+        "locator": "p. 11, bilan parisien 2024 et collecte locale 2025"
+      }
+    ],
+    "family": "festif-solidaire"
+  },
+  {
+    "city": "Paris",
+    "code": "75056",
+    "dept": "75",
+    "region": "Île-de-France",
+    "year": 2025,
+    "org": "Ville de Paris et Fabrique de la Solidarité",
+    "title": "Boîtes de Noël solidaires",
+    "q": null,
+    "stage": "prepare",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes et familles en situation de précarité suivies par des associations ou des structures municipales.",
+    "note": "Le 10ᵉ arrondissement a collecté 753 boîtes. Le total parisien n’est pas indiqué dans ces deux publications.",
+    "sources": [
+      {
+        "url": "https://cdn.paris.fr/paris/2026/01/09/infos-du-10-54-bat-WK4k.pdf#page=11",
+        "title": "Les Infos du 10ᵉ nº 54, janvier 2026",
+        "publisher": "Mairie du 10ᵉ arrondissement de Paris",
+        "date": null,
+        "locator": "p. 11, bilan parisien 2024 et collecte locale 2025"
+      },
+      {
+        "url": "https://mairie12.paris.fr/pages/collecte-de-boites-de-noel-solidaires-33198",
+        "title": "Collecte de boîtes de Noël solidaires, édition 2025",
+        "publisher": "Mairie du 12ᵉ arrondissement de Paris",
+        "date": "2025-12-01",
+        "locator": "collecte parisienne, composition et bénéficiaires"
+      }
+    ],
+    "family": "festif-solidaire"
+  },
+  {
+    "city": "Paris",
+    "code": "75056",
+    "dept": "75",
+    "region": "Île-de-France",
+    "year": 2026,
+    "org": "Ville de Paris et Fabrique de la Solidarité",
+    "title": "Boîtes de Noël solidaires",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles et personnes en situation de grande précarité.",
+    "note": "Collecte municipale de dons du 16 novembre au 16 décembre. Les associations et établissements sociaux assurent la redistribution.",
+    "sources": [
+      {
+        "url": "https://www.paris.fr/pages/participez-a-la-collecte-des-boites-de-noel-solidaires-22555",
+        "title": "Collecte des boîtes de Noël solidaires",
+        "publisher": "Ville de Paris",
+        "date": "2026-11-16",
+        "locator": "consignes de composition, calendrier et circuit de distribution"
+      }
+    ],
+    "family": "festif-solidaire"
+  }
+]

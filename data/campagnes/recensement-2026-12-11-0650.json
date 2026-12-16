@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Dompierre-sur-Besbre",
+    "code": "03102",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Dompierre-sur-Besbre",
+    "title": "Colis garnis des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés empêchés d’assister au repas du CCAS",
+    "note": "Le bulletin de décembre 2025 atteste qu’un colis garni a été remis aux aînés qui n’ont pas pu se déplacer pour le repas du 16 novembre. Le nombre remis et la composition détaillée ne sont pas donnés ; les bons alimentaires annuels relèvent d’une autre action.",
+    "sources": [
+      {
+        "url": "https://www.dompierre-sur-besbre.fr/wp-content/uploads/2026/02/Le-Ptit-Dompierrois-Decembre-2025-Web.pdf#page=5",
+        "title": "Le P’tit Dompierrois, décembre 2025",
+        "publisher": "Commune de Dompierre-sur-Besbre",
+        "date": "2025-12",
+        "locator": "Page 5 : compte rendu du repas du CCAS et remise effective des colis garnis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lewarde",
+    "code": "59345",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Lewarde",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 65 ans",
+    "note": "Le bulletin municipal de décembre confirme la remise. Le conseil municipal de juin identifie les colis comme alimentaires. Les 112 participants au goûter et les 500 inscrits au tableau budgétaire ne sont pas le nombre de colis remis.",
+    "sources": [
+      {
+        "url": "https://www.ville-lewarde.fr/wp-content/uploads/2025/12/Decembre-2025.pdf#page=1",
+        "title": "Les Nouvelles lewardoises, décembre 2025",
+        "publisher": "Commune de Lewarde",
+        "date": "2025-12",
+        "locator": "Remise page 1 ; nature alimentaire au compte rendu du 20 juin 2025 (page 8)."
+      }
+    ],
+    "canalRecherche": "bulletin et conseil municipal"
+  },
+  {
+    "city": "Tassin-la-Demi-Lune",
+    "code": "69244",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville de Tassin-la-Demi-Lune",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 674,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 85 ans et plus",
+    "note": "Le magazine municipal confirme 674 colis de produits gourmands issus des commerces locaux, remis durant la campagne de Noël 2024. Les 141 colis solidaires relèvent d’une opération différente.",
+    "sources": [
+      {
+        "url": "https://www.tassinlademilune.fr/images/lemag/n89.pdf#page=4",
+        "title": "Le Mag n° 89",
+        "publisher": "Ville de Tassin-la-Demi-Lune",
+        "date": "2025",
+        "locator": "Page 4 : 674 remises, distinctes de la campagne solidaire."
+      }
+    ],
+    "canalRecherche": "magazine municipal"
+  },
+  {
+    "city": "Tassin-la-Demi-Lune",
+    "code": "69244",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville de Tassin-la-Demi-Lune",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 85 ans et plus",
+    "note": "Le bilan municipal indique que plus de 630 colis gourmands ont été distribués aux aînés en décembre 2023, sans donner de total exact. Les produits venaient des commerces de proximité.",
+    "sources": [
+      {
+        "url": "https://www.tassinlademilune.fr/images/lemag/n84.pdf#page=5",
+        "title": "Le Mag n° 84",
+        "publisher": "Ville de Tassin-la-Demi-Lune",
+        "date": "2024",
+        "locator": "Page 5, retour du 12 décembre 2023 ; seuil de 630 dépassé."
+      }
+    ],
+    "canalRecherche": "magazine municipal"
+  },
+  {
+    "city": "Tassin-la-Demi-Lune",
+    "code": "69244",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville de Tassin-la-Demi-Lune",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 85 ans et plus",
+    "note": "Le bilan municipal confirme plus de 800 colis contenant des produits gourmands des commerces locaux distribués en décembre 2022, sans total exact. Le déjeuner de Noël à Beau Séjour est distinct.",
+    "sources": [
+      {
+        "url": "https://www.tassinlademilune.fr/images/lemag/n79.pdf#page=5",
+        "title": "Le Mag n° 79",
+        "publisher": "Ville de Tassin-la-Demi-Lune",
+        "date": "2023",
+        "locator": "Page 5, retour de décembre 2022 ; seuil de 800 dépassé."
+      }
+    ],
+    "canalRecherche": "magazine municipal"
+  }
+]

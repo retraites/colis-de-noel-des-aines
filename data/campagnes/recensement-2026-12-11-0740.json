@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Nancy",
+    "code": "54395",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Ville de Nancy et CCAS",
+    "title": "Colis de Saint-Nicolas des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 8096,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Nancy de plus de 69 ans",
+    "note": "Le compte administratif 2021 confirme 8 096 colis délivrés à domicile par La Poste. Le reportage de décembre décrit du miel, du chocolat, des brisures de bonbons et des biscuits. Les 9 100 colis prévus et les distributions en établissement ne sont pas ajoutés au chiffre des livraisons à domicile.",
+    "sources": [
+      {
+        "url": "https://www.nancy.fr/fileadmin/NAN/vie-municipale/Budget_de_la_ville/PDF/compte-administratif/2021-rapport-compte-administratif.pdf#page=21",
+        "title": "Compte administratif 2021, rapport de présentation",
+        "publisher": "Ville de Nancy",
+        "date": "2022",
+        "locator": "Page 21 : bilan postal. Composition confirmée par L’Est Républicain, 8 décembre 2021."
+      }
+    ],
+    "canalRecherche": "bilan municipal et presse locale"
+  },
+  {
+    "city": "Nancy",
+    "code": "54395",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Ville de Nancy et CCAS",
+    "title": "Colis de Saint-Nicolas des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 9000,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Nancy de plus de 68 ans",
+    "note": "Le bilan du CCAS indique près de 9 000 colis reçus en décembre 2020, distinguant colis pour personnes seules et pour couples. La presse locale décrit des douceurs de fabrication locale.",
+    "sources": [
+      {
+        "url": "https://www.nancy.fr/fileadmin/NAN/services/solidarite/PDF/ccas/2020-ccas-rapport-activite-web.pdf#page=80",
+        "title": "Rapport d’activité 2020 du CCAS",
+        "publisher": "Ville de Nancy et CCAS",
+        "date": "2021",
+        "locator": "Pages imprimées 158–159 : résultat indiqué en colis reçus. Composition corroborée par L’Est Républicain, 14 décembre 2020."
+      }
+    ],
+    "canalRecherche": "bilan du CCAS et presse locale"
+  },
+  {
+    "city": "Villers-Semeuse",
+    "code": "08480",
+    "dept": "08",
+    "region": "Grand Est",
+    "org": "CCAS de Villers-Semeuse",
+    "title": "Paniers festifs de fin d’année",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 128,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Villers-Semeuse",
+    "note": "Le CCAS a remis 128 paniers festifs en un après-midi. Les 409 bons d’achat ne sont pas inclus ; des retraits complémentaires étaient possibles. La photo du panier montre notamment des denrées en bocaux.",
+    "sources": [
+      {
+        "url": "https://www.villers-semeuse.fr/wp-content/uploads/2025/12/lettre-de-la-ville-decembre2025-web.pdf#page=3",
+        "title": "Lettre de la ville de décembre 2025",
+        "publisher": "Ville de Villers-Semeuse",
+        "date": "2025-12",
+        "locator": "Page 3 : décompte séparé des paniers et bons, et photo des produits du panier."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Villers-Semeuse",
+    "code": "08480",
+    "dept": "08",
+    "region": "Grand Est",
+    "org": "CCAS de Villers-Semeuse",
+    "title": "Paniers festifs de fin d’année",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 169,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Villers-Semeuse",
+    "note": "Le CCAS a remis 169 paniers festifs en un après-midi, distincts des 358 bons d’achat. Les retraits complémentaires ne sont pas chiffrés. Le bulletin illustre les paniers garnis.",
+    "sources": [
+      {
+        "url": "https://www.villers-semeuse.fr/wp-content/uploads/2024/12/lettre-de-la-ville-decembre2024.pdf#page=3",
+        "title": "Lettre de la ville de décembre 2024",
+        "publisher": "Ville de Villers-Semeuse",
+        "date": "2024-12",
+        "locator": "Page 3 : bilan des remises et photo des paniers garnis de produits conditionnés en bouteille ou en bocaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Villers-Semeuse",
+    "code": "08480",
+    "dept": "08",
+    "region": "Grand Est",
+    "org": "CCAS de Villers-Semeuse",
+    "title": "Paniers festifs de fin d’année",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 191,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Villers-Semeuse",
+    "note": "Le CCAS a remis 191 paniers festifs en une matinée, distincts des 329 bons d’achat. Les éventuels retraits complémentaires ne sont pas chiffrés.",
+    "sources": [
+      {
+        "url": "https://www.villers-semeuse.fr/wp-content/uploads/2023/12/lettre-de-la-ville-decembre2023.pdf#page=2",
+        "title": "Lettre de la ville de décembre 2023",
+        "publisher": "Ville de Villers-Semeuse",
+        "date": "2023-12",
+        "locator": "Page 2 : bilan des remises et photo d’un panier contenant des denrées."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

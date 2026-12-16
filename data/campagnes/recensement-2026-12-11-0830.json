@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Montberon",
+    "code": "31364",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Montberon",
+    "title": "Colis du repas de l’amitié",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans ne pouvant pas assister au repas",
+    "note": "Le bulletin municipal décrit les colis de produits de la boucherie Chez Hugo reçus par des aînés empêchés d’assister au repas du 9 mars 2025. Les 130 participants au repas ne sont pas un chiffre de remises.",
+    "sources": [
+      {
+        "url": "https://www.montberon.fr/wp-content/uploads/2025/06/MontberonINFOS_31_HIVER-2025_VWEB.pdf#page=4",
+        "title": "Montberon Infos n° 31",
+        "publisher": "Commune de Montberon",
+        "date": "2025",
+        "locator": "Page 4 : livraison constatée et origine des produits."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Évigny",
+    "code": "08160",
+    "dept": "08",
+    "region": "Grand Est",
+    "org": "Commune d’Évigny",
+    "title": "Colis du repas des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Participants au repas municipal des aînés de plus de 65 ans",
+    "note": "Après le repas du 10 décembre 2022, les convives sont repartis avec un colis de produits artisanaux et locaux, de chocolats et de champagne. Le bulletin mentionne une vingtaine de participants mais ne donne pas de total distinct de colis.",
+    "sources": [
+      {
+        "url": "https://evigny.fr/images/Evigny/Bulletins/Bulletin%20Evigny%202022.pdf#page=19",
+        "title": "Bulletin municipal Évigny 2022",
+        "publisher": "Commune d’Évigny",
+        "date": "2022",
+        "locator": "Page 19 : date, attribution municipale, nature des produits et remise aux convives."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Coincy",
+    "code": "57145",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune de Coincy",
+    "title": "Colis gourmands de fin d’année aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 56,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Coincy en Moselle de 65 ans et plus",
+    "note": "Le bulletin municipal indique 29 colis pour couples et 27 pour personnes seules, garnis de douceurs et denrées festives. Les cartes-cadeaux remises aux enfants relèvent d’une opération séparée.",
+    "sources": [
+      {
+        "url": "https://mairie-de-coincy.e-monsite.com/medias/files/bulletin-coincy-decembre-2023-pages-5-et-6-finale.pdf#page=2",
+        "title": "Bulletin de Coincy de décembre 2023",
+        "publisher": "Commune de Coincy (57)",
+        "date": "2023-12",
+        "locator": "Page imprimée 6 : 29 couples et 27 personnes seules. Le RPI d’Ogy-Montoy-Flanville identifie Coincy en Moselle, pas Coincy dans l’Aisne."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Philbert-de-Bouaine",
+    "code": "85262",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "CCAS et commune de Saint-Philbert-de-Bouaine",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 175,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Saint-Philbert-de-Bouaine",
+    "note": "Le magazine municipal confirme 175 colis remis en 2025, au Petit Village puis à la résidence Les Glycines. Le colis réunissait des produits locaux et, cette année, une petite plante. Les 46 résidents de la résidence ne sont pas ajoutés au total.",
+    "sources": [
+      {
+        "url": "https://www.saintphilbertdebouaine.fr/wp-content/uploads/sites/11/2026/02/WEB-_MI_JANV-26.pdf#page=10",
+        "title": "MAG’Infos n° 84, janvier 2026",
+        "publisher": "Commune de Saint-Philbert-de-Bouaine",
+        "date": "2026-01",
+        "locator": "Page 10 : cinquième édition, nature du colis et bilan de 175 remises."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Philbert-de-Bouaine",
+    "code": "85262",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "CCAS et commune de Saint-Philbert-de-Bouaine",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 173,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Saint-Philbert-de-Bouaine",
+    "note": "L’édition 2024 a donné lieu à 173 remises de colis composés de produits locaux. Le chiffre est celui du bilan général, sans ajouter les 46 résidents des Glycines déjà concernés par la remise de l’après-midi.",
+    "sources": [
+      {
+        "url": "https://www.saintphilbertdebouaine.fr/wp-content/uploads/sites/11/2025/02/WEB-_MI_JANV-25.pdf#page=5",
+        "title": "MAG’Infos n° 80, janvier 2025",
+        "publisher": "Commune de Saint-Philbert-de-Bouaine",
+        "date": "2025-01",
+        "locator": "Page 5 : quatrième édition, nature du colis et bilan de 173 remises."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

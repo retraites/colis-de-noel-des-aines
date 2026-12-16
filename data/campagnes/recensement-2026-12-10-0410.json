@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Lapeyrouse-Mornay",
+    "code": "26155",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Lapeyrouse-Mornay",
+    "title": "Colis de produits locaux des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus n’ayant pu assister au repas",
+    "note": "Le bulletin de janvier 2023 confirme que les élus ont livré à domicile des colis de produits locaux, notamment du miel, de la confiture et du jus de pomme. Le nombre remis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://mairie-lapeyrousemornay.fr/wp-content/uploads/sites/202/2019/01/Lien-lapeyrous-2023_01_Web_compressed.pdf#page=17",
+        "title": "Le Lien lapeyrous, janvier 2023",
+        "publisher": "Commune de Lapeyrouse-Mornay",
+        "date": null,
+        "locator": "Page 17, rubrique Colis aux aînés : remise à domicile et composition."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Sin-le-Noble",
+    "code": "59569",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Sin-le-Noble",
+    "title": "Colis gastronomiques pour les absents du banquet",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés empêchés pour raisons de santé",
+    "note": "Le bilan 2023 du CCAS rapporte que 201 personnes ont reçu un colis gastronomique faute de pouvoir assister au banquet des aînés. Les 332 convives ne sont pas inclus ; la source présente un nombre de bénéficiaires, pas un décompte séparé des unités.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/14f79e70daed9bd6291fe536a53a5bd6",
+        "title": "Conseil municipal du 27 mai 2024",
+        "publisher": "Ville de Sin-le-Noble",
+        "date": "2024-05-27",
+        "locator": "Bilan 2023 du CCAS : bénéficiaires ayant effectivement reçu le colis."
+      }
+    ],
+    "canalRecherche": "PV municipal"
+  },
+  {
+    "city": "Bannalec",
+    "code": "29004",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Bannalec",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 450,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans",
+    "note": "Le bulletin de janvier 2024 rapporte 450 colis de Noël distribués fin décembre 2023. Le contenu comprenait notamment café, chocolats et gâteaux. Le bulletin mentionne aussi des acheminements en établissement, non ajoutés au chiffre de 450.",
+    "sources": [
+      {
+        "url": "https://www.bannalec.fr/medias/2024/02/BM_janvier-3.pdf#page=5",
+        "title": "Magazine municipal, janvier 2024",
+        "publisher": "Commune de Bannalec",
+        "date": null,
+        "locator": "Page 5 : produits festifs et nombre de colis effectivement distribués."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Bannalec",
+    "code": "29004",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Bannalec",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans",
+    "note": "Au moins 60 colis avec café, chocolats et gâteaux ont effectivement été remis à l’Ehpad Les Genêts. Des livraisons à domicile et dans d’autres établissements étaient également engagées, sans total final confirmé pour l’ensemble de la campagne.",
+    "sources": [
+      {
+        "url": "https://www.bannalec.fr/actualites/distribution-des-colis-de-noel-a-lehpad-les-genets/",
+        "title": "Distribution des colis de Noël à l’Ehpad Les Genêts",
+        "publisher": "Commune de Bannalec",
+        "date": "2024-12-19",
+        "locator": "Retour municipal sur la remise effective aux Genêts ; le total de campagne n’est pas établi."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Clapiers",
+    "code": "34077",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "Point de solidarité alimentaire du CCAS de Clapiers",
+    "title": "Colis du Point de solidarité alimentaire",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers en difficulté admis par le CCAS",
+    "note": "Le bulletin municipal de 2024 confirme que le point de solidarité alimentaire du CCAS distribue des colis alimentaires chaque vendredi soir. Le rapport ne donne pas de total annuel.",
+    "sources": [
+      {
+        "url": "https://www.ville-clapiers.fr/download/Publications/Clap_infos/ci_n%C2%B087_juin-juillet.pdf#page=8",
+        "title": "Clap’Infos, n° 87 (juin-juillet 2024)",
+        "publisher": "Ville de Clapiers",
+        "date": null,
+        "locator": "Page 8 : remise régulière de colis alimentaires par le dispositif du CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

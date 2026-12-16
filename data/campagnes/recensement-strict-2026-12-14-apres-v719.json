@@ -1,0 +1,164 @@
+[
+  {
+    "city": "Conques-sur-Orbiel",
+    "code": "11099",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "CCAS de Conques-sur-Orbiel",
+    "title": "Colis gourmands de fin d’année remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; la commission sociale cite les 80 ans et plus au 31 décembre pour l’opération récurrente, sans redonner le seuil dans le bilan 2021.",
+    "note": "Le bilan communiqué par l’adjointe évoque près de 132 colis gourmands remis en 2021 ; le chiffre n’est pas saisi comme exact. Le compte rendu de la commission sociale identifie l’opération annuelle comme celle des fêtes de fin d’année. La préparation annoncée pour 2022 est distincte.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2022/12/06/loperation-colis-gourmand-pour-les-aines-renouvelee-a-conques-sur-orbiel-10849647.php",
+        "title": "L’opération Colis gourmand pour les aînés renouvelée à Conques-sur-Orbiel",
+        "publisher": "La Dépêche du Midi",
+        "date": "2022-12-06",
+        "locator": "Entretien avec l’adjointe chargée du social : bilan de la campagne 2021."
+      },
+      {
+        "url": "https://www.ladepeche.fr/2023/09/21/la-commission-sociale-fait-le-point-sur-la-canicule-a-conques-sur-orbiel-11467985.php",
+        "title": "La commission sociale fait le point sur la canicule à Conques-sur-Orbiel",
+        "publisher": "La Dépêche du Midi",
+        "locator": "Second point à l’ordre du jour, fêtes de fin d’année pour les séniors.",
+        "date": "2023-09-21"
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Plachy-Buyon",
+    "code": "80627",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Plachy-Buyon",
+    "title": "Paniers gourmands de Noël remis aux aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 42,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes seules et couples de plus de 75 ans de la commune.",
+    "note": "Le CCAS indique une remise de paniers gourmands à 27 personnes seules et 15 couples, soit 42 paniers pour ce groupe. Le bulletin mentionne séparément une corbeille pour les personnes en maison de retraite, sans en préciser le nombre ; ces corbeilles ne sont pas incluses.",
+    "sources": [
+      {
+        "url": "https://www.plachy-buyon.fr/wp-content/uploads/2026/02/Le-lien-n%C2%B044-janvier-2018.pdf#page=41",
+        "title": "Le Lien n° 44, janvier 2018",
+        "publisher": "Commune de Plachy-Buyon",
+        "date": null,
+        "locator": "PDF p. 41, bilan du 16 décembre 2017 ; page et photo contrôlées."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Orches",
+    "code": "86182",
+    "dept": "86",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune d’Orches",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 70 ans et plus.",
+    "note": "Le conseil municipal a distribué les colis le 16 décembre 2023. Les photographies de la commune montrent les produits alimentaires dans les coffrets ouverts. La commune n’indique pas de nombre.",
+    "sources": [
+      {
+        "url": "https://www.orches.fr/colis-noel-2023",
+        "title": "Colis Noël 2023",
+        "publisher": "Commune d’Orches",
+        "date": null,
+        "locator": "Article municipal et photographies des coffrets ouverts."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Le Coudray-sur-Thelle",
+    "code": "60165",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Commune du Coudray-sur-Thelle",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; âge minimal non renseigné pour ce millésime.",
+    "note": "Le billet municipal confirme la remise d’un colis gourmand aux aînés le 17 décembre. Les cadeaux des enfants sont distincts et ne sont pas comptés. Nombre non publié.",
+    "sources": [
+      {
+        "url": "https://www.lecoudraysurthelle.fr/spectacle-de-noel-du-17-decembre-2023/",
+        "title": "Spectacle de Noël du 17 décembre 2023",
+        "publisher": "Commune du Coudray-sur-Thelle",
+        "date": "2023-12-18",
+        "locator": "Compte rendu municipal, dernier paragraphe."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Le Coudray-sur-Thelle",
+    "code": "60165",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Commune du Coudray-sur-Thelle",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés présents au goûter de Noël ; la commune propose le portage ou retrait aux plus de 70 ans absents.",
+    "note": "Le billet municipal atteste la remise des colis gourmands aux aînés présents. Ne compte pas les absents à qui la mairie propose une remise ultérieure, ni les cadeaux des enfants. Nombre non publié.",
+    "sources": [
+      {
+        "url": "https://www.lecoudraysurthelle.fr/larbre-de-noel-du-13-decembre-2025/",
+        "title": "L’arbre de Noël du 13 décembre 2025",
+        "publisher": "Commune du Coudray-sur-Thelle",
+        "date": null,
+        "locator": "Compte rendu municipal, passage sur le goûter de Noël des anciens."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

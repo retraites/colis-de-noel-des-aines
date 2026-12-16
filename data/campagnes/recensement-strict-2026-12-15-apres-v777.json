@@ -1,0 +1,33 @@
+[
+  {
+    "city": "Moussoulens",
+    "code": "11259",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune de Moussoulens",
+    "title": "Paniers gourmands de fin d’année remis aux aînés",
+    "year": 2010,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus.",
+    "note": "Le retour de janvier 2011 décrit les paniers gourmands de fin 2010 distribués par le service technique municipal. L’article indique 21 couples et 62 personnes seules bénéficiaires ; il ne donne pas un décompte distinct des paniers ni le jour de remise.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2011/01/12/987648-moussoulens-les-septuagenaires-a-l-honneur.html",
+        "title": "Moussoulens. Les septuagénaires à l’honneur",
+        "publisher": "La Dépêche du Midi",
+        "date": "2011-01-12",
+        "locator": "Retour sur la distribution des paniers gourmands de fin d’année aux septuagénaires et plus."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  }
+]

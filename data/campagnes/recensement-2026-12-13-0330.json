@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Labergement-Sainte-Marie",
+    "code": "25320",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Labergement-Sainte-Marie",
+    "title": "Paniers garnis des fêtes pour les aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 75,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Le bulletin de l’hiver 2025–2026 indique que la municipalité a offert 75 paniers garnis aux habitants de plus de 75 ans pour les fêtes. Le total est formulé au passé, pas comme un objectif ni un nombre d’inscrits.",
+    "sources": [
+      {
+        "url": "https://www.labergement-sainte-marie.fr/mod_turbolead/upload/media/documents/bulletins-municipaux/BMLSM12.pdf#page=2",
+        "title": "Bulletin municipal n°12, hiver 2025–2026, p. 2",
+        "publisher": "Commune de Labergement-Sainte-Marie",
+        "date": null,
+        "locator": "Le bulletin municipal rapporte 75 paniers garnis offerts."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Clermont-en-Argonne",
+    "code": "55117",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune de Clermont-en-Argonne",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Clermont et des communes associées",
+    "note": "Le reportage relate la distribution d’un colis gourmand le samedi 11 décembre 2021 par des bénévoles, pour les aînés de Clermont et des communes associées. Ce n’est pas le repas annoncé pour janvier. Aucun nombre de colis indiqué.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/culture-loisirs/2021/12/13/des-colis-pour-les-aines",
+        "title": "Des colis pour les aînés",
+        "publisher": "L’Est Républicain",
+        "date": "2021-12-13",
+        "locator": "Compte rendu daté, attestant des remises et du caractère alimentaire du colis."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Clermont-en-Argonne",
+    "code": "55117",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune de Clermont-en-Argonne",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Clermont et des communes associées",
+    "note": "Le reportage du 25 décembre décrit la tournée du samedi 21 décembre 2024 par les bénévoles et les élus pour remettre des colis garnis de délices aux aînés. Une seule opération communale ; pas de total indiqué.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/politique/2024/12/25/les-aines-gates-par-la-municipalite",
+        "title": "Les aînés gâtés par la municipalité",
+        "publisher": "L’Est Républicain",
+        "date": "2024-12-25",
+        "locator": "Compte rendu daté, attestant des remises et du caractère alimentaire du colis."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Saint-Martin-de-Hinx",
+    "code": "40272",
+    "dept": "40",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Saint-Martin-de-Hinx",
+    "title": "Colis de Noël de produits locaux pour les aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La Gazette de décembre 2023 indique que le CCAS, les élus et des bénévoles ont rendu visite aux aînés le 8 décembre pour leur offrir un colis de Noël composé de produits locaux. Le repas de l’association du 16 décembre est distinct. Pas de total publié.",
+    "sources": [
+      {
+        "url": "https://www.saintmartindehinx.fr/userfile/fichier-telechargement/1703938073-Gazette-N43---Decembre-2023.pdf#page=3",
+        "title": "La Gazette n°43, décembre 2023, p. 3",
+        "publisher": "Commune de Saint-Martin-de-Hinx",
+        "date": "2023-12-30",
+        "locator": "Compte rendu daté, attestant des remises et du caractère alimentaire du colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Martin-de-Hinx",
+    "code": "40272",
+    "dept": "40",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Saint-Martin-de-Hinx",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus",
+    "note": "La Gazette de décembre 2021 relate les tournées du samedi 11 décembre par six équipes, pour remettre un colis à déguster à tous les habitants de 75 ans ou plus. Le nombre d’équipes et de bénévoles n’est pas un nombre de colis ; aucun total de remises publié.",
+    "sources": [
+      {
+        "url": "https://www.saintmartindehinx.fr/userfile/fichier-telechargement/1642402558-Gazette-N19---Decembre-2021.pdf#page=4",
+        "title": "La Gazette n°19, décembre 2021, p. 4",
+        "publisher": "Commune de Saint-Martin-de-Hinx",
+        "date": null,
+        "locator": "Compte rendu daté, attestant des remises et du caractère alimentaire du colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

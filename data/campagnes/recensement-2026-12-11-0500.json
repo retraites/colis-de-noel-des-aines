@@ -1,0 +1,165 @@
+[
+  {
+    "city": "Fublaines",
+    "code": "77199",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Fublaines",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 67 ans et plus",
+    "note": "Le bulletin municipal confirme que la maire et ses adjoints ont distribué les colis gourmands le 22 décembre 2020, en remplacement du repas annulé. Le bulletin précise que tous les destinataires n’avaient pas reçu leur colis ; aucun total de remises n’est donné.",
+    "sources": [
+      {
+        "url": "https://www.fublaines.fr/ad_attachment/BM/_bulletin%20janvier%20bon%20%281%29.pdf#page=3",
+        "title": "Bulletin municipal de Fublaines, janvier 2021",
+        "publisher": "Commune de Fublaines",
+        "date": "2021-01",
+        "locator": "Page 3, distribution confirmée et remise non exhaustive."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Vauchamps",
+    "code": "51596",
+    "dept": "51",
+    "region": "Grand Est",
+    "org": "Commune de Vauchamps (Marne)",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 69,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 67 ans",
+    "note": "Le bulletin intercommunal rapporte que les conseillers ont visité 69 aînés le 17 décembre 2022 et que chacun a reçu le colis gourmand qui lui était destiné.",
+    "sources": [
+      {
+        "url": "https://www.cc-briechampenoise.fr/wp-content/uploads/2023/02/bulletin-intercommunal-n%C2%B027.pdf#page=9",
+        "title": "Bulletin intercommunal de la Brie Champenoise n°27",
+        "publisher": "Communauté de communes de la Brie Champenoise",
+        "date": null,
+        "locator": "Rubrique Vauchamps, 69 personnes ayant chacune bénéficié du colis qui leur était destiné."
+      }
+    ],
+    "canalRecherche": "bulletin intercommunal"
+  },
+  {
+    "city": "Boissettes",
+    "code": "77038",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Boissettes",
+    "title": "Colis gourmands de Noël des aînés remis lors des vœux",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 50,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Boissettes",
+    "note": "Le journal communal rapporte la distribution d’une cinquantaine de colis gourmands lors de la cérémonie des vœux du 5 janvier 2025, garnis auprès de la cueillette de Voisenon par le CCAS. Le CCAS qualifie explicitement cette remise annuelle de janvier de colis de Noël.",
+    "sources": [
+      {
+        "url": "https://boissettes.fr/sites/boissettes.fr/files/media/downloads/journal-ndeg126.pdf#page=6",
+        "title": "Le Journal de Boissettes n°126",
+        "publisher": "Commune de Boissettes",
+        "date": null,
+        "locator": "Page 6, compte rendu des vœux et chiffre approximatif."
+      },
+      {
+        "url": "https://www.boissettes.fr/fr/ccas",
+        "title": "Le colis de Noël, page du CCAS",
+        "publisher": "Commune de Boissettes",
+        "date": null,
+        "locator": "Rubrique officielle : colis gourmand pour les personnes âgées de 70 ans et plus, distribué chaque année lors des vœux en janvier."
+      }
+    ],
+    "canalRecherche": "bulletin municipal",
+    "id": "77038-2025-colis-gourmands-des-vux-aux-aines"
+  },
+  {
+    "city": "Satolas-et-Bonce",
+    "code": "38475",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Satolas-et-Bonce",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 119,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans",
+    "note": "La responsable du CCAS confirme au quotidien que 119 colis de douceurs salées et sucrées ont été remis quelques jours avant Noël 2025.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2025/12/29/le-ccas-a-remis-119-colis-pour-les-fetes-aux-aines-de-la-commune",
+        "title": "Le CCAS a remis 119 colis pour les fêtes aux aînés de la commune",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-29",
+        "locator": "Témoignage direct de la responsable du CCAS sur les colis effectivement remis."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Saint-Trivier-sur-Moignans",
+    "code": "01389",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Saint-Trivier-sur-Moignans",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 59,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le Progrès confirme que les élus et le CCAS ont distribué 59 colis garnis le samedi matin 11 décembre 2021. La liste des produits n’est pas détaillée dans la partie accessible.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/politique/2021/12/12/59-colis-garnis-du-ccas-distribues-aux-seniors-de-la-commune",
+        "title": "59 colis garnis du CCAS distribués aux seniors de la commune",
+        "publisher": "Le Progrès",
+        "date": "2021-12-12",
+        "locator": "Titre, légende et extrait de l’édition du 12 décembre : 59 colis garnis remis."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

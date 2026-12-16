@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Pirae",
+    "code": "98736",
+    "dept": "987",
+    "region": "Polynésie française",
+    "org": "Ville de Pirae",
+    "title": "Paniers solidaires de première nécessité",
+    "year": 2021,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 50,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "34 familles de Pirae",
+    "note": "Le 5 février 2021, l’adjoint et des élus des quartiers ont remis environ cinquante paniers à 34 familles. Ils contenaient des produits alimentaires de base, dont des conserves et du poulet, ainsi que quelques produits d’hygiène. La Fondation Anavai a soutenu et financé l’opération par une collecte, sans être substituée aux élus pour la remise.",
+    "sources": [
+      {
+        "url": "https://www.tahiti-infos.com/50-paniers-garnis-distribues-a-34-familles-de-Pirae_a198118.html",
+        "title": "50 paniers garnis distribués à 34 familles de Pirae",
+        "publisher": "Tahiti Infos",
+        "date": "2021-02-05",
+        "locator": "Compte rendu et composition des paniers"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Sorbey",
+    "code": "55495",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Mairie de Sorbey",
+    "title": "Paniers de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "La presse locale confirme que l’équipe municipale a distribué des paniers garnis de produits meusiens en décembre 2020, en remplacement du repas des aînés. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/culture-loisirs/2020/12/20/la-commune-distribue-des-paniers-garnis-100-meusien-aux-aines",
+        "title": "La commune distribue des paniers garnis 100 % meusien aux aînés",
+        "publisher": "L’Est Républicain",
+        "date": "2020-12-20",
+        "locator": "Article du 20 décembre, remise effective"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Naintré",
+    "code": "86174",
+    "dept": "86",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Mairie de Naintré",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 554,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 75 ans et plus",
+    "note": "Le bulletin municipal de janvier 2024 indique que les élus avaient déjà distribué 554 colis de produits alimentaires locaux pour Noël 2023. Les 732 désignent la population de 75 ans et plus, non le nombre de colis. Le retrait restant possible, 554 est le chiffre constaté au moment du bulletin.",
+    "sources": [
+      {
+        "url": "https://www.naintre.fr/documents/1199548/1251372/NI98_dec.pdf/4ea7e45a-e788-58b3-e6df-174327cd751a?t=1703764087307#page=9",
+        "title": "Naintré Info n°98, janvier 2024",
+        "publisher": "Ville de Naintré",
+        "date": null,
+        "locator": "Page 9, « Nos aînés vont être gâtés »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Villejuif",
+    "code": "94076",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "Ville de Villejuif",
+    "title": "Paniers solidaires de fruits et légumes",
+    "year": 2023,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles villejuifoises aux revenus modestes",
+    "note": "Le rapport municipal documente une première livraison le 7 novembre et un rythme de 26 paniers par semaine. Plus de 60 familles distinctes en ont bénéficié en 2023. Le total de paniers remis durant l’année n’est pas publié. La ferme est située dans l’Yonne, mais c’est Villejuif qui organise l’aide.",
+    "sources": [
+      {
+        "url": "https://www.villejuif.fr/fileadmin/www.ville-villejuif.fr/MEDIA/Kiosque/Cadre_de_vie/rapport_developpement_durable_2023.pdf#page=4",
+        "title": "Rapport de développement durable 2023",
+        "publisher": "Ville de Villejuif",
+        "date": null,
+        "locator": "Pages 4–5, « Alimentation durable »"
+      }
+    ],
+    "canalRecherche": "rapport municipal"
+  },
+  {
+    "city": "Miserey-Salines",
+    "code": "25381",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Mairie de Miserey-Salines",
+    "title": "Colis gourmands des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus",
+    "note": "Le bulletin 2021 revient sur la distribution dont ont bénéficié les aînés en remplacement du repas. Le bulletin 2022 corrobore la remise lors des deux exercices 2020 et 2021 ; cette fiche ne concerne que 2020. Aucun décompte de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/bcdd891d5c7ce6e8e7b1157ee425a5b6",
+        "title": "Bulletin municipal 2021",
+        "publisher": "Commune de Miserey-Salines",
+        "date": null,
+        "locator": "Rubrique « Communication », corroborée par le bulletin 2022 : https://politique.pappers.fr/commune/document/59fd3818814971d231c3cd7b5f1a6930"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

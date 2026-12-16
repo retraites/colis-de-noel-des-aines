@@ -1,0 +1,188 @@
+[
+  {
+    "city": "Pédernec",
+    "code": "22164",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune et CCAS de Pédernec",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 180,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 75 ans et plus.",
+    "note": "Pour Noël 2023, près de 180 colis ont été remis aux personnes âgées de 75 ans et plus par les élus et le CCAS, avec café, pain d’épices, vin et miel. La serviette était un accessoire. Aucun jour précis attesté.",
+    "sources": [
+      {
+        "url": "https://www.pedernec.fr/images/mesimages/Bulletins_municipaux/Bulletin-80-janvier-2024.pdf#page=5",
+        "title": "Keleier Pederneg n° 80, Colis de Noël",
+        "publisher": "Commune de Pédernec",
+        "date": "2024-01",
+        "locator": "PDF p. 5"
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Barjac",
+    "code": "30029",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "CCAS de Barjac",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2001,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 95,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 75 ans qui n’ont pas participé au repas des aînés.",
+    "note": "À Noël 2001, le CCAS a remis 95 colis garnis aux personnes de plus de 75 ans qui n’avaient pas participé au repas des aînés. La revue mentionne friandises, rillettes de volaille locales et vin ; le repas et le goûter en maison de retraite sont des opérations distinctes.",
+    "sources": [
+      {
+        "url": "https://www.barjac.fr/app/download/14327121532/rmbarjac2001.pdf?t=1594042156#page=20",
+        "title": "Revue municipale de Barjac 2001, Activité Centre Communal d’Action Sociale, Colis de Noël",
+        "publisher": "Commune de Barjac",
+        "date": null,
+        "locator": "PDF p. 20 (p. 18 imprimée)."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Le Gua",
+    "code": "38187",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS du Gua",
+    "title": "Colis alimentaires de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 160,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 75 ans non présents au repas des Têtes blanches.",
+    "note": "Le 12 décembre 2026, 160 colis salés ou sucrés ont été remis par les élus, le CCAS et des bénévoles aux plus de 75 ans qui n’avaient pas participé au repas des Têtes blanches. La version sucrée concernait les personnes en Ehpad. Le chiffre est global, pas par catégorie.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2026/12/13/cette-annee-160-colis-de-noel-ont-ete-distribues-aux-aines-de-la-commune",
+        "title": "Le Gua. Cette année, 160 colis de Noël ont été distribués aux aînés de la commune",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2026-12-13",
+        "locator": "corps de l’article original en accès libre (HTTP 200, paragraphe des 160 remises)"
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Danjoutin",
+    "code": "90032",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Danjoutin",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 140,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 75 ans.",
+    "note": "140 colis ont été remis le 5 décembre aux plus de 75 ans. La photo municipale des coffrets ouverts montre des produits alimentaires emballés et des bouteilles. La soixantaine de remises à domicile restant prévue n’est ni ajoutée ni attestée ; la collation n’est pas assimilée au panier.",
+    "sources": [
+      {
+        "url": "https://www.mairiedanjoutin.fr/2026/12/09/colis-de-noel-un-moment-chaleureux-pour-les-aines-de-danjoutin/",
+        "title": "Colis de Noël : un moment chaleureux pour les aînés de Danjoutin",
+        "publisher": "Commune de Danjoutin",
+        "date": "2026-12-09",
+        "locator": "rubrique « 140 colis distribués » et photo municipale avec deux coffrets rouges ouverts sur une table"
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Vagnas",
+    "code": "07328",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Vagnas et commission d’action sociale",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne participant pas au repas de Noël.",
+    "note": "Après le repas du 4 décembre, les colis de Noël garnis ont été distribués à domicile pendant le week-end du 5 et 6 décembre aux aînés absents du repas, formats individuel et couple. Photo de la commission : bocaux, bouteilles et denrées emballées dans les paniers. Quantité non publiée.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2026/12/09/repas-ou-colis-de-noel-les-aines-ont-ete-gates",
+        "title": "Vagnas. Repas ou colis de Noël : les aînés ont été gâtés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2026-12-09",
+        "locator": "corps de l’article ouvert et photo de la préparation des colis, crédit de la commission d’action sociale"
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Saint-Marc-à-Frongier",
+    "code": "23211",
+    "dept": "23",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Saint-Marc-à-Frongier",
+    "title": "Colis garnis de fin d’année remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 80 ans ne pouvant pas se déplacer pour le repas de fin d’année.",
+    "note": "À la fin de 2022, les conseillers de secteur ont rendu visite aux habitants de plus de 80 ans qui ne pouvaient pas se déplacer pour le repas de fin d’année et leur ont remis un colis garni de produits locaux. Le repas a réuni 65 convives hors conseil municipal ; ce chiffre ne décompte pas les colis.",
+    "sources": [
+      {
+        "url": "https://saint-marc-a-frongier.fr/wp-content/uploads/2023/01/Bulletin-janvier-2023.pdf#page=3",
+        "title": "Bulletin municipal de Saint-Marc-à-Frongier, janvier 2023 : repas de fin d’année",
+        "publisher": "Commune de Saint-Marc-à-Frongier",
+        "date": "2023-01",
+        "locator": "Page 3, rubrique sur le repas de fin d’année : visite et remise de produits locaux. Le bilan en ouverture recoupe 2022."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

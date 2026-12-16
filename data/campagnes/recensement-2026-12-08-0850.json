@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Étampes",
+    "code": "91223",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS d’Étampes, avec le soutien de la Croix-Rouge française",
+    "title": "Paniers solidaires à l’EPPVS",
+    "year": 2023,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Public accueilli à l’EPPVS",
+    "note": "Le bulletin municipal indique plus de cent paniers alimentaires remis le 11 octobre, sans donner de total exact. La Ville et son CCAS ont organisé l’opération dans le cadre d’un appel à projets régional.",
+    "sources": [
+      {
+        "url": "https://www.mairie-etampes.fr/wp-content/uploads/2023/10/Etampes-info-n%C2%B0-1288-BD.pdf#page=3",
+        "title": "Étampes Info n°1288, Distribution de paniers alimentaires de la Région",
+        "publisher": "Mairie d’Étampes",
+        "date": "2023-10-20",
+        "locator": "Le bulletin du 20 octobre confirme la distribution de paniers alimentaires le 11 octobre 2023."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Esbly",
+    "code": "77171",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS d’Esbly",
+    "title": "Colis de Noël des seniors",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 430,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants inscrits de plus de 65 ans",
+    "note": "La Ville compte 230 coffrets individuels et 200 coffrets pour couples, soit 430 coffrets distribués. Le repas festif est une opération distincte.",
+    "sources": [
+      {
+        "url": "https://www.esbly.fr/actualite/colis-de-noel-et-repas-festif-pour-les-seniors-esblygeois/",
+        "title": "Colis de Noël et repas festif pour les seniors esblygeois",
+        "publisher": "Ville d’Esbly",
+        "date": null,
+        "locator": "Le bilan municipal de décembre 2026 confirme 430 coffrets de Noël remis aux seniors inscrits."
+      }
+    ],
+    "canalRecherche": "bilan municipal"
+  },
+  {
+    "city": "Étampes",
+    "code": "91223",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS d’Étampes",
+    "title": "Colis douceur des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 65 ans et plus percevant l’ASPA, et résidents de Clairefontaine",
+    "note": "Tournée à domicile le 14 décembre et remise à Clairefontaine le 16. Le bulletin mentionne 50 colis répartis entre les binômes de la tournée sans en faire le total des deux remises.",
+    "sources": [
+      {
+        "url": "https://www.mairie-etampes.fr/wp-content/uploads/2024/12/Etampes-info-n%C2%B0-1313-BD.pdf#page=8",
+        "title": "Étampes Info n°1313, Pour les aînés",
+        "publisher": "Ville d’Étampes",
+        "date": "2024-12",
+        "locator": "Page 8 : le bulletin relate la remise de colis douceur les 14 et 16 décembre 2024."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Mandres-les-Roses",
+    "code": "94047",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "CCAS de Mandres-les-Roses",
+    "title": "Coffrets gourmands des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 320,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le bulletin municipal confirme 320 coffrets remis à la salle de la Bergerie les 1er et 2 décembre.",
+    "sources": [
+      {
+        "url": "https://www.mandreslesroses.fr/wp-content/uploads/2026/01/Mandrinfo-numero-121.pdf#page=6",
+        "title": "Mandr’Info n°121, Remise des coffrets gourmands",
+        "publisher": "Mairie de Mandres-les-Roses",
+        "date": "2026-01",
+        "locator": "Page 6 : 320 colis de produits du terroir ont été distribués en décembre 2025."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Albigny-sur-Saône",
+    "code": "69003",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS d’Albigny-sur-Saône",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans n’ayant pas participé à l’après-midi festif",
+    "note": "Le bulletin revient sur les remises de décembre aux personnes n’ayant pas participé à la fête du 30 novembre. Pas de quantité indiquée.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/881f53e4beb982b0c00779524e4acfa3",
+        "title": "Bulletin municipal n°68, hiver 2025, Vie du CCAS",
+        "publisher": "Mairie d’Albigny-sur-Saône",
+        "date": "2025",
+        "locator": "Page 11 : le CCAS a distribué un colis gourmand en décembre 2024 aux aînés non présents à la fête."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Beauvoir-sur-Mer",
+    "code": "85018",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Beauvoir-sur-Mer",
+    "title": "Colis gourmets de Noël",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 390,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 75 ans et plus choisissant le colis.",
+    "note": "Les 228 convives attendus au repas ne font pas partie du nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.mairie-beauvoirsurmer.fr/media/aluette-171-bd.pdf#page=8",
+        "title": "L’Aluette n° 171, janvier 2024",
+        "publisher": "Commune de Beauvoir-sur-Mer",
+        "date": null,
+        "locator": "p. 8 : le bulletin indique 390 colis gourmets distribués."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Rosières-près-Troyes",
+    "code": "10325",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Rosières-près-Troyes",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Rosières-près-Troyes.",
+    "note": "Remis en salle, à la résidence Sainte-Madeleine et à domicile. Le bulletin mentionne plus de 500 habitants, pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.commune-rosieres10.fr/wp-content/uploads/2026/01/CAILLOTIN121_324p-210x287-130.pdf#page=24",
+        "title": "Le Caillotin n° 121, janvier 2026",
+        "publisher": "Commune de Rosières-près-Troyes",
+        "date": null,
+        "locator": "p. 23 (p. 24 du PDF) : bilan des remises et description des produits locaux."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Cyprien",
+    "code": "42211",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Saint-Cyprien",
+    "title": "Boîtes de chocolats pour les aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 125,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants du Saint-Cyprien ligérien âgés de plus de 73 ans.",
+    "note": "Les bénéficiaires ont choisi les chocolats plutôt qu’un repas prévu en avril 2026. La remise a lieu en décembre 2025.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2025/12/17/125-boites-de-chocolats-distribuees-aux-aines",
+        "title": "125 boîtes de chocolats distribuées aux aînés",
+        "publisher": "Le Progrès",
+        "date": "2025-12-17",
+        "locator": "L’article confirme les retraits en mairie par les 125 personnes qui ont choisi les chocolats."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Serris",
+    "code": "77449",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Serris",
+    "title": "Colis gourmands des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Serris.",
+    "note": "Le bulletin confirme la remise de colis gourmands et mentionne séparément un repas-spectacle et une remise de chocolats en EHPAD.",
+    "sources": [
+      {
+        "url": "https://www.serris.fr/fileadmin/0-PUBLICATIONS/Serrissien128.pdf#page=20",
+        "title": "Le Serrissien n° 128, janvier 2025",
+        "publisher": "Commune de Serris",
+        "date": null,
+        "locator": "p. 20 : bilan des festivités de décembre 2024, colis pour les aînés."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Just-la-Pendue",
+    "code": "42249",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Saint-Just-la-Pendue",
+    "title": "Colis garnis de fin d’année remis à domicile",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans ne pouvant assister au repas",
+    "note": "Le 20 décembre 2025, les élus et le CCAS ont livré les colis garnis de produits locaux. Le bulletin mentionne aussi une distribution en établissement, sans préciser que sa composition est identique.",
+    "sources": [
+      {
+        "url": "https://www.saint-just-la-pendue.fr/sites/default/files/pdf-bulletins/bm2025_web.pdf#page=8",
+        "title": "Bulletin municipal, bilan 2025",
+        "publisher": "Commune de Saint-Just-la-Pendue",
+        "date": null,
+        "locator": "Page 8, rubrique CCAS : remise à domicile le samedi 20 décembre."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Breuil-le-Vert",
+    "code": "60107",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS de Breuil-le-Vert",
+    "title": "Paniers garnis de fin d’année",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 336,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de la commune",
+    "note": "336 paniers en osier garnis de gourmandises remis du 7 au 18 décembre 2020, dont 187 pour les personnes seules et 149 pour les couples.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/b0fa0b193b5a13240f81edcfdb14e153",
+        "title": "La Lettre du Maire n° 58, mars 2021",
+        "publisher": "Commune de Breuil-le-Vert",
+        "date": "2021-03",
+        "locator": "Bilan municipal de la distribution des colis de fin d’année : 336 remis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Breuil-le-Vert",
+    "code": "60107",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Breuil-le-Vert",
+    "title": "Colis festifs des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 341,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés des cinq hameaux de la commune",
+    "note": "177 colis simples et 164 colis doubles distribués avant Noël, soit 341 colis pour 505 bénéficiaires.",
+    "sources": [
+      {
+        "url": "https://www.mairie-breuil-le-vert.com/app/download/34951356/BULLETIN%2BN%C2%B063%2BFEVRIER%2B2022.pdf#page=3",
+        "title": "La Lettre du Maire n° 63, février 2022",
+        "publisher": "Commune de Breuil-le-Vert",
+        "date": "2022-02",
+        "locator": "Page 3, Colis des aînés : nature et nombres de colis simples et doubles."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Breuil-le-Vert",
+    "code": "60107",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Breuil-le-Vert",
+    "title": "Colis gourmands distribués avant Noël",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin municipal de février–mars 2024 confirme une remise de colis gourmands juste avant Noël 2023, sans total indiqué.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/634886f7901e1bc112c618f5b4e0118b",
+        "title": "La Lettre du Maire n° 74, février–mars 2024",
+        "publisher": "Commune de Breuil-le-Vert",
+        "date": "2024-02",
+        "locator": "Retour sur la distribution avant Noël 2023 dans le bulletin n° 74."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Breuil-le-Vert",
+    "code": "60107",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Breuil-le-Vert",
+    "title": "Colis gourmands des fêtes de fin d’année",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 69 ans",
+    "note": "Le bilan du CCAS dans la Lettre du Maire d’avril 2025 confirme deux jours de distribution en salle des fêtes. Aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://www.breuil-le-vert.fr/media/images/upload/la-lettre-du-maire-nu00b0-80-avril-2025-compressed.pdf#page=4",
+        "title": "La Lettre du Maire n° 80, avril 2025",
+        "publisher": "Commune de Breuil-le-Vert",
+        "date": "2025-04",
+        "locator": "Page 4, bilan du CCAS : nature et remise effective."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

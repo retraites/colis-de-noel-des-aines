@@ -1,0 +1,219 @@
+[
+  {
+    "city": "Marmagne",
+    "code": "18138",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Marmagne",
+    "title": "Colis de Noël",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires des colis de Noël.",
+    "note": "Le PV indique 28 € par colis, sans fiscalité précisée. Aucun nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.marmagne.fr/wp-content/uploads/2023/09/cm_20_dec_2021.pdf#page=3",
+        "title": "Compte rendu du conseil municipal du 20 décembre 2021, p. 3",
+        "publisher": "Mairie de Marmagne",
+        "date": "2021-12-20",
+        "locator": "Le conseil rapporte les retours des bénéficiaires et décrit le panier alimentaire composé de produits du commerce local."
+      }
+    ],
+    "canalRecherche": "pv"
+  },
+  {
+    "city": "Le Gua",
+    "code": "38187",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS du Gua",
+    "title": "Colis de Noël",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pu participer au repas.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2025/12/21/les-colis-de-noel-ont-ete-distribues-aux-seniors",
+        "title": "Les colis de Noël ont été distribués aux seniors",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-21",
+        "locator": "Le reportage relate une tournée de remise de colis garnis salés ou sucrés par le CCAS."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Mondragon",
+    "code": "84078",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS et commune de Mondragon",
+    "title": "Colis de Noël",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune.",
+    "note": "Quantité non attestée dans la partie accessible.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2026/12/04/distribution-des-colis-de-noel-aux-seniors",
+        "title": "Distribution des colis de Noël aux seniors",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2026-12-04",
+        "locator": "Le compte rendu confirme la remise du mardi 1er décembre à la résidence Peyrafeux."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Port-de-Bouc",
+    "code": "13077",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Ville et CCAS de Port-de-Bouc",
+    "title": "Colis de Noël",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1435,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants à partir de 65 ans.",
+    "note": "800 colis pour les seniors seuls et 635 pour les couples, à Gagarine. Les 66 remises signalées en EHPAD ne sont pas ajoutées faute de périmètre certain.",
+    "sources": [
+      {
+        "url": "https://www.portdebouc.fr/media/pdfs/bulletins/document/pdf/108/pda189.pdf#page=6",
+        "title": "Le Noël de nos seniors, bulletin municipal n° 189, p. 6",
+        "publisher": "Ville de Port-de-Bouc",
+        "date": null,
+        "locator": "Le bulletin rapporte les deux nombres de colis effectivement distribués à Gagarine début décembre 2025."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Port-de-Bouc",
+    "code": "13077",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Ville de Port-de-Bouc, avec le CIAS du Pays de Martigues",
+    "title": "Colis de Noël",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants à partir de 65 ans.",
+    "note": "Le premier jour est attesté ; pas de total. Le calendrier du 27 novembre confirme les 7 et 8 décembre 2026 et distingue le colis communal du départemental.",
+    "sources": [
+      {
+        "url": "https://www.portdebouc.fr/actus/info-ville/colis-de-noel-a-nos-seniors",
+        "title": "Colis de Noël à nos seniors",
+        "publisher": "Ville de Port-de-Bouc",
+        "date": "2026-12-07",
+        "locator": "La Ville relate la remise de colis gourmands le matin même à la salle Gagarine, par la Ville avec l’équipe du CIAS."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Marlieux",
+    "code": "01235",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Marlieux",
+    "title": "Colis de Noël",
+    "year": 2011,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le compte rendu municipal atteste les remises par le CCAS le 10 décembre 2011. Les colis contenaient notamment de la charcuterie et des gâteaux. L’opération concernait 63 personnes de plus de 80 ans, vivant pour la plupart dans la commune, ou en maison de retraite. Ce nombre n’est pas un décompte distinct de colis.",
+    "sources": [
+      {
+        "url": "https://marlieux.com/articles/195",
+        "title": "Un colis de Noël pour les anciens",
+        "publisher": "Commune de Marlieux",
+        "date": "2011-12-12",
+        "locator": "Le compte rendu municipal atteste la distribution par le CCAS le 10 décembre de colis composés notamment de charcuteries et de gâteaux."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Lys-Saint-Georges",
+    "code": "36108",
+    "dept": "36",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Lys-Saint-Georges",
+    "title": "Colis de Noël des seniors",
+    "year": 2010,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 11,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans n’ayant pas participé au repas.",
+    "note": "Ne pas confondre avec les 21 convives.",
+    "sources": [
+      {
+        "url": "https://lys-saint-georges.fr/wa_files/Feuille_20de_20Lys_2026.pdf#page=2",
+        "title": "La Feuille de Lys, janvier 2011, p. 2",
+        "publisher": "Mairie de Lys-Saint-Georges",
+        "date": null,
+        "locator": "Le bulletin daté janvier 2011 confirme 11 colis effectivement distribués le dimanche 19 décembre 2010."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

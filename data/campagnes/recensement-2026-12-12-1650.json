@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Fragnes-La Loyère",
+    "code": "71204",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Fragnes-La Loyère",
+    "title": "Colis de Noël des aînés de Fragnes-La Loyère",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 66,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés bénéficiaires du CCAS de Fragnes-La Loyère",
+    "note": "Remises à domicile le 9 décembre 2023 : 46 colis solo et 20 duo, soit exactement 66 colis pour 86 bénéficiaires. Chaque colis comportait notamment du miel local.",
+    "sources": [
+      {
+        "url": "https://www.info-chalon.com/articles/2023/12/13/85944/un-colis-de-noel-pour-86-aines-de-fragnes-la-loyere/",
+        "title": "Un colis de Noël pour 86 aînés de Fragnes La Loyère",
+        "publisher": "Info Chalon",
+        "date": "2023-12-13",
+        "locator": "Le corps du reportage distingue les colis des personnes et nomme le produit."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Fontaines",
+    "code": "71202",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Fontaines (Saône-et-Loire)",
+    "title": "Colis de Noël des aînés de Fontaines",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Fontaines de 75 ans et plus",
+    "note": "Le reportage relate le passage à domicile des équipes et la remise de colis de produits locaux le 10 décembre 2023. Les 164 colis décrits sont le total préparé, pas un décompte final séparé.",
+    "sources": [
+      {
+        "url": "https://www.info-chalon.com/articles/2023/12/16/85991/des-colis-de-noel-de-produits-locaux-distribues-par-le-ccas-de-fontaines-aux-aines-de-la-commune/",
+        "title": "Des colis de Noël de produits locaux distribués par le CCAS de Fontaines aux aînés de la commune",
+        "publisher": "Info Chalon",
+        "date": "2023-12-16",
+        "locator": "Le corps du reportage détaille les produits et la visite de distribution."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Poncey-lès-Athée",
+    "code": "21493",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Poncey-lès-Athée",
+    "title": "Colis gourmands des aînés de Poncey-lès-Athée",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Poncey-lès-Athée empêchés de participer au repas",
+    "note": "Le compte rendu municipal de l’édition du 15 novembre 2025 confirme que les aînés empêchés ont reçu un colis gourmand. Le nombre de participants au repas ne correspond pas au nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.mairie-poncey-les-athee.fr/?page_id=5010",
+        "title": "Fêtes et Cérémonies, section 2025 : repas des aînés",
+        "publisher": "Commune de Poncey-lès-Athée",
+        "date": null,
+        "locator": "Rubrique « Année 2025 », paragraphe sur le 15 novembre."
+      }
+    ],
+    "canalRecherche": "actualité municipale"
+  },
+  {
+    "city": "Bouafles",
+    "code": "27097",
+    "dept": "27",
+    "region": "Normandie",
+    "org": "CCAS et commune de Bouafles",
+    "title": "Coffrets gourmands de Noël des aînés de Bouafles",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 113,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Bouafles de 65 ans et plus n’ayant pas participé au repas",
+    "note": "L’archive municipale indique 113 coffrets gourmands de produits régionaux offerts le 13 décembre 2025 lors de la tournée à domicile. Les cadeaux des enfants le même jour sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.bouafles27.com/Les_archives_.I.htm",
+        "title": "Archives de Bouafles, Noël 2025 et album de la distribution",
+        "publisher": "Commune de Bouafles",
+        "date": null,
+        "locator": "Récit de la tournée des aînés du samedi 13 décembre et composition des coffrets."
+      }
+    ],
+    "canalRecherche": "archive municipale"
+  },
+  {
+    "city": "Cheyssieu",
+    "code": "38101",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Cheyssieu",
+    "title": "Colis gourmands de Noël des aînés de Cheyssieu",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 78 ans",
+    "note": "Le bulletin confirme la distribution de paniers essentiellement composés de produits locaux. Les 58 personnes et les 10 couples décrivent les bénéficiaires, pas le total certain de paniers.",
+    "sources": [
+      {
+        "url": "https://cheyssieu.fr/api/documents/file/BULLETIN-2024.pdf#page=20",
+        "title": "Bulletin municipal n°45, Solidarité avec nos aînés, p. 20",
+        "publisher": "Commune de Cheyssieu",
+        "date": "2025-01-15",
+        "locator": "Bilan de la campagne 2024 : remises attestées dans le texte et composition alimentaire précisée."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

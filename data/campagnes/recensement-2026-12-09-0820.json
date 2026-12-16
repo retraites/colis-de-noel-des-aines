@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Fleury",
+    "code": "50185",
+    "dept": "50",
+    "region": "Normandie",
+    "org": "Commune de Fleury",
+    "title": "Colis gourmands des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 125,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 70 ans et plus",
+    "note": "125 colis gourmands distribués début décembre 2021, en remplacement du repas communal.",
+    "sources": [
+      {
+        "url": "https://www.fleury-manche.fr/wp-content/uploads/2024/10/BM-N%C2%B048-LE-PTIT-FLEURION-BD.pdf#page=4",
+        "title": "Le P’tit Fleurion n° 48",
+        "publisher": "Commune de Fleury",
+        "date": "2022-01",
+        "locator": "Page 4, Les colis des aînés : quantité, période et composition."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Martin-de-Hinx",
+    "code": "40272",
+    "dept": "40",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Saint-Martin-de-Hinx",
+    "title": "Colis gourmands de Noël du CCAS",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Remise le 17 décembre 2022 à 137 bénéficiaires. Le bulletin détaille le contenu, mais dénombre les bénéficiaires et non les colis.",
+    "sources": [
+      {
+        "url": "https://www.saintmartindehinx.fr/userfile/fichier-telechargement/1673690915-Gazette-N31---Decembre-2022.pdf#page=3",
+        "title": "Gazette n° 31, décembre 2022",
+        "publisher": "Commune de Saint-Martin-de-Hinx",
+        "date": "2022-12",
+        "locator": "Page 3, Colis de Noël du CCAS : contenu, remise et nombre de bénéficiaires."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Bègles",
+    "code": "33039",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS et Bureau Information Seniors de Bègles",
+    "title": "Colis alimentaires de fin d’année remis à domicile",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires du Bureau Information Seniors et seniors de plus de 75 ans ayant fait la demande",
+    "note": "Les livraisons à domicile ont commencé le 2 décembre. La note municipale du 15 décembre est publiée avant la fin annoncée de la tournée et ne donne pas de total final vérifiable.",
+    "sources": [
+      {
+        "url": "https://www.mairie-begles.fr/covid-19-les-mesures-appliquees-a-begles-point-de-situation/",
+        "title": "Point de situation municipal du 15 décembre 2020",
+        "publisher": "Ville de Bègles",
+        "date": "2020-12-15",
+        "locator": "Actualisation au 15/12/2020, rubrique sur les colis alimentaires des seniors."
+      }
+    ],
+    "canalRecherche": "Site municipal"
+  },
+  {
+    "city": "Bègles",
+    "code": "33039",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Ville de Bègles — Bureau Information Seniors",
+    "title": "Colis gourmands de Noël",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 800,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires du Bureau Information Seniors et seniors de plus de 75 ans ayant fait la demande",
+    "note": "La Ville fait état de 800 colis gourmands, préparés par une conserverie artisanale béglaise.",
+    "sources": [
+      {
+        "url": "https://www.mairie-begles.fr/solidarite-beglaise-solidarite-alimentaire/",
+        "title": "La solidarité à la Béglaise passe aussi par la solidarité alimentaire",
+        "publisher": "Ville de Bègles",
+        "date": "2021-12-23",
+        "locator": "Rubrique de bilan : 800 colis gourmands de Noël pour les seniors."
+      }
+    ],
+    "canalRecherche": "Site municipal"
+  },
+  {
+    "city": "Bègles",
+    "code": "33039",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Ville de Bègles — Bureau Information Seniors",
+    "title": "Colis gourmands des fêtes de fin d’année",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 400,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées",
+    "note": "400 colis gourmands distribués par le Bureau Information Seniors et des jeunes Béglais.",
+    "sources": [
+      {
+        "url": "https://www.mairie-begles.fr/app/uploads/2025/12/MAG-JAN-MARS-light-3.pdf#page=4",
+        "title": "La Béglaise, janvier–mars 2026",
+        "publisher": "Ville de Bègles",
+        "date": "2026-01",
+        "locator": "Page 4, encadré En chiffres : 400 colis gourmands effectivement distribués."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

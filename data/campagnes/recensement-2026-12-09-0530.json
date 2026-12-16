@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Le Brusquet",
+    "code": "04036",
+    "dept": "04",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Ville du Brusquet",
+    "title": "Colis de Noël de produits locaux",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants à partir de 62 ans résidant au Brusquet. Le personnel communal figurait aussi parmi les destinataires.",
+    "note": "Le bulletin de janvier 2021 confirme les retraits pendant deux jours. Les 218 correspondent aux commandes, pas au nombre de colis effectivement repris, qui n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.lebrusquet.fr/wp-content/uploads/2021/09/Echo-de-Lauziere-n%C2%B0125-janvier-2021.pdf#page=6",
+        "title": "L’Écho de Lauzière n° 125, janvier 2021, p. 6",
+        "publisher": "Ville du Brusquet",
+        "date": "2021-01",
+        "locator": "Le bulletin atteste des retraits effectifs et liste les produits locaux, notamment miel, confiture, biscuits, chocolats et vin."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "La Loye",
+    "code": "39305",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Ville de La Loye",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 72 ans et plus selon le reportage.",
+    "note": "Le colis gourmand était l’une des options, avec le repas ou l’opérette. Aucun nombre de colis remis n’est indiqué dans la partie accessible.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2025/12/22/repas-colis-gourmand-ou-operette-les-aines-ont-choisi-leur-cadeau-de-fin-d-annee",
+        "title": "Repas, colis gourmand ou opérette : les aînés ont choisi leur cadeau de fin d’année",
+        "publisher": "Le Progrès",
+        "date": "2025-12-22",
+        "locator": "Le récit de presse relate l’opération de fin d’année et la distribution aux aînés ayant choisi le colis gourmand."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Four",
+    "code": "38172",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Four",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Four âgés de 75 ans et plus.",
+    "note": "Les membres du CCAS ont distribué les colis, préparés par l’épicerie du village, avec le concours du conseil municipal des enfants. Quantité non indiquée.",
+    "sources": [
+      {
+        "url": "https://www.four38.fr/wp-content/uploads/2024/01/Flash-info-Janvier-2024.pdf#page=2",
+        "title": "Flash info de Four, janvier 2024, p. 1–2",
+        "publisher": "Ville de Four",
+        "date": "2024-01",
+        "locator": "Le bulletin relate la distribution des colis gourmands lors des fêtes de fin d’année 2023."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Labruguière",
+    "code": "81120",
+    "dept": "81",
+    "region": "Occitanie",
+    "org": "Ville de Labruguière",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Labruguière.",
+    "note": "L’article du 15 décembre confirme que la distribution avait commencé le 11 décembre. Le volume de 600 désigne les paniers prévus pour la distribution, dont le décompte final n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2020/12/15/600-paniers-gourmands-pour-les-aines-de-labruguiere-9258206.php",
+        "title": "600 paniers gourmands pour les aînés de Labruguière",
+        "publisher": "La Dépêche du Midi",
+        "date": "2020-12-15",
+        "locator": "Le reportage relate le début des remises par les élus, le 11 décembre 2020."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

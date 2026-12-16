@@ -1,0 +1,369 @@
+[
+  {
+    "city": "Rieux",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "code": "60539",
+    "year": 2024,
+    "title": "Colis de Noël des aînés de Rieux",
+    "org": "Commune de Rieux",
+    "eligibility": "Aînés de la commune.",
+    "note": "Le 15 décembre, la commune a remis les colis à la salle des fêtes, pendant le goûter et le marché de Noël.",
+    "q": null,
+    "approx": false,
+    "sources": [
+      {
+        "url": "https://www.leparisien.fr/oise-60/dans-ce-village-de-loise-le-colis-de-noel-des-aines-cest-sacre-ca-prouve-quon-existe-encore-un-peu-20-12-2024-GGGJKBSEXNGYRONIGYLN2MRVMU.php",
+        "title": "Dans ce village de l’Oise, le colis de Noël des aînés, c’est sacré",
+        "publisher": "Le Parisien",
+        "date": "2024-12-20"
+      },
+      {
+        "url": "https://mairie-rieux.fr/oise/wp-content/uploads/2025/01/gazette-rieux-29.pdf#page=10",
+        "title": "Gazette de Rieux n° 29",
+        "publisher": "Commune de Rieux",
+        "date": null,
+        "locator": "Page 10. Les photographies du goûter et de la remise du 15 décembre 2024 montrent les colis garnis."
+      }
+    ],
+    "stage": "distribue",
+    "family": "festif",
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Le Croisic",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "code": "44049",
+    "year": 2017,
+    "title": "Colis de Noël des aînés du Croisic",
+    "org": "Commune du Croisic",
+    "eligibility": "Personnes âgées du Croisic.",
+    "note": "Le reportage du 18 décembre montre la remise des colis. Il cite le foie gras, le vin et les chocolats parmi les produits habituellement offerts.",
+    "q": null,
+    "approx": false,
+    "sources": [
+      {
+        "url": "https://www.tf1info.fr/societe/croisic-les-anciens-recoivent-leurs-colis-de-noel-2073734.html",
+        "title": "Croisic : les anciens reçoivent leurs colis de Noël",
+        "publisher": "TF1 Info",
+        "date": "2017-12-18"
+      }
+    ],
+    "stage": "distribue",
+    "family": "festif",
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Montrozier",
+    "dept": "12",
+    "region": "Occitanie",
+    "code": "12157",
+    "year": 2025,
+    "title": "Colis remis aux aînés absents du repas de Noël de Montrozier",
+    "org": "Commune de Montrozier",
+    "eligibility": "Seniors de la commune qui n’avaient pas pu assister au repas de Noël municipal.",
+    "note": "La remise a eu lieu le 13 décembre à la salle des Palanges. Les élus avaient préparé 85 colis de produits locaux, dont de la terrine et des pâtes de fruits.",
+    "q": null,
+    "approx": false,
+    "sources": [
+      {
+        "url": "https://www.centrepresseaveyron.fr/2025/12/21/les-seniors-recoivent-des-colis-de-noel-13124705.php",
+        "title": "Montrozier. Les seniors reçoivent des colis de Noël",
+        "publisher": "Centre Presse Aveyron",
+        "date": "2025-12-21"
+      }
+    ],
+    "stage": "distribue",
+    "family": "festif",
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Jeurre",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "code": "39269",
+    "year": 2017,
+    "title": "Tournée de Noël des adjoints de Jeurre",
+    "org": "Commune de Jeurre",
+    "eligibility": "Aînés de la commune visités à domicile.",
+    "note": "Deux adjoints ont porté les colis de produits fins aux habitants. Le journal de janvier 2018 rapporte 14 colis remis pour Noël 2017.",
+    "q": 14,
+    "approx": false,
+    "sources": [
+      {
+        "url": "https://sa3d5d217f63a0221.jimcontent.com/download/version/1545160975/module/11165114595/name/LHEBDODUHAUTJURA%20N%C2%B0155.pdf#page=11",
+        "title": "Les colis des anciens – Jeurre",
+        "publisher": "L’Hebdo du Haut-Jura et du Haut-Bugey",
+        "date": "2018-01-11"
+      }
+    ],
+    "stage": "distribue",
+    "family": "festif",
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Houdain",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "code": "62457",
+    "year": 2024,
+    "title": "Colis de Noël aux produits locaux à Houdain",
+    "org": "Ville et CCAS de Houdain",
+    "eligibility": "Seniors de Houdain.",
+    "note": "La ville et le CCAS ont offert le colis à 1 200 seniors. Il contenait du miel, de la bière locale et un chocolat moulé à la forme de l’église.",
+    "q": null,
+    "approx": false,
+    "sources": [
+      {
+        "url": "https://labeilledelaternoise.fr/houdain-colis-des-aines-personnalise-un-chocolat-a-leffigie-de-leglise/",
+        "title": "Houdain : colis des aînés personnalisé, un chocolat à l’effigie de l’église",
+        "publisher": "L’Abeille de la Ternoise",
+        "date": "2024-12-13"
+      }
+    ],
+    "stage": "distribue",
+    "family": "festif",
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Maisoncelle",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "code": "62541",
+    "year": 2023,
+    "title": "Colis de Noël des aînés de Maisoncelle",
+    "org": "Commune de Maisoncelle",
+    "eligibility": "Habitants du village âgés de 70 ans ou plus.",
+    "note": "Le maire et les conseillers ont porté les colis à domicile. Le journal compte 20 colis et cite les produits de l’abbaye de Belval et les douceurs de la Blangiaquoise.",
+    "q": 20,
+    "approx": false,
+    "sources": [
+      {
+        "url": "https://labeilledelaternoise.fr/maisoncelle-gouter-de-fin-dannee-et-distribution-de-colis-aux-aines-enfants-et-aines-bien-gates/",
+        "title": "Maisoncelle : goûter de fin d’année et distribution de colis aux aînés",
+        "publisher": "L’Abeille de la Ternoise",
+        "date": "2024-01-16"
+      }
+    ],
+    "stage": "distribue",
+    "family": "festif",
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Ploemeur",
+    "dept": "56",
+    "region": "Bretagne",
+    "code": "56162",
+    "year": 2025,
+    "title": "Colis gourmands de Noël pour les aînés de Ploemeur",
+    "org": "Ville de Ploemeur et CCAS",
+    "eligibility": "Aînés de la commune.",
+    "note": "Élus, bénévoles et agents du CCAS assurent la remise en salle Soleil d’Automne. Dans sa publication du 2 décembre, le maire fait état de 1 311 colis remis.",
+    "q": 1311,
+    "approx": false,
+    "sources": [
+      {
+        "url": "https://fr.linkedin.com/posts/ronanloas_colis-de-no%C3%ABl-un-moment-de-partage-avec-activity-7401586675916623872-duUo",
+        "title": "Ronan Loas relate la remise des colis gourmands à Ploemeur",
+        "publisher": "Ronan Loas, maire de Ploemeur",
+        "date": "2025-12-02"
+      }
+    ],
+    "stage": "distribue",
+    "family": "festif",
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "canalRecherche": "reseau-social"
+  },
+  {
+    "city": "Pornic",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "code": "44131",
+    "year": 2024,
+    "title": "Colis de Noël de produits locaux pour les aînés de Pornic",
+    "org": "Ville de Pornic et CCAS",
+    "eligibility": "Aînés de Pornic.",
+    "note": "La Ville relate la distribution du 6 décembre, avec retrait en voiture au Val Saint-Martin ou livraison à domicile.",
+    "q": null,
+    "approx": false,
+    "sources": [
+      {
+        "url": "https://fr.linkedin.com/posts/ville-de-pornic_pornic-viemunicipale-no%C3%ABl-activity-7272641450893365248-k8h8",
+        "title": "La Ville revient sur la distribution des colis de Noël",
+        "publisher": "Ville de Pornic",
+        "date": "2024-12-11"
+      }
+    ],
+    "stage": "distribue",
+    "family": "festif",
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "canalRecherche": "reseau-social"
+  },
+  {
+    "city": "Plouguerneau",
+    "dept": "29",
+    "region": "Bretagne",
+    "code": "29195",
+    "year": 2024,
+    "title": "Le colis gourmand des aînés de Plouguerneau",
+    "org": "CCAS de Plouguerneau",
+    "eligibility": "Habitants âgés de 80 ans ou plus qui en ont fait la demande.",
+    "note": "La commune indique que les bénéficiaires reçoivent un colis gourmand ou un colis de bien-être. Le colis gourmand contient notamment du jus de pomme, de la tisane, des galettes et de la farine.",
+    "q": null,
+    "approx": false,
+    "sources": [
+      {
+        "url": "https://fr.linkedin.com/posts/commune-de-plouguerneau_ccas-actionsociale-ensemble-activity-7272560713636712448-eFEW",
+        "title": "La commune détaille les colis remis aux aînés",
+        "publisher": "Commune de Plouguerneau",
+        "date": "2024-12-11"
+      }
+    ],
+    "stage": "distribue",
+    "family": "festif",
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "canalRecherche": "reseau-social"
+  },
+  {
+    "city": "Claye-Souilly",
+    "dept": "77",
+    "region": "Île-de-France",
+    "code": "77118",
+    "year": 2020,
+    "title": "Valisettes gourmandes à domicile pour les seniors de Claye-Souilly",
+    "org": "Ville de Claye-Souilly",
+    "eligibility": "Seniors de la commune.",
+    "note": "Les élus et les agents municipaux ont livré à domicile des valisettes préparées par l’ESAT du centre de la Gabrielle, garnies notamment de foie gras, de risotto, de pain d’épices et de confiture.",
+    "q": null,
+    "approx": false,
+    "sources": [
+      {
+        "url": "https://fr.linkedin.com/posts/ville-de-claye-souilly_seniors-no%C3%ABl-colis-activity-6743604134814994432-7vWh",
+        "title": "La Ville relate la livraison des colis de produits locaux",
+        "publisher": "Ville de Claye-Souilly",
+        "date": "2020-12-12"
+      }
+    ],
+    "stage": "distribue",
+    "family": "festif",
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "canalRecherche": "reseau-social"
+  },
+  {
+    "city": "Le Vauclin",
+    "dept": "972",
+    "region": "Martinique",
+    "code": "97232",
+    "year": 2015,
+    "title": "Paniers de Noël des familles du Vauclin",
+    "org": "CCAS du Vauclin et Kiwanis Fleur de cannelle",
+    "eligibility": "Onze familles du Vauclin et leurs enfants.",
+    "note": "France-Antilles rapporte la remise de paniers de Noël et de cadeaux pour les enfants à onze familles. L’article indique le nombre de familles bénéficiaires.",
+    "q": null,
+    "approx": false,
+    "sources": [
+      {
+        "url": "https://www.martinique.franceantilles.fr/regions/sud/noel-du-baume-au-coeur-pour-11-familles-278421.php",
+        "title": "Au Vauclin, le CCAS et le Kiwanis offrent des paniers de Noël à onze familles",
+        "publisher": "France-Antilles Martinique",
+        "date": "2015-12-21"
+      }
+    ],
+    "stage": "distribue",
+    "family": "solidarite",
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Saint-Joseph",
+    "dept": "972",
+    "region": "Martinique",
+    "code": "97224",
+    "year": 2020,
+    "title": "Cabas pour le repas de Noël à Saint-Joseph",
+    "org": "CCAS de Saint-Joseph et Rotary Club de Fort-de-France Ouest",
+    "eligibility": "Familles de Saint-Joseph accompagnées pour le réveillon.",
+    "note": "Le Rotary a remis les colis au CCAS. Chacune des 25 familles a reçu un cabas de denrées pour le réveillon.",
+    "q": 25,
+    "approx": false,
+    "sources": [
+      {
+        "url": "https://www.martinique.franceantilles.fr/actualite/vielocale/des-colis-pour-egayer-la-fin-dannee-198396.php",
+        "title": "À Saint-Joseph, le Rotary remet au CCAS des colis pour le réveillon de 25 familles",
+        "publisher": "France-Antilles Martinique",
+        "date": "2020-12-29"
+      }
+    ],
+    "stage": "distribue",
+    "family": "solidarite",
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "canalRecherche": "presse"
+  }
+]

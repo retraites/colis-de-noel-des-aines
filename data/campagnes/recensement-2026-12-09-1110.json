@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Limonest",
+    "code": "69116",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Limonest",
+    "title": "Colis de chocolats de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Limonest",
+    "note": "Le bulletin confirme que les élus ont offert les chocolats de Noël le 10 décembre 2022. Aucun décompte de colis remis.",
+    "sources": [
+      {
+        "url": "https://www.limonest.fr/app/uploads/2023/12/web-Gazette143-decembre-2022.pdf#page=15",
+        "title": "La Gazette no 143, décembre 2022, La distribution des colis de Noël",
+        "publisher": "Commune de Limonest",
+        "date": "2022-12",
+        "locator": "Page 15 : compte rendu de remise effective de chocolats le 10 décembre."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Limonest",
+    "code": "69116",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Limonest",
+    "title": "Colis de chocolats de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Limonest",
+    "note": "Le bulletin confirme que les élus ont offert les chocolats de Noël le 16 décembre 2023. Aucun décompte de colis remis.",
+    "sources": [
+      {
+        "url": "https://www.limonest.fr/app/uploads/2024/01/web-Gazette-147-decembre-2023.pdf#page=18",
+        "title": "La Gazette no 147, décembre 2023, Distribution des chocolats de Noël",
+        "publisher": "Commune de Limonest",
+        "date": "2023-12",
+        "locator": "Page 18 : compte rendu de remise effective de chocolats le 16 décembre."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Limonest",
+    "code": "69116",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Limonest",
+    "title": "Colis de chocolats de Noël en résidence",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés résidant à la Maison Blandine ou à la Vigie des Monts d’Or.",
+    "note": "La Gazette de mars 2025 confirme la remise dans les deux résidences en fin d’année 2024, avec les enfants du centre de loisirs. Le programme municipal de septembre 2024 précise qu’il s’agissait de chocolats dans ces deux résidences. Cette fiche ne chiffre pas les colis et ne préjuge pas du contenu du dispositif destiné aux autres aînés.",
+    "sources": [
+      {
+        "url": "https://www.limonest.fr/app/uploads/2025/03/web-Gazette-152-mars-2025.pdf#page=17",
+        "title": "La Gazette no 152, mars 2025, Retour sur la Semaine des Solidarités",
+        "publisher": "Commune de Limonest",
+        "date": "2025-03",
+        "locator": "Page 17 : distribution confirmée dans les deux résidences. Composition recoupée avec La Gazette no 150, septembre 2024, p. 10."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Montgaillard-Lauragais",
+    "code": "31377",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Montgaillard-Lauragais",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le 18 décembre 2024, les aînés présents ont retiré leurs colis préparés par la conserverie du Lauragais. Les membres du CCAS ont ensuite livré les absents à domicile. Plus de quarante personnes ont participé à la collation : ce n’est pas le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.montgaillard-lauragais.fr/_files/montgaillard-lauragais-journal-14-web.pdf#page=3",
+        "title": "L’Essentiel no 14, mars 2025, Toujours autant de succès pour les colis des aînés",
+        "publisher": "Commune de Montgaillard-Lauragais",
+        "date": "2025-03",
+        "locator": "Rubrique CCAS : date de la collation, retrait des colis et livraison des absents."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Petit-Canal",
+    "code": "97119",
+    "dept": "971",
+    "region": "Guadeloupe",
+    "org": "Commune et CCAS de Petit-Canal",
+    "title": "Paniers solidaires de fruits et légumes",
+    "year": 2025,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 20,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes en situation de précarité ou d’isolement",
+    "note": "Une vingtaine de paniers de fruits et légumes ont effectivement été remis au lancement du programme Mieux manger pour tous le 21 février 2025. Le maire évoque une cinquantaine comme objectif futur, pas comme un décompte. Opération communale avec le CCAS et la caisse des écoles.",
+    "sources": [
+      {
+        "url": "https://rci.fm/guadeloupe/infos/Societe/Distribution-de-paniers-solidaires-Petit-Canal-pour-lutter-contre-la-precarite",
+        "title": "Distribution de paniers solidaires à Petit-Canal, 21 février 2025",
+        "publisher": "RCI Guadeloupe",
+        "date": "2025-02-21",
+        "locator": "Reportage de terrain et bilan du maire le jour même : environ vingt paniers distribués au lancement."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

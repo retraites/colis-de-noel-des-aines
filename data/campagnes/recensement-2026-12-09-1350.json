@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Houdan",
+    "code": "78310",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Houdan",
+    "title": "Colis de douceurs de Noël en EHPAD",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 120,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de l’EHPAD de Houdan",
+    "note": "Le bulletin municipal confirme 120 colis de douceurs distribués à l’EHPAD pour Noël 2024. Les 391 autres colis, individuels ou pour couples, constituent une remise distincte dont la composition n’est pas précisée ici.",
+    "sources": [
+      {
+        "url": "https://www.villehoudan.fr/wp-content/uploads/2019/03/hOUDAN-FLASH-INFO-N7-1fev25.pdf#page=3",
+        "title": "Lettre municipale de Houdan n° 7, février 2025",
+        "publisher": "Commune de Houdan",
+        "date": null,
+        "locator": "Page 3 : remises à l’EHPAD et à domicile indiquées séparément."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Conflans-Sainte-Honorine",
+    "code": "78172",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune de Conflans-Sainte-Honorine",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1435,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus",
+    "note": "Le magazine municipal confirme 1 435 colis remis du 10 au 12 décembre 2024 : 800 individuels et 635 pour couples. Ils comprenaient notamment du foie gras, une tartinade et des confiseries.",
+    "sources": [
+      {
+        "url": "https://www.conflans-sainte-honorine.fr/wp-content/uploads/2025/01/VAC-410-DEF.pdf#page=25",
+        "title": "Vivre à Conflans n° 410, janvier 2025",
+        "publisher": "Commune de Conflans-Sainte-Honorine",
+        "date": null,
+        "locator": "Page 25 : remises, décompte par format et denrées détaillés."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Goussainville",
+    "code": "95280",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Goussainville",
+    "title": "Coffrets garnis de Noël",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1200,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés et personnes en situation de handicap",
+    "note": "Le magazine municipal relate la remise de coffrets garnis pour le réveillon du 9 au 13 décembre 2024, avec retrait au théâtre ou portage à domicile. Les deux passages situent le volume autour de 1 200.",
+    "sources": [
+      {
+        "url": "https://www.ville-goussainville.fr/epublications/12453-toutes-les-publications.htm?download=6982#page=5",
+        "title": "Goussainville le magazine n° 158, mars 2025",
+        "publisher": "Commune de Goussainville",
+        "date": null,
+        "locator": "Pages 5 et 9 : distribution effective et volume approximatif."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Lagnes",
+    "code": "84062",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Lagnes",
+    "title": "Boîtes de chocolats artisanaux des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Lagnois de plus de 70 ans",
+    "note": "Le bulletin de décembre 2021 indique que les plus de 70 ans ont reçu des chocolats artisanaux, le repas ayant été annulé. Ne pas confondre avec l’offre distincte du CCAS destinée aux plus de 80 ans non imposables.",
+    "sources": [
+      {
+        "url": "https://www.lagnes.fr/wp-content/uploads/2022/01/LAGNES-BULLETIN-MUNICIPAL-12-21.pdf#page=16",
+        "title": "Bulletin municipal de Lagnes, décembre 2021",
+        "publisher": "Commune de Lagnes",
+        "date": null,
+        "locator": "Page 16 du PDF : le bilan confirme que les chocolats ont été reçus."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Lagnes",
+    "code": "84062",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Lagnes",
+    "title": "Boîtes de chocolats artisanaux des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Lagnes",
+    "note": "Le bulletin de fin 2020 indique qu’une partie des aînés a déjà reçu les chocolats artisanaux à la place du repas et que d’autres remises sont prévues. Aucun total final n’est donné. Action distincte du colis réservé aux plus de 80 ans non imposables.",
+    "sources": [
+      {
+        "url": "https://www.lagnes.fr/wp-content/uploads/2021/04/bulletin-complet.pdf#page=17",
+        "title": "Bulletin municipal de Lagnes, bilan 2020",
+        "publisher": "Commune de Lagnes",
+        "date": null,
+        "locator": "Page 17 du PDF : remises déjà effectuées et remises encore prévues distinguées."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

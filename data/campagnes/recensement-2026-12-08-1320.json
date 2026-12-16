@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Puilboreau",
+    "code": "17291",
+    "dept": "17",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Puilboreau",
+    "title": "Coffrets gourmands des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 326,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés invités par le CCAS",
+    "note": "Coffrets salés et sucrés distribués le 15 octobre à la salle Baillac.",
+    "sources": [
+      {
+        "url": "https://www.ville-puilboreau.fr/wp-content/uploads/2022/10/Puilborain40BD.pdf#page=3",
+        "title": "Le Puilborain n°40",
+        "publisher": "Commune de Puilboreau",
+        "date": null,
+        "locator": "Le bulletin indique la remise de 326 coffrets gourmands au cours de la journée du 15 octobre 2021."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "La Chapelle-Bouëxic",
+    "code": "35057",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "CCAS et commune de La Chapelle-Bouëxic",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 20,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 80 ans n’ayant pas pu se déplacer au repas",
+    "note": "Paniers livrés à domicile ou en maison de retraite par les membres du CCAS et les élus.",
+    "sources": [
+      {
+        "url": "https://www.lachapellebouexic.fr/medias/sites/10/2026/01/150.pdf#page=6",
+        "title": "Bulletin municipal n°150, Colis de Noël",
+        "publisher": "Commune de La Chapelle-Bouëxic",
+        "date": null,
+        "locator": "Le bulletin de décembre 2025 confirme que vingt personnes ont reçu chacune un panier au moment des fêtes."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Jard-sur-Mer",
+    "code": "85114",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Jard-sur-Mer",
+    "title": "Colis gourmands des aînés absents du spectacle",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 42,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui n’ont pas pu assister au spectacle du 10 décembre",
+    "note": "42 colis livrés à domicile par les membres du CCAS, distincts des places au spectacle.",
+    "sources": [
+      {
+        "url": "https://www.ville-jardsurmer.fr/wp-content/uploads/2025/01/MAIRIE_JARDSURMER_BULL_2025-VF.pdf#page=17",
+        "title": "Bulletin municipal 2025, Action sociale",
+        "publisher": "Commune de Jard-sur-Mer",
+        "date": null,
+        "locator": "Le bulletin confirme la livraison de 42 colis gourmands après le spectacle du 10 décembre 2024."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Losne",
+    "code": "21356",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Losne et son CCAS",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La mention rétrospective ne précise pas le nombre de paniers remis.",
+    "sources": [
+      {
+        "url": "https://www.losne.fr/static/d5f5cb89fe7892e43a5589bfa7574cd5/bulletin-municipal--21-final-compresse.pdf#page=5",
+        "title": "Bulletin municipal de Losne, Noël 2021",
+        "publisher": "Commune de Losne",
+        "date": null,
+        "locator": "Le bulletin confirme que le panier gourmand avait été distribué en décembre 2020, avant la reconduction de 2021."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Losne",
+    "code": "21356",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Losne avec le comité des fêtes et le CCAS",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus",
+    "note": "Colis remis à la mi-décembre. Les bons d’achat du CCAS sont distincts et ne sont pas comptés.",
+    "sources": [
+      {
+        "url": "https://www.losne.fr/static/d5f5cb89fe7892e43a5589bfa7574cd5/bulletin-municipal--21-final-compresse.pdf#page=5",
+        "title": "Bulletin municipal de Losne, Noël 2021",
+        "publisher": "Commune de Losne",
+        "date": null,
+        "locator": "Le bulletin confirme la distribution de colis gourmands offerts par la commune et le comité des fêtes."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

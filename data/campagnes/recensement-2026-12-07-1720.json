@@ -1,0 +1,188 @@
+[
+  {
+    "city": "Blessac",
+    "code": "23024",
+    "dept": "23",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Blessac",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Environ un tiers a choisi le colis ; ne pas compter les bons d’achat.",
+    "sources": [
+      {
+        "url": "https://blessac.creuse-grand-sud.fr/wp-content/uploads/sites/2/2014/08/Bulletin-BLESSAC-2026-1.pdf#page=9",
+        "title": "Bulletin municipal de janvier 2026, p. 9",
+        "publisher": "Mairie de Blessac",
+        "date": null,
+        "locator": "Le bulletin confirme la distribution de Noël par l’équipe municipale et distingue les colis des bons d’achat."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Tarnac",
+    "code": "19265",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Tarnac",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 95,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.tarnac.fr/-u/bulletin-t-avril24-web.pdf#page=8",
+        "title": "Bulletin municipal d’avril 2024, p. 8",
+        "publisher": "Mairie de Tarnac",
+        "date": null,
+        "locator": "Le bilan du Noël précédant la parution du bulletin confirme 95 colis distribués par le conseil municipal."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Perpezac-le-Noir",
+    "code": "19162",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Perpezac-le-Noir",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 115,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants à partir de 75 ans.",
+    "note": "87 colis alimentaires individuels et 28 pour couples. Les 10 colis de soins de confort remis en institution sont exclus. 153 est un nombre de bénéficiaires.",
+    "sources": [
+      {
+        "url": "https://www.perpezaclenoir.fr/-u/bulletin-municipal-2021.pdf#page=31",
+        "title": "Bulletin municipal 2021, commission sociale, p. 31",
+        "publisher": "Mairie de Perpezac-le-Noir",
+        "date": null,
+        "locator": "Le bulletin confirme la remise les 11 et 12 décembre 2021 et détaille les colis alimentaires simples et doubles."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Champagnac-la-Noaille",
+    "code": "19039",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Champagnac-la-Noaille",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 9,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans n’ayant pas pu venir au repas.",
+    "note": "Huit à domicile et une personne en maison de retraite.",
+    "sources": [
+      {
+        "url": "https://champagnac-la-noaille.fr/wp-content/uploads/sites/154/2022/08/bulletin-municipal-n%C2%B016.pdf#page=2",
+        "title": "Bulletin municipal n° 16, p. 2",
+        "publisher": "Mairie de Champagnac-la-Noaille",
+        "date": null,
+        "locator": "Le bulletin de début 2022 rapporte neuf remises de colis de douceurs le 3 décembre 2021."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Gérardmer",
+    "code": "88196",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "CCAS de Gérardmer",
+    "title": "Colis de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 72 ans et plus.",
+    "note": "La capacité envisagée de fournir 1 100 produits n’est pas le nombre de colis remis.",
+    "sources": [
+      {
+        "url": "https://www.unccas.org/un-colis-de-noel-valorisant-les-savoir-faire-locaux-le-benevolat-et-les-circuits-courts",
+        "title": "Un colis de Noël valorisant les savoir-faire locaux",
+        "publisher": "UNCCAS",
+        "date": null,
+        "locator": "Le bilan atteste une remise de colis de produits locaux par les élus et des bénévoles à partir du 16 décembre 2017."
+      }
+    ],
+    "canalRecherche": "bilan"
+  },
+  {
+    "city": "Rannée",
+    "code": "35235",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "Commune de Rannée",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 44,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Administrés de plus de 85 ans.",
+    "note": "Le compte rendu du 20 janvier 2026 fait le bilan du Noël précédent.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/32db55385b84ffb334d7c9e48e88a352",
+        "title": "Conseil municipal du 20 janvier 2026, questions diverses",
+        "publisher": "Mairie de Rannée",
+        "date": "2026-01-20",
+        "locator": "Le procès-verbal confirme que la distribution est close et que 44 colis ont été remis."
+      }
+    ],
+    "canalRecherche": "pv"
+  }
+]

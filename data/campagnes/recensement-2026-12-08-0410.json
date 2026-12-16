@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Pédernec",
+    "code": "22164",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune de Pédernec / CCAS",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 145,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 75 ans",
+    "note": "Le bulletin indique près de 145 colis remis le 12 décembre 2020, avec café, chocolats, vin et pâté.",
+    "sources": [
+      {
+        "url": "https://www.pedernec.fr/images/mesimages/Bulletins_municipaux/Bulletin-74-Janvier-2021.pdf#page=6",
+        "title": "Bulletin municipal n°74, janvier 2021, p. 6",
+        "publisher": "Commune de Pédernec",
+        "date": null,
+        "locator": "Le bulletin indique près de 145 colis remis le 12 décembre 2020, avec café, chocolats, vin et pâté."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Pédernec",
+    "code": "22164",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune de Pédernec / CCAS",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 170,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin de janvier 2023 confirme 170 colis distribués avec notamment des gâteaux, du café et du vin.",
+    "sources": [
+      {
+        "url": "https://www.pedernec.fr/images/mesimages/Bulletins_municipaux/Bulletin-78-janvier-2023.pdf#page=7",
+        "title": "Bulletin municipal n°78, janvier 2023, p. 7",
+        "publisher": "Commune de Pédernec",
+        "date": null,
+        "locator": "Le bulletin de janvier 2023 confirme 170 colis distribués avec notamment des gâteaux, du café et du vin."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Penvénan",
+    "code": "22166",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune de Penvénan / CCAS",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 85 ans et plus vivant à leur domicile",
+    "note": "Le CCAS et les élus ont distribué des colis de commerces locaux à la salle des fêtes et à domicile après l’annulation du repas. Quantité non indiquée.",
+    "sources": [
+      {
+        "url": "https://ville-penvenan.com/wp-content/uploads/2024/03/penvenan_bm38.pdf#page=11",
+        "title": "Bulletin d’informations municipales n°38, p. 11",
+        "publisher": "Commune de Penvénan",
+        "date": null,
+        "locator": "Le CCAS et les élus ont distribué des colis de commerces locaux à la salle des fêtes et à domicile après l’annulation du repas. Quantité non indiquée."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Penvénan",
+    "code": "22166",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune de Penvénan / CCAS",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 85 ans et plus",
+    "note": "Le bulletin de janvier 2025 atteste la distribution du 14 décembre 2024 par le CCAS et les bénévoles, dont la livraison à domicile ; le dossier CCAS d’avril 2025 décrit cette opération de Noël comme des colis gourmands. Quantité non publiée.",
+    "sources": [
+      {
+        "url": "https://ville-penvenan.com/wp-content/uploads/2025/01/penvenan_bm_54.pdf#page=5",
+        "title": "Bulletins municipaux de janvier 2025 p. 5 et avril 2025 p. 7",
+        "publisher": "Commune de Penvénan",
+        "date": null,
+        "locator": "Le bulletin de janvier 2025 atteste la distribution du 14 décembre 2024 par le CCAS et les bénévoles, dont la livraison à domicile ; le dossier CCAS d’avril 2025 décrit cette opération de Noël comme des colis gourmands. Quantité non publiée. Nature : https://ville-penvenan.com/wp-content/uploads/2025/04/penvenan_bm_55_web.pdf#page=4"
+      }
+    ],
+    "canalRecherche": "bulletins municipaux"
+  }
+]

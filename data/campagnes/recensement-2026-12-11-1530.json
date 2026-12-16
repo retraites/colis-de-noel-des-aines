@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Roost-Warendin",
+    "code": "59509",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Roost-Warendin",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2010,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 800,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin rapporte plus de 800 sacs de victuailles effectivement remis à la salle des fêtes ou à la maison de quartier de Belleforière. Le total exact n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ville-roostwarendin.fr/medias/2016/12/2011-01-4Pages-Voeux-janvier-2011.pdf#page=4",
+        "title": "Roost-Warendin Infos et vœux, janvier 2011",
+        "publisher": "Commune de Roost-Warendin",
+        "date": "2011-01",
+        "locator": "Bilan de la remise de Noël 2010, distincte des autres éditions."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Roost-Warendin",
+    "code": "59509",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Roost-Warendin",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2011,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 800,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 65 ans",
+    "note": "Le bulletin rapporte plus de 800 sacs de victuailles effectivement remis à la salle des fêtes ou à la maison de quartier de Belleforière. Le total exact n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ville-roostwarendin.fr/medias/2016/12/2011-12-4Pages-Voeux-decembre-2011.pdf#page=6",
+        "title": "Roost-Warendin Infos et vœux, décembre 2011",
+        "publisher": "Commune de Roost-Warendin",
+        "date": "2011-12",
+        "locator": "Bilan de la remise de Noël 2011, distincte des autres éditions."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Ozoir-la-Ferrière",
+    "code": "77350",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS et ville d’Ozoir-la-Ferrière",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans vivant seuls ou en couple",
+    "note": "Le CCAS et les agents municipaux ont distribué les colis à domicile, avec une remise aussi à la résidence pour seniors. Foie gras, terrine et financiers notamment. Environ 879 personnes sont mentionnées, pas 879 colis.",
+    "sources": [
+      {
+        "url": "https://www.mairie-ozoir-la-ferriere.fr/wp-content/uploads/2020/07/Ozoir_Mag_N122.pdf#page=33",
+        "title": "Ozoir Mag n° 122, janvier–février 2021, p. 33",
+        "publisher": "Ville d’Ozoir-la-Ferrière",
+        "date": "2021-01",
+        "locator": "Le magazine municipal relate les remises effectuées en décembre 2020."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Gérardmer",
+    "code": "88196",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "Ville et CCAS de Gérardmer",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Gérardmer",
+    "note": "Le reportage confirme les premières remises en mairie le 10 décembre. Les colis contenaient notamment des confiseries, des pâtes et de la terrine. Les 960 colis annoncés pour toute la campagne ne sont pas un bilan final.",
+    "sources": [
+      {
+        "url": "https://vosgesinfo.fr/gerardmerinfo/2025/12/un-avant-gout-de-noel-pour-les-seniors-de-gerardmer/",
+        "title": "Un avant-goût de Noël pour les seniors de Gérardmer",
+        "publisher": "Gérardmer Info",
+        "date": "2025-12-11",
+        "locator": "Premier jour de remise attesté ; total final inconnu."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Forges-les-Eaux",
+    "code": "76276",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune de Forges-les-Eaux et bénévoles de la Banque alimentaire",
+    "title": "Colis d’aide alimentaire",
+    "year": 2016,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Ménages bénéficiaires de l’aide alimentaire",
+    "note": "Le conseil municipal rend compte de distributions hebdomadaires et du concours des bénévoles et des services techniques. Il comptabilise des rations alimentaires séparément pour les foyers de la commune et des environs, sans donner un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/403c4a378a5723ce55df8443ad7c1ddc",
+        "title": "Procès-verbal du conseil municipal du 19 décembre 2016, p. 16–17",
+        "publisher": "Commune de Forges-les-Eaux",
+        "date": "2016-12-19",
+        "locator": "Bilan municipal de remises effectuées depuis octobre 2016, distinctes des colis des aînés."
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  }
+]

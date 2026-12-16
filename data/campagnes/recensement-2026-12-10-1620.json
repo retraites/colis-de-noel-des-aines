@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Couchey",
+    "code": "21200",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Couchey",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 133,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants à partir de 78 ans",
+    "note": "Le bulletin indique 133 colis remis, dont onze en maison de retraite.",
+    "sources": [
+      {
+        "url": "https://www.mairie-de-couchey.fr/wp-content/uploads/2023/01/COUCHEY-bulletin-Municipale-N%C2%B0-167.pdf#page=10",
+        "title": "Bulletin municipal de Couchey n°167",
+        "publisher": "Commune de Couchey",
+        "date": "2022-12",
+        "locator": "p. 10 — colis aux aînés"
+      }
+    ],
+    "canalRecherche": "archives municipales"
+  },
+  {
+    "city": "Couchey",
+    "code": "21200",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Couchey",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 141,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants à partir de 78 ans",
+    "note": "Le 21 décembre, un colis par habitant éligible a été remis à 141 personnes, dont douze en EHPAD. Le bulletin détaille les produits alimentaires et distingue les colis en établissement.",
+    "sources": [
+      {
+        "url": "https://www.mairie-de-couchey.fr/wp-content/uploads/2022/01/COUCHEY-bulletin-Municipale-N%C2%B0-165-Web.pdf#page=6",
+        "title": "Bulletin municipal de Couchey n°165",
+        "publisher": "Commune de Couchey",
+        "date": "2021-12",
+        "locator": "p. 6 — Des colis de Noël pour nos aînés"
+      }
+    ],
+    "canalRecherche": "archives municipales"
+  },
+  {
+    "city": "Les Hermites",
+    "code": "37116",
+    "dept": "37",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS des Hermites",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants à partir de 70 ans",
+    "note": "Les colis ont été remis lors du marché de Noël le 17 décembre. Ils contenaient notamment de la confiture, du fromage et des rillettes de producteurs locaux. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://www.leshermites.fr/pdf/la-vie-hermitoise-2023.pdf#page=28",
+        "title": "La Vie Hermitoise 2023",
+        "publisher": "Commune des Hermites",
+        "date": "2023-12",
+        "locator": "p. 28 — Noël aux Hermites"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Les Hermites",
+    "code": "37116",
+    "dept": "37",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS des Hermites",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants à partir de 70 ans",
+    "note": "Remis au marché de Noël le 15 décembre, les colis contenaient notamment confiture, fromage, rillettes et jus de pommes. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://www.leshermites.fr/pdf/Bulletin-municipal-vie-hermitoise.pdf#page=29",
+        "title": "La Vie Hermitoise n°50",
+        "publisher": "Commune des Hermites",
+        "date": "2024-12",
+        "locator": "p. 29 — Noël aux Hermites"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Montpon-Ménestérol",
+    "code": "24294",
+    "dept": "24",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Montpon-Ménestérol",
+    "title": "Colis de Noël du CCAS",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants à partir de 75 ans, hors EHPAD",
+    "note": "Le journal municipal indique que les colis, livrés en mairie fin novembre, ont ensuite été distribués. Chacun incluait un pot de miel des ruches municipales. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/1c2d7be121a487e7a2e0410ecb65f8b6",
+        "title": "Le Lien, décembre 2025",
+        "publisher": "Commune de Montpon-Ménestérol",
+        "date": "2025-12",
+        "locator": "Les colis de Noël du CCAS"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

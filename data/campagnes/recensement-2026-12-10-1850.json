@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Nozay",
+    "code": "44113",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Commune et CCAS de Nozay",
+    "title": "Colis gastronomiques de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 264,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 75 ans et plus",
+    "note": "264 colis alimentaires ont été remis à domicile à 332 bénéficiaires. Le colis contenait notamment terrine, foie gras, vin et chocolats. Le bon d’achat de 10 € était un complément distinct.",
+    "sources": [
+      {
+        "url": "https://www.nozay44.fr/medias/sites/4/2021/01/Flash-Infos-janvier-2021.pdf#page=4",
+        "title": "Flash Infos n°388 du 4 janvier 2021",
+        "publisher": "Commune de Nozay",
+        "date": "2021-01-04",
+        "locator": "p. 4 — CCAS, Distribution des colis de Noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Nozay",
+    "code": "44113",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Commune et CCAS de Nozay",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 130,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Le bulletin de janvier 2023 confirme la remise effective de 130 colis à domicile. Le bulletin d’octobre 2022 précise qu’il s’agissait de colis gourmands, sans détailler leur composition.",
+    "sources": [
+      {
+        "url": "https://www.nozay44.fr/medias/sites/4/2023/01/N11_JANVIER-2023-WEB.pdf#page=4",
+        "title": "Nozay & vous n°11, janvier 2023",
+        "publisher": "Commune de Nozay",
+        "date": "2023-01",
+        "locator": "p. 4 — Un colis pour les fêtes. Nature confirmée dans Nozay & vous n°8 (octobre 2022), p. 6"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Aiglemont",
+    "code": "08003",
+    "dept": "08",
+    "region": "Grand Est",
+    "org": "Commune et CCAS d’Aiglemont",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 290,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 67 ans et plus",
+    "note": "Les conseillers municipaux ont livré 175 coffrets pour les personnes seules et 115 pour les couples. Le bilan décrit un coffret gourmand en deux formats, soit 290 coffrets livrés.",
+    "sources": [
+      {
+        "url": "https://www.aiglemont.fr/wp-content/uploads/2023/12/AIGLEMONT-MAG-2024-BD.pdf#page=6",
+        "title": "Aiglemont Magazine 2024",
+        "publisher": "Commune d’Aiglemont",
+        "date": "2024",
+        "locator": "p. 6 — Colis de Noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Aiglemont",
+    "code": "08003",
+    "dept": "08",
+    "region": "Grand Est",
+    "org": "Commune et CCAS d’Aiglemont",
+    "title": "Colis festifs de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 278,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 68 ans et plus",
+    "note": "Le bulletin municipal confirme 278 colis de fête remis à domicile par les élus, assortis de produits alimentaires et de gourmandises.",
+    "sources": [
+      {
+        "url": "https://www.aiglemont.fr/wp-content/uploads/2025/01/2025-AIGLEMONT.pdf#page=8",
+        "title": "Aiglemont Magazine 2025",
+        "publisher": "Commune d’Aiglemont",
+        "date": "2025-01",
+        "locator": "p. 8 — Les aînés gâtés pour les fêtes grâce au CCAS"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Messimy-sur-Saône",
+    "code": "01243",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Messimy-sur-Saône",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas du 3 octobre",
+    "note": "Quatre équipes ont remis les paniers gourmands aux aînés concernés en décembre. Le bulletin ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/63c6429b3418aad47c2f469d80d06634",
+        "title": "Info Village n°127, février 2022",
+        "publisher": "Commune de Messimy-sur-Saône",
+        "date": "2022-02",
+        "locator": "Comité consultatif d’action sociale"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,95 @@
+[
+  {
+    "city": "Fressines",
+    "code": "79129",
+    "dept": "79",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS et commune de Fressines",
+    "title": "Colis de produits régionaux remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 184,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus",
+    "note": "Le 22 janvier 2022, les élus et le CCAS ont remis à domicile 184 colis de produits régionaux après l’annulation du repas des aînés : 85 pour personnes seules et 99 pour couples.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/8611fe8e055b575539ef817dc8ff0664",
+        "title": "Fressines Infos n°125, rubrique CCAS",
+        "publisher": "Commune de Fressines",
+        "date": "2022-01-22",
+        "locator": "Rubrique Colis des aînés : 184 colis distribués"
+      }
+    ],
+    "canalRecherche": "bulletin municipal reproduit sur Pappers"
+  },
+  {
+    "city": "Saint-Genis-Pouilly",
+    "code": "01354",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Genis-Pouilly",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 350,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le Dauphiné Libéré dénombre près de 350 colis remis par le CCAS les 10 et 11 décembre 2025 en salle du conseil municipal. Le Trait d’Union de juin 2026, p. 6, confirme le dispositif. Total approximatif ; les détails du contenu de cette édition ne sont pas donnés dans l’extrait public.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2025/12/12/pres-de-350-colis-remis-aux-aines-par-le-ccas",
+        "title": "Près de 350 colis remis aux aînés par le CCAS",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-12",
+        "locator": "Titre et début de l’article : près de 350 remis lors des deux journées"
+      }
+    ],
+    "canalRecherche": "presse locale recoupée avec le bulletin municipal"
+  },
+  {
+    "city": "Maussane-les-Alpilles",
+    "code": "13058",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Maussane-les-Alpilles",
+    "title": "Colis de Noël remis aux seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants à partir de 70 ans",
+    "note": "Le bulletin de l’été 2025 revient sur la fin d’année 2024 et confirme plus de 300 colis de Noël distribués aux seniors. Le nombre exact n’est pas fourni. Le repas des aînés, qui a réuni plus de 170 convives, est distinct.",
+    "sources": [
+      {
+        "url": "https://www.maussanelesalpilles.fr/wp-content/uploads/2026/03/BM-100_compressed-2.pdf#page=14",
+        "title": "Bulletin municipal n°100, été–automne 2025",
+        "publisher": "Commune de Maussane-les-Alpilles",
+        "date": "2025-06",
+        "locator": "Page 14, rubrique Nos aînés ; plus de 300 colis effectivement distribués"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

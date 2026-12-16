@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Carignan-de-Bordeaux",
+    "code": "33099",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Carignan-de-Bordeaux",
+    "title": "Colis de dégustation de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 260,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés concernés par le repas municipal",
+    "note": "Le bilan de janvier 2021 donne 167 coffrets individuels et 93 duo, soit 260 coffrets pour 353 personnes. Le chiffre de 350 avancé par une tribune d’avril 2022 ne concorde pas avec le décompte détaillé et contemporain ; il n’est pas retenu.",
+    "sources": [
+      {
+        "url": "https://www.carignandebordeaux.fr/wp-content/uploads/2021/01/Actus-janvier-2021-web.pdf#page=3",
+        "title": "Carignan de Bordeaux n°1, janvier 2021, p. 3",
+        "publisher": "Commune de Carignan-de-Bordeaux",
+        "date": "2021-01",
+        "locator": "Bilan municipal : 167 coffrets individuels + 93 duo, distribués en remplacement du repas avant Noël."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Roost-Warendin",
+    "code": "59509",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Municipalité de Roost-Warendin",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Roost-Warendin",
+    "note": "Le bilan municipal indique plus de 800 colis effectivement distribués à Noël 2025. Il décrit notamment brioches, clémentines et terrine de canard. Le chiffre n’étant qu’une borne, aucun total exact n’est inscrit.",
+    "sources": [
+      {
+        "url": "https://www.ville-roostwarendin.fr/medias/2026/01/WEB-4-pages-infos-voeux-janvier-2026-A4.pdf#page=3",
+        "title": "Le 4 Pages, janvier 2026, p. 3",
+        "publisher": "Ville de Roost-Warendin",
+        "date": "2026-01",
+        "locator": "Bilan municipal de la distribution effective, avec borne de plus de 800 colis et composition."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Roost-Warendin",
+    "code": "59509",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Municipalité de Roost-Warendin",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 820,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés et bénéficiaires du CCAS",
+    "note": "Le retour municipal indique 820 colis gourmands remis le 12 décembre 2023 sur deux points de distribution. Ce nombre ne correspond ni aux 806 de 2024 ni à la borne publiée pour 2025.",
+    "sources": [
+      {
+        "url": "https://www.ville-roostwarendin.fr/medias/2024/01/WEB-4-pages-infos-voeux-janvier-2024-A4.pdf#page=6",
+        "title": "Le 4 Pages, janvier 2024, p. 6",
+        "publisher": "Ville de Roost-Warendin",
+        "date": "2024-01",
+        "locator": "Le retour municipal indique le nombre de colis et leur remise à deux points, avec détail de produits."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Murianette",
+    "code": "38271",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Murianette",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 97,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "Le bulletin indique que 97 colis garnis de produits locaux et artisanaux ont été distribués en mairie le samedi 12 décembre 2020, en remplacement du repas des aînés.",
+    "sources": [
+      {
+        "url": "https://murianette.fr/wp-content/uploads/sites/392/2019/01/Petit-Murianettois-Janvier-2021.pdf#page=6",
+        "title": "Le Petit Murianettois n°128, janvier 2021, p. 6",
+        "publisher": "Commune de Murianette",
+        "date": "2021-01",
+        "locator": "Le bulletin original et son fac-similé textuel concordent sur 97 colis et leur nature : https://fr.readkong.com/page/janvier-2021-ville-de-murianette-2415290."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Seignosse",
+    "code": "40296",
+    "dept": "40",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Seignosse",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 550,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Seignosse",
+    "note": "Le bilan municipal du printemps 2025 indique 550 colis distribués pour Noël 2024. Le colis réunissait notamment du canard, du miel et des chocolats. Ne pas attribuer ce chiffre à Noël 2025.",
+    "sources": [
+      {
+        "url": "https://seignosse.fr/sites/seignosse/files/2025-04/sei_la-nouvelle_27_web.pdf#page=23",
+        "title": "Seignosse La Nouvelle n°27, p. 23",
+        "publisher": "Commune de Seignosse",
+        "date": "2025-04",
+        "locator": "Le bulletin chiffre 550 colis effectivement distribués et décrit la composition. Les pages voisines reviennent sur décembre et janvier."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

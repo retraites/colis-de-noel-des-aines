@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Bandraboua",
+    "code": "97602",
+    "dept": "976",
+    "region": "Mayotte",
+    "org": "Commune et CCAS de Bandraboua",
+    "title": "Colis alimentaires du Ramadan",
+    "year": 2018,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants en grande précarité, dont des personnes âgées",
+    "note": "Le 11 juin 2018, les équipes ont remis des colis alimentaires à domicile, avec riz, tomates, huile et viande. Près de 200 personnes en ont bénéficié ; la source ne donne pas le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://lejournaldemayotte.yt/articles/colis-ramadan-un-soulagement-pour-les-habitants-en-precarite-a-bandraboua",
+        "title": "Colis Ramadan : un soulagement pour les habitants en précarité à Bandraboua",
+        "publisher": "Le Journal de Mayotte",
+        "date": "2018-06-12",
+        "locator": "Le reportage décrit la distribution à domicile et le contenu des colis. Le maire et la direction du CCAS précisent le rôle de la commune et l’aide des commerçants."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Saint-Didier-au-Mont-d'Or",
+    "code": "69194",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Didier-au-Mont-d’Or",
+    "title": "Colis gourmands des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 220,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 80 ans et plus",
+    "note": "Le bulletin municipal de décembre 2026 comptabilise 220 colis gourmands distribués aux habitants âgés de 80 ans et plus.",
+    "sources": [
+      {
+        "url": "https://saintdidieraumontdor.fr/wp-content/uploads/2026/11/463_EN_BREF_DECEMBRE-web-1.pdf#page=3",
+        "title": "En bref n°463, décembre 2026, Le chiffre du mois",
+        "publisher": "Commune de Saint-Didier-au-Mont-d’Or",
+        "date": null,
+        "locator": "Le bulletin indique expressément 220 colis gourmands distribués, et non commandés ou prévus."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Beauchastel",
+    "code": "07027",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Beauchastel",
+    "title": "Colis gourmands des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La mairie a remis des paniers gourmands à la place du repas annuel. Le titre chiffre l’opération à 300 ; la partie publique de l’article ne permet pas de confirmer le bilan final.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2020/12/07/distribution-de-300-colis-gourmands-pour-les-anciens",
+        "title": "Distribution de 300 colis gourmands pour les anciens",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-07",
+        "locator": "La légende constate une remise de paniers gourmands et le résumé de l’article identifie l’opération qui remplace le repas communal."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "L'Étrat",
+    "code": "42092",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de L’Étrat",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 263,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La municipalité a organisé la distribution de 263 colis de Noël ; l’article montre une remise effective d’un colis garni.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/culture-loisirs/2020/12/11/la-municipalite-distribue-263-colis-de-noel-a-ses-aines",
+        "title": "La municipalité distribue 263 colis de Noël à ses aînés",
+        "publisher": "Le Progrès",
+        "date": "2020-12-11",
+        "locator": "Le titre chiffre la distribution municipale et la légende de la photographie confirme une remise effective de colis garni."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Orsan",
+    "code": "30191",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "CCAS d’Orsan",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 90,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans ne participant pas au repas",
+    "note": "Le CCAS indique avoir remis près de 90 colis gourmands les 12 et 13 décembre 2024. Le repas est distinct.",
+    "sources": [
+      {
+        "url": "https://www.orsan.fr/wp-content/uploads/2024/12/Bulletin-N%C2%B072-Orsan-compressed.pdf#page=10",
+        "title": "Bulletin d’information d’Orsan n°72, décembre 2024, p. 10",
+        "publisher": "Commune d’Orsan",
+        "date": null,
+        "locator": "Le bulletin décrit deux jours de distribution et donne un nombre approximatif de colis gourmands effectivement distribués."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

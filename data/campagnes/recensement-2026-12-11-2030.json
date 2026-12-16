@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Pichanges",
+    "code": "21483",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Pichanges",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village",
+    "note": "Samedi 17 décembre 2022, le CCAS a livré des paniers en remplacement du repas des aînés.",
+    "sources": [
+      {
+        "url": "https://www.pichanges.org/wp-content/uploads/2023/10/Pichanias_35_automne_hiver_2022.pdf#page=7",
+        "title": "Le Pichanias n°35, automne-hiver 2022",
+        "publisher": "Commune de Pichanges",
+        "date": null,
+        "locator": "La rubrique CCAS confirme les remises. La photo du panier montre notamment des conserves, des meringues et des boissons."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Pichanges",
+    "code": "21483",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Pichanges",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 67 ans qui le souhaitaient",
+    "note": "Le repas des aînés ayant été annulé, les habitants de plus de 67 ans qui le souhaitaient ont reçu un panier.",
+    "sources": [
+      {
+        "url": "https://www.pichanges.org/wp-content/uploads/2022/01/Pichanias_31_automne_hiver_2020.pdf#page=7",
+        "title": "Le Pichanias n°31, automne-hiver 2020",
+        "publisher": "Commune de Pichanges",
+        "date": null,
+        "locator": "Le bulletin municipal confirme des paniers gourmands effectivement remis le 12 décembre 2020."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Pichanges",
+    "code": "21483",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Pichanges",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village",
+    "note": "Les élus et les membres du CCAS ont distribué les paniers le 14 décembre 2019.",
+    "sources": [
+      {
+        "url": "https://www.pichanges.org/wp-content/uploads/2022/01/Pichanias_29_automne_hiver_2019.pdf#page=7",
+        "title": "Le Pichanias n°29, automne-hiver 2019",
+        "publisher": "Commune de Pichanges",
+        "date": null,
+        "locator": "Le bulletin décrit la tournée et illustre le coffret ouvert avec des produits alimentaires."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Pichanges",
+    "code": "21483",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Pichanges",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas choisi le repas",
+    "note": "Le CCAS a distribué les paniers le 16 décembre 2017, aux aînés qui ne souhaitaient pas participer au repas.",
+    "sources": [
+      {
+        "url": "https://www.pichanges.org/wp-content/uploads/2021/10/Pichanias_25_automne_hiver_2017.pdf#page=7",
+        "title": "Le Pichanias n°25, automne-hiver 2017",
+        "publisher": "Commune de Pichanges",
+        "date": null,
+        "locator": "Le bulletin confirme la distribution ; les paniers illustrés contiennent des produits alimentaires."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Pichanges",
+    "code": "21483",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Pichanges",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 67 ans ayant choisi le panier",
+    "note": "Le 12 décembre 2015, les membres du CCAS ont porté les paniers à domicile.",
+    "sources": [
+      {
+        "url": "https://www.pichanges.org/wp-content/uploads/2021/10/Pichanias_21_automne_hiver_2015.pdf#page=9",
+        "title": "Le Pichanias n°21, automne-hiver 2015",
+        "publisher": "Commune de Pichanges",
+        "date": null,
+        "locator": "Le bulletin confirme les visites aux habitants ayant choisi le panier et présente les deux assortiments alimentaires."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

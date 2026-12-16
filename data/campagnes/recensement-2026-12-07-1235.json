@@ -1,0 +1,219 @@
+[
+  {
+    "city": "Audenge",
+    "code": "33019",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS d’Audenge",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1513,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Audenge.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.ville-audenge.fr/medias/2026/02/MAG-n61-AUDENGE-260126-web.pdf#page=3",
+        "title": "Audenge Mag n° 61, Retour en images",
+        "publisher": "Ville d’Audenge",
+        "date": null,
+        "locator": "Le magazine de début 2026 confirme 1 513 colis distribués en décembre 2025."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Audenge",
+    "code": "33019",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Ville d’Audenge",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1350,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Audenge.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.ville-audenge.fr/medias/2025/04/AUDENGE-MAG57-250326-web.pdf#page=6",
+        "title": "Audenge Mag n° 57, Retour en images",
+        "publisher": "Ville d’Audenge",
+        "date": null,
+        "locator": "Le magazine d’avril 2025 recense 1 350 colis distribués en décembre précédent."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Dingsheim",
+    "code": "67097",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune de Dingsheim",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://api.neopse.com/rest/site/files/download/486549?projectId=541#page=4",
+        "title": "Conseil municipal du 14 décembre 2020",
+        "publisher": "Commune de Dingsheim",
+        "date": "2020-12-14",
+        "locator": "Le rapport de la commission indique que les conseillers ont remis les colis le 12 décembre."
+      }
+    ],
+    "canalRecherche": "proces-verbal"
+  },
+  {
+    "city": "Scherwiller",
+    "code": "67445",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune de Scherwiller",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Les colis remplaçaient le repas annulé à cause du Covid.",
+    "sources": [
+      {
+        "url": "https://www.dna.fr/culture-loisirs/2021/12/21/distribution-des-colis-de-noel",
+        "title": "Distribution des colis de Noël",
+        "publisher": "Dernières Nouvelles d’Alsace",
+        "date": "2021-12-21",
+        "locator": "Le reportage confirme la remise le 18 décembre 2021."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Trimbach",
+    "code": "67494",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune de Trimbach",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de plus de 65 ans.",
+    "note": "Le reportage évoque environ 80 personnes âgées ; il ne donne pas un décompte distinct des coffrets.",
+    "sources": [
+      {
+        "url": "https://www.dna.fr/culture-loisirs/2021/12/24/des-colis-de-noel-ont-ete-distribues-aux-aines",
+        "title": "Des colis de Noël ont été distribués aux aînés",
+        "publisher": "Dernières Nouvelles d’Alsace",
+        "date": "2021-12-24",
+        "locator": "L’article atteste les visites des élus et la remise de coffrets après l’annulation de la fête."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Vittel",
+    "code": "88516",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "Conseil municipal des jeunes de Vittel et Croix-Rouge",
+    "title": "Colis de Noël solidaires",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes en situation de précarité.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/6c89461a448cee4497dd9bd0dd9e1727",
+        "title": "Procès-verbal de la séance du 19 février 2026",
+        "publisher": "Ville de Vittel",
+        "date": "2026-02-19",
+        "locator": "Le bilan des actions jeunesse indique la distribution du 30 décembre 2025 avec la Croix-Rouge."
+      }
+    ],
+    "canalRecherche": "proces-verbal"
+  },
+  {
+    "city": "Bussac-Forêt",
+    "code": "17074",
+    "dept": "17",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Bussac-Forêt",
+    "title": "Colis de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes seules de plus de 75 ans.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/692ae1502214a90997fc439f8317c4e4",
+        "title": "Compte rendu du conseil municipal du 11 décembre 2024",
+        "publisher": "Commune de Bussac-Forêt",
+        "date": "2024-12-11",
+        "locator": "Le procès-verbal indique que les colis ont été remis et que la mairie a reçu les remerciements des bénéficiaires."
+      }
+    ],
+    "canalRecherche": "proces-verbal"
+  }
+]

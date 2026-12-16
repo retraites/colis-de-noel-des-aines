@@ -1,0 +1,257 @@
+[
+  {
+    "city": "Saint-Cloud",
+    "code": "92064",
+    "dept": "92",
+    "region": "Île-de-France",
+    "org": "Commune de Saint-Cloud, avec son service social",
+    "title": "Colis de douceurs des fêtes aux aînés",
+    "year": 1951,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers de personnes âgées de Saint-Cloud, alors en Seine-et-Oise.",
+    "note": "Pour Noël 1951 et le Nouvel An 1952, la municipalité a fait remettre un colis de douceurs à plus de 260 foyers âgés, avec le concours de son service social et du Parrainage des vieillards. Le bulletin chiffre les foyers, pas le total exact des colis. Le banquet de Pâques est une autre opération.",
+    "sources": [
+      {
+        "url": "https://www.saintcloud.fr/sites/st-cloud/files/archives/bulletins_minicipaux/BM_45.pdf#page=5",
+        "title": "Bulletin municipal de Saint-Cloud n° 45, octobre–décembre 1951 : Pour les anciens",
+        "publisher": "Commune de Saint-Cloud",
+        "date": null,
+        "locator": "PDF p. 5, en haut à droite. Numéro daté octobre–décembre 1951, bouclé avec les vœux de 1952 ; remise relatée au passé."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-Cloud",
+    "code": "92064",
+    "dept": "92",
+    "region": "Île-de-France",
+    "org": "Bureau d’aide sociale de Saint-Cloud",
+    "title": "Colis de denrées et de friandises des fêtes aux aînés",
+    "year": 1955,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés nécessiteux de Saint-Cloud, alors en Seine-et-Oise.",
+    "note": "Le Bureau d’aide sociale a remis à domicile, avec l’appui du personnel municipal, un colis de denrées et de friandises aux aînés nécessiteux. Le sac de charbon était distinct. Le bulletin ne donne pas de total. Les colis pour les militaires et ceux de la Ligue féminine d’action catholique relèvent d’autres opérations.",
+    "sources": [
+      {
+        "url": "https://www.saintcloud.fr/sites/st-cloud/files/archives/bulletins_minicipaux/BM_61.pdf#page=7",
+        "title": "Bulletin municipal de Saint-Cloud n° 61, octobre–décembre 1955 : Colis à l’occasion des fêtes de fin d’année",
+        "publisher": "Commune de Saint-Cloud",
+        "date": null,
+        "locator": "PDF p. 7, colonne de droite, remise à domicile au passé. Date de l’édition en couverture."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Wasquehal",
+    "code": "59646",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Wasquehal",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Wasquehal ; pas d’âge minimal indiqué.",
+    "note": "En décembre 2021, plus de 2 000 colis gourmands ont été distribués dans les résidences ou les bâtiments de la Ville. Le bulletin ne donne pas de total exact. La remise par une association aux anciens combattants est distincte.",
+    "sources": [
+      {
+        "url": "https://www.ville-wasquehal.fr/wp-content/uploads/2022/01/Wasquehalien_Janvier_2022_web.pdf#page=8",
+        "title": "Le Wasquehalien, janvier 2022 : Des colis de Noël pour nos aînés",
+        "publisher": "Commune de Wasquehal",
+        "date": null,
+        "locator": "PDF p. 8, rubrique solidarité, bilan de décembre."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Bouloc",
+    "code": "31079",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Bouloc",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 180,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans ou plus ; un colis gourmand par foyer pour ceux qui choisissaient cette formule.",
+    "note": "En décembre 2022, 180 colis ont été distribués, avec notamment du canard à l’orange et du cake. Le repas des aînés constituait une autre option.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2023/01/04/repas-ou-colis-les-aines-ont-eu-le-choix-pour-noel-10903126.php",
+        "title": "Repas ou colis, les aînés ont eu le choix pour Noël",
+        "publisher": "La Dépêche du Midi",
+        "date": "2023-01-04",
+        "locator": "Premier paragraphe : bilan de décembre, quantité et contenu."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Escosse",
+    "code": "09116",
+    "dept": "09",
+    "region": "Occitanie",
+    "org": "Commune d’Escosse et comité des fêtes",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Escosse de plus de 70 ans.",
+    "note": "En décembre 2014, la commune et le comité des fêtes ont organisé un goûter de Noël. Le reportage indique que les 64 aînés ont reçu un petit colis gourmand, distinct du cadeau offert aux enfants. Il dénombre les bénéficiaires, pas le stock de colis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2014/12/22/2016432-un-avant-gout-de-noel-pour-les-enfants.html",
+        "title": "Un avant-goût de Noël pour les enfants",
+        "publisher": "La Dépêche du Midi",
+        "date": "2014-12-22",
+        "locator": "Deux paragraphes du reportage : l’âge des aînés, la remise et le caractère gourmand du colis sont explicites."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Saint-Cloud",
+    "code": "92064",
+    "dept": "92",
+    "region": "Île-de-France",
+    "org": "Commune et Bureau de bienfaisance de Saint-Cloud",
+    "title": "Colis de denrées et de friandises pour Noël et le Jour de l’An",
+    "year": 1953,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 300,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées précaires de Saint-Cloud, alors en Seine-et-Oise, notamment bénéficiaires du Bureau de bienfaisance ou de l’allocation aux vieux travailleurs.",
+    "note": "Le bulletin de fin 1953 atteste la distribution de près de 300 colis aux aînés pour Noël et le Jour de l’An. Le bulletin du premier trimestre 1953 décrit la même opération annuelle à domicile et son contenu : denrées et friandises. L’envoi de colis aux soldats et la collecte d’octobre sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.saintcloud.fr/sites/st-cloud/files/archives/bulletins_minicipaux/BM_53.pdf#page=5",
+        "title": "Bulletin municipal de Saint-Cloud n° 53, octobre–décembre 1953 : Distribution et envoi de colis à l’occasion de Noël et du Jour de l’An",
+        "publisher": "Commune de Saint-Cloud",
+        "date": null,
+        "locator": "PDF p. 5, en bas à droite. Remise relatée au passé dans un numéro daté d’octobre à décembre 1953, bouclé début 1954."
+      },
+      {
+        "url": "https://www.saintcloud.fr/sites/st-cloud/files/archives/bulletins_minicipaux/BM_50.pdf#page=7",
+        "title": "Bulletin municipal de Saint-Cloud n° 50, janvier–mars 1953 : Aide aux familles nombreuses et économiquement faibles",
+        "publisher": "Commune de Saint-Cloud",
+        "date": null,
+        "locator": "PDF p. 7, colonne de droite. Composition alimentaire de la distribution annuelle de Noël et du Jour de l’An ; aucun total exact propre à Noël 1953."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Reilhac",
+    "code": "15160",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Reilhac",
+    "title": "Coffrets de chocolats de Noël en maison de retraite",
+    "year": 2001,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 6,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Reilhac résidant en maison de retraite.",
+    "note": "À Noël 2001, le CCAS a remis six boîtes de chocolats fins aux aînés résidant en maison de retraite. Le bulletin mentionne aussi 63 colis aux plus de 70 ans, mais n’en indique pas le contenu : ces colis ne sont pas inclus dans le chiffre retenu.",
+    "sources": [
+      {
+        "url": "https://www.reilhac.fr/fr/media/bulletin-municipal-2001/#page=23",
+        "title": "Bulletin municipal 2001 de Reilhac : bilan du CCAS",
+        "publisher": "Commune de Reilhac",
+        "date": null,
+        "locator": "Page 23 du PDF original, bilan des activités du CCAS et paragraphe de Noël."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Reilhac",
+    "code": "15160",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Reilhac",
+    "title": "Coffrets de chocolats de Noël en maison de retraite",
+    "year": 2003,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 6,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Reilhac résidant en maison de retraite.",
+    "note": "À Noël 2003, le CCAS a remis six boîtes de chocolats fins aux aînés résidant en maison de retraite. Le bulletin mentionne aussi 78 colis aux plus de 70 ans, mais n’en indique pas le contenu : ces colis ne sont pas inclus dans le chiffre retenu.",
+    "sources": [
+      {
+        "url": "https://www.reilhac.fr/fr/media/bulletin-municipal-2003/#page=12",
+        "title": "Bulletin municipal 2003 de Reilhac : bilan du CCAS",
+        "publisher": "Commune de Reilhac",
+        "date": null,
+        "locator": "Page 12 du PDF original, bilan des activités du CCAS et paragraphe de Noël."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

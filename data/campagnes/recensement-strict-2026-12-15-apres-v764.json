@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Viviers",
+    "code": "07346",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Viviers",
+    "title": "Colis contenant un repas de fête remis aux aînés pour Noël",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 495,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers vivarois de 65 ans et plus, selon le bulletin.",
+    "note": "Le bulletin rapporte 495 colis contenant un repas de fête complet, distribués pour Noël 2020. Les 28 colis de toilette et écharpes en EHPAD sont distincts et ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://static.mairie-viviers.fr/media/documents/mairie-viviers-bulletin-municipal-2-32-pages-web-compresse.pdf#page=7",
+        "title": "Bulletin municipal de Viviers, octobre–décembre 2020",
+        "publisher": "Commune de Viviers",
+        "date": null,
+        "locator": "PDF p. 7, bilan de la distribution des colis de Noël."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Scaër",
+    "code": "29274",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Scaër",
+    "title": "Colis de Noël de produits locaux remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 244,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans.",
+    "note": "Le CCAS a fait distribuer 244 colis par les élus et bénévoles, avec des produits locaux dont gâteaux, confitures, vin, terrines et jus de pommes. Le bulletin mentionne aussi des dépôts en établissement sans préciser leur articulation avec le total : ils ne sont pas ajoutés.",
+    "sources": [
+      {
+        "url": "https://www.scaer.bzh/wp-content/uploads/2016/09/SCAER_MAG_50.pdf#page=21",
+        "title": "Le Mag n° 50, hiver 2020–2021",
+        "publisher": "Commune de Scaër",
+        "date": null,
+        "locator": "PDF p. 21, « Distribution de colis de Noël »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Pompignan",
+    "code": "82142",
+    "dept": "82",
+    "region": "Occitanie",
+    "org": "CCAS de Pompignan",
+    "title": "Ballotins de chocolats de Noël remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune, notamment les plus de 80 ans, et résidents pompignanais en EHPAD.",
+    "note": "Le 24 décembre, les membres du CCAS ont distribué des ballotins de chocolats, avec des fleurs et objets réalisés par les écoliers. Le repas de janvier est distinct. Quantité non publiée.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2024/12/31/des-gestes-du-coeur-pour-un-noel-lumineux-12420309.php",
+        "title": "Des gestes du cœur pour un Noël lumineux",
+        "publisher": "La Dépêche du Midi",
+        "date": "2024-12-31",
+        "locator": "Article du 31 décembre 2024, paragraphes sur la veille de Noël."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Pompignan",
+    "code": "82142",
+    "dept": "82",
+    "region": "Occitanie",
+    "org": "CCAS de Pompignan",
+    "title": "Colis gourmands de Noël remis à domicile",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 80 ans ou isolées.",
+    "note": "Les bénévoles du CCAS ont remis à domicile des colis de Noël, avec bûche ou chocolats parmi les cadeaux cités. L’article indique environ 40 visites, sans ventiler les présents alimentaires et les autres cadeaux.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2019/12/31/noel-pour-tous-avec-le-ccas-8634417.php",
+        "title": "Noël pour tous avec le CCAS",
+        "publisher": "La Dépêche du Midi",
+        "date": "2019-12-31",
+        "locator": "Article du 31 décembre 2019, bilan de la tournée des bénévoles."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-Germain-sur-Rhône",
+    "code": "74235",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Germain-sur-Rhône",
+    "title": "Colis de Noël de douceurs sucrées et salées remis aux aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; seuil non indiqué.",
+    "note": "Les bénévoles du CCAS ont remis le 19 décembre 2015 des colis de Noël contenant des douceurs sucrées et salées. Quantité non publiée.",
+    "sources": [
+      {
+        "url": "https://www.saint-germain-sur-rhone.com/medias/2015/02/echo-des-bois-n6.pdf#page=5",
+        "title": "L’Écho des Bois n° 6, janvier 2016",
+        "publisher": "Commune de Saint-Germain-sur-Rhône",
+        "date": null,
+        "locator": "PDF p. 5, « Colis de Noël pour nos aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

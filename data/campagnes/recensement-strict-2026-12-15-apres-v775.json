@@ -1,0 +1,33 @@
+[
+  {
+    "city": "Corenc",
+    "code": "38126",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Corenc et Ville de Corenc",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Corenc ayant réservé un colis ; remise à domicile si le déplacement en mairie était impossible.",
+    "note": "Le 15 décembre 2021, le CCAS et la Ville ont remis les colis de Noël en mairie et au domicile des aînés qui ne pouvaient venir. Les colis contenaient des produits alimentaires du parc naturel régional de Chartreuse. Le bulletin ne précise pas le nombre de colis. Le portage de repas et les boîtes de chocolats remises en EHPAD sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.ville-corenc.fr/wp-content/uploads/2025/03/Corenc-Mag-Jan.-2022.pdf#page=5",
+        "title": "Corenc Magazine, janvier 2022, p. 5",
+        "publisher": "Ville de Corenc",
+        "date": null,
+        "locator": "Page 5, rubrique Solidarités, retour sur les fêtes de fin d’année et la distribution du 15 décembre."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

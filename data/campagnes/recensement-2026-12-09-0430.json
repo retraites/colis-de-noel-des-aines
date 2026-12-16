@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Jolivet",
+    "code": "54281",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "CCAS de Jolivet",
+    "title": "Colis gourmands des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 75,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus choisissant un colis plutôt que le repas.",
+    "note": "Le CCAS a livré les colis à domicile.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2024/12/26/ccas-75-colis-gourmands-pour-les-aines-de-70-ans-et-plus",
+        "title": "CCAS : 75 colis gourmands pour les aînés de 70 ans et plus",
+        "publisher": "L’Est Républicain",
+        "date": "2024-12-26",
+        "locator": "Le titre indique 75 colis ; le début du compte rendu confirme la livraison à domicile."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Pagny-sur-Meuse",
+    "code": "55398",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune de Pagny-sur-Meuse",
+    "title": "Colis gourmands des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 96,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 70 ans.",
+    "note": "Distribution municipale le 21 décembre ; le repas annuel est distinct.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2024/12/28/la-commune-distribue-96-colis-aux-personnes-agees",
+        "title": "La commune distribue 96 colis aux personnes âgées",
+        "publisher": "L’Est Républicain",
+        "date": "2024-12-28",
+        "locator": "Titre et extrait du compte rendu sur la distribution de colis gourmands par les élus."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Montholon",
+    "code": "89003",
+    "dept": "89",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Montholon",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Montholon.",
+    "note": "Remise constatée à Champvallon, en cours à Aillant au 16 décembre. Le procès-verbal mentionne la composition sucrée ; aucun total final.",
+    "sources": [
+      {
+        "url": "https://www.montholon89.fr/wp-content/uploads/2025/03/Proces-Verbal-du-conseil-municipale-du-16-12-2024.pdf#page=17",
+        "title": "Procès-verbal du conseil municipal du 16 décembre 2024",
+        "publisher": "Commune de Montholon",
+        "date": "2024-12-16",
+        "locator": "p. 17 : bilan des remises et commentaire sur le contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "Procès-verbal municipal"
+  },
+  {
+    "city": "Beauvoir-sur-Mer",
+    "code": "85018",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Beauvoir-sur-Mer",
+    "title": "Colis gourmets de Noël",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 400,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de plus de 75 ans.",
+    "note": "Près de 400 colis simples ou doubles remis en mairie ; les 800 personnes mentionnées ne sont pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.mairie-beauvoirsurmer.fr/media/aluette-n175.pdf#page=8",
+        "title": "L’Aluette n° 175, janvier 2025",
+        "publisher": "Commune de Beauvoir-sur-Mer",
+        "date": null,
+        "locator": "p. 8 : bilan de la distribution des colis gourmets de fin 2024."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Belfort",
+    "code": "90010",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Ville de Belfort et son CCAS",
+    "title": "Colis gourmands des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 4697,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Belfortains de 65 ans et plus choisissant le colis.",
+    "note": "3 573 retirés aux permanences et 1 124 apportés à domicile. Les 719 colis donnés aux Restos du Cœur par choix des aînés et les 513 convives du banquet sont distincts et ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.belfort.fr/fileadmin/documents/publications/belfortmag/2025/MB-BelfortMag-320-BD.pdf#page=5",
+        "title": "BelfortMag n° 320, janvier-février 2025",
+        "publisher": "Ville de Belfort",
+        "date": null,
+        "locator": "p. 5 : compte rendu chiffré des remises directes de fin 2024."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

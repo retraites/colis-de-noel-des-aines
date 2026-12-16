@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Ornex",
+    "code": "01281",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS d’Ornex",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 120,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan communal recense 120 colis distribués. Il décrit notamment biscuits, miel, jus de pomme, truite et chocolats locaux.",
+    "sources": [
+      {
+        "url": "https://ornex.fr/wp-content/uploads/2022/11/RAPPORT-DACTIVITE-2021_compressed-1.pdf#page=39",
+        "title": "Rapport d’activité 2021, rubrique CCAS",
+        "publisher": "Commune d’Ornex",
+        "date": "2022",
+        "locator": "Faits marquants et chiffres clés 2021 du CCAS : 120 remises."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Ornex",
+    "code": "01281",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS d’Ornex",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 140,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au goûter de Noël",
+    "note": "Le bilan confirme 140 colis distribués. Les produits locaux incluent biscuits, miel, jus de pomme, truite et chocolats. Les 100 colis solidaires relèvent d’une opération différente.",
+    "sources": [
+      {
+        "url": "https://ornex.fr/wp-content/uploads/2023/12/4.-RAPPORT-DACTIVITE-2022.pdf#page=39",
+        "title": "Rapport d’activité 2022, rubrique CCAS",
+        "publisher": "Commune d’Ornex",
+        "date": "2023",
+        "locator": "Faits marquants et chiffres clés 2022 du CCAS : 140 remises."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Grans",
+    "code": "13044",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Grans",
+    "title": "Colis alimentaires de Noël des seniors",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 527,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Grans bénéficiaires du CCAS",
+    "note": "Le rapport d’orientation budgétaire confirme les colis distribués à 527 seniors et les 527 unités fournies pour Noël 2023. Les colis d’hygiène de l’EHPAD sont écartés.",
+    "sources": [
+      {
+        "url": "https://grans.fr/wp-content/uploads/2025/02/ROB-2025docx.pdf#page=4",
+        "title": "Rapport d’orientation budgétaire 2025, pp. 4 et 9",
+        "publisher": "CCAS de Grans",
+        "date": "2025",
+        "locator": "Bilan de Noël 2023 : 527 colis remis, au titre de la fourniture alimentaire aux seniors du CCAS."
+      }
+    ],
+    "canalRecherche": "pv"
+  },
+  {
+    "city": "Grans",
+    "code": "13044",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Grans",
+    "title": "Colis alimentaires de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 526,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Grans bénéficiaires du CCAS",
+    "note": "Le rapport d’orientation budgétaire confirme 526 colis distribués en 2024, bien que facturés l’année suivante. Il s’agit du volet seniors de la consultation de deux ans, hors 73 colis d’hygiène de l’EHPAD.",
+    "sources": [
+      {
+        "url": "https://grans.fr/wp-content/uploads/2025/02/ROB-2025docx.pdf#page=9",
+        "title": "Rapport d’orientation budgétaire 2025, pp. 4 et 9",
+        "publisher": "CCAS de Grans",
+        "date": "2025",
+        "locator": "Le poste du CCAS distingue 526 colis remis aux seniors en 2024 des colis EHPAD."
+      }
+    ],
+    "canalRecherche": "pv"
+  },
+  {
+    "city": "Bonson",
+    "code": "42022",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Bonson (Loire)",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 294,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors absents du repas du 27 novembre",
+    "note": "Le bulletin atteste 153 colis individuels et 141 colis pour deux personnes, tous composés de mets et de friandises. Sont exclus les 22 colis d’hygiène en EHPAD. Commune de la Loire, pas des Alpes-Maritimes.",
+    "sources": [
+      {
+        "url": "https://www.mairie-bonson.fr/wp-content/uploads/2025/02/Site-internet-REVUE-MUNICIPALE-reduite-JANVIER-2025-.pdf#page=12",
+        "title": "Revue municipale de janvier 2025, p. 12",
+        "publisher": "Commune de Bonson",
+        "date": "2025-01",
+        "locator": "Le bilan de Noël 2024 détaille les remises par type de colis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

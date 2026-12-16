@@ -1,0 +1,157 @@
+[
+  {
+    "city": "La Buissière",
+    "code": "38062",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de La Buissière",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 64,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de La Buissière",
+    "note": "Le comité social avec ses élus a distribué 64 colis à domicile en décembre 2021, préparés par le magasin de producteurs À la Ferme. Le colis pouvait être individuel ou pour un couple.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2021/12/19/la-buissiere-les-colis-des-aines-du-village-ont-ete-distribues",
+        "title": "Les colis des aînés du village ont été distribués",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2021-12-19",
+        "locator": "Le reportage chiffre la tournée réalisée, et le bulletin municipal 2022, p. 18 attribue la remise à la municipalité et confirme les produits alimentaires : https://www.mairie-la-buissiere.fr/wp-content/uploads/2022/12/BUISSERAN-75-10-2022_v02.pdf#page=18."
+      }
+    ],
+    "canalRecherche": "presse et bulletin municipal"
+  },
+  {
+    "city": "Tullins",
+    "code": "38517",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Tullins",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 540,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Le CCAS et les élus ont remis 540 paniers gourmands, en formats individuel et couple, à la salle des fêtes de Tullins en décembre 2021.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2021/12/19/tullins-fures-remise-de-540-paniers-gourmands-aux-aines-de-la-ville",
+        "title": "Remise de 540 paniers gourmands aux aînés de la ville",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2021-12-19",
+        "locator": "Le reportage chiffre les paniers remis, décrit le retrait et la provenance locale des produits."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Champvert",
+    "code": "58055",
+    "dept": "58",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Champvert",
+    "title": "Colis gourmands des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 165,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Champvert",
+    "note": "Le CCAS, les conseillers et les bénévoles ont distribué 165 colis gourmands le 11 décembre 2021, en remplacement du repas des anciens annulé. Ils avaient été préparés par un commerce de la commune.",
+    "sources": [
+      {
+        "url": "https://www.mairie-champvert.fr/static/58573c1b595a2cf9a083498d77380370/echo23.pdf#page=11",
+        "title": "L’Écho de Champvert n° 23, janvier 2022, p. 11",
+        "publisher": "Commune de Champvert",
+        "date": "2022-01",
+        "locator": "Le bulletin chiffre les remises effectives et précise la nature des colis."
+      }
+    ],
+    "canalRecherche": "Archives municipales – domaine de l’annuaire Service Public"
+  },
+  {
+    "city": "Caluire-et-Cuire",
+    "code": "69034",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Caluire-et-Cuire",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 3200,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans",
+    "note": "La Ville a distribué 3 200 colis gourmands en 2020. Elle décrit la livraison à domicile, avec retrait possible à l’hôtel de ville pour les absents.",
+    "sources": [
+      {
+        "url": "https://www.ville-caluire.fr/sites/caluireetcuire.inexine.net/files/documents/kiosque/dcedl_caluire_2021_web.pdf#page=38",
+        "title": "Bilan municipal, rubrique solidarité, p. 38",
+        "publisher": "Commune de Caluire-et-Cuire",
+        "date": "2021",
+        "locator": "Le bilan municipal rattache le total 3 200 à 2020 et précise la nature gourmande."
+      }
+    ],
+    "canalRecherche": "publication municipale"
+  },
+  {
+    "city": "Meussia",
+    "code": "39328",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Meussia",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 100,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Meussia",
+    "note": "Les élus ont remis une centaine de colis gourmands aux aînés en décembre 2020, dans le contexte de l’annulation du repas. Le nombre exact n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2020/12/21/une-centaine-de-colis-gourmands-de-noel-distribues-aux-aines-de-la-commune",
+        "title": "Une centaine de colis gourmands de Noël distribués aux aînés de la commune",
+        "publisher": "Le Progrès",
+        "date": "2020-12-21",
+        "locator": "Le compte rendu et sa légende attestent la remise et l’organisateur. La centaine est l’ordre de grandeur annoncé, pas un chiffre exact."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

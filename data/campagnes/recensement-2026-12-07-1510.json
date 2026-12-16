@@ -1,0 +1,282 @@
+[
+  {
+    "city": "Alrance",
+    "code": "12006",
+    "dept": "12",
+    "region": "Occitanie",
+    "org": "CCAS et commune d’Alrance",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 27,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 75 ans et plus qui n’ont pu participer au repas.",
+    "note": "Le bulletin annuel du CCAS rapporte 27 paniers garnis remis chez les aînés absents du repas de Noël. Trois boîtes de pâtes de fruits distribuées en maison de retraite et 50 participants en salle, dont 6 membres du CCAS, sont des chiffres distincts.",
+    "sources": [
+      {
+        "url": "https://www.levezou.fr/uploads/2026/02/2025-bm-alrance.pdf#page=31",
+        "title": "Bulletin municipal 2025",
+        "publisher": "Commune d’Alrance",
+        "date": null,
+        "locator": "Le bilan annuel municipal compte 27 paniers garnis distribués aux absents du repas."
+      }
+    ],
+    "canalRecherche": "bulletin",
+    "id": "12006-2025-paniers-garnis-des-aines"
+  },
+  {
+    "city": "Ramasse",
+    "code": "01317",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Ramasse",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés en maison de retraite.",
+    "note": "Le passage public confirme des paniers pour trois personnes en maison de retraite sans décompte exhaustif.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2025/12/16/un-panier-garni-a-ete-livre-aux-aines-de-la-commune",
+        "title": "Un panier garni a été livré aux aînés de la commune",
+        "publisher": "Le Progrès",
+        "date": "2025-12-16",
+        "locator": "Le reportage confirme la remise municipale du 15 décembre 2025."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Mondoubleau",
+    "code": "41143",
+    "dept": "41",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Mondoubleau",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés présents au goûter communal du 12 décembre.",
+    "note": "Environ cinquante personnes au goûter. Les remises à domicile et en établissement étaient encore annoncées dans ce bulletin ; aucun total final.",
+    "sources": [
+      {
+        "url": "https://www.mairie-mondoubleau.com/wp-content/uploads/2024/12/Bulletin-Mondoubleau-janvier-2025-MD.pdf#page=9",
+        "title": "Magazine d’informations n°82",
+        "publisher": "Commune de Mondoubleau",
+        "date": null,
+        "locator": "Le bilan de janvier indique que les participants au goûter ont reçu leur colis en décembre 2024."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saran",
+    "code": "45302",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "Ville de Saran",
+    "title": "Colis de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Saranais de 70 ans et plus.",
+    "note": "Le bilan n’indique pas de nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.ville-saran.fr/sites/default/files/publications/reperes_janvier25_web.pdf#page=2",
+        "title": "SaranRepères n°314",
+        "publisher": "Ville de Saran",
+        "date": null,
+        "locator": "Le bulletin de janvier 2025 revient sur les remises qui ont eu lieu du 2 au 6 décembre 2024."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Gien",
+    "code": "45155",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "Commune et CCAS de Gien",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 70 ans.",
+    "note": "Le PV distingue les paniers des aînés de ceux des employés de la ville et de la communauté de communes.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/fada1c0c64bbd1a5db6a29c0ead44357",
+        "title": "Procès-verbal du conseil municipal du 18 décembre 2024",
+        "publisher": "Commune de Gien",
+        "date": "2024-12-18",
+        "locator": "Un échange du conseil porte sur la composition des paniers reçus par les aînés à la fin de 2024."
+      }
+    ],
+    "canalRecherche": "PV"
+  },
+  {
+    "city": "Égly",
+    "code": "91207",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune d’Égly",
+    "title": "Colis de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune.",
+    "note": "Le conseil municipal des enfants a participé à la distribution.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/c25747ad5bf60c5366f6a36a5205f30c",
+        "title": "L’Aglatien n°19",
+        "publisher": "Commune d’Égly",
+        "date": null,
+        "locator": "Le magazine municipal de mars 2025 atteste leur participation à la remise du 7 décembre 2024."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Lunay",
+    "code": "41120",
+    "dept": "41",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Lunay",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 70 ans.",
+    "note": "La commune indique 213 destinataires, sans décompte séparé des remises.",
+    "sources": [
+      {
+        "url": "https://www.lunay.com/actualites/distribution-des-colis-pour-nos-aines/",
+        "title": "Distribution des colis pour nos aînés",
+        "publisher": "Commune de Lunay",
+        "date": "2023-12-10",
+        "locator": "La commune revient sur la tournée de distribution du maire et du conseil municipal."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Lunay",
+    "code": "41120",
+    "dept": "41",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Lunay",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 70 ans.",
+    "note": "La commune indique 240 destinataires, sans décompte séparé des remises.",
+    "sources": [
+      {
+        "url": "https://www.lunay.com/actualites/distribution-des-colis-aux-aines/",
+        "title": "Distribution des colis aux aînés",
+        "publisher": "Commune de Lunay",
+        "date": "2022-12-10",
+        "locator": "Le retour communal relate la tournée de distribution du matin."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Rebréchien",
+    "code": "45261",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Rebréchien",
+    "title": "Colis de Noël des seniors",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de 67 ans et plus.",
+    "note": "Environ 200 seniors visés ; nombre de colis remis non précisé.",
+    "sources": [
+      {
+        "url": "https://www.rebrechien.fr/distribution-des-colis-de-noel-aux-seniors-de-67-ans-et/",
+        "title": "Distribution des colis de Noël aux séniors de 67 ans et plus",
+        "publisher": "Commune de Rebréchien",
+        "date": "2021-12-18",
+        "locator": "L’actualité municipale décrit la distribution effectuée par les élus."
+      }
+    ],
+    "canalRecherche": "mairie"
+  }
+]

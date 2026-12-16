@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Aubais",
+    "code": "30019",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "CCAS d’Aubais",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 80 ans et plus habitant le village",
+    "note": "Le 13 décembre 2019, des colis de douceurs et produits de Noël ont été remis à la salle J. Briard. 124 ont été commandés, mais certains n’avaient pas été retirés : pas de total distribué retenu.",
+    "sources": [
+      {
+        "url": "https://www.aubais.fr/wp-content/uploads/BM-2019-4.pdf#page=8",
+        "title": "Bulletin municipal fin 2019, CCAS p. 8",
+        "publisher": "Commune d’Aubais",
+        "date": null,
+        "locator": "Le bulletin décrit la remise effective des colis alimentaires, et sépare commande et retraits."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Hippolyte-de-Caton",
+    "code": "30261",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune de Saint-Hippolyte-de-Caton",
+    "title": "Paniers gourmands de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Le maire et les conseillers ont livré des paniers gourmands aux aînés, à leur domicile, en décembre 2021. Pas de total communiqué.",
+    "sources": [
+      {
+        "url": "https://lemag.ales.fr/wp-content/uploads/2022/01/journal-ales-agglo-n96-fevrier-2022.pdf#page=18",
+        "title": "Alès Agglo n° 96, février 2022, p. 18",
+        "publisher": "Alès Agglomération",
+        "date": null,
+        "locator": "Le journal intercommunal décrit la livraison effectivement faite par la municipalité à la fin de l’année précédente."
+      }
+    ],
+    "canalRecherche": "bulletin intercommunal"
+  },
+  {
+    "city": "Euzet",
+    "code": "30109",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune d’Euzet",
+    "title": "Paniers gourmands des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Faute de repas en fin d’année 2020, les élus ont distribué les paniers préparés par la cave coopérative pour les personnes seules et les couples. Le bilan mentionne 127 aînés, pas le nombre de paniers remis.",
+    "sources": [
+      {
+        "url": "https://lemag.ales.fr/wp-content/uploads/2021/01/journal-ales-agglo-n85-fevrier-2021.pdf#page=14",
+        "title": "Alès Agglo n° 85, février 2021, p. 14",
+        "publisher": "Alès Agglomération",
+        "date": null,
+        "locator": "Le bilan confirme l’opération d’Euzet-les-Bains, la remise et la nature gourmande des paniers."
+      }
+    ],
+    "canalRecherche": "bulletin intercommunal"
+  },
+  {
+    "city": "Branoux-les-Taillades",
+    "code": "30051",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Branoux-les-Taillades",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 200,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis",
+    "note": "Les élus et le CCAS ont distribué 200 paniers gourmands à domicile, en deux formats. Les cadeaux bien-être en EHPAD sont distincts et ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.ales.fr/wp-content/uploads/2024/01/journal-ales-agglo-n118-fevrier-2024.pdf#page=15",
+        "title": "Alès Agglo n°118, février 2024, p. 15",
+        "publisher": "Alès Agglomération",
+        "date": null,
+        "locator": "Le bilan des festivités de décembre 2023 confirme le nombre de paniers gourmands réellement remis."
+      }
+    ],
+    "canalRecherche": "bulletin intercommunal"
+  }
+]

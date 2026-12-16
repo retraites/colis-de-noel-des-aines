@@ -1,0 +1,33 @@
+[
+  {
+    "city": "Moissac-Vallée-Française",
+    "code": "48097",
+    "dept": "48",
+    "region": "Occitanie",
+    "org": "Commune de Moissac-Vallée-Française",
+    "title": "Colis de Noël de produits locaux pour les aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; le bulletin indique 70 ans et plus pour le repas de Noël remplacé par les colis.",
+    "note": "En remplacement du repas de Noël annulé, la commune a remis les colis principalement à domicile, et quelques bénéficiaires les ont retirés en mairie. Le bulletin indique 52 personnes et cite notamment confiture, miel, crème de châtaigne, tisanes, rillettes et terrines. Le nombre de colis et la date précise ne sont pas indiqués.",
+    "sources": [
+      {
+        "url": "https://moissac-vallee.fr/wp-content/uploads/2020/08/bulletin-municipal-102-2.pdf#page=51",
+        "title": "Bulletin municipal n° 102, mars 2021",
+        "publisher": "Commune de Moissac-Vallée-Française",
+        "date": null,
+        "locator": "Page PDF 51, rubrique Colis pour le 3e âge."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

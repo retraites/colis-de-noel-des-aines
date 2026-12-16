@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Ferrière-la-Grande",
+    "code": "59230",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Ferrière-la-Grande, élus et équipes municipales",
+    "title": "Remise de colis de Noël aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le compte rendu municipal du 7 décembre 2023 atteste des remises en salle et évoque la distribution à domicile. Des colis restaient à remettre. Environ 1 000 concernaient le volume à distribuer ; pas un bilan final.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/5bf23b8b949fdf41e2805ee2b5ee93e1",
+        "title": "Compte rendu municipal du 7 décembre 2023",
+        "publisher": "Commune de Ferrière-la-Grande",
+        "date": "2023-12-07",
+        "locator": "Rubrique Distribution des colis de Noël aux aînés"
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Gresswiller",
+    "code": "67168",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune de Gresswiller et CCAS",
+    "title": "Colis de Noël gourmands remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 126,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Gresswiller, dont certains en établissement",
+    "note": "Le bulletin de janvier 2021 confirme 68 colis pour les couples, 46 pour les dames seules et 12 pour les hommes seuls, soit 126 colis effectivement distribués à 194 aînés. Les chocolats et pains d’épices faisaient partie des colis.",
+    "sources": [
+      {
+        "url": "https://www.gresswiller.fr/bulletin-na--54---janvier-2021.pdf#page=7",
+        "title": "Bulletin d’informations communales n°54, janvier 2021",
+        "publisher": "Commune de Gresswiller",
+        "date": "2021-01",
+        "locator": "Page 7 : bilan des trois catégories de colis remis"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Peyre en Aubrac",
+    "code": "48009",
+    "dept": "48",
+    "region": "Occitanie",
+    "org": "CCAS de Peyre en Aubrac",
+    "title": "Colis de Noël livrés à domicile à Saint-Sauveur-de-Peyre",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune déléguée de Saint-Sauveur-de-Peyre",
+    "note": "Les vœux de la commune déléguée dans l’Écho municipal de janvier 2019 remercient le CCAS pour les livraisons à domicile de Noël 2018. Nombre et contenu non indiqués ; pas d’extrapolation aux autres communes déléguées.",
+    "sources": [
+      {
+        "url": "https://peyreenaubrac.terredepeyre-lozere.com/assets/sites/2/Echo-municipal-Peyre-en-Aubrac-2019-janvier_compressed.pdf#page=56",
+        "title": "Écho municipal de Peyre en Aubrac, janvier 2019",
+        "publisher": "Commune de Peyre en Aubrac",
+        "date": "2019-01",
+        "locator": "Page 56 : bilan de Saint-Sauveur-de-Peyre et livraisons du CCAS"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Peyre en Aubrac",
+    "code": "48009",
+    "dept": "48",
+    "region": "Occitanie",
+    "org": "CCAS de Peyre en Aubrac",
+    "title": "Colis des aînés à Sainte-Colombe et à Saint-Sauveur-de-Peyre",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de deux communes déléguées : Sainte-Colombe-de-Peyre et Saint-Sauveur-de-Peyre",
+    "note": "Le bulletin de janvier 2020 rapporte les colis remis aux plus de 65 ans à Sainte-Colombe-de-Peyre et un portage à domicile pour les plus anciens de Saint-Sauveur-de-Peyre en décembre 2019. Nombre et contenu non indiqués. Pas d’extrapolation aux autres communes déléguées.",
+    "sources": [
+      {
+        "url": "https://peyreenaubrac.terredepeyre-lozere.com/assets/sites/2/Echo-municipal-Peyre-en-Aubrac-2020-janvier_compressed.pdf#page=59",
+        "title": "Écho municipal de Peyre en Aubrac, janvier 2020",
+        "publisher": "Commune de Peyre en Aubrac",
+        "date": "2020-01",
+        "locator": "Écho municipal de janvier 2020, pages 59 et 65 du PDF, récits des deux communes déléguées."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Montigny-lès-Cormeilles",
+    "code": "95424",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Ville de Montigny-lès-Cormeilles, élus et agents",
+    "title": "Paniers de douceurs distribués à domicile aux seniors",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans inscrits auprès du service retraités",
+    "note": "La Ville indique en décembre 2020 que la livraison à domicile des paniers sucrés aux plus de 75 ans est en cours. Les retraits des plus jeunes étaient annoncés à partir du 16 décembre et ne sont pas inclus parmi les remises confirmées. Aucun total.",
+    "sources": [
+      {
+        "url": "https://www.montigny95.fr/actus/des-colis-sucres-offerts-aux-seniors",
+        "title": "Des colis sucrés offerts aux seniors",
+        "publisher": "Ville de Montigny-lès-Cormeilles",
+        "date": "2020-12",
+        "locator": "Article municipal : remises à domicile en cours"
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

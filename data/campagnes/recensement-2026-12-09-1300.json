@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Martin-le-Vinoux",
+    "code": "38423",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Saint-Martin-le-Vinoux",
+    "title": "Colis de Noël gourmands des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le journal municipal de janvier 2026 relate la distribution des colis de Noël par les élus, le 27 novembre 2025, suivie d’un thé dansant. La photo des coffrets sur la même page montre des biscuits et autres gourmandises. Aucun total de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.saint-martin-le-vinoux.fr/epublications/3685-site-officiel.htm?download=6206#page=2",
+        "title": "Journal de Saint-Martin-le-Vinoux, janvier 2026",
+        "publisher": "Commune de Saint-Martin-le-Vinoux",
+        "date": null,
+        "locator": "Page 2, « Colis des anciens et thé dansant », et photo des colis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Guebwiller",
+    "code": "68112",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Guebwiller",
+    "title": "Colis de Noël de commerçants locaux",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 70 ans et plus",
+    "note": "Le procès-verbal du 14 décembre 2020 fait état d’une distribution à domicile engagée et de remerciements reçus de bénéficiaires. Il évoque 1 600 colis pour 1 200 foyers et des tournées encore à faire : pas de total définitif retenu.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/a267995bd51f79f3bd99e12e3e823932",
+        "title": "Conseil municipal de Guebwiller, 14 décembre 2020",
+        "publisher": "Commune de Guebwiller",
+        "date": "2020-12-14",
+        "locator": "Page 2, denrées provenant des commerçants locaux et premiers retours de bénéficiaires."
+      }
+    ],
+    "canalRecherche": "Procès-verbal municipal"
+  },
+  {
+    "city": "Saint-Gilles",
+    "code": "30258",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Saint-Gilles (Gard)",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1300,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le conseil municipal du 15 décembre confirme 1 300 colis distribués la semaine précédente. Le bulletin d’hiver 2020–2021 décrit les colis gourmands livrés à domicile en remplacement du banquet annulé.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/a0a8ff10ea7f4c0031c580a87c034036",
+        "title": "Conseil municipal de Saint-Gilles, 15 décembre 2020",
+        "publisher": "Commune de Saint-Gilles (Gard)",
+        "date": "2020-12-15",
+        "locator": "Bilan oral du conseil : 1 300 remises. Nature recoupée dans Saint-Gilles ma ville, hiver 2020–2021, p. 25."
+      }
+    ],
+    "canalRecherche": "Procès-verbal municipal et bulletin"
+  },
+  {
+    "city": "Civrieux-d'Azergues",
+    "code": "69059",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Civrieux-d’Azergues",
+    "title": "Paniers de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus",
+    "note": "Le magazine municipal d’hiver 2021 confirme que les élus et bénévoles ont distribué les paniers de produits artisanaux locaux le 19 décembre 2020. Le repas avait été annulé. Pas de total dans l’article.",
+    "sources": [
+      {
+        "url": "https://www.civrieuxdazergues.fr/wp-content/uploads/2021/07/N015-magazine-ensemble-civrieux-dazergues.pdf#page=11",
+        "title": "Ensemble n° 15, hiver 2021",
+        "publisher": "Commune de Civrieux-d’Azergues",
+        "date": null,
+        "locator": "Page 11, « Le colis des anciens », nature du panier et remise datée."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Civrieux-d'Azergues",
+    "code": "69059",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Civrieux-d’Azergues, avec l’Aide aux jeunes citoyens",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus qui ne participent pas au repas",
+    "note": "Le reportage relate la distribution du 18 décembre 2021 et décrit des colis de confitures, papillotes, gâteaux, tisane et pâtes de fruits. Les 82 visites annoncées ne sont pas un décompte final de colis.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/politique/2021/12/27/les-aines-de-70-ans-et-plus-ont-recu-leur-colis-de-noel",
+        "title": "Les aînés de 70 ans et plus ont reçu leur colis de Noël",
+        "publisher": "Le Progrès",
+        "date": "2021-12-27",
+        "locator": "Reportage du 27 décembre sur la tournée du 18 décembre et la composition des colis."
+      }
+    ],
+    "canalRecherche": "Presse locale, reportage direct"
+  }
+]

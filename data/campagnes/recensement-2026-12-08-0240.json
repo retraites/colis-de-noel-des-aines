@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Étaples",
+    "code": "62318",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS d’Étaples",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 70 ans ne participant pas au repas",
+    "note": "Tournées de livraison du 16 décembre. Le bilan décrit 742 colis attribués à 900 personnes ; il ne donne pas de total final distinct des attributions.",
+    "sources": [
+      {
+        "url": "https://etaples-sur-mer.fr/la-distribution-des-colis-de-noel-est-en-route/",
+        "title": "La distribution des colis de Noël est en route",
+        "publisher": "Commune d’Étaples",
+        "date": null,
+        "locator": "La commune décrit les tournées et des remises effectives de colis contenant notamment des chocolats."
+      }
+    ],
+    "canalRecherche": "compte rendu municipal"
+  },
+  {
+    "city": "Étaples",
+    "code": "62318",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS d’Étaples",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 70 ans ayant choisi le colis",
+    "note": "Distribution à domicile du 20 décembre. 870 colis représentaient le volume prévu pour 1 100 personnes, pas un bilan final de remise.",
+    "sources": [
+      {
+        "url": "https://etaples-sur-mer.fr/noel-avant-lheure/",
+        "title": "Noël avant l’heure",
+        "publisher": "Commune d’Étaples",
+        "date": null,
+        "locator": "Le reportage municipal rend compte de la distribution en cours de colis composés de denrées."
+      }
+    ],
+    "canalRecherche": "compte rendu municipal"
+  },
+  {
+    "city": "Étaples",
+    "code": "62318",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS d’Étaples",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 70 ans ayant choisi le colis",
+    "note": "Remise le 19 décembre. Près de 1 150 bénéficiaires sont mentionnés, sans décompte distinct des unités remises.",
+    "sources": [
+      {
+        "url": "https://etaples-sur-mer.fr/distribution-des-colis-de-noel-aux-aines-etaplois/",
+        "title": "Distribution des colis de Noël aux aînés étaplois",
+        "publisher": "Commune d’Étaples",
+        "date": null,
+        "locator": "Le compte rendu confirme la remise et précise le contenu alimentaire, dont des soupes et un craquelin."
+      }
+    ],
+    "canalRecherche": "compte rendu municipal"
+  },
+  {
+    "city": "Beure",
+    "code": "25058",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Beure",
+    "title": "Colis gourmands des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Le bulletin décrit des distributions à domicile pour les absents du repas du 27 novembre. Il distingue les colis gourmands remis aux femmes des bouteilles de vin offertes aux hommes ; pas de décompte de colis.",
+    "sources": [
+      {
+        "url": "https://www.beure.fr/wp-content/uploads/2025/08/Bulletin-Decembre-2022-14.12.pdf#page=4",
+        "title": "Bulletin municipal de décembre 2022, Repas des Aînés",
+        "publisher": "Commune de Beure",
+        "date": null,
+        "locator": "Le bulletin communal décrit les remises effectuées et identifie explicitement les colis gourmands."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Chouzelot",
+    "code": "25154",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Chouzelot",
+    "title": "Colis alimentaires de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 50,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le conseil municipal a livré 50 colis en remplacement du repas de Noël, dont ceux remis à cinq résidents en EHPAD.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2021/01/10/des-colis-distribues-aux-seniors",
+        "title": "Des colis distribués aux seniors",
+        "publisher": "L’Est Républicain",
+        "date": "2021-01-10",
+        "locator": "Le reportage de janvier fait le bilan de la remise de Noël précédente et précise que les colis étaient alimentaires."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

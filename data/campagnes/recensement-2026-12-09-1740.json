@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Bonnemain",
+    "code": "35029",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "CCAS de Bonnemain",
+    "title": "Colis de Noël du CCAS",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Bonnemain de plus de 70 ans.",
+    "note": "Le bulletin indique que les élus du CCAS et du conseil municipal ont remis des colis alimentaires avant Noël. La commune mentionne 90 personnes seules et 48 couples concernés, sans isoler le nombre effectivement remis.",
+    "sources": [
+      {
+        "url": "https://www.bonnemain.fr/wp-content/uploads/2024/07/bulletin_bonnemain.pdf#page=8",
+        "title": "Bulletin municipal de Bonnemain, bilan 2014",
+        "publisher": "Ville de Bonnemain",
+        "date": null,
+        "locator": "Page 8 : remise de colis alimentaires avant Noël 2014."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Cousances-les-Forges",
+    "code": "55132",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Ville de Cousances-les-Forges",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus qui ont choisi le colis plutôt que le repas.",
+    "note": "Le reportage du 21 décembre montre la commission en train de remettre les colis gourmands. Les 170 correspondent aux personnes qui ont choisi cette option, et non au nombre définitivement retiré.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/social/2025/12/21/des-aines-recoivent-un-colis-gourmand-a-l-approche-des-fetes",
+        "title": "Des aînés reçoivent un colis gourmand à l’approche des fêtes",
+        "publisher": "L’Est Républicain",
+        "date": "2025-12-21",
+        "locator": "Remises constatées (photo et légende), colis qualifiés de gourmands dans le reportage."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Allaire",
+    "code": "56001",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS d’Allaire",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Allaire de plus de 80 ans n’ayant pu assister au repas et résidents d’EHPAD originaires d’Allaire.",
+    "note": "Le bulletin confirme des colis de douceurs salées et sucrées, avec des produits de soin. 160 aînés ont été visités chez eux et chacun a reçu un colis. Des remises supplémentaires ont eu lieu en établissement le 21 décembre, sans nombre séparé ; le total consolidé reste inconnu.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/files/news/attachments/1290/20241216152951378787_bm_janv2025_web.pdf#page=10",
+        "title": "Magazine trimestriel d’information d’Allaire, janvier 2025",
+        "publisher": "Ville d’Allaire",
+        "date": null,
+        "locator": "Page 10 : 160 visites à domicile et remises distinctes en EHPAD."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Chauvé",
+    "code": "44038",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Chauvé",
+    "title": "Boîtes solidaires de Noël distribuées à des familles",
+    "year": 2022,
+    "family": "festif-solidaire",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles de Chauvé bénéficiaires du CCAS.",
+    "note": "Le bilan de 2022 indique que plusieurs boîtes comprenant chacune une gourmandise et des articles non alimentaires ont été livrées à des familles de Chauvé. Les autres boîtes ont été confiées à la Croix-Rouge pour une distribution distincte. Aucun total local n’est publié.",
+    "sources": [
+      {
+        "url": "https://www.chauve.fr/wp-content/uploads/2023/01/2023-Bulletin-annuel-Chauve-n42.pdf#page=7",
+        "title": "Bulletin annuel de Chauvé n°42, premier trimestre 2023",
+        "publisher": "Ville de Chauvé",
+        "date": null,
+        "locator": "Page 7 : organisation par le CCAS et livraisons à des familles de Chauvé."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Pannes",
+    "code": "54416",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Ville de Pannes (Meurthe-et-Moselle)",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 35,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "La presse locale de l’édition de Pont-à-Mousson rapporte 35 colis de gourmandises offerts par la mairie et remis lors d’une tournée de fin d’année.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2024/12/30/les-aines-de-la-commune-recoivent-un-colis",
+        "title": "Les aînés de la commune reçoivent un colis",
+        "publisher": "L’Est Républicain",
+        "date": "2024-12-30",
+        "locator": "Reportage sur les 35 remises de 2024 et le caractère gourmand des colis."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

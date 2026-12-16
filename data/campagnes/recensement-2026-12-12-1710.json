@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Villette-de-Vienne",
+    "code": "38558",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Villette-de-Vienne",
+    "title": "Colis gourmands de Noël des aînés de Villette-de-Vienne",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ayant choisi le colis plutôt que le repas",
+    "note": "Le bilan de la commune confirme les remises de colis de gourmandises locales. Le nombre de 130 personnes compte les convives du repas, pas les colis.",
+    "sources": [
+      {
+        "url": "https://www.villettedevienne.fr/actualites/1081169",
+        "title": "130 Villettoises et Villettois étaient réunis pour le traditionnel repas de Noël",
+        "publisher": "Commune de Villette-de-Vienne",
+        "date": "2026-12-11",
+        "locator": "Bilan communal : les personnes qui avaient choisi le colis ont bénéficié de gourmandises locales ; certains colis restent à retirer."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Thiers",
+    "code": "63430",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Thiers",
+    "title": "Colis gourmands de Noël des aînés de Thiers",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés thiernois",
+    "note": "Le 10 décembre, le CCAS a distribué les colis en salle et les élus en ont remis à domicile. Les 900 colis de la campagne sont distincts des pochettes de cinéma ou de spectacles ; des colis restaient disponibles le 17 décembre, sans total final.",
+    "sources": [
+      {
+        "url": "https://ville-thiers.fr/2024/12/17/la-traditionnelle-distribution-des-colis-de-fin-dannee-pour-nos-aines/",
+        "title": "La traditionnelle distribution des colis de fin d’année pour nos Aînés",
+        "publisher": "Ville de Thiers",
+        "date": "2024-12-17",
+        "locator": "Bilan de l’événement et remises à domicile ; le stock restant empêche de donner un total exact de remises."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Le Teich",
+    "code": "33527",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Ville et CCAS du Teich",
+    "title": "Colis gourmands de Noël des aînés du Teich",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 80 ans ne pouvant pas assister au repas des aînés",
+    "note": "Le magazine municipal confirme le volet colis gourmands remis à domicile, distinct du repas du 6 décembre. Aucun total exact des colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://leteich.fr/wp-content/uploads/2026/01/MAG_LE_TEICH_87_Fev26_260120-web-pap.pdf#page=5",
+        "title": "Magazine du Teich n°87, p. 5",
+        "publisher": "Ville du Teich",
+        "date": "2026-01",
+        "locator": "Bilan des fêtes 2025, remises et composition gourmandes confirmées."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lanton",
+    "code": "33229",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Lanton",
+    "title": "Colis gourmands de Noël des aînés de Lanton",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1400,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 75 ans",
+    "note": "Le bulletin de janvier 2026 fait le bilan de 1 400 colis offerts pendant les fêtes 2025, composés de douceurs salées et sucrées.",
+    "sources": [
+      {
+        "url": "https://www.mairie-lanton.fr/wp-content/uploads/2025/09/LANTON-MAGAZINE-JANV-2026-HD_compressed.pdf#page=4",
+        "title": "Lanton Magazine, janvier 2026, p. 4",
+        "publisher": "Ville de Lanton",
+        "date": "2026-01",
+        "locator": "Le bilan municipal donne explicitement 1 400 colis et décrit le repas festif qui composait le colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Samer",
+    "code": "62773",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Ville de Samer",
+    "title": "Colis gourmands de Noël des aînés de Samer",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 65 ans et plus",
+    "note": "Remises le 19 décembre 2019. Près de 670 personnes bénéficiaires, sans total séparé de colis. Contenu notamment chocolat, foie gras et gaufres de commerces de Samer.",
+    "sources": [
+      {
+        "url": "https://ville-samer.fr/wa_res/files/40_janv2020.pdf?t=cab60164_0ac4_4e11_8764_e6fc291e19cc#page=4",
+        "title": "La Voix du Bourg n°40, janvier 2020, p. 4",
+        "publisher": "Ville de Samer",
+        "date": "2020-01",
+        "locator": "Compte rendu municipal après les remises et détail alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

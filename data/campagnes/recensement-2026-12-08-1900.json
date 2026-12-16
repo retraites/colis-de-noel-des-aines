@@ -1,0 +1,164 @@
+[
+  {
+    "city": "Moulins",
+    "code": "03190",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Moulins",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 580,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Moulinois de plus de 80 ans",
+    "note": "La Ville a financé l’opération organisée par son CCAS. Le bilan situe les remises en décembre 2025.",
+    "sources": [
+      {
+        "url": "https://www.ville-moulins.fr/fileadmin/user_upload/mediatheque/DRAL/2026/DRAL_321_Janvier_2026.pdf#page=4",
+        "title": "D’une Rive à l’autre n° 321, janvier 2026, p. 4",
+        "publisher": "Ville de Moulins",
+        "date": "2026-01",
+        "locator": "Le bulletin indique que les aînés ont reçu un panier garni et dénombre 580 colis remis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Moulins",
+    "code": "03190",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Moulins",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 600,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Moulinois de plus de 80 ans",
+    "note": "Remis dans plusieurs points de retrait, avec une livraison prévue pour les aînés ne pouvant se déplacer.",
+    "sources": [
+      {
+        "url": "https://www.ville-moulins.fr/fileadmin/user_upload/mediatheque/DRAL/2025/DRAL_311_Janvier_2025.pdf#page=5",
+        "title": "D’une Rive à l’autre n° 311, janvier 2025, p. 5",
+        "publisher": "Ville de Moulins",
+        "date": "2025-01",
+        "locator": "Le bulletin de janvier 2025 rapporte la remise de 600 colis garnis en décembre 2024."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Veauchette",
+    "code": "42324",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Veauchette et commune",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 68,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Veauchetaires de 71 ans et plus",
+    "note": "Les élus et les membres du CCAS ont distribué les coffrets le samedi 18 décembre 2021.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2021/12/18/68-coffrets-gourmands-distribues-aux-seniors",
+        "title": "Veauchette : 68 coffrets gourmands distribués aux seniors",
+        "publisher": "Le Progrès",
+        "date": "2021-12-18",
+        "locator": "L’article daté et l’archive de la même journée constatent une distribution déjà réalisée de 68 coffrets."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Tournes",
+    "code": "08457",
+    "dept": "08",
+    "region": "Grand Est",
+    "org": "CCAS de Tournes",
+    "title": "Coffrets gourmands des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 68,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant ou ne souhaitant pas participer au repas",
+    "note": "Le CCAS a distribué 68 coffrets lors de l’édition associée au repas des aînés de décembre 2019. Les 21 bons d’achat sont une aide distincte.",
+    "sources": [
+      {
+        "url": "https://www.tournes.fr/wp-content/uploads/2024/05/tournes-info12.pdf#page=15",
+        "title": "Tournes Info n° 12, p. 15 ; PV du CCAS du 9 octobre 2019, p. 5",
+        "publisher": "Commune de Tournes",
+        "date": "2020",
+        "locator": "Le magazine rapporte 68 coffrets distribués. Le PV du CCAS date le repas de référence du 1er décembre 2019 et confirme le même traiteur."
+      },
+      {
+        "url": "https://www.tournes.fr/wp-content/uploads/2024/05/BT26.pdf#page=5",
+        "title": "Compte rendu du CCAS du 9 octobre 2019, p. 5",
+        "publisher": "Commune de Tournes",
+        "date": "2019-10-09",
+        "locator": "Le procès-verbal date le repas des anciens du 1er décembre 2019 et nomme le même traiteur que le bulletin."
+      }
+    ],
+    "canalRecherche": "Bulletin et procès-verbal du CCAS"
+  },
+  {
+    "city": "Aromas",
+    "code": "39018",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune d’Aromas",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans de la commune et de ses hameaux",
+    "note": "Les colis ont été remis en fin d’année 2023 ; le nombre exact n’est pas publié dans le texte accessible.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2024/01/04/des-colis-gourmands-remis-aux-seniors",
+        "title": "Aromas : des colis gourmands remis aux seniors",
+        "publisher": "Le Progrès",
+        "date": "2024-01-04",
+        "locator": "Le compte rendu du 4 janvier confirme que les aînés ont reçu les colis gourmands en fin d’année."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "La Brosse-Montceaux",
+    "code": "77054",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de La Brosse-Montceaux",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 100,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 70 ans",
+    "note": "Le bulletin de janvier 2024 confirme qu’une centaine de colis de fête a été distribuée en fin d’année 2023. Les colis contenaient notamment des gâteaux et du chocolat ; le chiffre est arrondi par la commune.",
+    "sources": [
+      {
+        "url": "https://labrossemontceaux.fr/fileadmin/user_upload/la_brosse-montceaux/BIC/BIC_LBM_janvier_2024_3_pdf.pdf#page=2",
+        "title": "Bulletin d’information communal, janvier 2024, rubrique Colis de Noël du CCAS",
+        "publisher": "Commune de La Brosse-Montceaux",
+        "date": "2024-01",
+        "locator": "Le bulletin confirme la remise réalisée, donne un ordre de grandeur et décrit le contenu."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Villeneuve-sur-Yonne",
+    "code": "89464",
+    "dept": "89",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Villeneuve-sur-Yonne avec des bénévoles",
+    "title": "Distribution régulière de colis alimentaires",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers accompagnés par l’aide alimentaire du CCAS",
+    "note": "Le bilan 2024 décrit des remises alimentaires sur rendez-vous par les bénévoles, les mercredis et jeudis matin. Il détaille le partenariat avec la Banque alimentaire de Bourgogne sans indiquer le nombre de colis. Cette aide est distincte des colis festifs des aînés.",
+    "sources": [
+      {
+        "url": "https://www.villeneuve-yonne.fr/wp-content/uploads/2025/03/deliberation-CCAS-130325.pdf#page=10",
+        "title": "Rapport d’orientation budgétaire du CCAS, conseil du 13 mars 2025",
+        "publisher": "CCAS de Villeneuve-sur-Yonne",
+        "date": "2025-03-13",
+        "locator": "Le bilan distingue le service de distribution alimentaire, assuré par les bénévoles, des colis de fin d’année."
+      }
+    ],
+    "canalRecherche": "rapport du CCAS"
+  },
+  {
+    "city": "Bar-sur-Aube",
+    "code": "10033",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "Commune de Bar-sur-Aube",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 460,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Bar-sur-Aube",
+    "note": "Le magazine municipal confirme 460 paniers garnis de produits locaux remis à Noël 2020, dont 130 livrés à domicile par les adjoints. Les 620 plats à emporter sont une remise séparée et ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://barsuraube.fr/sites/bsa/files/2022-11/MAGAZINE-BARSURAUBE-N12-PRINTEMPS21-1_compressed.pdf#page=8",
+        "title": "Bar-sur-Aube Magazine n°12, printemps 2021, p. 8",
+        "publisher": "Commune de Bar-sur-Aube",
+        "date": "2021",
+        "locator": "Le bilan distingue les paniers effectivement remis, les livraisons à domicile et les plats retirés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Is-sur-Tille",
+    "code": "21317",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS d’Is-sur-Tille",
+    "title": "Plateaux-repas du week-end des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 477,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 69 ans et plus inscrits pour un plateau-repas",
+    "note": "Le bilan municipal confirme la livraison à domicile, le 3 février 2024, des plateaux-repas choisis par 477 aînés. Le repas collectif et les colis aux résidents de l’EHPAD sont distincts.",
+    "sources": [
+      {
+        "url": "https://is-sur-tille.fr/sortir/evenements/retour-sur-lactualite/retour-sur-le-week-end-des-aines-2024.html",
+        "title": "Retour sur le week-end des aînés 2024",
+        "publisher": "Commune d’Is-sur-Tille",
+        "date": "2024-02-06",
+        "locator": "Le bilan distingue les plateaux livrés, le repas sur place et les colis de l’EHPAD."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Is-sur-Tille",
+    "code": "21317",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS d’Is-sur-Tille",
+    "title": "Plateaux-repas du week-end des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 310,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Is-sur-Tille inscrits pour un plateau-repas",
+    "note": "Le bilan municipal confirme la livraison à domicile le 31 janvier 2026 des plateaux-repas choisis par 310 aînés. Les bons, le repas collectif et les colis livrés à l’EHPAD sont distincts.",
+    "sources": [
+      {
+        "url": "https://is-sur-tille.fr/sortir/evenements/retour-sur-lactualite/retour-week-end-des-aines.html",
+        "title": "Retour week-end des aînés",
+        "publisher": "Commune d’Is-sur-Tille",
+        "date": "2026-02-03",
+        "locator": "Le bilan distingue les plateaux effectivement livrés, les bons et les colis de l’EHPAD."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

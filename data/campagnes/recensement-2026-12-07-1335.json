@@ -1,0 +1,312 @@
+[
+  {
+    "city": "Sainte-Adresse",
+    "code": "76552",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS de Sainte-Adresse",
+    "title": "Colis de Noël solidaires",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants en situation de précarité.",
+    "note": "Ne pas confondre avec l’aide alimentaire régulière.",
+    "sources": [
+      {
+        "url": "https://www.ville-sainte-adresse.fr/ma-ville/actualites/retour-sur-la-distribution-des-colis-de-noel-du-c-c-a-s/",
+        "title": "Retour sur la distribution des colis de Noël du C.C.A.S",
+        "publisher": "Ville de Sainte-Adresse",
+        "date": "2025-12-23",
+        "locator": "La mairie revient sur la remise effective des colis de Noël."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Rouxmesnil-Bouteilles",
+    "code": "76545",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune de Rouxmesnil-Bouteilles",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 510,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bon d’achat joint n’est pas compté comme un colis supplémentaire.",
+    "sources": [
+      {
+        "url": "https://www.rouxmesnil-bouteilles.fr/la-distribution-des-colis-une-tradition-conviviale-et-solidaire/",
+        "title": "La distribution des colis, une tradition conviviale et solidaire",
+        "publisher": "Commune de Rouxmesnil-Bouteilles",
+        "date": "2025-12-17",
+        "locator": "Le bilan précise que 510 bénéficiaires ont chacun reçu leur colis."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Rouxmesnil-Bouteilles",
+    "code": "76545",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune de Rouxmesnil-Bouteilles",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 461,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans.",
+    "note": "461 colis, distincts des bons d’achat également remis.",
+    "sources": [
+      {
+        "url": "https://www.rouxmesnil-bouteilles.fr/des-presents-pour-nos-aines/",
+        "title": "Des présents pour nos Aînés",
+        "publisher": "Commune de Rouxmesnil-Bouteilles",
+        "date": "2024-12-16",
+        "locator": "La mairie rapporte la distribution du 13 décembre 2024 et donne le total de 461 colis."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Rouxmesnil-Bouteilles",
+    "code": "76545",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune de Rouxmesnil-Bouteilles",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "452 bénéficiaires recensés ; le bilan n’indique pas de décompte final des retraits.",
+    "sources": [
+      {
+        "url": "https://www.rouxmesnil-bouteilles.fr/ambiance-bistrot-des-colis/",
+        "title": "Ambiance Bistrot des colis",
+        "publisher": "Commune de Rouxmesnil-Bouteilles",
+        "date": "2023-12-11",
+        "locator": "Le récit municipal confirme une distribution le 8 décembre ainsi que des remises à domicile."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Rouxmesnil-Bouteilles",
+    "code": "76545",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune de Rouxmesnil-Bouteilles",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Quelques colis restaient disponibles en mairie, et aucun total de remis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.rouxmesnil-bouteilles.fr/distribution-des-colis-de-noel-aux-aines-2/",
+        "title": "Distribution des colis de Noël aux aînés",
+        "publisher": "Commune de Rouxmesnil-Bouteilles",
+        "date": "2022-12-16",
+        "locator": "La mairie confirme la remise les 13 et 14 décembre en salle des Saulniers."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "La Remuée",
+    "code": "76522",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune de La Remuée",
+    "title": "Colis gourmands des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui n’avaient pas choisi la sortie au restaurant.",
+    "note": "Une boîte de chocolats a aussi été offerte.",
+    "sources": [
+      {
+        "url": "https://laremuee.com/galerie-dimages/retour-sur-le-colis-des-anciens-noel-2022/",
+        "title": "Retour sur le colis des anciens, Noël 2022",
+        "publisher": "Commune de La Remuée",
+        "date": "2022-12-20",
+        "locator": "La mairie rapporte la remise de colis gourmands lors de son retour sur les fêtes."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Coisy",
+    "code": "80202",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Coisy",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 75,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 70 ans et plus.",
+    "note": "Le nombre de participants au goûter est distinct de celui des colis.",
+    "sources": [
+      {
+        "url": "https://www.coisymairie.fr/associations/les-aines-de-coisy/",
+        "title": "Les Aînés de Coisy",
+        "publisher": "Commune de Coisy",
+        "date": null,
+        "locator": "La rubrique sur le goûter du 20 décembre 2024 confirme 75 colis de Noël distribués."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Coisy",
+    "code": "80202",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Coisy",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 86,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 65 ans et plus.",
+    "note": "Chaque colis contenait notamment des produits alimentaires festifs.",
+    "sources": [
+      {
+        "url": "https://www.coisymairie.fr/associations/les-aines-de-coisy/",
+        "title": "Les Aînés de Coisy",
+        "publisher": "Commune de Coisy",
+        "date": null,
+        "locator": "La rubrique du goûter 2022 atteste la distribution de 86 colis."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Coisy",
+    "code": "80202",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Coisy",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 87,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans.",
+    "note": "Remise à domicile lors de la recrudescence de l’épidémie.",
+    "sources": [
+      {
+        "url": "https://www.coisymairie.fr/associations/les-aines-de-coisy/",
+        "title": "Les Aînés de Coisy",
+        "publisher": "Commune de Coisy",
+        "date": null,
+        "locator": "La rubrique Le colis des aînés 2021 confirme 87 colis remis en porte-à-porte."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Cambrin",
+    "code": "62200",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Cambrin",
+    "title": "Colis des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 236,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans.",
+    "note": "Remise à domicile par les élus.",
+    "sources": [
+      {
+        "url": "https://www.cambrin.fr/2025/12/22/colis-des-aines/",
+        "title": "Colis des aînés",
+        "publisher": "Commune de Cambrin",
+        "date": "2025-12-22",
+        "locator": "Le bilan municipal comptabilise 236 colis distribués."
+      }
+    ],
+    "canalRecherche": "mairie"
+  }
+]

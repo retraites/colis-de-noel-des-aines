@@ -1,0 +1,33 @@
+[
+  {
+    "city": "Fontaines",
+    "code": "71202",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS et commune de Fontaines",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 75 ans et plus.",
+    "note": "Quatorze équipes composées d’élus et de bénévoles ont remis les colis le 13 décembre 2026. Les deux versions, avec ou sans alcool, comprenaient notamment des produits locaux salés et sucrés, du miel, des chocolats, des biscuits et des clémentines. Le reportage indique 210 colis préparés, sans total effectivement remis.",
+    "sources": [
+      {
+        "url": "https://www.info-chalon.com/articles/2026/12/15/116550/les-benevoles-du-ccas-et-les-elus-ont-distribue-les-colis-de-noel-aux-aines-de-fontaines/",
+        "title": "Les bénévoles du CCAS et les élus ont distribué les colis de Noël aux aînés de Fontaines",
+        "publisher": "Info Chalon",
+        "date": "2026-12-15",
+        "locator": "Liste des produits et compte rendu de la tournée du 13 décembre."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Chagny",
+    "code": "71073",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Chagny",
+    "title": "Chocolats offerts aux aînés au printemps",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans",
+    "note": "Le 27 mars 2025, le CCAS a distribué des chocolats aux Chagnotins de plus de 80 ans. Aucun nombre de paquets précisé. Il ne s’agit pas de l’opération de Noël.",
+    "sources": [
+      {
+        "url": "https://www.chagny.fr/static/94cb0aef633cbafd3ef3a7ec716a506a/chagny-n12-juin--25-pdf-interactif.pdf#page=2",
+        "title": "Bulletin municipal de Chagny n° 12, juin 2025, p. 2",
+        "publisher": "Commune de Chagny",
+        "date": "2025-06",
+        "locator": "La légende du reportage municipal date la distribution au 27 mars et indique les bénéficiaires et l’organisateur."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Cambronne-lès-Ribécourt",
+    "code": "60119",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "CCAS et commune de Cambronne-lès-Ribécourt",
+    "title": "Colis de friandises aux aînés en maison de retraite",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés cambronnais résidant en maison de retraite",
+    "note": "Le bilan de fin 2025 atteste la remise de quelques colis de friandises aux anciens Cambronnais en maison de retraite. Ce lot est distinct de la tournée à domicile, dont le bulletin ne précise pas le contenu.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/2b6e08f51f9584668af9d8895db52054",
+        "title": "Journal communal n° 45, bilan du CCAS",
+        "publisher": "Commune de Cambronne-lès-Ribécourt",
+        "date": "2026-01-24",
+        "locator": "Le bilan du CCAS distingue les remises en maison de retraite de la distribution chez les habitants."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Quiéry-la-Motte",
+    "code": "62680",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Quiéry-la-Motte",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le CCAS a distribué les colis le samedi 16 décembre 2023. Les denrées provenaient de commerces et de producteurs locaux et étaient remises dans des sacs isothermes. Pas de total dans le bulletin.",
+    "sources": [
+      {
+        "url": "https://www.quierylamotte.fr/uploads/modules/publication/db/203_583_Bulletin-11-2024.pdf#page=11",
+        "title": "Bulletin municipal de Quiéry-la-Motte n° 11, p. 11",
+        "publisher": "Commune de Quiéry-la-Motte",
+        "date": "2024",
+        "locator": "Le bulletin indique la remise effective du 16 décembre et confirme la nature alimentaire des produits."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Noyelles-lès-Vermelles",
+    "code": "62626",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Noyelles-lès-Vermelles",
+    "title": "Boîtes de chocolats de Noël en EHPAD",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés résidant à l’EHPAD Les Héliantines",
+    "note": "Les résidents de l’EHPAD ont reçu une boîte de chocolats. Opération distincte des plus de 400 colis remis aux aînés de la commune et des colis des bénéficiaires du RSA. Nombre de boîtes non indiqué.",
+    "sources": [
+      {
+        "url": "https://noyelleslesvermelles.fr/wp-content/uploads/2-Atouts-Noyelles-Janv-2021.pdf#page=18",
+        "title": "Atouts Noyelles, janvier 2021, p. 18",
+        "publisher": "Commune de Noyelles-lès-Vermelles",
+        "date": "2021-01",
+        "locator": "Le bilan communal atteste la remise du chocolat aux résidents, séparément des autres distributions."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Quiéry-la-Motte",
+    "code": "62680",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Quiéry-la-Motte",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 104,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin titre 104 colis remis (48 simples et 56 doubles) le 19 décembre 2020 ; deux autres colis en EHPAD sont mentionnés séparément. Les 162 bénéficiaires ne sont pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.quierylamotte.fr/uploads/modules/publication/17/206_045_Bulletin-02-2021.pdf#page=10",
+        "title": "Bulletin municipal de Quiéry-la-Motte, début 2021, p. 10",
+        "publisher": "Commune de Quiéry-la-Motte",
+        "date": "2021-02",
+        "locator": "Le bulletin rapporte les remises et les deux formats et décrit les aliments, dont foie gras, terrine et chocolat."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

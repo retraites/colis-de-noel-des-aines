@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Régny",
+    "code": "42181",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Régny",
+    "title": "Colis de Noël des résidents en EHPAD",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 18,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents originaires de Régny",
+    "note": "Le bulletin de février 2023 indique que les 18 résidents originaires de la commune ont reçu un colis mixte comprenant un ballotin de chocolat. Les bons d’achat des aînés à domicile sont distincts.",
+    "sources": [
+      {
+        "url": "https://regny.fr/attachments/article/8/BM%20Regny%202023%20version%20du%2020022023.pdf#page=24",
+        "title": "Le Rhins murmure, bulletin municipal de février 2023",
+        "publisher": "Commune de Régny",
+        "date": null,
+        "locator": "Page 24 : distribution, public et composition explicites."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Vézac",
+    "code": "15255",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Vézac",
+    "title": "Colis de friandises des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Vézac",
+    "note": "Le bulletin revient sur les remises de décembre 2021, dont des colis de friandises distribués aux 75–80 ans. Le total de colis n’est pas indiqué. Les 273 bons d’achat concernent la saison précédente.",
+    "sources": [
+      {
+        "url": "https://vezac.fr/uploads/620e6c05d5395508647161.pdf#page=14",
+        "title": "Bulletin municipal de Vézac n° 39, janvier 2022",
+        "publisher": "Commune de Vézac",
+        "date": null,
+        "locator": "Page 14 : l’article du CCAS date la distribution et précise les friandises."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Parigny",
+    "code": "42166",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CAS de Parigny",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Parigny n’ayant pas assisté au repas",
+    "note": "Le bulletin communal indique que des élus et des membres du CAS ont distribué en décembre les colis préparés pour les personnes absentes au repas des aînés. Une illustration en montre le contenu alimentaire. Le nombre remis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.parigny.fr/images/BULLETIN%202024%202.pdf#page=17",
+        "title": "Bulletin municipal de Parigny 2024",
+        "publisher": "Commune de Parigny",
+        "date": null,
+        "locator": "Page 17 du PDF : distribution en décembre et photographie d’un colis de denrées."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Mornand-en-Forez",
+    "code": "42151",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Mornand-en-Forez",
+    "title": "Paniers garnis des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 65 ans",
+    "note": "Le Progrès rapporte que les aînés réunis par le CCAS sont repartis avec un panier garni le samedi 13 décembre 2025. Environ 60 personnes ont participé ; ce chiffre n’est pas donné comme un décompte de paniers.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2025/12/17/les-aines-ont-eu-droit-au-repas-et-un-panier-garni",
+        "title": "Les aînés ont eu droit au repas et un panier garni",
+        "publisher": "Le Progrès",
+        "date": "2025-12-17",
+        "locator": "Compte rendu direct : les aînés sont repartis avec leur panier garni."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Seyssins",
+    "code": "38486",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Seyssins",
+    "title": "Boîtes de chocolats de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 950,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seyssinois de plus de 70 ans",
+    "note": "Le Dauphiné Libéré confirme qu’environ 950 personnes ayant opté pour les chocolats ont reçu chacune une boîte le 16 décembre 2025 au centre Victor-Schoelcher. Le repas dansant du 7 décembre était une option distincte.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2025/12/17/des-chocolats-de-noel-pour-les-aines",
+        "title": "Des chocolats de Noël pour les aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-17",
+        "locator": "L’article confirme le caractère effectivement distribué et l’ordre de grandeur par personne ayant reçu une boîte."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

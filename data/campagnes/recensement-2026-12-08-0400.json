@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Joch",
+    "code": "66089",
+    "dept": "66",
+    "region": "Occitanie",
+    "org": "Commune de Joch",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "La rétrospective municipale indique que la commune a offert aux habitants de plus de 70 ans un colis composé de chocolats, de tourons et de muscat de Noël. Aucun nombre publié.",
+    "sources": [
+      {
+        "url": "https://www.joch.fr/doctobre-a-decembre-2022/",
+        "title": "Actualités municipales d’octobre à décembre 2022",
+        "publisher": "Commune de Joch",
+        "date": null,
+        "locator": "La rétrospective municipale indique que la commune a offert aux habitants de plus de 70 ans un colis composé de chocolats, de tourons et de muscat de Noël. Aucun nombre publié."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Joch",
+    "code": "66089",
+    "dept": "66",
+    "region": "Occitanie",
+    "org": "Commune de Joch",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village",
+    "note": "Le bulletin d’actualité municipale confirme des colis avec du chocolat, du touron et du muscat, offerts aux aînés pour Noël 2023 ; pas de décompte.",
+    "sources": [
+      {
+        "url": "https://www.joch.fr/doctobre-a-decembre-2023/",
+        "title": "Actualités municipales d’octobre à décembre 2023",
+        "publisher": "Commune de Joch",
+        "date": null,
+        "locator": "Le bulletin d’actualité municipale confirme des colis avec du chocolat, du touron et du muscat, offerts aux aînés pour Noël 2023 ; pas de décompte."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Lons-le-Saunier",
+    "code": "39300",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Ville de Lons-le-Saunier",
+    "title": "Colis de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Le reportage relate une distribution de colis aux aînés le 9 décembre 2017, avec chocolats, pâtes de fruits, café et terrines. Le nombre de 1 600 désigne les habitants de 80 ans et plus, pas les colis effectivement remis.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/jura-39-edition-lons-le-saunier/2017/12/11/la-ville-compte-1-600-personnes-de-80-ans-et-plus",
+        "title": "La ville compte 1 600 personnes de 80 ans et plus",
+        "publisher": "Le Progrès",
+        "date": "2017-12-11",
+        "locator": "Le reportage relate une distribution de colis aux aînés le 9 décembre 2017, avec chocolats, pâtes de fruits, café et terrines. Le nombre de 1 600 désigne les habitants de 80 ans et plus, pas les colis effectivement remis."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Pédernec",
+    "code": "22164",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune de Pédernec / CCAS",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 187,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus",
+    "note": "Le bulletin de janvier 2025 confirme que 187 colis de produits locaux ont été distribués aux habitants de 75 ans et plus par huit binômes.",
+    "sources": [
+      {
+        "url": "https://www.pedernec.fr/images/mesimages/Bulletins_municipaux/Bulletin_n82-Janvier_2025.pdf#page=7",
+        "title": "Bulletin municipal n°82, janvier 2025, p. 7",
+        "publisher": "Commune de Pédernec",
+        "date": null,
+        "locator": "Le bulletin de janvier 2025 confirme que 187 colis de produits locaux ont été distribués aux habitants de 75 ans et plus par huit binômes."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Pédernec",
+    "code": "22164",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune de Pédernec / CCAS",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 195,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin de janvier 2026 confirme 195 colis distribués par la commune et le CCAS, avec notamment du café, du cidre, du miel et des chocolats. Le jour exact n’est pas repris car le jour de semaine et la date imprimés sont discordants.",
+    "sources": [
+      {
+        "url": "https://www.pedernec.fr/images/mesimages/Bulletins_municipaux/Bulletin_n84_Janvier_2026.pdf#page=8",
+        "title": "Bulletin municipal n°84, janvier 2026, p. 8",
+        "publisher": "Commune de Pédernec",
+        "date": null,
+        "locator": "Le bulletin de janvier 2026 confirme 195 colis distribués par la commune et le CCAS, avec notamment du café, du cidre, du miel et des chocolats. Le jour exact n’est pas repris car le jour de semaine et la date imprimés sont discordants."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

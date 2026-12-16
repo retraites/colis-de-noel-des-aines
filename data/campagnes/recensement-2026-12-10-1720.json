@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Bachy",
+    "code": "59042",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Bachy",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Lors du goûter des aînés du 19 décembre, les participants sont repartis avec un colis contenant notamment foie gras, chapon, biscuits et confiseries. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/91f41d98b79fe0b4a73f497af78d0761",
+        "title": "Bachy magazine, vie de la commune en 2015",
+        "publisher": "Commune de Bachy",
+        "date": "2015",
+        "locator": "p. 24 — Goûter de Noël des aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bachy",
+    "code": "59042",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Bachy",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 161,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le journal municipal confirme que 161 bénéficiaires sont repartis avec un colis gourmand.",
+    "sources": [
+      {
+        "url": "https://mairie-bachy.fr/IMG/pdf/mensuel_172_dec_2016-presse.pdf#page=2",
+        "title": "Le Petit Bachynois n°172, décembre 2016",
+        "publisher": "Commune de Bachy",
+        "date": "2016-12",
+        "locator": "p. 2 — Goûter de Noël des aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bachy",
+    "code": "59042",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Bachy",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 212,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants inscrits de plus de 67 ans",
+    "note": "Le 19 décembre, 212 colis ont été remis en salle ou livrés au domicile aux aînés inscrits de plus de 67 ans. Le bulletin illustre le contenu alimentaire.",
+    "sources": [
+      {
+        "url": "https://www.mairie-bachy.fr/IMG/pdf/bachy_magazine_2020.pdf#page=10",
+        "title": "Bachy magazine, vie de la commune en 2020",
+        "publisher": "Commune de Bachy",
+        "date": "2020",
+        "locator": "p. 10 — Distribution du colis des aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Grisy-les-Plâtres",
+    "code": "95287",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "CCAS de Grisy-les-Plâtres",
+    "title": "Colis alimentaires de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village",
+    "note": "Le bulletin publié au début de 2021 décrit le colis alimentaire festif de fin d’année et confirme la remise du colis avec un document de contacts utiles. Aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://www.grisylesplatres.fr/sites/grisylesplatres/files/document/2021-02/Bulletin%20Municipal%202021-1%20Grisy%20final-light.pdf#page=7",
+        "title": "Bulletin municipal de Grisy-les-Plâtres, début 2021",
+        "publisher": "Commune de Grisy-les-Plâtres",
+        "date": "2021-02",
+        "locator": "p. 7 — Le CCAS de Grisy-les-Plâtres"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Grisy-les-Plâtres",
+    "code": "95287",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Grisy-les-Plâtres",
+    "title": "Colis alimentaires de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus, un colis par couple",
+    "note": "Remise lors du goûter du 5 décembre, puis livraison aux personnes absentes. Le bulletin municipal du début de 2021 précise la nature alimentaire de ce colis annuel. Aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://grisylesplatres.fr/arts-culture-et-loisirs/reportage-sur-le-gouter-de-noel-des-aines-du-village-et-la-distribution-de-leurs-colis",
+        "title": "Reportage sur le goûter de Noël des aînés et la distribution de leurs colis",
+        "publisher": "Commune de Grisy-les-Plâtres",
+        "date": "2021-12-05",
+        "locator": "Reportage du 5 décembre et rubrique Infos pratiques"
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

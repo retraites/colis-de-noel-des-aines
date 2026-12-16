@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Viry",
+    "code": "74309",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Viry (Haute-Savoie)",
+    "title": "Paniers garnis des aînés à l’Ellipse",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 152,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Virois de plus de 71 ans n’ayant pu participer au repas",
+    "note": "Les paniers ont été remis le 9 décembre. Le repas du 7 décembre, auquel ont participé plus de cent convives, est distinct.",
+    "sources": [
+      {
+        "url": "https://www.viry74.fr/wp-content/uploads/2026/03/Mag_Viry_no47_web.pdf#page=11",
+        "title": "Viry Mag n° 47",
+        "publisher": "Commune de Viry",
+        "date": "2026-03",
+        "locator": "Retour sur la remise de 152 paniers garnis, deux jours après le repas du 7 décembre."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Argagnon",
+    "code": "64042",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS d’Argagnon",
+    "title": "Colis gourmands autour du repas des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant se déplacer pour raisons de santé",
+    "note": "Distribution au printemps 2024. Les quelque 80 participants du repas du 13 avril ne sont pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.argagnon.fr/fileadmin/uploads/1_vie-communale/2_services-municipaux/4_communication/BULLETIN_MUNICIPAL_2024_COMMUNE_D_ARGAGNON.pdf#page=17",
+        "title": "Bulletin municipal de juillet 2024",
+        "publisher": "Commune d’Argagnon",
+        "date": "2024-07",
+        "locator": "Rubrique Repas du CCAS : distribution effective de colis gourmands aux personnes empêchées."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Eclose-Badinières",
+    "code": "38152",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS d’Eclose-Badinières avec l’association Amitiés aux aînés",
+    "title": "Colis gourmands aux anciens",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remise le 15 décembre 2018 attestée par la presse locale. Le nombre de colis n’est pas précisé dans l’extrait public.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/isere-nord/2018/12/21/la-distribution-des-colis-aux-anciens",
+        "title": "La distribution des colis aux anciens",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2018-12-21",
+        "locator": "Compte rendu et légende : les aînés ont reçu leurs colis gourmands."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Saint-Romain-de-Jalionas",
+    "code": "38451",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Romain-de-Jalionas",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remise le 7 décembre. La presse mentionne 170 bénéficiaires et des couples, sans décompte fiable des colis.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/edition-bourgoin-la-tour-du-pin/2019/12/12/170-seniors-ont-recu-des-colis-gourmands",
+        "title": "170 seniors ont reçu des colis gourmands",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2019-12-12",
+        "locator": "Le titre et le compte rendu confirment les remises par le CCAS."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Belmont",
+    "code": "39048",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Belmont (Jura)",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La presse rapporte que les élus ont rendu visite aux aînés pour remettre les colis ; pas de décompte publié dans l’extrait.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2021/12/30/les-seniors-ont-recu-la-visite-des-elus-les-bras-charges-de-colis-gourmands",
+        "title": "Les seniors ont reçu la visite des élus les bras chargés de colis gourmands",
+        "publisher": "Le Progrès",
+        "date": "2021-12-30",
+        "locator": "Compte rendu de la distribution. Le journal classe l’article dans son édition Jura nord, rubrique Belmont."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

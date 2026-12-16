@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Plourivo",
+    "code": "22233",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "CCAS de Plourivo",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 127,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés empêchés pour raisons de santé de participer au repas",
+    "note": "Le bulletin indique que 127 aînés absents du repas ont chacun reçu un colis gourmand. Les 130 participants au repas d’octobre constituent un groupe distinct.",
+    "sources": [
+      {
+        "url": "https://plourivo.fr/IMG/pdf/bulletin_47internet.pdf#page=3",
+        "title": "Bulletin municipal de Plourivo n°47 – Bonne ambiance au repas des Anciens",
+        "publisher": "Commune de Plourivo",
+        "date": null,
+        "locator": "Le bulletin de décembre 2018 confirme 127 remises aux aînés empêchés."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Bouvesse-Quirieu",
+    "code": "38054",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Bouvesse-Quirieu",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 150,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 70 ans et plus",
+    "note": "Le bulletin de janvier 2022 rapporte la remise d’environ 150 colis le samedi 11 décembre 2021 à l’espace Les Sources. Le colis contenait notamment foie gras et terrines. Édition distincte de celle du 10 décembre 2022.",
+    "sources": [
+      {
+        "url": "https://bouvessequirieu.com/wp-content/uploads/2025/02/2022-BMBQ.pdf#page=9",
+        "title": "Bulletin municipal n°33, janvier 2022 – Vie des commissions, CCAS",
+        "publisher": "Commune de Bouvesse-Quirieu",
+        "date": null,
+        "locator": "Page 9 : compte rendu municipal de la remise et contenu alimentaire, pour décembre 2021."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Alzonne",
+    "code": "11009",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune et CCAS d’Alzonne",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents du repas municipal et personnes isolées",
+    "note": "Les élus, agents et membres du CCAS ont distribué les colis la semaine précédant Noël 2022. Ils associaient notamment des confiseries, des biscuits et du jus de fruits. Aucun nombre de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2023/01/11/distribution-appreciee-de-colis-festifs-aux-aines-dalzonne-10917836.php",
+        "title": "Distribution appréciée de colis festifs aux aînés d’Alzonne",
+        "publisher": "La Dépêche du Midi",
+        "date": "2023-01-11",
+        "locator": "Le reportage décrit la tournée effective et précise les produits alimentaires du colis."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Lèves",
+    "code": "28209",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "Ville de Lèves",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 70 ans et plus",
+    "note": "Les élus ont remis des colis garnis de produits salés et sucrés, du 8 au 12 décembre 2025, en salle du Conseil. Le bulletin ne précise pas le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.leves.fr/public/Medias/bd_valide_185_le_mag_le_pied_de_fee.pdf#page=21",
+        "title": "Le Pied de Fée n°185 – Distribution des colis de Noël",
+        "publisher": "Ville de Lèves",
+        "date": null,
+        "locator": "Page 21 du bulletin de janvier-février 2026 : remise effective en décembre 2025 et contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Les Souhesmes-Rampont",
+    "code": "55497",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune des Souhesmes-Rampont",
+    "title": "Paniers de douceurs du 14 juillet",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés à partir de 65 ans",
+    "note": "Pour la fête nationale de 2015, les élus ont remis des paniers garnis de douceurs sucrées et salées aux fruits de Lorraine. Le nombre remis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://souhesmes-rampont.e-monsite.com/pages/manifestations.html",
+        "title": "Manifestations – Journée du 14 juillet 2015",
+        "publisher": "Commune des Souhesmes-Rampont",
+        "date": null,
+        "locator": "Le compte rendu municipal du 14 juillet 2015 décrit la remise effective et le contenu du panier."
+      }
+    ],
+    "canalRecherche": "site-mairie"
+  }
+]

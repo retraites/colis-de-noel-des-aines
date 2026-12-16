@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Mers-les-Bains",
+    "code": "80533",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "Ville et CCAS de Mers-les-Bains",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan confirme les remises le 20 décembre 2023 ; le bulletin d’automne annonçait le retrait du colis gourmand au même jour, salle Ernest Dailly. Le bilan ne donne pas de total précis.",
+    "sources": [
+      {
+        "url": "https://www.merslesbains.fr/wp-content/uploads/2024/01/JM-HIVER-2024-N-86-pr-site-ab-2.pdf#page=27",
+        "title": "Mers Info’ n° 86, hiver 2024, p. 25",
+        "publisher": "Ville de Mers-les-Bains",
+        "date": "2024",
+        "locator": "Bilan effectif et annonce de la même édition concordent sur la distribution du 20 décembre."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Fiel",
+    "code": "23195",
+    "dept": "23",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Saint-Fiel",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune, dont les résidents en EHPAD",
+    "note": "Le bulletin de juin 2022 relate la tournée de Noël des élus pour les aînés, dont un colis sucré en EHPAD. Les photographies montrent les produits alimentaires. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.saintfiel.fr/wp-content/uploads/2024/02/45-st-fiel-info_compressed.pdf#page=31",
+        "title": "Saintfiel Infos n° 45, juin 2022, rubrique Colis de Noël",
+        "publisher": "Commune de Saint-Fiel",
+        "date": "2022-06",
+        "locator": "Le bulletin municipal décrit les remises et montre les colis alimentaires."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Fiel",
+    "code": "23195",
+    "dept": "23",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Saint-Fiel",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune, dont les résidents en EHPAD",
+    "note": "Les élus ont distribué des colis aux aînés à Noël 2023. Ils étaient préparés à Guéret avec des produits de producteurs de la Creuse ; le bulletin mentionne aussi une version sucrée pour les résidents d’EHPAD. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.saintfiel.fr/wp-content/uploads/2024/02/SAINT-FIEL-INFOS-N%C2%B046-COMPLET_compressed.pdf#page=25",
+        "title": "Saintfiel Infos n° 46, janvier 2024, p. 25",
+        "publisher": "Commune de Saint-Fiel",
+        "date": "2024-01",
+        "locator": "Le bulletin décrit la tournée effectuée et la composition locale des colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Mèze",
+    "code": "34157",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "Commune de Mèze",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne souhaitant pas ou ne pouvant pas participer au repas",
+    "note": "Le bilan du repas de janvier confirme des remises de colis gourmands à plus de 1 000 seniors pour Noël 2025. C’est un nombre de bénéficiaires, pas un décompte de colis. Les 829 convives concernent seulement le repas.",
+    "sources": [
+      {
+        "url": "https://www.ville-meze.fr/829-seniors-au-repas-de-la-nouvelle-annee/",
+        "title": "Bilan municipal du 7 janvier 2026",
+        "publisher": "Ville de Mèze",
+        "date": "2026-01-07",
+        "locator": "Le bilan rétrospectif distingue les colis effectivement remis et le repas."
+      }
+    ],
+    "canalRecherche": "bilan municipal"
+  },
+  {
+    "city": "Mèze",
+    "code": "34157",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "Commune de Mèze",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne souhaitant pas ou ne pouvant pas participer au repas",
+    "note": "Le bilan du repas de janvier confirme des remises de colis gourmands à plus de 1 000 seniors pour Noël 2024. C’est un nombre de bénéficiaires, pas un décompte de colis. Les 760 convives concernent seulement le repas.",
+    "sources": [
+      {
+        "url": "https://www.ville-meze.fr/760-anciens-au-repas-du-nouvel-an/",
+        "title": "Bilan municipal du 8 janvier 2025",
+        "publisher": "Ville de Mèze",
+        "date": "2025-01-08",
+        "locator": "Le bilan rétrospectif distingue les colis effectivement remis et le repas."
+      }
+    ],
+    "canalRecherche": "bilan municipal"
+  }
+]

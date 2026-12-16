@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Leers",
+    "code": "59339",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Ville de Leers",
+    "title": "Colis de Noël et coquilles des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Leersois de plus de 70 ans inscrits à l’opération",
+    "note": "Le bulletin municipal confirme que la Ville a remis des colis et des coquilles de Noël aux aînés inscrits. Il annonce 929 dans ce bilan sans ventiler les deux catégories ; le nombre de colis seuls n’est donc pas renseigné.",
+    "sources": [
+      {
+        "url": "https://ville-leers.fr/download/file/13006?key=cmVgzRRm7zkencSXAyfXgQ%3D%3D#page=4",
+        "title": "Leers Infos n°90, janvier 2026 – Colis de Noël pour les seniors",
+        "publisher": "Ville de Leers",
+        "date": null,
+        "locator": "Page 4 : compte rendu municipal des remises de fin 2025, y compris les coquilles de Noël."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Vaiges",
+    "code": "53267",
+    "dept": "53",
+    "region": "Pays de la Loire",
+    "org": "Commune de Vaiges",
+    "title": "Colis de produits locaux du Café Gourmand",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 66,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le procès-verbal du 19 décembre confirme 66 colis effectivement distribués, dont 43 à des personnes seules et 23 à des couples. Une corbeille collective distincte a été remise à l’EHPAD le 18 décembre, sans être incluse dans les 66.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/39fe2e396ca4b03f6f92f48e0284c66a",
+        "title": "Conseil municipal du 19 décembre 2024 – Café Gourmand, délibération 2024-109",
+        "publisher": "Commune de Vaiges",
+        "date": "2024-12-19",
+        "locator": "Page 7 : bilan des 66 colis de produits locaux distribués en 2024."
+      }
+    ],
+    "canalRecherche": "pv"
+  },
+  {
+    "city": "Béthemont-la-Forêt",
+    "code": "95061",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "CCAS de Béthemont-la-Forêt",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 65 ans et plus",
+    "note": "Le bulletin indique que les aînés ont reçu le colis thématique qu’ils avaient choisi : gourmand, culturel ou apéritif. Le total de 93 colis couvre les trois thèmes et ne renseigne pas le nombre de colis alimentaires.",
+    "sources": [
+      {
+        "url": "https://bethemont-la-foret.fr/wp-content/uploads/2025/03/RB-071-web.pdf#page=28",
+        "title": "Bulletin municipal de janvier 2025 – Noël de nos aînés",
+        "publisher": "Commune de Béthemont-la-Forêt",
+        "date": null,
+        "locator": "Page 28 : retour sur les remises et les trois thèmes, dont deux alimentaires."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Marly-la-Ville",
+    "code": "95371",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Commune de Marly-la-Ville",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 672,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Retraités de 60 ans et plus",
+    "note": "Les élus ont remis à domicile 672 colis le 13 décembre 2019, dont 302 colis de couple. Le bulletin illustre le contenu alimentaire du panier. La réception des colis par les élus le 10 décembre était une étape distincte.",
+    "sources": [
+      {
+        "url": "https://marly-la-ville.fr/wp-content/uploads/2020/02/Marly-Infos_114_janvier-2019.pdf#page=11",
+        "title": "Marly Infos n°114, janvier 2020 – Le colis de Noël 2019 des seniors",
+        "publisher": "Commune de Marly-la-Ville",
+        "date": null,
+        "locator": "Le bulletin confirme le nombre de colis et la remise à domicile le 13 décembre 2019."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Paulx",
+    "code": "44119",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Paulx",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans",
+    "note": "Le bulletin municipal de janvier 2026 rend compte de la distribution de colis de produits locaux aux aînés lors du marché de Noël 2025. Le marché était organisé par l’association des parents d’élèves ; les colis relevaient du CCAS. Le nombre remis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.paulx.fr/medias/2026/01/BulletinPaulx-2026_BD.pdf#page=40",
+        "title": "Bulletin municipal de Paulx 2026 – Les colis de Noël du CCAS",
+        "publisher": "Commune de Paulx",
+        "date": null,
+        "locator": "Page 40 : la rubrique et les photos documentent la préparation et la remise par le CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

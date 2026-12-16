@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Ansouis",
+    "code": "84002",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune d’Ansouis",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de la commune",
+    "note": "Les colis distribués associaient confiture, sablés et chocolats du commerce local, ainsi qu’un savon. Quantité non publiée.",
+    "sources": [
+      {
+        "url": "https://ansouis.fr/wp-content/uploads/2022/09/2022-05-ANSOUISIEN.pdf#page=13",
+        "title": "L’Ansouisien, mai 2022, p. 13",
+        "publisher": "Commune d’Ansouis",
+        "date": null,
+        "locator": "Le compte rendu de janvier dans le bulletin confirme des colis confectionnés et distribués pour Noël 2021 et décrit les aliments."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Ansouis",
+    "code": "84002",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune d’Ansouis",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Ansouis, dont ceux hébergés en maison de retraite",
+    "note": "Le conseil municipal constate les remises aux résidents en maison de retraite et mentionne les chocolats du colis. Pas de total public.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/8963fd607816de91ad1a7384a87007be",
+        "title": "Procès-verbal du conseil municipal du 10 janvier 2023",
+        "publisher": "Commune d’Ansouis",
+        "date": "2023-01-10",
+        "locator": "Le retour de janvier confirme la distribution aux personnes âgées résidant en établissement et cite les chocolats des colis de Noël."
+      }
+    ],
+    "canalRecherche": "procès-verbal communal"
+  },
+  {
+    "city": "Champagne-sur-Oise",
+    "code": "95134",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "CCAS de Champagne-sur-Oise",
+    "title": "Colis gourmands des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 232,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés empêchés d’assister au repas de Noël",
+    "note": "232 colis gourmands ont été distribués. Les 150 personnes présentes au repas de Noël du 9 décembre constituent un décompte séparé.",
+    "sources": [
+      {
+        "url": "https://cities.reseaudesvilles.fr/cities/111/documents/4bilse80506fuj0.pdf#page=7",
+        "title": "La Vie Champenoise n°18, janvier 2019, « Noël pour les aînés »",
+        "publisher": "Commune de Champagne-sur-Oise",
+        "date": null,
+        "locator": "Le bulletin indique expressément 232 colis distribués et décrit un colis gourmand remis aux absents."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Champagne-sur-Oise",
+    "code": "95134",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Commune de Champagne-sur-Oise",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "La rétrospective municipale de décembre 2024 confirme la remise par les élus, sans nombre publié dans ce bilan.",
+    "sources": [
+      {
+        "url": "https://champagne95.fr/sites/champagne-sur-oise/files/document/mag_15_mars-2025-pdf-site_compressed.pdf#page=7",
+        "title": "Le Mag de Champagne-sur-Oise, mars 2025, p. 7",
+        "publisher": "Commune de Champagne-sur-Oise",
+        "date": null,
+        "locator": "La rubrique Distribution de colis aux seniors revient sur la remise effective du colis gourmand de fin d’année."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Thorame-Basse",
+    "code": "04218",
+    "dept": "04",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Thorame-Basse",
+    "title": "Paniers gourmands du repas annuel des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 12,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents du repas et agents communaux",
+    "note": "Douze paniers gourmands ont été remis : dix en février, deux en mars. La commune les avait destinés à neuf aînés absents du repas annuel des anciens et trois agents.",
+    "sources": [
+      {
+        "url": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000044239138",
+        "title": "Conseil d’État, décision n° 445771, paragraphe 3",
+        "publisher": "Conseil d’État – Légifrance",
+        "date": "2021-10-20",
+        "locator": "La décision distingue la commande des douze paniers, la distribution de dix entre le 8 et le 21 février 2020 et la remise des deux derniers le 10 mars 2020."
+      }
+    ],
+    "canalRecherche": "décision du Conseil d’État"
+  }
+]

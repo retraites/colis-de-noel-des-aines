@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Appoigny",
+    "code": "89013",
+    "dept": "89",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS d’Appoigny",
+    "title": "Colis gourmands pour les aînés ne pouvant se déplacer",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant se déplacer, dont des résidents des Jolis Bois.",
+    "note": "Le bulletin municipal d’août 2025 atteste qu’un colis gourmand a été proposé aux aînés ne pouvant se déplacer et que 271 en ont bénéficié, dont les résidents des Jolis Bois. Le nombre de colis distincts n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.mairie-appoigny.fr/ad_attachment/Bulletin%20N103-Aout%202025%20Appoigny-BD.pdf",
+        "title": "Bulletin municipal n°103, août 2025",
+        "publisher": "Commune d’Appoigny",
+        "date": null,
+        "locator": "Le bulletin municipal d’août 2025 atteste qu’un colis gourmand a été proposé aux aînés ne pouvant se déplacer et que 271 en ont bénéficié, dont les résidents des Jolis Bois. Le nombre de colis distincts n’est pas indiqué."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Ouches",
+    "code": "42162",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune d’Ouches",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune, y compris en maison de retraite.",
+    "note": "Le reportage du 14 décembre 2025 atteste la distribution municipale de colis gourmands le 13 décembre, confectionnés par Esprit Gourmet. Le texte mentionne 34 couples, 75 personnes seules et 7 résidents en maison de retraite, sans décompte distinct des colis.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2025/12/14/les-colis-de-noel-ont-ete-remis-aux-aines",
+        "title": "Les colis de Noël ont été remis aux aînés",
+        "publisher": "Le Progrès",
+        "date": "2025-12-14",
+        "locator": "Le reportage du 14 décembre 2025 atteste la distribution municipale de colis gourmands le 13 décembre, confectionnés par Esprit Gourmet. Le texte mentionne 34 couples, 75 personnes seules et 7 résidents en maison de retraite, sans décompte distinct des colis."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  },
+  {
+    "city": "Tresses",
+    "code": "33535",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Tresses",
+    "title": "Paniers gastronomiques des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 175,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées ne participant pas au repas des seniors.",
+    "note": "Le bilan municipal de décembre 2024 comptabilise 175 paniers garnis distribués en 2024, séparément des 177 repas. L’édito de mars 2024 confirme que les absents ont reçu un panier garni de produits gastronomiques.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/29276/2024/tresses_info_dec_2024_si.pdf#page=12",
+        "title": "Tresses Informations, décembre 2024, bilan du CCAS",
+        "publisher": "Commune de Tresses",
+        "date": null,
+        "locator": "Bilan municipal : 175 paniers effectivement distribués. Nature confirmée dans Tresses Informations de mars 2024 : https://www.tresses.org/images/PDF/JOURNAL/mars_2024_TI_SI.pdf#page=3"
+      }
+    ],
+    "canalRecherche": "Bulletins municipaux relus"
+  },
+  {
+    "city": "Argentonnay",
+    "code": "79013",
+    "dept": "79",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS d’Argentonnay",
+    "title": "Coffrets gourmands des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 181,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 80 ans et plus.",
+    "note": "Le bulletin municipal annonce un bilan de 181 colis distribués après la remise du 4 avril 2024 à Argenton-les-Vallées, avec des apports à domicile pour les absents. Les coffrets contenaient des produits locaux. Le geste séparé pour 30 résidents en EHPAD n’est pas ajouté.",
+    "sources": [
+      {
+        "url": "https://www.argentonnay.fr/wp-content/uploads/2018/12/ARGENTONNAY-BULLETIN-MUNICIPAL-2024-INFO.COM-8-2024040063.pdf#page=10",
+        "title": "Bulletin municipal 2024, traditionnelle remise des colis des aînés",
+        "publisher": "Commune d’Argentonnay",
+        "date": null,
+        "locator": "Le bulletin indique 181 colis distribués et décrit un coffret de rillettes, fromage, jus de pomme et galettes."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Château-Bernard",
+    "code": "38090",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Château-Bernard",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 70 ans habituellement invitées au repas.",
+    "note": "Le reportage du 21 décembre 2020 fait état de paniers gourmands appréciés des aînés et identifie la maire et le CCAS lors de la remise. Le repas de Noël habituel avait été annulé. Le total n’est pas indiqué dans le texte accessible.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2020/12/21/les-paniers-gourmands-ont-ete-apprecies-par-les-aines-du-village",
+        "title": "Les paniers gourmands ont été appréciés par les aînés du village",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-21",
+        "locator": "Titre rétrospectif, légende et article local sur la remise du CCAS."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  }
+]

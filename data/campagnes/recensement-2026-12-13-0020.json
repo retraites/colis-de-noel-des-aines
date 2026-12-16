@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Buc",
+    "code": "78117",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS de Buc",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 45,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés bénéficiaires du CCAS",
+    "note": "Le bilan des services communaux pour 2025 indique que 45 seniors ont reçu un colis gourmand à leur domicile. Les 459 colis alimentaires distribués à des étudiants, familles et seniors relèvent d’un volet d’aide distinct et ne sont pas ajoutés.",
+    "sources": [
+      {
+        "url": "https://www.villedebuc.fr/Statics/_Publications/Buc_Info_2026/Buc_Info__27-Site.pdf#page=16",
+        "title": "Buc Info n°27, février–avril 2026, p. 16",
+        "publisher": "Ville de Buc",
+        "date": "2026-02",
+        "locator": "Bilan municipal : 45 seniors ont effectivement reçu chacun un colis gourmand à domicile."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Uchaud",
+    "code": "30333",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "CCAS d’Uchaud",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 524,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Uchaud",
+    "note": "Le bulletin municipal confirme 524 colis gourmands remis les 11 et 12 décembre 2019 dans le hall de la mairie. Il détaille notamment des terrines et du foie gras ; la collecte alimentaire des 6 et 7 décembre est une autre opération.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/l-actuchaud-ceremonie-des-voeux-2020-1058041",
+        "title": "L’ActUCHAUD n°141, 2020, p. 7",
+        "publisher": "Commune d’Uchaud",
+        "date": "2020-01",
+        "locator": "Le fac-similé du bulletin distingue les remises de Noël et la collecte alimentaire concomitante."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Loudéac",
+    "code": "22136",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Ville et CCAS de Loudéac",
+    "title": "Colis de Noël gourmands des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés loudéaciens de plus de 80 ans concernés par la campagne",
+    "note": "La presse locale a constaté le début des remises à domicile le lundi 7 décembre, par les élus et les membres du CCAS. Les colis contiennent des produits locaux. Le chiffre de 220 annoncé pour la campagne en cours n’est pas un décompte final de colis remis.",
+    "sources": [
+      {
+        "url": "https://www.ouest-france.fr/archives/bretagne/2026/08-decembre-2026/",
+        "title": "Les colis de Noël des seniors de Loudéac, archives du 8 décembre 2026",
+        "publisher": "Ouest-France",
+        "date": "2026-12-08",
+        "locator": "L’archive d’Ouest-France décrit les produits locaux et la date ; le compte rendu du Télégramme repris dans la revue de presse constate le démarrage effectif."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Fontaine",
+    "code": "38169",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville de Fontaine et CCAS",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Fontainois âgés de 70 ans et plus inscrits",
+    "note": "La tournée de remise a débuté le 8 décembre à la salle Edmond-Vigne. La mairie annonce un colis composé de produits du terroir. Le titre de presse mentionne 1 536 colis lors d’une campagne en cours ; aucun bilan final distinct n’a été relu.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2026/12/10/1-536-colis-de-noel-distribues-aux-seniors",
+        "title": "1 536 colis de Noël distribués aux seniors",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2026-12-10",
+        "locator": "Le reportage constate des premières remises et le programme municipal confirme le contenu alimentaire (https://ville-fontaine.fr/seniors/)."
+      }
+    ],
+    "canalRecherche": "presse locale et site municipal"
+  },
+  {
+    "city": "Argiésans",
+    "code": "90004",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune d’Argiésans",
+    "title": "Colis gastronomiques de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Argiésans de plus de 65 ans",
+    "note": "Le reportage du 26 décembre décrit un colis gastronomique offert aux aînés en remplacement du colis de fin d’année habituel. Le total de cette édition n’est pas confirmé dans l’extrait public.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/social/2021/12/26/repas-gastronomique-dans-le-colis-des-anciens",
+        "title": "Repas gastronomique dans le colis des anciens",
+        "publisher": "L’Est Républicain",
+        "date": "2021-12-26",
+        "locator": "Le titre, la légende et le texte du compte rendu confirment le type de colis et la remise aux aînés."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Saulve",
+    "code": "59544",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Ville de Saint-Saulve",
+    "title": "Colis gourmands de Noël des aînés à domicile",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1500,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Saint-Saulviens de 67 ans et plus, à domicile",
+    "note": "Près de 1 500 colis gourmands ont été distribués à domicile le 17 décembre 2021 par élus, bénévoles et jeunes. Le bilan décrit des produits de fête et une coquille. Les 286 résidents en établissements ont reçu des douceurs et un drap de bain dans une opération distincte ; ils ne sont pas ajoutés à ce décompte.",
+    "sources": [
+      {
+        "url": "https://www.ville-saint-saulve.fr/storage/2022/09/kiosque_25_site.pdf#page=6",
+        "title": "Kiosque, février 2022",
+        "publisher": "Ville de Saint-Saulve",
+        "date": "2022-02",
+        "locator": "Page 6 : bilan, composition et distinction entre domicile et établissements."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel"
+  },
+  {
+    "city": "Pexiora",
+    "code": "11281",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune de Pexiora",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de Pexiora",
+    "note": "En décembre 2020 les conseillers municipaux ont distribué les colis, avec des chocolats et des gâteaux aux couleurs du village. Le conseil municipal des enfants n’a pas participé à cette tournée sanitaire. Le nombre de colis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2020/12/14/distribution-des-colis-de-noel-9256382.php",
+        "title": "Distribution des colis de Noël",
+        "publisher": "La Dépêche du Midi",
+        "date": "2020-12-14",
+        "locator": "Reportage après remise, composition et acteur."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Grans",
+    "code": "13044",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS et Ville de Grans",
+    "title": "Colis alimentaires de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers gransois éligibles au CCAS",
+    "note": "La Ville indique des retraits les 9 et 10 décembre 2025 et décrit terrine, foie gras, plat et douceurs. La source dénombre au moins 470 seniors venus chercher le colis, pas un total physique couvrant tous les modes de retrait.",
+    "sources": [
+      {
+        "url": "https://grans.fr/wp-content/uploads/2025/12/378-Janvier-2026-site.pdf#page=8",
+        "title": "Un mois à Grans n°378, janvier 2026",
+        "publisher": "Ville de Grans",
+        "date": "2026-01",
+        "locator": "Page 8 : retraits réalisés et composition."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel"
+  },
+  {
+    "city": "Gallargues-le-Montueux",
+    "code": "30123",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "CCAS de Gallargues-le-Montueux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Gallargues-le-Montueux ayant choisi le colis plutôt que le repas",
+    "note": "Le bulletin de janvier 2025 atteste les remises et montre les colis alimentaires. Le CCAS indique 275 personnes bénéficiaires, soit 65 couples et 145 personnes seules. Ce décompte ne donne pas explicitement le total de colis physiques. Les participants au repas sont distincts.",
+    "sources": [
+      {
+        "url": "https://mairie-gallargues.fr/ad_attachment/2025/Mag31%20janvier%202025%20BD.pdf#page=5",
+        "title": "Gallargues le m@g’ n° 31, janvier 2025",
+        "publisher": "Commune de Gallargues-le-Montueux",
+        "date": "2025-01",
+        "locator": "Page 5 : compte rendu du CCAS et photo des colis."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel"
+  },
+  {
+    "city": "Calmont",
+    "code": "31100",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Calmont",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 176,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Calmont (Haute-Garonne), 70 ans et plus, ayant choisi le colis",
+    "note": "Le reportage relate la remise à domicile le samedi 28 décembre 2024 de 176 coffrets de produits locaux et de friandises : 89 destinés à des personnes seules et 87 à des couples, soit 263 bénéficiaires. Les participants au repas sous la halle sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2024/12/31/les-elus-ont-joue-au-pere-noel-pour-les-aines-12420388.php",
+        "title": "Les élus ont joué au Père Noël pour les aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2024-12-31",
+        "locator": "Le corps du reportage précise remises, contenu et ventilation."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

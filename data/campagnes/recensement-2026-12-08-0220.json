@@ -1,0 +1,281 @@
+[
+  {
+    "city": "Ostwald",
+    "code": "67365",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "CCAS d’Ostwald",
+    "title": "Colis gastronomiques de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 470,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Retraités de 75 ans et plus",
+    "note": "470 colis gastronomiques remis par le CCAS et les élus. Les 193 convives constituent un décompte séparé.",
+    "sources": [
+      {
+        "url": "https://www.ville-ostwald.fr/wp-content/uploads/2025/12/cm-2025-12-11-0000-instances-pv-du-23-octobre-2025-annexe-compresser-des-fichiers-par-lots.pdf#page=45",
+        "title": "Rapport d’activité 2024 du CCAS, annexe au PV du 23 octobre 2025, p. 45",
+        "publisher": "Ville d’Ostwald",
+        "date": "2025-10-23",
+        "locator": "Le rapport annuel 2024 donne le nombre d’unités distribuées aux aînés et précise leur nature gastronomique."
+      }
+    ],
+    "canalRecherche": "rapport d’activité CCAS"
+  },
+  {
+    "city": "Ostwald",
+    "code": "67365",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune et CCAS d’Ostwald",
+    "title": "Colis gastronomiques de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 700,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus",
+    "note": "Environ 700 colis remis en décembre. Le bulletin municipal de septembre identifie l’opération comme une distribution de colis gastronomiques.",
+    "sources": [
+      {
+        "url": "https://www.dna.fr/culture-loisirs/2020/12/22/700-colis-de-noel-livres-pour-les-aines",
+        "title": "Ostwald : 700 colis de Noël livrés pour les aînés",
+        "publisher": "Dernières Nouvelles d’Alsace",
+        "date": "2020-12-22",
+        "locator": "La presse locale dresse le bilan des remises et le bulletin municipal identifie le caractère gastronomique de cette campagne."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Ostwald",
+    "code": "67365",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune et CCAS d’Ostwald",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé à la fête municipale",
+    "note": "Paniers de douceurs retirés en mairie du 5 au 9 décembre 2016, sans nombre publié. Les 300 personnes citées ont participé à la fête et ne sont pas un volume de colis.",
+    "sources": [
+      {
+        "url": "https://www.ville-ostwald.fr/wp-content/uploads/2018/01/modele-bm36-pages-indd-web.pdf#page=22",
+        "title": "Ostwald et vous, janvier 2017, retour en images",
+        "publisher": "Ville d’Ostwald",
+        "date": null,
+        "locator": "Le bulletin rétrospectif décrit les retraits intervenus en décembre et la nature gourmande des paniers."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Rodez",
+    "code": "12202",
+    "dept": "12",
+    "region": "Occitanie",
+    "org": "Ville de Rodez",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 2600,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "2 600 colis remis lors de la première édition. Ce chiffre rétrospectif ne doit pas être confondu avec les destinataires prévus en 2023.",
+    "sources": [
+      {
+        "url": "https://www.centrepresseaveyron.fr/2023/11/29/illuminations-animations-patinoire-lesprit-de-noel-sempare-peu-a-peu-de-rodez-11608338.php",
+        "title": "Illuminations, animations, patinoire… L’esprit de Noël s’empare peu à peu de Rodez !",
+        "publisher": "Centre Presse Aveyron",
+        "date": "2023-11-29",
+        "locator": "L’article de 2023 décrit la reconduction du colis gourmand et chiffre à 2 600 les unités effectivement distribuées l’année précédente."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Limersheim",
+    "code": "67266",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune de Limersheim",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Distribution de Noël par les élus et le conseil municipal des enfants le 11 décembre 2021. Les 138 personnes consultées ne sont pas un décompte des colis.",
+    "sources": [
+      {
+        "url": "https://www.limersheim.fr/images/6-LIMERSHEIM/Blattel/2021_Blattel.pdf#page=30",
+        "title": "S’Limersher Blattel 2021, p. 30",
+        "publisher": "Commune de Limersheim",
+        "date": null,
+        "locator": "Le bulletin rétrospectif relate la tournée réellement effectuée le 11 décembre après le choix du panier de gourmandises."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Vézins-de-Lévézou",
+    "code": "12294",
+    "dept": "12",
+    "region": "Occitanie",
+    "org": "CCAS de Vézins-de-Lévézou, en partenariat avec les deux autres CCAS et Familles Rurales",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans",
+    "note": "L’opération a été coorganisée par les CCAS de Vézins-de-Lévézou, Saint-Laurent-de-Lévézou et Saint-Léons et par Familles Rurales. Les sachets sucrés et salés ont été portés à domicile. Aucun nombre d’unités par commune n’est fourni.",
+    "sources": [
+      {
+        "url": "https://www.vezins-de-levezou.fr/fr/la-mairie/documents/BM-final-janvier-2021-pdf1.pdf#page=4",
+        "title": "Bulletin municipal de Vézins-de-Lévézou, janvier 2021, p. 4",
+        "publisher": "Commune de Vézins-de-Lévézou",
+        "date": null,
+        "locator": "Le bulletin identifie les trois CCAS coorganisateurs, les trois communes bénéficiaires et les remises à domicile de colis alimentaires."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Léons",
+    "code": "12238",
+    "dept": "12",
+    "region": "Occitanie",
+    "org": "CCAS de Saint-Léons, en partenariat avec les deux autres CCAS et Familles Rurales",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans",
+    "note": "L’opération a été coorganisée par les CCAS de Vézins-de-Lévézou, Saint-Laurent-de-Lévézou et Saint-Léons et par Familles Rurales. Les sachets sucrés et salés ont été portés à domicile. Aucun nombre d’unités par commune n’est fourni.",
+    "sources": [
+      {
+        "url": "https://www.vezins-de-levezou.fr/fr/la-mairie/documents/BM-final-janvier-2021-pdf1.pdf#page=4",
+        "title": "Bulletin municipal de Vézins-de-Lévézou, janvier 2021, p. 4",
+        "publisher": "Commune de Vézins-de-Lévézou",
+        "date": null,
+        "locator": "Le bulletin identifie les trois CCAS coorganisateurs, les trois communes bénéficiaires et les remises à domicile de colis alimentaires."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Laurent-de-Lévézou",
+    "code": "12236",
+    "dept": "12",
+    "region": "Occitanie",
+    "org": "CCAS de Saint-Laurent-de-Lévézou, en partenariat avec les deux autres CCAS et Familles Rurales",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans",
+    "note": "L’opération a été coorganisée par les CCAS de Vézins-de-Lévézou, Saint-Laurent-de-Lévézou et Saint-Léons et par Familles Rurales. Les sachets sucrés et salés ont été portés à domicile. Aucun nombre d’unités par commune n’est fourni.",
+    "sources": [
+      {
+        "url": "https://www.vezins-de-levezou.fr/fr/la-mairie/documents/BM-final-janvier-2021-pdf1.pdf#page=4",
+        "title": "Bulletin municipal de Vézins-de-Lévézou, janvier 2021, p. 4",
+        "publisher": "Commune de Vézins-de-Lévézou",
+        "date": null,
+        "locator": "Le bulletin identifie les trois CCAS coorganisateurs, les trois communes bénéficiaires et les remises à domicile de colis alimentaires."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Ettendorf",
+    "code": "67135",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune d’Ettendorf",
+    "title": "Paniers garnis de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Paniers garnis distribués en décembre 2020 en remplacement du repas de fin d’année. Quantité non publiée.",
+    "sources": [
+      {
+        "url": "https://www.ettendorf.fr/distribution-aux-aines-2020/",
+        "title": "Distribution aux aînés 2020",
+        "publisher": "Commune d’Ettendorf",
+        "date": "2020-12-21",
+        "locator": "L’article municipal relate la distribution déjà réalisée et la distingue de la préparation présentée séparément."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

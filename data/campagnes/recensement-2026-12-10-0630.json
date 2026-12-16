@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Sèvremoine",
+    "code": "49301",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Sèvremoine, avec la Banque Alimentaire de Maine-et-Loire",
+    "title": "Colis d’aide alimentaire distribués dans les communes déléguées",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes en difficulté financière selon les critères du CCAS",
+    "note": "Le magazine municipal de janvier 2025 décrit des distributions de colis alimentaires assurées avec des bénévoles dans les communes déléguées, avec possibilité de deux remises par mois. La page municipale de 2024 confirme le fonctionnement. Aucun nombre de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.sevremoine.fr/wp-content/uploads/2024/12/202501_Magazine-janvier-v23-BD-planche.pdf#page=17",
+        "title": "Sèvremoine Magazine, janvier 2025",
+        "publisher": "Commune de Sèvremoine",
+        "date": "2025",
+        "locator": "Rubrique « L’aide alimentaire, un service à connaître » ; recoupement par la page du CCAS mise à jour le 19 août 2024."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Seyssinet-Pariset",
+    "code": "38485",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Seyssinet-Pariset",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés bénéficiaires du dispositif municipal",
+    "note": "Le rapport annuel de 2023 relate la dégustation de sélection des colis et la distribution par les élus à 1 055 bénéficiaires. Il ne présente pas ce chiffre comme un décompte d’unités.",
+    "sources": [
+      {
+        "url": "https://seyssinet-pariset.fr/wp-content/uploads/2025/05/Rapport-activite-2023_Seyssinet-Pariset.pdf#page=63",
+        "title": "Rapport d’activité des services 2023, p. 63",
+        "publisher": "Ville de Seyssinet-Pariset",
+        "date": "2024",
+        "locator": "Rapport du service autonomie : opération de fin d’année, commission gustative et distribution par les élus."
+      }
+    ],
+    "canalRecherche": "rapport"
+  },
+  {
+    "city": "Rohan",
+    "code": "56198",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS de Rohan",
+    "title": "Paniers garnis de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 65,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune de 73 ans et plus, remises à domicile",
+    "note": "Le bulletin municipal confirme 65 paniers garnis remis à domicile en 2025 par les élus du CCAS. Le chiffre n’inclut ni les 93 convives du repas ni les remises en établissement, encore prévues au moment du bulletin.",
+    "sources": [
+      {
+        "url": "https://communederohan.bzh/wp-content/uploads/2025/12/BM-202512-003.pdf#page=5",
+        "title": "Bulletin municipal de Rohan, décembre 2025",
+        "publisher": "Commune de Rohan",
+        "date": "2025",
+        "locator": "Le compte rendu distingue les 65 paniers remis à domicile, le repas et les visites en établissement annoncées."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Les Allues",
+    "code": "73015",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS des Allues",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus, à domicile ou en établissement",
+    "note": "Plus de 150 colis livrés en décembre 2020. Les plateaux à domicile contenaient notamment foie gras, terrine, vins et douceurs ; ceux pour les maisons de retraite, un assortiment de gourmandises sucrées. Le bilan ne donne pas le total exact.",
+    "sources": [
+      {
+        "url": "https://www.mairiedesallues.fr/wp-content/uploads/2021/01/lesallues-magazine-2021-web.pdf#page=24",
+        "title": "À cœur ouvert n°15, magazine des Allues",
+        "publisher": "Commune des Allues",
+        "date": "2021",
+        "locator": "Rubrique CCAS : distribution à domicile et en établissement, borne et composition."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Les Allues",
+    "code": "73015",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS des Allues",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 173,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Le magazine municipal d’été 2024 revient sur Noël 2023 et indique que 173 paniers garnis ont été distribués.",
+    "sources": [
+      {
+        "url": "https://www.mairiedesallues.fr/wp-content/uploads/2024/06/aco-20-ete-2024.pdf#page=2",
+        "title": "À cœur ouvert n°20, été 2024",
+        "publisher": "Commune des Allues",
+        "date": "2024",
+        "locator": "Rubrique Noël 2023 : le bulletin indique le total effectivement distribué par le CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

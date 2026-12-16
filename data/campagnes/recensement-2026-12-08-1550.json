@@ -1,0 +1,188 @@
+[
+  {
+    "city": "Saint-Ciers-de-Canesse",
+    "code": "33388",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Saint-Ciers-de-Canesse",
+    "title": "Paniers gourmands remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 113,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La commune a remplacé le repas des aînés par des paniers de produits de commerces et producteurs locaux au début de 2021.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/480ca2e34b4b7dfdcbc0ce2419132bb6",
+        "title": "Le P’tit Saint-Ciers, janvier 2021, Repas des anciens",
+        "publisher": "Commune de Saint-Ciers-de-Canesse",
+        "date": "2021-01",
+        "locator": "Le bulletin daté de janvier 2021 atteste 113 paniers effectivement distribués."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Vourey",
+    "code": "38566",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Vourey",
+    "title": "Colis de Noël de produits locaux pour les aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Colis de produits locaux, à distinguer des décorations offertes aux résidents de l’EHPAD.",
+    "sources": [
+      {
+        "url": "https://commune-vourey.fr/wp-content/uploads/2025/02/VAVweb.pdf#page=8",
+        "title": "Vivre à Vourey, février 2025, Solidarité, p. 8",
+        "publisher": "Commune de Vourey",
+        "date": "2025-02",
+        "locator": "Le bulletin relate les colis offerts par le CCAS et distingue les autres cadeaux de l’opération de Noël."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Vourey",
+    "code": "38566",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Vourey",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan indique 102 colis simples et 73 doubles préparés. Il confirme la remise au gymnase sans décompter les retraits effectifs. Les mugs offerts en EHPAD sont distincts.",
+    "sources": [
+      {
+        "url": "https://commune-vourey.fr/wp-content/uploads/2024/02/VivreAVourey-copie.pdf#page=11",
+        "title": "Vivre à Vourey, février 2024, Colis – Friandises aux enfants – Cadeau à Val Marie",
+        "publisher": "Commune de Vourey",
+        "date": "2024-02",
+        "locator": "Le compte rendu relate la remise festive des colis composés par un prestataire choisi après dégustation."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Lesparre-Médoc",
+    "code": "33240",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS et ville de Lesparre-Médoc",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune et résidents des établissements cités",
+    "note": "Le 20 décembre, remise à Saint-Trélody puis aux résidents de la Villa Louise Michel et de l’EHPAD Saint-Léonard. Pas de total dans le bilan.",
+    "sources": [
+      {
+        "url": "https://www.medias.lesparre-medoc.fr/ComLesparre_Janvier2025_web.pdf#page=4",
+        "title": "Magazine de Lesparre-Médoc, janvier 2025, Colis de Noël 2024",
+        "publisher": "Ville de Lesparre-Médoc",
+        "date": "2025-01",
+        "locator": "Le magazine municipal confirme la distribution de colis garnis de produits provenant de commerçants locaux."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Chassignieu",
+    "code": "38089",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Chassignieu, commission solidarité et lien social",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 40,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "40 colis distribués à 56 personnes : 16 doubles et 24 simples.",
+    "sources": [
+      {
+        "url": "https://www.chassignieu.fr/upload/imgPage/550/Bulletin-Exe-2025-n47-v4-ccc-14264.pdf#page=9",
+        "title": "Bulletin d’informations municipales no 47, janvier 2025, p. 16",
+        "publisher": "Commune de Chassignieu",
+        "date": "2025-01",
+        "locator": "Le bilan de la commission atteste 40 colis de vivres remis en porte-à-porte pour les fêtes 2024."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Crêts en Belledonne",
+    "code": "38439",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Crêts en Belledonne et CCAS",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Colis de produits locaux remis le 21 décembre 2024 en salle des fêtes et portés aux personnes ne pouvant se déplacer.",
+    "sources": [
+      {
+        "url": "https://oembed.cretsenbelledonne.fr/sites/default/files/journal/edc27%20web.pdf#page=11",
+        "title": "L’Écho des Crêts no 27, février 2025, Remise du colis de Noël à nos aînés",
+        "publisher": "Commune de Crêts en Belledonne",
+        "date": "2025-02",
+        "locator": "Le bulletin municipal confirme la remise du 21 décembre et les livraisons à domicile."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

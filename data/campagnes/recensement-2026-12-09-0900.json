@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Breuil-le-Vert",
+    "code": "60107",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Breuil-le-Vert",
+    "title": "Colis de produits festifs remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "529 personnes ont reçu un colis pendant la semaine du 12 au 17 décembre 2022 ; aucun total de colis dénombré. Le repas prévu en janvier 2023 avait été annulé.",
+    "sources": [
+      {
+        "url": "https://www.breuil-le-vert.fr/media/pdf/BULLETIN%20N%C2%B069%20FEVRIER%202023.pdf#page=2",
+        "title": "La Lettre du Maire n° 69, février 2023",
+        "publisher": "Commune de Breuil-le-Vert",
+        "date": "2023-02",
+        "locator": "Page 2, Repas des aînés et colis de fin d’année : 529 personnes."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Breuil-le-Vert",
+    "code": "60107",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Breuil-le-Vert",
+    "title": "Colis de Noël des aînés remis à domicile",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 255,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés non inscrits au repas",
+    "note": "255 colis garnis de douceurs distribués à domicile par le CCAS et les élus à Noël 2019. Les 156 inscriptions au repas sont distinctes.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/65956f0c7823339fa7aaee15eb7d6f83",
+        "title": "La Lettre du Maire n° 51, janvier 2020",
+        "publisher": "Commune de Breuil-le-Vert",
+        "date": "2020-01",
+        "locator": "Bilan municipal de janvier 2020 : nature des colis et 255 remises."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Plouhinec",
+    "code": "29197",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS et commune de Plouhinec (Finistère)",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 493,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 80 ans n’ayant pas participé au repas du 8 octobre",
+    "note": "493 paniers gourmands préparés dans les commerces locaux et remis à domicile et en maisons de retraite, selon le bulletin.",
+    "sources": [
+      {
+        "url": "https://www.plouhinec.bzh/sites/default/files/plm/plm_11_avril_2018.pdf#page=6",
+        "title": "Ploeneg, n° 11, avril 2018",
+        "publisher": "Commune de Plouhinec (Finistère)",
+        "date": "2018-04",
+        "locator": "Page 6, La distribution des colis aux aînés : 493 remises."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Le Mas-de-Tence",
+    "code": "43129",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS du Mas-de-Tence",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 41,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 65 ans en résidence principale dans la commune",
+    "note": "Le CCAS a distribué 41 colis préparés par les Cafés Chapuis et complétés par du vin fourni par une cave de Tence.",
+    "sources": [
+      {
+        "url": "https://www.cc-hautlignon.fr/wp-content/uploads/2026/01/Infos-a-trois-2026_BD.pdf#page=21",
+        "title": "Infos à trois, édition 2026",
+        "publisher": "Communauté de communes du Haut-Lignon",
+        "date": "2026-01",
+        "locator": "Page 21, rubrique Colis de Noël, attribution au CCAS du Mas-de-Tence et total 2025."
+      }
+    ],
+    "canalRecherche": "Bulletin intercommunal"
+  },
+  {
+    "city": "Saint-Georges-de-Mons",
+    "code": "63349",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Georges-de-Mons",
+    "title": "Colis de Noël de produits locaux",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 145,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 80 ans et plus",
+    "note": "145 colis de produits locaux offerts. Le bulletin décrit l’organisation de la remise à domicile par les élus, le CCAS et les bénévoles.",
+    "sources": [
+      {
+        "url": "https://www.ville-st-georges-de-mons.fr/userfile/fichier-telechargement/1737121271-bulletinM-StGeorges-2025-HD.pdf#page=12",
+        "title": "Bulletin municipal 2025, Action sociale",
+        "publisher": "Commune de Saint-Georges-de-Mons",
+        "date": "2025-01",
+        "locator": "Page 12, bilan Colis de Noël : quantité, nature et distribution."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

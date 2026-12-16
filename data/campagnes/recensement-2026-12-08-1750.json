@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Malakoff",
+    "code": "92046",
+    "dept": "92",
+    "region": "Île-de-France",
+    "org": "CCAS de Malakoff",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors bénéficiaires du CCAS",
+    "note": "Les colis gourmands ont été remis le 10 décembre dans quatre lieux de la ville. Le nombre de colis n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.malakoff.fr/Statics/pdf/1_A_propos_pdf/Malakoff_infos/2026/malakoff-infos-376-fevrier-2026.pdf#page=4",
+        "title": "Malakoff infos n° 376, février 2026, p. 4",
+        "publisher": "Commune de Malakoff",
+        "date": "2026-02",
+        "locator": "Le retour en images confirme la remise du 10 décembre, que le numéro de décembre 2025 avait annoncée."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Apt",
+    "code": "84003",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune et CCAS d’Apt",
+    "title": "Paniers gourmands de fin d’année des aînés",
+    "year": 2011,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune inscrits en novembre",
+    "note": "Le corps du bulletin indique plus de 1 100 paniers remis. La couverture affiche 1 100 ; le total exact n’est donc pas renseigné.",
+    "sources": [
+      {
+        "url": "https://www.apt.fr/IMG/pdf/Gazette_municipale_janvier_-_fevrier_-_mars_No12.pdf#page=3",
+        "title": "Gazette municipale d’Apt n° 12, janvier à mars 2012, p. 4",
+        "publisher": "Commune d’Apt",
+        "date": "2012-01",
+        "locator": "Le bulletin du premier trimestre 2012 décrit la confection des colis par les élus et le CCAS et la distribution effective de fin 2011."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Ollioules",
+    "code": "83090",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS d’Ollioules",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 365,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 65 ans sous conditions de ressources",
+    "note": "Les élus et les membres du CCAS ont remis 365 colis garnis de denrées festives à la salle Jean-Moulin.",
+    "sources": [
+      {
+        "url": "https://www.ouest-var.net/actualite/ollioules-social-distribution-des-colis-de-noel-du-ccas-14022.html",
+        "title": "Distribution des colis de Noël du CCAS",
+        "publisher": "Ouest-Var.net",
+        "date": "2019-12-14",
+        "locator": "La presse locale a constaté les remises et précise leur contenu alimentaire et leur nombre."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Ollioules",
+    "code": "83090",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS d’Ollioules",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "Les seniors ont reçu à la salle Pierre-Puget des colis garnis de douceurs. Le comité de jumelage était chargé du décor, et non de la distribution.",
+    "sources": [
+      {
+        "url": "https://www.ollioules.fr/wp-content/uploads/2022/03/21-Ollioules-BM-126-BAT-WEB.pdf#page=4",
+        "title": "Bulletin municipal n° 126, retour en images sur Noël 2021",
+        "publisher": "Commune d’Ollioules",
+        "date": "2022-03",
+        "locator": "Le retour en images date la remise et confirme le caractère gourmand des colis du CCAS."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Ollioules",
+    "code": "83090",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS d’Ollioules",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 390,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors non imposables",
+    "note": "Le bulletin relate la remise à 390 seniors, à raison d’un colis par personne, avec des douceurs et spécialités régionales.",
+    "sources": [
+      {
+        "url": "https://www.ollioules.fr/wp-content/uploads/2023/02/Ollioules-BM-133-WEB.pdf#page=15",
+        "title": "Bulletin municipal n° 133, Les colis de Noël des seniors",
+        "publisher": "Commune d’Ollioules",
+        "date": "2023-02",
+        "locator": "Le retour illustré de fin d’année confirme une remise de colis gourmands aux 390 bénéficiaires."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

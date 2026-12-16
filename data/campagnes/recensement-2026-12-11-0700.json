@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Thorigny-sur-Marne",
+    "code": "77464",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Ville de Thorigny-sur-Marne et CCAS",
+    "title": "Colis gourmands de Noël",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune qui le souhaitaient",
+    "note": "Le magazine municipal de janvier 2025 confirme les remises par les bénévoles du CCAS et les élus en décembre 2024. Les colis contenaient des gourmandises pour les repas de fête. Aucun nombre de colis remis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.thorigny.fr/sites/default/files/web._vat_n57_janvier_2025.pdf#page=7",
+        "title": "Votre actu Thorigny n°57, janvier 2025",
+        "publisher": "Ville de Thorigny-sur-Marne",
+        "date": "2025-01",
+        "locator": "Page 7, retour sur décembre 2024, distinct de 2023 déjà publié."
+      }
+    ],
+    "canalRecherche": "magazine municipal"
+  },
+  {
+    "city": "Tassin-la-Demi-Lune",
+    "code": "69244",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville de Tassin-la-Demi-Lune",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Tassin-la-Demi-Lune",
+    "note": "Le magazine municipal de février 2021 documente la remise de paniers gourmands et de colis de Noël aux aînés par la ville le 18 décembre 2020. Ni le nombre de paniers gourmands ni la composition des autres colis ne sont détaillés.",
+    "sources": [
+      {
+        "url": "https://www.tassinlademilune.fr/images/lemag/n69.pdf#page=4",
+        "title": "Le Mag n°69, février 2021",
+        "publisher": "Ville de Tassin-la-Demi-Lune",
+        "date": "2021-02",
+        "locator": "Page 4, reportage sur la remise le 18 décembre 2020."
+      }
+    ],
+    "canalRecherche": "magazine municipal"
+  },
+  {
+    "city": "Saint-Prim",
+    "code": "38448",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Prim",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 71,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Saint-Prim qui ne s’étaient pas inscrits au repas",
+    "note": "Le bulletin municipal 2024 confirme 71 coffrets gourmands offerts à Noël 2023 aux aînés qui ne s’étaient pas inscrits au repas. Les membres du CCAS et les bénévoles les ont distribués à domicile.",
+    "sources": [
+      {
+        "url": "https://saint-prim.fr/files/article/2866/bulletin%20ST%20prim%202024_compressed.pdf#page=14",
+        "title": "Bulletin municipal de Saint-Prim 2024",
+        "publisher": "Commune de Saint-Prim",
+        "date": "2024",
+        "locator": "Page 14 : l’encadré Noël 2023 confirme la distribution à domicile et le nombre de 71 coffrets."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Prim",
+    "code": "38448",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Prim",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 64,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Saint-Prim qui ne s’étaient pas inscrits au repas",
+    "note": "Le bulletin municipal confirme 64 coffrets gourmands remis à domicile à Noël 2022 aux aînés qui ne s’étaient pas inscrits au repas. L’illustration montre des produits alimentaires, dont du confit de canard et des biscuits.",
+    "sources": [
+      {
+        "url": "https://saint-prim.fr/file-fetch/1625-bulletin-st-prim-2023.pdf#page=14",
+        "title": "Bulletin municipal de Saint-Prim 2023",
+        "publisher": "Commune de Saint-Prim",
+        "date": "2023",
+        "locator": "Page 14 : 64 coffrets offerts et portage confirmé."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Prim",
+    "code": "38448",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Prim",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 65,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Saint-Prim qui ne s’étaient pas inscrits au repas",
+    "note": "Le bulletin municipal 2022 confirme que le CCAS a distribué 65 paniers garnis à domicile à Noël 2021 aux aînés qui ne s’étaient pas inscrits au repas. Les bénévoles ont assuré leur confection et leur remise.",
+    "sources": [
+      {
+        "url": "https://saint-prim.fr/files/fetch.php/1600/bulletin-st-prim-2022.pdf#page=13",
+        "title": "Bulletin municipal de Saint-Prim 2022",
+        "publisher": "Commune de Saint-Prim",
+        "date": "2022",
+        "locator": "Page 13 : bilan Noël 2021, 65 paniers garnis offerts."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

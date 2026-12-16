@@ -1,0 +1,343 @@
+[
+  {
+    "city": "Ostheim",
+    "code": "68252",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune",
+    "title": "Colis de Noël à Ostheim",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés et résidents en EHPAD",
+    "note": "Les élus ont remis des colis les 20 et 22 décembre, notamment aux personnes n’ayant pas participé au repas. Pas de total dans le PV.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/files/news/attachments/3192/202621516749286690_pv-cm-260206.pdf#page=5",
+        "title": "Procès-verbal du 6 février 2026",
+        "publisher": "Commune d’Ostheim",
+        "date": "2026-02-06",
+        "locator": "Le procès-verbal revient sur les tournées de décembre 2025 dans le village et en EHPAD."
+      }
+    ],
+    "canalRecherche": "bulletin ou procès-verbal municipal"
+  },
+  {
+    "city": "Ostheim",
+    "code": "68252",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune",
+    "title": "Colis de Noël à Ostheim",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Les deux comptes rendus de tournée ne sont pas additionnés. Pas de total dans le PV.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/files/news/attachments/3192/2025218205544567877_pv-cm-250131.pdf#page=5",
+        "title": "Procès-verbal du 31 janvier 2025",
+        "publisher": "Commune d’Ostheim",
+        "date": "2025-01-31",
+        "locator": "Une adjointe rend compte de la distribution des colis de Noël dans le village le 23 décembre 2024."
+      }
+    ],
+    "canalRecherche": "bulletin ou procès-verbal municipal"
+  },
+  {
+    "city": "Ostheim",
+    "code": "68252",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune",
+    "title": "Colis de Noël à Ostheim",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés malades, hospitalisés ou en établissement spécialisé",
+    "note": "Le maire et les adjoints ont effectué la tournée du 27 décembre 2023 ; pas de total.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/4ea4d8ac78a0eed781cf6450f36f889a",
+        "title": "Procès-verbal du 25 janvier 2024",
+        "publisher": "Commune d’Ostheim",
+        "date": "2024-01-25",
+        "locator": "Le maire et plusieurs adjoints rendent compte de la même remise le 27 décembre."
+      }
+    ],
+    "canalRecherche": "bulletin ou procès-verbal municipal"
+  },
+  {
+    "city": "Lalandelle",
+    "code": "60344",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Commune",
+    "title": "Colis de Noël à Lalandelle",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 51,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 65 ans",
+    "note": "Le compte rendu des vœux revient sur la remise du 5 décembre 2023.",
+    "sources": [
+      {
+        "url": "https://www.mairie-lalandelle.fr/Ceremonie-des-voeux-du-Maire-pour-2024.html",
+        "title": "Cérémonie des vœux du maire pour 2024",
+        "publisher": "Commune de Lalandelle",
+        "date": "2024",
+        "locator": "Le maire indique que 51 aînés ont reçu leur colis dans le bilan 2023."
+      }
+    ],
+    "canalRecherche": "bulletin ou procès-verbal municipal"
+  },
+  {
+    "city": "Attenschwiller",
+    "code": "68013",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune",
+    "title": "Colis gourmets aux seniors d’Attenschwiller",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors",
+    "note": "Après l’annulation de la fête des seniors, les valisettes gourmandes commandées ont bien été livrées par les élus. Quantité non publiée.",
+    "sources": [
+      {
+        "url": "https://attenschwiller.fr/wp-content/uploads/2025/01/bm55.pdf#page=7",
+        "title": "Bulletin municipal no 55, comptes rendus des 30 octobre et 11 décembre 2020",
+        "publisher": "Commune d’Attenschwiller",
+        "date": "2020-12-11",
+        "locator": "Le compte rendu du 11 décembre fait état des remerciements reçus après la livraison des colis gourmets."
+      }
+    ],
+    "canalRecherche": "bulletin ou procès-verbal municipal"
+  },
+  {
+    "city": "Artres",
+    "code": "59019",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune",
+    "title": "Colis de Noël aux seniors d’Artres",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 207,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors inscrits",
+    "note": "Remise le 16 décembre 2023 à l’invitation de la municipalité.",
+    "sources": [
+      {
+        "url": "https://www.artres.fr/fileadmin/Public/publications/Artresiens/Nouvelle_formule/ARTRESIEN_8_JANVIER_2024__1_.pdf#page=13",
+        "title": "Artresien no 8, janvier 2024",
+        "publisher": "Commune d’Artres",
+        "date": "2024-01",
+        "locator": "Le bulletin confirme la remise de 207 colis."
+      }
+    ],
+    "canalRecherche": "bulletin ou procès-verbal municipal"
+  },
+  {
+    "city": "Montchevreuil",
+    "code": "60256",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Commune",
+    "title": "Colis gourmands à Montchevreuil",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Rétrospective des fêtes précédentes dans le bulletin de l’été 2025 ; la remise est celle de Noël 2024. Quantité non indiquée.",
+    "sources": [
+      {
+        "url": "https://mairie-montchevreuil.fr/wp-content/uploads/2025/09/Notre-village-vol-71-7.pdf#page=5",
+        "title": "Notre Village no 71, été 2025",
+        "publisher": "Commune de Montchevreuil",
+        "date": "2025",
+        "locator": "Le bulletin confirme la distribution de colis gourmands par les conseillers municipaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Verneuil-en-Halatte",
+    "code": "60670",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS",
+    "title": "Colis festifs de Noël à Verneuil-en-Halatte",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 634,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Tournée du 16 décembre 2023 ; le compte rendu du 18 décembre recoupe la date de remise. Les cartes des élèves sont distinctes.",
+    "sources": [
+      {
+        "url": "https://www.verneuil-en-halatte.fr/distribution-des-colis/",
+        "title": "Retour sur la distribution des colis festifs à nos aînés et compte rendu du 18 décembre 2023",
+        "publisher": "Commune de Verneuil-en-Halatte",
+        "date": "2023-12-18",
+        "locator": "Le bilan communal indique 634 colis distribués."
+      }
+    ],
+    "canalRecherche": "site municipal et procès-verbal"
+  },
+  {
+    "city": "Mantes-la-Jolie",
+    "code": "78361",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Ville de Mantes-la-Jolie",
+    "title": "Colis festifs de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 2183,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors",
+    "note": "Distribution du 9 au 12 décembre sur quatre sites. Ne pas additionner les 71 livraisons à domicile au total publié.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/80927f27687e8b379bdd5bcdd9522c1b",
+        "title": "Rapport municipal 2025, p. 95",
+        "publisher": "Ville de Mantes-la-Jolie",
+        "date": "2025-06-30",
+        "locator": "Le rapport du pôle seniors dénombre 2 183 colis festifs distribués en 2024."
+      }
+    ],
+    "canalRecherche": "rapport municipal"
+  },
+  {
+    "city": "Mantes-la-Jolie",
+    "code": "78361",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Ville de Mantes-la-Jolie",
+    "title": "Colis festifs de Noël des seniors",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1827,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors",
+    "note": "Comparatif 2023 du rapport municipal. Ne pas additionner les 67 livraisons à domicile au total publié.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/80927f27687e8b379bdd5bcdd9522c1b",
+        "title": "Rapport municipal 2025, p. 95",
+        "publisher": "Ville de Mantes-la-Jolie",
+        "date": "2025-06-30",
+        "locator": "Le rapport du pôle seniors donne 1 827 colis festifs distribués en 2023 dans son comparatif."
+      }
+    ],
+    "canalRecherche": "rapport municipal"
+  },
+  {
+    "city": "Saint-Maur-des-Fossés",
+    "code": "94068",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "Ville de Saint-Maur-des-Fossés",
+    "title": "Colis de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 2550,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors",
+    "note": "Le bilan compte séparément le repas et la séance de cinéma.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/a5cc180c1201dbfcb98f776b3008e904",
+        "title": "Rapport sur le développement durable 2024",
+        "publisher": "Ville de Saint-Maur-des-Fossés",
+        "date": "2025-02-13",
+        "locator": "Le rapport 2024 fait état de 2 550 colis distribués pour le Noël des seniors."
+      }
+    ],
+    "canalRecherche": "rapport municipal"
+  }
+]

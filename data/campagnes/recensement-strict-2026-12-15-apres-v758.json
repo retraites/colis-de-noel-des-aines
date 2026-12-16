@@ -1,0 +1,64 @@
+[
+  {
+    "city": "Saint-Laurent",
+    "code": "08385",
+    "dept": "08",
+    "region": "Grand Est",
+    "org": "Commune de Saint-Laurent",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 202,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans.",
+    "note": "La municipalité a distribué 202 colis de Noël ; ils contenaient notamment des pâtés en croûte, des terrines, des rillettes d’oie, des confitures, des madeleines, des chocolats, du vin et du cidre. Le jour exact n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.saint-laurent08.fr/sites/default/files/magazine/bulletin_stl2017_2018_bat.pdf#page=28",
+        "title": "Saint-Laurent dans son élan, bulletin municipal 2017–2018",
+        "publisher": "Commune de Saint-Laurent",
+        "date": null,
+        "locator": "PDF p. 28, p. 26 imprimée, rubrique Noël."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Prix-lès-Mézières",
+    "code": "08346",
+    "dept": "08",
+    "region": "Grand Est",
+    "org": "Commune de Prix-lès-Mézières",
+    "title": "Colis gourmands de fin d’année remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 161,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas des seniors ; âge minimal non indiqué.",
+    "note": "Le bilan de début 2024 indique que les élus ont distribué à domicile 161 colis gourmands lors des fêtes de fin d’année 2023. Aucun jour exact ni détail des produits n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.prix-les-mezieres.fr/sites/default/files/telechargement/skm_c250i24011115370.pdf#page=10",
+        "title": "Le Pirisien Mag n° 68, janvier 2024",
+        "publisher": "Commune de Prix-lès-Mézières",
+        "date": null,
+        "locator": "PDF p. 10 (p. 8 imprimée), « Colis des Séniors », scan original contrôlé visuellement."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

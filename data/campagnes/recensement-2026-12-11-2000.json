@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Preignac",
+    "code": "33337",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Preignac",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ayant choisi le colis",
+    "note": "Distribution le 10 décembre 2022 de colis d’un préparateur alimentaire, distincte du repas servi le même jour. Le bulletin ne donne ni effectif ni nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.preignac.fr/wp-content/uploads/2022/12/Mag-26-DECEMBRE-2022.pdf#page=10",
+        "title": "Magazine municipal de Preignac n°26, décembre 2022, p. 10",
+        "publisher": "Commune de Preignac",
+        "date": "2022-12",
+        "locator": "Le bilan confirme la distribution de coffrets de spécialités et distingue l’option repas."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Seclin",
+    "code": "59560",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Ville de Seclin",
+    "title": "Colis gourmands de fin d’année",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1600,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors, avec une déclinaison pour les anciens combattants",
+    "note": "Le bilan municipal indique environ 1 600 colis remis en 2020, au-delà de l’ouverture autour de 1 500. Il ne ventile pas le total entre seniors et anciens combattants. Composition confirmée dans l’article de l’ouverture (https://ville-seclin.fr/actualites/625-1-500-colis-de-noel-ameliores-dans-un-cabas-isotherme).",
+    "sources": [
+      {
+        "url": "https://www.ville-seclin.fr/actualites/1072-dossier-seclin-ville-solidaire",
+        "title": "Dossier municipal Seclin, ville solidaire",
+        "publisher": "Ville de Seclin",
+        "date": "2021-11",
+        "locator": "Le bilan municipal ultérieur donne le nombre approximatif remis ; l’article sur l’édition décrit les mets."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Seclin",
+    "code": "59560",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Ville de Seclin",
+    "title": "Colis gourmands de fin d’année des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Titulaires de la carte séniors",
+    "note": "Des colis de gourmandises sucrées et salées ont été remis en fin novembre 2024 à la salle Ronny-Coutteure. Aucun chiffre n’est indiqué dans le compte rendu accessible.",
+    "sources": [
+      {
+        "url": "https://www.ville-seclin.fr/actualites?start=160",
+        "title": "Fin d’année festive pour les séniors seclinois, index municipal",
+        "publisher": "Ville de Seclin",
+        "date": "2024-11-26",
+        "locator": "Le compte rendu daté de la mairie atteste des colis remis et précise leur contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Hipsheim",
+    "code": "67200",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune d’Hipsheim",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Coffrets gourmands remis le 19 décembre 2020, au marché ou au domicile, après annulation de la fête des aînés. L’édito du même bulletin qualifie le panier de gourmand.",
+    "sources": [
+      {
+        "url": "https://www.hipsheim.fr/images/Brochure_2021_Dr_Hipsemer.pdf#page=25",
+        "title": "Dr Hipsemer n°38, janvier 2021, p. 25",
+        "publisher": "Commune d’Hipsheim",
+        "date": "2021-01",
+        "locator": "Le bilan décrit les remises physiques et le canal de retrait ou portage, sans compte."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Savigny",
+    "code": "69175",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Savigny (Rhône)",
+    "title": "Paniers de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés invités à l’arbre de Noël",
+    "note": "Colis remis lors de l’arbre de Noël du 16 décembre 2018. Les sacs contenaient des produits des commerçants du marché et des bons d’achat utilisables séparément. Le bulletin ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://mairie-savigny69.fr/fileadmin/user_upload/savigny/Publications/Bulletin_municipal_2018.pdf#page=16",
+        "title": "Bulletin municipal de Savigny, bilan 2018, p. 16",
+        "publisher": "Commune de Savigny (Rhône)",
+        "date": "2019-01",
+        "locator": "Le compte rendu communal atteste les remises et précise la présence de produits du marché dans le sac."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

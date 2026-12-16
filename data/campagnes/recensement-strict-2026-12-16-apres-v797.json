@@ -1,0 +1,33 @@
+[
+  {
+    "city": "Huilly-sur-Seille",
+    "code": "71234",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Huilly-sur-Seille",
+    "title": "Colis alimentaires de Noël distribués aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de la commune de 70 ans et plus, option du colis plutôt qu’un bon restaurant.",
+    "note": "Le CCAS indique avoir distribué les cadeaux de Noël en décembre 2024. Les aînés concernés avaient le choix entre un colis alimentaire et un bon restaurant. Les colis spécifiques en maison de retraite étaient non alimentaires et sont exclus. Le nombre de colis alimentaires et la date précise ne sont pas indiqués.",
+    "sources": [
+      {
+        "url": "https://www.huilly-sur-seille.fr/wp-content/uploads/2025/01/LE-PETIT-JOURNAL-n%C2%B031.pdf#page=14",
+        "title": "Le Petit Journal n° 31, janvier 2025",
+        "publisher": "Commune de Huilly-sur-Seille",
+        "date": null,
+        "locator": "Page PDF 14, rubrique du CCAS (« En décembre »)."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

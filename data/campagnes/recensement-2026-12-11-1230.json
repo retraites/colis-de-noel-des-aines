@@ -1,0 +1,171 @@
+[
+  {
+    "city": "Bourganeuf",
+    "code": "23030",
+    "dept": "23",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Bourganeuf",
+    "title": "Colis de Noël de produits locaux pour les aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 44,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Bourganeuf",
+    "note": "Les élus ont remis 44 colis de produits locaux en décembre 2020, pour 55 personnes. Les 23 colis confectionnés pour l’EHPAD et l’hôpital ne sont pas inclus : leur remise n’est pas établie par ce passage.",
+    "sources": [
+      {
+        "url": "https://bourganeuf.fr/wp-content/uploads/2022/03/bourganeuf-info-187-mars-2021-web.pdf#page=13",
+        "title": "Bourganeuf infos n°187, mars 2021, p. 13",
+        "publisher": "Commune de Bourganeuf",
+        "date": "2021-03",
+        "locator": "Le bulletin distingue les 44 colis effectivement remis, les 55 bénéficiaires et 23 colis seulement préparés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Druillat",
+    "code": "01151",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Druillat",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 55,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Druillat",
+    "note": "Le compte rendu et sa légende confirment 55 colis gourmands remis lors de la tournée du 20 décembre 2022. Cette campagne est distincte des 50 colis recensés pour 2021.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2022/12/21/le-ccas-a-distribue-55-colis-aux-seniors-pour-noel",
+        "title": "Le CCAS a distribué 55 colis aux seniors pour Noël",
+        "publisher": "Le Progrès",
+        "date": "2022-12-21",
+        "locator": "Titre et légende du compte rendu : nombre effectivement distribué, nature gourmande et date de la tournée."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Saint-Dizier-Masbaraud",
+    "code": "23189",
+    "dept": "23",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS et commune de Saint-Dizier-Masbaraud",
+    "title": "Coffrets gourmands de Noël de la conserverie locale",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 225,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Début décembre 2022, les élus ont remis 225 coffrets de la conserverie locale. Les colis essentiellement composés de produits d’hygiène en EHPAD sont distincts et ne sont pas ajoutés.",
+    "sources": [
+      {
+        "url": "https://www.stdiziermasbaraud.fr/userfile/fichier-telechargement/1674230235-SDM-05.pdf#page=30",
+        "title": "Journal municipal de décembre 2022, p. 30",
+        "publisher": "Commune de Saint-Dizier-Masbaraud",
+        "date": "2022-12",
+        "locator": "Bilan de la remise et photo du coffret gourmand de la conserverie des Mille Sources."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Dizier-Masbaraud",
+    "code": "23189",
+    "dept": "23",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS et commune de Saint-Dizier-Masbaraud",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 218,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 72 ans",
+    "note": "Le bulletin de mai 2024 atteste 218 colis remis pour Noël 2023 ; le journal de décembre 2023 montre le coffret alimentaire. Les 18 résidents d’EHPAD ont reçu un cadeau mixte de toilette et chocolats, séparé du total des colis gourmands.",
+    "sources": [
+      {
+        "url": "https://www.stdiziermasbaraud.fr/userfile/fichier-telechargement/1732358541-journal-mai-2024.pdf#page=23",
+        "title": "Journal municipal de mai 2024, p. 23",
+        "publisher": "Commune de Saint-Dizier-Masbaraud",
+        "date": "2024-05",
+        "locator": "Bilan de la remise en décembre 2023 ; photo de composition dans le journal municipal de décembre 2023, p. 17."
+      },
+      {
+        "url": "https://www.stdiziermasbaraud.fr/userfile/fichier-telechargement/1703761509-SDM-07.pdf#page=17",
+        "title": "Journal municipal de décembre 2023, p. 17",
+        "publisher": "Commune de Saint-Dizier-Masbaraud",
+        "date": "2023-12",
+        "locator": "La rubrique du CCAS présente et montre le coffret alimentaire festif de ce millésime."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Dizier-Masbaraud",
+    "code": "23189",
+    "dept": "23",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS et commune de Saint-Dizier-Masbaraud",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 230,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin de juillet 2025 atteste 230 colis remis en décembre 2024. Le journal de décembre 2024 montre le coffret gourmand. Les 18 coffrets individuels remis en établissement sont décrits à part, avec composition non précisée.",
+    "sources": [
+      {
+        "url": "https://www.stdiziermasbaraud.fr/userfile/fichier-telechargement/1752762977-journal-juillet-25.pdf#page=21",
+        "title": "Journal municipal de juillet 2025, p. 21",
+        "publisher": "Commune de Saint-Dizier-Masbaraud",
+        "date": "2025-07",
+        "locator": "Bilan des 230 remises en décembre 2024 ; photo de composition dans le journal municipal de décembre 2024, p. 13."
+      },
+      {
+        "url": "https://www.stdiziermasbaraud.fr/userfile/fichier-telechargement/1734614730-journal-decembre-2024.pdf#page=13",
+        "title": "Journal municipal de décembre 2024, p. 13",
+        "publisher": "Commune de Saint-Dizier-Masbaraud",
+        "date": "2024-12",
+        "locator": "La rubrique du CCAS présente et montre le coffret alimentaire festif de ce millésime."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

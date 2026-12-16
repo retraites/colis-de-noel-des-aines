@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Ondras",
+    "code": "38434",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Ondras",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 75,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le CCAS a livré à domicile 75 colis de gourmandises pour Noël 2019.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/edition-bourgoin-la-tour-du-pin/2019/12/25/distribution-des-colis-de-noel-pour-les-aines",
+        "title": "Distribution des colis de Noël pour les aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2019-12-25",
+        "locator": "La légende de l’article compte 75 colis et le résumé de l’archive du 25 décembre confirme les remises des gourmandises par le CCAS."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Torreilles",
+    "code": "66212",
+    "dept": "66",
+    "region": "Occitanie",
+    "org": "Commune de Torreilles",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 70 ans qui ne pouvaient venir au repas",
+    "note": "Le bulletin municipal du 19 décembre confirme les colis garnis offerts aux aînés empêchés. Les 320 personnes indiquées pour le repas de Noël ne sont pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://ville.torreilles.fr/torreillesinfo/1597.pdf#page=1",
+        "title": "Torreilles Info, 19 décembre 2025",
+        "publisher": "Commune de Torreilles",
+        "date": "2025-12-19",
+        "locator": "Le compte rendu du Noël des aînés distingue le repas et le colis bien garni offert par la municipalité aux absents."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Étienne-du-Valdonnez",
+    "code": "48147",
+    "dept": "48",
+    "region": "Occitanie",
+    "org": "CCAS de Saint-Étienne-du-Valdonnez",
+    "title": "Colis gourmands du repas annuel des aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui ne pouvaient assister au repas",
+    "note": "Le bulletin revient sur le repas du 10 janvier 2016 et les colis de douceurs d’un producteur local qui l’ont remplacé pour les absents. Les 107 personnes indiquées ont assisté au repas, pas reçu un colis.",
+    "sources": [
+      {
+        "url": "https://www.saint-etienne-du-valdonnez.fr/wp-content/uploads/2019/04/Bulletin-municipal-4.pdf#page=1",
+        "title": "Bulletin municipal de Saint-Étienne-du-Valdonnez n°4",
+        "publisher": "Commune de Saint-Étienne-du-Valdonnez",
+        "date": null,
+        "locator": "La rubrique rétrospective sur les aînés distingue le repas du 10 janvier 2016 et les colis contenant des douceurs remis aux absents."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Merkwiller-Pechelbronn",
+    "code": "67290",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune de Merkwiller-Pechelbronn",
+    "title": "Colis de friandises de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Faute de repas pendant les restrictions sanitaires de fin 2021, les conseillers municipaux ont livré des colis de friandises. Aucun total de colis publié.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/2d68dd7ab521175c772ea119e5cb4b1e",
+        "title": "Bulletin municipal de Merkwiller-Pechelbronn, janvier 2022, Noël des aînés",
+        "publisher": "Commune de Merkwiller-Pechelbronn",
+        "date": null,
+        "locator": "Le bilan de Noël indique que le conseil municipal a livré les friandises à domicile et rapporte l’accueil des bénéficiaires."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Weislingen",
+    "code": "67522",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune de Weislingen",
+    "title": "Paniers de produits du terroir de Noël",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "L’équipe municipale a distribué des colis composés de produits de producteurs des environs pour Noël. Aucun nombre de colis visible dans la partie publique de l’article.",
+    "sources": [
+      {
+        "url": "https://www.dna.fr/culture-loisirs/2020/12/14/les-colis-de-noel-distribues",
+        "title": "Les colis de Noël distribués",
+        "publisher": "Dernières Nouvelles d’Alsace",
+        "date": "2020-12-14",
+        "locator": "Le titre confirme que les colis ont été distribués ; le maire précise que la composition privilégiait les produits du terroir."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

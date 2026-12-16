@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Albon",
+    "code": "26002",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS d’Albon",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 200,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le bulletin indique plus de 200 colis réellement distribués après l’annulation du repas. Ils contenaient des friandises et des produits locaux préparés par un commerce d’Albon. Le chiffre de 200 est un ordre de grandeur minimal, pas un total exact.",
+    "sources": [
+      {
+        "url": "https://www.mairie-albon.fr/mod_turbolead/upload/media/Bulletin%20municipal/ALBON%20BM%202021.pdf#page=10",
+        "title": "Bulletin municipal Albon 2021, p. 10",
+        "publisher": "Commune d’Albon",
+        "date": "2021",
+        "locator": "Rubrique « Un colis de Noël » : plus de 200 remises et composition."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Ermenonville-la-Grande",
+    "code": "28141",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "Commune d’Ermenonville-la-Grande, avec le comité des fêtes",
+    "title": "Colis gourmands de Noël",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires communaux des colis de Noël",
+    "note": "Le conseil revient sur les retours des habitants après la tournée 2025, réalisée en calèche par le comité des fêtes, et propose de reconduire l’approvisionnement auprès du producteur alimentaire Baïo. Ni le modèle, ni le nombre de colis ne sont donnés.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/b7a94f3b9a035c889ee6878b12913799",
+        "title": "PV du conseil municipal du 22 septembre 2026",
+        "publisher": "Commune d’Ermenonville-la-Grande",
+        "date": "2026-09-22",
+        "locator": "La séance datée dans le document est celle du 22 septembre 2026. Bilan de la remise 2025 et fournisseur alimentaire : https://www.baio28.fr/notre-boutique"
+      }
+    ],
+    "canalRecherche": "PV municipal et site du fournisseur"
+  },
+  {
+    "city": "Sonchamp",
+    "code": "78601",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS de Sonchamp",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 120,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 74 ans",
+    "note": "Le bulletin indique plus de 120 colis effectivement distribués, composés d’un petit repas gourmet en format solo ou duo. Chiffre arrondi par la source. À distinguer des boîtes du Cœur.",
+    "sources": [
+      {
+        "url": "https://cities.reseaudesvilles.fr/cities/306/documents/phavdnr34xejmf1.pdf#page=3",
+        "title": "Vivre ensemble à Sonchamp n°410, janvier 2024, rubrique Infos mairie",
+        "publisher": "Commune de Sonchamp",
+        "date": "2024-01",
+        "locator": "Bilan municipal : plus de 120 colis, format repas gourmet."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Chilly-le-Vignoble",
+    "code": "39146",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Municipalité de Chilly-le-Vignoble",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune (75 ans et plus pour l’édition 2021)",
+    "note": "La municipalité indique rétrospectivement que le colis gourmand de produits locaux a été remis à domicile en 2020, comme à nouveau en 2021. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://chillylevignoble.fr/fr/rb/593387/la-commission-sociale",
+        "title": "Commission sociale, rubrique Noël 2021",
+        "publisher": "Commune de Chilly-le-Vignoble",
+        "date": "2021",
+        "locator": "Rétrospective municipale corroborée par le reportage du 14 décembre 2020 : https://www.leprogres.fr/social/2020/12/14/des-produits-locaux-pour-les-seniors"
+      }
+    ],
+    "canalRecherche": "Site municipal"
+  },
+  {
+    "city": "Chilly-le-Vignoble",
+    "code": "39146",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Municipalité de Chilly-le-Vignoble",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune (75 ans et plus pour l’édition 2021)",
+    "note": "La municipalité confirme la distribution à domicile d’un colis gourmand de produits locaux. Le chiffre de 56 du même document correspond à une collecte solidaire distincte, pas à ces colis.",
+    "sources": [
+      {
+        "url": "https://chillylevignoble.fr/fr/rb/593387/la-commission-sociale",
+        "title": "Commission sociale, rubrique Noël 2021",
+        "publisher": "Commune de Chilly-le-Vignoble",
+        "date": "2021",
+        "locator": "Bilan de la commission municipale, avec composition et photo du colis."
+      }
+    ],
+    "canalRecherche": "Site municipal"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Locmalo",
+    "code": "56113",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS de Locmalo",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans empêchés pour raisons de santé",
+    "note": "Distribution le 20 décembre 2025 de colis garnis de produits festifs. Le bulletin indique 59 colis confectionnés sans donner de total distinct de colis effectivement remis.",
+    "sources": [
+      {
+        "url": "https://locmalo.bzh/sites/locmalo/files/2026-02/BM-LOCMALO-2026-op-web_compressed.pdf#page=12",
+        "title": "Bulletin municipal 2026, bilan du CCAS",
+        "publisher": "Commune de Locmalo",
+        "date": null,
+        "locator": "Le bilan communal date la distribution du 20 décembre, identifie le CCAS et précise le contenu festif."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Andrézieux-Bouthéon",
+    "code": "42005",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS d’Andrézieux-Bouthéon",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis plutôt que le repas",
+    "note": "Premiers retraits constatés le 16 décembre. Près de 1 200 personnes sont concernées par le Noël des aînés, repas et colis confondus : ce n’est pas le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2025/12/17/la-distribution-des-colis-a-demarre",
+        "title": "La distribution des colis a démarré",
+        "publisher": "Le Progrès",
+        "date": "2025-12-17",
+        "locator": "Le reportage décrit les premiers colis de produits locaux remis aux bénéficiaires et distingue le repas proposé à d’autres."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Calan",
+    "code": "56029",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "Commune et CCAS de Calan",
+    "title": "Paniers gourmands des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Calan",
+    "note": "Le bilan du CCAS publié en décembre 2021 rappelle la remise de paniers gourmands en 2020, en remplacement du repas empêché par les restrictions sanitaires. Aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/votre-magazine-d-informations-decembre-2021-7771663",
+        "title": "Magazine d’informations de décembre 2021, CCAS",
+        "publisher": "Commune de Calan",
+        "date": null,
+        "locator": "Le bulletin indique que l’année précédente les paniers gourmands ont bien été remis, distinctement de l’opération 2021."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Calan",
+    "code": "56029",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS de Calan",
+    "title": "Colis gourmands des aînés empêchés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 80 ans ne pouvant se déplacer",
+    "note": "En 2021, le repas a repris mais le CCAS a remis un colis gourmand aux personnes de plus de 80 ans ne pouvant se déplacer. Aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/votre-magazine-d-informations-decembre-2021-7771663",
+        "title": "Magazine d’informations de décembre 2021, CCAS",
+        "publisher": "Commune de Calan",
+        "date": null,
+        "locator": "Le bulletin indique la remise de colis gourmands aux aînés empêchés après le repas de début décembre 2021."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Arzal",
+    "code": "56004",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS d’Arzal",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés d’au moins 80 ans",
+    "note": "Le bulletin de janvier 2019 confirme la remise de colis de gourmandises pour les fêtes 2018. Aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://www.arzal.bzh/wp-content/uploads/2021/07/BAT2-ARZAL-bulletin-municipal-18-12-2018.pdf#page=11",
+        "title": "Bulletin municipal de janvier 2019, Vie communale",
+        "publisher": "Commune d’Arzal",
+        "date": null,
+        "locator": "La page Vie communale indique que les aînés ont reçu un colis de gourmandises offert par le CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

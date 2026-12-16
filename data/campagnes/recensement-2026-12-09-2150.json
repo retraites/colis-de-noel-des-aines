@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Domont",
+    "code": "95199",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Ville de Domont (service Animations Seniors)",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1020,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Domontois de 70 ans et plus",
+    "note": "370 colis couples et 650 colis individuels le 19 décembre. Les 210 boîtes de chocolats destinées aux 65–69 ans sont distinctes. Le bulletin ne chiffre pas les retraits ultérieurs.",
+    "sources": [
+      {
+        "url": "https://www.ville-domont.fr/content/download/4570/25628/file/Le%2BDomontois%2BJanvier%2B2020.pdf#page=11",
+        "title": "Le Domontois, janvier 2020, p. 10",
+        "publisher": "Ville de Domont",
+        "date": null,
+        "locator": "Le service municipal a remis les paniers garnis lors de la journée du 19 décembre 2019."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Domont",
+    "code": "95199",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Ville de Domont (service événementiel)",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1105,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Domontois de 70 ans et plus",
+    "note": "760 colis individuels et 345 colis couples. Les 225 boîtes de chocolats des 65–69 ans ne sont pas incluses. Le bulletin mentionne aussi une livraison en résidence sans en isoler le nombre.",
+    "sources": [
+      {
+        "url": "https://www.ville-domont.fr/content/download/6231/33398/file/Le%2BDomontois%2BD%C3%A9cembre%2B2020.pdf#page=6",
+        "title": "Le Domontois, décembre 2020, « Actualités »",
+        "publisher": "Ville de Domont",
+        "date": null,
+        "locator": "Le bulletin décrit les remises de sacs garnis et chiffre les deux formats."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Domont",
+    "code": "95199",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Ville de Domont",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Domontois de 70 ans et plus",
+    "note": "Remises municipales les 16 et 17 décembre 2024, et tournée en résidence mentionnée. Le total de paniers n’est pas publié. Plus de 200 boîtes de chocolats ont été offertes séparément aux 65–69 ans.",
+    "sources": [
+      {
+        "url": "https://www.ville-domont.fr/content/download/13936/70554/file/Domontois%2BJanvier%2B2025.pdf#page=11",
+        "title": "Le Domontois, janvier 2025, p. 10",
+        "publisher": "Ville de Domont",
+        "date": null,
+        "locator": "Le bulletin revient sur les remises et précise que les paniers contenaient des gourmandises."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Maxilly-sur-Léman",
+    "code": "74172",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Maxilly-sur-Léman",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 110,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans ayant choisi le colis",
+    "note": "Environ 110 colis de produits locaux livrés pendant les fêtes 2021. Ne comprend pas le menu à emporter proposé en remplacement du repas prévu en février 2022.",
+    "sources": [
+      {
+        "url": "https://www.maxilly-sur-leman.fr/repas-et-colis-des-aines/",
+        "title": "Repas et colis des aînés",
+        "publisher": "Commune de Maxilly-sur-Léman",
+        "date": "2022-01-10",
+        "locator": "Le site municipal atteste les livraisons et détaille des produits locaux dont rillettes, confiture et biscuits."
+      }
+    ],
+    "canalRecherche": "bilan municipal"
+  }
+]

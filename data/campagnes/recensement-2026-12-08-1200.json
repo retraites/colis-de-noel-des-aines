@@ -1,0 +1,133 @@
+[
+  {
+    "city": "Saint-Germain-du-Bois",
+    "code": "71419",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Saint-Germain-du-Bois",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 77 ans et plus selon le bulletin municipal",
+    "note": "Le procès-verbal de décembre confirme les remises ; le conseil d’octobre indique un approvisionnement en bouteilles pour les colis. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://www.saintgermaindubois.fr/contenu/uploads/2026/02/PV-CM-18-DECEMBRE-2025.pdf#page=10",
+        "title": "Conseil municipal du 18 décembre 2025",
+        "publisher": "Commune de Saint-Germain-du-Bois",
+        "date": "2025-12-18",
+        "locator": "Page 10 : colis du CCAS distribués. Complément : conseil du 16 octobre 2025, préparation chez Jardival et fourniture de bouteilles."
+      },
+      {
+        "url": "https://politique.pappers.fr/commune/document/3fd3da234a9874ffe00255d3efd32292",
+        "title": "Conseil municipal du 16 octobre 2025",
+        "publisher": "Commune de Saint-Germain-du-Bois",
+        "date": "2025-10-16",
+        "locator": "Préparation des colis et fourniture de bouteilles."
+      }
+    ],
+    "canalRecherche": "Procès-verbal officiel"
+  },
+  {
+    "city": "Arcueil",
+    "code": "94003",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "Commune d’Arcueil",
+    "title": "Colis de Noël des retraités",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Retraités de la commune",
+    "note": "Le bulletin dénombre 1 243 colis au point de retrait, tous types confondus, et distingue les livraisons à domicile. Aucun sous-total des colis gourmands n’est donné.",
+    "sources": [
+      {
+        "url": "https://www.arcueil.fr/wp-content/uploads/2022/12/anc-311.pdf#page=12",
+        "title": "Arcueil notre cité n° 311",
+        "publisher": "Commune d’Arcueil",
+        "date": "2021-02",
+        "locator": "Compte rendu des remises des 10 et 11 décembre 2020, distinguant colis gourmands et colis cadeaux."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel"
+  },
+  {
+    "city": "Clamart",
+    "code": "92023",
+    "dept": "92",
+    "region": "Île-de-France",
+    "org": "Commune de Clamart",
+    "title": "Paniers solidaires de Noël des étudiants",
+    "year": 2021,
+    "family": "festif-solidaire",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Étudiants",
+    "note": "Distribution municipale de paniers variés à la veille de Noël. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://www.clamart.fr/sites/default/files/media/downloads/CLAMART%20INFOS%20n%C2%B0205%20-%20JANV%20-%202021%20-%20210%20280%20VDEF%20%281%29.pdf#page=12",
+        "title": "Clamart Infos n° 205",
+        "publisher": "Commune de Clamart",
+        "date": "2022-01",
+        "locator": "Rubrique « La Ville soutient ses étudiants » : distribution effective de paniers solidaires festifs en décembre 2021."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel"
+  },
+  {
+    "city": "Montfermeil",
+    "code": "93047",
+    "dept": "93",
+    "region": "Île-de-France",
+    "org": "CCAS de Montfermeil",
+    "title": "Colis gastronomiques de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune et pensionnaires des résidences citées",
+    "note": "136 colis simples et 39 doubles sont mentionnés pour l’opération ; le nombre des colis également reçus dans les résidences n’est pas donné.",
+    "sources": [
+      {
+        "url": "https://www.ville-montfermeil.fr/wp-content/uploads/2019/01/mag-janvier.pdf#page=25",
+        "title": "Montfermeil Magazine n° 359",
+        "publisher": "Commune de Montfermeil",
+        "date": "2019-01",
+        "locator": "Rubrique « Des colis gastronomiques offerts aux aînés » : le bulletin rend compte des remises par les élus et le CCAS."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel"
+  }
+]

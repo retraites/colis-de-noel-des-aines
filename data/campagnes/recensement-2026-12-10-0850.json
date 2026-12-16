@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Maur-des-Fossés",
+    "code": "94068",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "CCAS et commune de Saint-Maur-des-Fossés",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors saint-mauriens",
+    "note": "Le bulletin de janvier 2020 confirme que le CCAS a distribué plus de 1 046 colis garnis lors de la remise du jeudi 12 décembre 2019 à la mairie. Le total exact n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://www.saint-maur.com/fileadmin/mediatheque/kiosque/SMI101V4.pdf#page=7",
+        "title": "Saint-Maur Infos n°101, janvier 2020, p. 7",
+        "publisher": "Commune de Saint-Maur-des-Fossés",
+        "date": "2020-01",
+        "locator": "Le bilan municipal atteste les remises et le caractère alimentaire des colis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "La Courneuve",
+    "code": "93027",
+    "dept": "93",
+    "region": "Île-de-France",
+    "org": "Commune de La Courneuve",
+    "title": "Colis gourmands de fin d’année livrés aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1250,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors inscrits auprès de la commune",
+    "note": "Le journal municipal indique que, du 7 au 18 décembre 2020, 1 250 seniors ont reçu chacun un colis de douceurs à domicile. Les remises d’une journée ne sont pas un volume supplémentaire.",
+    "sources": [
+      {
+        "url": "https://lacourneuve.fr/sites/default/files/publications/pdf/2020/0-Regards%20544%2Btribune.pdf#page=5",
+        "title": "Regards n°544, décembre 2020, pp. 4–5",
+        "publisher": "Commune de La Courneuve",
+        "date": "2020-12",
+        "locator": "Le bilan compte 1 250 personnes ayant chacune reçu un colis et décrit les produits alimentaires."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Guidel",
+    "code": "56078",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "Commune et CCAS de Guidel",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 220,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits ne pouvant participer au repas pour raison médicale",
+    "note": "Le bilan du CCAS atteste 220 colis gourmands de produits locaux ou régionaux effectivement remis. Les 28 colis de bien-être sont distincts et non comptés.",
+    "sources": [
+      {
+        "url": "https://guidel.lorient-agglo.bzh/fileadmin/user_upload/L_action_sociale_CCAS_Bilan_2023_-_Nouvelle_version_-_mis_en_ligne_le_23_avril_2024.pdf#page=32",
+        "title": "Bilan d’activité 2023 du CCAS de Guidel, p. 32",
+        "publisher": "CCAS de Guidel",
+        "date": "2024-04",
+        "locator": "Bilan département social : 220 colis gourmands distribués, distincts des 28 colis bien-être."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Landrévarzec",
+    "code": "29106",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "Commune et CCAS de Landrévarzec",
+    "title": "Paniers garnis remis à domicile aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans n’ayant pas participé au repas",
+    "note": "Le bulletin de février 2025 atteste la remise à domicile d’un panier garni aux personnes n’ayant pas participé au repas du 5 octobre 2024. Le total n’est pas publié. Les cadeaux aux doyens du repas sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.landrevarzec.bzh/wp-content/uploads/2025/06/67128-LANDREVARZEC-bulletin-36-2025.pdf#page=8",
+        "title": "Bulletin municipal de Landrévarzec n°36, février 2025, p. 8",
+        "publisher": "Commune de Landrévarzec",
+        "date": "2025-02",
+        "locator": "Le bulletin confirme la remise effective à domicile aux plus de 80 ans absents du repas."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Morillon",
+    "code": "33454",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Saint-Morillon",
+    "title": "Coffrets garnis de fin d’année remis à domicile",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus de la commune",
+    "note": "Le bulletin municipal confirme la remise de porte en porte, à la fin de 2024, de coffrets de produits locaux comprenant notamment une bouteille de vin de Saint-Morillon. Aucun total n’est donné.",
+    "sources": [
+      {
+        "url": "https://www.saint-morillon.fr/images/kiosque/BM_121.pdf#page=5",
+        "title": "Bulletin municipal n°121, p. 5",
+        "publisher": "Commune de Saint-Morillon",
+        "date": null,
+        "locator": "Rubrique « Le cadeau des aînés » : remise à domicile de coffrets de produits locaux."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

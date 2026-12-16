@@ -1,0 +1,168 @@
+[
+  {
+    "city": "Meurchin",
+    "code": "62573",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "year": 2020,
+    "org": "CCAS de Meurchin",
+    "title": "Colis de Noël des aînés",
+    "q": 289,
+    "stage": "inconnu",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Meurchin de 70 ans et plus, sur inscription au CCAS.",
+    "note": "Le tableau du CCAS compte les colis individuels et doubles ensemble. Il ne précise pas combien ont été remis en 2020.",
+    "sources": [
+      {
+        "url": "https://www.meurchin.fr/images/pdf/ccas/CA_2023_03_03/ROB.pdf#page=12",
+        "title": "Débat et rapport d’orientation budgétaire 2023, bilan d’activité 2022",
+        "publisher": "CCAS de Meurchin",
+        "date": null,
+        "locator": "P. 12, section « Colis de Noël » et tableau 2020–2022"
+      }
+    ]
+  },
+  {
+    "city": "Meurchin",
+    "code": "62573",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "year": 2021,
+    "org": "CCAS de Meurchin",
+    "title": "Colis de Noël des aînés",
+    "q": 283,
+    "stage": "inconnu",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Meurchin de 70 ans et plus, sur inscription au CCAS.",
+    "note": "Le tableau du CCAS compte les colis individuels et doubles ensemble. Il ne précise pas combien ont été remis en 2021.",
+    "sources": [
+      {
+        "url": "https://www.meurchin.fr/images/pdf/ccas/CA_2023_03_03/ROB.pdf#page=12",
+        "title": "Débat et rapport d’orientation budgétaire 2023, bilan d’activité 2022",
+        "publisher": "CCAS de Meurchin",
+        "date": null,
+        "locator": "P. 12, section « Colis de Noël » et tableau 2020–2022"
+      },
+      {
+        "url": "https://www.meurchin.fr/images/pdf/bulletins/2021_07_08-notre_ville.pdf#page=7",
+        "title": "Notre Ville, juillet-août 2021",
+        "publisher": "Ville de Meurchin",
+        "date": null,
+        "locator": "P. 7, inscription aux colis de Noël des aînés"
+      }
+    ]
+  },
+  {
+    "city": "Meurchin",
+    "code": "62573",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "year": 2022,
+    "org": "CCAS de Meurchin",
+    "title": "Colis de Noël des aînés",
+    "q": 314,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 5782.8,
+    "amountKind": "commande",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Meurchin de 70 ans et plus, sur inscription au CCAS.",
+    "note": "Les élus ont remis 314 colis le 10 décembre. La commande auprès de Lou Berret portait sur 322 colis, dont 215 individuels et 107 doubles, pour 5 782,80 €. Le CCAS comptait 423 personnes inscrites.",
+    "sources": [
+      {
+        "url": "https://www.meurchin.fr/images/pdf/ccas/CA_2023_03_03/ROB.pdf#page=12",
+        "title": "Débat et rapport d’orientation budgétaire 2023, bilan d’activité 2022",
+        "publisher": "CCAS de Meurchin",
+        "date": null,
+        "locator": "P. 12, section « Colis de Noël » et tableau 2020–2022"
+      }
+    ]
+  },
+  {
+    "city": "Meurchin",
+    "code": "62573",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "year": 2023,
+    "org": "CCAS de Meurchin",
+    "title": "Colis de Noël des aînés",
+    "q": 312,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Meurchin de 70 ans et plus, sur inscription au CCAS.",
+    "note": "Le bulletin de janvier 2024 fait état de 312 coffrets livrés à domicile pour Noël 2023. Les habitants pouvaient retirer leur colis au CCAS après la tournée du 9 décembre.",
+    "sources": [
+      {
+        "url": "https://www.meurchin.fr/images/2024/mairie/bulletin_municipal/24-01_notre_ville/24-01_notre_ville.pdf#page=3",
+        "title": "Notre Ville n° 513, janvier 2024",
+        "publisher": "Ville de Meurchin",
+        "date": null,
+        "locator": "P. 3, distribution des colis de Noël par les élus"
+      },
+      {
+        "url": "https://www.meurchin.fr/images/2023/mairie/bulletin_municipal/2023-12_notre_ville_sd.pdf#page=7",
+        "title": "Notre Ville, décembre 2023",
+        "publisher": "Ville de Meurchin",
+        "date": null,
+        "locator": "P. 7, colis de Noël des aînés"
+      }
+    ]
+  },
+  {
+    "city": "Meurchin",
+    "code": "62573",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "year": 2024,
+    "org": "CCAS de Meurchin",
+    "title": "Colis de Noël des aînés",
+    "q": 311,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Meurchin de 70 ans et plus, sur inscription au CCAS.",
+    "note": "Les élus ont livré 207 coffrets individuels et 104 doubles à domicile. Les bénéficiaires étaient réinscrits automatiquement chaque année.",
+    "sources": [
+      {
+        "url": "https://www.meurchin.fr/images/2025/mairie/bulletin_municipal/25-01_notre_ville/25-01_notre_ville.pdf#page=3",
+        "title": "Notre Ville n° 524, janvier 2025",
+        "publisher": "Ville de Meurchin",
+        "date": null,
+        "locator": "P. 3, distribution des colis de Noël pour les seniors"
+      },
+      {
+        "url": "https://www.meurchin.fr/images/2024/mairie/bulletin_municipal/24-11_notre_ville/24-11_notre_ville.pdf#page=7",
+        "title": "Notre Ville, novembre 2024",
+        "publisher": "Ville de Meurchin",
+        "date": null,
+        "locator": "P. 7, colis de Noël des aînés"
+      }
+    ]
+  }
+]

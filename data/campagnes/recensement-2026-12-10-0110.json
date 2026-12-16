@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Horbourg-Wihr",
+    "code": "68145",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "CCAS de Horbourg-Wihr",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé à la fête",
+    "note": "Le bulletin indique qu’un colis de produits festifs a été distribué aux aînés absents de la sortie de novembre 2024. Près de 470 bénéficiaires sont mentionnés, et non un total distinct de colis. La remise séparée en EHPAD n’est pas incluse.",
+    "sources": [
+      {
+        "url": "https://www.horbourg-wihr.fr/wp-content/uploads/2025/01/FIL-JANVIER-2025.pdf#page=17",
+        "title": "Le Fil de Horbourg-Wihr, janvier 2025, retour sur la fête des aînés",
+        "publisher": "Commune de Horbourg-Wihr",
+        "date": null,
+        "locator": "Le bulletin confirme la distribution et décrit la composition du colis, notamment confiture et biscuits de Noël."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Horbourg-Wihr",
+    "code": "68145",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "CCAS de Horbourg-Wihr",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 522,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin rapporte les remises des 17 et 18 décembre 2021 puis les livraisons à domicile du CCAS. Il donne 522 colis au total pour cette opération ; la remise adaptée en EHPAD est mentionnée séparément.",
+    "sources": [
+      {
+        "url": "https://www.horbourg-wihr.fr/wp-content/uploads/2022/04/Bulletin-Horbourg-Wihr-336-01-2022.pdf#page=5",
+        "title": "Le Fil de Horbourg-Wihr n°336, janvier 2022, Colis de Noël des aînés",
+        "publisher": "Commune de Horbourg-Wihr",
+        "date": null,
+        "locator": "Le bulletin chiffre la distribution et illustre les produits alimentaires du colis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Horbourg-Wihr",
+    "code": "68145",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "CCAS de Horbourg-Wihr",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan des remises de 2021 indique que cette formule avait déjà été appliquée l’année précédente. Le procès-verbal du 14 décembre 2020 identifie des colis de denrées alimentaires de producteurs locaux et mentionne 540 colis pour le dispositif ; il ne donne pas un décompte final des colis remis.",
+    "sources": [
+      {
+        "url": "https://www.horbourg-wihr.fr/wp-content/uploads/2022/04/PV_CM_2020.12.14-registre_valide%CC%81.pdf#page=30",
+        "title": "Conseil municipal du 14 décembre 2020, p. 30, et bilan rétrospectif du Fil n°336",
+        "publisher": "Commune de Horbourg-Wihr",
+        "date": null,
+        "locator": "Le procès-verbal décrit le contenu ; Le Fil de janvier 2022 confirme que la formule du colis avait été appliquée l’année précédente."
+      }
+    ],
+    "canalRecherche": "pv"
+  },
+  {
+    "city": "Sainte-Marie",
+    "code": "97228",
+    "dept": "972",
+    "region": "Martinique",
+    "org": "CCAS de Sainte-Marie (Martinique)",
+    "title": "Paniers alimentaires pendant le confinement",
+    "year": 2020,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers en difficulté, dont des bénéficiaires de l’épicerie solidaire",
+    "note": "La ville rapporte des retraits et des livraisons à domicile de denrées de première nécessité en avril 2020. Elle mentionne 68 familles aidées, pas un nombre total de paniers remis.",
+    "sources": [
+      {
+        "url": "https://ville-saintemarie.com/2020/04/06/au-secours-des-administres/",
+        "title": "Au secours des administrés",
+        "publisher": "Ville de Sainte-Marie",
+        "date": "2020-04-06",
+        "locator": "La ville décrit les livraisons effectuées par les équipes du CCAS et la composition des paniers en riz, pâtes, légumes secs et autres denrées."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Rilhac-Lastours",
+    "code": "87124",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Rilhac-Lastours",
+    "title": "Colis gourmands du Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant assister au repas",
+    "note": "Dans son retour sur le repas du 19 janvier 2025, la commune indique que les aînés qui n’avaient pas pu se déplacer ont pu déguster le colis prévu pour eux. Aucun total de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.rilhac-lastours.fr/upload/bulletin_impression_2025.pdf#page=16",
+        "title": "Bulletin municipal 2025, Noël des anciens",
+        "publisher": "Commune de Rilhac-Lastours",
+        "date": null,
+        "locator": "Le bulletin distingue les convives des aînés restés chez eux qui ont dégusté leur colis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

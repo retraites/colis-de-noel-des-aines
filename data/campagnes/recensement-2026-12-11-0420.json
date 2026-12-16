@@ -1,0 +1,157 @@
+[
+  {
+    "city": "La Chapelle-Saint-Luc",
+    "code": "10081",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "CMAS de La Chapelle-Saint-Luc",
+    "title": "Colis d’urgence de l’épicerie sociale",
+    "year": 2016,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 77,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles confrontées à une difficulté financière ponctuelle",
+    "note": "Le bilan du CMAS fait état de 77 colis d’urgence distribués en 2016, avec notamment des produits frais. Les 113 adultes et 121 enfants aidés ne sont pas un nombre de colis. Les distributions de Noël sont distinctes.",
+    "sources": [
+      {
+        "url": "https://www.villeamiedesenfants.fr/sites/default/files/La-Chapelle-St-Luc-Dossier-VAE.pdf#page=135",
+        "title": "Dossier La Chapelle-Saint-Luc, Ville amie des enfants",
+        "publisher": "Ville de La Chapelle-Saint-Luc",
+        "date": null,
+        "locator": "Page 135, bilan de l’épicerie sociale, rubrique colis d’urgence."
+      }
+    ],
+    "canalRecherche": "bilan municipal"
+  },
+  {
+    "city": "Pleaux",
+    "code": "15153",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Pleaux",
+    "title": "Paniers de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Pleaux et des communes associées",
+    "note": "Le magazine municipal de janvier 2023 rapporte la remise de paniers de produits locaux pour Noël 2022 par le CCAS et les maires délégués. Le nombre remis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.pleaux.fr/wp-content/uploads/sites/7/2023/01/Le-Mag-5-compresse-compresse.pdf#page=25",
+        "title": "Le Mag de Pleaux n°5, janvier 2023",
+        "publisher": "Commune de Pleaux",
+        "date": "2023-01",
+        "locator": "Page 25 du magazine municipal, bilan de remise relu sur l’image de la page."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Pleaux",
+    "code": "15153",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Pleaux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Pleaux et des communes associées",
+    "note": "Le bulletin municipal de janvier 2018 rapporte les remises de Noël 2017, notamment le 16 décembre à Pleaux. Les 121 personnes bénéficiaires citées pour Pleaux proprement dit ne sont pas un nombre de colis ni un total avec les communes associées.",
+    "sources": [
+      {
+        "url": "https://www.pleaux.fr/wp-content/uploads/sites/7/2022/01/10-Bulletin_12-1.pdf#page=4",
+        "title": "Bulletin municipal de Pleaux n°12, janvier 2018",
+        "publisher": "Commune de Pleaux",
+        "date": "2018-01",
+        "locator": "Page 4, bilan des remises distinctes ; texte relu sur l’image de la page."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Le Loroux-Bottereau",
+    "code": "44084",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS du Loroux-Bottereau",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 200,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas de novembre",
+    "note": "Le magazine municipal rapporte près de 200 colis remis en mairie le 19 décembre 2024. Ils contenaient notamment des boissons, tartinades et pickles de producteurs locaux. Les colis spéciaux destinés aux résidents de l’EHPAD sont mentionnés séparément, sans quantité.",
+    "sources": [
+      {
+        "url": "https://www.loroux-bottereau.fr/wp-content/uploads/2025/07/Mag-du-Loroux_44_mars-2025.pdf#page=9",
+        "title": "Mag du Loroux n°44, mars 2025",
+        "publisher": "Commune du Loroux-Bottereau",
+        "date": "2025-03",
+        "locator": "Page 9, bilan de remise, quantité approximative et produits."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Tilly-sur-Meuse",
+    "code": "55512",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune de Tilly-sur-Meuse",
+    "title": "Colis de Noël de produits meusiens",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 60 ans",
+    "note": "L’Est Républicain rapporte en décembre 2020 que des colis garnis de produits meusiens ont été remis à domicile aux aînés par les conseillers municipaux. Le nombre remis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/social/2020/12/25/des-colis-garnis-de-produits-meusiens-pour-les-anciens-du-village",
+        "title": "Des colis garnis de produits meusiens pour les anciens du village",
+        "publisher": "L’Est Républicain",
+        "date": "2020-12-25",
+        "locator": "Titre et récit local confirmant les remises par la commune."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

@@ -1,0 +1,188 @@
+[
+  {
+    "city": "Pierrefeu-du-Var",
+    "code": "83091",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Pierrefeu-du-Var",
+    "title": "Colis de Noël du CCAS",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 500,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires du CCAS.",
+    "note": "Le bilan municipal est daté du 20 novembre 2026 dans l’index des actualités.",
+    "sources": [
+      {
+        "url": "https://www.pierrefeu-du-var.fr/500-colis-de-noel-distribues-par-le-ccas/",
+        "title": "500 colis de Noël distribués par le CCAS",
+        "publisher": "Ville de Pierrefeu-du-Var",
+        "date": "2026-11-20",
+        "locator": "La commune donne 500 colis remis à la salle des Tonneaux."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Pierrefeu-du-Var",
+    "code": "83091",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Pierrefeu-du-Var",
+    "title": "Colis de Noël du CCAS",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 494,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires du CCAS.",
+    "note": "261 colis individuels et 233 pour des couples.",
+    "sources": [
+      {
+        "url": "https://www.pierrefeu-du-var.fr/colis-de-noel-et-diplomes-de-mariage/",
+        "title": "Colis de Noël et diplômes de mariage",
+        "publisher": "Ville de Pierrefeu-du-Var",
+        "date": null,
+        "locator": "Le bilan municipal dénombre les deux types de colis remis le 27 novembre 2024."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Camaret-sur-Aigues",
+    "code": "84029",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Camaret-sur-Aigues",
+    "title": "Colis du goûter de Noël",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Participants au goûter municipal des seniors.",
+    "note": "La commune indique plus de 300 convives et un colis par personne sans total exact.",
+    "sources": [
+      {
+        "url": "https://www.camaret.org/fr/actualites/article/pres-de-300-convives-reunis-pour-le-traditionnel-gouter-des-seniors",
+        "title": "Près de 300 convives réunis pour le traditionnel goûter des seniors",
+        "publisher": "Ville de Camaret-sur-Aigues",
+        "date": "2026-12-04",
+        "locator": "L’actualité municipale confirme la remise effective à chaque convive le 3 décembre 2026."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Camaret-sur-Aigues",
+    "code": "84029",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS et commune de Camaret-sur-Aigues",
+    "title": "Colis du goûter de Noël",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 300,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Participants au goûter municipal des seniors.",
+    "note": "Environ 300 convives et un colis par convive d’après la commune.",
+    "sources": [
+      {
+        "url": "https://www.camaret.org/uploads/magazine/Le-Ravelin-version-definitive.pdf#page=13",
+        "title": "Le Ravelin n°44",
+        "publisher": "Ville de Camaret-sur-Aigues",
+        "date": null,
+        "locator": "Le bulletin d’hiver 2025 atteste une remise à chaque convive du 4 décembre."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Solliès-Pont",
+    "code": "83130",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Solliès-Pont",
+    "title": "Colis gourmands de Noël",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 510,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis et résidents d’EHPAD.",
+    "note": "Le repas dansant constitue l’autre option.",
+    "sources": [
+      {
+        "url": "https://www.ville-sollies-pont.fr/photo/img/bulletin/Vivre_a_sollies_pdf/Vivre-a-Sollies-N%C2%B030-juin-2025.pdf?time=1749471829572#page=4",
+        "title": "Vivre à Solliès n°30",
+        "publisher": "Ville de Solliès-Pont",
+        "date": null,
+        "locator": "Le bilan de juin 2025 revient sur les festivités de fin 2024 et compte 510 colis remis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Nervieux",
+    "code": "42155",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Nervieux",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans qui n’ont pas participé au repas.",
+    "note": "Environ 90 personnes ont choisi le colis, sans bilan du nombre remis.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2025/12/16/les-aines-absents-au-repas-du-ccas-ont-recu-un-colis-de-noel",
+        "title": "Les aînés absents au repas du CCAS ont reçu un colis de Noël",
+        "publisher": "Le Progrès",
+        "date": "2025-12-16",
+        "locator": "Le reportage confirme la remise lors de la permanence du 13 décembre 2025."
+      }
+    ],
+    "canalRecherche": "presse"
+  }
+]

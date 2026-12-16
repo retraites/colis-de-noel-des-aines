@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Feuchy",
+    "code": "62331",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS de Feuchy",
+    "title": "Colis gourmands des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 136,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 70 ans et plus.",
+    "note": "Le bulletin municipal de mai 2024 atteste 136 colis gourmands remis le 16 décembre 2023 aux aînés de la commune.",
+    "sources": [
+      {
+        "url": "https://www.feuchy.fr/assets/downloads/files/000/151/feuchyssois-n96-1.pdf#page=4",
+        "title": "Le Feuchyssois n°96, mai 2024",
+        "publisher": "Commune de Feuchy",
+        "date": null,
+        "locator": "Le bulletin municipal de mai 2024 atteste 136 colis gourmands remis le 16 décembre 2023 aux aînés de la commune."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Saint-Saulve",
+    "code": "59544",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Saint-Saulve",
+    "title": "Boîtes de chocolats distribuées aux aînés",
+    "year": 2020,
+    "family": "festif-solidaire",
+    "stage": "distribue",
+    "q": 1700,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 67 ans et plus et résidents des quatre établissements pour personnes âgées.",
+    "note": "Le bulletin de février 2021 confirme 1 700 boîtes de chocolats remises mi-novembre 2020. Ce geste de solidarité remplaçait des animations seniors annulées et visait à rompre l’isolement.",
+    "sources": [
+      {
+        "url": "https://www.ville-saint-saulve.fr/wp-content/uploads/2022/09/kiosque_21_site.pdf#page=5",
+        "title": "Kiosque n°2, février 2021, action sociale et solidarité",
+        "publisher": "Ville de Saint-Saulve",
+        "date": null,
+        "locator": "Le bulletin de février 2021 confirme 1 700 boîtes de chocolats remises mi-novembre 2020. Ce geste de solidarité remplaçait des animations seniors annulées et visait à rompre l’isolement."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Cormeilles-en-Parisis",
+    "code": "95176",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "CCAS de Cormeilles-en-Parisis",
+    "title": "Colis gastronomiques de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 240,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés cormeillais non imposables.",
+    "note": "Le magazine municipal confirme 240 colis de gourmandises sucrées et salées remis le 15 décembre 2021 lors de l’opération du CCAS, avec la participation de jeunes collégiens.",
+    "sources": [
+      {
+        "url": "https://www.ville-cormeilles95.fr/wp-content/uploads/2024/04/Cormeilles-mag-n%C2%B0256.pdf#page=3",
+        "title": "Cormeilles magazine n°256, distribution de colis gourmands",
+        "publisher": "Ville de Cormeilles-en-Parisis",
+        "date": null,
+        "locator": "Le magazine municipal confirme 240 colis de gourmandises sucrées et salées remis le 15 décembre 2021 lors de l’opération du CCAS, avec la participation de jeunes collégiens."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Cagny",
+    "code": "14119",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune de Cagny",
+    "title": "Colis gourmands des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 253,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 65 ans.",
+    "note": "Le bulletin municipal de septembre 2023 confirme la remise du 21 mars 2023 : 148 colis pour des personnes seules et 105 pour des couples, soit 253 colis. Cagny est la commune du Calvados, non l’homonyme de la Somme.",
+    "sources": [
+      {
+        "url": "https://www.cagny.fr/sites/default/files/maquette_cagny_actus_septembre_2023.pdf#page=6",
+        "title": "Cagny Actus, septembre 2023",
+        "publisher": "Commune de Cagny",
+        "date": null,
+        "locator": "Le bulletin indique les deux lots effectivement remis le 21 mars."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Fonbeauzard",
+    "code": "31186",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Fonbeauzard",
+    "title": "Colis gourmands remis aux aînés en janvier",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans concernés par le repas annuel annulé.",
+    "note": "Le bulletin municipal de mars 2022 atteste que les colis, garnis de spécialités sucrées et salées, ont été remis en janvier 2022 après un retard de livraison. Le nombre de 427 est celui des inscrits; le total effectivement remis n’est pas indiqué séparément. Environ 40 aînés ont été visités pour une remise à domicile.",
+    "sources": [
+      {
+        "url": "https://www.ville-fonbeauzard.fr/_resource/Echo%20%28journal%20commune%29/2022/ECHO%20N%C2%B095%20-%20MARS%202022.pdf?download=true#page=19",
+        "title": "L’Écho de Fonbeauzard n°95, mars 2022",
+        "publisher": "Commune de Fonbeauzard",
+        "date": null,
+        "locator": "Le bulletin confirme les remises en janvier, en mairie et au domicile, et la nature alimentaire."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  }
+]

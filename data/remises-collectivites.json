@@ -1,0 +1,512 @@
+[
+  {
+    "id": "ctcd:13D",
+    "annee": 2023,
+    "operation": "noel-bel-age",
+    "titre": "Colis de Noël du Bel Âge",
+    "quantite": 85000,
+    "source": "Budget primitif 2025, rapport sur les personnes du Bel Âge, p. 3",
+    "url": "https://deliberations.departement13.fr/webdelibplus/jsp/showFile.jsp?datePub=&dateRetLega=17%2F12%2F2024&pdf=u4Eiw8QpdJ7HjVMtD%2BCKHPEhHfZZR7Sr3%2BBT7h7CiSgGX1A34%2B2kyauDmQ%2B5X4nxbPnMaH%2BRLy1rQ6ICKQfQXzDFVbcdChNnPGcChM1%2Fo28%3D#page=3",
+    "note": "Le rapport départemental fait état de 85 000 colis distribués en 2023 aux personnes remplissant les conditions d’attribution."
+  },
+  {
+    "id": "ctcd:13D",
+    "annee": 2024,
+    "operation": "noel-bel-age",
+    "titre": "Colis de Noël des Maisons du Bel Âge",
+    "quantite": 18170,
+    "source": "Département des Bouches-du-Rhône, bilan des Maisons du Bel Âge",
+    "url": "https://departement13.fr/actualites/martine-vassal-visite-le-chantier-de-la-future-maison-du-bel-age-de-montredon",
+    "note": "18 170 colis distribués en 2024 selon le bilan des Maisons du Bel Âge. Le chiffre ne couvre pas nécessairement les autres canaux de distribution du Département."
+  },
+  {
+    "id": "ctcd:13D",
+    "annee": 2025,
+    "operation": "noel-bel-age",
+    "titre": "Colis de Noël du Bel Âge : bilan local à Carnoux-en-Provence",
+    "quantite": 546,
+    "source": "Le Messager de Carnoux, n° 79, p. 30",
+    "url": "https://www.carnoux-en-provence.com/upload/actualites/MESSAGER/LE_MESSAGER_79-web.pdf#page=30",
+    "note": "Le bulletin atteste 546 colis offerts par le Département et distribués par le club ES13 de Carnoux. Ce chiffre local ne constitue pas un total départemental et ne doit pas être ajouté à un futur total tous canaux."
+  },
+  {
+    "id": "comer:987",
+    "annee": 2021,
+    "operation": "noel-des-solidarites",
+    "titre": "Noël des solidarités · Direction des solidarités, de la famille et de l’égalité",
+    "quantite": 620,
+    "source": "Direction des solidarités du Pays, Noël des solidarités, édition 2021",
+    "url": "https://www.service-public.pf/dsfe/2021/12/17/noel-des-solidarites-edition-2021/",
+    "note": "La DSFE atteste 620 paniers garnis pour 620 familles le 17 décembre 2021, dans toutes ses circonscriptions, archipels compris. Il s’agit du programme du Pays, pas de campagnes distinctes dans chaque commune."
+  },
+  {
+    "id": "comer:987",
+    "annee": 2020,
+    "operation": "noel-des-solidarites",
+    "titre": "Noël des solidarités · Remises attestées à Rurutu",
+    "quantite": null,
+    "source": "Tahiti Nui Télévision, Le Noël des solidarités à Rurutu aussi, 26 décembre 2020",
+    "url": "https://www.tntvnews.pf/polynesie/societe/le-noel-des-solidarites-a-rurutu-aussi/",
+    "note": "Vingt familles ont reçu des paniers de repas à Rurutu par la DSFE du Pays. Le reportage ne donne pas le total de paniers remis dans toute la Polynésie. Les 620 annoncés pour l’ensemble du Pays ne constituent pas un nombre attesté de remises. Ne pas attribuer l’opération à la commune."
+  },
+  {
+    "id": "comer:977",
+    "annee": 2021,
+    "operation": "paniers-festifs-croix-rouge-dtcs",
+    "titre": "Paniers festifs de Noël · Croix-Rouge et service social territorial",
+    "quantite": null,
+    "source": "Collectivité de Saint-Barthélemy, annexe à la délibération 2022-1009 CE, p. 11",
+    "url": "https://actes.eservices-comstbarth.fr/PJ/Deliberation%20CE/Deliberation%20CE_2022/2022_1009_ce_annexe.pdf#page=11",
+    "note": "En 2021, 29 personnes ont bénéficié de la livraison de paniers festifs alimentaires à domicile. Le service social de la Collectivité identifiait les bénéficiaires et fournissait un cadeau dans les paniers ; les bénévoles de la Croix-Rouge les livraient. Le nombre de paniers n’est pas indiqué."
+  },
+  {
+    "id": "comer:988",
+    "annee": 2024,
+    "operation": "noel-solidaire-du-congres",
+    "titre": "Noël solidaire du Congrès de la Nouvelle-Calédonie",
+    "quantite": 800,
+    "source": "Congrès de la Nouvelle-Calédonie, bilan du 24 décembre 2024",
+    "url": "https://www.congres.nc/le-noel-solidaire-du-congres-2/",
+    "note": "Le 23 décembre 2024, 800 paniers de denrées ont été remis à des associations et à des CCAS pour les familles en difficulté. Le Congrès les a commandés et les a préparés avec son amicale et la Banque Alimentaire de Nouvelle-Calédonie. Le total est celui remis aux structures, pas un nombre de familles effectivement servies. Pas de ventilation par commune. Cette opération est distincte du Noël solidaire annoncé par le gouvernement le 21 décembre."
+  },
+  {
+    "id": "comer:978",
+    "annee": 2021,
+    "operation": "paniers-de-noel-des-aines",
+    "titre": "Paniers de Noël des aînés de Saint-Martin",
+    "quantite": 375,
+    "source": "Faxinfo, bilan publié le 22 décembre 2021",
+    "url": "https://www.faxinfo.fr/festivites-375-paniers-de-noel-offerts-aux-aines-de-saint-martin/",
+    "note": "La délégation Solidarité et Famille de la Collectivité de Saint-Martin et sa direction de l’autonomie ont assuré la distribution de 375 paniers festifs aux aînés du territoire français. Le bilan ne précise pas le jour de la remise. Cette preuve ne vaut pas pour les autres années."
+  },
+  {
+    "id": "ctcd:13D",
+    "annee": 2022,
+    "operation": "noel-bel-age",
+    "titre": "Colis de Noël du Bel Âge 2022",
+    "quantite": null,
+    "source": "Département des Bouches-du-Rhône, délibération CP-2023-03-31-58, rapport p. 1",
+    "url": "https://deliberations.departement13.fr/webdelibplus/jsp/showFile.jsp?datePub=&dateRetLega=04%2F04%2F2023&pdf=u4Eiw8QpdJ7HjVMtD%2BCKHPEhHfZZR7Sr3%2BBT7h7CiSgGX1A34%2B2kyd9njSoiA8MNeJJSN1sgFg58uMdL92uRb6O%2FcvQnjQBRwN%2BXP%2FX0N4Lp5T2YP5QiFA%3D%3D#page=1",
+    "note": "Le rapport de mars 2023 confirme la distribution de colis alimentaires de fin d’année 2022 via les Maisons du Bel Âge et les associations. Environ 2 600 colis sont restés non distribués et leur réattribution a été proposée : ni ce reliquat ni les 85 000 mentionnés pendant la campagne ne sont un bilan final. Aux Saintes-Maries-de-la-Mer, le bulletin municipal atteste une remise en décembre par le Regain Saintois et les élus, distincte de celle de la commune."
+  },
+  {
+    "id": "reg:76",
+    "annee": 2021,
+    "operation": "bien-manger-pour-tous-etudiants-hiver-printemps-2020-2021",
+    "titre": "Bien manger pour tous : paniers alimentaires aux étudiants, décembre 2020 à mai 2021",
+    "quantite": 13500,
+    "source": "Région Occitanie, communiqué du 6 décembre 2021 (bilan de la première phase)",
+    "url": "https://www.laregion.fr/La-Region-Occitanie-relance-l-operation-Bien-manger-pour-tous-en-soutien-aux",
+    "note": "13 500 paniers effectivement distribués sur l’ensemble de la phase de décembre 2020 à mai 2021, classée à l’année de clôture. Ce total régional inclut la remise de janvier à Foix ; ne pas compter celle-ci séparément."
+  },
+  {
+    "id": "reg:76",
+    "annee": 2021,
+    "operation": "bien-manger-pour-tous-etudiants-foix-decembre",
+    "titre": "Bien manger pour tous : paniers alimentaires aux étudiants, décembre 2021",
+    "quantite": 5000,
+    "source": "Région Occitanie, procès-verbal de l’assemblée plénière du 24 mars 2022, p. 137 du PDF",
+    "url": "https://laregion-webdelib.digitechcloud.fr/webdelibplus/jsp/showFile.jsp?pdf=jp9jerF24hS1ivvIMigQOfPKcB3KcHGx2NHT34Abd4rEudxktLCuH6lDc6T4iJhXDTZMfk6kp%2BjXAqBLwH6I6SYox5X%2Fj0DZKZfTLoD%2BOXg9ERdZP0uutRETPgK4QxeVSgmPWkVVkyc8jcVSxMO9dI9iiN5d9lWPBa6U8%2BeuWfc%3D#page=137",
+    "note": "Le bilan régional indique 5 000 paniers livrés lors de l’opération de décembre 2021. Les 105 paniers remis à Foix le 9 décembre et les 150 sacs remis à Cahors le 7 décembre sont inclus dans ce total régional. Cette opération est distincte de la vague de décembre 2020 à mai 2021 (13 500 paniers ; ne pas lui additionner séparément les remises de janvier et d’avril)."
+  },
+  {
+    "id": "comer:978",
+    "annee": 2020,
+    "operation": "pacte-solidarite-colis-alimentaires-avril",
+    "titre": "Pacte de solidarité d’avril 2020 pour les personnes âgées, handicapées ou vulnérables",
+    "quantite": 282,
+    "source": "Communication de la Collectivité de Saint-Martin du 27 avril 2020, reproduite par St. Martin News Network",
+    "url": "https://smn-news.com/index.php/french-news/34593-point-com-live-et-communiques-de-presse-du-27-avril-2020",
+    "note": "Le point du 27 avril distingue 185 colis alimentaires remis à des personnes âgées ou handicapées et 97 autres remis à des personnes en situation de vulnérabilité, avec l’aide de la Croix-Rouge. Soit 282 colis rapportés dans ce point, sans compter les 80 repas distincts. Ce n’est pas le total du dispositif sur l’année."
+  },
+  {
+    "id": "ctcd:75C",
+    "annee": 2020,
+    "operation": "paniers-repas-casvp-restaurants-solidaires-confinement",
+    "titre": "Paniers-repas des restaurants solidaires du CASVP pendant le confinement",
+    "quantite": null,
+    "source": "Ville de Paris, bilan local du 14e arrondissement, rubrique Paniers repas p. 3",
+    "url": "https://cdn.paris.fr/paris/2020/09/22/3e9ade0ad9e36afd56935479c9b65ba7.pdf#page=3",
+    "note": "Le bilan décrit des remises par les dix restaurants solidaires du Centre d’action sociale de la Ville de Paris et à des maraudes. Il indique un rythme de 3 200 paniers-repas par jour, sans total ni durée permettant de calculer celui-ci. Le programme des Grands Voisins est décrit séparément."
+  },
+  {
+    "id": "ctcd:75C",
+    "annee": 2020,
+    "operation": "urgence-confinement-paniers-aurore-grands-voisins",
+    "titre": "Paniers-repas d’urgence aux Grands Voisins",
+    "quantite": null,
+    "source": "Mairie du 20e, dispositif d’aide alimentaire de la Ville, et bilan des Grands Voisins du 14 avril 2020",
+    "url": "https://lesgrandsvoisins.org/2020/04/14/1300-paniers-repas-par-jour-distribues-aux-personnes-en-situation-de-precarite/",
+    "note": "La Ville de Paris a mis sur pied le dispositif avec l’État et l’association Aurore, qui assurait la distribution. Le bilan d’avril atteste plus de 38 000 paniers-repas remis sur le seul site des Grands Voisins depuis le 24 mars, sans total exact ni total final. À distinguer des restaurants solidaires du CASVP."
+  },
+  {
+    "id": "ctcd:976R",
+    "annee": 2025,
+    "operation": "colis-alimentaires-utas-apres-chido",
+    "titre": "Colis alimentaires distribués par les UTAS après le cyclone Chido",
+    "quantite": null,
+    "source": "Département de Mayotte, La voix du Département, dossier « Se relever après Chido », rubrique Solidarité",
+    "url": "https://publications.mayotte.fr/publications/se-relever-apres-chido/texte",
+    "note": "Le dossier relate les distributions de colis alimentaires aux personnes vulnérables par les unités territoriales d’action sociale du Département. Il situe l’action au début de 2025 dans le contexte du cyclone Chido et de la tempête Dikeledi. L’aide fournie par les partenaires et les produits de première nécessité sont distingués ; aucun nombre de colis n’est indiqué."
+  },
+  {
+    "id": "reg:11",
+    "annee": 2020,
+    "operation": "paniers-alimentaires-lycees-franciliens-confinement",
+    "titre": "Paniers alimentaires dans les lycées franciliens pendant le confinement",
+    "quantite": null,
+    "source": "Région Île-de-France, rapport CR 2020-028, pp. 27 et 30 ; conseil régional du 19 mai 2022, p. 39",
+    "url": "https://www.iledefrance.fr/actes/deliberations/CR2020-028RAP.pdf#page=30",
+    "note": "Le rapport régional de 2020 atteste des distributions dans les lycées aux personnes vulnérables avec la Banque Alimentaire et des agents régionaux volontaires. Le compte rendu régional de mai 2022 décrit la mise en place du dispositif et un bilan de 13 600 colis pour 44 opérations de crise, sans isoler le total de l’année 2020. Aucun nombre n’est donc saisi pour 2020."
+  },
+  {
+    "id": "siren:200012490",
+    "annee": 2023,
+    "operation": "paniers-alimentaires-du-marche-de-ducos",
+    "titre": "Paniers alimentaires du marché de Ducos",
+    "quantite": null,
+    "source": "La Voix du Caillou, édition du 19 octobre 2023, p. 6",
+    "url": "https://voixducaillou.nc/wp-content/uploads/2023/10/94-LVDC-19-10-WEB.pdf#page=6",
+    "note": "La présidente de la Province Sud confirme en octobre 2023 que la province a distribué des paniers alimentaires et poursuit les remises mensuelles au marché de Ducos, avec un financement de l’État. Les subventions aux associations et les cartes cohésion sont des actions distinctes. Aucun total de paniers n’est publié."
+  },
+  {
+    "id": "ctcd:973R",
+    "annee": 2021,
+    "operation": "paniers-alimentaires-etudiants-ctg",
+    "titre": "Paniers alimentaires pour les étudiants",
+    "quantite": null,
+    "note": "250 paniers distribués le 17 mai 2021, sur 300 remis aux représentants des étudiants ce jour-là ; 180 remis au CROUS le 11 juin. Les autres remises ont été reportées. Pas de total final ; ne pas assimiler aux 17 000 colis d’urgence de 2020 ni attribuer aux communes hôtes.",
+    "source": "Collectivité territoriale de Guyane, communiqué de suivi du 2 juillet 2021",
+    "url": "https://www.ctguyane.fr/communique-dispositif-territorial-daide-alimentaire-aux-etudiants-suivi-de-la-distribution/"
+  },
+  {
+    "id": "ctcd:976R",
+    "annee": 2020,
+    "operation": "secours-alimentaire-confinement-avril",
+    "titre": "Colis de secours alimentaire pendant le premier confinement",
+    "quantite": null,
+    "source": "Département de Mayotte, La voix du Département, dossier « Le Département au cœur de l’action »",
+    "url": "https://publications.mayotte.fr/publications/le-departement-au-coeur-de-laction/texte",
+    "note": "Le Département de Mayotte (976D en 2020, devenu 976R en 2026) a mis en œuvre les distributions à partir du 16 avril, avec les CCAS et les associations. Le bilan cite plus de 6 700 foyers dans le dispositif mixte de colis et de bons ; aucun total distinct de colis remis n’est établi. Ne pas confondre avec les colis de collation scolaire des communes."
+  },
+  {
+    "id": "ctcd:75C",
+    "annee": 2016,
+    "operation": "colis-casvp-weekend-restaurants-solidaires",
+    "titre": "Colis alimentaires de fin de semaine des restaurants solidaires du CASVP",
+    "quantite": 58076,
+    "source": "Ville de Paris, Inspection générale, rapport n° 17-06-01, tome 1, mai 2018, tableau 2, PDF p. 11",
+    "url": "https://cdn.paris.fr/paris/2022/06/15/d7c39f1f034b7b3441bf646e0844abd4.pdf#page=11",
+    "note": "Le bilan définitif du Centre d’action sociale de la Ville de Paris compte 58 076 colis alimentaires effectivement remis le samedi dans les restaurants solidaires pour couvrir le dimanche en 2016, distincts des repas servis sur place. L’audit signale les limites du comptage manuel."
+  },
+  {
+    "id": "ctcd:59D",
+    "annee": 2023,
+    "operation": "paniers-nord-solidaires-2023",
+    "titre": "Paniers Nord solidaires pour les familles",
+    "quantite": 27534,
+    "source": "Département du Nord, rapport de développement durable 2024, année de référence 2023, p. 18–19",
+    "url": "https://info.lenord.fr/upload/attachments/rapport_developpement_durable_2024-65af9a24d17b1.pdf#page=11",
+    "note": "Le Département a organisé le programme avec SOLAAL et la chambre d’agriculture. Les points communaux, CCAS et associatifs ont remis 27 534 paniers. Ne pas ajouter les remises locales qui font partie du même programme, ni assimiler les volumes prévus ou livrés aux points de distribution aux paniers remis aux familles."
+  },
+  {
+    "id": "ctcd:973R",
+    "annee": 2021,
+    "operation": "paniers-alimentaires-etudiants-ctg-17-decembre",
+    "titre": "Paniers alimentaires aux étudiants du campus Troubiran, distribution de décembre",
+    "quantite": null,
+    "source": "Collectivité territoriale de Guyane, compte rendu du 21 décembre 2021",
+    "url": "https://www.ctguyane.fr/dispositif-territorial-daide-alimentaire-aux-etudiants-distribution-de-200-paniers-repas-campus-troubiran/",
+    "note": "Le 17 décembre 2021, au moins 200 paniers de repas et produits de première nécessité ont été distribués aux étudiants. La Collectivité a organisé la remise avec l’Université de Guyane et le CROUS à Cayenne ; cette remise est distincte de celle du 17 mai."
+  },
+  {
+    "id": "ctcd:80D",
+    "annee": 2024,
+    "operation": "paniers-solidaires-juin",
+    "titre": "Paniers solidaires de la Somme en juin 2024",
+    "quantite": 19393,
+    "source": "Rapport d’activité 2024 du Département de la Somme, page 59",
+    "url": "https://www.somme.fr/wp-content/uploads/2019/07/rapport-activite-2024.pdf#page=59",
+    "note": "Le bilan confirme 19 393 paniers solidaires distribués en juin, intégralement financés par le Département, avec des produits de 23 producteurs de la Somme et des associations partenaires assurant les remises. Ne pas reprendre le chiffre rond de 20 000 de l’annonce de lancement."
+  },
+  {
+    "id": "ctcd:66D",
+    "annee": 2020,
+    "operation": "colis-alimentaires-premier-confinement",
+    "titre": "Colis alimentaires d’urgence pendant le premier confinement",
+    "quantite": null,
+    "source": "Journal du Département des Pyrénées-Orientales n° 9, juin 2020, page 3",
+    "url": "https://www.ledepartement66.fr/wp-content/uploads/2020/01/JournalDep-n9-250620-1.pdf#page=3",
+    "note": "Le Département atteste une distribution de colis alimentaires avec le Secours populaire pendant la crise sanitaire, ayant aidé 430 familles. Le rapport ne donne pas le nombre de colis. Ne pas confondre avec les 1 300 aides d’urgence citées à part."
+  },
+  {
+    "id": "reg:11",
+    "annee": 2024,
+    "operation": "paniers-ifsi-ifas-hopital-novo-decembre",
+    "titre": "Paniers alimentaires aux étudiants des instituts de l’Hôpital NOVO",
+    "quantite": 480,
+    "source": "Hôpital NOVO, publication institutionnelle sur les distributions de décembre 2024",
+    "url": "https://fr.linkedin.com/posts/hopitalnovo95_op%C3%A9ration-aide-alimentaire-mieux-se-activity-7275559268563451904-jsXx",
+    "note": "La Région Île-de-France a organisé l’action ; Croix-Rouge Insertion–APPRO 77 a approvisionné, acheminé et distribué 300 paniers à Pontoise le 11 décembre et 180 à Beaumont-sur-Oise le 13 décembre. Le total de 480 vaut uniquement pour ces deux sites, pas pour l’ensemble du programme régional. Ne pas l’attribuer aux deux communes."
+  },
+  {
+    "id": "ctcd:971D",
+    "annee": 2022,
+    "operation": "urgence-inondations-avril",
+    "titre": "Colis alimentaires après les inondations d’avril 2022",
+    "quantite": null,
+    "source": "Conseil départemental de la Guadeloupe, communiqué du 4 mai 2022",
+    "url": "https://www.cg971.fr/guy-losbar-reclame-letat-de-catastrophe-naturelle-et-la-tenue-dune-table-ronde-sur-la-prevention-des-risques-dinondation/",
+    "note": "Le Département atteste avoir distribué des colis alimentaires de première nécessité après les inondations des 29 et 30 avril. Il a aussi distribué de l’eau, distincte des colis. Le nombre de colis n’est pas publié."
+  },
+  {
+    "id": "ctcd:974D",
+    "annee": 2021,
+    "operation": "bann-frui-ek-legim-colleges",
+    "titre": "Paniers de fruits et légumes dans six collèges",
+    "quantite": null,
+    "source": "Département de La Réunion, Rendez-vous Citoyen n° 27, décembre 2021, p. 13",
+    "url": "https://www.departement974.fr/sites/default/files/2022-01/rendez-vous-citoyen-num27-decembre2021.pdf#page=13",
+    "note": "Le bilan départemental fait état de près de 4 000 paniers de fruits et légumes locaux remis gratuitement aux élèves de six collèges en septembre et octobre 2021, à l’initiative du Département et en partenariat avec la Chambre d’agriculture. Les collèges sont des lieux de remise, pas des organisateurs municipaux. Ce bilan n’inclut aucun total annoncé pour un autre volet."
+  },
+  {
+    "id": "siren:200012979",
+    "annee": 2023,
+    "operation": "aide-alimentaire-carte-a-decembre",
+    "titre": "Paniers alimentaires aux titulaires de la carte A",
+    "quantite": 4372,
+    "source": "Province des Îles Loyauté, rapport d’activité 2023, p. 28",
+    "url": "https://fliphtml5.com/vxcep/ggqw/RAPPORT_D%26%2339%3BACTIVITE%CC%81_PIL_2023/28/",
+    "note": "Le bilan provincial de décembre 2023 dénombre 2 022 paniers remis à Lifou, 1 385 à Maré et 965 à Ouvéa, soit 4 372. Le dispositif de lutte contre l’inflation est mis en œuvre par la Province grâce à une aide de l’État. Les trois îles sont des lieux de distribution, non trois opérations municipales."
+  },
+  {
+    "id": "reg:11",
+    "annee": 2025,
+    "operation": "paniers-alimentaires-bois-darcy-26-novembre",
+    "titre": "Paniers alimentaires remis à Bois d’Arcy",
+    "quantite": null,
+    "source": "Bois d’Arcy le magazine, n° 34, janvier 2026, p. 3",
+    "url": "https://www.boisdarcy.fr/iso_upload/2026-01-janv-N34-WEB.pdf#page=4",
+    "note": "La Région Île-de-France a porté l’opération du 26 novembre 2025, avec l’appui des Restos du Cœur et la mobilisation des bénévoles du CCAS. Près de 350 paniers de produits alimentaires ont été remis aux familles et personnes en difficulté, à la maison des associations Lino-Ventura. Le nombre exact n’est pas publié. Ce bilan local ne doit pas être ajouté à un éventuel bilan régional qui l’inclurait."
+  },
+  {
+    "id": "ctcd:84D",
+    "annee": 2023,
+    "operation": "paniers-solidaires-jeunes",
+    "titre": "Paniers solidaires de fruits et légumes pour les jeunes",
+    "quantite": 3120,
+    "source": "Département de Vaucluse, rapport du développement durable, bilan 2023",
+    "url": "https://www.vaucluse.fr/fileadmin/Documents_PDF/Nos_territoires/Developpement_durable/RDD_2024/RDD_2024_bis.pdf#page=18",
+    "note": "Le Département rapporte 3 120 paniers distribués à 1 706 jeunes. Le nombre de bénéficiaires n’est pas le nombre de paniers."
+  },
+  {
+    "id": "ctcd:84D",
+    "annee": 2024,
+    "operation": "paniers-solidaires-jeunes",
+    "titre": "Paniers solidaires de fruits et légumes pour les jeunes",
+    "quantite": 4150,
+    "source": "Département de Vaucluse, rapport d’activité des services 2024, p. 100",
+    "url": "https://www.vaucluse.fr/fileadmin/Documents_PDF/Votre_Conseil_departemental/Budget/Rapport_d_activite/RAPPORT_D_ACTIVIT%C3%89_2024.pdf#page=100",
+    "note": "Le bilan départemental fait état de 4 150 paniers distribués à 3 269 jeunes. Les 830 paniers étudiants signalés ailleurs dans le rapport ne sont pas ajoutés, faute de preuve que les périmètres sont disjoints."
+  },
+  {
+    "id": "ctcd:974D",
+    "annee": 2025,
+    "operation": "paniers-solidaires-tampon-4-decembre",
+    "titre": "Paniers solidaires de fruits et légumes remis au Tampon",
+    "quantite": null,
+    "source": "Département de La Réunion, bilan du 4 décembre 2025",
+    "url": "https://www.departement974.fr/actualite/distribution-solidaire-des-paniers-de-fruits-legumes-pour-150-familles-2025-0",
+    "note": "Le SPPI départemental de l’Entre-Deux, des Trois Mares et de la Plaine des Cafres a mené l’opération au Tampon. Cent cinquante familles ont effectivement reçu des fruits, des légumes et des produits transformés locaux. Le nombre de familles n’est pas assimilé à un décompte de paniers. Le Tampon est le lieu de remise, pas l’organisateur. Pas de ciblage senior."
+  },
+  {
+    "id": "ctcd:974D",
+    "annee": 2022,
+    "operation": "plan-bien-etre-colis-gourmands-fete-des-meres",
+    "titre": "Colis gourmands du Plan Bien-être pour les résidents et les personnes accueillies",
+    "quantite": null,
+    "source": "Département de La Réunion, reportage du 27 mai 2022",
+    "url": "https://www.departement974.fr/actualite/plan-bien-etre-plus-de-3500-colis-gourmands-offerts-aux-residents-des-etablissements",
+    "note": "Le Département confirme une distribution le 27 mai auprès des 30 résidents du foyer d’accueil médicalisé d’Alice Verdin. Les colis contenaient des produits locaux. Le dispositif s’adressait aux personnes âgées et en situation de handicap. Le total de plus de 3 500 était annoncé pour l’ensemble de la tournée et ne constitue pas un bilan final. Les 30 résidents ne sont pas un décompte distinct de colis."
+  },
+  {
+    "id": "reg:01",
+    "annee": 2020,
+    "operation": "paniers-peyi-confinement-seniors",
+    "titre": "Paniers péyi de fruits et légumes livrés aux aînés",
+    "quantite": 6000,
+    "source": "Région Guadeloupe, COVID-19 : La Région à vos côtés, p. 8",
+    "url": "https://www.regionguadeloupe.fr/fileadmin/Site_Region_Guadeloupe/Mediatheque/Brochures_et_publications/COVID19_LaRegionavoscotes.pdf#page=8",
+    "note": "Bilan régional : 6 000 paniers de fruits et légumes péyi livrés à partir du 28 mars 2020 par des élus régionaux, pour des seniors de 80 ans et plus identifiés par les CCAS des 32 communes. Les 1 500 cartons de melons pour les familles ne sont pas ajoutés."
+  },
+  {
+    "id": "reg:11",
+    "annee": 2023,
+    "operation": "paniers-alimentaires-appro77-marche-regional",
+    "titre": "Paniers alimentaires du marché régional distribués par Appro 77",
+    "quantite": null,
+    "source": "Croix-Rouge Insertion Appro 77, rapport d’activité 2023, pp. 13 et 15",
+    "url": "https://downloads.ctfassets.net/ksb78y40v1oe/qgEi1tR5YVfIzGsSYQtiF/5f8976b9608e66eb0ae668c8c9537ef0/APPRO-Rapport_d_activit__-2023.pdf#page=15",
+    "note": "Près de 4 000 paniers remis en 2023 par Croix-Rouge Insertion Appro 77, prestataire mandaté par la Région, notamment dans les établissements d’enseignement supérieur et les centres sociaux. Ce bilan du prestataire ne couvre pas nécessairement les autres lots du marché régional. Il est distinct des opérations documentées pour 2020, 2024 et 2025."
+  },
+  {
+    "id": "ctcd:33D",
+    "annee": 2020,
+    "operation": "paniers-suspendus-aide-alimentaire",
+    "titre": "Paniers suspendus de produits frais remis aux associations d’aide alimentaire",
+    "quantite": 720,
+    "source": "Département de la Gironde, bilan Résilience et rapport d’activité 2020",
+    "url": "https://www.gironde.fr/linstitution/resilience-repondre-lurgence-et-preparer-lavenir",
+    "note": "Le Département de la Gironde, en partenariat avec la Chambre d’agriculture, comptabilise 720 paniers de produits frais et locaux, d’une valeur unitaire de 20 €, distribués à des associations d’aide alimentaire. Le chiffre ne représente pas des remises directement constatées auprès de 720 ménages."
+  },
+  {
+    "id": "ctcd:69M",
+    "annee": 2020,
+    "operation": "colis-etudiants-maison-des-etudiants-2020",
+    "titre": "Colis alimentaires à la Maison des étudiants",
+    "quantite": 652,
+    "source": "Métropole de Lyon, dossier de presse, février 2021, p. 3",
+    "url": "https://www.grandlyon.com/fileadmin/user_upload/media/pdf/espace-presse/dp/2021/20210225_dp_precarite_etudiante.pdf#page=3",
+    "note": "La Métropole a accueilli cinq associations partenaires à la Maison des étudiants à Lyon 7e. Le bilan enregistre 652 colis remis en novembre–décembre 2020 pour ce dispositif. Ne pas additionner aux comptes associatifs plus larges."
+  },
+  {
+    "id": "ctcd:69M",
+    "annee": 2021,
+    "operation": "colis-etudiants-maison-des-etudiants-2021",
+    "titre": "Colis alimentaires à la Maison des étudiants",
+    "quantite": null,
+    "source": "Métropole de Lyon, dossier de presse, février 2021, p. 3",
+    "url": "https://www.grandlyon.com/fileadmin/user_upload/media/pdf/espace-presse/dp/2021/20210225_dp_precarite_etudiante.pdf#page=3",
+    "note": "Plus de 1 000 colis déjà distribués début 2021 à la date du dossier du 25 février. Le chiffre de 1 000 est une borne basse, pas un total de l’année. La Métropole soutient le dispositif et accueille les associations ; ne pas additionner aux comptes associatifs plus larges."
+  },
+  {
+    "id": "ctcd:59D",
+    "annee": 2020,
+    "operation": "paniers-solidaires-covid-2020",
+    "titre": "Paniers solidaires de produits locaux pendant les confinements",
+    "quantite": null,
+    "source": "Département du Nord, Nord Info, 10 décembre 2020",
+    "url": "https://info.lenord.fr/solidarite--plus-de-38-000-colis-alimentaires-distribues-dans-le-nord?archive=0",
+    "note": "Remises de produits locaux en 2020 et au printemps 2021 attestées par Nord Info, distinctes de 2023 en ligne. En avril 2021, 10 000 familles bénéficiaires, pas 10 000 colis. En décembre 2020, le chiffre >38 000 figure au titre alors que certaines distributions sont encore prévues ; pas de total final retenu."
+  },
+  {
+    "id": "ctcd:59D",
+    "annee": 2021,
+    "operation": "paniers-solidaires-covid-printemps-2021",
+    "titre": "Paniers solidaires de produits locaux au printemps",
+    "quantite": null,
+    "source": "Département du Nord, Nord Info, 30 avril 2021",
+    "url": "https://info.lenord.fr/distribution-de-paniers-solidaires-a-douai?archive=0",
+    "note": "Le Département a lancé l’opération avec la Chambre d’agriculture ; communes, CCAS et associations ont assuré les remises. 10 000 familles bénéficiaires, sans total de colis isolé dans ce bilan. Les 200 annoncés à Douai ne constituent pas un décompte définitif à part."
+  },
+  {
+    "id": "ctcd:974D",
+    "annee": 2020,
+    "operation": "pacte-covid-paniers-fraicheur",
+    "titre": "Paniers de fruits et légumes du Pacte de solidarité",
+    "quantite": null,
+    "source": "Département de La Réunion, reportage sur les livraisons du printemps 2020",
+    "url": "https://www.departement974.fr/actualite/pacte-de-solidarite-durgence-sociale-sarah-grondin-accueillante-familiale-recoit-son",
+    "note": "Département, Poste, CCAS et associations : livraison de paniers de fruits et légumes avérée au printemps 2020. Les 15 000 par semaine décrivent un rythme et les 57 000 l’objet de la convention ; ni l’un ni l’autre n’est un total final constaté. Programme distinct du goûter ou colis festif et de la distribution en collèges."
+  },
+  {
+    "id": "siren:200012656",
+    "annee": 2023,
+    "operation": "aide-alimentaire-reversee-2023",
+    "titre": "Colis alimentaires remis par les associations, aide reversée par la Province Nord",
+    "quantite": 2000,
+    "source": "Province Nord, rapport d’activité 2023, p. 20 du PDF",
+    "url": "https://www.province-nord.nc/sites/default/files/parution/rapport-activites-pnord-2023.pdf#page=20",
+    "note": "Rapport 2023 : la Province a reversé l’aide reçue de l’État fin 2022 ; cinq associations ont remis 2 000 colis alimentaires en 2023, distincts des bons et colis d’hygiène. Ne pas imputer ces distributions à la crise de 2024 ni aux communes sans ventilation."
+  },
+  {
+    "id": "reg:75",
+    "annee": 2021,
+    "operation": "paniers-alimentaires-et-hygiene-rebond-jeunesse",
+    "titre": "Paniers alimentaires et d’hygiène remis aux jeunes",
+    "quantite": 90000,
+    "source": "Région Nouvelle-Aquitaine, Commission permanente du 17 février 2022",
+    "url": "https://www.nouvelle-aquitaine.fr/linstitution/le-conseil-regional/les-commissions-permanentes/commission-permanente-du-17-fevrier-2022",
+    "note": "Commission de février 2022 : le plan Jeunesse 2021, adopté le 18 décembre 2020, a accompagné 90 000 remises de paniers alimentaires et d’hygiène aux 15–30 ans en situation de précarité, via les associations. Le chiffre de 25 000 évoqué en 2020 était prévisionnel, pas à additionner."
+  },
+  {
+    "id": "ctcd:973R",
+    "annee": 2020,
+    "operation": "paniers-familles-association-franco-dominicaine",
+    "titre": "Paniers alimentaires remis à l’Association franco-dominicaine",
+    "quantite": null,
+    "source": "Collectivité territoriale de Guyane, communiqué du 5 juin 2020",
+    "url": "https://www.ctguyane.fr/remise-de-paniers-alimentaires-a-lassociation-franco-dominicaine-de-guyane-afdg/",
+    "note": "La CTG confirme directement la remise de paniers à l’Association franco-dominicaine le 5 juin 2020, pour des familles en difficulté. Aucun nombre ni remise finale aux ménages décomptée, distinct du volet étudiant 2021. Aucun bilan nouveau 2023–2024."
+  },
+  {
+    "id": "ctcd:973R",
+    "annee": 2020,
+    "operation": "paniers-covid-roura-favard-2-mai",
+    "titre": "Paniers de solidarité aux habitants du bourg et de Favard à Roura",
+    "quantite": null,
+    "source": "Collectivité territoriale de Guyane, compte rendu du 2 mai 2020",
+    "url": "https://www.ctguyane.fr/covid19-solidarite-des-denrees-alimentaires-distribuees-aux-habitants-de-la-commune-de-roura-par-la-collectivite-territoriale-de-guyane/",
+    "note": "Le 2 mai 2020 la CTG a remis des paniers au bourg et au village Favard de Roura (600 kg de denrées, pas un nombre de paniers). Sous-ensemble local : ne pas ajouter le bilan inter-acteurs de 17 000 colis préparés. Distinct de la remise du 5 juin à l’Association franco-dominicaine."
+  },
+  {
+    "id": "ctcd:84D",
+    "annee": 2021,
+    "operation": "consommez-le-vaucluse-jeunes-octobre-2020-juin-2021",
+    "titre": "Paniers solidaires de produits agricoles locaux remis aux jeunes",
+    "quantite": 4497,
+    "source": "Département de Vaucluse, rapport développement durable 2021, p. 28 du PDF",
+    "url": "https://www.vaucluse.fr/fileadmin/Documents_PDF/Nos_territoires/Developpement_durable/2022/Rapport_Developpement_Durable_2021.pdf#page=28",
+    "note": "Le Département atteste 4 497 paniers gratuits de produits agricoles locaux distribués sur neuf points, à 1 957 jeunes de 16 à 25 ans en situation de précarité, d’octobre 2020 à juin 2021. L’opération est rattachée à l’année de clôture ; ne pas créer une deuxième ligne 2020 et ne pas additionner le financement distinct de la Banque alimentaire. Les éditions 2023 et 2024 sont distinctes."
+  },
+  {
+    "id": "ctcd:22D",
+    "annee": 2021,
+    "operation": "colis-a-domicile-tregueux-saint-brieuc",
+    "titre": "Colis alimentaires à domicile dans le canton de Trégueux et à Saint-Brieuc, en partenariat",
+    "quantite": null,
+    "source": "Département des Côtes-d’Armor, rapport annuel de développement durable 2021, p. 32",
+    "url": "https://cotesdarmor.fr/sites/default/files/2021-12/Rapport_annuel_DD_12_2021_web.pdf#page=32",
+    "note": "Les travailleurs sociaux de la Maison du Département repéraient les ménages et prescrivaient le service. Les Restos du Cœur préparaient les colis hebdomadaires et le Secours catholique coordonnait et livrait. Expérimentation pérennisée dans le canton de Trégueux puis étendue à Saint-Brieuc à l’automne 2021. Pas de total ni de ventilation communale ; ne compter qu’une fois."
+  },
+  {
+    "id": "ctcd:48D",
+    "annee": 2021,
+    "operation": "paniers-solidaires-cocagne-msa-ccss",
+    "titre": "Paniers de produits frais remis avec le Jardin de Cocagne en Lozère",
+    "quantite": null,
+    "source": "Département de la Lozère, commission permanente de février 2022, rapport n°300, p. 144 du PDF",
+    "url": "https://recherche.lozere.fr/raa/deliberation/2022/22_02_14_deliberations_cp.pdf#page=144",
+    "note": "Le bilan départemental fait état de près de 900 paniers distribués en 2021. Les travailleurs sociaux du Département et de la MSA identifient les familles ; MSA et CCSS financent, le Jardin de Cocagne fournit les produits, et les associations participent à la remise. Une seule opération partenariale dans les secteurs de Marvejols, La Canourgue et Mende. L’objectif de 1 000 paniers au premier semestre 2022 est distinct et ne constitue pas un bilan."
+  },
+  {
+    "id": "ctcd:54D",
+    "annee": 2022,
+    "operation": "colis-alimentaires-transboulot-pays-haut",
+    "titre": "Colis alimentaires remis par l’épicerie itinérante de Trans’Boulot dans le Pays-Haut",
+    "quantite": null,
+    "source": "Département de Meurthe-et-Moselle, magazine n°79, avril 2022, p. 22",
+    "url": "https://www.meurthe-et-moselle.fr/sites/default/files/media/downloads/mag_79.pdf#page=22",
+    "note": "Trans’Boulot prépare et livre des colis alimentaires et d’hygiène à domicile ou en point de distribution depuis octobre 2021. Les bénéficiaires sont orientés par les travailleurs sociaux du Département ou les mairies. Le Département soutient l’opération et mentionne 10 000 € de subvention versée en 2022 dans le bilan financier. Les 210 personnes et familles recensées par le reportage ne forment pas un décompte de colis. Ne pas dupliquer par commune ni ajouter les colis d’urgence de Longwy en 2020."
+  },
+  {
+    "id": "ctcd:95D",
+    "annee": 2021,
+    "operation": "colis-alimentaires-etudiants-foyers-cergy-argenteuil",
+    "titre": "Colis alimentaires remis aux étudiants en foyers à Cergy et Argenteuil",
+    "quantite": null,
+    "source": "Département du Val-d’Oise, communiqué du 16 avril 2021, rubrique Aide alimentaire aux familles et étudiants",
+    "url": "https://www.valdoise.fr/actualite/1522/175-covid-19-continuite-pedagogique-et-protection-des-plus-fragiles.htm",
+    "note": "Les Restos du Cœur livraient 80 colis alimentaires et d’hygiène par semaine aux étudiants de foyers à Cergy et à Argenteuil grâce à une aide exceptionnelle du Département. Le chiffre est une cadence hebdomadaire, pas un volume cumulé. Ne pas le multiplier sans connaître la période ni dupliquer par commune. Les 18 000 repas déjà distribués par la cuisine centrale constituent une action distincte."
+  },
+  {
+    "id": "ctcd:13D",
+    "annee": 2020,
+    "operation": "distribution-colis-avec-croix-rouge-crise-sanitaire",
+    "titre": "Distribution de colis alimentaires avec la Croix-Rouge pendant la crise sanitaire",
+    "quantite": null,
+    "source": "Rapport d’activité 2020 du Département des Bouches-du-Rhône, PDF page 39",
+    "url": "https://departement13.fr/sites/default/files/media/downloads/cd13_rapport_activite_2020.pdf#page=39",
+    "note": "Le rapport décrit une action coordonnée avec la Croix-Rouge : livraison à domicile de paniers-repas et de produits de première nécessité aux personnes en situation de précarité, avec le soutien logistique des agents des Maisons du Bel Âge. Des agents volontaires ont pris part à la distribution de colis. Aucun total ou détail communal. Ne pas confondre avec les chèques alimentaires, les colis de Noël des Maisons du Bel Âge ou les 30 000 paniers solidaires de la Métropole."
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Florange",
+    "code": "57221",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "CCAS de Florange",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits auprès du CCAS ayant choisi le colis plutôt que le repas",
+    "note": "Le magazine municipal confirme que le CCAS a distribué plus de 1 120 colis gourmands à Noël 2024, sur deux jours. Nombre exact non publié.",
+    "sources": [
+      {
+        "url": "https://florange.fr/wp-content/uploads/2025/09/Flo-Mag-Novembre_Fevrier-2025_compressed.pdf#page=10",
+        "title": "Flo’Mag, nov. 2024–févr. 2025, p. 10",
+        "publisher": "Ville de Florange",
+        "date": "2025-02",
+        "locator": "Bilan municipal : remises réelles, public et caractère gourmand."
+      }
+    ],
+    "canalRecherche": "Magazine municipal"
+  },
+  {
+    "city": "Présentevillers",
+    "code": "25469",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Présentevillers",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 133,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le CCAS a distribué 133 colis de douceurs aux aînés en décembre 2020. L’article montre la préparation de la tournée et indique la quantité distribuée.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2020/12/17/noel-2020-en-mode-gaterie-pour-les-aines",
+        "title": "Noël 2020 en mode « gâterie » pour les aînés",
+        "publisher": "L’Est Républicain",
+        "date": "2020-12-17",
+        "locator": "Reportage local : 133 colis distribués, explicitement gourmands."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Taillecourt",
+    "code": "25555",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Taillecourt",
+    "title": "Colis-repas gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le reportage de décembre 2020 montre la remise des colis-repas de fête du CCAS aux aînés. Aucun total visible dans le texte accessible.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2020/12/17/le-ccas-invite-les-seniors-de-la-commune-a-retirer-le-repas-de-fin-d-annee",
+        "title": "Le CCAS invite les Séniors de la commune à retirer le repas de fin d’année",
+        "publisher": "L’Est Républicain",
+        "date": "2020-12-17",
+        "locator": "Reportage et légende de la photo : remise effective de colis-repas gourmands."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Charantonnay",
+    "code": "38081",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Charantonnay",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ayant choisi le colis",
+    "note": "Le reportage confirme que des aînés ont effectivement retiré leurs colis confectionnés par l’épicerie Les Grands Gourmands. Le procès-verbal municipal d’octobre 2022 confirme le fournisseur et le dispositif. Total des remises non publié ; les 80 convives du repas sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2022/12/13/des-colis-et-un-repas-de-noel-pour-les-aines",
+        "title": "Des colis et un repas de Noël pour les aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2022-12-13",
+        "locator": "Retraits constatés d’un colis confectionné par une épicerie, fournisseur confirmé au PV communal n°06/2022."
+      }
+    ],
+    "canalRecherche": "Presse locale et PV municipal"
+  },
+  {
+    "city": "Antony",
+    "code": "92002",
+    "dept": "92",
+    "region": "Île-de-France",
+    "org": "CCAS d’Antony",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 4400,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés antoniens",
+    "note": "Le magazine municipal de janvier 2026 fait le bilan de Noël 2025 et chiffre à 4 400 les coffrets gourmands distribués aux seniors. Il cite aussi deux EHPAD sans ventilation des quantités : aucun ajout au total.",
+    "sources": [
+      {
+        "url": "https://www.ville-antony.fr/images/Actualite/2026/JANVIER/WEB_15900-MEP-ANTONY-416.pdf#page=7",
+        "title": "Vivre à Antony n°416, janvier 2026, p. 7",
+        "publisher": "Ville d’Antony",
+        "date": "2026-01",
+        "locator": "Bilan municipal de décembre 2025 ; chiffre de remises, pas de commande ni de bénéficiaires."
+      }
+    ],
+    "canalRecherche": "Magazine municipal"
+  }
+]

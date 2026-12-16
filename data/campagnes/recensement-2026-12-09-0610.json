@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Pomérols",
+    "code": "34207",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "Ville de Pomérols",
+    "title": "Paniers de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bulletin municipal de mars 2021 relate les remises de fin d’année 2020, en remplacement du repas des aînés. Il ne chiffre pas les paniers.",
+    "sources": [
+      {
+        "url": "https://www.ville-pomerols.fr/wp-content/uploads/2023/08/Telechargement-03-2021.pdf#page=11",
+        "title": "Bulletin municipal de Pomérols, mars 2021, p. 11",
+        "publisher": "Ville de Pomérols",
+        "date": "2021-03",
+        "locator": "La commune confirme avoir distribué aux aînés des paniers garnis de produits du terroir à déguster."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Oudon",
+    "code": "44115",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Ville d’Oudon et commission solidarités",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés nés avant 1950 ; action distincte à l’EHPAD.",
+    "note": "Le bulletin recense 342 seniors et 255 foyers visités, non un total de colis. Une remise distincte concerne 64 résidents d’EHPAD, avec des chocolats et d’autres cadeaux.",
+    "sources": [
+      {
+        "url": "https://www.oudon.fr/fileadmin/OUDON/OudonMAG3-HD.pdf#page=21",
+        "title": "Oudon Mag’ n° 3, janvier 2023, p. 21",
+        "publisher": "Ville d’Oudon",
+        "date": "2023-01",
+        "locator": "Le magazine municipal confirme les remises en décembre 2022 par les élus, au domicile et en EHPAD."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Romain-le-Puy",
+    "code": "42285",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Romain-le-Puy",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 370,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus qui n’ont pas participé au repas des aînés.",
+    "note": "370 coffrets alimentaires remis. Les pochettes de bien-être offertes en EHPAD sont une opération distincte, non comptée.",
+    "sources": [
+      {
+        "url": "https://www.saintromainlepuy.fr/wp-content/uploads/2025/03/qkq1kwum33o5z.pdf#page=3",
+        "title": "Le Petit Saint-Romanais n° 13, février 2025, p. 3",
+        "publisher": "Ville de Saint-Romain-le-Puy",
+        "date": "2025-02",
+        "locator": "Le bulletin confirme 370 remises de colis alimentaires pour les fêtes 2024 et précise leur contenu."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Charnod",
+    "code": "39111",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Ville de Charnod",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Charnod.",
+    "note": "Remises le 22 décembre par la mairie. Le nombre remis n’est pas indiqué dans la partie accessible.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/encadres/2024/12/26/les-aines-ont-recu-leurs-colis-gourmands-de-noel",
+        "title": "Les aînés ont reçu leurs colis gourmands de Noël",
+        "publisher": "Le Progrès",
+        "date": "2024-12-26",
+        "locator": "Le reportage atteste la distribution par la municipalité le dimanche 22 décembre 2024."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Montauban-de-Bretagne",
+    "code": "35184",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "Ville de Montauban-de-Bretagne et CCAS",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés nés avant le 31 décembre 1942 et absents au repas communal.",
+    "note": "Le bilan recense 129 personnes seules et 52 couples destinataires, sans total de colis annoncé en tant que tel. Le bulletin Montal Info n° 30 d’août 2024 précise la nature gourmande des colis. Les 218 convives sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.montauban-de-bretagne.fr/medias/2025/02/Rapport-dactivite-Montauban-de-Bretagne-2024-VD-Interactif.pdf#page=14",
+        "title": "Rapport d’activité 2024, section Centre communal d’action sociale",
+        "publisher": "Ville de Montauban-de-Bretagne",
+        "date": "2025-02",
+        "locator": "Le rapport municipal confirme des colis remis par les élus aux aînés absents au repas, après l’annonce municipale de décembre."
+      }
+    ],
+    "canalRecherche": "Rapport d’activité"
+  }
+]

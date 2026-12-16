@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Mehun-sur-Yèvre",
+    "code": "18141",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Mehun-sur-Yèvre",
+    "title": "Colis gourmands de Noël aux aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 292,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans non imposables",
+    "note": "Le magazine municipal relate le passage des élus du CCAS auprès de 292 Mehunois pour remettre leur colis, avec un repas festif composé notamment d’une terrine, d’un plat cuisiné et de biscuits.",
+    "sources": [
+      {
+        "url": "https://www.ville-mehun-sur-yevre.fr/sites/default/files/mehunmag53.pdf#page=19",
+        "title": "Mehun Mag n° 53, décembre 2014",
+        "publisher": "Commune de Mehun-sur-Yèvre",
+        "date": "2014-12",
+        "locator": "p. 19, « Remise des colis de Noël » : la tournée du 15 décembre est attestée et le contenu précisé."
+      }
+    ],
+    "canalRecherche": "Archives municipales – domaine de l’annuaire Service Public"
+  },
+  {
+    "city": "Saint-Michel-sur-Orge",
+    "code": "91570",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Ville et CCAS de Saint-Michel-sur-Orge",
+    "title": "Colis gourmands de fin d’année aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés indisponibles ou ne pouvant se déplacer pour le banquet",
+    "note": "Le bulletin municipal confirme les remises à la Maison des Seniors et les livraisons à domicile. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://d2kcdqtizn4ncp.cloudfront.net/wp-content/uploads/2025/12/SMMV_janvier_2026_web.pdf#page=26",
+        "title": "Saint-Michel, ma ville, janvier 2026",
+        "publisher": "Commune de Saint-Michel-sur-Orge",
+        "date": "2026-01",
+        "locator": "Retour en images, banquet de fin d’année 2025 et colis effectivement remis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal – recherche complémentaire"
+  },
+  {
+    "city": "Gradignan",
+    "code": "33192",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Gradignan",
+    "title": "Colis gourmands solidaires de fin d’année",
+    "year": 2020,
+    "family": "festif-solidaire",
+    "stage": "distribue",
+    "q": 500,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes isolées ou âgées et étudiants",
+    "note": "La commune indique près de 500 colis gourmands remis par l’intermédiaire du CCAS. Le bilan ne ventile pas par public. Les cadeaux des enfants et les colis préparés par une école ne sont pas ajoutés.",
+    "sources": [
+      {
+        "url": "https://www.gradignan.fr/fileadmin/medias/Publications/2021/Ensemble/Ensemble_300_web_01.pdf#page=4",
+        "title": "Ensemble n° 300, retour sur les fêtes",
+        "publisher": "Commune de Gradignan",
+        "date": "2021",
+        "locator": "p. 4 : « Des opérations solidaires pour les plus isolés », près de 500 remis durant les fêtes."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal – recherche complémentaire"
+  },
+  {
+    "city": "Mesnil-Roc'h",
+    "code": "35308",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "CCAS de Mesnil-Roc’h",
+    "title": "Colis de Noël alimentaires aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 200,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus",
+    "note": "200 colis préparés et distribués entre le 17 et le 23 décembre. La formule individuelle comprenait notamment terrines, vin, café, biscuits et chocolats ; les couples recevaient un coffret distinct.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/mesnil-mag-bonne-annee-2022-mairie-de-mesnil-roc-h-6831333",
+        "title": "Mesnil’Mag, janvier à mars 2022",
+        "publisher": "Commune de Mesnil-Roc’h",
+        "date": "2022-01",
+        "locator": "p. 13, rétrospective du CCAS : 200 colis remis par les élus, dates et contenu."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal – recherche complémentaire"
+  },
+  {
+    "city": "Bron",
+    "code": "69029",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville et CCAS de Bron",
+    "title": "Colis gourmands de Noël aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 4000,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "L’article d’origine confirme 4 000 colis gourmands remis le 13 décembre 2024. Un extrait d’archive affiche 400, contrairement au titre et au texte de l’article direct.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2024/12/15/400-colis-gourmands-ont-ete-distribues-aux-seniors",
+        "title": "Bron : 4 000 colis gourmands ont été distribués aux seniors",
+        "publisher": "Le Progrès",
+        "date": "2024-12-15",
+        "locator": "Titre et ouverture de l’article d’origine : 4 000 colis remis le 13 décembre."
+      }
+    ],
+    "canalRecherche": "Presse locale – recherche complémentaire"
+  }
+]

@@ -1,0 +1,188 @@
+[
+  {
+    "city": "La Roche-Blanche",
+    "code": "63302",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de La Roche-Blanche (Puy-de-Dôme)",
+    "title": "Colis gourmands des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés optant pour le colis plutôt que le repas",
+    "note": "Plus d’une centaine distribués au début de 2025 ; pas de décompte exact. Environ 140 convives au repas séparé.",
+    "sources": [
+      {
+        "url": "https://www.mairie-larocheblanche.fr/app/uploads/2026/02/BM-Annee-2025.pdf#page=9",
+        "title": "Bulletin municipal, bilan 2025",
+        "publisher": "Commune de La Roche-Blanche",
+        "date": null,
+        "locator": "Rubrique « Plaisirs partagés » : colis artisanaux et locaux effectivement distribués."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "La Charmée",
+    "code": "71102",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de La Charmée",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Retraits réalisés le 5 décembre 2020 à la salle polyvalente. Le bulletin ne donne aucun volume.",
+    "sources": [
+      {
+        "url": "https://www.lacharmee.fr/static/e82a63595359da8acf95b28622b911ed/bulletin-83-janvier--21.pdf#page=2",
+        "title": "Bulletin municipal n°83, janvier 2021",
+        "publisher": "Commune de La Charmée",
+        "date": null,
+        "locator": "Rubrique « Noël avant l’heure pour nos aînés » : retraits effectifs de colis de produits locaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Martin-Belle-Roche",
+    "code": "71448",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Saint-Martin-Belle-Roche",
+    "title": "Colis de Noël du CCAS",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 181,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés, dont résidents de maison de retraite",
+    "note": "Le bilan compte 89 colis duo, 86 uno et 6 remis en maison de retraite. Tournées à partir du 5 décembre.",
+    "sources": [
+      {
+        "url": "https://www.saintmartinbelleroche.fr/iso_album/compte_rendu_ccas_du_16_fevrier_2021.pdf#page=2",
+        "title": "Compte rendu du CCAS, bilan des colis 2020",
+        "publisher": "CCAS de Saint-Martin-Belle-Roche",
+        "date": "2021-02-16",
+        "locator": "Point 4 : les trois catégories sont comptées comme distribuées, total 181."
+      }
+    ],
+    "canalRecherche": "procès-verbal"
+  },
+  {
+    "city": "Saint-Martin-Belle-Roche",
+    "code": "71448",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Saint-Martin-Belle-Roche",
+    "title": "Colis de Noël du CCAS",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Le 8 décembre 2025, le CCAS indique que la distribution a commencé. Les 190 colis sont ceux de la campagne ; le PV ne donne pas le total final remis.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/4fea1387287a9fbf8450e19edf903992",
+        "title": "Compte rendu du conseil municipal du 8 décembre 2025",
+        "publisher": "Commune de Saint-Martin-Belle-Roche",
+        "date": "2025-12-08",
+        "locator": "Rubrique CCAS : distribution déjà commencée à la date du conseil."
+      }
+    ],
+    "canalRecherche": "procès-verbal"
+  },
+  {
+    "city": "Saint-Georges-de-Mons",
+    "code": "63349",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Georges-de-Mons",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 156,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 80 ans",
+    "note": "Remises à domicile ou à l’EHPAD. Les collectes de la banque alimentaire sont distinctes.",
+    "sources": [
+      {
+        "url": "https://www.ville-st-georges-de-mons.fr/userfile/fichier-telechargement/1650369123-bulletinm-stgeorges-2021-hd.pdf#page=11",
+        "title": "Bulletin municipal 2021, action sociale",
+        "publisher": "Commune de Saint-Georges-de-Mons",
+        "date": null,
+        "locator": "Rubrique « Colis de Noël » : 156 colis de gourmandises distribués."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Simon",
+    "code": "15215",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Simon (Cantal)",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés, à domicile ou en maison de retraite",
+    "note": "Un peu plus de 100 colis distribués. Quantité finale exacte non indiquée.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/2a6ffb9cfcb195350e51e9a88a4a24f4",
+        "title": "Bulletin municipal, vie sociale",
+        "publisher": "Commune de Saint-Simon",
+        "date": null,
+        "locator": "Page 17 : bilan 2021 des visites et remises de colis confectionnés par une épicerie locale."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

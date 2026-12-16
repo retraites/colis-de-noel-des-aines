@@ -1,0 +1,603 @@
+[
+  {
+    "city": "Roubaix",
+    "code": "59512",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Roubaix",
+    "title": "Colis gourmand de Noël des seniors",
+    "year": 2021,
+    "family": "festif",
+    "stage": "annonce",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Roubaisiens de 70 ans et plus, sans condition de ressources. Inscription automatique pour certains usagers et résidents des services du CCAS.",
+    "note": "Les réservations se terminaient le 15 octobre. La livraison était prévue à domicile. Le chèque cadeau était une autre option.",
+    "sources": [
+      {
+        "url": "https://www.roubaixxl.fr/colis-noel-reservation/",
+        "title": "RoubaixXL, réservation du colis de Noël",
+        "publisher": "Commune de Roubaix",
+        "date": "2021-10-11",
+        "locator": "Conditions, inscriptions et livraison à domicile."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Paulmy",
+    "code": "37181",
+    "dept": "37",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Paulmy",
+    "title": "Colis alimentaires des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 41,
+    "approx": false,
+    "amount": 1283.7,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus.",
+    "note": "La commune recense 26 colis pour une personne et 15 pour deux. Le bilan explique la variation de dépense par la facturation de certaines denrées et la composition des colis doubles.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/608cb8194c3e1a1f22871692581caba6",
+        "title": "Conseil municipal du 12 février 2024",
+        "publisher": "Commune de Paulmy",
+        "date": "2024-02-12",
+        "locator": "Bilan de l’opération 2023, détail des deux formats et dépense totale."
+      }
+    ],
+    "canalRecherche": "délibération municipale"
+  },
+  {
+    "city": "Thauvenay",
+    "code": "18262",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Thauvenay",
+    "title": "Colis festifs de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "prepare",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 65 ans et plus.",
+    "note": "Le CCAS retient Esprit Gourmet pour deux formats. La décision fixe les prix, sans fournir le nombre de retraits.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/a5cda346b187c16b67d5f2fa8cb5fcba",
+        "title": "Conseil d’administration du CCAS du 23 septembre 2024",
+        "publisher": "CCAS de Thauvenay",
+        "date": "2024-09-23",
+        "locator": "Délibération 2024_C_06, choix du fournisseur et tarifs TTC."
+      }
+    ],
+    "canalRecherche": "délibération municipale",
+    "tarifs": [
+      {
+        "format": "Individuel",
+        "montant": 22.4,
+        "nature": "prix",
+        "tax": "TTC",
+        "sourceIndex": 0
+      },
+      {
+        "format": "Couple",
+        "montant": 30.65,
+        "nature": "prix",
+        "tax": "TTC",
+        "sourceIndex": 0
+      }
+    ]
+  },
+  {
+    "city": "Bracieux",
+    "code": "41025",
+    "dept": "41",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Bracieux",
+    "title": "Projet de colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "annonce",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de Bracieux de plus de 80 ans.",
+    "note": "Les montants votés sont de 26 € et 45 €. Les estimations initiales de 15 € et 30 € figurent dans les motifs de la décision. Composition et remises à confirmer.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/02715d5a123c03f4fde39930409e1556",
+        "title": "Conseil municipal du 13 novembre 2024",
+        "publisher": "Commune de Bracieux",
+        "date": "2024-11-13",
+        "locator": "Décision D 2024-11-05, montants adoptés par le conseil."
+      }
+    ],
+    "canalRecherche": "délibération municipale",
+    "tarifs": [
+      {
+        "format": "Individuel",
+        "montant": 26,
+        "nature": "budget",
+        "tax": null,
+        "sourceIndex": 0
+      },
+      {
+        "format": "Couple",
+        "montant": 45,
+        "nature": "budget",
+        "tax": null,
+        "sourceIndex": 0
+      }
+    ]
+  },
+  {
+    "city": "Autruy-sur-Juine",
+    "code": "45015",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Autruy-sur-Juine",
+    "title": "Colis de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "prepare",
+    "q": 105,
+    "approx": false,
+    "amount": 3148.6,
+    "amountKind": "devis",
+    "tax": "TTC",
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune. Le conseil prévoit aussi des chocolats en maison de retraite.",
+    "note": "Le conseil accepte le devis de Pierre Champion pour 70 colis simples et 35 doubles. Les 140 bons d’achat et les chocolats en établissement sont distincts du devis. La délibération autorise la signature sans attester la remise.",
+    "sources": [
+      {
+        "url": "https://api-politique.pappers.fr/territoire/document/42e65ef214bf9d59a48a33caace00667/pdf#page=5",
+        "title": "Conseil municipal du 28 octobre 2026",
+        "publisher": "Commune de Autruy-sur-Juine",
+        "date": "2026-10-28",
+        "locator": "Décision 2026-51, devis de 2 900,75 € HT et 3 148,60 € TTC."
+      }
+    ],
+    "canalRecherche": "délibération municipale"
+  },
+  {
+    "city": "Libercourt",
+    "code": "62907",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Libercourt",
+    "title": "Colis de Noël des aînés à domicile",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers des aînés de Libercourt.",
+    "note": "Le bilan de février 2022 fait état de 900 foyers ayant reçu un panier de produits locaux en décembre. Le décompte porte sur les foyers.",
+    "sources": [
+      {
+        "url": "https://libercourt.fr/sites/default/files/2022-04/MaquetteLivre_ActuLibercourt.pdf#page=19",
+        "title": "ActuLibercourt, février 2022",
+        "publisher": "Commune de Libercourt",
+        "date": "2022-02",
+        "locator": "Distribution à domicile des colis de Noël, bilan des foyers bénéficiaires."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Messery",
+    "code": "74180",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Messery",
+    "title": "Paniers de Noël des seniors",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits auprès de la commune.",
+    "note": "Après l’annulation du repas, le CCAS a livré environ 60 paniers à domicile. Plus de 140 autres ont été retirés en mairie. Ces deux chiffres ne donnent pas un total exact.",
+    "sources": [
+      {
+        "url": "https://www.messery.fr/wp-content/uploads/2021/02/TDP15-Hiver2021-v1A-web.pdf#page=6",
+        "title": "Bulletin municipal de Messery, hiver 2021",
+        "publisher": "Commune de Messery",
+        "date": "2021",
+        "locator": "Distribution des colis de Noël aux seniors, produits de petits producteurs du Périgord."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Monterblanc",
+    "code": "56137",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS de Monterblanc",
+    "title": "Panier gourmand des doyens au repas des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Les deux doyens présents au repas du 30 avril.",
+    "note": "Le CCAS a offert un panier gourmand aux doyens. La source donne le nombre de convives, sans préciser combien de paniers ont été remis.",
+    "sources": [
+      {
+        "url": "https://www.monterblanc.fr/wp-content/uploads/2025/12/EXE_bulletin-Monterblanc_N10_dec2025_double_page_BD.pdf#page=21",
+        "title": "Bulletin municipal de Monterblanc n° 10",
+        "publisher": "Commune de Monterblanc",
+        "date": "2025-12",
+        "locator": "Repas des aînés du 30 avril, légende de la photographie des doyens."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Martin-le-Vieux",
+    "code": "87166",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Saint-Martin-le-Vieux",
+    "title": "Paniers garnis des aînés absents du repas",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 80 ans qui n’ont pas pu assister au repas communal.",
+    "note": "Le bulletin de juillet signale la remise de paniers gourmands aux personnes absentes. Le repas est compté séparément.",
+    "sources": [
+      {
+        "url": "https://www.saintmartinlevieux.com/upload/BM_ST_MARTIN_2025.pdf#page=6",
+        "title": "Bulletin municipal de Saint-Martin-le-Vieux, juillet 2025",
+        "publisher": "Commune de Saint-Martin-le-Vieux",
+        "date": "2025-07",
+        "locator": "Rubrique sur le repas des aînés, paragraphe consacré aux absents."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Gilles-de-Crétot",
+    "code": "76585",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune de Saint-Gilles-de-Crétot",
+    "title": "Panier gourmand des doyens au repas des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Doyens présents au repas communal du 12 octobre.",
+    "note": "La commune rapporte le cadeau gourmand aux deux doyens. Les convives du repas ne sont pas décomptés comme bénéficiaires de paniers.",
+    "sources": [
+      {
+        "url": "https://www.saint-gilles-de-cretot.fr/actualites/12-octobre-2025-Repas-des-Aines--19/",
+        "title": "Repas des aînés du 12 octobre 2025",
+        "publisher": "Commune de Saint-Gilles-de-Crétot",
+        "date": "2025-10-12",
+        "locator": "Compte rendu de la rencontre à Bolleville, remise aux doyens."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Bois-de-la-Pierre",
+    "code": "31071",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Bois-de-la-Pierre",
+    "title": "Paniers de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village visités par l’équipe municipale.",
+    "note": "La tournée a concerné 50 aînés. Le reportage décrit les paniers gourmands sans décompter les colis. La tournée des enfants est distincte.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2020/12/17/lesprit-des-fetes-bien-vivant-9262836.php",
+        "title": "Bois-de-la-Pierre, les tournées municipales de fin d’année",
+        "publisher": "La Dépêche du Midi",
+        "date": "2020-12-17",
+        "locator": "Premier paragraphe sur la tournée des aînés."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Joigny",
+    "code": "89206",
+    "dept": "89",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Joigny",
+    "title": "Colis gourmand de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "annonce",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Joviniens de 70 ans et plus ayant choisi le colis au lieu du repas. Inscription avant la fin du 31 octobre 2025.",
+    "note": "La mairie annonce deux matinées de retrait, les 29 novembre et 6 décembre 2025. Le bulletin ne donne aucun bilan des retraits.",
+    "sources": [
+      {
+        "url": "https://www.ville-joigny.fr/static/f004dffebe43f5bf12e22e6ec2744caf/doc-com-joigny-infos-155-troisieme-trimestre--25-imp.pdf#page=8",
+        "title": "Joigny Infos n° 155, troisième trimestre 2025",
+        "publisher": "Commune de Joigny",
+        "date": "2025",
+        "locator": "Page 8, rubrique seniors et coupon de choix du cadeau."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Ris-Orangis",
+    "code": "91521",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune de Ris-Orangis",
+    "title": "Colis gourmands des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "annonce",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Ris-Orangis ayant choisi le colis. Une pièce d’identité est demandée au retrait.",
+    "note": "La Ville annonce les retraits des 8 et 9 décembre 2025 au gymnase Moulin-à-Vent.",
+    "sources": [
+      {
+        "url": "https://www.mairie-ris-orangis.fr/wp-content/uploads/2025/11/Gazette-N147-web.pdf#page=4",
+        "title": "Gazette de Ris-Orangis n° 147",
+        "publisher": "Commune de Ris-Orangis",
+        "date": "2025-11",
+        "locator": "Page 4, dates et formalités de la distribution des colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lamballe-Armor",
+    "code": "22093",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune de Lamballe-Armor",
+    "title": "Colis de Noël des aînés à domicile",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 560,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 85 ans et plus selon le rappel du dispositif en conseil municipal.",
+    "note": "Le chiffre de 560 colis est donné dans une question en séance sur la distribution de 2025. La réponse rappelle le seuil d’âge et le changement de formule en 2026. La composition des colis reste à préciser.",
+    "sources": [
+      {
+        "url": "https://www.lamballe-armor.bzh/upload/espace/141/pj/69301_72146_proces_verbal_cm_28_09_26.pdf#page=35",
+        "title": "Conseil municipal du 28 septembre 2026",
+        "publisher": "Commune de Lamballe-Armor",
+        "date": "2026-09-28",
+        "locator": "Page 35, question sur les colis de Noël et réponse de la municipalité."
+      }
+    ],
+    "canalRecherche": "délibération municipale"
+  },
+  {
+    "city": "Beaurains",
+    "code": "62099",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Beaurains",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "prepare",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui ne peuvent pas participer au repas annuel.",
+    "note": "Le conseil a retenu la société Helfrich et deux tarifs selon le foyer. La délibération ne donne pas le volume effectivement remis.",
+    "sources": [
+      {
+        "url": "https://www.mairie-beaurains.fr/sites/default/files/2024-06/conseil%2012%20juin%202024.pdf#page=29",
+        "title": "Conseil municipal de Beaurains, colis des aînés 2024",
+        "publisher": "Commune de Beaurains",
+        "date": "2024-06-12",
+        "locator": "DCM_2024_06_12_14, tarifs simple et couple."
+      }
+    ],
+    "canalRecherche": "délibération municipale",
+    "tarifs": [
+      {
+        "format": "Individuel",
+        "montant": 24,
+        "nature": "prix",
+        "tax": "TTC",
+        "sourceIndex": 0
+      },
+      {
+        "format": "Couple",
+        "montant": 34.95,
+        "nature": "prix",
+        "tax": "TTC",
+        "sourceIndex": 0
+      }
+    ]
+  },
+  {
+    "city": "Beaurains",
+    "code": "62099",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Beaurains",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "prepare",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui ne peuvent pas participer au repas annuel.",
+    "note": "Le conseil valide le choix de Lou Berret et annonce un retrait le 13 décembre 2025. La délibération ne donne pas le volume effectivement remis.",
+    "sources": [
+      {
+        "url": "https://multicite-ville-beaurains-production.mgcloud.fr/sites/default/files/2025-07/Conseil%20du%20mercredi%2025%20juin%202025.pdf#page=51",
+        "title": "Conseil municipal de Beaurains, colis des aînés 2025",
+        "publisher": "Commune de Beaurains",
+        "date": "2025-06-25",
+        "locator": "DCM_2025_06_25_15, tarifs simple et couple."
+      }
+    ],
+    "canalRecherche": "délibération municipale",
+    "tarifs": [
+      {
+        "format": "Individuel",
+        "montant": 24.9,
+        "nature": "prix",
+        "tax": "TTC",
+        "sourceIndex": 0
+      },
+      {
+        "format": "Couple",
+        "montant": 34.9,
+        "nature": "prix",
+        "tax": "TTC",
+        "sourceIndex": 0
+      }
+    ]
+  },
+  {
+    "city": "Luxeuil-les-Bains",
+    "code": "70311",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Luxeuil-les-Bains",
+    "title": "Colis de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "annonce",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "75 ans pour une première inscription en 2026. Les personnes déjà inscrites conservent le bénéfice du dispositif. Choix entre colis et repas.",
+    "note": "Le conseil maintient les colis de produits locaux et la livraison sous conditions. Les 700 à 800 colis habituellement confectionnés ne constituent pas un bilan de 2026. La valeur par bénéficiaire est indicative.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/c90e923e840d3b94bab4d72605170a0e",
+        "title": "Conseil municipal du 30 juin 2026",
+        "publisher": "Commune de Luxeuil-les-Bains",
+        "date": "2026-06-30",
+        "locator": "Rapport 21, délibération 130-2026 sur les modalités d’attribution."
+      }
+    ],
+    "canalRecherche": "délibération municipale",
+    "tarifs": [
+      {
+        "format": "Par bénéficiaire",
+        "montant": 30,
+        "nature": "valeur",
+        "tax": null,
+        "sourceIndex": 0,
+        "maximum": 35
+      }
+    ]
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "city": "Capdenac",
+    "code": "46055",
+    "dept": "46",
+    "region": "Occitanie",
+    "org": "Commune de Capdenac, commission municipale d’action sociale",
+    "title": "Corbeilles gourmandes de Noël remises aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés invités par la commune.",
+    "note": "Les 15 et 16 décembre 2020, les élus ont remis des corbeilles de produits du terroir à la salle des Jardins ; des proches ont retiré certains colis. Il s’agit de Capdenac dans le Lot, distinct de Capdenac-Gare. Nombre et seuil d’âge non publiés.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2020/12/25/des-colis-pour-les-aines-9277369.php",
+        "title": "Des colis pour les aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2020-12-25",
+        "locator": "Bilan publié le 25 décembre 2020."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Sandillon",
+    "code": "45300",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Sandillon, élus municipaux",
+    "title": "Colis de Noël remis aux seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 400,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le compte rendu du 16 décembre 2025 remercie les élus pour la remise de 400 colis aux seniors. La composition et le nombre de bénéficiaires distincts ne sont pas décrits.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/b16348aea0aa5bd17f634b43e139635a",
+        "title": "Conseil municipal du 16 décembre 2025",
+        "publisher": "Commune de Sandillon",
+        "date": "2025-12-16",
+        "locator": "Questions diverses : 400 colis remis"
+      }
+    ],
+    "canalRecherche": "PV municipal reproduit sur Pappers"
+  },
+  {
+    "city": "Montillot",
+    "code": "89266",
+    "dept": "89",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Montillot",
+    "title": "Colis de saveurs de Bourgogne offert aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents du repas de fin d’année",
+    "note": "Le Montillotois décrit le repas du dimanche 5 décembre 2021 et la remise d’un colis de saveurs de Bourgogne aux aînés n’y assistant pas. Les 95 convives du repas, dont 42 aînés invités, ne sont pas le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.montillot.fr/wp-content/uploads/2022/02/montillotois-20.pdf#page=4",
+        "title": "Le Montillotois n°20",
+        "publisher": "Commune de Montillot",
+        "date": "2022-02",
+        "locator": "Page 4, Repas de fin d’année : colis offert aux absents"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Thin-le-Moutier",
+    "code": "08449",
+    "dept": "08",
+    "region": "Grand Est",
+    "org": "Commune de Thin-le-Moutier, équipe de bénévoles",
+    "title": "Colis de Noël distribués aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas choisi le repas",
+    "note": "Le site municipal confirme que les bénévoles ont distribué le 14 décembre 2024 des colis de Noël à 67 personnes absentes au repas. Pas de détail du contenu ni de décompte distinct de colis doubles.",
+    "sources": [
+      {
+        "url": "https://www.commune-thin-le-moutier-08.com/images-et-compte-rendus-evenements-2025-1.php",
+        "title": "Colis de Noël aux personnes âgées, événements du village",
+        "publisher": "Commune de Thin-le-Moutier",
+        "date": "2024-12-14",
+        "locator": "Récit de la remise du 14 décembre à 67 personnes"
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Noyers",
+    "code": "45230",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Noyers, élus municipaux",
+    "title": "Colis de Noël distribués aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le procès-verbal de mars 2023 confirme que les conseillers ont procédé à la distribution avant les fêtes de fin d’année 2022. Le nombre de colis et le contenu ne sont pas précisés.",
+    "sources": [
+      {
+        "url": "https://www.noyers.fr/userfile/fichier-telechargement/1681464581-Proces-verbal-du-Conseil-Municipal-du-16-03-23-signe.pdf#page=12",
+        "title": "Procès-verbal du conseil municipal du 16 mars 2023",
+        "publisher": "Commune de Noyers (Loiret)",
+        "date": "2023-03-16",
+        "locator": "Page 12, bilan de la remise avant les fêtes"
+      }
+    ],
+    "canalRecherche": "PV municipal"
+  },
+  {
+    "city": "Izeaux",
+    "code": "38194",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS d’Izeaux",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus inscrits sur les listes électorales ; absents du repas, résidents en EHPAD ou hospitalisés",
+    "note": "Bulletin février 2026, page imprimée 5 (PDF 6) : retraits le 5 décembre 2025 pour les absents du repas, et remises en EHPAD ou en établissement hospitalier par des bénévoles et élus. Aucun décompte ni composition.",
+    "sources": [
+      {
+        "url": "https://www.izeaux.fr/wp-content/uploads/sites/16/2026/02/Magazine-Izeaux-55-fevrier2026-web.pdf#page=6",
+        "title": "Izeaux Infos n°55, février 2026",
+        "publisher": "Commune d’Izeaux",
+        "date": "2026-02",
+        "locator": "Rubrique CCAS, p. 5 imprimée / p. 6 PDF"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

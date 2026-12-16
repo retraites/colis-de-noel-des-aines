@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Dannemarie",
+    "code": "68068",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune de Dannemarie",
+    "title": "Colis de douceurs de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan annuel raconte que les présents au spectacle du Foyer de la Culture ont pu retirer un colis de douceurs et que les autres ont bénéficié d’une tournée par les délégués de quartier. Aucun nombre n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.dannemarie.fr/wp-content/uploads/2024/05/le-lien-2023-210x230-36p.pdf?x37220=#page=10",
+        "title": "Le Lien 2023, Noël des aînés",
+        "publisher": "Commune de Dannemarie",
+        "date": "2024-05",
+        "locator": "La rétrospective municipale décrit la remise des colis, dont celles à domicile."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Dannemarie",
+    "code": "68068",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune de Dannemarie",
+    "title": "Colis de douceurs de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les délégués de quartier ont remis à domicile les douceurs et un exemplaire du premier tome de l’histoire de Dannemarie. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.dannemarie.fr/wp-content/uploads/2022/04/dannemarie-lien-2020.pdf?x99744=#page=8",
+        "title": "Le Lien 2020, p. 14",
+        "publisher": "Commune de Dannemarie",
+        "date": null,
+        "locator": "Le bulletin atteste la remise des douceurs à domicile par les élus."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Chardogne",
+    "code": "55101",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune de Chardogne",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 65 ans et plus",
+    "note": "Avant Noël, deux conseillères municipales ont remis aux aînés une valisette de douceurs à déguster. Nombre non indiqué.",
+    "sources": [
+      {
+        "url": "https://chardogne.fr/telechargements/le_petit_chardon_2019.pdf#page=14",
+        "title": "Le Petit Chardon 2019, p. 14",
+        "publisher": "Commune de Chardogne",
+        "date": "2020",
+        "locator": "La rétrospective communale confirme la remise de colis alimentaires aux aînés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Chardogne",
+    "code": "55101",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune de Chardogne",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2010,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin municipal 2010 rend compte de la tournée de Noël et des colis de douceurs régionales offerts par la commune. Nombre non indiqué.",
+    "sources": [
+      {
+        "url": "https://chardogne.fr/telechargements/le_petit_chardon_2010.pdf#page=8",
+        "title": "Le Petit Chardon 2010, p. 8",
+        "publisher": "Commune de Chardogne",
+        "date": "2011",
+        "locator": "La rétrospective communale confirme la remise de colis alimentaires aux aînés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Chardogne",
+    "code": "55101",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune de Chardogne",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2009,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin de bilan 2009 confirme la remise d’un colis de spécialités régionales à l’occasion des fêtes de fin d’année. Nombre non indiqué.",
+    "sources": [
+      {
+        "url": "https://chardogne.fr/telechargements/le_petit_chardon_2009.pdf#page=10",
+        "title": "Le Petit Chardon 2009, p. 10",
+        "publisher": "Commune de Chardogne",
+        "date": "2010",
+        "locator": "La rétrospective communale confirme la remise de colis alimentaires aux aînés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

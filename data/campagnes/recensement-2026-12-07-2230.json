@@ -1,0 +1,219 @@
+[
+  {
+    "city": "Viterne",
+    "code": "54586",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "CCAS de Viterne",
+    "title": "Colis gourmands des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 41,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents au repas",
+    "note": "Le bilan annuel distingue les colis de produits locaux portés aux absents du repas.",
+    "sources": [
+      {
+        "url": "https://www.viterne.fr/mod_turbolead/upload/file/LA%20GAZETTE/La%20Gazette%2022%20janvier%202026.pdf#page=7",
+        "title": "La Gazette de Viterne n°22, janvier 2026",
+        "publisher": "Commune de Viterne",
+        "date": null,
+        "locator": "Page 7 : le CCAS indique le portage de 41 colis gourmands."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bois-de-Haye",
+    "code": "54557",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Bois-de-Haye et CCAS",
+    "title": "Colis gourmands des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "65 ans et plus, ayant choisi le colis",
+    "note": "Retrait dans les mairies de Sexey-les-Bois et Velaine-en-Haye ou portage à domicile. Aucun total de colis exploitable dans ce passage.",
+    "sources": [
+      {
+        "url": "https://www.bois-de-haye.fr/wp-content/uploads/2023/01/BM-Bois-de-Haye-2023-Sit-internet.pdf#page=14",
+        "title": "Bulletin municipal 2023",
+        "publisher": "Commune de Bois-de-Haye",
+        "date": null,
+        "locator": "Page 14, bilan 2022 du CCAS : distribution effective des colis gourmands."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Dampvalley-lès-Colombe",
+    "code": "70199",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Dampvalley-lès-Colombe",
+    "title": "Colis gourmands de fin d’année",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village ; les agents municipaux sont mentionnés à part",
+    "note": "Le reportage distingue 24 aînés bénéficiaires et trois agents. Composition locale attestée ; pas de décompte explicite des colis.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2024/12/27/des-colis-de-fin-d-annee-pour-24-anciens-du-village",
+        "title": "Des colis de fin d’année pour 24 anciens du village",
+        "publisher": "L’Est Républicain",
+        "date": "2024-12-27",
+        "locator": "L’article confirme la distribution par le maire et ses adjoints et l’origine alimentaire locale."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Saint-Aubin-lès-Elbeuf",
+    "code": "76561",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune de Saint-Aubin-lès-Elbeuf et CCAS",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "67 ans et plus",
+    "note": "Près de 1 660 habitants se sont rendus à la remise des 12 et 13 décembre 2019. Les résidents d’établissement ont reçu séparément un colis de friandises. Pas de total exact de colis remis.",
+    "sources": [
+      {
+        "url": "https://www.ville-saint-aubin-les-elbeuf.fr/07-Actuacite/Actua125.pdf#page=5",
+        "title": "ActuaCité n°125, février 2020",
+        "publisher": "Commune de Saint-Aubin-lès-Elbeuf",
+        "date": null,
+        "locator": "Le bulletin rapporte les remises et le contenu du colis gourmand."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Viterne",
+    "code": "54586",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "CCAS de Viterne",
+    "title": "Colis gourmands des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 45,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "70 ans et plus, absents au repas",
+    "note": "Le retour sur la fin d’année 2024 distingue le repas des 45 colis gourmands livrés aux absents.",
+    "sources": [
+      {
+        "url": "https://www.viterne.fr/mod_turbolead/upload/file/LA%20GAZETTE/La%20Gazette%2021.pdf#page=6",
+        "title": "La Gazette de Viterne n°21",
+        "publisher": "Commune de Viterne",
+        "date": null,
+        "locator": "Le CCAS indique précisément la livraison de 45 colis de produits locaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Viterne",
+    "code": "54586",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "CCAS de Viterne",
+    "title": "Colis gourmands des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 100,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Doyennes et doyens de la commune",
+    "note": "Les colis concernent une action distincte du goûter du 30 novembre qui a réuni 46 convives.",
+    "sources": [
+      {
+        "url": "https://www.viterne.fr/mod_turbolead/upload/file/LA%20GAZETTE/G14%20web.pdf#page=1",
+        "title": "La Gazette de Viterne n°14, décembre 2019",
+        "publisher": "Commune de Viterne",
+        "date": null,
+        "locator": "Le bulletin rapporte 100 colis gourmands préparés et offerts par le CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Nomeny",
+    "code": "54400",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Nomeny et CCAS",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le reportage atteste le portage des colis par les élus et le CCAS le samedi précédant sa parution du 27 décembre 2024. Aucun total accessible.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/social/2024/12/27/des-colis-gourmands-pour-les-aines",
+        "title": "Des colis gourmands pour les aînés",
+        "publisher": "L’Est Républicain",
+        "date": "2024-12-27",
+        "locator": "Le reportage décrit la tournée et une remise effective du colis gourmand."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

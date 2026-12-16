@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Martin-le-Beau",
+    "code": "37225",
+    "dept": "37",
+    "region": "Centre-Val de Loire",
+    "org": "Ville et CCAS de Saint-Martin-le-Beau",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Saint-Martin-le-Beau de 70 ans et plus.",
+    "note": "La Ville confirme des remises les 13 et 14 décembre 2023 ; elle ne précise pas le nombre de colis effectivement remis.",
+    "sources": [
+      {
+        "url": "https://www.intramuros.org/saint-martin-le-beau/actualites/365323",
+        "title": "Distribution de colis de Noël",
+        "publisher": "Ville de Saint-Martin-le-Beau",
+        "date": "2023-12-19",
+        "locator": "Annonce rétrospective des remises des 13 et 14 décembre"
+      }
+    ],
+    "canalRecherche": "actualité municipale"
+  },
+  {
+    "city": "La Chapelle-Saint-Martin-en-Plaine",
+    "code": "41039",
+    "dept": "41",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de La Chapelle-Saint-Martin-en-Plaine",
+    "title": "Colis gourmands des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans de la commune.",
+    "note": "Le bulletin 2023 confirme la remise par les conseillers municipaux d’un colis confectionné par la Biscuiterie de Chambord. Aucun total de colis remis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://lachapellesaintmartinenplaine.fr/wp-content/uploads/2024/06/bulletin-2023.pdf#page=10",
+        "title": "Bulletin municipal n°76, 2023",
+        "publisher": "Commune de La Chapelle-Saint-Martin-en-Plaine",
+        "date": null,
+        "locator": "Page PDF 10, Colis des Aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Billio",
+    "code": "56019",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS et commune de Billio",
+    "title": "Paniers garnis des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Billio de plus de 65 ans.",
+    "note": "Le bulletin confirme la distribution de paniers garnis par les élus en décembre 2020, en remplacement du repas des aînés. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://billio.fr/wp-content/uploads/2021/01/Bulletin-Billio-2020_compressed.pdf#page=8",
+        "title": "Bulletin municipal de Billio 2020",
+        "publisher": "Commune de Billio",
+        "date": null,
+        "locator": "Page 8, Informations municipales, CCAS"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Sixt",
+    "code": "74253",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Sixt",
+    "title": "Paniers garnis de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Saint-Sixt.",
+    "note": "Le bulletin 2022 rapporte la remise de paniers garnis en décembre 2021 par le CCAS après l’annulation du repas des aînés. Aucun total n’est donné.",
+    "sources": [
+      {
+        "url": "https://saint-sixt.fr/ad_attachment/Bulletins_Municipaux/Saint_Sixt_info_2022_web.pdf#page=8",
+        "title": "Saint-Sixt Info 2022",
+        "publisher": "Commune de Saint-Sixt",
+        "date": null,
+        "locator": "Page 8, passage du CCAS sur les fêtes de décembre"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Athée-sur-Cher",
+    "code": "37008",
+    "dept": "37",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS et commune d’Athée-sur-Cher",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 341,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Athée-sur-Cher de 70 ans et plus.",
+    "note": "Le bulletin du printemps 2021 confirme 341 paniers de produits locaux livrés à domicile les 5 et 6 décembre 2020, avec notamment chocolat, lentillons, jus de pomme et rillettes de poisson.",
+    "sources": [
+      {
+        "url": "https://def773hwqc19t.cloudfront.net/website/uploads/9052/2022/bm-printemps-2021_f08bf7434fefcefb182067dc6bce2a58.pdf#page=5",
+        "title": "Bulletin municipal, printemps 2021",
+        "publisher": "Commune d’Athée-sur-Cher",
+        "date": null,
+        "locator": "Page 5, La vie du village"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

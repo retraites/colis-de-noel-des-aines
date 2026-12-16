@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Grémévillers",
+    "code": "60288",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "CCAS et commune de Grémévillers",
+    "title": "Colis gourmands de Noël des aînés de Grémévillers",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 70 ans inscrites sur la liste électorale",
+    "note": "Le 17 décembre 2016, les bénévoles du CCAS et les élus ont distribué les colis gourmands aux aînés. Les prix de produits locaux du repas de novembre sont distincts et le bulletin n’indique pas de total.",
+    "sources": [
+      {
+        "url": "https://dev.gremevillers.fr/wp-content/uploads/2022/05/GREMEVILLERS_INFOS_N_21.pdf#page=14",
+        "title": "Grémévillers Infos n°21, p. 14 du PDF",
+        "publisher": "Commune de Grémévillers",
+        "date": "2017-01",
+        "locator": "Récit de la remise et nature gourmande explicites ; aucun total final."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Montesquieu-Volvestre",
+    "code": "31375",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Montesquieu-Volvestre (organisateur non précisé)",
+    "title": "Colis gourmands de Noël des aînés de Montesquieu-Volvestre",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 465,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le bulletin communal indique exactement 465 colis de produits locaux distribués les 17 et 18 décembre 2021. L’organisateur de cette opération n’est pas nommé dans la brève.",
+    "sources": [
+      {
+        "url": "https://www.montesquieu-volvestre.com/sites/mairiemontesquieu.fr/www.mairiemontesquieu.fr/files/documents-upload/MONTESQUIEU%20INFO%20janvier%202022.pdf#page=3",
+        "title": "Montesquieu Info, janvier 2022, p. 3",
+        "publisher": "Commune de Montesquieu-Volvestre",
+        "date": "2022-01",
+        "locator": "Bref bilan après l’opération : dates, colis effectivement distribués et composition en produits locaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Châteauneuf",
+    "code": "73079",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Châteauneuf, cofinancement CIAS Cœur de Savoie",
+    "title": "Colis gourmands de Noël des aînés de Châteauneuf",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 86,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "En décembre 2021, les élus ont distribué 86 colis simples ou doubles. La commune finance les 70–74 ans et le CIAS Cœur de Savoie les 75 ans et plus, sans ventilation des 86. Ne pas additionner aux totaux du CIAS.",
+    "sources": [
+      {
+        "url": "https://chateauneufsavoie.com/images/vie-municipal/bulletins-municipaux/BM2201.pdf#page=23",
+        "title": "Bulletin municipal de Châteauneuf, janvier 2022, p. 23",
+        "publisher": "Commune de Châteauneuf (Savoie)",
+        "date": "2022-01",
+        "locator": "Bilan communal : les élus ont effectué la remise. Le bulletin illustre le coffret alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Châteauneuf",
+    "code": "73079",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Châteauneuf, cofinancement CIAS Cœur de Savoie",
+    "title": "Colis gourmands de Noël des aînés de Châteauneuf",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Les élus ont distribué les colis alimentaires de Noël en 2020. La commune finance les colis des 70–74 ans et le CIAS ceux des 75 ans et plus ; aucun total de remises n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://chateauneufsavoie.com/images/vie-municipal/bulletins-municipaux/BM2101_light.pdf#page=20",
+        "title": "Bulletin municipal de Châteauneuf, janvier 2021, p. 20",
+        "publisher": "Commune de Châteauneuf (Savoie)",
+        "date": "2021-01",
+        "locator": "Le bilan communal atteste les remises et le bulletin illustre la nature alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Georges-de-Mons",
+    "code": "63349",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Georges-de-Mons",
+    "title": "Colis gourmands de Noël des aînés de Saint-Georges-de-Mons",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 80 ans et plus",
+    "note": "Dans le bilan de fin d’année 2018, le CCAS revient sur les colis gourmets salés et sucrés offerts aux aînés. Aucun total de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ville-st-georges-de-mons.fr/userfile/fichier-telechargement/1650369147-bulletinm-stgeorges-2019_1.pdf#page=25",
+        "title": "Bulletin municipal de Saint-Georges-de-Mons 2019, p. 25",
+        "publisher": "Commune de Saint-Georges-de-Mons",
+        "date": "2019",
+        "locator": "Rubrique « Colis de Noël 80 ans et + » du bilan des actions de fin 2018 ; colis offerts et contenu salé et sucré."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

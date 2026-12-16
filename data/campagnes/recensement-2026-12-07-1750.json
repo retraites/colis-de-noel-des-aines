@@ -1,0 +1,219 @@
+[
+  {
+    "city": "Niaux",
+    "code": "09217",
+    "dept": "09",
+    "region": "Occitanie",
+    "org": "Commune de Niaux",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Une partie a été remise à domicile, sans compte chiffré.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2023/01/17/la-securisation-de-la-rd-8-un-voeu-cher-a-jean-idarreta-10930837.php",
+        "title": "La sécurisation de la RD 8, un vœu cher à Jean Idarreta",
+        "publisher": "La Dépêche du Midi",
+        "date": "2023-01-17",
+        "locator": "Le compte rendu des vœux revient sur la première remise municipale de paniers gourmands en fin d’année 2022."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Villeneuve-Minervois",
+    "code": "11433",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune de Villeneuve-Minervois",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants à partir de 65 ans.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2022/01/28/les-aines-de-villeneuve-minervois-nont-pas-ete-oublies-10073540.php",
+        "title": "Les aînés de Villeneuve-Minervois n’ont pas été oubliés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2022-01-28",
+        "locator": "Le bilan de janvier atteste la remise de colis gourmands des fêtes par le conseil municipal."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Lavelanet",
+    "code": "09160",
+    "dept": "09",
+    "region": "Occitanie",
+    "org": "CCAS de Lavelanet",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "Les 440 cités incluent des colis encore à remettre.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2022/12/19/les-elus-ont-distribue-440-colis-de-noel-aux-aines-10877506.php",
+        "title": "Les élus ont distribué des colis de Noël aux aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2022-12-19",
+        "locator": "Le compte rendu atteste des visites à domicile avec remise de colis de produits locaux."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Lavelanet",
+    "code": "09160",
+    "dept": "09",
+    "region": "Occitanie",
+    "org": "CCAS de Lavelanet",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus.",
+    "note": "489 colis préparés pour la tournée ; pas de compte définitif des remises.",
+    "sources": [
+      {
+        "url": "https://mairie-lavelanet.fr/fr/nw/339692/2402194/distribution-des-colis-de-noel-en-direction-de-nos-aines",
+        "title": "Distribution des colis de Noël en direction de nos aînés",
+        "publisher": "Mairie de Lavelanet",
+        "date": "2024-12-11",
+        "locator": "La mairie rend compte de la distribution en cours de colis de produits du terroir."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Saint-Jean-du-Falga",
+    "code": "09265",
+    "dept": "09",
+    "region": "Occitanie",
+    "org": "Ville et CCAS de Saint-Jean-du-Falga",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 300,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune, y compris en EHPAD.",
+    "note": "Près de 300 remises dans la salle Jean-Marie Massat. Nombre en établissement non isolé, ne pas l’ajouter.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2024/12/23/le-pere-noel-rend-visite-au-ccas-12409205.php",
+        "title": "Le Père Noël rend visite au CCAS",
+        "publisher": "La Dépêche du Midi",
+        "date": "2024-12-23",
+        "locator": "Le compte rendu confirme les remises et le passage dans les établissements."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Saint-Girons",
+    "code": "09261",
+    "dept": "09",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Saint-Girons",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune, dont les résidents recensés en EHPAD.",
+    "note": "176 personnes livrées à domicile, en plus des retraits et des EHPAD. Total tous canaux non précisé.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2024/12/23/un-colis-gourmand-pour-le-noel-des-aines-12409211.php",
+        "title": "Un colis gourmand pour le Noël des aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2024-12-23",
+        "locator": "Le reportage relate les retraits en mairie, les livraisons à domicile et les remises aux résidents en EHPAD."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Varilhes",
+    "code": "09324",
+    "dept": "09",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Varilhes",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "210 colis prévus ; remise commencée mais total final non établi par le texte.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2025/12/17/une-apres-midi-cabaret-pour-les-aines-du-ccas-13115335.php",
+        "title": "Une après-midi cabaret pour les aînés du CCAS",
+        "publisher": "La Dépêche du Midi",
+        "date": "2025-12-17",
+        "locator": "Le compte rendu confirme que des colis alimentaires de Noël étaient déjà distribués depuis le 10 décembre."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  }
+]

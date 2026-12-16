@@ -1,0 +1,219 @@
+[
+  {
+    "city": "Bressolles",
+    "code": "01062",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Bressolles",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 66,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas",
+    "note": "66 colis gourmands remis. Les ballotins de chocolats portés à quatre personnes en établissement sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.mairiebressolles.fr/userfile/fichier-telechargement/1699887655-Bulletin-2022.pdf#page=7",
+        "title": "Bulletin municipal 2023",
+        "publisher": "Commune de Bressolles",
+        "date": null,
+        "locator": "Page 7 : le CCAS confirme le nombre de colis gourmands distribués."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bressolles",
+    "code": "01062",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Bressolles",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 61,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas",
+    "note": "61 colis gourmands distribués ; quatre ballotins de chocolat portés en EHPAD sont comptés séparément.",
+    "sources": [
+      {
+        "url": "https://www.mairiebressolles.fr/userfile/fichier-telechargement/1707902783-bulletin-municipal-2024.pdf#page=8",
+        "title": "Bulletin municipal 2024",
+        "publisher": "Commune de Bressolles",
+        "date": null,
+        "locator": "Page 8 : bilan du repas et des colis gourmands de décembre 2023."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Branoux-les-Taillades",
+    "code": "30051",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune de Branoux-les-Taillades et CCAS",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant se déplacer",
+    "note": "Plus de 200 colis préparés avec des produits du territoire. Le bilan atteste une remise dans le village et les hameaux, sans total exact des colis remis.",
+    "sources": [
+      {
+        "url": "https://www.ales.fr/wp-content/uploads/2025/12/journal-ales-agglo-n139-janvier-2026.pdf#page=14",
+        "title": "Alès Agglo n°139, janvier 2026",
+        "publisher": "Alès Agglomération",
+        "date": null,
+        "locator": "Page 14 : l’article indique que bénévoles et élus ont distribué les colis."
+      }
+    ],
+    "canalRecherche": "bulletin intercommunal"
+  },
+  {
+    "city": "Saint-Christol-lez-Alès",
+    "code": "30243",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "CCAS de Saint-Christol-lez-Alès",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis",
+    "note": "Le dossier municipal décrit une mallette contenant 13 produits salés et sucrés et une bouteille. Les 530 personnes ne constituent pas un décompte séparé de colis.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/jeunesse-sports-culture-mairie-de-saint-christol-lez-ales-9310536",
+        "title": "À Saint Christol, février 2020",
+        "publisher": "Commune de Saint-Christol-lez-Alès",
+        "date": null,
+        "locator": "Rubrique consacrée aux aînés : le bulletin confirme la remise et la composition du colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Veauche",
+    "code": "42323",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Veauche",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi cette formule",
+    "note": "699 est présenté comme distribué dans le titre, mais le corps indique qu’il s’agit de 384 colis simples et 315 doubles prévus. La remise est confirmée, sans quantité finale retenue.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2025/12/06/699-colis-de-noel-pour-les-anciens-ont-ete-distribues-par-le-ccas-et-des-elus",
+        "title": "699 colis de Noël pour les anciens ont été distribués par le CCAS et des élus",
+        "publisher": "Le Progrès",
+        "date": "2025-12-06",
+        "locator": "Le titre, la légende et le texte établissent la remise et le contenu gourmand ; ventilation des quantités prévues dans le corps."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Carrières-sur-Seine",
+    "code": "78124",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune de Carrières-sur-Seine et CCAS",
+    "title": "Colis gourmands des vœux aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "Plus de 700 colis remis le 10 janvier 2023 ; pas de nombre final exact publié.",
+    "sources": [
+      {
+        "url": "https://carrieres-sur-seine.fr/famille/seniors/retour-en-images-des-colis-gourmands-toujours-aussi-attendus",
+        "title": "Retour en images : Des colis gourmands toujours aussi attendus",
+        "publisher": "Commune de Carrières-sur-Seine",
+        "date": null,
+        "locator": "La commune donne la date de remise, le caractère gourmand et le seuil de 700 colis dépassé."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Carrières-sur-Seine",
+    "code": "78124",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune de Carrières-sur-Seine et CCAS",
+    "title": "Colis gourmands des vœux aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 800,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "Près de 800 colis distribués le 9 janvier 2024.",
+    "sources": [
+      {
+        "url": "https://carrieres-sur-seine.fr/social/centre-communal-daction-sociale/retour-en-images-distribution-des-colis-gourmands-aux-aines",
+        "title": "Retour en images : distribution des colis gourmands aux aînés",
+        "publisher": "Commune de Carrières-sur-Seine",
+        "date": null,
+        "locator": "Le bilan associe explicitement la distribution du 9 janvier aux vœux de 2024."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

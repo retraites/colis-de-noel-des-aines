@@ -1,0 +1,195 @@
+[
+  {
+    "city": "Loudéac",
+    "code": "22136",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune de Loudéac",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 400,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "80 ans et plus, absents du repas",
+    "note": "Remises du 7 au 22 décembre 2018 : 255 colis à domicile et 145 dans quatre EHPAD.",
+    "sources": [
+      {
+        "url": "https://www.ville-loudeac.fr/medias/2019/07/Loudeacien_101_janv2019_web.pdf#page=4",
+        "title": "Le Loudéacien n°101, janvier 2019",
+        "publisher": "Commune de Loudéac",
+        "date": null,
+        "locator": "Page 4 : bilan de la remise par les élus, en deux catégories."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Loudéac",
+    "code": "22136",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune de Loudéac",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 250,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le journal municipal de février–mars 2024 donne le bilan rétrospectif complet de Noël 2023 : les élus ont remis 250 colis à domicile, pour les personnes âgées n’ayant pas pu venir au repas des aînés. Les paniers contenaient des douceurs salées et sucrées. Le procès-verbal du 14 décembre 2023 n’établissait que la tournée déjà commencée.",
+    "sources": [
+      {
+        "url": "https://www.ville-loudeac.fr/medias/2024/02/LOUDEACIEN-FEVRIERMARS2024_light.pdf#page=5",
+        "title": "Le Loudéacien, février–mars 2024 : Près du cœur, Solidarité",
+        "publisher": "Commune de Loudéac",
+        "date": null,
+        "locator": "Bilan de fin d’année 2023 publié dans le journal municipal de février–mars 2024, rubrique Solidarité. Document intégral lu."
+      },
+      {
+        "url": "https://politique.pappers.fr/commune/document/7feee8346c8baec162476e6667bb3fa2",
+        "title": "Procès-verbal du 14 décembre 2023",
+        "publisher": "Commune de Loudéac",
+        "date": "2023-12-14",
+        "locator": "Le conseil rapporte les premières remises de colis de produits locaux."
+      }
+    ],
+    "canalRecherche": "procès-verbal"
+  },
+  {
+    "city": "Pabu",
+    "code": "22161",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "CCAS de Pabu",
+    "title": "Colis de douceurs aux octogénaires",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "81 ans et plus, absents du repas du 11 novembre",
+    "note": "165 personnes ont reçu la visite des élus, dont des couples. Aucun total de colis indiqué ; les produits d’hygiène en EHPAD sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.ville-pabu.fr/wp-content/uploads/2025/08/Bulletin-Pabu-n72-dernieres-corrections.pdf#page=9",
+        "title": "Pabu Infos n°72, février 2025",
+        "publisher": "Commune de Pabu",
+        "date": null,
+        "locator": "Le bulletin confirme a posteriori la distribution par huit équipes du CCAS et des élus."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Pabu",
+    "code": "22161",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "CCAS de Pabu",
+    "title": "Colis de Noël aux octogénaires",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin mentionne 180 personnes bénéficiaires, dont des couples, sans décompte distinct de colis.",
+    "sources": [
+      {
+        "url": "https://www.ville-pabu.fr/wp-content/uploads/2020/01/PABU_JANVIER-2020-web.pdf#page=9",
+        "title": "Pabu Infos, janvier 2020",
+        "publisher": "Commune de Pabu",
+        "date": null,
+        "locator": "Bilan de la tournée avant Noël, distinct du repas de novembre."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Trédarzec",
+    "code": "22347",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune et CCAS de Trédarzec",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 137,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "75 ans et plus",
+    "note": "147 colis au total, dont 10 plaids et produits de toilette en établissement, exclus du total. Les 137 colis alimentaires ou boissons ont été remis entre Noël et le Nouvel An.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/6a75d3419eebc9108417dcee51e3cd00",
+        "title": "Bulletin municipal de janvier 2022",
+        "publisher": "Commune de Trédarzec",
+        "date": null,
+        "locator": "Page 25 : 87 colis gourmands et 50 colis de vin, distribués par élus et CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Évarzec",
+    "code": "29247",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Saint-Évarzec",
+    "title": "Colis festifs des aînés",
+    "year": 2013,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 123,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Absents du repas, dont résidents de maisons de retraite",
+    "note": "123 colis distribués. Le repas de 178 convives et la collecte alimentaire sont des opérations distinctes.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/40f4dc5f809902ae3cf334b4a0ed264f",
+        "title": "Vivre à Saint-Évarzec, bulletin 2014",
+        "publisher": "Commune de Saint-Évarzec",
+        "date": null,
+        "locator": "Page 6 : le bilan de 2013 précise le total de colis et le fournisseur alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

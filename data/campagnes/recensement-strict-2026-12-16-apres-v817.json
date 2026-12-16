@@ -1,0 +1,95 @@
+[
+  {
+    "city": "Lantosque",
+    "code": "06074",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Lantosque",
+    "title": "Colis de Noël sucrés et salés remis aux aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans de la commune.",
+    "note": "Le numéro de janvier 2017 relate la tournée de décembre 2016, au village et dans les hameaux par les élus, ainsi qu’auprès des administrés de Lantosque résidant sur le littoral par une autre équipe. Les colis contenaient des douceurs sucrées et des gourmandises salées. Les 300 personnes mentionnées sont des bénéficiaires, pas un nombre attesté de colis.",
+    "sources": [
+      {
+        "url": "https://www.vievillages.com/wp-content/uploads/2019/09/Vie-Villages-n%C2%B011-WEB.pdf#page=17",
+        "title": "VieVillages n° 11, Distribution de colis de Noël aux anciens : mission accomplie !",
+        "publisher": "VieVillages",
+        "date": null,
+        "locator": "Janvier 2017, page 17."
+      }
+    ],
+    "canalRecherche": "presse locale libre"
+  },
+  {
+    "city": "Grayan-et-l'Hôpital",
+    "code": "33193",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Grayan-et-l’Hôpital",
+    "title": "Colis de Noël et douceurs remis aux aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés invités par la commune.",
+    "note": "Le récit de première main d’une personne présente au repas communal du 6 janvier 2018 décrit la remise du colis de Noël accompagné de douceurs, pour la campagne de Noël 2017. Le repas est distinct et le nombre approximatif de personnes venues ne correspond pas à un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.medoc-actif.eu/fr/societe/senioren-essen-grayan.html",
+        "title": "Repas des anciens",
+        "publisher": "Médoc actif",
+        "date": null,
+        "locator": "Récit de première main publié en 2018 ; remise du 6 janvier 2018."
+      }
+    ],
+    "canalRecherche": "presse associative locale"
+  },
+  {
+    "city": "Canly",
+    "code": "60125",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Commune de Canly",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers de personnes de 70 ans et plus.",
+    "note": "Le bulletin municipal confirme la distribution le 14 décembre 2019 : 71 foyers ont reçu un colis gourmand, accompagné d’un ballotin de chocolats et d’un bon d’achat distinct. Le chiffre de 71 désigne les foyers bénéficiaires.",
+    "sources": [
+      {
+        "url": "https://www.canly.fr/wp-content/uploads/2024/10/Canly_Info__2019-2020_web.pdf#page=7",
+        "title": "Canly Info 2019–2020, Colis de nos aînés",
+        "publisher": "Commune de Canly",
+        "date": null,
+        "locator": "Page 7, rubrique Nos aînés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

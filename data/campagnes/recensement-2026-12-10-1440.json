@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Aix-les-Bains",
+    "code": "73008",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville et CCAS d’Aix-les-Bains",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aixois de 75 ans et plus.",
+    "note": "Le bilan municipal indique plus de 3 200 colis de produits locaux distribués du 13 au 20 décembre 2025. Le total exact n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.aixlesbains.fr/fileadmin/mediatheque_aix-les-bains/Kiosque/Aix_les_Bains_Magazine_177_210x270_janvier_2026_BATdef2.pdf#page=5",
+        "title": "Aix-les-Bains Magazine n°177, janvier 2026",
+        "publisher": "Ville d’Aix-les-Bains",
+        "date": null,
+        "locator": "Page 5, Des colis de Noël pour les personnes âgées"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Rampillon",
+    "code": "77383",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Rampillon",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans.",
+    "note": "Le bilan municipal 2024 rapporte un après-midi de remise de colis garnis de produits locaux pour les aînés. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://rampillon.fr/wp-content/uploads/2025/11/Journal-Mars-2025.pdf#page=2",
+        "title": "Le Journal de Rampillon, mars 2025",
+        "publisher": "Commune de Rampillon",
+        "date": null,
+        "locator": "Page 2, bilan municipal des animations 2024"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Roëzé-sur-Sarthe",
+    "code": "72253",
+    "dept": "72",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Roëzé-sur-Sarthe",
+    "title": "Colis alimentaires distribués par le CCAS",
+    "year": 2023,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 68,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Public non précisé dans le bilan.",
+    "note": "Le bilan d’activité de la mairie pour 2023 dénombre 68 colis alimentaires distribués par le CCAS. Le document ne ventile pas les remises par date.",
+    "sources": [
+      {
+        "url": "https://roeze.fr/wp-content/uploads/2024/04/avril-2024.pdf#page=5",
+        "title": "Nouvelles Roëzéennes, avril 2024",
+        "publisher": "Commune de Roëzé-sur-Sarthe",
+        "date": null,
+        "locator": "Vie municipale, bilan 2023 du CCAS"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Nozay",
+    "code": "44113",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Nozay",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 144,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 75 ans n’ayant pas participé au repas des aînés.",
+    "note": "Le magazine communal dénombre 144 glacières garnies de produits sucrés et salés offertes en fin d’année 2024. L’animation de l’EHPAD est distincte.",
+    "sources": [
+      {
+        "url": "https://www.nozay44.fr/medias/sites/4/2024/12/N21_JANVIER-2025-WEB.pdf#page=8",
+        "title": "Nozay&VOUS n°21, janvier 2025",
+        "publisher": "Commune de Nozay",
+        "date": null,
+        "locator": "Page 8, Un colis pour les fêtes"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Nozay",
+    "code": "44113",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Nozay",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 158,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 75 ans n’ayant pas participé au repas des aînés.",
+    "note": "Le magazine communal indique que 158 colis ont été distribués en fin d’année 2023. La photo du bilan présente les coffrets et leurs produits alimentaires.",
+    "sources": [
+      {
+        "url": "https://www.nozay44.fr/medias/sites/4/2024/01/N16_JANVIER-2024_WEB.pdf#page=6",
+        "title": "Nozay&VOUS n°16, janvier 2024",
+        "publisher": "Commune de Nozay",
+        "date": null,
+        "locator": "Page 6, Un colis pour les fêtes"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Picherande",
+    "code": "63279",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Picherande",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas du CCAS",
+    "note": "Après le repas du 25 novembre 2023, des colis ont été remis aux aînés non participants. Le bulletin illustre le colis garni de denrées ; le nombre de 64 concerne les convives, non les colis.",
+    "sources": [
+      {
+        "url": "https://www.picherande.fr/userfile/fichier-telechargement/1724162413-MIENGUE-PICHERANDE-N44.pdf#page=16",
+        "title": "Miengue Picherande n°44",
+        "publisher": "Commune de Picherande",
+        "date": null,
+        "locator": "p. 16, rubrique CCAS : distribution aux absents du repas et photographie du colis gourmand."
+      }
+    ],
+    "canalRecherche": "archives municipales"
+  },
+  {
+    "city": "Blancs-Coteaux",
+    "code": "51612",
+    "dept": "51",
+    "region": "Grand Est",
+    "org": "Commune de Blancs-Coteaux",
+    "title": "Colis de douceurs de Noël des aînés de Vertus et Gionges",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 124,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 80 ans dans les secteurs de Vertus et Gionges",
+    "note": "Le bulletin indique 124 colis remis le 20 décembre 2025 dans les secteurs de Vertus et Gionges. Ce nombre ne couvre pas nécessairement les autres secteurs ni les 220 participants au repas.",
+    "sources": [
+      {
+        "url": "https://blancs-coteaux.fr/sites/epernay-agglo/files/document/trait-dunion-19_site_compressed.pdf#page=31",
+        "title": "Trait d’Union Blancs-Coteaux n°19, bilan de fin 2025",
+        "publisher": "Commune de Blancs-Coteaux",
+        "date": null,
+        "locator": "p. 31 du PDF, sous-section Vertus et Gionges : 124 colis de douceurs effectivement distribués."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Halluin",
+    "code": "59279",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Halluin",
+    "title": "Colis alimentaires de Noël des seniors",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le 6 décembre 2022, deux assortiments (poisson ou traditionnel) ont été distribués à la salle du Manège. Le reportage municipal ne fournit pas de total.",
+    "sources": [
+      {
+        "url": "https://www.halluin.fr/wp-content/uploads/2025/09/11.HALLUIN-MAG-FEVRIER-2023.pdf#page=13",
+        "title": "Halluin Mag, février 2023",
+        "publisher": "Commune de Halluin",
+        "date": null,
+        "locator": "p. 13 du PDF, reportage de la remise du 6 décembre et contenu alimentaire illustré."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Halluin",
+    "code": "59279",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Halluin",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1350,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés halluinois",
+    "note": "Bilan de Noël 2017 : 840 colis individuels plus 510 colis pour couples, soit 1 350 colis physiques.",
+    "sources": [
+      {
+        "url": "https://www.halluin.fr/medias/kiosque/halluin-magazine/HalluinMag-1801.pdf#page=7",
+        "title": "Halluin Magazine, janvier-février 2018",
+        "publisher": "Commune de Halluin",
+        "date": null,
+        "locator": "p. 7 du PDF : 840 simples et 510 couples distribués ; la publication date de 2018, pas la remise."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Recquignies",
+    "code": "59495",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Recquignies",
+    "title": "Colis garnis des aînés",
+    "year": 2013,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 513,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin indique que les élus ont distribué pas moins de 513 colis le 9 novembre 2013. Il s’agit du seuil rapporté ; la distribution des coquilles en décembre est une autre opération.",
+    "sources": [
+      {
+        "url": "https://www.mairie-recquignies.fr/public/pdf/documents/1385831386.pdf#page=2",
+        "title": "Le Petit Réchignien, novembre 2013",
+        "publisher": "Commune de Recquignies",
+        "date": null,
+        "locator": "p. 2, bilan des remises du 9 novembre et photographie des produits alimentaires."
+      }
+    ],
+    "canalRecherche": "archives municipales"
+  }
+]

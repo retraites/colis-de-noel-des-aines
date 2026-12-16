@@ -1,0 +1,312 @@
+[
+  {
+    "city": "Prix-lès-Mézières",
+    "code": "08346",
+    "dept": "08",
+    "region": "Grand Est",
+    "org": "Commune de Prix-lès-Mézières",
+    "title": "Colis de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 162,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de 70 ans et plus qui n’ont pas participé au repas dansant.",
+    "note": "77 colis pour personnes seules et 85 pour couples.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/2e5d1e3ace224214e4c76915aa4b47be",
+        "title": "Bulletin municipal n°70 de janvier 2025",
+        "publisher": "Commune de Prix-lès-Mézières",
+        "date": null,
+        "locator": "La page 7 donne le détail des 162 colis distribués pour la fin de 2024."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Prix-lès-Mézières",
+    "code": "08346",
+    "dept": "08",
+    "region": "Grand Est",
+    "org": "Commune de Prix-lès-Mézières",
+    "title": "Colis gourmands des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 161,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui n’ont pas participé au repas des seniors.",
+    "note": "Distribution à domicile.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/5579f7324eb921be2c7a8598c202cfb2",
+        "title": "Bulletin municipal n°68 de janvier 2024",
+        "publisher": "Commune de Prix-lès-Mézières",
+        "date": null,
+        "locator": "La page 8 indique 161 colis distribués par les élus à la fin de 2023."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Gripport",
+    "code": "54238",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Gripport",
+    "title": "Paniers garnis de fin d’année",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 45,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Administrés de plus de 65 ans.",
+    "note": "32 paniers simples et 13 pour les couples.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2025/12/25/distribution-des-paniers-garnis",
+        "title": "Distribution des paniers garnis",
+        "publisher": "L’Est Républicain",
+        "date": "2025-12-25",
+        "locator": "Le reportage confirme 45 remises effectuées par les membres de la commission municipale."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Plaintel",
+    "code": "22171",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "CCAS de Plaintel",
+    "title": "Paniers garnis des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 272,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus qui ont choisi le panier plutôt que le repas.",
+    "note": "157 convives au repas du lendemain, décomptés séparément.",
+    "sources": [
+      {
+        "url": "https://www.calameo.com/books/004544784227942699282",
+        "title": "Plaintel Infos n°652",
+        "publisher": "Commune de Plaintel",
+        "date": "2025-12-05",
+        "locator": "Le bulletin municipal confirme 272 paniers remis le 15 novembre 2025."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Lauterbourg",
+    "code": "67261",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune de Lauterbourg",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "La remise en maison de retraite était encore annoncée et n’est pas incluse ; 120 personnes au concert ne sont pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/05f602de1036a1a858a5fa665965fedc",
+        "title": "Procès-verbal du conseil du 12 décembre 2024",
+        "publisher": "Commune de Lauterbourg",
+        "date": "2024-12-12",
+        "locator": "Le PV rend compte de la fête des aînés de fin d’année et remercie l’équipe pour la distribution déjà réalisée."
+      }
+    ],
+    "canalRecherche": "PV"
+  },
+  {
+    "city": "Rethel",
+    "code": "08362",
+    "dept": "08",
+    "region": "Grand Est",
+    "org": "Ville de Rethel",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1360,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Remise avant les fêtes de fin d’année 2020.",
+    "sources": [
+      {
+        "url": "https://villederethel.fr/wp-content/uploads/2022/01/BELVEDERE-INFO_1-SCAN.pdf#page=3",
+        "title": "Belvédère Info n°1",
+        "publisher": "Ville de Rethel",
+        "date": null,
+        "locator": "Le bulletin municipal dénombre 1 360 colis remis aux aînés avant la fin de 2020."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Rethel",
+    "code": "08362",
+    "dept": "08",
+    "region": "Grand Est",
+    "org": "Ville et CCAS de Rethel",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bilan parle de « pas moins de 1 300 colis » ; nombre exact non affirmé.",
+    "sources": [
+      {
+        "url": "https://villederethel.fr/wp-content/uploads/2022/01/BELVEDERE-INFO_3-SCAN.pdf#page=3",
+        "title": "Belvédère Info n°3",
+        "publisher": "Ville de Rethel",
+        "date": null,
+        "locator": "Le bilan des affaires sociales de 2021 confirme les remises de décembre."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Eurville-Bienville",
+    "code": "52194",
+    "dept": "52",
+    "region": "Grand Est",
+    "org": "Commune et CCAS d’Eurville-Bienville",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 147,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Remise par les élus et la commission chargée du repas.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/2a0d7740a0744926963f9cea2532a567",
+        "title": "Journal municipal n°99",
+        "publisher": "Commune d’Eurville-Bienville",
+        "date": null,
+        "locator": "Le journal municipal confirme 147 colis remis le 29 novembre 2025."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Auberchicourt",
+    "code": "59024",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS d’Auberchicourt",
+    "title": "Colis solidaires de Noël",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires du CCAS.",
+    "note": "Aucun chiffrage dans la rubrique.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/ed252c9d6dcb63eb3f01ce63f7f4647f",
+        "title": "Bulletin municipal de janvier 2026",
+        "publisher": "Commune d’Auberchicourt",
+        "date": null,
+        "locator": "Le bulletin rapporte la distribution du lundi 8 décembre 2025 par la commission du CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Chemin",
+    "code": "39138",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Chemin",
+    "title": "Colis gourmands de Noël",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "35 personnes ont reçu un colis ; les 22 participants au repas sont décomptés séparément.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/politique/2025/12/20/les-habitants-de-plus-de-70-ans-recoivent-un-colis-rempli-de-gourmandises-pour-noel",
+        "title": "Les habitants de plus de 70 ans reçoivent un colis rempli de gourmandises pour Noël",
+        "publisher": "Le Progrès",
+        "date": "2025-12-20",
+        "locator": "Le reportage confirme les remises par l’équipe municipale le 20 décembre 2025."
+      }
+    ],
+    "canalRecherche": "presse"
+  }
+]

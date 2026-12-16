@@ -1,0 +1,71 @@
+[
+  {
+    "city": "Parisot",
+    "code": "81202",
+    "dept": "81",
+    "region": "Occitanie",
+    "org": "Commune de Parisot et Conseil intermunicipal des jeunes",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bulletin rapporte une tournée de Noël accomplie par des jeunes et des élus, et le bilan du mandat 2024–2025 du Conseil intermunicipal des jeunes confirme le caractère gourmand des colis. Nombre, ingrédients précis et date exacte non indiqués. Pas d’extrapolation à l’autre commune participante.",
+    "sources": [
+      {
+        "url": "https://www.parisot-tarn.fr/userfile/fichier-telechargement/1754033616-Petit-journal-JANV-2025.pdf#page=2",
+        "title": "Le Petit Journal de Parisot, janvier 2025",
+        "publisher": "Commune de Parisot",
+        "date": null,
+        "locator": "PDF p. 2, bilan de la tournée de Noël."
+      },
+      {
+        "url": "https://www.parisot-tarn.fr/projets-realises-mairie-81-tarn-gaillacois",
+        "title": "Projets réalisés par le Conseil intermunicipal des jeunes",
+        "publisher": "Commune de Parisot",
+        "date": null,
+        "locator": "Mandat 2024–2025, « Distribution des colis de Noël »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Montigny-sur-Loing",
+    "code": "77312",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Montigny-sur-Loing",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "La commune relate la distribution de colis de produits gourmands et festifs à partir du 11 décembre 2021, avec livraison pour les personnes empêchées. Le bilan mentionne 325 colis pour l’opération, mais les retraits restaient ouverts jusqu’au 31 janvier : le nombre effectivement remis n’est pas établi.",
+    "sources": [
+      {
+        "url": "https://montignysurloing.fr/wp-content/uploads/sites/752/2021/09/Newsletter-01.2022.pdf#page=2",
+        "title": "Lettre municipale, décembre 2021–janvier 2022",
+        "publisher": "Commune de Montigny-sur-Loing",
+        "date": null,
+        "locator": "PDF p. 2, « Seniors : Colis de Noël »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

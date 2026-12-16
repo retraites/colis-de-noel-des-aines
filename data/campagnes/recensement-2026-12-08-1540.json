@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Brignais",
+    "code": "69027",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Brignais",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 339,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 80 ans et plus",
+    "note": "Le bilan du magazine distingue 339 colis distribués, composés de friandises et de produits du terroir.",
+    "sources": [
+      {
+        "url": "https://brignais.com/wp-content/uploads/brignais-mag-137-web-en-planches.pdf#page=3",
+        "title": "Brignais Mag no 137, janvier 2025, p. 3",
+        "publisher": "Ville de Brignais",
+        "date": "2025-01",
+        "locator": "Le bulletin municipal confirme 339 remises pour les fêtes 2024."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Le Deschaux",
+    "code": "39193",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune du Deschaux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans inscrits sur les listes électorales communales",
+    "note": "Le bilan mentionne 84 personnes ayant reçu un colis de produits locaux en décembre 2024, sans total distinct de colis.",
+    "sources": [
+      {
+        "url": "https://www.le-deschaux.fr/images/bulletins/bulletin2025.pdf#page=5",
+        "title": "Bulletin municipal 2025, p. 5, Colis de Noël",
+        "publisher": "Commune du Deschaux",
+        "date": "2025",
+        "locator": "Le bulletin des vœux de 2025 confirme les remises de décembre précédent."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Ounans",
+    "code": "39399",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune d’Ounans",
+    "title": "Colis de produits du terroir des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 30,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus absents du repas communal",
+    "note": "La commune a remis 30 colis de produits du terroir aux personnes absentes du repas du 17 novembre 2024.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/files/news/attachments/3019/2024123035250335132_bulletin-municipal-2025-v05-planches.pdf#page=7",
+        "title": "Bulletin municipal, édition 2025, Repas des aînés",
+        "publisher": "Commune d’Ounans",
+        "date": "2025",
+        "locator": "Le bilan municipal distingue les 30 colis remis des convives du repas."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Noailles",
+    "code": "19151",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Noailles, comité consultatif d’action sociale",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans",
+    "note": "Remise déclarée en décembre 2024. Le visuel de la rubrique sociale montre des denrées ; le nombre de colis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/1669/2025/noailles-web_3ba255e2.pdf#page=6",
+        "title": "Bulletin municipal no 57, édition 2025, p. 6",
+        "publisher": "Commune de Noailles (Corrèze)",
+        "date": "2025",
+        "locator": "La rubrique sur l’action sociale confirme la distribution de décembre ; son illustration montre les produits alimentaires. Les coffrets du prix scolaire sont une autre opération."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

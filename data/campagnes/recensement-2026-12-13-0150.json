@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Conches-sur-Gondoire",
+    "code": "77124",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Conches-sur-Gondoire",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés empêchés de se déplacer",
+    "note": "Le bulletin de janvier 2020 confirme que le CCAS a remis en décembre 2019 un colis gourmand aux seniors qui ne pouvaient pas se déplacer. Le repas de février est une opération distincte ; pas de total confirmé.",
+    "sources": [
+      {
+        "url": "https://www.conches-sur-gondoire.fr/wp-content/uploads/2025/06/www.conches-sur-gondoire.fr_2020-01-conch-infos-vdef.pdf#page=2",
+        "title": "Conch’Infos, janvier 2020, p. 2",
+        "publisher": "Commune de Conches-sur-Gondoire",
+        "date": "2020-01",
+        "locator": "Le bulletin atteste la remise de colis gourmands en décembre, sans chiffrage."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Montjoire",
+    "code": "31383",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Montjoire",
+    "title": "Colis gourmands des aînés en remplacement du repas",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Montjoire inscrits",
+    "note": "Le reportage du 2 février 2021 constate que le CCAS a remis le 27 janvier 2021 des colis gourmands remplaçant le repas des aînés. Le chiffre de 130 désigne les bénéficiaires inscrits, pas un total de colis effectivement remis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2021/02/02/montjoire-le-ccas-noublie-pas-les-aines-9347748.php",
+        "title": "La Dépêche du Midi, 2 février 2021",
+        "publisher": "La Dépêche du Midi",
+        "date": "2021-02-02",
+        "locator": "Le récit date et constate la remise de colis gourmands, sans total exact des remises."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Guiclan",
+    "code": "29068",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Guiclan",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Guiclanais de 80 ans et plus",
+    "note": "Le compte rendu municipal du 21 décembre confirme que la distribution des coffrets de Noël était en cours et donne des exemples de remises déjà faites. Les coffrets contenaient des douceurs festives. Pas de total final vérifié.",
+    "sources": [
+      {
+        "url": "https://www.guiclan.fr/2025/12/21/actus-de-la-semaine-du-15-au-21-decembre-2025/",
+        "title": "Actus de la semaine du 15 au 21 décembre 2025",
+        "publisher": "Commune de Guiclan",
+        "date": "2025-12-21",
+        "locator": "La mairie atteste des premières remises et décrit la nature alimentaire."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Talange",
+    "code": "57663",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Ville et CCAS de Talange",
+    "title": "Paniers gourmands de Noël des aînés à composer",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Talange de 67 ans et plus selon l’avis municipal",
+    "note": "Le reportage de terrain diffusé le 12 décembre 2026 décrit des bénéficiaires qui composent leur panier alimentaire aux stands. L’avis municipal confirme trois créneaux du 10 au 12 décembre puis des retraits possibles jusqu’au 23. Le nombre de seniors évoqué au reportage ne constitue pas un total de paniers remis.",
+    "sources": [
+      {
+        "url": "https://www.tf1info.fr/regions/videos/video-colis-de-noel-favoriser-les-producteurs-locaux-29698-2481521.html",
+        "title": "13 h, reportage du 12 décembre 2026 : Colis de Noël, favoriser les producteurs locaux",
+        "publisher": "TF1",
+        "date": "2026-12-12",
+        "locator": "Le reportage couvre sur place la composition de paniers de produits alimentaires par des bénéficiaires ; pas de bilan final des remises."
+      }
+    ],
+    "canalRecherche": "reportage audiovisuel"
+  },
+  {
+    "city": "Commenailles",
+    "code": "39160",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Commenailles",
+    "title": "Colis de Noël gourmands des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans, y compris les seniors de la commune vivant en structure",
+    "note": "La mairie rapporte la tournée du samedi 21 décembre 2024, effectuée par des équipes avec les enfants du conseil municipal des jeunes. Les colis contenaient des produits locaux et des friandises ; des livraisons ont aussi eu lieu en établissement. Aucun nombre total de colis n’est affirmé.",
+    "sources": [
+      {
+        "url": "https://www.commenailles.fr/actualites/550874",
+        "title": "Distribution des colis aux seniors de la commune",
+        "publisher": "Commune de Commenailles",
+        "date": "2024-12-29",
+        "locator": "Le récit municipal confirme les remises et le contenu alimentaire pour cette édition, distincte de 2025."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

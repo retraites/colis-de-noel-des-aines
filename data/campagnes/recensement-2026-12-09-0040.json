@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Balazuc",
+    "code": "07023",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Balazuc",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune, dont des résidents en maison de retraite ou à l’hôpital.",
+    "note": "Le bulletin municipal décrit les produits locaux distribués à Noël 2021. 56 bénéficiaires ont choisi le colis et 36 ont choisi de le donner à la banque alimentaire de Ruoms ; le total effectivement remis aux aînés n’est pas indiqué séparément.",
+    "sources": [
+      {
+        "url": "https://www.balazuc.fr/uploads/documents/balazuc-infos-janvier-2022-v3-FR-205.pdf?1734278915=#page=3",
+        "title": "Balazuc infos, janvier 2022",
+        "publisher": "Commune de Balazuc",
+        "date": null,
+        "locator": "Le bulletin municipal décrit les produits locaux distribués à Noël 2021. 56 bénéficiaires ont choisi le colis et 36 ont choisi de le donner à la banque alimentaire de Ruoms ; le total effectivement remis aux aînés n’est pas indiqué séparément."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Balazuc",
+    "code": "07023",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Balazuc",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 22,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bulletin municipal confirme 22 colis remis pour Noël 2023. Les 21 colis remis à la banque alimentaire sont distincts et ne sont pas inclus dans ce chiffre.",
+    "sources": [
+      {
+        "url": "https://www.balazuc.fr/uploads/documents/balazuc-infos-janvier-2024-v8-FR-192.pdf?1745538907=#page=3",
+        "title": "Balazuc infos, janvier 2024",
+        "publisher": "Commune de Balazuc",
+        "date": null,
+        "locator": "Le bulletin municipal confirme 22 colis remis pour Noël 2023. Les 21 colis remis à la banque alimentaire sont distincts et ne sont pas inclus dans ce chiffre."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Balazuc",
+    "code": "07023",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Balazuc",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 27,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune, dont certains en maison de retraite.",
+    "note": "Le bulletin municipal confirme 27 colis remis à Noël 2024, dont 4 en maison de retraite. Les produits sont issus d’entreprises locales. Les 19 choix de don à la banque alimentaire ne sont pas ajoutés.",
+    "sources": [
+      {
+        "url": "https://www.balazuc.fr/uploads/documents/balazuc-infos-janvier-2025-v5-FR-232.pdf?1762874015=#page=3",
+        "title": "Balazuc infos, janvier 2025",
+        "publisher": "Commune de Balazuc",
+        "date": null,
+        "locator": "Le bulletin municipal confirme 27 colis remis à Noël 2024, dont 4 en maison de retraite. Les produits sont issus d’entreprises locales. Les 19 choix de don à la banque alimentaire ne sont pas ajoutés."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Moncel-sur-Seille",
+    "code": "54374",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Moncel-sur-Seille",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 79,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 70 ans.",
+    "note": "Le bulletin municipal confirme que les élus et les bénévoles ont remis à domicile 79 colis de Noël comprenant des produits sucrés et salés et du vin pétillant.",
+    "sources": [
+      {
+        "url": "https://mairiedemoncelsurseille.com/wp-content/uploads/2026/03/GDM-38.pdf#page=2",
+        "title": "Gazette de Moncel n°38, bilan 2024",
+        "publisher": "Commune de Moncel-sur-Seille",
+        "date": null,
+        "locator": "Le bulletin municipal confirme que les élus et les bénévoles ont remis à domicile 79 colis de Noël comprenant des produits sucrés et salés et du vin pétillant."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Saint-Symphorien-d'Ozon",
+    "code": "69291",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Symphorien-d’Ozon",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 500,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le magazine municipal de janvier 2025 confirme que le CCAS a remis près de 500 coffrets gourmands du 2 au 6 décembre 2024.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/271c10adb0a5f5b976c99e0242255387",
+        "title": "Saint-Symphorien Info n°114, janvier 2025",
+        "publisher": "Commune de Saint-Symphorien-d’Ozon",
+        "date": null,
+        "locator": "Le magazine municipal de janvier 2025 confirme que le CCAS a remis près de 500 coffrets gourmands du 2 au 6 décembre 2024."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  }
+]

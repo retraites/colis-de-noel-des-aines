@@ -1,0 +1,133 @@
+[
+  {
+    "city": "Bouin-Plumoison",
+    "code": "62661",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Bouin-Plumoison",
+    "title": "Paniers gourmands de Noël remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans.",
+    "note": "Quelques jours avant Noël 2024, les membres du conseil municipal ont remis des paniers gourmands aux aînés. Le bulletin indique près de 145 colis préparés, sans total distinct des remises ni liste des produits.",
+    "sources": [
+      {
+        "url": "https://annuaire-des-collectivites-production-storage.s3.fr-par.scw.cloud/BM_FEVRIER_DEFINITIF_23b562d7d1.pdf#page=5",
+        "title": "Bulletin municipal de Bouin-Plumoison n° 34, février 2025",
+        "publisher": "Commune de Bouin-Plumoison",
+        "date": null,
+        "locator": "PDF p. 5, « Colis des Aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Rivecourt",
+    "code": "60540",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Commune de Rivecourt et commission des fêtes",
+    "title": "Colis gourmands de Noël remis à domicile aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 65 ans et plus ayant choisi le colis au lieu du repas, selon le document municipal de préparation.",
+    "note": "Les élus et la commission des fêtes ont livré à domicile des colis de Noël de produits du terroir. La gazette d’octobre envisageait le 10 décembre, mais le bilan ne fixe pas le jour exact des remises ni la quantité.",
+    "sources": [
+      {
+        "url": "https://www.rivecourt.fr/wp-content/uploads/2023/02/gazette-janvier-2023-pour-impression.pdf#page=7",
+        "title": "Rivecourt’MAG, janvier 2023",
+        "publisher": "Commune de Rivecourt",
+        "date": null,
+        "locator": "PDF p. 7, bilan de la remise des colis de Noël."
+      },
+      {
+        "url": "https://www.rivecourt.fr/wp-content/uploads/2023/02/GAZETTE-OCTOBRE-2022.pdf#page=4",
+        "title": "Gazette de Rivecourt, octobre 2022",
+        "publisher": "Commune de Rivecourt",
+        "date": null,
+        "locator": "PDF p. 4, conditions annoncées pour les colis gourmands aux aînés."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-Didier",
+    "code": "84108",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Saint-Didier (Vaucluse)",
+    "title": "Colis de douceurs de fin d’année remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 137,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans inscrits sur les listes électorales.",
+    "note": "Le CCAS a distribué 137 colis de petites douceurs aux aînés pour les fêtes de fin d’année le 16 décembre 2020. Le texte ne précise pas la composition individuelle des colis.",
+    "sources": [
+      {
+        "url": "https://ogi.mairie-saint-didier.com/upload/files/BM-1-2021-web.pdf#page=16",
+        "title": "Bulletin municipal n° 1 de Saint-Didier, 2021",
+        "publisher": "Commune de Saint-Didier (Vaucluse)",
+        "date": null,
+        "locator": "PDF p. 16, rubrique « Colis de fin d’année »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Rosières-près-Troyes",
+    "code": "10325",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "Commune de Rosières-près-Troyes",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 505,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; seuil non précisé dans ce bilan.",
+    "note": "Le 17 décembre 2022, conseillers et bénévoles ont distribué 505 colis contenant notamment champagne, chocolats et miel. Les 12 boîtes de chocolats remises séparément en maison de retraite ne sont pas comprises.",
+    "sources": [
+      {
+        "url": "https://www.commune-rosieres10.fr/wp-content/uploads/2023/01/le-caillotin-117.pdf#page=15",
+        "title": "Le Caillotin n° 117, janvier 2023",
+        "publisher": "Commune de Rosières-près-Troyes",
+        "date": null,
+        "locator": "PDF p. 15, rubrique « Colis de Noël »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

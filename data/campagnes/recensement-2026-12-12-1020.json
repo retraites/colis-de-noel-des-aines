@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Ifs",
+    "code": "14341",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "CCAS d’Ifs",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 773,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Ifois de plus de 70 ans",
+    "note": "Le rapport annuel distingue les 773 colis remis à Noël des 398 participants au repas de juin. Les éditions 2024 et 2025 sont déjà recensées.",
+    "sources": [
+      {
+        "url": "https://www.ville-ifs.fr/wp-content/uploads/2025/02/2024-071-DSU-Rapport-2023.pdf#page=3",
+        "title": "Rapport sur les actions menées en 2023 au titre de la DSU, p. 3",
+        "publisher": "Ville d’Ifs",
+        "date": "2024-07-01",
+        "locator": "La rubrique CCAS indique le nombre de colis gourmands effectivement remis aux Ifois de plus de 70 ans en 2023."
+      }
+    ],
+    "canalRecherche": "Rapport municipal"
+  },
+  {
+    "city": "Bazoches-les-Gallerandes",
+    "code": "45025",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Bazoches-les-Gallerandes",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 209,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "En remplacement du repas de novembre annulé, chacun des 209 aînés a reçu un colis garni en décembre. Le bulletin ne détaille pas les produits.",
+    "sources": [
+      {
+        "url": "https://www.bazoches-les-gallerandes-izy.fr/wp-content/uploads/sites/34/koba-documents/Echo-de-la-plaine-N24-Internet.pdf#page=10",
+        "title": "L’Écho de la Plaine n°24, p. 10",
+        "publisher": "Commune de Bazoches-les-Gallerandes",
+        "date": "2021",
+        "locator": "Le bulletin municipal confirme un colis garni effectivement remis à chacun des 209 aînés."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Montmorin",
+    "code": "63239",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Montmorin",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant se déplacer",
+    "note": "Le bulletin de septembre 2022 rend compte du dernier repas de fin d’année annulé : les aînés ne pouvant se déplacer ont reçu un colis gourmand, distinct des plateaux-repas remis à d’autres. Pas de total isolé.",
+    "sources": [
+      {
+        "url": "https://www.montmorin.fr/wp-content/uploads/2022/09/BM_MONTMORIN-2022-09.pdf#page=4",
+        "title": "Bulletin municipal de Montmorin n°2, p. 4",
+        "publisher": "Commune de Montmorin",
+        "date": "2022-09",
+        "locator": "Le CCAS indique avoir livré des colis gourmands aux aînés qui ne pouvaient se déplacer."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Labourse",
+    "code": "62480",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "CCAS et commune de Labourse",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans",
+    "note": "Le bulletin de janvier 2026 relate les visites de fin 2025 et la remise de colis de douceurs, distincte du goûter de Noël. Aucun nombre indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ville-labourse.fr/wp-content/uploads/2026/02/2026-01-bulletin-municipal-67-siteinternet.pdf#page=12",
+        "title": "L’Écho laboursois n°67, rubrique Colis de Noël",
+        "publisher": "Commune de Labourse",
+        "date": "2026-01",
+        "locator": "Les élus et le CCAS ont rendu visite aux aînés pour leur remettre les colis de douceurs."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Vézelise",
+    "code": "54563",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "CCAS de Vézelise",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le reportage de décembre 2021 constate des retraits auprès du CCAS. Le bilan chiffré n’est pas accessible dans l’extrait public.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2021/12/17/des-paniers-gourmands-pour-les-aines",
+        "title": "Des paniers gourmands pour les aînés",
+        "publisher": "L’Est Républicain",
+        "date": "2021-12-17",
+        "locator": "Le texte identifie le CCAS et les paniers gourmands ; la légende constate des retraits effectifs."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

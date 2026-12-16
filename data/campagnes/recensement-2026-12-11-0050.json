@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Megève",
+    "code": "74173",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Megève",
+    "title": "Colis de Noël aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 485,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 70 ans et plus",
+    "note": "Le bulletin municipal confirme 485 colis remis par le CCAS et les bénévoles. La photographie de la page montre notamment une bouteille et des chocolats. Le repas de fin d’année annulé et les calendriers de l’Avent sont distincts.",
+    "sources": [
+      {
+        "url": "https://mairie.megeve.fr/wp-content/uploads/2021/02/LETTRE-DE-MEGEVE-42_LD.pdf#page=23",
+        "title": "La Lettre de Megève n°42",
+        "publisher": "Commune de Megève",
+        "date": null,
+        "locator": "p. 23, « Des colis de fin d’année »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal – relance sur domaine"
+  },
+  {
+    "city": "Sallanches",
+    "code": "74256",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville et CCAS de Sallanches",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La mairie documente le début de la permanence de distribution et publie des photos de la remise. Les 1 252 colis annoncés en cours de distribution ne sont pas un total final ; les places de spectacle sont distinctes.",
+    "sources": [
+      {
+        "url": "https://sallanchesmontblanc.com/colis-des-aines-la-permanence-est-ouverte",
+        "title": "Colis des aînés : la permanence est ouverte",
+        "publisher": "Ville de Sallanches",
+        "date": "2023-12-04",
+        "locator": "Corps de l’article et « Retour en images : distribution des colis »"
+      }
+    ],
+    "canalRecherche": "actualité municipale – relance sur domaine"
+  },
+  {
+    "city": "Le Fay",
+    "code": "71196",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune du Fay",
+    "title": "Colis de Noël aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui n’ont pas pu assister au repas",
+    "note": "Le bulletin de mars 2025 atteste la distribution du 14 décembre 2024 par les élus. Il décrit des colis composés de mets. Les 49 participants au repas constituent un autre chiffre et ne sont pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://lefay.fr/static/17413ebdf98d1a26e4fb9c47fc90be51/15706-le-fay-bulletin-municipal-24-compressed-1.pdf#page=5",
+        "title": "Bulletin municipal du Fay (mars 2025)",
+        "publisher": "Commune du Fay",
+        "date": null,
+        "locator": "p. 5, « Colis de Noël – 14 décembre »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Montreuil-sur-Mer",
+    "code": "62588",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Montreuil-sur-Mer",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 68 ans et résidents d’EHPAD",
+    "note": "Le magazine municipal confirme le retrait de colis gourmands en mairie et des remises en EHPAD. Le contenu inclut notamment rillettes de poisson, foie gras, biscuits et chocolats. Le total n’est pas indiqué ; les bons d’achat sont une opération distincte.",
+    "sources": [
+      {
+        "url": "https://www.ville-montreuil-sur-mer.fr/wp-content/uploads/2025/01/Le-Mag-Janvier-2025-13012025-web.pdf#page=15",
+        "title": "Le Mag de Montreuil-sur-Mer (janvier 2025)",
+        "publisher": "Commune de Montreuil-sur-Mer",
+        "date": null,
+        "locator": "p. 15, « Les colis de Noël »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Les Abrets en Dauphiné",
+    "code": "38001",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS des Abrets en Dauphiné",
+    "title": "Colis de Noël aux aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin atteste la distribution du 3 au 23 décembre 2016 et illustre le coffret gourmand. Les 701 colis livrés par le fournisseur concernaient un achat groupé avec Pressins ; ce n’est pas le nombre de colis remis sur la commune.",
+    "sources": [
+      {
+        "url": "https://www.les-abrets-en-dauphine.fr/wp-content/uploads/2024/11/CUN_4.pdf#page=23",
+        "title": "Magazine communal des Abrets en Dauphiné n°4",
+        "publisher": "Commune des Abrets en Dauphiné",
+        "date": null,
+        "locator": "p. 23 du PDF, « Colis de Noël aux Abrets »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

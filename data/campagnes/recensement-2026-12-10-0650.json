@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Lewarde",
+    "code": "59345",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Lewarde",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le conseil municipal de décembre 2021 fait état du retrait des colis des aînés et des colis non retirés. Le bulletin d’avril 2022 confirme dans sa rétrospective que des conserves provenant des colis déjà distribués ont rejoint une collecte distincte. Aucun total remis n’est établi.",
+    "sources": [
+      {
+        "url": "https://www.ville-lewarde.fr/wp-content/uploads/2022/04/Avril-2022.pdf#page=4",
+        "title": "Bulletin municipal de Lewarde, avril 2022",
+        "publisher": "Commune de Lewarde",
+        "date": "2022",
+        "locator": "Bulletin : confirme la remise et la présence de conserves ; recoupé par le procès-verbal du 21 décembre 2021."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Pleaux",
+    "code": "15153",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Pleaux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 75 ans et plus pour la distribution de Pleaux",
+    "note": "Le bulletin municipal de janvier 2015 atteste les remises de Noël 2014. La rubrique Pleaux compte 160 personnes bénéficiaires, pas 160 colis. Les rubriques associées documentent séparément 34 colis à Loupiac, 46 dans 33 foyers à Saint-Christophe-les-Gorges et 36 à Tourniac. Aucun total homogène n’est établi pour la commune.",
+    "sources": [
+      {
+        "url": "https://www.pleaux.fr/wp-content/uploads/sites/7/2022/01/19-Bulletin_n%C2%B03.pdf#page=6",
+        "title": "Bulletin municipal de Pleaux n°3, 15 janvier 2015",
+        "publisher": "Commune de Pleaux",
+        "date": "2015-01-15",
+        "locator": "Bilan des remises en page 6 ; distingue les personnes des colis et les secteurs associés."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Fontenay-Trésigny",
+    "code": "77192",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Fontenay-Trésigny",
+    "title": "Colis de Pâques des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 33,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés bénéficiaires du dispositif du CCAS",
+    "note": "Le compte administratif 2024 rappelle les remises de 2023 : 27 colis pour une personne et 6 pour deux personnes, soit 33 colis. Le nombre de personnes présentes au goûter n’est pas utilisé pour compter les unités.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/7cce7914d6854c57e339f1c686f5c0fc",
+        "title": "Compte administratif 2024 du CCAS, séance du 15 mars 2025",
+        "publisher": "CCAS de Fontenay-Trésigny",
+        "date": "2025-03-15",
+        "locator": "Le comparatif de la rubrique « Colis de Pâques » donne les deux catégories remises en 2023."
+      }
+    ],
+    "canalRecherche": "PV"
+  },
+  {
+    "city": "Fontenay-Trésigny",
+    "code": "77192",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Fontenay-Trésigny",
+    "title": "Colis de Pâques des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 40,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés bénéficiaires du dispositif du CCAS",
+    "note": "Le compte administratif distingue 31 colis pour une personne et 9 colis pour deux personnes, tous distribués en 2024. Les 32 aînés présents au goûter ne sont pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/7cce7914d6854c57e339f1c686f5c0fc",
+        "title": "Compte administratif 2024 du CCAS, séance du 15 mars 2025",
+        "publisher": "CCAS de Fontenay-Trésigny",
+        "date": "2025-03-15",
+        "locator": "Rubrique « Colis de Pâques » : deux catégories effectivement distribuées et dépense d’alimentation."
+      }
+    ],
+    "canalRecherche": "PV"
+  },
+  {
+    "city": "Fontenay-Trésigny",
+    "code": "77192",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Fontenay-Trésigny",
+    "title": "Colis de Pâques des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 37,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés bénéficiaires du dispositif du CCAS",
+    "note": "Le rapport annuel donne 30 colis pour une personne et 7 colis pour deux personnes distribués en 2025. Les 24 aînés présents au goûter ne sont pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/8898db48dba1ce60677bc97e2b5ae914",
+        "title": "Rapport du CCAS, séance du 10 mars 2026",
+        "publisher": "CCAS de Fontenay-Trésigny",
+        "date": "2026-03-10",
+        "locator": "Rubrique « Colis de Pâques » : distribution effective et achat au poste alimentation."
+      }
+    ],
+    "canalRecherche": "PV"
+  }
+]

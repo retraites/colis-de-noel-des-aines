@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Quincieux",
+    "code": "69163",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Quincieux",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus qui ne participent pas au repas",
+    "note": "Le CCAS et le conseil municipal d’enfants avaient commencé la remise dans le centre-bourg le 8 décembre. Les élus poursuivaient jusqu’au 13 et un portage est prévu en EHPAD. Les 140 participants au repas ne sont pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.quincieux.fr/repas-colis-aines-2026/",
+        "title": "Nos aînés à l’honneur",
+        "publisher": "Mairie de Quincieux",
+        "date": "2026-12-08",
+        "locator": "La mairie confirme le début de la distribution et précise le contenu alimentaire local ; pas de bilan final."
+      }
+    ],
+    "canalRecherche": "site communal"
+  },
+  {
+    "city": "Loire-Authion",
+    "code": "49307",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Loire-Authion",
+    "title": "Colis d’aide alimentaire et d’hygiène du CCAS",
+    "year": 2023,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants inscrits selon leurs ressources",
+    "note": "Distribution régulière tous les quinze jours à Corné, Saint-Mathurin-sur-Loire et Brain-sur-l’Authion avec l’aide de bénévoles. Les 80 bénéficiaires ne sont pas un total de colis.",
+    "sources": [
+      {
+        "url": "https://www.loire-authion.fr/medias/2023/11/JOURNAL_LACTU_30_WEB1.pdf#page=12",
+        "title": "L’Actu de Loire-Authion n°30, décembre 2023–février 2024",
+        "publisher": "Commune de Loire-Authion",
+        "date": null,
+        "locator": "Le magazine municipal décrit la distribution en activité en 2023 et précise que les colis contiennent aliments et produits d’hygiène."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Loire-Authion",
+    "code": "49307",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Loire-Authion",
+    "title": "Colis d’aide alimentaire du CCAS",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants inscrits auprès du CCAS",
+    "note": "La distribution était en activité à Corné au nouveau local depuis octobre 2024. Les bénévoles accueillent les inscrits tous les quinze jours. Opération distincte du cadeau de janvier aux seniors.",
+    "sources": [
+      {
+        "url": "https://www.loire-authion.fr/medias/2024/11/JOURNAL-ACTU_LOIRE-AUTHION_34_2024_WEB2.pdf#page=12",
+        "title": "L’Actu de Loire-Authion n°34, décembre 2024–février 2025",
+        "publisher": "Commune de Loire-Authion",
+        "date": null,
+        "locator": "« La distribution alimentaire de Corné a déménagé » : retraits des colis depuis octobre, accueil régulier des bénéficiaires inscrits au CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Loire-Authion",
+    "code": "49307",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Loire-Authion",
+    "title": "Colis d’aide alimentaire du CCAS",
+    "year": 2025,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires du dispositif d’aide alimentaire",
+    "note": "Distribution tous les quinze jours à Brain-sur-l’Authion et Corné, avec diversification des produits via la Banque alimentaire et les cueillettes solidaires. Le magazine cite 80 bénéficiaires, pas 80 colis.",
+    "sources": [
+      {
+        "url": "https://www.loire-authion.fr/medias/2025/11/JOURNAL-ACTU_LOIRE-AUTHION_38_2025_WEB1.pdf#page=12",
+        "title": "L’Actu de Loire-Authion n°38, rubrique Social / Seniors",
+        "publisher": "Commune de Loire-Authion",
+        "date": null,
+        "locator": "« Un projet alimentaire plus digne » : le bulletin indique la fréquence des distributions du CCAS, les deux lieux et les apports alimentaires locaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Champagne",
+    "code": "07051",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Champagne (Ardèche)",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin rétrospectif indique que le CCAS a rendu visite aux aînés pour remettre des douceurs avant Noël. Le total n’est pas indiqué. L’opération est distincte des boîtes solidaires préparées par les élèves.",
+    "sources": [
+      {
+        "url": "https://champagne-ardeche.fr/wp-content/uploads/sites/242/2025/06/CHAMPAGNE-BM-35-FEVRIER-2025-v2.pdf#page=23",
+        "title": "Bulletin municipal de Champagne, février 2025, rubrique CCAS",
+        "publisher": "Commune de Champagne (Ardèche)",
+        "date": null,
+        "locator": "Dans le bilan de fin 2024, la rubrique « Colis de Noël » décrit les remises par le CCAS et identifie le fournisseur de cette édition."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Villebarou",
+    "code": "41276",
+    "dept": "41",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Villebarou",
+    "title": "Paniers garnis de fin d’année aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Villebarou",
+    "note": "Le conseil municipal du 11 décembre 2023 indique que la distribution des paniers garnis est en cours. Les paniers contenaient davantage de terrines en remplacement de la bouteille de vin. Pas de total final documenté.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/125af7eb5ce39a622e528d4e795236ee",
+        "title": "Procès-verbal du conseil municipal du 11 décembre 2023, §5.3.3",
+        "publisher": "Commune de Villebarou",
+        "date": "2023-12-11",
+        "locator": "Le PV confirme le début effectif des remises et le contenu du colis de cette année."
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Menars",
+    "code": "41134",
+    "dept": "41",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Menars",
+    "title": "Colis de Noël de produits locaux pour les aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes seules de plus de 65 ans",
+    "note": "Les bénévoles ont remis les colis à domicile les 19 et 20 décembre 2021. Les aliments ont été choisis ou fabriqués par les trois commerces de bouche locaux. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.menars.fr/vie-municipale/les-echos-de-menars.html?file=files%2Fmenars%2Fdocuments%2FLes_Echos_De_Menars%2F2022%2FEchos_202201.pdf#page=3",
+        "title": "Les Échos de Menars, janvier 2022, p. 3",
+        "publisher": "Commune de Menars",
+        "date": "2022-01",
+        "locator": "Le bulletin municipal confirme les deux jours de distribution et la composition locale."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Villebarou",
+    "code": "41276",
+    "dept": "41",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Villebarou et comité consultatif Innovation Sociale",
+    "title": "Paniers garnis de fin d’année aux aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 68,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents du repas du 11 novembre 2014",
+    "note": "Le bilan du 19 janvier 2015 dénombre 68 paniers distribués par le comité et les bénévoles aux aînés absents du repas de novembre. Les 52 paniers du personnel communal, évoqués séparément, ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://villebarou.fr/wp-content/uploads/simple-file-list/Conseils-Municipaux-Proces-verbaux-des-seances/Annees-passees/CM-2015-01-19-PV.pdf#page=17",
+        "title": "Procès-verbal du conseil municipal du 19 janvier 2015, §9.4.1",
+        "publisher": "Commune de Villebarou",
+        "date": "2015-01-19",
+        "locator": "Le décompte rétrospectif distingue 68 paniers pour les aînés et 52 pour les agents."
+      }
+    ],
+    "canalRecherche": "archives municipales officielles"
+  },
+  {
+    "city": "Saint-Prest",
+    "code": "28358",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Saint-Prest",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 246,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 70 ans et plus inscrites sur les listes électorales",
+    "note": "Le bulletin de janvier 2021 confirme 246 paniers gourmands remis pour les fêtes 2020 par des membres du conseil municipal et des bénévoles.",
+    "sources": [
+      {
+        "url": "https://www.ville-saintprest.fr/download/kiosque/aesp_new_n6_def.pdf#page=4",
+        "title": "À l’Eure de Saint-Prest, n° 6, janvier 2021, p. 4",
+        "publisher": "Commune de Saint-Prest",
+        "date": "2021-01",
+        "locator": "Le bulletin rétrospectif indique 246 distributions réalisées, distinctes du Noël des enfants."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bussy-Albieux",
+    "code": "42030",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Bussy-Albieux",
+    "title": "Colis gourmands de fin d’année aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 72,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Bussy-Albieux",
+    "note": "Les élus et le CCAS ont distribué 72 colis en remplacement du repas annuel. La cave de la Madeleine a préparé les colis et la commune a ajouté une douceur de l’ESAT du Colombier. Le compte rendu du 8 décembre 2020 confirme le millésime et les 72 colis prévus ; la presse de janvier confirme la remise effective.",
+    "sources": [
+      {
+        "url": "https://www.paysansdelaloire.fr/media/pdl/pages%20statiques/cours_et_marches/PDF_2021/CM-08_01_2021.pdf#page=16",
+        "title": "Colis aux anciens de la commune, rubrique Bussy-Albieux",
+        "publisher": "Paysans de la Loire",
+        "date": "2021-01-08",
+        "locator": "L’article confirme le décompte effectif de 72 colis et leur nature gourmande."
+      }
+    ],
+    "canalRecherche": "presse locale recoupée avec le compte rendu municipal"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Waville",
+    "code": "54593",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Waville",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 65,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "La commune a remis 65 colis lors du goûter de Noël. Ils contenaient notamment du miel, des terrines et du pain d’épice.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/culture-loisirs/2025/12/23/un-gouter-et-des-colis-pour-les-seniors",
+        "title": "Un goûter et des colis pour les seniors",
+        "publisher": "L’Est Républicain",
+        "date": "2025-12-23",
+        "locator": "Le reportage donne le total distribué et détaille les denrées."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Waville",
+    "code": "54593",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Waville",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 67 ans et plus",
+    "note": "L’équipe municipale a préparé puis remis des colis de produits locaux en décembre 2023. Total non publié.",
+    "sources": [
+      {
+        "url": "https://waville-mairie.fr/wp-content/uploads/2025/01/Bulletin-Septembre-2024.pdf#page=9",
+        "title": "Bulletin municipal de septembre 2024, p. 9",
+        "publisher": "Commune de Waville",
+        "date": null,
+        "locator": "Retour sur la distribution aux aînés pendant les fêtes de 2023."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Illhaeusern",
+    "code": "68153",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune d’Illhaeusern",
+    "title": "Paniers de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les élus ont remis des paniers de produits alimentaires locaux à domicile les 19 et 20 décembre, en remplacement du repas des aînés. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://mairie-illhaeusern.fr/images/pdf/d2d2e85f79d533ffab03290c33a89c180407096d.pdf",
+        "title": "Bulletin municipal 2020, Un panier pour les aînés",
+        "publisher": "Commune d’Illhaeusern",
+        "date": null,
+        "locator": "La rubrique Un panier pour les aînés confirme la tournée et les denrées alimentaires."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Steinsoultz",
+    "code": "68325",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune de Steinsoultz",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le conseil municipal confirme les remises. Les 70 colis mentionnés avant la tournée correspondent au nombre annoncé, pas à un décompte final.",
+    "sources": [
+      {
+        "url": "https://www.steinsoultz.net/images/Vivre_ensemble_juin_2021-2606.pdf#page=12",
+        "title": "Vivre ensemble, juin 2021, p. 8 et 12",
+        "publisher": "Commune de Steinsoultz",
+        "date": null,
+        "locator": "Le procès-verbal remercie les équipes pour les cadeaux gourmands portés aux aînés. La page 8 est l’annonce des 18 et 19 décembre 2020."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Onville",
+    "code": "54410",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune d’Onville",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La municipalité a remis des paniers de produits locaux, notamment du jus de fruits, du miel et du vin. Aucun total dans l’article.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/social/2024/12/28/distribution-des-colis-aux-seniors",
+        "title": "Des colis distribués aux seniors",
+        "publisher": "L’Est Républicain",
+        "date": "2024-12-28",
+        "locator": "Le reportage atteste la distribution et décrit les produits."
+      }
+    ],
+    "canalRecherche": "presse"
+  }
+]

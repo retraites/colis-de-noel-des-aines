@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Pabu",
+    "code": "22161",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "CCAS de Pabu",
+    "title": "Colis de douceurs des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 81 ans et plus qui n’ont pas participé au repas du 11 novembre",
+    "note": "Le bulletin de mars 2026 confirme la distribution de colis de douceurs pour la fin de l’année 2025. Les 159 bénéficiaires sont des personnes, dont 22 vivent en couple, et non un total confirmé de colis. Les 30 colis d’hygiène remis aux résidents en EHPAD constituent une opération distincte.",
+    "sources": [
+      {
+        "url": "https://www.ville-pabu.fr/wp-content/uploads/2026/03/Bulletin-Pabu-n75-3.pdf#page=12",
+        "title": "Pabu Infos n° 75, mars 2026, p. 12",
+        "publisher": "Ville de Pabu",
+        "date": null,
+        "locator": "La rubrique Colis aux octogénaires confirme les remises et le contenu de douceurs."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Andrézieux-Bouthéon",
+    "code": "42005",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS d’Andrézieux-Bouthéon",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Andrézieux-Bouthéon ayant choisi le colis",
+    "note": "Le reportage du 9 décembre 2026 rapporte les premières remises au CCAS le lundi 7 décembre. Les colis contenaient des produits locaux, notamment du foie gras et un plat de dinde aux marrons et morilles. Le nombre de plus de 1 400 couvre les bénéficiaires du repas ou du colis et n’est pas un décompte des remises.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2026/12/09/noel-des-aines-distribution-des-colis-jusqu-a-vendredi",
+        "title": "Le Progrès, 9 décembre 2026 : Noël des aînés, distribution des colis jusqu’à vendredi",
+        "publisher": "Le Progrès",
+        "date": "2026-12-09",
+        "locator": "Le reportage constate des remises dès le 7 décembre et décrit le contenu des colis."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Avon",
+    "code": "77014",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS d’Avon",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 707,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Avonnais de plus de 75 ans",
+    "note": "Le journal municipal de janvier–février 2024 indique que le CCAS a distribué 707 colis garnis de mets de fête le 7 décembre 2023. Les 31 renoncements au profit des Restos du Cœur ont pris la forme d’un versement séparé et ne s’ajoutent pas aux colis distribués.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/9be5b0cd4e76c64ce53a6f2b82118566",
+        "title": "Journal de la Ville d’Avon n° 70, janvier–février 2024",
+        "publisher": "Ville d’Avon",
+        "date": null,
+        "locator": "Le journal municipal, page Retour en images, date la distribution et précise 707 colis de mets festifs."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Ramonville-Saint-Agne",
+    "code": "31446",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Ramonville-Saint-Agne",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui n’ont pas pu assister au repas de Noël",
+    "note": "Le bulletin municipal de février–mars 2025 indique que des colis gourmands ont été distribués aux aînés absents du repas du samedi 14 décembre 2024, avec la participation du Conseil des Jeunes. Les 281 personnes mentionnées sont les convives du repas, pas le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.ramonville.fr/app/uploads/sites/14/2025/01/02_Vivre_a_Ramonville_Fev_Mars_2025.pdf#page=2",
+        "title": "Vivre à Ramonville, février–mars 2025, p. 2",
+        "publisher": "Ville de Ramonville-Saint-Agne",
+        "date": null,
+        "locator": "Retour en images du repas du 14 décembre et de la remise de colis gourmands aux absents."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Stenay",
+    "code": "55502",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune de Stenay",
+    "title": "Paniers de Noël de produits locaux pour les aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Stenay n’ayant pas participé au repas du 3 novembre",
+    "note": "L’Est Républicain relate la distribution de paniers de produits locaux aux aînés absents du repas du 3 novembre 2024. Le chiffre de 250 correspond aux paniers que l’équipe municipale a garnis ; le total effectivement remis n’est pas indiqué dans le texte accessible.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2024/12/25/des-douceurs-et-des-boites-sos-pour-les-aines",
+        "title": "Des douceurs et des boîtes SOS pour les aînés",
+        "publisher": "L’Est Républicain",
+        "date": "2024-12-25",
+        "locator": "Reportage rétrospectif sur la distribution et la composition des paniers ; 250 préparés."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

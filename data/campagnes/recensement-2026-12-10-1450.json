@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Jouars-Pontchartrain",
+    "code": "78321",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS de Jouars-Pontchartrain",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 380,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bulletin municipal de février 2026 confirme 380 colis remis fin 2025 : 212 colis pour une personne et 168 pour deux. Les formats sont comptés en colis, pas en bénéficiaires.",
+    "sources": [
+      {
+        "url": "https://jouars-pontchartrain.fr/wp-content/uploads/2026/02/Journal_fev-26_Digital-2.pdf#page=11",
+        "title": "Le Journal de Jouars-Pontchartrain, février 2026",
+        "publisher": "Commune de Jouars-Pontchartrain",
+        "date": null,
+        "locator": "Page 11, Distribution des colis des aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Chanteix",
+    "code": "19042",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Chanteix",
+    "title": "Colis-repas de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus.",
+    "note": "Le bulletin municipal confirme la distribution le 16 décembre 2023 de colis-repas offerts par la mairie et confectionnés par un traiteur local. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.chanteix.fr/wp-content/uploads/sites/11/2024/01/Bulletin-Municipal-Decembre-2023_-compresse-version-definitive.pdf#page=12",
+        "title": "Bulletin municipal de Chanteix, décembre 2023",
+        "publisher": "Commune de Chanteix",
+        "date": null,
+        "locator": "Page 12, Colis repas distribués aux habitants de 70 ans et plus"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Chanteix",
+    "code": "19042",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Chanteix",
+    "title": "Colis-repas de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus.",
+    "note": "Le bulletin de janvier 2022 rend compte de la remise de colis-repas préparés par un traiteur local le 18 décembre 2021. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.chanteix.fr/wp-content/uploads/sites/11/2024/01/bulletin_municipal_janvier_2022_version_finale.pdf#page=22",
+        "title": "Bulletin municipal de Chanteix, janvier 2022",
+        "publisher": "Commune de Chanteix",
+        "date": null,
+        "locator": "Page 22, Colis repas distribués aux habitants de 70 ans et plus"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Vauréal",
+    "code": "95637",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Ville de Vauréal",
+    "title": "Ballotins de chocolat de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le conseil municipal du 4 février 2026 précise rétrospectivement que le colis de Noël remis aux aînés en 2020 était un ballotin de chocolat. Ce passage ne donne pas de total pour cette année.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/c2c80d824bfbf4c0e0cd787d4950ab60",
+        "title": "Procès-verbal du conseil municipal du 4 février 2026",
+        "publisher": "Ville de Vauréal",
+        "date": "2026-02-04",
+        "locator": "Questions diverses, coût et contenu des colis de Noël remis aux aînés"
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Vauréal",
+    "code": "95637",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Ville de Vauréal",
+    "title": "Ballotins de chocolat de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le conseil municipal du 4 février 2026 précise rétrospectivement que le colis de Noël remis aux aînés en 2021 était un ballotin de chocolat. Ce passage ne donne pas de total pour cette année.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/c2c80d824bfbf4c0e0cd787d4950ab60",
+        "title": "Procès-verbal du conseil municipal du 4 février 2026",
+        "publisher": "Ville de Vauréal",
+        "date": "2026-02-04",
+        "locator": "Questions diverses, coût et contenu des colis de Noël remis aux aînés"
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  }
+]

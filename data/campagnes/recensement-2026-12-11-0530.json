@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Lusignan",
+    "code": "86139",
+    "dept": "86",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Lusignan",
+    "title": "Colis gourmands des aînés en remplacement du repas",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le magazine municipal de mai 2022 indique que le CCAS avait déjà distribué des colis gourmands l’année précédente, en remplacement du repas annuel annulé. Le chiffre de 310 concerne l’édition 2022 et ne doit pas être repris pour 2021.",
+    "sources": [
+      {
+        "url": "https://lusignan.fr/wp-content/uploads/2022/08/Lusignan-Magazine-Mai-2022.pdf#page=9",
+        "title": "Lusignan Magazine, mai 2022",
+        "publisher": "Commune de Lusignan",
+        "date": "2022-05",
+        "locator": "Page 9, mention rétrospective distincte de l’édition chiffrée de 2022."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Frossay",
+    "code": "44061",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Commune et CCAS de Frossay",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 80,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents au repas du 1er décembre",
+    "note": "Le bulletin municipal confirme que la commune, par le CCAS, a distribué à domicile plus de 80 colis gourmands aux personnes qui n’avaient pas pu assister au repas du 1er décembre 2018. Le total exact n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.frossay.fr/images/au-fil-des-jours/BulletinJanv2019_Web.pdf#page=3",
+        "title": "Au fil des jours, janvier 2019",
+        "publisher": "Commune de Frossay",
+        "date": "2019-01",
+        "locator": "Page 3, bilan du repas du 1er décembre 2018 et des remises à domicile."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Frossay",
+    "code": "44061",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Commune et CCAS de Frossay",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 235,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La rétrospective municipale de 2020 confirme que 235 colis gourmands ont été distribués après l’annulation du repas des aînés.",
+    "sources": [
+      {
+        "url": "https://www.frossay.fr/images/au-fil-des-jours/AFDJ_Janv_Fev_2021.pdf#page=3",
+        "title": "Au fil des jours, janvier–février 2021",
+        "publisher": "Commune de Frossay",
+        "date": "2021-01",
+        "locator": "Page 3, rétrospective 2020, chiffre de distribution."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Béville-le-Comte",
+    "code": "28039",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Béville-le-Comte",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 71,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents au repas de fin d’année",
+    "note": "Le bulletin municipal de février 2015 indique que 71 colis gourmands ont été distribués aux personnes âgées qui n’avaient pas pu participer au repas de fin d’année 2014.",
+    "sources": [
+      {
+        "url": "https://www.bevillelecomte.com/upload/feuille/fichier/Bulletin%20FEVRIER%20F%202015_2.pdf#page=3",
+        "title": "La Feuille bévilloise, février 2015",
+        "publisher": "Commune de Béville-le-Comte",
+        "date": "2015-02",
+        "locator": "Page 3, rétrospective des activités du CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Laventie",
+    "code": "62491",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS de Laventie",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans à domicile",
+    "note": "Le magazine municipal confirme le portage des colis gourmands par les élus et le CCAS à la fin de 2016, avec 339 foyers visités. Il ne chiffre pas séparément les colis remis ; la remise à la Maison Saint-Jean est distincte.",
+    "sources": [
+      {
+        "url": "https://fliphtml5.com/owha/hjbm/basic",
+        "title": "Laventie le mag n°5",
+        "publisher": "Commune de Laventie",
+        "date": null,
+        "locator": "Page 24, retour en images sur la distribution aux domiciles."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

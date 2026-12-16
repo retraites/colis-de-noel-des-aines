@@ -1,0 +1,71 @@
+[
+  {
+    "city": "Colombier-Fontaine",
+    "code": "25159",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Colombier-Fontaine",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 188,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune inscrits à l’opération.",
+    "note": "Le CCAS a offert 188 colis gourmands aux aînés lorsque le repas a de nouveau été annulé pour des raisons sanitaires. Le bulletin suivant confirme qu’il s’agissait d’une distribution de Noël aux aînés fin 2021 ; le nombre et le caractère gourmand ne sont pas transposés à 2020. Les deux bulletins formulent différemment le seuil autour de 65 ans.",
+    "sources": [
+      {
+        "url": "https://www.colombierfontaine.fr/userfiles/file/2022_bulletin_municipal.pdf#page=7",
+        "title": "Bulletin municipal de Colombier-Fontaine, 2022, p. 7",
+        "publisher": "Commune de Colombier-Fontaine",
+        "date": null,
+        "locator": "Page 7, rubrique « Repas des anciens - colis »."
+      },
+      {
+        "url": "https://www.colombierfontaine.fr/userfiles/file/2023_bulletin_36_pages.pdf#page=33",
+        "title": "Bulletin municipal de Colombier-Fontaine, 2023, p. 33",
+        "publisher": "Commune de Colombier-Fontaine",
+        "date": null,
+        "locator": "Page 33, rubrique « Colis de Noël », bilan des remises 2020 et 2021."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Étampes",
+    "code": "91223",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "CCAS et Ville d’Étampes",
+    "title": "Coffrets gourmands de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 50,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 65 ans et plus, bénéficiaires de l’allocation de solidarité aux personnes âgées.",
+    "note": "À Noël 2021, les élus ont livré 50 coffrets à domicile dans le cadre de l’opération du CCAS. Le journal municipal cite notamment du foie gras, une terrine de canard, une tartinade de saumon et des meringues. Le jour exact de remise n’est pas indiqué dans l’article.",
+    "sources": [
+      {
+        "url": "https://www.mairie-etampes.fr/wp-content/uploads/2022/10/n1239-1.pdf#page=6",
+        "title": "Étampes Info n° 1239, 10 décembre 2021, p. 6",
+        "publisher": "Ville d’Étampes",
+        "date": "2021-12-10",
+        "locator": "Page 6, article sur les coffrets de Noël du CCAS."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

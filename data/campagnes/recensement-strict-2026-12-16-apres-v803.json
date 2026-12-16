@@ -1,0 +1,33 @@
+[
+  {
+    "city": "Rolleville",
+    "code": "76534",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Centre communal d’action sociale de Rolleville",
+    "title": "Colis de Noël du CCAS remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 103,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Rolleville ; seuil d’âge non indiqué.",
+    "note": "Le CCAS de Rolleville a préparé et distribué 103 colis de Noël aux aînés en fin d’année 2023. Le contenu a été fourni par les commerçants locaux ; les photographies de la distribution montrent des assortiments alimentaires emballés. La composition détaillée n’est pas donnée. Le repas de printemps et l’aide alimentaire sont des actions distinctes.",
+    "sources": [
+      {
+        "url": "https://www.rolleville.net/sites/default/files/media/downloads/bulletin_municipal_2024_5.pdf#page=9",
+        "title": "Bulletin municipal de Rolleville, 2024",
+        "publisher": "Commune de Rolleville",
+        "date": null,
+        "locator": "Page imprimée et PDF 9, rubrique C.C.A.S., bilan 2023 et photographies légendées de la distribution."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

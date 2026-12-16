@@ -1,0 +1,219 @@
+[
+  {
+    "city": "Barbazan-Debat",
+    "code": "65062",
+    "dept": "65",
+    "region": "Occitanie",
+    "org": "Commune de Barbazan-Debat",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 538,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers avec une personne de 75 ans ou plus.",
+    "note": "Ne pas confondre avec les quelque 230 convives du repas.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2024/12/28/distribution-de-colis-garnis-aux-aines-12416659.php",
+        "title": "Distribution de colis garnis aux aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2024-12-28",
+        "locator": "Le compte rendu confirme que les 538 colis gourmands ont été remis."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Castéra-Verduzan",
+    "code": "32083",
+    "dept": "32",
+    "region": "Occitanie",
+    "org": "Commune de Castéra-Verduzan",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants seuls âgés de plus de 75 ans.",
+    "note": "52 personnes ciblées ; la source confirme le début des remises, pas le total livré.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2024/12/28/les-colis-de-noel-de-la-commune-12416665.php",
+        "title": "Les colis de Noël de la commune",
+        "publisher": "La Dépêche du Midi",
+        "date": "2024-12-28",
+        "locator": "Le reportage relate le début des tournées des élus pour remettre les colis de produits locaux."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Marciac",
+    "code": "32233",
+    "dept": "32",
+    "region": "Occitanie",
+    "org": "Commune de Marciac",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 123,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants à partir de 80 ans.",
+    "note": "16 couples et 107 personnes seules ; les remises à domicile encore prévues ne sont pas incluses.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2023/12/24/un-colis-de-noel-offert-aux-seniors-par-la-mairie-de-marciac-11661513.php",
+        "title": "Un colis de Noël offert aux seniors par la mairie de Marciac",
+        "publisher": "La Dépêche du Midi",
+        "date": "2023-12-24",
+        "locator": "Le reportage confirme un colis pour chacun des 16 couples et 107 habitants seuls."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Bordères-sur-l'Échez",
+    "code": "65100",
+    "dept": "65",
+    "region": "Occitanie",
+    "org": "CCAS et commune de Bordères-sur-l’Échez",
+    "title": "Colis de Noël des aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 320,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans.",
+    "note": "120 colis pour couples, environ 200 individuels. Ne pas ajouter les 17 visites avec chocolats en maison de retraite.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2015/12/24/2244204-noel-pour-tous-avec-le-ccas.html",
+        "title": "Noël pour tous avec le CCAS",
+        "publisher": "La Dépêche du Midi",
+        "date": "2015-12-24",
+        "locator": "Le compte rendu documente les remises à domicile par le CCAS."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Saint-Julien-sur-Reyssouze",
+    "code": "01367",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Julien-sur-Reyssouze",
+    "title": "Colis de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 22,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants à partir de 75 ans absents du repas.",
+    "note": "Les dix remises à la MARPA sont comprises dans les 22.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2026/12/05/remise-des-colis-de-noel-pour-les-personnes-de-75-ans-et-plus",
+        "title": "Remise des colis de Noël pour les personnes de 75 ans et plus",
+        "publisher": "Le Progrès",
+        "date": "2026-12-05",
+        "locator": "Le reportage confirme que 22 paniers gourmands ont été remis."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Simandres",
+    "code": "69295",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Simandres",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants à partir de 70 ans.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/culture-loisirs/2025/12/19/le-centre-communal-d-action-sociale-a-distribue-les-colis-aux-habitants",
+        "title": "Le centre communal d’action sociale a distribué les colis aux habitants",
+        "publisher": "Le Progrès",
+        "date": "2025-12-19",
+        "locator": "Le reportage confirme une remise de colis par le CCAS assisté des élus enfants, le 17 décembre."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Sauvessanges",
+    "code": "63412",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Sauvessanges",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 59,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes n’ayant pas participé au repas des aînés.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.sauvessanges.fr/userfile/fichier-telechargement/1772702144-BM-SAUV-2026---VF2.pdf#page=13",
+        "title": "Bulletin municipal 2026, p. 13",
+        "publisher": "Commune de Sauvessanges",
+        "date": null,
+        "locator": "Le bulletin rapporte qu’en décembre 59 personnes ont chacune reçu un colis gourmand à domicile ou en établissement."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

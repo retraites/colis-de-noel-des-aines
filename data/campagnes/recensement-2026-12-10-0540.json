@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Le Relecq-Kerhuon",
+    "code": "29235",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS du Relecq-Kerhuon",
+    "title": "Distributions mensuelles de colis alimentaires et colis d’urgence",
+    "year": 2014,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Ménages en difficulté",
+    "note": "Le bilan 2014 du CCAS confirme une distribution régulière d’aide alimentaire avec la Banque alimentaire du Finistère et des colis d’urgence. La comparaison 2008–2014 donne des évolutions, mais pas le total annuel des colis.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/948cfe47267a7cef575884a54cbf1421",
+        "title": "Compte rendu du conseil municipal du 5 février, bilan 2014 du CCAS",
+        "publisher": "Ville du Relecq-Kerhuon",
+        "date": "2015-02-05",
+        "locator": "Rubrique 3.2 Aide alimentaire du bilan d’activité 2014."
+      }
+    ],
+    "canalRecherche": "rapport municipal"
+  },
+  {
+    "city": "Val d'Arcomie",
+    "code": "15108",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Val d’Arcomie",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 155,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune et résidents en maison de retraite",
+    "note": "Le bulletin indique 140 colis offerts aux habitants et 15 autres livrés en maison de retraite, soit 155. L’essentiel des remises a eu lieu le dernier week-end de décembre.",
+    "sources": [
+      {
+        "url": "https://valdarcomie.fr/wp-content/uploads/2026/01/Bulletin-Municipal-Janvier-2026.pdf#page=12",
+        "title": "Bulletin municipal de janvier 2026, Colis de Noël de nos aînés",
+        "publisher": "Commune de Val d’Arcomie",
+        "date": "2026-01",
+        "locator": "Deux groupes distincts, 140 et 15, et colis garnis de mets et mignardises."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Val d'Arcomie",
+    "code": "15108",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Val d’Arcomie",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 136,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus",
+    "note": "136 colis alimentaires distribués par les élus, comprenant notamment cidre, pâté, biscuits et chocolats. Les 12 colis de soin destinés aux pensionnaires ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://valdarcomie.fr/wp-content/uploads/2025/01/Bulletin-Municipal-Janvier-2025.pdf#page=14",
+        "title": "Bulletin municipal de janvier 2025, Colis de Noël",
+        "publisher": "Commune de Val d’Arcomie",
+        "date": "2025-01",
+        "locator": "Page imprimée 14 : 136 colis alimentaires effectivement distribués."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Vérand",
+    "code": "38463",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Saint-Vérand (Isère)",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne participant pas au repas",
+    "note": "Le journal municipal indique que les aînés qui n’avaient pas choisi le repas du 1er décembre ont reçu un colis garni de produits gourmands. Les quelque 100 personnes citées sont les convives, pas les destinataires des colis.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/f4c99afba7c9f5a709f2d21eafe44c6e",
+        "title": "Journal communal d’avril 2025, Repas des aînés",
+        "publisher": "Commune de Saint-Vérand",
+        "date": "2025-04",
+        "locator": "Rubrique Ça s’est passé sur Saint-Vérand : colis reçus, bilan des fêtes 2024."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Germain-Laval",
+    "code": "42230",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Saint-Germain-Laval (Loire)",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans",
+    "note": "Le 14 décembre 2024, 123 bénéficiaires ont reçu la visite des élus pour la distribution de paniers gourmands. Le bulletin mentionne aussi les résidents de maisons de retraite, sans total clair englobant les deux groupes.",
+    "sources": [
+      {
+        "url": "https://storage.googleapis.com/ugo-prod-fr-1.appspot.com/accounts/dce31588-d9f0-4cd4-9476-c431703368aa/documents/5ae17e5a-5871-4681-8622-9913e2720121.pdf#page=8",
+        "title": "Bulletin municipal 2025, Repas de Noël et colis du CCAS offerts aux seniors",
+        "publisher": "Commune de Saint-Germain-Laval",
+        "date": "2025-01",
+        "locator": "Le bulletin distingue la tournée effective du 14 décembre et les 120 convives du repas."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Courseulles-sur-Mer",
+    "code": "14191",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "CCAS de Courseulles-sur-Mer",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 337,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le journal municipal de l’hiver 2026 fait état de 337 colis gourmands distribués en décembre 2025. Les 937 chèques-cadeaux et les chocolats des deux EHPAD sont des gestes distincts.",
+    "sources": [
+      {
+        "url": "https://www.courseulles-sur-mer.com/wp-content/uploads/2026/02/JOURNAL-MUNICIPAL-n%C2%B0157-Hiver-2026-PDF-HD.pdf#page=10",
+        "title": "Journal municipal n°157, hiver 2026",
+        "publisher": "Ville de Courseulles-sur-Mer",
+        "date": null,
+        "locator": "Le journal municipal de l’hiver 2026 fait état de 337 colis gourmands distribués en décembre 2025. Les 937 chèques-cadeaux et les chocolats des deux EHPAD sont des gestes distincts."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Courseulles-sur-Mer",
+    "code": "14191",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "CCAS de Courseulles-sur-Mer",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits auprès du CCAS.",
+    "note": "Le bulletin de l’hiver 2024 atteste une remise de colis gourmands par le CCAS dans la salle du Conseil en décembre 2023. Les 329 inscrits ne sont pas un total de colis remis; les visites en résidence sont évoquées à part.",
+    "sources": [
+      {
+        "url": "https://www.courseulles-sur-mer.com/wp-content/uploads/2025/06/JOURNAL-MUNICIPAL-n%C2%B0149-Hiver-2024-PDF-BD.pdf#page=10",
+        "title": "Journal municipal n°149, hiver 2024",
+        "publisher": "Ville de Courseulles-sur-Mer",
+        "date": null,
+        "locator": "Le bulletin de l’hiver 2024 atteste une remise de colis gourmands par le CCAS dans la salle du Conseil en décembre 2023. Les 329 inscrits ne sont pas un total de colis remis; les visites en résidence sont évoquées à part."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Coudes",
+    "code": "63121",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Coudes",
+    "title": "Paniers gourmands remis aux aînés en janvier",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés concernés par le repas de fin d’année annulé.",
+    "note": "Le bulletin municipal confirme que les bénévoles du CCAS ont distribué en janvier 2022 des paniers sucrés et salés de produits régionaux et locaux. Les paniers remplaçaient le repas de fin d’année annulé. Le total n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.coudes.fr/userfile/fichier-telechargement/1658513746-BULLETIN-MAQUETTE-LAURYS-2VD.pdf#page=16",
+        "title": "Bulletin municipal de Coudes, 2022, vie municipale, CCAS",
+        "publisher": "Commune de Coudes",
+        "date": null,
+        "locator": "Le CCAS décrit la distribution effective de janvier 2022 et la nature des paniers."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Chapelle-Voland",
+    "code": "39104",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Chapelle-Voland",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 44,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 80 ans n’ayant pas participé au repas municipal.",
+    "note": "Le reportage indique que la commune a remis 44 colis gourmands le 22 décembre 2018. Ils contenaient notamment de la terrine, des fruits secs, des gâteaux et de la confiture.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/jura-39-edition-bresse/2018/12/26/distribution-de-colis-gourmands-de-fin-d-annee",
+        "title": "Chapelle-Voland : distribution de colis gourmands de fin d’année",
+        "publisher": "Le Progrès",
+        "date": "2018-12-28",
+        "locator": "Le reportage de terrain confirme 44 colis remis par la municipalité le samedi 22 décembre 2018."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  },
+  {
+    "city": "Foug",
+    "code": "54205",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Foug",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 320,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le reportage du 30 décembre 2023 fait état de près de 320 colis gourmands distribués. Il décrit la tournée à domicile des membres du CCAS et des élus. Ce compte est approximatif.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/culture-loisirs/2023/12/30/pres-de-320-colis-gourmands-distribues-aux-aines",
+        "title": "Près de 320 colis gourmands distribués aux aînés",
+        "publisher": "L’Est Républicain",
+        "date": "2023-12-30",
+        "locator": "Bilan rétrospectif de la remise et description de la tournée à domicile."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  }
+]

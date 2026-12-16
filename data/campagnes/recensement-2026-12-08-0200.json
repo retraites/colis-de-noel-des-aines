@@ -1,0 +1,343 @@
+[
+  {
+    "city": "Losne",
+    "code": "21356",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Losne et Comité des fêtes",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus",
+    "note": "Retraits de colis gourmands en mairie le 16 décembre 2023 ; aucun décompte publié.",
+    "sources": [
+      {
+        "url": "https://www.losne.fr/static/ac3c8fd3ee0343ae621566e2feec39d9/bulletin-municipal--23-defjf3janv24.pdf#page=5",
+        "title": "Bulletin municipal de janvier 2024, p. 5",
+        "publisher": "Commune de Losne",
+        "date": null,
+        "locator": "Le bulletin rétrospectif indique que le retrait a eu lieu et précise qu’il s’agissait de colis gourmands."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Déville-lès-Rouen",
+    "code": "76216",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune de Déville-lès-Rouen",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1300,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de la commune",
+    "note": "1 300 colis distribués ; la salle du Cailly a accueilli les retraits avec un protocole sanitaire adapté.",
+    "sources": [
+      {
+        "url": "https://deville-les-rouen.fr/wp-content/uploads/2021/01/deville-infos-267.pdf#page=2",
+        "title": "Déville Infos nº 267, janvier 2021, p. 2",
+        "publisher": "Commune de Déville-lès-Rouen",
+        "date": null,
+        "locator": "Le bulletin de janvier 2021 atteste 1 300 colis gourmands distribués pour Noël 2020."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Quentin-Fallavier",
+    "code": "38449",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Quentin-Fallavier",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 471,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "471 colis salés et sucrés préparés par un ESAT, distribués par les élus au début de décembre 2020.",
+    "sources": [
+      {
+        "url": "https://www.st-quentin-fallavier.fr/uploads/modules/publication/d7/30_923_SQMag-112-BD.pdf#page=6",
+        "title": "St-Quentin’Mag nº 112, janvier 2021, p. 6",
+        "publisher": "Commune de Saint-Quentin-Fallavier",
+        "date": null,
+        "locator": "Le bulletin de janvier 2021 donne le nombre de remises effectuées et la composition des colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "La Plaine-sur-Mer",
+    "code": "44126",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS de La Plaine-sur-Mer",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Retraits du 10 au 17 décembre 2024 et remises à domicile. Le bilan décrit des colis de l’épicerie locale et des restes, sans décompte certain des unités remises.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/e5a58c8e44953819ec80dee5c98ee0a0",
+        "title": "Procès-verbal du conseil d’administration du CCAS du 7 mars 2025",
+        "publisher": "CCAS de La Plaine-sur-Mer",
+        "date": "2025-03-07",
+        "locator": "Le procès-verbal rend compte des retraits et livraisons à domicile de colis alimentaires festifs."
+      }
+    ],
+    "canalRecherche": "procès-verbal CCAS"
+  },
+  {
+    "city": "La Plaine-sur-Mer",
+    "code": "44126",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS de La Plaine-sur-Mer",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remis du 8 au 12 décembre 2025, en salle et à domicile sur demande. Le total de 585 préparations évoqué ailleurs n’est pas assimilé à des remises.",
+    "sources": [
+      {
+        "url": "https://www.laplainesurmer.fr/wp-content/uploads/2026/01/Echo-plainais-n%C2%B0182-web.pdf#page=7",
+        "title": "L’Écho plainais nº 182, p. 7",
+        "publisher": "Commune de La Plaine-sur-Mer",
+        "date": null,
+        "locator": "Le bulletin rétrospectif confirme que les bénéficiaires sont repartis avec les colis fournis par l’épicerie locale et que les autres ont été livrés sur demande."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Vernouillet",
+    "code": "28404",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Vernouillet (Eure-et-Loir)",
+    "title": "Colis gourmands des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 756,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors n’ayant pas participé aux repas des aînés",
+    "note": "756 colis gourmands remis, distincts des 580 participants aux repas municipaux. Le bilan ne donne pas le jour précis de la distribution.",
+    "sources": [
+      {
+        "url": "https://www.vernouillet28.fr/media/5047/download/VLM65%20-%20Janv2025-6-web.pdf?v=1#page=11",
+        "title": "Vernouillet Le Mag nº 65, janvier 2025, p. 11",
+        "publisher": "Commune de Vernouillet (Eure-et-Loir)",
+        "date": null,
+        "locator": "Le bilan municipal rattache les 756 colis gourmands effectivement distribués à l’opération festive des repas des aînés en 2024."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Corneilhan",
+    "code": "34084",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Corneilhan",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "Colis gourmands distribués par les élus et bénévoles du CCAS, en remplacement du repas de Noël. Quantité non publiée.",
+    "sources": [
+      {
+        "url": "https://www.corneilhan.fr/sys.download.asp?FICHIER=eb5b2dda-0baf-436a-a78e-cc75b4c1e83d.pdf&FILENAME=journal+N%EF%BF%BD1_2021.pdf#page=12",
+        "title": "Journal officiel de la commune nº 1, 2021, p. 12",
+        "publisher": "Commune de Corneilhan",
+        "date": null,
+        "locator": "Le journal municipal confirme les remises intervenues avant le prochain repas prévu pour fin 2021."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Mézeray",
+    "code": "72195",
+    "dept": "72",
+    "region": "Pays de la Loire",
+    "org": "Commune et CCAS de Mézeray",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 123,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus",
+    "note": "123 colis de produits locaux distribués le 10 janvier 2026 avec l’aide du conseil municipal des jeunes.",
+    "sources": [
+      {
+        "url": "https://ville-mezeray.fr/colis-de-noel-2/",
+        "title": "Colis de Noël, 12 janvier 2026",
+        "publisher": "Commune de Mézeray",
+        "date": "2026-01-12",
+        "locator": "Le compte rendu municipal date la distribution du 10 janvier et en indique la quantité et la composition."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Mézeray",
+    "code": "72195",
+    "dept": "72",
+    "region": "Pays de la Loire",
+    "org": "Commune et CCAS de Mézeray",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 100,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus",
+    "note": "100 colis de produits locaux confectionnés puis distribués le samedi 13 janvier 2024. Le bulletin a été publié en janvier 2025.",
+    "sources": [
+      {
+        "url": "https://ville-mezeray.fr/wp-content/uploads/2025/01/Bulletin-municipal-Mezeray-2025-71.pdf#page=12",
+        "title": "Bulletin municipal nº 71, janvier 2025, p. 12",
+        "publisher": "Commune de Mézeray",
+        "date": null,
+        "locator": "Le bulletin indique expressément le 13 janvier 2024 comme date de remise, et mentionne 100 colis effectivement distribués."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Genvry",
+    "code": "60270",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Genvry",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 46,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Un colis de produits régionaux remis à chacune des 46 personnes le 4 décembre 2022.",
+    "sources": [
+      {
+        "url": "https://www.genvry.fr/colis-de-noel/",
+        "title": "Colis de Noël, publié le 6 janvier 2023",
+        "publisher": "Commune de Genvry",
+        "date": "2023-01-06",
+        "locator": "Le compte rendu municipal indique un colis garni par bénéficiaire et 46 bénéficiaires. L’index du site date le compte rendu du 6 janvier 2023."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Pontault-Combault",
+    "code": "77373",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Ville de Pontault-Combault",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1500,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Plus de 1 500 colis gourmands distribués début décembre 2022 par les élus et bénévoles, selon le bulletin municipal.",
+    "sources": [
+      {
+        "url": "https://www.pontault-combault.fr/sites/default/files/mag_004.pdf#page=10",
+        "title": "Le Mag Pontault-Combault nº 004, février 2023, p. 10",
+        "publisher": "Ville de Pontault-Combault",
+        "date": null,
+        "locator": "Le magazine municipal relate la remise effective de plus de 1 500 colis, pour Noël 2022."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

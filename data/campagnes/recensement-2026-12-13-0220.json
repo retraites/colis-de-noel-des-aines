@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Baladou",
+    "code": "46016",
+    "dept": "46",
+    "region": "Occitanie",
+    "org": "Commune de Baladou",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants inscrits sur une liste électorale communale, de plus de 75 ans, absents du repas",
+    "note": "Le bulletin de janvier 2020 rapporte le repas du dimanche 15 décembre 2019 et la remise de colis gourmands aux absents. Les personnes en maison de retraite ont reçu séparément une boîte de chocolats. Pas de total de colis.",
+    "sources": [
+      {
+        "url": "https://www.baladou.fr/fileadmin/documents/pdf/Petit_Baladin/Baladin_N___37.pdf",
+        "title": "Le Petit Baladin n° 37, janvier 2020",
+        "publisher": "Commune de Baladou",
+        "date": null,
+        "locator": "Rubrique Noël des aînés : colis reçus par les absents au repas du 15 décembre."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Baladou",
+    "code": "46016",
+    "dept": "46",
+    "region": "Occitanie",
+    "org": "Commune de Baladou",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 33,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans inscrits sur une liste électorale communale",
+    "note": "Le Petit Baladin relate 33 colis gourmands reçus par les personnes qui n’ont pas participé au repas du samedi 18 décembre 2021. Les 18 personnes présentes au repas ne sont pas incluses. Colis de pâtés, foie gras, produits aux noix, vin et papillotes.",
+    "sources": [
+      {
+        "url": "https://www.baladou.fr/fileadmin/documents/pdf/Petit_Baladin/petit_baladin_41_web.pdf#page=7",
+        "title": "Le Petit Baladin n° 41, janvier 2022, p. 6–7",
+        "publisher": "Commune de Baladou",
+        "date": null,
+        "locator": "Le bulletin sépare les 18 convives et les 33 personnes ayant reçu un colis gourmand."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Feurs",
+    "code": "42094",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Feurs",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1060,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Feurs",
+    "note": "Le Progrès rapporte 1 060 colis effectivement distribués le mardi 8 décembre 2026 par le CCAS et les élus. Le procès-verbal du conseil d’administration du CCAS du 23 juin 2026 confirme la nature alimentaire du colis de Noël par la dégustation de ses produits. Le détail de la garniture retenue n’est pas établi.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2026/12/12/1-060-colis-de-noel-distribues-aux-aines",
+        "title": "1 060 colis de Noël distribués aux aînés, 12 décembre 2026",
+        "publisher": "Le Progrès",
+        "date": "2026-12-12",
+        "locator": "Le reportage donne la date et le nombre distribué ; nature alimentaire recoupée par le PV du CCAS du 23 juin 2026 (point 6)."
+      }
+    ],
+    "canalRecherche": "presse locale et PV du CCAS"
+  },
+  {
+    "city": "Sainte-Suzanne",
+    "code": "25526",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Sainte-Suzanne (Doubs)",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 75,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants éligibles de 70 ans et plus",
+    "note": "Le bulletin municipal de janvier 2024 rapporte que le CCAS a offert 75 colis alimentaires préparés par la Maison du Bocal de Valentigney. Les bons d’achat de 40 à 90 euros sont distincts et ne sont pas comptés parmi les colis.",
+    "sources": [
+      {
+        "url": "https://www.commune-herimoncourt.fr/fileadmin/mediatheque_sainte-suzanne/Kiosque/Bulletin_Municipal/2020-2026/Bulletin_Ste_Suzanne_2024-1.pdf#page=7",
+        "title": "Bulletin municipal de Sainte-Suzanne, janvier 2024, p. 12",
+        "publisher": "Commune de Sainte-Suzanne",
+        "date": null,
+        "locator": "Rubrique Colis de Noël : 75 colis offerts, destinataires et composition alimentaire illustrée."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Coray",
+    "code": "29041",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "Commune et CCAS de Coray",
+    "title": "Colis de Noël de produits locaux des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 80 ans absentes du repas des aînés",
+    "note": "Le bulletin municipal de 2024 rend compte des colis de produits locaux livrés à domicile par les élus ou le CCAS aux plus de 80 ans qui n’ont pas participé au repas du dimanche 15 octobre 2023. Aucun total de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://coray.bzh/wp-content/uploads/2024/04/CORAY-BM-2024-final.pdf#page=5",
+        "title": "Bulletin municipal de Coray, 2024, rubrique Repas du CCAS",
+        "publisher": "Commune de Coray",
+        "date": null,
+        "locator": "L’encadré confirme les livraisons à domicile de colis de produits locaux et la page illustre les denrées."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

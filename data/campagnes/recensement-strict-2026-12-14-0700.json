@@ -1,0 +1,95 @@
+[
+  {
+    "city": "Mérignies",
+    "code": "59398",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Mérignies",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus.",
+    "note": "Le bulletin municipal de janvier–mars 2026 relate la distribution des colis de Noël des aînés à domicile ou à l’Espace Sport et Culture. Un commerçant local a fourni des produits frais et artisanaux. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://merignies.fr/sites/default/files/2026-01/Merignies-Bulletin-12-2025-WEB.pdf#page=8",
+        "title": "Bulletin trimestriel de Mérignies, janvier–mars 2026 : Goûter des aînés",
+        "publisher": "Commune de Mérignies",
+        "date": null,
+        "locator": "P. 8 du PDF : distribution du colis de Noël en retrait ou à domicile."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Rogny-les-Sept-Écluses",
+    "code": "89324",
+    "dept": "89",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Rogny-les-Sept-Écluses",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 133,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus.",
+    "note": "Les conseillers municipaux ont distribué 139 colis au total. Six contenaient des produits de beauté destinés à des résidents de maison de retraite. Les 133 colis alimentaires restants contenaient notamment du foie gras, une terrine de cerf, de la confiture et des biscuits.",
+    "sources": [
+      {
+        "url": "https://www.rogny-les-7-ecluses.fr/media/2019-1.pdf#page=24",
+        "title": "Bulletin municipal 2019 : Le Noël des aînés",
+        "publisher": "Commune de Rogny-les-Sept-Écluses",
+        "date": null,
+        "locator": "PDF p. 24 (p. imprimée 22) : bilan du Noël 2018, contenu et décompte séparé des cadeaux non alimentaires."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Cubzac-les-Ponts",
+    "code": "33143",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Cubzac-les-Ponts",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 80 ans et plus.",
+    "note": "Le bilan municipal des fêtes rapporte la remise de colis gourmands aux habitants âgés de 80 ans et plus. Il ne chiffre pas les colis et ne précise pas leur jour de remise.",
+    "sources": [
+      {
+        "url": "https://www.cubzaclesponts.fr/data/rawdata/bm-2025.pdf#page=7",
+        "title": "Cubzac-les-Ponts Le Mag no 29, 2025 : Noël pour tous",
+        "publisher": "Commune de Cubzac-les-Ponts",
+        "date": null,
+        "locator": "P. 7, bilan des fêtes : les colis gourmands des aînés sont distingués du repas, des cadeaux du personnel et des boîtes solidaires."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

@@ -1,0 +1,95 @@
+[
+  {
+    "city": "Saint-Sulpice",
+    "code": "01387",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Sulpice (commission affaires sociales)",
+    "title": "Colis de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "La commission municipale a remis des colis de Noël aux plus de 70 ans. Le colis réunissait des produits locaux, notamment des gourmandises d’un artisan de Saint-Sulpice, et un plaid. Une vingtaine préparée ; total remis non précisé.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2026/12/13/les-colis-ont-ete-remis-aux-anciens",
+        "title": "Saint-Sulpice. Les colis ont été remis aux anciens",
+        "publisher": "Le Progrès",
+        "date": "2026-12-13",
+        "locator": "La commission municipale a remis des colis de Noël aux plus de 70 ans. Le colis réunissait des produits locaux, notamment des gourmandises d’un artisan de Saint-Sulpice, et un plaid. Une vingtaine préparée ; total remis non précisé."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Fonbeauzard",
+    "code": "31186",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Fonbeauzard",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans.",
+    "note": "Colis des fêtes 2021, remis en janvier 2022 en mairie ou à domicile après un retard de livraison. Terrine, foie gras, volaille, vin et douceurs. La mairie annonce 427 inscrits et environ 40 remises à domicile, pas un décompte final tous modes confondus. Page 19 vérifiée visuellement.",
+    "sources": [
+      {
+        "url": "https://www.ville-fonbeauzard.fr/_resource/Echo%20%28journal%20commune%29/2022/ECHO%20N%C2%B095%20-%20MARS%202022.pdf?download=true#page=19",
+        "title": "L’Écho de Fonbeauzard n°95, mars 2022, p. 19",
+        "publisher": "Commune de Fonbeauzard",
+        "date": null,
+        "locator": "Colis des fêtes 2021, remis en janvier 2022 en mairie ou à domicile après un retard de livraison. Terrine, foie gras, volaille, vin et douceurs. La mairie annonce 427 inscrits et environ 40 remises à domicile, pas un décompte final tous modes confondus. Page 19 vérifiée visuellement."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Fonbeauzard",
+    "code": "31186",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Fonbeauzard",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune préalablement inscrits.",
+    "note": "Les colis gastronomiques ont été remis peu avant Noël 2022 à la place du repas des aînés. Des retraits étaient encore possibles le 4 janvier 2023 ; le nombre total remis n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2023/01/04/la-ceremonie-des-voeux-aura-t-elle-lieu-10903127.php",
+        "title": "Fonbeauzard. La cérémonie des vœux aura-t-elle lieu ?",
+        "publisher": "La Dépêche du Midi",
+        "date": "2023-01-04",
+        "locator": "Les colis gastronomiques ont été remis peu avant Noël 2022 à la place du repas des aînés. Des retraits étaient encore possibles le 4 janvier 2023 ; le nombre total remis n’est pas publié."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Rogny-les-Sept-Écluses",
+    "code": "89324",
+    "dept": "89",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Rogny-les-Sept-Écluses",
+    "title": "Colis de Noël aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 133,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 70 ans",
+    "note": "Le bulletin distingue 88 colis alimentaires individuels et 45 colis alimentaires pour couples, soit 133 colis. Les sept colis de produits de beauté remis en maison de retraite ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.rogny-les-7-ecluses.fr/media/2021.pdf#page=26",
+        "title": "Bulletin municipal 2021",
+        "publisher": "Commune de Rogny-les-Sept-Écluses",
+        "date": null,
+        "locator": "p. 26, « Le Noël de nos aînés »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Thueyts",
+    "code": "07322",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Thueyts",
+    "title": "Colis de Noël aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 80 ans et plus, dont résidents de l’EHPAD Les Vergers",
+    "note": "Le bulletin confirme la remise de colis de produits locaux en établissement. Les 103 colis cités sont ceux confectionnés, pas le total effectivement remis. Les sachets de friandises donnés séparément ne sont pas comptés.",
+    "sources": [
+      {
+        "url": "https://www.thueyts.fr/uploads/documents/l-athog-lien-n-19-FR-286.pdf?1772245795=#page=10",
+        "title": "Athog’Lien n°19 (janvier 2026)",
+        "publisher": "Commune de Thueyts",
+        "date": null,
+        "locator": "p. 10, retour sur les fêtes de décembre 2025"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Thueyts",
+    "code": "07322",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Thueyts",
+    "title": "Colis de Noël aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 80 ans et plus, dont résidents de l’EHPAD Les Vergers",
+    "note": "Le bulletin décrit des colis composés notamment de charcuterie, chocolat, gâteau et jus de fruits. Les remises à l’EHPAD sont attestées ; le nombre de colis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.thueyts.fr/uploads/documents/l-athog-lien-n-7-FR-78.pdf#page=8",
+        "title": "Athog’Lien n°7 (janvier 2023)",
+        "publisher": "Commune de Thueyts",
+        "date": null,
+        "locator": "p. 8, retour sur Noël 2022"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Thueyts",
+    "code": "07322",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Thueyts",
+    "title": "Colis de Noël aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 80 ans et plus, dont résidents de l’EHPAD",
+    "note": "Le bulletin rend compte de la remise de colis de produits locaux confectionnés par Vival. Aucun total de colis n’est donné.",
+    "sources": [
+      {
+        "url": "https://www.thueyts.fr/uploads/documents/l-athog-lien-n-3-FR-76.pdf#page=14",
+        "title": "Athog’Lien n°3",
+        "publisher": "Commune de Thueyts",
+        "date": null,
+        "locator": "p. 14, « Les colis de Noël »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Château-Thierry",
+    "code": "02168",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "Ville de Château-Thierry et CCAS, en partenariat avec les associations caritatives",
+    "title": "Colis solidaires pour Noël",
+    "year": 2020,
+    "family": "festif-solidaire",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires du CCAS en situation de fragilité",
+    "note": "Le magazine municipal rapporte plus de 100 colis distribués, composés de denrées non périssables et d’autres produits. Le total exact n’est pas donné.",
+    "sources": [
+      {
+        "url": "https://www.chateau-thierry.fr/sites/chateau-thierry/files/document/publication/vct_5-def_web_compresslourd.pdf#page=4",
+        "title": "Magazine de Château-Thierry n°5",
+        "publisher": "Ville de Château-Thierry",
+        "date": null,
+        "locator": "p. 4, « 09 DÉC. — Des colis solidaires pour Noël »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal – relance sur domaine"
+  }
+]

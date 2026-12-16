@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Bailleul-Sir-Berthoult",
+    "code": "62073",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune et comité consultatif d’action sociale de Bailleul-Sir-Berthoult",
+    "title": "Boîtes de chocolats de Noël offertes en EHPAD",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés bailleulois résidant en EHPAD",
+    "note": "Le bulletin confirme que deux membres du comité ont remis des boîtes de chocolats aux aînés résidant en EHPAD. Le total de 129 décrit la tournée générale et les retraits en mairie, pas cette remise distincte.",
+    "sources": [
+      {
+        "url": "https://www.bailleulsireberthoult.fr/fileadmin/Public/Bailleulsireberthoult/Documents/BailleulInfos/2023-02-Bailleul-Infos.pdf#page=8",
+        "title": "Bailleul Infos, février 2023, p. 8",
+        "publisher": "Commune de Bailleul-Sir-Berthoult",
+        "date": "2023-02",
+        "locator": "Bilan municipal : nature chocolat et remise effective distincte de la tournée générale."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Chilly-le-Vignoble",
+    "code": "39146",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Chilly-le-Vignoble",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus",
+    "note": "Sous l’intitulé Noël 2023, la commission confirme la remise en salle puis à domicile des valisettes de produits, dont une confiture du village. Nombre inconnu et date du jour non reprise car incohérente.",
+    "sources": [
+      {
+        "url": "https://chillylevignoble.fr/fr/rb/593387/la-commission-sociale",
+        "title": "Commission sociale, Noël des aînés 2023",
+        "publisher": "Commune de Chilly-le-Vignoble",
+        "date": null,
+        "locator": "Campagne 2023 selon le titre municipal ; double remise effective et composition."
+      }
+    ],
+    "canalRecherche": "Site municipal"
+  },
+  {
+    "city": "Marnay",
+    "code": "71283",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Marnay (Saône-et-Loire)",
+    "title": "Colis de confiserie des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés empêchés de participer, notamment en EHPAD",
+    "note": "Le bilan du repas des aînés distingue les colis de confiserie offerts aux aînés empêchés des repas pris en salle et à domicile. Aucun nombre de colis indiqué.",
+    "sources": [
+      {
+        "url": "https://www.mairie-marnay.fr/static/86e821fa2e32a36e0573492b9126db0b/bulletin--21.pdf#page=10",
+        "title": "Bulletin municipal de Marnay 2021",
+        "publisher": "Commune de Marnay",
+        "date": null,
+        "locator": "Rubrique « Le repas des aînés », page 10 du PDF."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Montmelard",
+    "code": "71316",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CIAS du territoire de Montmelard",
+    "title": "Colis gourmands de Noël des aînés de Montmelard",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Montmelard de 75 ans et plus, à domicile",
+    "note": "Le bulletin confirme la tournée à domicile les 17 et 18 décembre 2021 et documente les fromages, biscuits, veloutés et chocolat. Les colis remis à l’accueil des EHPAD ne sont pas inclus ; la quantité reste non renseignée.",
+    "sources": [
+      {
+        "url": "https://www.montmelard.fr/uploads/montmelard/documents/bulletin-municipal/BULLETIN-MAIRIE-MONTMELARD.pdf#page=27",
+        "title": "Bulletin municipal de Montmelard 2021",
+        "publisher": "Commune de Montmelard",
+        "date": null,
+        "locator": "Rubrique CIAS, page 27 du PDF."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Montmelard",
+    "code": "71316",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CIAS du territoire de Montmelard",
+    "title": "Colis gourmands de Noël des aînés de Montmelard",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Montmelard de 75 ans et plus, à domicile",
+    "note": "Le bulletin confirme la tournée à domicile les 17 décembre 2022 et documente les produits alimentaires présentés en photo. Les colis remis à l’accueil des EHPAD ne sont pas inclus ; la quantité reste non renseignée.",
+    "sources": [
+      {
+        "url": "https://www.montmelard.fr/uploads/montmelard/documents/bulletin-municipal/Bulletin%25202022.pdf#page=22",
+        "title": "Bulletin municipal de Montmelard 2022",
+        "publisher": "Commune de Montmelard",
+        "date": null,
+        "locator": "Rubrique CIAS, page 22 du PDF."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "editeur": "Tahiti Infos",
+    "url": "https://www.tahiti-infos.com/xml/syndication.rss",
+    "accueil": "https://www.tahiti-infos.com/"
+  },
+  {
+    "editeur": "RFI",
+    "url": "https://www.rfi.fr/fr/rss",
+    "accueil": "https://www.rfi.fr/fr/"
+  },
+  {
+    "editeur": "Reporterre",
+    "url": "https://reporterre.net/spip.php?page=backend-simple",
+    "accueil": "https://reporterre.net/"
+  },
+  {
+    "editeur": "Bondy Blog",
+    "url": "https://www.bondyblog.fr/feed/",
+    "accueil": "https://www.bondyblog.fr/"
+  },
+  {
+    "editeur": "Marsactu",
+    "url": "https://marsactu.fr/feed/",
+    "accueil": "https://marsactu.fr/"
+  },
+  {
+    "editeur": "Rue89 Strasbourg",
+    "url": "https://www.rue89strasbourg.com/feed",
+    "accueil": "https://www.rue89strasbourg.com/"
+  },
+  {
+    "editeur": "Splann !",
+    "url": "https://splann.org/feed/",
+    "accueil": "https://splann.org/"
+  },
+  {
+    "editeur": "Le Poing",
+    "url": "https://lepoing.net/feed/",
+    "accueil": "https://lepoing.net/"
+  },
+  {
+    "editeur": "Mediacités",
+    "url": "https://www.mediacites.fr/feed/",
+    "accueil": "https://www.mediacites.fr/"
+  }
+]

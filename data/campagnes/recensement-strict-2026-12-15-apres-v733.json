@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Gastins",
+    "code": "77201",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Gastins",
+    "title": "Colis de douceurs de Noël remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bulletin retrace les colis de douceurs offerts pour Noël 2024. Les 62 colis et les œufs pralinés cités dans le même texte concernent Pâques, non Noël. Nombre et composition précise du colis de Noël non indiqués.",
+    "sources": [
+      {
+        "url": "https://www.mairie-gastins.com/wp-content/uploads/sites/20/koba-documents/Bulletin-municipal-2024-2025.pdf#page=8",
+        "title": "L’Écho de Gastins 2024–2025",
+        "publisher": "Commune de Gastins",
+        "date": null,
+        "locator": "PDF p. 8, retour des actions auprès des aînés."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Vandélicourt",
+    "code": "60654",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Commune de Vandélicourt",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 65,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Les élus ont remis 65 colis de dégustation aux aînés le 13 décembre 2020. Les 52 cadeaux aux enfants relèvent d’une opération distincte l’après-midi. Produits précis et seuil d’âge non indiqués.",
+    "sources": [
+      {
+        "url": "https://www.vandelicourt.fr/culture-loisirs-et-patrimoine/activites-culturelles-et-de-loisirs/",
+        "title": "Activités culturelles et de loisirs, rétrospective communale",
+        "publisher": "Commune de Vandélicourt",
+        "date": null,
+        "locator": "Encadré sur la distribution du 13 décembre 2020."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Jouet-sur-l'Aubois",
+    "code": "18118",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Jouet-sur-l’Aubois et CCAS",
+    "title": "Colis gourmands de fin d’année remis aux aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus inscrits sur les listes électorales.",
+    "note": "Le bulletin confirme que les élus et le CCAS ont préparé et offert aux aînés des colis gourmands pour les fêtes. Les denrées provenaient de commerçants locaux. Nombre et date exacte non indiqués.",
+    "sources": [
+      {
+        "url": "https://www.mairie-jouetsurlaubois.fr/userfile/documents/Bulletins%20municipaux/5089_2019120274-COMPLETbd.pdf#page=9",
+        "title": "Bulletin municipal de Jouet-sur-l’Aubois, 2020",
+        "publisher": "Commune de Jouet-sur-l’Aubois",
+        "date": null,
+        "locator": "PDF p. 9, bilan des activités du CCAS."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Bourdon",
+    "code": "80123",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "Commune de Bourdon",
+    "title": "Colis régionaux de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le conseil municipal a distribué aux aînés des colis de Noël garnis de produits régionaux. Les repas livrés et les cadeaux pour enfants sont des opérations distinctes. Ni le nombre ni la date exacte des colis remis ne sont précisés.",
+    "sources": [
+      {
+        "url": "https://www.ville-bourdon.fr/un-noel-pas-comme-les-autres/",
+        "title": "Un Noël pas comme les autres",
+        "publisher": "Commune de Bourdon",
+        "date": "2020-12-31",
+        "locator": "Bilan communal de la distribution des colis de Noël."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

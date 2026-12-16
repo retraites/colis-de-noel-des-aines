@@ -1,0 +1,164 @@
+[
+  {
+    "city": "Saint-Georges-de-Didonne",
+    "code": "17333",
+    "dept": "17",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Saint-Georges-de-Didonne",
+    "title": "Colis gourmands solidaires de Noël",
+    "year": 2024,
+    "family": "festif-solidaire",
+    "stage": "distribue",
+    "q": 80,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes éligibles aux critères sociaux du CCAS, pas seulement les aînés",
+    "note": "Le CCAS a remis en mains propres 80 colis contenant des produits régionaux, confectionnés par des commerçants locaux. Le repas des aînés est une opération distincte.",
+    "sources": [
+      {
+        "url": "https://www.saintgeorgesdedidonne.fr/wp-content/uploads/2025/02/Lecho-de-Saint-Georges-de-Didonne-N%C2%B033-Hiver-2025.pdf#page=10",
+        "title": "L’Écho de Saint-Georges-de-Didonne n°33, hiver 2025, p. 10",
+        "publisher": "Commune de Saint-Georges-de-Didonne",
+        "date": "2025-02",
+        "locator": "La rubrique du CCAS présente le nombre de colis offerts pendant les fêtes et les distingue du repas des aînés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bourg-lès-Valence",
+    "code": "26058",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville et CCAS de Bourg-lès-Valence",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 2400,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits de 65 ans et plus",
+    "note": "Plus de 2 400 colis ont été remis les 20 et 21 décembre selon le bulletin municipal. Le Dauphiné Libéré décrit les spécialités locales, dont tapenade, huile de noix, terrine et chocolat. Le spectacle était une option séparée. Le reportage confirme les retraits dès le 20 décembre et décrit le vin blanc, l’huile d’olive, la crème de marron, le pâté et le chocolat. Les 900 colis duo et 640 colis solo cités dans le reportage ne constituent pas un bilan final. Le bulletin municipal n° 206, p. 4, explicitement relu, rapporte plus de 2 400 colis distribués les 20 et 21 décembre ; conserver ce résultat en signalant que les deux sources ne donnent pas le même chiffre et sans les additionner.",
+    "sources": [
+      {
+        "url": "https://www.ici.fr/infos/societe/a-bourg-les-valence-les-seniors-sont-heureux-de-recevoir-leurs-colis-de-noel-1640011820",
+        "title": "À Bourg-lès-Valence, les seniors sont heureux de recevoir leurs colis de Noël",
+        "publisher": "ICI Drôme Ardèche (Radio France)",
+        "date": "2021-12-21",
+        "locator": "Reportage du 21 décembre 2021, premier jour de remises et composition."
+      },
+      {
+        "url": "https://www.bourg-les-valence.fr/wp-content/uploads/2022/01/N206_Janvier_Mag-BLV_web.pdf#page=4",
+        "title": "BLV Mag n° 206, janvier 2022, p. 4",
+        "publisher": "Ville de Bourg-lès-Valence",
+        "date": "2022-01",
+        "locator": "Le bilan municipal indique plus de 2 400 colis réellement distribués."
+      }
+    ],
+    "canalRecherche": "document municipal"
+  },
+  {
+    "city": "Bourg-lès-Valence",
+    "code": "26058",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville et CCAS de Bourg-lès-Valence",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits de 65 ans et plus",
+    "note": "Du 18 au 20 décembre, le CCAS et la ville ont remis des colis de spécialités locales aux aînés inscrits ayant choisi ce cadeau plutôt que le spectacle. La rétrospective de janvier confirme la remise ; aucun total publié dans ces sources.",
+    "sources": [
+      {
+        "url": "https://www.bourg-les-valence.fr/seniors-distribution-de-colis-de-noel-a-bourg-les-valence/",
+        "title": "Bourg-lès-Valence, actualité du 19 décembre 2023",
+        "publisher": "Ville de Bourg-lès-Valence",
+        "date": "2023-12-19",
+        "locator": "La mairie décrit les denrées ; le BLV Mag n° 226, p. 4, confirme la distribution."
+      }
+    ],
+    "canalRecherche": "document municipal"
+  },
+  {
+    "city": "Bourg-lès-Valence",
+    "code": "26058",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville et CCAS de Bourg-lès-Valence",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin municipal de janvier confirme les remises des 17 et 18 décembre. L’annonce communale de cette édition précisait qu’il s’agissait d’un panier de produits locaux, proposé en alternative au spectacle.",
+    "sources": [
+      {
+        "url": "https://www.bourg-les-valence.fr/wp-content/uploads/2025/01/N235_Janvier_Mag-BLV_web.pdf#page=4",
+        "title": "BLV Mag n° 235, janvier 2025, p. 4",
+        "publisher": "Ville de Bourg-lès-Valence",
+        "date": "2025-01",
+        "locator": "La rétrospective atteste des remises ; l’annonce communale 2024 en précise la nature."
+      }
+    ],
+    "canalRecherche": "document municipal"
+  },
+  {
+    "city": "Bourg-lès-Valence",
+    "code": "26058",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville et CCAS de Bourg-lès-Valence",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La rétrospective municipale atteste des remises du 15 au 17 décembre. L’annonce de cette édition décrit des produits locaux et festifs. La municipalité ne donne pas de total dans le bilan consulté.",
+    "sources": [
+      {
+        "url": "https://www.bourg-les-valence.fr/wp-content/uploads/2026/01/N246_Janvier_Mag-BLV_digital-planches.pdf#page=3",
+        "title": "BLV Mag, janvier 2026, rétrospective, PDF p. 3",
+        "publisher": "Ville de Bourg-lès-Valence",
+        "date": "2026-01",
+        "locator": "Le bulletin de janvier confirme les remises de décembre, distinctes du spectacle."
+      }
+    ],
+    "canalRecherche": "document municipal"
+  }
+]

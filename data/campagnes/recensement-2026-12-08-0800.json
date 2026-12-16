@@ -1,0 +1,157 @@
+[
+  {
+    "city": "La Crèche",
+    "code": "79048",
+    "dept": "79",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de La Crèche",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune, y compris les résidents des Rives de Sèvre et du Bourdet",
+    "note": "Le bulletin indique près de 200 bénéficiaires avant Noël, sans décompter séparément les colis, qui contenaient une plante et des gourmandises.",
+    "sources": [
+      {
+        "url": "https://www.ville-lacreche.fr/files/docs/vie_municipale/actus_municipales/bulletins/2021/Mensueljanv21_bassed%C3%A9f.pdf#page=4",
+        "title": "Mensuel de janvier 2021, Des colis distribués aux aînés",
+        "publisher": "Ville de La Crèche",
+        "date": "2021-01",
+        "locator": "Page 4 : le bulletin confirme la remise avant Noël 2020 et précise le contenu gourmand du colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Montréal",
+    "code": "32290",
+    "dept": "32",
+    "region": "Occitanie",
+    "org": "Commune de Montréal (Gers)",
+    "title": "Colis gourmands de fin d’année",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de plus de 85 ans",
+    "note": "Les élus leur ont rendu visite pour leur remettre un colis. Le bulletin indique 56 personnes concernées, sans total distinct pour les colis.",
+    "sources": [
+      {
+        "url": "https://www.montrealdugers.fr/wp-content/uploads/2025/11/Bulletin-municipal-2023.pdf#page=42",
+        "title": "Bulletin municipal 2023, distribution des colis de fin d’année",
+        "publisher": "Ville de Montréal-du-Gers",
+        "date": null,
+        "locator": "Page 42 : le bulletin rapporte les remises de colis gourmands lors des visites aux aînés avant 2024."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Charlieu",
+    "code": "42052",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Charlieu",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 350,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Charliendins âgés d’au moins 75 ans",
+    "note": "Le total de 350 couvre les remises à domicile. Les cadeaux en établissement sont décrits à part et ne sont pas ajoutés.",
+    "sources": [
+      {
+        "url": "https://www.ville-charlieu.fr/wp-content/uploads/2022/12/bulletin-23.pdf#page=6",
+        "title": "Bulletin municipal, Solidarité avec nos aînés",
+        "publisher": "Ville de Charlieu",
+        "date": null,
+        "locator": "Page 6 : 350 assortiments de produits fins ont été remis à domicile à la fin de 2021."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Charlieu",
+    "code": "42052",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Charlieu",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 450,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Charliendins âgés d’au moins 75 ans",
+    "note": "Le bulletin de juin donne 450 remises à domicile avant Noël. Les visites en établissement sont décrites à part, sans nombre de colis à ajouter.",
+    "sources": [
+      {
+        "url": "https://www.ville-charlieu.fr/wp-content/uploads/2025/01/BM-juin-2023.pdf#page=4",
+        "title": "Bien vivre à Charlieu, juin 2023, Colis",
+        "publisher": "Ville de Charlieu",
+        "date": "2023-06",
+        "locator": "Page 4 : 450 sacs de produits des commerçants ont été distribués lors des visites à domicile avant Noël 2022."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Charlieu",
+    "code": "42052",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Charlieu",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 560,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Charlieu, avec remises en résidence également attestées",
+    "note": "Le bilan du CCAS établit 560 remises pour 2025, et cite des artisans de bouche parmi les fournisseurs. L’article préparatoire parlait de 550 colis ; ce n’est pas le nombre retenu.",
+    "sources": [
+      {
+        "url": "https://www.ville-charlieu.fr/wp-content/uploads/2026/01/CCAS-DOB-2026.pdf#page=7",
+        "title": "CCAS, débat d’orientations budgétaires du 19 janvier 2026",
+        "publisher": "CCAS de Charlieu",
+        "date": "2026-01-19",
+        "locator": "Page 7 : le bilan indique 560 colis remis et précise les fournisseurs, dont une chocolaterie."
+      }
+    ],
+    "canalRecherche": "bilan du CCAS"
+  }
+]

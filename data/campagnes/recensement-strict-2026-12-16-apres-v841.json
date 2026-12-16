@@ -1,0 +1,95 @@
+[
+  {
+    "city": "Caulnes",
+    "code": "22032",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Centre communal d’action sociale de Caulnes",
+    "title": "Colis de Noël avec du chocolat remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 80 ans et plus.",
+    "note": "Le CCAS a confectionné et distribué des colis contenant du chocolat et une photographie des bords de Rance après l’annulation du repas des aînés. Le nombre remis et la date précise ne sont pas publiés.",
+    "sources": [
+      {
+        "url": "https://caulnes.fr/wp-content/uploads/2020/12/bulletin-municipal-caulnes-decembre-2020.pdf#page=25",
+        "title": "Bulletin municipal de Caulnes, Action sociale : Colis de Noël",
+        "publisher": "Commune de Caulnes",
+        "date": null,
+        "locator": "Décembre 2020, p. 25."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Dunières",
+    "code": "43087",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Dunières",
+    "title": "Colis de Noël de commerces locaux remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 180,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune de 80 ans et plus.",
+    "note": "En remplacement du repas des aînés, la commune a distribué 180 colis de Noël composés de produits de commerces de Dunières. La photographie de l’encadré, contrôlée dans le bulletin, montre des friandises en sachets ; le détail du colis n’est pas publié. L’aide à l’animation de la maison de retraite est distincte.",
+    "sources": [
+      {
+        "url": "https://www.dunieres43.fr/userfile/fichier-telechargement/1627980296-bulletin-dunieres-2021-web-2.pdf#page=14",
+        "title": "Dunières Infos n°42, Animations et vie associative",
+        "publisher": "Commune de Dunières",
+        "date": null,
+        "locator": "Bulletin 2021, p. 14, encadré orange et photographie des colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal et photographie de l’opération"
+  },
+  {
+    "city": "Bruay-la-Buissière",
+    "code": "62178",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Bruay-la-Buissière",
+    "title": "Paniers garnis de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 4000,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 65 ans.",
+    "note": "La municipalité indique avoir offert 4 000 colis de Noël du 6 au 10 décembre 2021. Elle précise aussi que 381 colis ont été livrés à domicile et que des remises ont eu lieu dans deux foyers le 14 décembre ; ces chiffres ne sont pas additionnés. Les paniers contenaient notamment du foie gras, des terrines, des gaufres, des truffes, de la confiture et du fromage.",
+    "sources": [
+      {
+        "url": "https://bruaylabuissiere.fr/wp-content/uploads/Documents/blb-le-mag16.pdf#page=5",
+        "title": "BLB Le Mag n°16, Distribution de colis aux aînés",
+        "publisher": "Commune de Bruay-la-Buissière",
+        "date": null,
+        "locator": "Janvier 2022, p. 5."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

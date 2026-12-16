@@ -1,0 +1,219 @@
+[
+  {
+    "city": "Mévoisins",
+    "code": "28249",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Mévoisins",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le conseil de janvier revient sur la remise de fin 2024.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/c0ae6fd7a67167ce86a653acded904ee",
+        "title": "Procès-verbal du conseil municipal du 8 janvier 2025",
+        "publisher": "Commune de Mévoisins",
+        "date": "2025-01-08",
+        "locator": "Page 4 : remerciements des aînés pour les colis et gâteaux remis en fin d’année."
+      }
+    ],
+    "canalRecherche": "proces-verbal"
+  },
+  {
+    "city": "Hirel",
+    "code": "35132",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "CCAS de Hirel",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 30,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "",
+    "note": "Le titre de presse donne un ordre de grandeur.",
+    "sources": [
+      {
+        "url": "https://www.ouest-france.fr/bretagne/hirel-35120/une-trentaine-de-colis-de-noel-distribues-par-le-ccas-de7b851e-a853-40c5-9e4c-58bfbac5b3ea",
+        "title": "Hirel. Une trentaine de colis de Noël distribués par le CCAS",
+        "publisher": "Ouest-France",
+        "date": "2024-12-26",
+        "locator": "Titre daté du 26 décembre 2024 et consultable dans les archives Hirel du journal."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Combrit",
+    "code": "29037",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Combrit",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 241,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "",
+    "note": "Remise principalement en mairie le 9 décembre et livraisons à domicile.",
+    "sources": [
+      {
+        "url": "https://data.megalis.bretagne.bzh/OpenData/212900377/Deliberation/2026/1006340/66a6c26598f5d57e6156461e24b5d0d5630532fc82102d64544c5466fb25f327.pdf#page=4",
+        "title": "Bilan 2025 du CCAS joint à la délibération du 15 janvier 2026",
+        "publisher": "CCAS de Combrit",
+        "date": "2026-01-15",
+        "locator": "Rubrique Animations : le bilan décompte 241 colis remis et précise les modalités."
+      }
+    ],
+    "canalRecherche": "proces-verbal"
+  },
+  {
+    "city": "Bannalec",
+    "code": "29004",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Bannalec",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 80 ans et plus vivant à domicile ; volet en EHPAD.",
+    "note": "370 colis commandés pour les domiciles ; 90 remis en EHPAD, y compris dans des communes voisines. Pas de total effectivement remis à domicile.",
+    "sources": [
+      {
+        "url": "https://www.bannalec.fr/actualites/ccas-de-bannalec-une-mobilisation-collective-pour-les-fetes/",
+        "title": "CCAS de Bannalec : une mobilisation collective pour les fêtes",
+        "publisher": "Commune de Bannalec",
+        "date": "2025-12-18",
+        "locator": "La mairie rapporte le départ des tournées le 16 décembre et confirme la remise du volet EHPAD."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Berthecourt",
+    "code": "60065",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Berthecourt",
+    "title": "Colis de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 180,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de 65 ans et plus.",
+    "note": "Ordre de grandeur publié par la commune ; les bons alimentaires sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.ville-berthecourt.fr/wp-content/uploads/2026/01/N%C2%B0-5-JANVIER-FEVRIER-2026-Berthecourt-direct-Les-dernieres-actualites-les-projets-et-infos-pratiques-1.pdf#page=3",
+        "title": "Berthecourt Direct n° 5, janvier-février 2026",
+        "publisher": "Commune de Berthecourt",
+        "date": null,
+        "locator": "Le bulletin situe les remises des quelque 180 colis les 5 et 6 décembre 2025."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Merlimont",
+    "code": "62571",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Merlimont",
+    "title": "Colis gourmands de Noël",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 69 ans.",
+    "note": "Le colis était une alternative au repas ou au bon d’achat, non comptés ici.",
+    "sources": [
+      {
+        "url": "https://www.merlimont.fr/wp-content/uploads/2016/07/MAG-janvier-2026-web.pdf#page=6",
+        "title": "Aime Ma Ville, janvier 2026 : Noël à Merlimont",
+        "publisher": "Commune de Merlimont",
+        "date": null,
+        "locator": "Le magazine précise que les élus ont remis les colis gourmands du 1er au 5 décembre 2025."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Chézery-Forens",
+    "code": "01104",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Chézery-Forens",
+    "title": "Colis de Noël",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "",
+    "note": "Le compte rendu ne chiffre pas les colis et ne précise pas les critères d’attribution.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/16d11d4beaea66ebcb29d8def94bd82f",
+        "title": "Compte rendu du conseil municipal du 15 décembre 2025",
+        "publisher": "Commune de Chézery-Forens",
+        "date": "2025-12-15",
+        "locator": "Le point CCAS confirme la remise ; le tour de table mentionne un remerciement reçu."
+      }
+    ],
+    "canalRecherche": "proces-verbal"
+  }
+]

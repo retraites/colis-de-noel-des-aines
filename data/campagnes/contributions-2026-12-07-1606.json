@@ -1,0 +1,95 @@
+[
+  {
+    "city": "Yutz",
+    "code": "57757",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune de Yutz",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 959,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants inscrits de 70 ans et plus n’ayant pas participé au banquet.",
+    "note": "624 colis remis à des personnes seules et 335 à des couples.",
+    "sources": [
+      {
+        "url": "https://www.ville-yutz.fr/wp-content/uploads/2025/01/TUN-250-def-BD.pdf#page=12",
+        "title": "Bulletin municipal TUN n°250, janvier 2025, p. 12",
+        "publisher": "Ville de Yutz",
+        "date": null,
+        "locator": "Le bilan municipal indique 959 colis gourmands remis en décembre 2024."
+      }
+    ],
+    "canalRecherche": "contribution"
+  },
+  {
+    "city": "Saint-Laurent-en-Royans",
+    "code": "26311",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Laurent-en-Royans",
+    "title": "Colis des aînés de fin d’année",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 136,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "136 colis, dont 42 pour des couples.",
+    "sources": [
+      {
+        "url": "https://www.saintlaurentenroyans.fr/wp-content/uploads/2026/02/LE-PETIT-JOURNAL-JANVIER-2026-WEB.pdf#page=4",
+        "title": "Le Petit Journal, janvier 2026, p. 4",
+        "publisher": "Commune de Saint-Laurent-en-Royans",
+        "date": null,
+        "locator": "Le bulletin confirme la remise effective des 136 colis de fin d’année 2025."
+      }
+    ],
+    "canalRecherche": "contribution"
+  },
+  {
+    "city": "Saint-Étienne-du-Rouvray",
+    "code": "76575",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Ville de Saint-Étienne-du-Rouvray",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 3000,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 65 ans inscrites au service vie sociale.",
+    "note": "Le bilan donne un nombre approximatif. Remises du 9 au 11 décembre 2025.",
+    "sources": [
+      {
+        "url": "https://www.saintetiennedurouvray.fr/wp-content/uploads/2025/12/334_WEB.pdf#page=3",
+        "title": "Le Stéphanais n°334, décembre 2025, p. 3",
+        "publisher": "Ville de Saint-Étienne-du-Rouvray",
+        "date": "2025-12-18",
+        "locator": "Le bulletin confirme environ 3 000 colis remis dans la salle festive du 9 au 11 décembre."
+      }
+    ],
+    "canalRecherche": "contribution"
+  }
+]

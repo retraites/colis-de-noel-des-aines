@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Laurent-de-la-Prée",
+    "code": "17353",
+    "dept": "17",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Saint-Laurent-de-la-Prée",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Le bulletin indique que près de 220 personnes ont reçu un colis gourmand en décembre 2020, avec des produits artisanaux, pour la plupart locaux. Il donne un effectif approximatif de personnes, pas un décompte distinct des colis.",
+    "sources": [
+      {
+        "url": "https://www.saintlaurentdelapree.fr/wp-content/uploads/2023/08/journal_N46_janv_fev_mars_avril-2021.pdf#page=16",
+        "title": "Le Saint Laurentais n°46, p. 16",
+        "publisher": "Commune de Saint-Laurent-de-la-Prée",
+        "date": "2021",
+        "locator": "Le CCAS décrit les remises effectuées à la mi-décembre 2020 et le contenu du colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Laurent-de-la-Prée",
+    "code": "17353",
+    "dept": "17",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Saint-Laurent-de-la-Prée",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Le bulletin du début de 2023 confirme la remise d’un colis de Noël aux aînés. Les retraits étaient organisés les 13 et 15 décembre 2022. Foie gras, terrine, mousse de homard et vin sont cités. Les 245 personnes invitées ne sont pas un bilan des retraits.",
+    "sources": [
+      {
+        "url": "https://www.saintlaurentdelapree.fr/wp-content/uploads/2023/05/SAINT_LAURENTAIS_52.pdf#page=16",
+        "title": "Le Saint Laurentais n°52, p. 16",
+        "publisher": "Commune de Saint-Laurent-de-la-Prée",
+        "date": "2023",
+        "locator": "Le bulletin rétrospectif indique la remise effective et décrit les denrées ; quantité finale non indiquée."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Mouchard",
+    "code": "39370",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Mouchard",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 100,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin de janvier 2022 rapporte la distribution d’une centaine de colis le lundi 20 décembre 2021 en remplacement du repas et cite quatre producteurs alimentaires.",
+    "sources": [
+      {
+        "url": "https://www.mouchard.fr/static/6285d450f262c86a955d4d782b28e1e1/lettre-muscadienne-6-janvier--22.pdf#page=1",
+        "title": "Lettre muscadienne n°6, p. 1",
+        "publisher": "Commune de Mouchard",
+        "date": "2022-01",
+        "locator": "Le CCAS indique une centaine de colis distribués pour les aînés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Planioles",
+    "code": "46221",
+    "dept": "46",
+    "region": "Occitanie",
+    "org": "Commune de Planioles",
+    "title": "Coffrets de gourmandises de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans",
+    "note": "Le reportage de début janvier 2025 relate les visites de Noël et les coffrets de gourmandises remis aux habitants âgés de plus de 80 ans. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2025/01/02/les-aines-gates-pour-les-fetes-12422795.php",
+        "title": "Les aînés gâtés pour les fêtes",
+        "publisher": "La Dépêche du Midi",
+        "date": "2025-01-02",
+        "locator": "Deux élues ont effectué les remises de coffrets offerts par la commune."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Planioles",
+    "code": "46221",
+    "dept": "46",
+    "region": "Occitanie",
+    "org": "Commune de Planioles",
+    "title": "Sachets de friandises de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les conseillères municipales ont confectionné les sachets de friandises ; le conseil les a remis par secteur à Noël 2022. Les élèves ont décoré les emballages. Aucune quantité publiée.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2022/12/25/un-geste-amical-10888281.php",
+        "title": "Un geste amical",
+        "publisher": "La Dépêche du Midi",
+        "date": "2022-12-25",
+        "locator": "Le reportage décrit les friandises et les remises effectuées par les conseillers."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

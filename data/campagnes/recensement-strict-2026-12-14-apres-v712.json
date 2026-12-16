@@ -1,0 +1,188 @@
+[
+  {
+    "city": "Mehun-sur-Yèvre",
+    "code": "18141",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Mehun-sur-Yèvre",
+    "title": "234 colis alimentaires de Noël distribués aux aînés",
+    "year": 2010,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 234,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 70 ans et plus, non imposables, sur demande au CCAS.",
+    "note": "Le bilan municipal compte 234 colis distribués en 2010. Le colis contenait un repas complet ; il s’agit d’un colis individuel remis aux aînés et non d’un repas collectif.",
+    "sources": [
+      {
+        "url": "https://www.ville-mehun-sur-yevre.fr/sites/default/files/mehunmag39.pdf#page=6",
+        "title": "Mehun Mag n° 39, octobre 2011",
+        "publisher": "Commune de Mehun-sur-Yèvre",
+        "date": null,
+        "locator": "PDF p. 6, dossier seniors, rubrique « Le colis de Noël »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Jumeauville",
+    "code": "78325",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS de Jumeauville",
+    "title": "Colis de Noël alimentaires remis aux aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans ; remise également aux aînés hospitalisés ou en maison de retraite.",
+    "note": "Le bilan du CCAS confirme la remise du 20 décembre 2015 et évoque la dégustation des produits du colis, sans détail ni total. Les ballotins d’anniversaire sont une opération distincte.",
+    "sources": [
+      {
+        "url": "https://www.mairie-jumeauville.fr/uploads/pdfs/B.M-N-1-2016.pdf#page=19",
+        "title": "Bulletin municipal de Jumeauville n° 1, 2016",
+        "publisher": "Commune de Jumeauville",
+        "date": null,
+        "locator": "PDF p. 19, « Le CCAS », bilan 2015, « Opération Colis de Noël »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Le Fleix",
+    "code": "24182",
+    "dept": "24",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune du Fleix",
+    "title": "Pochettes gourmandes de Noël offertes aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans.",
+    "note": "Le journal municipal de janvier 2025 confirme les pochettes gourmandes offertes aux aînés pour Noël 2024, volet distinct du spectacle des écoles. Le nombre remis et la composition détaillée ne sont pas publiés.",
+    "sources": [
+      {
+        "url": "https://www.lefleix.fr/medias/2025/01/les-Nouvelles-n55-Janvier-2025.pdf#page=10",
+        "title": "Les Nouvelles du Fleix n° 55, janvier 2025",
+        "publisher": "Commune du Fleix",
+        "date": null,
+        "locator": "PDF p. 10, bilan « Écoles – spectacle de Noël 2024 »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-Rémy",
+    "code": "71475",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Centre communal d’action sociale de Saint-Rémy",
+    "title": "Coffrets gourmands de Noël distribués aux aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 518,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 70 ans.",
+    "note": "Le 10 décembre 2026, les élus et bénévoles du CCAS ont remis 518 coffrets alimentaires de Noël, dont 332 individuels et 186 pour des couples. Le bilan distingue les 518 colis des 704 bénéficiaires.",
+    "sources": [
+      {
+        "url": "https://www.info-chalon.com/articles/2026/12/14/116506/saint-remy-704-personnes-ont-beneficie-du-colis-de-noel-cette-annee/",
+        "title": "Saint-Rémy : 704 personnes ont bénéficié du colis de Noël cette année",
+        "publisher": "Info-Chalon",
+        "date": "2026-12-14",
+        "locator": "Article original du 14 décembre 2026 ; premier paragraphe et bilan de la remise du jeudi 10 décembre."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Narbonne",
+    "code": "11262",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Ville de Narbonne, service Animation seniors",
+    "title": "Boîtes de chocolats de fin d’année remises aux seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors narbonnais titulaires de la carte Elicia.",
+    "note": "Du 2 au 6 décembre 2024, le service Animation seniors et les élus ont distribué les boîtes de chocolats dans différents quartiers de Narbonne. Le bilan ne donne pas le nombre de boîtes remises.",
+    "sources": [
+      {
+        "url": "https://www.narbonne.fr/sites/default/files/narbonnevous_80_bd.pdf#page=14",
+        "title": "Narbonne & Vous n° 80, janvier 2025",
+        "publisher": "Commune de Narbonne",
+        "date": null,
+        "locator": "P. 14, rubrique « Des chocolats qui réchauffent les cœurs »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Montbrison",
+    "code": "42147",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville de Montbrison",
+    "title": "Boîtes de chocolats distribuées aux aînés en décembre",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 2100,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Montbrisonnais âgés de 70 ans et plus.",
+    "note": "Début décembre 2016, les élus ont remis des boîtes de chocolats lors de permanences à l’Orangerie, à Beauregard et à Moingt. Le bulletin dénombre 2 100 bénéficiaires.",
+    "sources": [
+      {
+        "url": "https://ville-montbrison.fr/production/wp-content/uploads/2017/03/ENSEMBLE_N%C2%B08.pdf#page=26",
+        "title": "Ensemble n° 8, mars 2017",
+        "publisher": "Commune de Montbrison",
+        "date": null,
+        "locator": "P. 26, rubrique « Décembre : le mois des chocolats »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

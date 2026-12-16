@@ -1,0 +1,326 @@
+[
+  {
+    "city": "Vion",
+    "code": "72378",
+    "dept": "72",
+    "region": "Pays de la Loire",
+    "org": "Commune de Vion (Sarthe)",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus absents du repas.",
+    "note": "Trois refus mentionnés ; ne pas les compter.",
+    "sources": [
+      {
+        "url": "https://www.vion72.fr/images/vie_municipale/compte-rendus/2020-2026/2022-01-27-CM2001.pdf#page=9",
+        "title": "Conseil municipal du 27 janvier 2022",
+        "publisher": "Mairie de Vion",
+        "date": "2022-01-27",
+        "locator": "Le conseil fait le bilan de remises effectuées après le repas des aînés."
+      }
+    ],
+    "canalRecherche": "proces-verbal"
+  },
+  {
+    "city": "Sougé-le-Ganelon",
+    "code": "72337",
+    "dept": "72",
+    "region": "Pays de la Loire",
+    "org": "Commune de Sougé-le-Ganelon",
+    "title": "Colis de Nouvel An des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans absents du repas de 2023.",
+    "note": "Remis le 6 janvier 2024 ; distinct de la distribution annoncée pour janvier 2025.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/9b9cb6d0df98fbe6eb4637d15e80e235",
+        "title": "Bulletin municipal de janvier 2025",
+        "publisher": "Mairie de Sougé-le-Ganelon",
+        "date": "2025-01",
+        "locator": "Le bilan confirme le porte-à-porte des conseillers municipaux au lendemain des vœux du 5 janvier 2024."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Précigné",
+    "code": "72244",
+    "dept": "72",
+    "region": "Pays de la Loire",
+    "org": "CCAS et Conseil municipal des jeunes de Précigné",
+    "title": "Colis de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 32,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents du centre Basile Moreau.",
+    "note": "Le nombre décrit les remises dans cet établissement, pas un total communal.",
+    "sources": [
+      {
+        "url": "https://ancien-site.netlify.app/www.precigne.com/indexa475?Itemid=206&id=190&option=com_content&view=article",
+        "title": "Le Conseil jeunes a distribué les colis de Noël",
+        "publisher": "Archives du site de Précigné",
+        "date": "2018-12-28",
+        "locator": "L’archive municipale rapporte 32 remises de paniers de friandises dans l’établissement."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "La Séguinière",
+    "code": "49332",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "Commune et CCAS de La Séguinière",
+    "title": "Colis des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans concernés et résidents de la Maison d’Accueil.",
+    "note": "Retrait en mairie le 12 décembre et remises à la Maison d’Accueil le 19 décembre ; pas de total.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/c64e2b4297548ba700147b249c61d413",
+        "title": "Procès-verbal du 12 janvier 2026",
+        "publisher": "Mairie de La Séguinière",
+        "date": "2026-01-12",
+        "locator": "Le procès-verbal confirme les deux remises de décembre."
+      }
+    ],
+    "canalRecherche": "proces-verbal"
+  },
+  {
+    "city": "Saint-Leu-d'Esserent",
+    "code": "60584",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Commune de Saint-Leu-d’Esserent",
+    "title": "Colis des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 367,
+    "approx": false,
+    "amount": 9157,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits.",
+    "note": "242 colis individuels et 125 pour couples.",
+    "sources": [
+      {
+        "url": "https://www.saintleudesserent.fr/userfile/fichier-telechargement/1771593747-CM-SLE-20260607-2---Annexe-panorama-des-services-rendus-2025.pdf#page=25",
+        "title": "Panorama des services rendus en 2025",
+        "publisher": "Ville de Saint-Leu-d’Esserent",
+        "date": "2026-02-12",
+        "locator": "Page 25, le bilan du Pôle Solidarité chiffre les 367 colis remis et le coût total de cette distribution."
+      },
+      {
+        "url": "https://politique.pappers.fr/commune/document/60eb6c659ca71ed4e8e44d03416b9567",
+        "title": "Panorama des services rendus en 2025",
+        "publisher": "Mairie de Saint-Leu-d’Esserent",
+        "date": "2026-02-12",
+        "locator": "Le bilan annuel confirme l’intégralité des remises et le nombre dans chaque format."
+      }
+    ],
+    "canalRecherche": "rapport"
+  },
+  {
+    "city": "Dieppe",
+    "code": "76217",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Ville de Dieppe",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 4765,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans.",
+    "note": "Distribution le 13 décembre 2025.",
+    "sources": [
+      {
+        "url": "https://www.dieppe.fr/fileadmin/mediatheque_ville-de-dieppe/Kiosque/Journal_de_bord/Journal_de_bord_janvier_2026.pdf#page=8",
+        "title": "Journal de Bord, janvier 2026",
+        "publisher": "Mairie de Dieppe",
+        "date": "2026-01",
+        "locator": "Le journal municipal confirme 4 765 colis effectivement distribués par la Ville."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Louvigné-de-Bais",
+    "code": "35161",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "CCAS de Louvigné-de-Bais",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans inscrits au CCAS.",
+    "note": "Les colis contenaient des produits locaux et douceurs ; quantité non indiquée.",
+    "sources": [
+      {
+        "url": "https://www.louvignedebais.fr/wp-content/uploads/2025/12/Bulletin-LdB84-web.pdf#page=14",
+        "title": "Bulletin municipal n°84, janvier 2026",
+        "publisher": "Mairie de Louvigné-de-Bais",
+        "date": "2026-01",
+        "locator": "Page 14, la rubrique consacrée aux colis de Noël confirme la réception par les inscrits."
+      },
+      {
+        "url": "https://politique.pappers.fr/commune/document/aef4c76c503c47ad6d53abf4279f2d0f",
+        "title": "Bulletin municipal n°84, janvier 2026",
+        "publisher": "Mairie de Louvigné-de-Bais",
+        "date": "2026-01",
+        "locator": "Le bulletin atteste la remise des colis, confectionnés le 12 décembre par les bénévoles du CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "La Ferté Macé",
+    "code": "61168",
+    "dept": "61",
+    "region": "Normandie",
+    "org": "CCAS et Ville de La Ferté-Macé",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants nés en 1952 ou avant, inscrits sur les listes électorales.",
+    "note": "1 092 prévus tous lieux confondus, pas de nombre final attesté.",
+    "sources": [
+      {
+        "url": "https://lafertemace.fr/1-092-colis-de-noel-en-cours-de-distribution-aux-aines/",
+        "title": "1 092 colis de Noël en cours de distribution aux aînés",
+        "publisher": "Mairie de La Ferté-Macé",
+        "date": "2025-12-16",
+        "locator": "La mairie indique que la distribution des colis de produits d’épicerie a commencé."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "La Ferté Macé",
+    "code": "61168",
+    "dept": "61",
+    "region": "Normandie",
+    "org": "Ville de La Ferté-Macé",
+    "title": "Colis des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 72 ans et plus, dont les résidents des EHPAD de La Ferté-Macé.",
+    "note": "1 130 colis préparés ; le bulletin ne donne pas le nombre final retiré ou livré.",
+    "sources": [
+      {
+        "url": "https://lafertemace.fr/wp-content/uploads/2025/01/J24-LFM-base-def-control.pdf#page=5",
+        "title": "Journal municipal de janvier 2025",
+        "publisher": "Mairie de La Ferté-Macé",
+        "date": "2025-01",
+        "locator": "Le bulletin confirme la tournée de décembre 2024 puis un retrait pour les absents."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Tourouvre au Perche",
+    "code": "61491",
+    "dept": "61",
+    "region": "Normandie",
+    "org": "Commune de Tourouvre au Perche",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 660,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus.",
+    "note": "420 colis pour une personne et 240 pour couples.",
+    "sources": [
+      {
+        "url": "https://www.leshautsduperche.fr/actualites/tourouvre-au-perche-660-paniers-garnis-distribues-pour-noel/",
+        "title": "Tourouvre au Perche : 660 paniers garnis distribués pour Noël",
+        "publisher": "Communauté de communes des Hauts du Perche",
+        "date": "2020-12-21",
+        "locator": "Le bilan intercommunal confirme la remise des 660 paniers par la commune, qui les a commandés."
+      }
+    ],
+    "canalRecherche": "rapport"
+  }
+]

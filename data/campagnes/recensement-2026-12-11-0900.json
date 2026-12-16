@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Dinozé",
+    "code": "88134",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "Commune de Dinozé et commission sociale",
+    "title": "Colis de Noël de produits locaux aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Dinozé",
+    "note": "La mairie confirme la première tournée du 11 décembre 2021. Une deuxième était prévue ; aucun total final n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://dinoze.fr/les-aines-a-lhonneur/",
+        "title": "Les aînés à l’honneur",
+        "publisher": "Mairie de Dinozé",
+        "date": "2021-12-11",
+        "locator": "Le compte rendu évoque les colis de produits locaux et la tournée déjà effectuée."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Lugagnac",
+    "code": "46179",
+    "dept": "46",
+    "region": "Occitanie",
+    "org": "Commune de Lugagnac",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 80 ans et plus",
+    "note": "Le bulletin d’hiver 2026 confirme que les élus ont remis des colis salés et sucrés lors des fêtes de fin d’année 2025. Il donne 17 bénéficiaires, sans présenter un décompte séparé des colis.",
+    "sources": [
+      {
+        "url": "https://www.lugagnac46.fr/bulletin-municipal/3-fevrier-2026.pdf#page=4",
+        "title": "L’Écho des Cazelles, hiver 2026",
+        "publisher": "Mairie de Lugagnac",
+        "date": "2026-02",
+        "locator": "Le bulletin distingue les personnes effectivement servies et précise la composition du colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Prix-lès-Mézières",
+    "code": "08346",
+    "dept": "08",
+    "region": "Grand Est",
+    "org": "Commune de Prix-lès-Mézières",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents au repas communal",
+    "note": "Le bulletin confirme des remises par les élus en fin d’année 2025. Les 171 colis confectionnés n’établissent pas le total remis ; ils contenaient des produits locaux, dont du miel.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/00e5ff88a1fd921c4f3b0abbd905c233",
+        "title": "Bulletin municipal n°72, p. 9",
+        "publisher": "Commune de Prix-lès-Mézières",
+        "date": "2026-01",
+        "locator": "Le bulletin distingue les colis effectivement reçus du nombre confectionné."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Cavan",
+    "code": "22034",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "CCAS de Cavan",
+    "title": "Distribution régulière de colis alimentaires",
+    "year": 2018,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers bénéficiant de l’aide alimentaire du CCAS",
+    "note": "Le bulletin indique une remise de colis alimentaires toutes les deux semaines en 2018, à cinq familles en moyenne. Il ne chiffre pas le nombre de colis. C’est une action distincte des colis festifs aux aînés.",
+    "sources": [
+      {
+        "url": "https://cavan.bzh/wp-content/uploads/2023/06/bmi_2019-1.pdf#page=7",
+        "title": "Cavan informations 2019, p. 14",
+        "publisher": "Commune de Cavan",
+        "date": "2019",
+        "locator": "La rubrique du CCAS précise la fréquence des distributions et distingue les familles des colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Dompaire",
+    "code": "88151",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "Communes et CCAS de Dompaire et Madonne-et-Lamerey",
+    "title": "Colis gourmands de Noël des aînés des deux communes",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans de Dompaire et de Madonne-et-Lamerey absents au repas des aînés",
+    "note": "Le bulletin commun confirme plus de 80 colis remis pendant la troisième semaine de décembre. Ce total couvre les deux communes sans ventilation : il n’est pas imputé à Dompaire seul. Les sacs contenaient des gourmandises salées et sucrées.",
+    "sources": [
+      {
+        "url": "https://www.dompaire.fr/UserFiles/File/bulletins-mensuels/1-bulletin-janv-fev-2026-bat-compressed.pdf#page=15",
+        "title": "Bulletin commun de janvier–février 2026, p. 15",
+        "publisher": "Communes de Dompaire et Madonne-et-Lamerey",
+        "date": "2026-01",
+        "locator": "Le bilan commun confirme l’année, les remises, le contenu et le périmètre des deux communes."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saillat-sur-Vienne",
+    "code": "87131",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Mairie de Saillat-sur-Vienne",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 284,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Saillat-sur-Vienne",
+    "note": "Le maire et les conseillers ont distribué 284 colis le 23 décembre 2020. Le bulletin montre les denrées et précise qu’elles venaient de l’épicerie locale. La distribution de 128 colis en février figure à part et n’entre pas dans le total de Noël.",
+    "sources": [
+      {
+        "url": "https://www.saillat.fr/userfile/fichier-telechargement/1629466545-Saillat_vienne--clin-doeil-2021-BAT-web.pdf#page=6",
+        "title": "Clin d’œil, bulletin municipal 2021",
+        "publisher": "Commune de Saillat-sur-Vienne",
+        "date": null,
+        "locator": "Page 6, distribution des colis aux aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Les Tourrettes",
+    "code": "26353",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Mairie des Tourrettes",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 90,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le bulletin municipal de janvier 2022 atteste la distribution de 90 colis en fin d’année 2021. Il en détaille notamment la terrine, le plat de canard et le nougat. La distribution 2026 est une opération distincte, dont le contenu reste à recouper.",
+    "sources": [
+      {
+        "url": "https://www.lestourrettes.fr/media/142/download/bm-18-01-2022.pdf?v=1#page=7",
+        "title": "Bulletin municipal de janvier 2022",
+        "publisher": "Commune des Tourrettes",
+        "date": null,
+        "locator": "Page 7, « Le traditionnel colis de Noël distribué aux aînés Tourrettois »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Vesseaux",
+    "code": "07339",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Mairie et CCAS de Vesseaux",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus",
+    "note": "La lettre municipale de janvier 2021 confirme que le repas de Noël a été remplacé par la distribution de colis garnis de produits locaux. Le nombre remis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.vesseaux.fr/wp-content/uploads/Lettre-d%E2%80%99information-n%C2%B052-janvier-2021.pdf#page=1",
+        "title": "Lettre d’informations de la mairie n°52, janvier 2021",
+        "publisher": "Commune de Vesseaux",
+        "date": null,
+        "locator": "Page 1, « Remise du colis de Noël aux seniors »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Fontaine",
+    "code": "38169",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Mairie de Fontaine",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1400,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "La Ville indique que 1 400 colis de produits bio et régionaux ont été distribués lors de l’opération de Noël, du 9 au 11 décembre 2025 à la salle Edmond Vigne. Le magazine mentionne aussi des remises en EHPAD et lors d’une permanence, sans total distinct à ajouter.",
+    "sources": [
+      {
+        "url": "https://mairie-fontaine.fr/wp-content/uploads/2026/01/405-JANVIER-2026-WEB.pdf#page=4",
+        "title": "Fontaine, magazine municipal n°405, janvier 2026",
+        "publisher": "Ville de Fontaine",
+        "date": null,
+        "locator": "Page 4, « Colis de Noël : un temps d’échange privilégié »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Masseube",
+    "code": "32242",
+    "dept": "32",
+    "region": "Occitanie",
+    "org": "Mairie et CCAS de Masseube",
+    "title": "Paniers garnis de Noël au foyer-restaurant",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés adhérents du foyer-restaurant.",
+    "note": "Le reportage de Noël 2021 rend compte des paniers garnis de produits à déguster remis par la mairie et le CCAS aux adhérents du foyer-restaurant. Le nombre ne figure pas dans l’article.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2021/12/26/des-paniers-garnis-offerts-par-la-mairie-aux-anciens-10013410.php",
+        "title": "Des paniers garnis offerts par la mairie aux anciens",
+        "publisher": "La Dépêche du Midi",
+        "date": "2021-12-26",
+        "locator": "Article et légende de la remise"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

@@ -1,0 +1,62 @@
+# Exemple facultatif à placer dans .github/workflows/ du projet autonome.
+name: Collecte de Panier public
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 4 * * *'
+
+concurrency:
+  group: collecte-panier-public
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  collecter:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Tester les collecteurs hors ligne
+        run: npm run test:collecte
+      - name: Actualiser les pistes publiques
+        run: npm run collecte
+      - name: Contrôler le site produit
+        run: |
+          npm ci --no-audit --no-fund
+          npm test
+      - name: Conserver le rapport du passage
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: rapport-collecte
+          path: work/dernier-passage.json
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Conserver le site prêt à déployer
+        uses: actions/upload-artifact@v7
+        with:
+          name: panier-public
+          path: out/
+          include-hidden-files: true
+          retention-days: 7
+      - name: Sauvegarder uniquement les relevés et la file de lecture
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- data/recherche-bilan.json data/suivi-collecte.json \
+            public/donnees/collecte/{mairies,flux-presse,presse,videos,veille-ouverte,file-documentaire}.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "Panier public"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Actualiser les pistes de Panier public"
+          gh auth setup-git
+          git push origin "HEAD:$GITHUB_REF"

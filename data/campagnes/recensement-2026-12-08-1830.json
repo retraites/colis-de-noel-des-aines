@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Revel",
+    "code": "38334",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Revel",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans ayant choisi le panier",
+    "note": "Le bulletin indique que 21 personnes ont reçu un panier garni. Les abonnements à un magazine, repas au restaurant et dons associatifs étaient des choix distincts.",
+    "sources": [
+      {
+        "url": "https://www.revel-belledonne.com/sites/default/files/janvier_2024.pdf#page=4",
+        "title": "Les brèves de Revel, janvier 2024, p. 4",
+        "publisher": "Commune de Revel",
+        "date": "2024-01",
+        "locator": "Le bilan du CCAS confirme la remise de paniers garnis à 21 personnes, sans décompte séparé de paniers."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Dugny",
+    "code": "93030",
+    "dept": "93",
+    "region": "Île-de-France",
+    "org": "CCAS de Dugny",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 540,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 65 ans",
+    "note": "Le CCAS indique avoir distribué 540 coffrets gourmands lors du festival d’hiver du 19 décembre.",
+    "sources": [
+      {
+        "url": "https://ville-dugny.fr/sites/dugny/files/document/dugny_lemag_72.pdf#page=6",
+        "title": "Dugny le Mag n° 72, février 2019, p. 6",
+        "publisher": "Commune de Dugny",
+        "date": "2019-02",
+        "locator": "Le magazine municipal rapporte la remise des coffrets datée du 19 décembre, et la légende donne l’effectif total."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Bonneuil-sur-Marne",
+    "code": "94011",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "Commune de Bonneuil-sur-Marne",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires de plus de 60 ans, personnes seules ou couples",
+    "note": "La distribution du 12 décembre a eu lieu à la salle des associations et concernait environ 150 bénéficiaires. Le nombre exact de colis n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/81b8dd4264c1d0a69ec98ad54e7419d2",
+        "title": "Journal municipal de Bonneuil, février 2025, rubrique des événements",
+        "publisher": "Commune de Bonneuil-sur-Marne",
+        "date": "2025-02",
+        "locator": "La rétrospective communale confirme la distribution de coffrets gourmands, le lieu et la date."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Soliers",
+    "code": "14675",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "CCAS de Soliers",
+    "title": "Colis-repas gourmands des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ne pouvant pas venir au repas",
+    "note": "Le CCAS et les jeunes volontaires ont remis les colis le 12 décembre. Le bilan communal indique plus de 180 colis ; le total exact n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/b47428416e300dd7bea45e86b40088ff",
+        "title": "Solarien n° 36, mai 2025, p. 39–40",
+        "publisher": "Commune de Soliers",
+        "date": "2025-05",
+        "locator": "Le bilan du CCAS décrit les colis de victuailles effectivement remis et date l’opération."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Tallenay",
+    "code": "25557",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Tallenay",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 73 ans et plus",
+    "note": "Les personnes présentes à l’après-midi récréative du 9 décembre ont reçu leur coffret. Le procès-verbal ne donne pas le total des colis effectivement remis.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/58e2e2cf3cef7e023cabe8c7179dc7f2",
+        "title": "Procès-verbal du conseil municipal du 18 décembre 2023",
+        "publisher": "Commune de Tallenay",
+        "date": "2023-12-18",
+        "locator": "Le procès-verbal constate la remise des coffrets gourmands le 9 décembre."
+      }
+    ],
+    "canalRecherche": "Procès-verbal municipal"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Félix",
+    "code": "17327",
+    "dept": "17",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Saint-Félix (Charente-Maritime)",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "Le bulletin de février 2022 relate la deuxième édition du colis de Noël et les produits locaux qui y figuraient : canard, miel, galettes et bière de Noël. Pas de total publié.",
+    "sources": [
+      {
+        "url": "https://www.saintfelix17.fr/wp-content/uploads/2022/02/Bulletin-municipal-Fev.-2022.pdf#page=6",
+        "title": "Bulletin municipal de Saint-Félix, février 2022",
+        "publisher": "Commune de Saint-Félix",
+        "date": null,
+        "locator": "Page 6, rubrique « Coffret des ainés », distribution rapportée de Noël 2021."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Boissise-le-Roi",
+    "code": "77040",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Boissise-le-Roi",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin de janvier 2024 relate l’offre des colis gourmands des fêtes 2023. Il recense 373 colis conditionnés (195 pour des personnes seules et 178 pour des couples), sans donner de total effectivement remis. Le présent de la maison de retraite est distinct.",
+    "sources": [
+      {
+        "url": "https://www.mairie-boissise-le-roi.fr/wp-content/uploads/2024/01/Bulletin-N%C2%B015-janvier-2024.pdf#page=23",
+        "title": "Le Mag n° 15, janvier 2024",
+        "publisher": "Commune de Boissise-le-Roi",
+        "date": null,
+        "locator": "Rubrique « Distribution des colis de Noël aux aînés », article rétrospectif."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Goos",
+    "code": "40113",
+    "dept": "40",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Goos et Club des Bagans",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Goos",
+    "note": "Le bulletin annuel relate la remise de colis de pâtisseries et de douceurs variées à Noël 2022. Le Club des Bagans a assuré la préparation et la distribution, dans le cadre relaté par le CCAS. Le total n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://goos.fr/content/download/466/file/journal-goos-30-2022-2023.pdf#page=12",
+        "title": "Bulletin municipal de Goos n° 30, 2022–2023",
+        "publisher": "Commune de Goos",
+        "date": null,
+        "locator": "Rubrique du CCAS « Colis de Noël », avant le récit du Noël des enfants du 19 décembre 2022."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Massieu",
+    "code": "38222",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Massieu",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 60,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Massieu",
+    "note": "Le bulletin de janvier 2026 fait état d’une soixantaine de colis de produits locaux distribués : vin, miel, chocolat, tartinade et biscuits.",
+    "sources": [
+      {
+        "url": "https://www.massieu38.fr/medias/files/bulletin-municipal-70-v4-2.pdf#page=7",
+        "title": "Le Petit Massiotin n° 70, janvier 2026",
+        "publisher": "Commune de Massieu",
+        "date": null,
+        "locator": "Article « Une soixantaine de colis distribués par le CCAS »."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Puylaurens",
+    "code": "81219",
+    "dept": "81",
+    "region": "Occitanie",
+    "org": "CCAS de Puylaurens",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 135,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 83 ans et plus",
+    "note": "Le bulletin communal de janvier 2026 confirme 135 colis sucrés et salés distribués par le CCAS pendant la campagne de fin d’année 2025, distincte de l’édition de 2024.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/5e0fd7132a949afe5e2203c9483f79dc",
+        "title": "Bulletin municipal de Puylaurens, janvier 2026",
+        "publisher": "Commune de Puylaurens",
+        "date": null,
+        "locator": "Page 33, rubrique CCAS « Pour réchauffer les cœurs de nos aînés puylaurentais »."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

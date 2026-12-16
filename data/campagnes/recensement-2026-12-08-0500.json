@@ -1,0 +1,188 @@
+[
+  {
+    "city": "Dommartin-lès-Toul",
+    "code": "54167",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Dommartin-lès-Toul",
+    "title": "Paniers gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le compte rendu du 29 décembre relate la distribution de paniers gourmands aux aînés par la municipalité et le CCAS lors de la fête de fin d’année. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/culture-loisirs/2025/12/29/repas-et-cadeaux-attention-renouvelee-pour-les-anciens",
+        "title": "Repas et cadeaux : attention renouvelée pour les anciens",
+        "publisher": "L’Est Républicain",
+        "date": "2025-12-29",
+        "locator": "Le compte rendu du 29 décembre relate la distribution de paniers gourmands aux aînés par la municipalité et le CCAS lors de la fête de fin d’année. Aucun total publié."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Saint-Jeoire-Prieuré",
+    "code": "73249",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Jeoire-Prieuré",
+    "title": "Colis gourmands de fin d’année",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants concernés par la distribution",
+    "note": "Le compte rendu du 3 janvier 2026 relate la tournée des conseillers municipaux pour les colis gourmands de fin 2025. Les 166 habitants cités sont des destinataires, pas un nombre attesté de colis.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2026/01/03/des-colis-gourmands-ont-ete-distribues-a-166-habitants",
+        "title": "Des colis gourmands ont été distribués à 166 habitants",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2026-01-03",
+        "locator": "Le compte rendu du 3 janvier 2026 relate la tournée des conseillers municipaux pour les colis gourmands de fin 2025. Les 166 habitants cités sont des destinataires, pas un nombre attesté de colis."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Brandivy",
+    "code": "56022",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS et commune de Brandivy",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 147,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin municipal de 2023 décompte 147 colis de Noël distribués par le CCAS, les élus et les bénévoles à la fin de 2022, avec des produits de la commune.",
+    "sources": [
+      {
+        "url": "https://www.brandivy.fr/upload/site/Publications/BAT4_BRANDIVY_57%20-%20Copie-avec%20compression.pdf#page=14",
+        "title": "Bulletin municipal n°57, p. 13",
+        "publisher": "Commune de Brandivy",
+        "date": null,
+        "locator": "Le bulletin municipal de 2023 décompte 147 colis de Noël distribués par le CCAS, les élus et les bénévoles à la fin de 2022, avec des produits de la commune."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Brandivy",
+    "code": "56022",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS et commune de Brandivy",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin confirme la livraison en décembre 2023 des colis composés notamment de miel, confiture, chocolats et gâteaux. Il indique 170 préparés, sans total distinct des colis remis.",
+    "sources": [
+      {
+        "url": "https://www.brandivy.fr/upload/site/Publications/WEB_BRANDIVY_58%20-%20Copie-compress%C3%A9.pdf#page=16",
+        "title": "Bulletin municipal n°58, p. 15",
+        "publisher": "Commune de Brandivy",
+        "date": null,
+        "locator": "Le bulletin confirme la livraison en décembre 2023 des colis composés notamment de miel, confiture, chocolats et gâteaux. Il indique 170 préparés, sans total distinct des colis remis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Sonnaz",
+    "code": "73288",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Sonnaz",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin municipal 2022 atteste le retrait en mairie ou la livraison par les élus de colis de produits locaux pour les aînés, distincts des repas livrés. Aucun décompte publié.",
+    "sources": [
+      {
+        "url": "https://sb7e5ee74012cd54a.jimcontent.com/download/version/1662472952/module/16398053824/name/SONNAZ-BM-2022-BD.pdf#page=19",
+        "title": "Bulletin municipal Sonnaz 2022, p. 17",
+        "publisher": "Commune de Sonnaz",
+        "date": null,
+        "locator": "Le bulletin municipal 2022 atteste le retrait en mairie ou la livraison par les élus de colis de produits locaux pour les aînés, distincts des repas livrés. Aucun décompte publié."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Sonnaz",
+    "code": "73288",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Sonnaz",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le compte rendu du Noël des aînés confirme des colis gourmands récupérés à la mairie ou livrés par l’équipe municipale en décembre 2023. Les 81 convives du repas ne sont pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://sb7e5ee74012cd54a.jimcontent.com/download/version/1759243141/module/16844171924/name/SONNAZ-BM24-DEF_2.pdf#page=19",
+        "title": "Bulletin municipal Sonnaz 2024, p. 17",
+        "publisher": "Commune de Sonnaz",
+        "date": null,
+        "locator": "Le compte rendu du Noël des aînés confirme des colis gourmands récupérés à la mairie ou livrés par l’équipe municipale en décembre 2023. Les 81 convives du repas ne sont pas un nombre de colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

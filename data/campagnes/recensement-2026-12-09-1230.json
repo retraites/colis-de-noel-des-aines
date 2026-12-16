@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Maurepas",
+    "code": "78383",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS de Maurepas, avec le Conseil des aînés",
+    "title": "Colis gourmets de Noël des seniors",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Maurepas",
+    "note": "Le magazine municipal relate la distribution à l’Espace Albert Camus, les 27 et 28 novembre 2018. Près de 1 000 colis avaient été préparés, sans total de remise. L’ESAT à Trappes est le préparateur, pas la commune organisatrice.",
+    "sources": [
+      {
+        "url": "https://www.maurepas.fr/download/KIOSQUE/magazine/_magazinejanviern49-web.pdf#page=4",
+        "title": "La Ville à la une n° 49, janvier 2019",
+        "publisher": "Commune de Maurepas",
+        "date": null,
+        "locator": "Rubrique « Retrait des colis Gourmets », édition datée janvier 2019."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Maurepas",
+    "code": "78383",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune de Maurepas",
+    "title": "Colis gourmets de Noël livrés aux seniors",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Retraités de plus de 62 ans sur inscription",
+    "note": "Le magazine municipal de décembre 2020 confirme que les élus et agents ont distribué des colis à la fin de novembre. Le dispositif habituel a été remplacé par la livraison à domicile ; le millier de colis décrit le dispositif, pas un décompte final publié.",
+    "sources": [
+      {
+        "url": "https://www.maurepas.fr/download/KIOSQUE/magazine/magazine-dec-70_bd.pdf#page=5",
+        "title": "La Ville à la une n° 70, décembre 2020",
+        "publisher": "Commune de Maurepas",
+        "date": null,
+        "locator": "Rubrique « Attentifs aux seniors », distribution de fin novembre."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Maurepas",
+    "code": "78383",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS et commune de Maurepas",
+    "title": "Colis gourmands de fin d’année livrés à domicile",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 92,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "L’analyse des besoins sociaux du CCAS décrit l’alternative au repas de fin d’année et compte 92 colis gourmands distribués à domicile en 2021. Ne pas additionner les 405 inscriptions au repas.",
+    "sources": [
+      {
+        "url": "https://www.maurepas.fr/download/CCAS/ca_ccas_juillet_2022.pdf#page=60",
+        "title": "Analyse des besoins sociaux, CCAS de Maurepas",
+        "publisher": "CCAS de Maurepas",
+        "date": null,
+        "locator": "Rubrique sur l’offre pour les seniors : 92 colis distribués à domicile en 2021."
+      }
+    ],
+    "canalRecherche": "Rapport CCAS"
+  },
+  {
+    "city": "Grézieu-la-Varenne",
+    "code": "69094",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Grézieu-la-Varenne et commune",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 80 ans, notamment les personnes moins mobiles",
+    "note": "Le bulletin décrit des livraisons effectuées le 13 décembre 2025 et détaille les produits alimentaires. Les 260 personnes ayant choisi un colis ne sont pas un total remis. Les 21 coffrets de soins en EHPAD sont distincts et exclus.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/768190fd528e8c65ca98987e008a1d2a",
+        "title": "Vivre Grézieu, hiver 2025–2026",
+        "publisher": "Commune de Grézieu-la-Varenne",
+        "date": null,
+        "locator": "Rubrique « Un colis pour égayer le quotidien des seniors » et passage daté du 13 décembre."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Thurins",
+    "code": "69249",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Thurins",
+    "title": "Colis hebdomadaires d’aide alimentaire",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles accompagnées par le CCAS",
+    "note": "Le bilan 2024 indique qu’une douzaine de familles ont reçu des colis alimentaires hebdomadaires, soit environ 22 personnes concernées. Ces deux chiffres ne sont pas des nombres de colis. Distinct des colis de fin d’année des aînés.",
+    "sources": [
+      {
+        "url": "https://thurins-commune.fr/wp-content/uploads/bat_thurins_bulletin_2025050148.pdf#page=4",
+        "title": "Bulletin municipal de Thurins, bilan 2024 du CCAS",
+        "publisher": "Commune de Thurins",
+        "date": null,
+        "locator": "Rubrique « Aide alimentaire », distribution hebdomadaire attestée dans le bilan 2024."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

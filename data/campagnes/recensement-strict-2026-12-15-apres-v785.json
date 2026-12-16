@@ -1,0 +1,64 @@
+[
+  {
+    "city": "Nouillonpont",
+    "code": "55387",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune de Nouillonpont et comité des fêtes",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 60 ans et plus.",
+    "note": "Pour Noël 2020, le maire, des élus et des membres du comité des fêtes ont distribué plus de 65 colis de produits frais aux aînés en remplacement du repas annuel. Le reportage ne donne ni le nombre exact, ni la date de remise, ni le détail des aliments.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/politique/2020/12/24/la-commune-regale-les-papilles-des-anciens",
+        "title": "Nouillonpont. La commune régale les papilles des anciens",
+        "publisher": "L’Est Républicain",
+        "date": "2020-12-25",
+        "locator": "Retour publié le 25 décembre sur la distribution aux aînés."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Lempire",
+    "code": "02417",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "Commune de Lempire",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 60 ans et plus.",
+    "note": "À Noël 2016, la commune a remis des colis à domicile à 30 bénéficiaires de 60 ans et plus. Le maire et la première adjointe ont assuré la distribution après la dissolution du CCAS. Le bulletin cite notamment des bûches, des brioches, des chocolats et des terrines. Le nombre de bénéficiaires n’est pas repris comme un total distinct de colis.",
+    "sources": [
+      {
+        "url": "https://www.lempire.fr/wp-content/uploads/2017/09/Gazette-33.pdf#page=29",
+        "title": "Gazette de Lempire n° 33, premier semestre 2017, p. 29",
+        "publisher": "Commune de Lempire",
+        "date": null,
+        "locator": "Page 29 du PDF, retour sur Noël 2016 et contenu des colis."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Eybens",
+    "code": "38158",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS d’Eybens",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Eybens",
+    "note": "Le journal municipal confirme les remises les 11 et 12 décembre dans les Maisons des habitants et des livraisons à domicile. Les 670 sont les personnes venues retirer un colis ; le total remis, domicile compris, n’est pas indiqué. Les produits ont été choisis par le Forum des aînés.",
+    "sources": [
+      {
+        "url": "https://www.eybens.fr/cms_viewFile.php?idtf=16856&path=JOURNAL-D-EYBENS-DE-JANVIER-FEVRIER-2026-DOSSIER-MEDIATION-CULTURELLE.pdf#page=3",
+        "title": "Journal d’Eybens n°250, janvier-février 2026",
+        "publisher": "Commune d’Eybens",
+        "date": null,
+        "locator": "Page 3, Une fin d’année gourmande pour nos aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Jardin",
+    "code": "38199",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Mairie de Jardin",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 300,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "En remplacement du repas 2021 annulé en raison de la situation sanitaire, la municipalité a offert plus de 300 colis comprenant un repas de fête, accompagnés des vœux pour 2022. Les colis mixtes remis aux résidents de la maison de retraite font l’objet d’une mention séparée, non ajoutée à ce chiffre.",
+    "sources": [
+      {
+        "url": "https://mairie-jardin.fr/file-fetch/1100-annee-2021-39.pdf#page=9",
+        "title": "Bulletin municipal n°39, bilan 2021",
+        "publisher": "Commune de Jardin",
+        "date": null,
+        "locator": "Page 9, bilan du repas annulé et des colis offerts"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Eybens",
+    "code": "38158",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS d’Eybens",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Eybinois de plus de 70 ans",
+    "note": "Le journal municipal confirme les remises des 12 et 13 décembre 2024 dans les Maisons des habitants. Les colis contenaient des produits salés et sucrés choisis par le Forum des aînés. Le chiffre de 755 correspond aux colis préparés, pas au total effectivement remis.",
+    "sources": [
+      {
+        "url": "https://www.eybens.fr/cms_viewFilePublication.php?id=87#page=2",
+        "title": "Journal d’Eybens n°244, janvier-février 2025",
+        "publisher": "Commune d’Eybens",
+        "date": null,
+        "locator": "Page 2, retour sur la distribution aux aînés les 12–13 décembre 2024"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Prissé",
+    "code": "71360",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Prissé",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne participant pas au banquet et ayant demandé un colis",
+    "note": "Le bulletin confirme la distribution par les membres du CCAS lors de visites. Les colis provenaient d’Eymet Village, fournisseur de coffrets gastronomiques ; composition exacte et nombre remis non indiqués. Les 116 convives du banquet sont comptés séparément.",
+    "sources": [
+      {
+        "url": "https://www.mairie-prisse.fr/static/573a30c13c08bcb7222432ecd346887b/bulletin-prisse-nr-121-janvier--26.pdf#page=17",
+        "title": "Bulletin municipal de Prissé n°121, janvier 2026",
+        "publisher": "Commune de Prissé",
+        "date": null,
+        "locator": "Page 17, bilan du repas du 7 décembre 2025 et des colis distribués"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Pont-Évêque",
+    "code": "38318",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Pont-Évêque",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 255,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan du CCAS pour l’exercice 2024 donne 255 colis distribués. Il mentionne également 55 offerts dans 11 EHPAD, sans expliciter si ce chiffre est compris dans les 255 ; il n’est pas ajouté. Le magazine d’octobre 2024 qualifie l’opération de gourmande.",
+    "sources": [
+      {
+        "url": "https://ponteveque.fr/photos_site/GaleriePDF/Mags/Annee-2025/mag-12-2025-1767787063.pdf#page=30",
+        "title": "Pont-Évêque Mag, décembre 2025",
+        "publisher": "Commune de Pont-Évêque",
+        "date": null,
+        "locator": "Page 30, bilan de l’exercice 2024 ; annonce d’octobre 2024 pour la nature du colis"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

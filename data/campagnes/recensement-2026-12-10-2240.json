@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Champvert",
+    "code": "58055",
+    "dept": "58",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Champvert",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 170,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "Le CCAS et les élus ont distribué 170 colis de Noël le 5 décembre 2020. Les paniers contenaient de quoi préparer un repas ; le flacon de shampoing qui les accompagnait ne constitue pas un colis alimentaire supplémentaire.",
+    "sources": [
+      {
+        "url": "https://mairie-champvert.fr/static/a3f61d30f74e78384bca1ff56276a34d/echo22.pdf#page=11",
+        "title": "L’Écho du XV champivertin n° 22, rubrique CCAS",
+        "publisher": "Commune de Champvert",
+        "date": "2021",
+        "locator": "Le bulletin chiffre les remises et précise que le contenu permettait de faire un repas."
+      }
+    ],
+    "canalRecherche": "Archives municipales – domaine de l’annuaire Service Public"
+  },
+  {
+    "city": "Marcy",
+    "code": "69126",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Marcy",
+    "title": "Colis gourmands des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents du repas de fin d’année",
+    "note": "Le CCAS a porté des colis gourmands aux aînés qui n’avaient pas partagé le repas au Télégraphe à la fin de 2019. Le bulletin comptabilise 60 personnes pour le repas et les colis ensemble ; il ne donne pas le nombre de paniers remis.",
+    "sources": [
+      {
+        "url": "https://www.marcysuranse.fr/wp-content/uploads/2020/02/BulletinMARCY2019_web.pdf#page=11",
+        "title": "Bulletin municipal de Marcy, bilan 2019, rubrique CCAS, p. 11",
+        "publisher": "Commune de Marcy",
+        "date": null,
+        "locator": "La rétrospective du CCAS décrit les deux actions, dont la remise de colis gourmands aux personnes absentes."
+      }
+    ],
+    "canalRecherche": "Archives municipales – domaine de l’annuaire Service Public"
+  },
+  {
+    "city": "Saint-Mesmin",
+    "code": "85254",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Saint-Mesmin",
+    "title": "Colis de Noël aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 230,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans, à domicile ou en établissement",
+    "note": "Galettes sablées et ballotin de chocolats. Le chiffre de 230 est le total annoncé comme distribué dans l’article repris par le bulletin ; aucune quantité en établissement n’est ajoutée.",
+    "sources": [
+      {
+        "url": "https://saintmesmin.fr/wp-content/uploads/2022/04/St-Mesmin_Bulletin-2022_WEB.pdf#page=38",
+        "title": "Bulletin municipal 2022, Saint-Mesmin et les personnes âgées",
+        "publisher": "Commune de Saint-Mesmin",
+        "date": "2022",
+        "locator": "p. 38 : campagne de fin 2021, 230 colis distribués et composition."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal – recherche complémentaire"
+  },
+  {
+    "city": "Saint-Didier-de-la-Tour",
+    "code": "38381",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Didier-de-la-Tour",
+    "title": "Colis de Noël aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents du repas et résidents en établissement",
+    "note": "Remises à domicile les 9 et 10 décembre. Les colis festifs sont distincts des chèques cadeaux, sans nombre par option.",
+    "sources": [
+      {
+        "url": "https://www.saintdidierdelatour.fr/wp-content/uploads/MAIRIESTDIDER-BulletinMunicipal2022BAT-v5.0-1.pdf#page=28",
+        "title": "Bulletin municipal 2022",
+        "publisher": "Commune de Saint-Didier-de-la-Tour",
+        "date": "2022",
+        "locator": "p. 28, bilan CCAS : visites des 9 et 10 décembre, colis de produits festifs ou chèque cadeau."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal – recherche complémentaire"
+  },
+  {
+    "city": "Saint-Didier-de-la-Tour",
+    "code": "38381",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Didier-de-la-Tour",
+    "title": "Paniers garnis de Noël aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents du repas et résidents en établissement",
+    "note": "Le bilan indique des paniers garnis ou chèques cadeaux. Le total d’environ 85 répartis entre les membres du CCAS n’est pas repris comme nombre de paniers effectivement remis.",
+    "sources": [
+      {
+        "url": "https://www.saintdidierdelatour.fr/ccas-bilan-de-lannee-2023/",
+        "title": "CCAS : bilan de l’année 2023",
+        "publisher": "Commune de Saint-Didier-de-la-Tour",
+        "date": "2024-01-14",
+        "locator": "Bilan 2023, « La distribution des colis de Noël » : panier garni ou chèque cadeau, visites en maison de retraite."
+      }
+    ],
+    "canalRecherche": "Bilan CCAS – recherche complémentaire"
+  }
+]

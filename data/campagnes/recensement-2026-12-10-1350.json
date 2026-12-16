@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Lunel",
+    "code": "34145",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "Ville de Lunel",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 300,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors bénéficiaires du dispositif municipal.",
+    "note": "La Ville indique avoir effectivement distribué 300 colis gourmands lors de la remise de Noël du 13 décembre 2025, distincte du repas dansant du 10 décembre.",
+    "sources": [
+      {
+        "url": "https://www.lunel.com/2025/12/29/les-seniors-a-la-fete-pour-ce-mois-de-decembre/",
+        "title": "Les Seniors à la fête pour ce mois de décembre !",
+        "publisher": "Ville de Lunel",
+        "date": "2025-12-29",
+        "locator": "Bilan des animations de décembre"
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Hergnies",
+    "code": "59301",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS d’Hergnies",
+    "title": "Colis et coquilles de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits au dispositif du CCAS.",
+    "note": "Le CCAS indique en 2025 que les bons d’achat se substituent au colis et à la coquille distribués jusque-là. Son bilan 2024 recense 775 colis facturés, mais pas de total de remises. Cette opération est distincte du colis pour les familles suivies par l’antenne des Restos du Cœur.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/c156b5014a87c787ae7c4106a4291ead",
+        "title": "Délibération du CCAS sur le remplacement des colis par des bons d’achat",
+        "publisher": "CCAS d’Hergnies",
+        "date": null,
+        "locator": "Décision sur le remplacement du colis et de la coquille à compter de 2025"
+      }
+    ],
+    "canalRecherche": "délibération communale"
+  },
+  {
+    "city": "Valenciennes",
+    "code": "59606",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Ville de Valenciennes",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Valenciennois âgés de 65 ans et plus.",
+    "note": "Le magazine municipal de janvier 2019 confirme que les aînés ont reçu avant les fêtes de 2018 des colis de produits locaux sucrés et salés. Aucun total de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.valenciennes.fr/wp-content/uploads/2021/07/Valenciennes_Infos_82_internet.pdf#page=22",
+        "title": "Valenciennes Infos, n° 82, janvier 2019",
+        "publisher": "Ville de Valenciennes",
+        "date": null,
+        "locator": "Rubrique Les seniors gâtés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Vernet-les-Bains",
+    "code": "66222",
+    "dept": "66",
+    "region": "Occitanie",
+    "org": "CCAS de Vernet-les-Bains",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 234,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors âgés de 70 ans et plus.",
+    "note": "La mairie confirme la remise de 164 paniers pour une personne et 70 pour deux personnes, soit 234 paniers pour 304 seniors. Les remises ont eu lieu à la mairie ou à la fin du goûter.",
+    "sources": [
+      {
+        "url": "https://seb0a039ac9766747.jimcontent.com/download/version/1454084844/module/12931981422/name/15dec-1.pdf#page=1",
+        "title": "Newsletter municipale, 15 décembre 2015",
+        "publisher": "Commune de Vernet-les-Bains",
+        "date": "2015-12-15",
+        "locator": "Rubrique Goûter des seniors"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

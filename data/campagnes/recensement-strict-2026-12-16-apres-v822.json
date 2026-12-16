@@ -1,0 +1,95 @@
+[
+  {
+    "city": "Cérons",
+    "code": "33120",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Cérons",
+    "title": "Coffrets garnis de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bulletin de mars 2021 revient sur la distribution de coffrets garnis de Noël aux aînés par les élus et le CCAS en 2020, après l’annulation du repas du printemps. Il décrit un coffret de produits à déguster pour un repas festif, sans préciser les ingrédients, la date exacte ou le nombre remis.",
+    "sources": [
+      {
+        "url": "https://www.cerons.fr/wp-content/uploads/2022/03/BM-60-mars-2021.pdf#page=2",
+        "title": "Bulletin municipal de Cérons n° 60, Autour de Noël",
+        "publisher": "Commune de Cérons",
+        "date": null,
+        "locator": "Mars 2021, page 2."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Brès",
+    "code": "34244",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Saint-Brès",
+    "title": "Paniers garnis de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de plus de 80 ans.",
+    "note": "Le magazine municipal revient sur les paniers garnis de Noël 2020 préparés par un commerce saint-brésois avec des produits locaux. Les photographies de la rubrique montrent les paniers alimentaires et leur remise à domicile, organisée par la municipalité et le CCAS. Le jour exact et le nombre remis ne sont pas publiés. Le Noël de la Banque alimentaire sur la page en regard est distinct.",
+    "sources": [
+      {
+        "url": "https://www.ville-saintbres.fr/wp-content/uploads/2021/02/Mag-F%C3%A9vrier-2021.pdf#page=5",
+        "title": "Le Mag’ de Saint-Brès, Un Noël solidaire à Saint-Brès",
+        "publisher": "Commune de Saint-Brès",
+        "date": null,
+        "locator": "Février 2021, p. 8 imprimée (p. 5 du PDF, moitié gauche)."
+      }
+    ],
+    "canalRecherche": "bulletin municipal et vérification visuelle de l’original"
+  },
+  {
+    "city": "Penchard",
+    "code": "77358",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Penchard",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 70 ans.",
+    "note": "Le CCAS a remis les colis le 12 décembre 2020 à la salle des fêtes et à domicile pour les personnes empêchées. Le bulletin mentionne notamment foie gras, saumon fumé, canard confit, marrons, miel, galettes et chocolats. Un bon de boulangerie accompagnait les denrées ; le nombre de colis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.penchard.fr/sites/default/files/2021-01/Le%20Petit%20Penchardais%20-%20D%C3%A9cembre%202020%20-%20%23103.pdf#page=20",
+        "title": "Le Petit Penchardais n° 103, Distribution des colis de Noël",
+        "publisher": "Commune de Penchard",
+        "date": null,
+        "locator": "Décembre 2020, page 20."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,312 @@
+[
+  {
+    "city": "Bazeilles",
+    "code": "08053",
+    "dept": "08",
+    "region": "Grand Est",
+    "org": "CCAS de Bazeilles",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 303,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus des quatre anciennes communes",
+    "note": "Le bulletin d’information 2025 confirme 303 colis effectivement distribués, en salle et à domicile pour les personnes empêchées. Il s’agit d’une campagne du CCAS pour l’ensemble de la commune, distincte des 290 colis préparés en 2024. Le contenu exact du millésime 2025 n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.bazeilles.com/bazeilles-rubecourt-villers-cernay/documents/bazeilles_bulletin_2025_web.pdf#page=36",
+        "title": "Bulletin d’information 2025 de Bazeilles",
+        "publisher": "Commune de Bazeilles",
+        "date": "2026",
+        "locator": "Page 36, Colis des seniors : 303 colis distribués."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Auchy-les-Mines",
+    "code": "62051",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "CCAS d’Auchy-les-Mines",
+    "title": "Colis de Noël remis aux aînés et aux personnes handicapées",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 635,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés et personnes en situation de handicap",
+    "note": "Le procès-verbal de bilan 2025 indique 635 colis de Noël pour les aînés et personnes en situation de handicap. Il mentionne séparément 15 colis pour des personnes sans emploi, non inclus dans les 635. Composition détaillée non précisée.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/893164832fc0998ab11f6b4ebba94a9b",
+        "title": "Procès-verbal du conseil d’administration du CCAS, 13 février 2026",
+        "publisher": "CCAS d’Auchy-les-Mines",
+        "date": "2026-02-13",
+        "locator": "Bilan des actions 2025, passage sur les colis de Noël."
+      }
+    ],
+    "canalRecherche": "rapport CCAS"
+  },
+  {
+    "city": "Saint-Germain-Lespinasse",
+    "code": "42231",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Germain-Lespinasse",
+    "title": "Colis de Noël des aînés remis en janvier 2022",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Le Progrès du 18 janvier rend compte du retrait du lundi 17 janvier à la maison des services, en remplacement du repas. Il s’agit du colis des fêtes 2021–2022, remis en 2022 ; pas de quantité ni de composition vérifiées.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2022/01/18/les-seniors-ont-recu-leurs-colis-de-noel-a-la-maison-des-services",
+        "title": "Le Progrès, 18 janvier 2022",
+        "publisher": "Le Progrès",
+        "date": "2022-01-18",
+        "locator": "Titre et compte rendu de la remise du lundi"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Saint-Jean-d'Avelanne",
+    "code": "38398",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Jean-d’Avelanne",
+    "title": "Colis de Noël livrés aux aînés à domicile",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus",
+    "note": "Le récit du 17 décembre 2025 confirme que les bénévoles ont livré plus de 80 colis aux aînés à domicile après le repas municipal du 23 novembre. Nombre exact et composition non indiqués.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2025/12/17/les-huit-benevoles-du-ccas-ont-livre-plus-de-80-colis-aux-aines",
+        "title": "Les bénévoles du CCAS ont livré plus de 80 colis aux aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-17",
+        "locator": "titre et récit de la tournée à domicile"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Vigneux-sur-Seine",
+    "code": "91657",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "CCAS de Vigneux-sur-Seine et élus municipaux",
+    "title": "Plus de 1 500 colis de Noël distribués aux seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Vigneux-sur-Seine",
+    "note": "Le procès-verbal du 17 décembre 2024 confirme plus de 1 500 colis distribués le vendredi précédent, soit le 13 décembre. Le lot communal seniors (personne seule et couple) est classé « colis alimentaires » ; le lot pour l’EHPAD est distinct. Pas de total exact ni de détail des produits.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/d963defe757af586134b5200bd5b425a",
+        "title": "Procès-verbal du conseil municipal de Vigneux-sur-Seine du 17 décembre 2024",
+        "publisher": "Ville de Vigneux-sur-Seine",
+        "date": "2024-12-17",
+        "locator": "Introduction du maire : distribution de plus de 1 500 colis ; lot alimentaire 2024 : https://www.macellum.fr/marche/29e207ccd07ee2b98c651fb7c259fd305e99a3a0-lot-1-confection-livraison-colis-noel-personne-seule-couple-seniors"
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal et données essentielles de la commande publique"
+  },
+  {
+    "city": "Parlan",
+    "code": "15147",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Parlan",
+    "title": "65 colis de Noël de produits locaux remis aux aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 65,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 70 ans",
+    "note": "Le bilan municipal indique 65 colis réellement distribués et cite des commerces locaux, dont la boulangerie et la charcuterie. Le document municipal précédent mentionne 65 confectionnés, distincts de cette remise.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/86434202cee4e4ad5c9d93b147a6bf64",
+        "title": "Bulletin municipal de Parlan, bilan de l’année 2017",
+        "publisher": "Commune de Parlan",
+        "date": null,
+        "locator": "Rubrique Colis de Noël, p. 10"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Parlan",
+    "code": "15147",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Parlan",
+    "title": "Colis de Noël garnis de produits locaux remis aux seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors nés avant 1955",
+    "note": "Le numéro de 2026 rapporte que les colis de Noël 2025 ont été distribués. Il ne chiffre pas les colis et ne précise pas le jour de remise.",
+    "sources": [
+      {
+        "url": "https://www.parlan.fr/uploads/images/services/fg6LoRqeZ3zMjwTC-hQOmRi96RIOafvn58aRdebqsgw.pdf#page=4",
+        "title": "Bulletin municipal de Parlan n°18, 2026",
+        "publisher": "Commune de Parlan",
+        "date": "2026",
+        "locator": "Page 4 du PDF, Colis de Noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Savigneux",
+    "code": "42299",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Savigneux (Loire)",
+    "title": "Colis de Noël artisanaux ou locaux remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Le bulletin municipal de janvier 2026 revient sur la remise du 10 décembre 2025 à la salle des fêtes. Le colis réunissait des produits artisanaux ou locaux ; aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://www.savigneux.fr/wp-content/uploads/2026/01/251219_Bulletin-municipal_janvier-2026_impression.pdf#page=18",
+        "title": "Bulletin municipal de Savigneux, janvier 2026",
+        "publisher": "Commune de Savigneux (Loire)",
+        "date": "2026-01",
+        "locator": "PDF p.18, rubrique Colis de fin d’année et photos de la remise"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Savigneux",
+    "code": "42299",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Savigneux (Loire) et conseil municipal des jeunes",
+    "title": "470 paniers de fin d’année remis aux aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 470,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans (selon le reportage)",
+    "note": "Le reportage atteste 470 paniers réellement remis le mercredi 9 décembre. La mairie présente la cérémonie annuelle comme des colis de Noël, et documente les produits artisanaux ou locaux en 2025 ; le contenu individuel de l’édition 2026 n’est pas précisé. Ne pas confondre avec Savigneux dans l’Ain.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2026/12/12/les-jeunes-elus-mobilises-pour-la-distribution-des-470-colis-aux-aines",
+        "title": "Le Progrès, Les jeunes élus mobilisés pour la distribution des 470 colis aux aînés",
+        "publisher": "Le Progrès",
+        "date": "2026-12-12",
+        "locator": "Introduction lue : 470 remises du 9 décembre ; https://www.savigneux.fr/services-aux-seniors/"
+      }
+    ],
+    "canalRecherche": "presse locale recoupée avec le site municipal"
+  },
+  {
+    "city": "Grémévillers",
+    "code": "60288",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Commune de Grémévillers",
+    "title": "43 colis de fin d’année remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 43,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 70 ans et plus inscrites sur les listes électorales",
+    "note": "La Gazette confirme 43 colis réellement distribués à domicile le 6 décembre 2025 : 27 simples et 16 doubles. Le programme festif du village est documenté pour des éditions précédentes comme gourmand, mais le bulletin ne détaille pas le contenu de l’édition 2025. Ne pas assimiler les colis doubles à deux colis.",
+    "sources": [
+      {
+        "url": "https://www.gremevillers.fr/wp-content/uploads/2026/05/Gazette-2026.pdf#page=39",
+        "title": "Grémévillers Infos n°30, janvier 2026",
+        "publisher": "Commune de Grémévillers",
+        "date": "2026-01",
+        "locator": "PDF p.39 (p. imprimée 39), distribution des colis aux aînés, total et ventilation"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

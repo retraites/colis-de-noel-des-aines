@@ -1,0 +1,33 @@
+[
+  {
+    "city": "La Feuillie",
+    "code": "76263",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS de La Feuillie",
+    "title": "Paniers gourmands de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 174,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés concernés par le repas annulé ; âge minimal non indiqué.",
+    "note": "Le bulletin rapporte que 174 Feuillois ont chacun reçu un panier gourmand de Noël composé de produits locaux fournis par des commerçants. Le jour exact de remise et la liste des produits ne sont pas publiés. Le repas annoncé d’avril 2021 est distinct.",
+    "sources": [
+      {
+        "url": "https://www.lafeuillie76.fr/mod_turbolead/upload/file/document-pdf/petit-feuillois-2021-n38.pdf#page=19",
+        "title": "Le Petit Feuillois n° 38, 2021",
+        "publisher": "Commune de La Feuillie",
+        "date": null,
+        "locator": "PDF p. 19, rubrique « CCAS », bilan des fêtes précédant les vœux pour 2021."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

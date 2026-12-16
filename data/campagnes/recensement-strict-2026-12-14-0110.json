@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Souilhanels",
+    "code": "11382",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune de Souilhanels",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 48,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans.",
+    "note": "À l’approche du Noël 2015, deux élus municipaux ont distribué 48 paniers garnis de produits locaux aux personnes de plus de 65 ans. Date exacte de remise non publiée.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2015/12/25/2244550-colis-de-noel-chez-nos-aines.html",
+        "title": "Souilhanels. Colis de Noël chez nos aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2015-12-25",
+        "locator": "Article original libre intégral : bilan des 48 paniers, public et caractère alimentaire."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Lay",
+    "code": "42118",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Lay",
+    "title": "Colis alimentaires de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne participant pas au repas du CCAS.",
+    "note": "Le CCAS a remis le 11 décembre aux seniors absents du repas un colis alimentaire festif de production locale, lors d’une permanence en salle communale. Le chiffre de remise et l’âge exact ne sont pas donnés.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/politique/2026/12/12/remise-de-colis-pour-les-seniors-qui-n-ont-pas-pu-assister-au-repas-du-ccas",
+        "title": "Lay. Remise de colis pour les seniors qui n’ont pas pu assister au repas du CCAS",
+        "publisher": "Le Progrès",
+        "date": "2026-12-12",
+        "locator": "Article original ouvert intégral, §1–2 : remise à la permanence du 11 décembre, produits alimentaires et festifs locaux."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Sermoise-sur-Loire",
+    "code": "58278",
+    "dept": "58",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Sermoise-sur-Loire",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 199,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "À Noël 2024, la commune a remis 70 colis pour les couples et 129 pour les personnes seules, soit 199 colis hors maisons de retraite. Les colis de produits régionaux préparés par les Galeries Morvandelles ont été remis au goûter du 18 décembre ou livrés au domicile des personnes absentes. Le nombre remis en maison de retraite n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.sermoisesurloire.fr/vivez-votre-ville/solidarite-et-sante/ccas/642-noel-des-aines-2024",
+        "title": "Noël des aînés 2024",
+        "publisher": "Commune de Sermoise-sur-Loire",
+        "date": null,
+        "locator": "Page municipale originale, deux derniers paragraphes : produits régionaux, 70 colis couples et 129 individuels ; résidents en maison de retraite à part."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Gye",
+    "code": "54242",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Gye",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants à partir de 65 ans.",
+    "note": "Le bilan de début janvier confirme que les élus avaient commencé à distribuer les colis gourmands des fêtes de fin d’année 2025 aux aînés à partir de 65 ans. 41 colis, dont 13 destinés aux couples, sont annoncés. Le décompte final des colis remis et le jour exact du début de la tournée ne sont pas publiés.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/social/2026/01/03/des-colis-gourmands-pour-les-aines",
+        "title": "Gye. Des colis gourmands pour les aînés",
+        "publisher": "L’Est Républicain",
+        "date": "2026-01-03",
+        "locator": "Article original en accès libre : tournée déjà commencée à la date de parution, 41 attendus et non 41 remis."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  }
+]

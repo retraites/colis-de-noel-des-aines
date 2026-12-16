@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Frossay",
+    "code": "44061",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Frossay",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 130,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans absents au repas du 16 décembre",
+    "note": "Le bulletin municipal de début 2024 confirme que le CCAS a distribué 130 colis gourmands la semaine suivant le repas du 16 décembre 2023. Cette remise est distincte de celle de décembre 2022, qui avait le même total.",
+    "sources": [
+      {
+        "url": "https://www.frossay.fr/images/au-fil-des-jours/AFDJ-janv-2024.pdf#page=4",
+        "title": "Au fil des jours, janvier–mars 2024",
+        "publisher": "Commune de Frossay",
+        "date": "2024-01",
+        "locator": "Page 4, bilan du repas 2023 et de la remise de la semaine suivante."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Villiers-sous-Grez",
+    "code": "77520",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Villiers-sous-Grez",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ayant demandé le colis",
+    "note": "Le bulletin de janvier 2021 confirme les remises des 12 et 13 décembre 2020, en remplacement du repas annuel. Les coffrets, confectionnés par un établissement de travail accompagné de Nemours, étaient complétés de douceurs et de jus de pommes locales. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://villierssousgrez.fr/wp-content/uploads/sites/30/2021/01/PT-107-web.pdf#page=12",
+        "title": "Le Plume-Tambour n°107, janvier 2021",
+        "publisher": "Commune de Villiers-sous-Grez",
+        "date": "2021-01",
+        "locator": "Page 12, article Noël des aînés ; ne pas confondre avec les boîtes aux sans-abri."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Chozeau",
+    "code": "38109",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commission Action sociale de Chozeau",
+    "title": "Paniers garnis de Noël des seniors",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le Dauphiné Libéré confirme que la commission Action sociale a distribué des paniers garnis aux seniors le samedi 17 décembre 2022. Aucun total n’est indiqué dans la partie accessible.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2022/12/21/le-ccas-a-offert-des-paniers-garnis-aux-seniors",
+        "title": "Le CCAS a offert des paniers garnis aux seniors",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2022-12-21",
+        "locator": "Titre et extrait de l’édition du 21 décembre confirmant la remise."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Ramonville-Saint-Agne",
+    "code": "31446",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Ramonville-Saint-Agne",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 650,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Ramonville-Saint-Agne",
+    "note": "Le magazine municipal de janvier 2021 confirme la livraison à domicile par le CCAS de 650 colis gourmands entre le 10 et le 18 décembre 2020.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/ramonville-la-mairie-au-service-de-la-population-3012675",
+        "title": "À Ramonville n°451, janvier 2021",
+        "publisher": "Commune de Ramonville-Saint-Agne",
+        "date": "2021-01",
+        "locator": "Brève Le colis des aînés, chiffre de livraisons à domicile."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bétheny",
+    "code": "51055",
+    "dept": "51",
+    "region": "Grand Est",
+    "org": "Commune de Bétheny",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2012,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 436,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin municipal de janvier 2013 rapporte 436 colis gourmands distribués par les élus autour des fêtes de fin d’année 2012. Il mentionne séparément une remise aux allocataires du RSA, sans en préciser le nombre.",
+    "sources": [
+      {
+        "url": "https://fr.doczz.net/doc/181439/entre-tondeurs-et-petit-b%C3%A9theny--un-secteur",
+        "title": "Bétheny Infos n°47, janvier 2013",
+        "publisher": "Commune de Bétheny",
+        "date": "2013-01",
+        "locator": "Rubrique Les seniors ont fait la fête, bilan de fin 2012."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

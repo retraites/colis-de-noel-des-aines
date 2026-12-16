@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Pardies",
+    "code": "64443",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS et commune de Pardies",
+    "title": "Colis gourmands des aînés à l’occasion du Nouvel An",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus n’ayant pas participé au repas",
+    "note": "Le CCAS a distribué les colis gourmands lors de permanences en mairie, séparément du repas des aînés. Le bulletin ne donne pas de total de colis.",
+    "sources": [
+      {
+        "url": "https://www.pardies.fr/images/bulletin.municipal.2025.pdf#page=5",
+        "title": "Bulletin municipal 2025, p. 5",
+        "publisher": "Commune de Pardies",
+        "date": "2025",
+        "locator": "Bilan du CCAS : distribution effective de colis gourmands aux aînés."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Génelard",
+    "code": "71212",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Génelard",
+    "title": "Colis gourmands remis aux doyens à domicile",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 7,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Hommes de 90 ans et plus vivant à domicile",
+    "note": "Le bilan dénombre sept hommes de 90 ans ou plus à domicile et indique qu’ils ont reçu un colis gourmand. Les femmes à domicile ont reçu une plante, et les boîtes de biscuits déposées en établissement ne sont pas incluses. Cette opération est distincte des colis de fin d’année.",
+    "sources": [
+      {
+        "url": "https://www.genelard.fr/static/86683467cf78983450ef2fabdb319780/journal----avec-compression.pdf#page=13",
+        "title": "Le p’tit journal de Génelard, rétrospective 2020, p. 13",
+        "publisher": "Commune de Génelard",
+        "date": "2021",
+        "locator": "Bilan municipal et photo d’un colis remis à domicile."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Génelard",
+    "code": "71212",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Génelard",
+    "title": "Colis gourmands des aînés à Noël",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 81,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 73 ans et plus n’ayant pas participé au repas",
+    "note": "Le bulletin indique 81 colis gourmands de production locale remis : 55 individuels et 26 pour couples. Les colis bien-être de 25 résidents en établissement sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.genelard.fr/static/aca2b10764e320ff0dc04b1d441296e3/le-ptit-journal--21-corrige-compressed-1.pdf#page=27",
+        "title": "Le p’tit journal de Génelard, rétrospective 2021, p. 27",
+        "publisher": "Commune de Génelard",
+        "date": "2022",
+        "locator": "Rubrique Colis gourmands : remises et quantités par formule."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Génelard",
+    "code": "71212",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Génelard",
+    "title": "Colis gourmands des aînés à Noël",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 100,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas",
+    "note": "La commission Action sociale a distribué 67 colis individuels et 33 colis pour couples, préparés par l’entreprise alimentaire locale Saveurs authentiques. Les 19 colis bien-être des résidents en établissement ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.genelard.fr/static/61fefb5f77dbdcc42a2938b4d7e61774/derniere--22-compressed-1.pdf#page=5",
+        "title": "Le p’tit journal de Génelard, rétrospective 2022, p. 5",
+        "publisher": "Commune de Génelard",
+        "date": "2023",
+        "locator": "Date de l’édition ; bilan de la remise et détail des deux quantités."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Génelard",
+    "code": "71212",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Génelard",
+    "title": "Colis gourmands des aînés à Noël",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas",
+    "note": "Retraits lors du marché de Noël du 17 décembre 2023 et portage à domicile par la commission. Le bulletin annonce 100 colis à distribuer sans total final. Les colis bien-être remis en établissement sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.genelard.fr/static/0ef9be1ebbcb4c4262acc99d883d1c86/news-octobre-a-decembre--23-ok-compressed.pdf#page=2",
+        "title": "Bulletin municipal de Génelard, octobre–décembre 2023, p. 2",
+        "publisher": "Commune de Génelard",
+        "date": "2024",
+        "locator": "Bilan du marché de Noël, permanences et remises à domicile."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

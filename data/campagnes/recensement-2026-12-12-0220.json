@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Yffiniac",
+    "code": "22389",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Ville et CCAS d’Yffiniac",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 80,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 90 ans et plus n’ayant pas assisté au repas du CCAS, à domicile ou en établissement",
+    "note": "Près de 80 colis distribués d’après le bilan. Le Sillon de décembre 2025 décrit des produits locaux ou artisanaux et distingue les livraisons à domicile de celles en établissement ; ses nombres sont prévisionnels, sans ventilation finale confirmée.",
+    "sources": [
+      {
+        "url": "https://www.yffiniac.bzh/wp-content/uploads/2026/01/Sillon-janvier-web.pdf#page=2",
+        "title": "Le Sillon, janvier 2026",
+        "publisher": "Ville d’Yffiniac",
+        "date": "2026-01",
+        "locator": "p. 2, « Retour en images », légende 4"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Yffiniac",
+    "code": "22389",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Ville et CCAS d’Yffiniac",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 80,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant se déplacer et absents du repas de novembre",
+    "note": "80 paniers de gourmandises et de charcuterie remis en visite par le CCAS et des bénévoles, quelques jours avant Noël 2014.",
+    "sources": [
+      {
+        "url": "https://www.yffiniac.bzh/wp-content/uploads/2021/08/Le-Sillon-de-janvier-2015.pdf#page=7",
+        "title": "Le Sillon, janvier 2015",
+        "publisher": "Ville d’Yffiniac",
+        "date": "2015-01",
+        "locator": "p. 7, « 80 paniers gourmands distribués »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Mirepeisset",
+    "code": "11233",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune de Mirepeisset",
+    "title": "Coffrets gourmands de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 70 ans et plus vivant seules, inscrites sur la liste électorale",
+    "note": "Distribution à domicile attestée fin 2021 ; le bulletin indique 28 personnes. Cette édition a été avancée à la fin de l’année, la fête de la Saint-Sébastien ayant été annulée.",
+    "sources": [
+      {
+        "url": "https://mirepeisset.fr/wp-content/uploads/2022/10/gazette-janvier-2022-4-1.pdf#page=9",
+        "title": "La Gazette de Mirepeisset, janvier 2022",
+        "publisher": "Commune de Mirepeisset",
+        "date": "2022-01",
+        "locator": "p. 9, « Distribution des colis gourmands »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Mirepeisset",
+    "code": "11233",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "CCAS et commune de Mirepeisset",
+    "title": "Colis gourmands des aînés pour la fête du village",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 34,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 65 ans vivant seules",
+    "note": "34 colis gourmands remis en début d’année avant la fête du village, confectionnés par le point multiservices local.",
+    "sources": [
+      {
+        "url": "https://mirepeisset.fr/wp-content/uploads/2022/10/4-gazette-juil-2015-copie.pdf#page=4",
+        "title": "La Gazette de Mirepeisset, 2015",
+        "publisher": "Commune de Mirepeisset",
+        "date": "2015",
+        "locator": "p. 4, « Distribution des colis gourmands »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Plélo",
+    "code": "22182",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune et CCAS de Plélo",
+    "title": "Paniers de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 85 ans n’ayant pas assisté au repas du 11 novembre",
+    "note": "Le bulletin confirme les remises en décembre 2021 avec des produits de commerces locaux et mentionne une soixantaine de paniers garnis, sans isoler un total remis.",
+    "sources": [
+      {
+        "url": "https://cdn1_2.reseaudescommunes.fr/cities/264/documents/yon3xn1cpkidini.pdf#page=45",
+        "title": "Bulletin municipal de Plélo",
+        "publisher": "Commune de Plélo",
+        "date": null,
+        "locator": "p. 45, « Les colis de Noël du CCAS »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

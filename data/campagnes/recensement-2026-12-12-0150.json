@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Montfaucon-en-Velay",
+    "code": "43141",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Montfaucon-en-Velay",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Montfaucon-en-Velay de plus de 70 ans",
+    "note": "Le reportage atteste 123 remises dès le 13 décembre 2020 à la mairie, avant la fin des visites. Les colis contenaient notamment délice de pintade, rillettes et vin. L’article indique 214 préparés, alors que le bilan municipal de février 2021 mentionne 284 dans le cadre de l’opération. Le total final n’est pas retenu.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2020/12/18/montfaucon-en-velay-214-colis-de-noel-ont-ete-dsitribues-aux-seniors",
+        "title": "Montfaucon-en-Velay : colis de Noël distribués aux seniors",
+        "publisher": "Le Progrès",
+        "date": "2020-12-18",
+        "locator": "Le corps du reportage atteste 123 premières remises et décrit le contenu."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Bolsenheim",
+    "code": "67054",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune de Bolsenheim",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Bolsenheim conviés habituellement au repas de Noël",
+    "note": "Le bulletin communal confirme la distribution de Noël 2020. La délibération du 16 novembre 2020 précise une composition de produits locaux et la décision de commander 58 colis à Saveurs et Délices, sans total de remises attesté.",
+    "sources": [
+      {
+        "url": "https://www.bolsenheim.fr/images/1-BOLSENHEIM/B-mairie/SBB/SBB15_Version_finale.pdf#page=13",
+        "title": "S’Bolsemer Blättel n°15, rétrospective 2020",
+        "publisher": "Commune de Bolsenheim",
+        "date": "2021-01",
+        "locator": "Page 13 : rétrospective et photos de la distribution."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel"
+  },
+  {
+    "city": "Caux-et-Sauzens",
+    "code": "11084",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune de Caux-et-Sauzens",
+    "title": "Colis de Noël gourmands des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Caux-et-Sauzens de 65 ans et plus selon le PV municipal du 1er décembre",
+    "note": "Les élus ont remis aux aînés à leur domicile un colis contenant une boîte de bonbons au chocolat et une bouteille de vin. La presse confirme la tournée de décembre 2020. Le total de colis n’est pas donné.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2020/12/16/caux-et-sauzens-une-mission-plaisante-pour-les-conseillers-9260059.php",
+        "title": "Caux-et-Sauzens : une mission plaisante pour les conseillers",
+        "publisher": "La Dépêche du Midi",
+        "date": "2020-12-16",
+        "locator": "Reportage après la remise, composition et acteur."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Vauvert",
+    "code": "30341",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "CCAS et Ville de Vauvert",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Vauvert ayant choisi le colis",
+    "note": "Le magazine municipal confirme des livraisons à domicile de colis de gourmandises accompagnés d’un sac isotherme. Les 1 544 aînés inscrits ne correspondent pas au nombre de colis : les formats couvrent une ou deux personnes et les absents recevaient un avis de passage.",
+    "sources": [
+      {
+        "url": "https://www.vauvert.com/wp-content/uploads/2020/12/mag49-dec2020janv2021-web.pdf#page=27",
+        "title": "Vauvert Mag n°49, décembre 2020–janvier 2021",
+        "publisher": "Ville de Vauvert",
+        "date": "2020-12",
+        "locator": "Page 27 : reportage, remises, composition et distinction inscriptions/colis."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel"
+  },
+  {
+    "city": "Rive-de-Gier",
+    "code": "42186",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Rive-de-Gier",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1072,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Ripagériens de plus de 65 ans ayant choisi le colis plutôt que le repas",
+    "note": "Le reportage relate 1 072 paniers individuels salés ou sucrés remis les 19 et 20 décembre 2022 à la salle des fêtes. Ce décompte ne comprend pas les participants au repas ni la remise distincte dans les Ehpad.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2022/12/20/1-072-paniers-gourmands-distribues-aux-ripageriens-de-plus-de-65-ans",
+        "title": "1 072 paniers gourmands distribués aux Ripagériens de plus de 65 ans",
+        "publisher": "Le Progrès",
+        "date": "2022-12-20",
+        "locator": "Titre, chapeau et corps confirment les remises."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

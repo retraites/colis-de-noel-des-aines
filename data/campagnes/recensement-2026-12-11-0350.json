@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Lys",
+    "code": "31499",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Saint-Lys",
+    "title": "Colis d’aide alimentaire du CCAS",
+    "year": 2022,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 1244,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes et foyers suivis par le CCAS pour difficultés financières",
+    "note": "Le rapport annuel dénombre 1 244 colis alimentaires distribués par le CCAS. Les 195 paniers de légumes des jardins partagés et les bons solidaires sont indiqués séparément et ne sont pas ajoutés.",
+    "sources": [
+      {
+        "url": "https://saint-lys.fr/wp-content/uploads/2023/03/RAPPORT-DACTIVITE-CCAS-SAINT-LYS-2022.pdf#page=12",
+        "title": "Rapport d’activité 2022 du CCAS de Saint-Lys",
+        "publisher": "CCAS de Saint-Lys",
+        "date": null,
+        "locator": "Page 10 imprimée (12 du PDF), bilan annuel de l’aide alimentaire."
+      }
+    ],
+    "canalRecherche": "rapport d’activité CCAS"
+  },
+  {
+    "city": "Torvilliers",
+    "code": "10381",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "CCAS de Torvilliers",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 82,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus qui n’ont pas participé au repas",
+    "note": "Le 16 décembre 2023, le CCAS a distribué 37 colis pour les couples et 45 colis individuels, soit 82 colis. Une livraison à domicile était assurée pour les personnes ne pouvant se déplacer.",
+    "sources": [
+      {
+        "url": "https://www.torvilliers.fr/sites/default/files/documents/bulletin012024.pdf#page=20",
+        "title": "Bulletin municipal de Torvilliers, janvier 2024",
+        "publisher": "Commune de Torvilliers",
+        "date": "2024-01",
+        "locator": "Page 20, bilan de la remise, quantités et gourmandises."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Béthune",
+    "code": "62119",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Ville de Béthune",
+    "title": "Colis de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 2000,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Béthune",
+    "note": "Le magazine municipal de février 2020 rapporte 2 000 colis de spécialités culinaires distribués les 12, 13 et 14 décembre 2019.",
+    "sources": [
+      {
+        "url": "https://www.bethune.fr/fileadmin/medias/Publications/bethune_mag/2020/Mag_fevrier_2020_WEB.pdf#page=3",
+        "title": "Béthune Magazine, février 2020",
+        "publisher": "Ville de Béthune",
+        "date": "2020-02",
+        "locator": "Retour en images du magazine, décompte de colis et mention des spécialités culinaires."
+      }
+    ],
+    "canalRecherche": "magazine municipal"
+  },
+  {
+    "city": "Granges-le-Bourg",
+    "code": "70277",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Granges-le-Bourg",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 60,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin 2025 indique que 60 colis de produits locaux ont été distribués pour les fêtes de fin d’année 2024. Les 48 participants au repas distinct du 19 janvier 2025 ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.granges-le-bourg.fr/userfile/fichier-telechargement/1744884675-Bulletin-municipal-2025-V2.pdf#page=5",
+        "title": "Bulletin municipal 2025 de Granges-le-Bourg",
+        "publisher": "Commune de Granges-le-Bourg",
+        "date": null,
+        "locator": "Page 5, « Colis et repas des Anciens » : le bilan distingue les fêtes du repas de janvier."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Granges-le-Bourg",
+    "code": "70277",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Granges-le-Bourg",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 60,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin municipal 2024 dénombre 60 colis de produits locaux distribués pendant les fêtes de fin d’année 2023. Les 30 convives du repas tenu séparément le 21 janvier 2024 ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.granges-le-bourg.fr/userfile/fichier-telechargement/1707893948-Bulletin-municipal-2024-V2.pdf#page=5",
+        "title": "Bulletin municipal 2024 de Granges-le-Bourg",
+        "publisher": "Commune de Granges-le-Bourg",
+        "date": null,
+        "locator": "Page 5, bilan Colis et repas des Anciens : remises de fin d’année puis repas séparé en janvier."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

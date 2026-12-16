@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Prunet",
+    "code": "15156",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Prunet (Cantal)",
+    "title": "Colis gourmands des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 30,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas du CCAS",
+    "note": "Le bulletin municipal confirme 30 colis de produits locaux livrés lors de la campagne 2023, dont un en maison de retraite. Le repas du 16 décembre est une action distincte.",
+    "sources": [
+      {
+        "url": "https://www.communedeprunet15.fr/userfile/fichier-telechargement/1719585774-prunet-bulletin-municipal-2024-site-web.pdf#page=17",
+        "title": "Bulletin municipal de Prunet 2024",
+        "publisher": "Commune de Prunet (Cantal)",
+        "date": "2024",
+        "locator": "Rubrique Repas du CCAS : campagne 2023, 30 livraisons et produits locaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Génissieux",
+    "code": "26139",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Génissieux",
+    "title": "Colis de Noël des aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents du repas de mi-décembre",
+    "note": "Le bulletin publié en janvier 2016 confirme que les bénévoles du CCAS ont distribué les colis de la fin d’année 2015. Les paniers contenaient notamment du foie gras, du poulet basquaise et du nougat. Le total n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.genissieux.fr/wp-content/uploads/2022/08/24LA-LUCARNE-janvier-2016-site-I.pdf#page=11",
+        "title": "La Lucarne de Génissieux, janvier 2016",
+        "publisher": "Commune de Génissieux",
+        "date": "2016-01",
+        "locator": "Page 11 : remise aux absents du repas, détail du panier garni."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Chaux",
+    "code": "90023",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Chaux (Territoire de Belfort)",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus n’ayant pas participé au repas",
+    "note": "Le reportage de décembre 2024 confirme la remise de colis gourmands, principalement de produits locaux. Le total de 105 inclut aussi les coffrets de produits de soin remis aux résidents en maison de retraite ; le nombre de paniers alimentaires n’est pas isolé.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/social/2024/12/06/105-colis-pour-les-70-ans-et-plus",
+        "title": "105 colis pour les 70 ans et plus",
+        "publisher": "L’Est Républicain",
+        "date": "2024-12-06",
+        "locator": "La commune est Chaux dans le Territoire de Belfort ; Lachapelle-sous-Chaux est le lieu du repas du CCAS, distinct de la remise."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Cléguer",
+    "code": "56040",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS de Cléguer",
+    "title": "Colis gourmands des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés empêchés pour raisons de santé",
+    "note": "Le bulletin de décembre 2023 confirme la remise à domicile d’un colis gourmand aux personnes empêchées d’assister au repas des 73 ans et plus. Les coffrets mixtes pour les résidents d’EHPAD et du domicile partagé sont mentionnés séparément. Le nombre de colis gourmands n’est pas donné.",
+    "sources": [
+      {
+        "url": "https://www.cleguer.fr/wp-content/uploads/2024/01/n-de-decembre-2023-version-du-19-12-23-compressed.pdf#page=8",
+        "title": "Bulletin municipal de Cléguer, décembre 2023",
+        "publisher": "Commune de Cléguer",
+        "date": "2023-12",
+        "locator": "Page 8 : remise effective à domicile par le CCAS ; 118 sont les convives du repas, pas les colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Fulgent",
+    "code": "85215",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Saint-Fulgent",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Saint-Fulgent",
+    "note": "Le compte rendu du CCAS confirme qu’en 2024 les aînés ont reçu un coffret avec chocolats, bonbons et un mug. Les 480 unités figurent au tableau des quantités et coûts, sans décompte séparé des remises effectives.",
+    "sources": [
+      {
+        "url": "https://www.saint-fulgent.fr/wp-content/uploads/2025/07/CR-CCAS-26-05-2025.pdf#page=2",
+        "title": "Compte rendu du CCAS du 26 mai 2025",
+        "publisher": "CCAS de Saint-Fulgent",
+        "date": "2025-05-26",
+        "locator": "Page 2 : retour direct sur le coffret reçu en 2024, distinct de la préparation 2025."
+      }
+    ],
+    "canalRecherche": "compte rendu CCAS"
+  }
+]

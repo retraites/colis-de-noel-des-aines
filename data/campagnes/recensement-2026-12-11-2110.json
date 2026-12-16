@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Bouillargues",
+    "code": "30047",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "CCAS de Bouillargues",
+    "title": "Colis gourmands de Noël en EHPAD",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de l’EHPAD Résidence du Languedoc",
+    "note": "Le gestionnaire confirme une remise de colis sucrés et salés. La mairie précise que le CCAS offre chaque année le colis remis par le maire. Les 50 lits de l’établissement ne donnent pas le total distribué.",
+    "sources": [
+      {
+        "url": "https://fr.linkedin.com/posts/vyv3-sud-est_personnesag%C3%A9es-solidarit%C3%A9-ehpad-activity-7273286793809055744-a8w0",
+        "title": "Publication de VYV 3 Sud-Est sur la remise en EHPAD",
+        "publisher": "VYV 3 Sud-Est",
+        "date": "2024-12",
+        "locator": "Le gestionnaire indique que les résidents ont reçu leurs colis gourmands de fin d’année 2024. Rôle du CCAS documenté sur https://bouillargues.fr/maison-de-retraite/"
+      }
+    ],
+    "canalRecherche": "Réseau social public du gestionnaire et site municipal"
+  },
+  {
+    "city": "Saint-Loup-sur-Semouse",
+    "code": "70467",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS et ville de Saint-Loup-sur-Semouse",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 350,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Près de 350 colis ont été livrés à domicile par les élus. Ils contenaient des gourmandises confectionnées par les commerçants locaux.",
+    "sources": [
+      {
+        "url": "https://www.saint-loup.eu/images/compressed_BM2021_compresse-c7a0.pdf#page=18",
+        "title": "Bulletin municipal 2021, p.18",
+        "publisher": "Ville de Saint-Loup-sur-Semouse",
+        "date": "2021",
+        "locator": "Le bulletin revient sur les livraisons à domicile de Noël 2020 et distingue le contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Loup-sur-Semouse",
+    "code": "70467",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Saint-Loup-sur-Semouse",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2011,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans ou isolés, selon la mairie",
+    "note": "La mairie annonce environ 300 colis en début de tournée, pas un total remis. Le compte rendu du repas de janvier confirme la réception des invitations jointes aux colis de décembre 2011.",
+    "sources": [
+      {
+        "url": "https://www.saint-loup.eu/index.php?IdPage=13269693322",
+        "title": "Compte rendu municipal du repas des aînés du 15 janvier 2012",
+        "publisher": "Ville de Saint-Loup-sur-Semouse",
+        "date": "2012-01",
+        "locator": "La mairie confirme que les invitations avaient été reçues avec les colis. La page municipale de décembre décrit leur contenu gourmand : https://www.saint-loup.eu/index.php?IdPage=13237047802"
+      }
+    ],
+    "canalRecherche": "Site municipal"
+  },
+  {
+    "city": "Saint-Marcel-lès-Sauzet",
+    "code": "26312",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Marcel-lès-Sauzet",
+    "title": "Colis gourmands de début d’année aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les colis ont été effectivement remis lors de l’après-midi festive du 7 janvier 2024. Le bulletin ne précise pas le total.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/f7324dd720c3c9e49900d6b6098c85c2",
+        "title": "Bulletin municipal n°64, juillet 2024, p.9",
+        "publisher": "Commune de Saint-Marcel-lès-Sauzet",
+        "date": "2024-07",
+        "locator": "Rubrique « L’action sociale et la solidarité » : remise de colis gourmands aux aînés lors de la rencontre du 7 janvier."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Mouguerre",
+    "code": "64407",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Mouguerre",
+    "title": "Colis de Noël des seniors",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 920,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La lettre municipale de février 2022 comptabilise 920 colis remis à la fin de 2021 par les élus. Les produits ont été achetés auprès de commerces locaux ; le repas est distinct et a été annulé.",
+    "sources": [
+      {
+        "url": "https://mouguerre.fr/media/mouguerre/lettre-info-redimensionnee.pdf#page=1",
+        "title": "Mouguerre infos n°1, février 2022, p.1",
+        "publisher": "Commune de Mouguerre",
+        "date": "2022-02",
+        "locator": "La rubrique consacrée aux aînés donne le total des colis effectivement distribués en fin d’année 2021."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

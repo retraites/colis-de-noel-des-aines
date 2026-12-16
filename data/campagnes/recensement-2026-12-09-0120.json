@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Arcueil",
+    "code": "94003",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "CCAS d’Arcueil, distribution par l’épicerie solidaire",
+    "title": "Colis alimentaires d’urgence",
+    "year": 2018,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 268,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants en difficulté sur orientation sociale.",
+    "note": "Le rapport d’orientation budgétaire de la Ville recense 268 colis alimentaires d’urgence distribués par l’épicerie solidaire en 2018. La fiche du CCAS (modifiée le 10 octobre 2022) confirme le fonctionnement du dispositif sur demande d’un travailleur social.",
+    "sources": [
+      {
+        "url": "https://www.arcueil.fr/wp-content/uploads/2024/02/delib-2019del121-rob-2020.pdf#page=6",
+        "title": "Rapport d’orientation budgétaire 2020, bilan social 2018",
+        "publisher": "Ville d’Arcueil",
+        "date": null,
+        "locator": "Bilan social 2018 : 268 colis distribués. Attribution : https://arcueil.fr/demarches-et-services/solidarite-et-sante/action-sociale-ccas/"
+      }
+    ],
+    "canalRecherche": "Rapport municipal relu"
+  },
+  {
+    "city": "Amfreville-la-Mi-Voie",
+    "code": "76005",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune et CCAS d’Amfreville-la-Mi-Voie",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans ou bénéficiaires de l’APA âgés de plus de 60 ans ne pouvant assister au repas.",
+    "note": "Le bulletin de janvier 2020 relate les visites des élus à domicile en fin d’année 2019 et documente la remise de colis alimentaires festifs dans des sacs isothermes. Total non donné.",
+    "sources": [
+      {
+        "url": "https://amfreville-la-mivoie.fr/wordpress/wp-content/uploads/2019/12/Echo143WEB.pdf#page=8",
+        "title": "L’Écho, bulletin municipal n°143, janvier 2020",
+        "publisher": "Commune d’Amfreville-la-Mi-Voie",
+        "date": null,
+        "locator": "Le bulletin de janvier 2020 relate les visites des élus à domicile en fin d’année 2019 et documente la remise de colis alimentaires festifs dans des sacs isothermes. Total non donné."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Amfreville-la-Mi-Voie",
+    "code": "76005",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune et CCAS d’Amfreville-la-Mi-Voie",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans.",
+    "note": "Le bulletin de début 2025 atteste la remise en main propre par les élus de colis de produits locaux aux plus de 80 ans. Les bons d’achat pour les plus de 65 ans et les colis restant à retirer sont distincts. Total remis non indiqué.",
+    "sources": [
+      {
+        "url": "https://amfreville-la-mivoie.fr/wordpress/wp-content/uploads/2025/01/BulletinEcho157-WEB.pdf#page=16",
+        "title": "L’Écho, bulletin municipal n°157",
+        "publisher": "Commune d’Amfreville-la-Mi-Voie",
+        "date": null,
+        "locator": "Le bulletin de début 2025 atteste la remise en main propre par les élus de colis de produits locaux aux plus de 80 ans. Les bons d’achat pour les plus de 65 ans et les colis restant à retirer sont distincts. Total remis non indiqué."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Breuches",
+    "code": "70093",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Breuches",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 123,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés invités au repas annuel, annulé.",
+    "note": "La commune et le CCAS ont remis à domicile un colis de produits locaux à chacun des 123 aînés invités au repas du 12 décembre 2021, annulé pour raison sanitaire.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/culture-loisirs/2021/12/23/123-colis-pour-les-anciens-de-la-commune",
+        "title": "123 colis pour les anciens de la commune",
+        "publisher": "L’Est Républicain",
+        "date": "2021-12-23",
+        "locator": "La commune et le CCAS ont remis à domicile un colis de produits locaux à chacun des 123 aînés invités au repas du 12 décembre 2021, annulé pour raison sanitaire."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  },
+  {
+    "city": "Châtillon-le-Duc",
+    "code": "25133",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Châtillon-le-Duc",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de la maison de retraite Âge et Vie.",
+    "note": "Le reportage du 10 décembre 2025 atteste la remise à chaque résident d’un colis gourmand offert par la municipalité, préparé par le CCAS avec des bénévoles. Le goûter offert par l’établissement est distinct. Total non publié.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/social/2025/12/10/des-colis-gourmands-pour-les-residents-d-age-et-vie",
+        "title": "Des colis gourmands pour les résidents d’Âge et vie",
+        "publisher": "L’Est Républicain",
+        "date": "2025-12-10",
+        "locator": "Le reportage du 10 décembre 2025 atteste la remise à chaque résident d’un colis gourmand offert par la municipalité, préparé par le CCAS avec des bénévoles. Le goûter offert par l’établissement est distinct. Total non publié."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  }
+]

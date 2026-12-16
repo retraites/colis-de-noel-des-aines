@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Pathus",
+    "code": "77430",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Saint-Pathus",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés réunis au complexe sportif",
+    "note": "Le bulletin indique que chacun est reparti avec un colis gourmand le 16 décembre 2016 et répertorie plus de 250 Pathusiens réunis. Pas de total exact de colis publié.",
+    "sources": [
+      {
+        "url": "https://www.saint-pathus.fr/wp-content/uploads/2021/08/fevrier_2017_net.pdf#page=4",
+        "title": "Le Grand Saint-P@thique, février 2017",
+        "publisher": "Commune de Saint-Pathus",
+        "date": null,
+        "locator": "p. 4, 16 décembre : colis des anciens"
+      }
+    ],
+    "canalRecherche": "archives municipales"
+  },
+  {
+    "city": "Villeparisis",
+    "code": "77514",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Villeparisis",
+    "title": "Colis gourmands de Noël livrés aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1750,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 65 ans et plus inscrits auprès de la commune",
+    "note": "Le bulletin de février 2021 confirme 1 750 colis gourmands livrés à domicile en décembre 2020. Les colis remis le 4 décembre à la résidence Octave-Landry sont distincts et ne sont pas ajoutés faute de nombre.",
+    "sources": [
+      {
+        "url": "https://villeparisis.fr/sites/villeparisis/files/document/villeparisis_lemag_102_fev2021.pdf#page=3",
+        "title": "Villeparisis le Mag, n°102, février 2021",
+        "publisher": "Commune de Villeparisis",
+        "date": null,
+        "locator": "p. 3, Seniors : un cadeau gourmand"
+      }
+    ],
+    "canalRecherche": "archives municipales"
+  },
+  {
+    "city": "Villeparisis",
+    "code": "77514",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Villeparisis",
+    "title": "Colis gourmands ou coffrets bien-être de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 65 ans et plus inscrits auprès de la commune",
+    "note": "La distribution a commencé en décembre 2021 ; la presse confirme une remise le 1er décembre à la résidence Octave-Landry et des tournées à domicile, avec choix entre mets gourmands et coffret bien-être. Le bilan communal 2021–2022, p. 9, compte 1 675 colis livrés à domicile tous formats, pas 1 675 colis alimentaires ni les 1 720 annoncés. Total gourmand non ventilé.",
+    "sources": [
+      {
+        "url": "https://magjournal77.filousite.org/vie-locale/item/55638-villeparisis-la-municipalite-a-distribue-les-colis-de-noel-aux-seniors/",
+        "title": "La municipalité a distribué les colis de Noël aux seniors",
+        "publisher": "Magjournal77",
+        "date": "2021-12-07",
+        "locator": "Début des remises et choix entre mets gourmands ou coffret bien-être. Bilan communal p. 9 en recoupement."
+      }
+    ],
+    "canalRecherche": "presse locale et bilan municipal"
+  },
+  {
+    "city": "Villeparisis",
+    "code": "77514",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Villeparisis",
+    "title": "Colis gourmands ou coffrets bien-être de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 65 ans ayant fait la demande",
+    "note": "Le bulletin de l’été 2024 établit environ 1 700 colis de Noël distribués en 2023, sans ventilation. Le bulletin n°129 (novembre 2023) atteste pour cette édition le choix entre un colis gourmand de produits du terroir et un coffret bien-être. Ne pas saisir 1 700 comme nombre de colis gourmands.",
+    "sources": [
+      {
+        "url": "https://villeparisis.fr/sites/villeparisis/files/document/villeparisis_135-bd.pdf#page=10",
+        "title": "Villeparisis le Mag, n°135, été 2024",
+        "publisher": "Commune de Villeparisis",
+        "date": null,
+        "locator": "p. 10, bilan 2023 ; n°129 novembre 2023 p. 9 pour les formats"
+      }
+    ],
+    "canalRecherche": "archives municipales"
+  },
+  {
+    "city": "Lézan",
+    "code": "30147",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "CCAS et commune de Lézan",
+    "title": "Colis garnis de fin d’année aux aînés de Lézan",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 65 ans et plus absents du repas annuel",
+    "note": "Le magazine rend compte d’un colis garni reçu par les aînés qui n’avaient pu venir au repas du 11 janvier 2015. L’édition est rattachée à ce repas, sans attribuer un jour précis aux remises. La centaine de convives ne constitue pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://lemag.ales.fr/wp-content/uploads/2017/10/journal-ales-agglo-n21-fevrier-2015.pdf#page=25",
+        "title": "Alès Agglo, n° 21, février 2015",
+        "publisher": "Alès Agglomération",
+        "date": null,
+        "locator": "p. 25, À Lézan, les aînés ne sont pas oubliés"
+      }
+    ],
+    "canalRecherche": "bilan intercommunal"
+  }
+]

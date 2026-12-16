@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Bornel",
+    "code": "60088",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Bornel",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 65 ans et plus",
+    "note": "Remis le 8 décembre à Anserville et Fosseuse et le 14 décembre à Bornel, au sein de la même commune nouvelle.",
+    "sources": [
+      {
+        "url": "https://www.bornel.fr/wp-content/uploads/2025/06/BULLETIN-MARS-2025-N%C2%B033.pdf#page=6",
+        "title": "Bulletin municipal n°33, Des douceurs pour les seniors",
+        "publisher": "Commune de Bornel",
+        "date": "2025-03",
+        "locator": "Le bulletin confirme la remise de colis sucrés et salés lors des deux dates en décembre 2024."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Albin-de-Vaulserre",
+    "code": "38354",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Albin-de-Vaulserre",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 56,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans de la commune",
+    "note": "56 colis pour 75 personnes, remis les 12 et 13 décembre 2020.",
+    "sources": [
+      {
+        "url": "https://mairie-saintalbindevaulserre.fr/wp-content/uploads/sites/402/2021/01/BULLETIN_MUNICIPAL_JANVIER_2021.pdf#page=22",
+        "title": "Bulletin municipal de janvier 2021",
+        "publisher": "Commune de Saint-Albin-de-Vaulserre",
+        "date": "2021-01",
+        "locator": "Le bulletin reprend le compte rendu du 15 décembre 2020 qui confirme la remise de 56 colis gourmands."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Albin-de-Vaulserre",
+    "code": "38354",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Albin-de-Vaulserre",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 34,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune et résidents en EHPAD",
+    "note": "34 colis remis lors du week-end des 2 et 3 décembre, dont des remises en EHPAD.",
+    "sources": [
+      {
+        "url": "https://mairie-saintalbindevaulserre.fr/wp-content/uploads/sites/402/2024/01/BAT-STALBIN_BM2023_244-PRINT.pdf#page=4",
+        "title": "Bulletin municipal, bilan 2023",
+        "publisher": "Commune de Saint-Albin-de-Vaulserre",
+        "date": "2024-01",
+        "locator": "Le bulletin atteste la remise de 34 colis gourmands par les élus."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Albin-de-Vaulserre",
+    "code": "38354",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Albin-de-Vaulserre",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remis lors du week-end municipal des 5 et 6 décembre, distinct du repas. Aucun décompte vérifié.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2026/12/07/les-aines-de-la-commune-ont-ete-gates-tout-au-long-du-week-end",
+        "title": "Les aînés de la commune ont été gâtés tout au long du week-end",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2026-12-07",
+        "locator": "Le compte rendu et sa légende confirment que plusieurs colis gourmands ont été remis lors du week-end organisé par la commune."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Chatuzange-le-Goubet",
+    "code": "26088",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Chatuzange-le-Goubet",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 692,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "Une partie a été retirée en mairie, le reste a été distribué à domicile. Les retraits et livraisons ne sont pas cumulés avec le total de 692.",
+    "sources": [
+      {
+        "url": "https://www.chatuzangelegoubet.fr/files/Images/Chatumag/2026/Chatumag%20n%C2%B0%2093%20-%20d%C3%A9cembre%20janvier%20BD.pdf#page=5",
+        "title": "Chatumag n°93, décembre 2025 et janvier 2026",
+        "publisher": "Commune de Chatuzange-le-Goubet",
+        "date": null,
+        "locator": "Le bulletin municipal annonce un bilan de 692 colis gourmands offerts, tous retirés ou distribués à domicile."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

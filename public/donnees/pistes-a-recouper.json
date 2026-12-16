@@ -1,0 +1,56 @@
+[
+  {
+    "id": "78361-2024-colis-de-fin-dannee",
+    "code": "78361",
+    "commune": "Mantes-la-Jolie",
+    "annee": 2024,
+    "source": "https://www.manteslajolie.fr/fileadmin/medias/MA_VILLE/Vie_Municipale/R%C3%A9unions_de_quartier/r%C3%A9unions_de_quartier_2025_GASSICOURT.pdf#page=26",
+    "motif": "Les publications municipales retrouvées renvoient à un bilan de 2024. Le serveur municipal est indisponible lors du contrôle et les copies archivées sont incomplètes. Le volume attend une publication intégralement consultable.",
+    "controle": "2026-12-07"
+  },
+  {
+    "id": "92024-2024-colis-de-noel-des-seniors",
+    "code": "92024",
+    "commune": "Clichy",
+    "annee": 2024,
+    "source": "https://www.ville-clichy.fr/cms_viewFile.php?idtf=70752&path=Cactus-103-Janvier-2025.pdf#page=18",
+    "motif": "Le bulletin municipal de janvier 2025 demande actuellement un accès authentifié. La copie archivée est incomplète. Les chiffres de la campagne attendent une pièce intégrale en accès libre.",
+    "controle": "2026-12-07"
+  },
+  {
+    "id": "01062-2022-colis-gourmands-de-fin-dannee-des-aines",
+    "code": "01062",
+    "commune": "Bressolles (Ain)",
+    "annee": 2022,
+    "source": "https://www.mairiebressolles.fr/userfile/fichier-telechargement/1699887655-Bulletin-2022.pdf#page=7",
+    "motif": "Ce bulletin documente Bressolles dans l’Allier (03040), commune homonyme déjà recensée. Il ne confirme pas une distribution à Bressolles dans l’Ain en 2022.",
+    "controle": "2026-12-08"
+  },
+  {
+    "id": "01062-2023-colis-gourmands-de-fin-dannee-des-aines",
+    "code": "01062",
+    "commune": "Bressolles (Ain)",
+    "annee": 2023,
+    "source": "https://www.mairiebressolles.fr/userfile/fichier-telechargement/1707902783-bulletin-municipal-2024.pdf#page=8",
+    "motif": "Ce bulletin documente Bressolles dans l’Allier (03040), commune homonyme déjà recensée. Il ne confirme pas une distribution à Bressolles dans l’Ain en 2023.",
+    "controle": "2026-12-08"
+  },
+  {
+    "id": "95572-2017-coffrets-gourmands-de-noel-des-aines",
+    "code": "95572",
+    "commune": "Saint-Ouen-l’Aumône",
+    "annee": 2017,
+    "source": "https://www.ville-soa.fr/sites/default/files/soainfo368_bdef.pdf#page=15",
+    "motif": "Le bulletin de janvier 2018 rapporte 1 040 coffrets remis, mais l’indication « mercredi 23 décembre » ne correspond pas au calendrier 2017. Le millésime et le lien d’origine doivent être recoupés avant d’attribuer ce nombre à une année.",
+    "controle": "2026-12-10"
+  },
+  {
+    "id": "38315-2026-colis-de-noel-en-ehpad",
+    "code": "38315",
+    "commune": "Le Pont-de-Beauvoisin",
+    "annee": 2026,
+    "source": "https://www.ledauphine.com/social/2026/01/06/les-colis-de-noel-du-ccas-distribues-a-l-ehpad",
+    "motif": "Cette seule source de la remise du 5 janvier 2026 décrit des produits d’hygiène (eau de Cologne et savon), sans denrée alimentaire. Ne pas compter cette opération dans le registre des colis alimentaires. La campagne distincte de décembre 2026 reste inchangée.",
+    "controle": "2026-12-15"
+  }
+]

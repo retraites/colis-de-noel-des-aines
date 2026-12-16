@@ -1,0 +1,71 @@
+[
+  {
+    "city": "Le Pavillon-Sainte-Julie",
+    "code": "10281",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "Commission seniors de la commune du Pavillon-Sainte-Julie",
+    "title": "Colis de Noël de la commission seniors remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 67,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune âgés de 65 ans et plus.",
+    "note": "67 colis de Noël ont été remis en décembre 2024, retirés en mairie, livrés à domicile aux plus âgés ou remis après un goûter. Le bulletin décrit notamment des produits locaux et artisanaux, des chocolats, du champagne et des terrines.",
+    "sources": [
+      {
+        "url": "https://le-pavillon-sainte-julie.fr/wp-content/uploads/2025/03/Billet-Municipal-2025.pdf#page=4",
+        "title": "Billet communal du Pavillon-Sainte-Julie, janvier 2025",
+        "publisher": "Commune du Pavillon-Sainte-Julie",
+        "date": null,
+        "locator": "Page imprimée et PDF 4, « Colis des aînés », photographie datée de décembre 2024."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Anjouin",
+    "code": "36004",
+    "dept": "36",
+    "region": "Centre-Val de Loire",
+    "org": "Commune d’Anjouin",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 101,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Anjouin ; seuil de la campagne 2020 non précisé.",
+    "note": "La commune a remis 101 colis gourmands de Noël aux aînés fin 2020. Les conseillers municipaux ont participé à l’opération, et le colis mettait à l’honneur des produits périgourdins. Le seuil de 70 ans annoncé dans le bulletin concerne 2021 et non cette campagne.",
+    "sources": [
+      {
+        "url": "https://static1.squarespace.com/static/6046eb3a9b130129ec76bf89/t/63e24af72d8ac050b39f1495/1675774731608/Anjouinais%2Bn%C2%B0%2B45-2021-FINAL.pdf#page=11",
+        "title": "L’Anjouinais n°45, janvier 2021",
+        "publisher": "Commune d’Anjouin",
+        "date": null,
+        "locator": "Page PDF 11, « Action Sociale », légende de la photographie de la distribution."
+      },
+      {
+        "url": "https://static1.squarespace.com/static/6046eb3a9b130129ec76bf89/t/63e24af72d8ac050b39f1495/1675774731608/Anjouinais%2Bn%C2%B0%2B45-2021-FINAL.pdf#page=43",
+        "title": "Distribution des colis aux anciens",
+        "publisher": "La Nouvelle République, reproduite dans le bulletin municipal",
+        "date": "2020-12-29",
+        "locator": "Page imprimée 42 (PDF 43), revue de presse et date manuscrite."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

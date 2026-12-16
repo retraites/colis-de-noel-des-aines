@@ -1,0 +1,78 @@
+[
+  {
+    "city": "Soustons",
+    "code": "40310",
+    "dept": "40",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Ville et CCAS de Soustons",
+    "title": "Colis gourmands de Noël remis aux aînés au marché de Noël",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 300,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés soustonnais qui n’ont pas participé au repas des seniors ; l’âge n’est pas précisé.",
+    "note": "Le bilan municipal atteste la remise de près de 300 colis gourmands aux aînés ou à leurs proches lors du marché de Noël, le samedi 12 décembre 2026. Ce nombre ne comprend pas les livraisons à domicile annoncées pour les jours suivants ni les colis distincts prévus en EHPAD.",
+    "sources": [
+      {
+        "url": "https://www.mairie-soustons.fr/",
+        "title": "Des colis de Noël pour nos aînés !",
+        "publisher": "Ville de Soustons",
+        "date": null,
+        "locator": "Actualités municipales, retour sur la remise du samedi 12 décembre 2026."
+      },
+      {
+        "url": "https://www.mairie-soustons.fr/actualite/noel-enchante-a-soustons-trois-jours-de-festivites-du-11-au-13-decembre/",
+        "title": "Noël enchanté à Soustons : programme du 11 au 13 décembre 2026",
+        "publisher": "Ville de Soustons",
+        "date": "2026-12-01",
+        "locator": "Programme municipal pour identifier le samedi 12 décembre."
+      }
+    ],
+    "canalRecherche": "actualités municipales"
+  },
+  {
+    "city": "Plufur",
+    "code": "22238",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Centre communal d’action sociale de Plufur",
+    "title": "Colis de Noël du CCAS remis à domicile et en EHPAD",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 16,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Plufur résidant en EHPAD et personnes de 90 ans ou plus vivant à leur domicile dans la commune.",
+    "note": "Le bulletin confirme 11 colis de Noël remis en établissement le samedi 17 décembre 2022 et 5 offerts à domicile. Ils contenaient notamment des chocolats, des pâtes de fruits, des gâteaux bretons et du miel. L’âge minimal indiqué pour les visites à domicile ne s’applique pas aux résidents en établissement.",
+    "sources": [
+      {
+        "url": "https://www.plufur.bzh/mbFiles/documents/vie-municipale/bulletin-municipal/bulletin-mairie-plufur-n-5-web.pdf#page=6",
+        "title": "Bulletin municipal de Plufur n° 5, Visites et colis de Noël",
+        "publisher": "Commune de Plufur",
+        "date": null,
+        "locator": "Mars 2023, p. 6–7, rubrique Action sociale."
+      },
+      {
+        "url": "https://www.plufur.bzh/mbFiles/documents/vie-municipale/bulletin-municipal/bulletin-mairie-plufur-n-5-web.pdf#page=7",
+        "title": "Bulletin de Plufur n° 5, bilan des remises et composition",
+        "publisher": "Commune de Plufur",
+        "date": null,
+        "locator": "Mars 2023, p. 7, suite de la même rubrique."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

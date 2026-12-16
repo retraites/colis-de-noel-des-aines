@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Sarrians",
+    "code": "84122",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Sarrians",
+    "title": "Colis gourmand de Noël des aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 72 ans",
+    "note": "Distribution confirmée, sans quantité publiée.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/vaucluse/2016/12/05/un-panier-gourmand-pour-les-seniors-offert-par-le-centre-communal-d-action-sociale",
+        "title": "Un panier gourmand pour les seniors offert par le Centre communal d’action sociale",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2016-12-05",
+        "locator": "Le texte confirme que les résidents ont reçu le panier du CCAS."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Sarrians",
+    "code": "84122",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Sarrians",
+    "title": "Coffret gourmand de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remise le 14 décembre au Regain.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/vaucluse/2018/12/18/un-coffret-gourmand-pour-les-seniors",
+        "title": "Un coffret gourmand pour les seniors",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2018-12-18",
+        "locator": "Légende et début de l’article : remise du 14 décembre au Regain par la mairie et le CCAS."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Sarrians",
+    "code": "84122",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Sarrians",
+    "title": "Coffret gourmand de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Retrait au Regain ; quantité non publiée.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2021/12/12/un-coffret-gourmand-pour-les-anciens",
+        "title": "Un coffret gourmand pour les anciens",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2021-12-12",
+        "locator": "La légende publique atteste le retrait du colis de Noël auprès du CCAS."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Feurs",
+    "code": "42094",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Feurs",
+    "title": "Colis gourmands de fin d’année",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 70 ans inscrites au CCAS",
+    "note": "Retrait à la maison de la commune ; quantité non publiée.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2021/12/01/les-anciens-recoivent-leur-colis-gourmand",
+        "title": "Les anciens reçoivent leur colis gourmand",
+        "publisher": "Le Progrès",
+        "date": "2021-12-01",
+        "locator": "Le début de l’article confirme le retrait à la maison de la commune."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Sérézin-de-la-Tour",
+    "code": "38481",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Sérézin-de-la-Tour",
+    "title": "Colis de Noël des retraités",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Retraités de la commune",
+    "note": "Le titre indique 45 colis ; le corps de l’article indique 24 colis simples et 22 doubles. Le total n’est pas saisi en raison de cet écart.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2025/12/15/quarante-cinq-colis-de-noel-simples-et-doubles-distribues-aux-retraites",
+        "title": "Quarante-cinq colis de Noël simples et doubles distribués aux retraités",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-15",
+        "locator": "Le compte rendu confirme la distribution du 13 décembre et décrit le contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

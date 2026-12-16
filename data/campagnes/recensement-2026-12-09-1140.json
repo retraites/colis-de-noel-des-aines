@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Seyssinet-Pariset",
+    "code": "38485",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Seyssinet-Pariset",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1000,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le reportage relate le portage des mille colis à domicile, effectué par des agents et des élus après organisation du CCAS. Le colis comportait notamment terrine, foie gras, canard, dessert aux fruits et chocolats. Quelques fleurs offertes en plus à certains récipiendaires ne sont pas un colis distinct.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2020/12/17/isere-seyssinet-pariset-mille-colis-de-noel-distribues-aux-aines",
+        "title": "Mille colis de Noël distribués aux aînés, 17 décembre 2020",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-17",
+        "locator": "Reportage après la remise : trajet à domicile, mille remis et composition du colis."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Ablis",
+    "code": "78003",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS d’Ablis",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus",
+    "note": "Le bulletin de janvier 2022 confirme que les membres du CCAS ont distribué les colis gourmands en décembre 2021. Aucun total indiqué. Le repas des aînés, organisé le 21 novembre, est une action distincte.",
+    "sources": [
+      {
+        "url": "https://ablis.fr/wp-content/uploads/2022/01/2201.pdf#page=11",
+        "title": "Bulletin municipal d’Ablis, janvier 2022, Colis de Noël",
+        "publisher": "Commune d’Ablis",
+        "date": "2022-01",
+        "locator": "Page 11, rubrique Cadre de vie : remise effective en décembre et photo du colis gourmand."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Croismare",
+    "code": "54148",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Croismare",
+    "title": "Colis festifs de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le reportage de Noël 2021 confirme que des élus municipaux ont livré aux aînés à domicile un colis festif à déguster. Il ne détaille pas les produits et ne donne pas de total. L’allusion à l’année précédente ne constitue pas un bilan distinct de 2020.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2021/12/25/un-colis-festif-pour-aines",
+        "title": "Un colis festif pour les aînés, 25 décembre 2021",
+        "publisher": "L’Est Républicain",
+        "date": "2021-12-25",
+        "locator": "L’article décrit les livraisons à domicile par les membres du conseil municipal pendant les fêtes."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Neublans-Abergement",
+    "code": "39385",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Neublans-Abergement",
+    "title": "Colis de spécialités du Sud-Ouest pour les aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 62,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne participant pas au repas en salle",
+    "note": "Le bulletin municipal 2022 rapporte 41 colis individuels et 21 colis pour deux personnes, soit 62 colis de spécialités du Sud-Ouest effectivement livrés par des équipes de conseillers. Les 70 repas servis le 26 novembre sont distincts.",
+    "sources": [
+      {
+        "url": "https://neublans-abergement.com/wp-content/uploads/sites/405/2025/06/Mairie-de-Neublans-Bulletin-Municipal-2022.pdf#page=24",
+        "title": "Bulletin municipal de Neublans-Abergement 2022, Repas des aînés et distribution des colis",
+        "publisher": "Commune de Neublans-Abergement",
+        "date": "2022",
+        "locator": "Page 24 : les colis pour une ou deux personnes sont décomptés séparément des repas et décrits comme livrés."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Meroux-Moval",
+    "code": "90068",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Meroux-Moval et commission sociale et solidaire",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le reportage de décembre 2021 fait état d’un colis gourmand distribué à 97 personnes. Le chiffre désigne des bénéficiaires, pas un nombre vérifié de colis remis. La commission sociale et solidaire a confectionné les colis pour la commune.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2021/12/25/le-colis-gourmand-distribue-a-97-personnes",
+        "title": "Le colis gourmand distribué à 97 personnes, 25 décembre 2021",
+        "publisher": "L’Est Républicain",
+        "date": "2021-12-25",
+        "locator": "Titre et chapeau : remise effective à 97 personnes et confection par la commission sociale et solidaire."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

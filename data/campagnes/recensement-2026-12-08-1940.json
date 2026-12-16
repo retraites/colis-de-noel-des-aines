@@ -1,0 +1,219 @@
+[
+  {
+    "city": "Coupvray",
+    "code": "77132",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Coupvray",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas de Noël",
+    "note": "Plus de 130 paniers gourmands ont été remis ; les 157 participants au repas constituent un décompte distinct.",
+    "sources": [
+      {
+        "url": "https://www.coupvray.fr/wp-content/uploads/2025/01/MAG-JANVIER-2025-V1.pdf#page=23",
+        "title": "Coupvray Mag, janvier 2025, p. 23",
+        "publisher": "Commune de Coupvray",
+        "date": "2025-01",
+        "locator": "Le bilan du Noël 2024 confirme plus de 130 paniers gourmands effectivement remis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Talant",
+    "code": "21617",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Talant",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis plutôt que le banquet",
+    "note": "Le magazine municipal rapporte plus de 1 150 colis distribués le 17 décembre 2022 ; le nombre exact n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://talant.catapulpe.fr/wp-content/uploads/2023/06/TALANT-MAGAZINE-119.pdf#page=6",
+        "title": "Talant Magazine n° 119, janvier–février 2023, p. 6",
+        "publisher": "Commune de Talant",
+        "date": "2023-01",
+        "locator": "La rétrospective municipale date la remise et atteste plus de 1 150 colis gourmands distribués."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Héry-sur-Alby",
+    "code": "74142",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS d’Héry-sur-Alby",
+    "title": "Colis gourmands des aînés en remplacement du repas",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "Les colis de produits locaux ont été distribués début février 2021, à la place du repas traditionnel. Le bulletin ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://www.herysuralby.fr/userfile/fichier-telechargement/1621544572-Petit-Heryson-2-V5.pdf#page=6",
+        "title": "Le Petit Héryson n° 2, p. 6",
+        "publisher": "Commune d’Héry-sur-Alby",
+        "date": "2021",
+        "locator": "Le bulletin indique la nature alimentaire et la remise effective des colis début février."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Juilly",
+    "code": "77241",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Juilly",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2012,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 159,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune, y compris les résidents en maison de retraite",
+    "note": "La remise a eu lieu le samedi 22 décembre 2012. Le total inclut huit colis pour les résidents en maison de retraite ; les jouets sont distincts.",
+    "sources": [
+      {
+        "url": "https://cities.reseaudescommunes.fr/cities/878/documents/h7f7l62ma9lvvqh.pdf#page=2",
+        "title": "Juilly, bulletin municipal, rétrospective des fêtes, p. 2",
+        "publisher": "Commune de Juilly",
+        "date": "2013",
+        "locator": "Le bulletin donne le total de 159 colis remis le 22 décembre et enchaîne avec le bilan des vœux de janvier 2013."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Pontfaverger-Moronvilliers",
+    "code": "51440",
+    "dept": "51",
+    "region": "Grand Est",
+    "org": "CCAS de Pontfaverger-Moronvilliers",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 121,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les bénévoles et les membres du CCAS ont préparé les colis le samedi 12 décembre 2015, puis les ont distribués à domicile.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/cfddc889216583b66de188f5ba04d65f",
+        "title": "Bulletin municipal de Pontfaverger-Moronvilliers, janvier 2016, rubrique du CCAS",
+        "publisher": "Commune de Pontfaverger-Moronvilliers",
+        "date": "2016-01",
+        "locator": "Le bulletin indique expressément que les 121 colis gourmands préparés ont ensuite été distribués aux domiciles."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Vauxrenard",
+    "code": "69258",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Vauxrenard",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 48,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le CCAS indique 48 colis préparés (20 doubles et 28 individuels), puis distribués avec l’aide de bénévoles.",
+    "sources": [
+      {
+        "url": "https://www.vauxrenard.fr/medias/Bulletin-communal-1.pdf#page=15",
+        "title": "Bulletin communal de Vauxrenard n° 1, rubrique CCAS, p. 15",
+        "publisher": "Commune de Vauxrenard",
+        "date": null,
+        "locator": "Le même bilan décrit la préparation et la distribution effective des colis de fin d’année 2020."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "La Chabanne",
+    "code": "03050",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de La Chabanne",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans en résidence principale",
+    "note": "Les élus et la commission Jeunes et Aînés ont remis les colis à domicile à la place du repas annulé. Le bulletin ne donne pas de nombre.",
+    "sources": [
+      {
+        "url": "https://www.lachabanne.fr/wp-content/uploads/2021/07/Bulletin-La-Chabanne-2020.pdf#page=19",
+        "title": "Bulletin de La Chabanne 2020, p. 19",
+        "publisher": "Commune de La Chabanne",
+        "date": null,
+        "locator": "Le bilan communal indique que les colis gourmands ont effectivement été distribués à domicile."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

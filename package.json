@@ -1,0 +1,27 @@
+{
+  "name": "panier-public-autonome",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "collecte": "python3 -B scripts/collecte/passage.py",
+    "priorites": "python3 -B scripts/collecte/priorites.py",
+    "test:collecte": "python3 -B -m unittest discover -s tests -p 'test_*.py'",
+    "build": "node portable/construire.mjs",
+    "start": "node portable/serveur.mjs",
+    "test": "node --test tests/autonomie.test.mjs && node portable/construire.mjs && node portable/construire.mjs --rendu && node portable/verifier.mjs"
+  },
+  "dependencies": {
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "lucide-react": "1.31.0",
+    "leaflet": "1.9.4",
+    "supercluster": "8.0.1"
+  },
+  "devDependencies": {
+    "vite": "8.0.13"
+  }
+}

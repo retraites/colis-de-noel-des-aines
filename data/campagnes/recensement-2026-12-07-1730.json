@@ -1,0 +1,219 @@
+[
+  {
+    "city": "Nuzéjouls",
+    "code": "46211",
+    "dept": "46",
+    "region": "Occitanie",
+    "org": "Commune de Nuzéjouls",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 30,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans.",
+    "note": "Une trentaine, pas un nombre exact.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2023/01/02/les-aines-ont-recu-leurs-colis-10899584.php",
+        "title": "Les aînés ont reçu leurs colis",
+        "publisher": "La Dépêche du Midi",
+        "date": "2023-01-02",
+        "locator": "Le reportage relate une trentaine de colis gourmands remis entre Noël et le Nouvel An."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Le Causé",
+    "code": "82036",
+    "dept": "82",
+    "region": "Occitanie",
+    "org": "Commune du Causé",
+    "title": "Colis de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans à domicile ou en établissement.",
+    "note": "Le nombre de personnes rencontrées n’est pas le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2017/12/29/2713072-colis-de-noel-les-anciens-ont-ete-gates.html",
+        "title": "Colis de Noël : les anciens ont été gâtés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2017-12-29",
+        "locator": "Le reportage relate la distribution municipale de paniers de produits locaux."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Nohic",
+    "code": "82135",
+    "dept": "82",
+    "region": "Occitanie",
+    "org": "Commune de Nohic",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles de la commune avec au moins une personne de 65 ans ou plus.",
+    "note": "Les quelque 180 familles concernées ne constituent pas un décompte vérifié des colis remis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2020/12/21/nohic-distribution-des-colis-de-noel-9270263.php",
+        "title": "Nohic : distribution des colis de Noël",
+        "publisher": "La Dépêche du Midi",
+        "date": "2020-12-21",
+        "locator": "Les élus ont parcouru la commune pour remettre les colis, un par famille."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Saint-Aignan",
+    "code": "82152",
+    "dept": "82",
+    "region": "Occitanie",
+    "org": "Commune de Saint-Aignan",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans.",
+    "note": "Trente colis prévus ; nombre effectivement remis non précisé.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2024/12/24/distribution-des-cadeaux-de-noel-aux-habitants-12410649.php",
+        "title": "Distribution des cadeaux de Noël aux habitants",
+        "publisher": "La Dépêche du Midi",
+        "date": "2024-12-24",
+        "locator": "La remise de colis de produits gourmands a eu lieu le 19 décembre."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Bressols",
+    "code": "82025",
+    "dept": "82",
+    "region": "Occitanie",
+    "org": "CCAS et commune de Bressols",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 85 ans.",
+    "note": "Le CCAS a livré à domicile aux personnes absentes.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2024/12/29/les-aines-sont-choyes-par-la-commune-12417873.php",
+        "title": "Les aînés sont choyés par la commune",
+        "publisher": "La Dépêche du Midi",
+        "date": "2024-12-29",
+        "locator": "Le compte rendu atteste des remises au goûter et de livraisons à domicile."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Mas-Grenier",
+    "code": "82105",
+    "dept": "82",
+    "region": "Occitanie",
+    "org": "Commune de Mas-Grenier",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 77,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans.",
+    "note": "Les quatre visites encore programmées en EHPAD ne sont pas incluses.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2025/01/07/belle-reception-aux-voeux-de-la-mairie-12432088.php",
+        "title": "Belle réception aux vœux de la mairie",
+        "publisher": "La Dépêche du Midi",
+        "date": "2025-01-07",
+        "locator": "Le bilan des vœux confirme que 77 colis ont été distribués."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Montricoux",
+    "code": "82132",
+    "dept": "82",
+    "region": "Occitanie",
+    "org": "CCAS de Montricoux",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus.",
+    "note": "La remise a commencé ; ne pas compter les 102 ménages ciblés comme des paniers effectivement remis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2025/12/19/des-colis-de-noel-prepares-avec-soin-13120114.php",
+        "title": "Des colis de Noël préparés avec soin",
+        "publisher": "La Dépêche du Midi",
+        "date": "2025-12-19",
+        "locator": "Le compte rendu de décembre confirme que la distribution des paniers gourmands avait déjà commencé."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  }
+]

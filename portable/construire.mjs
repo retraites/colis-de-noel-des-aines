@@ -1,0 +1,48 @@
+import { build } from "vite";
+import { fileURLToPath } from "node:url";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { relative, resolve } from "node:path";
+import { pages } from "./pages.mjs";
+
+const dossier = fileURLToPath(new URL(".", import.meta.url));
+const racine = resolve(dossier, "..");
+const sortie = resolve(racine, "out");
+const rendu = process.argv.includes("--rendu");
+
+await build({
+  configFile: false, root: dossier, base: "./", envFile: false,
+  publicDir: rendu ? false : resolve(racine, "public"),
+  css: { postcss: { plugins: [] } },
+  define: { __PANIER_AUTONOME__: "true" },
+  resolve: { alias: [
+    { find: "panier-local/jsx-runtime", replacement: resolve(dossier, "jsx-runtime.mjs") },
+    { find: "next/navigation", replacement: resolve(dossier, "adaptateurs.mjs") },
+    { find: /^(?:\.\.\/)+lib\/enquetes-db$/, replacement: resolve(dossier, "adaptateurs.mjs") },
+  ] },
+  plugins: [{
+    name: "inventaire-code-public",
+    async generateBundle() {
+      if (rendu) return;
+      const fichiers = [...this.getModuleIds()]
+        .filter(id => id.replaceAll("\\", "/").startsWith(racine.replaceAll("\\", "/") + "/")).map(id => relative(racine, id.split("?")[0]).replaceAll("\\", "/"))
+        .filter(id => /^(app|lib|interface)\//.test(id) && /\.(tsx?|mts|css)$/.test(id));
+      await mkdir(resolve(racine, "work"), { recursive: true });
+      await writeFile(resolve(racine, "work/fichiers-portables.json"), JSON.stringify([...new Set(fichiers)].sort()));
+    },
+  }],
+  oxc: { jsx: { runtime: "automatic", importSource: "panier-local" } },
+  build: {
+    target: "es2022", outDir: rendu ? resolve(racine, "work/rendu-autonome") : sortie,
+    emptyOutDir: true, chunkSizeWarningLimit: 5000,
+    ...(rendu && { ssr: resolve(dossier, "rendu.tsx") }),
+  },
+});
+if (!rendu) {
+  await mkdir(sortie, { recursive: true });
+  const html = await readFile(resolve(sortie, "index.html"), "utf8");
+  for (const [page, titre] of Object.entries(pages)) {
+    await writeFile(resolve(sortie, page + ".html"), html.replace(/<title>.*?<\/title>/, "<title>" + titre + " · Colis de Noël</title>"));
+  }
+  await writeFile(resolve(sortie, ".nojekyll"), "");
+  await writeFile(resolve(sortie, "configuration.json"), await readFile(resolve(dossier, "configuration.json")));
+}

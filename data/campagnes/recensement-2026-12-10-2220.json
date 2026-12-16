@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Arpajon-sur-Cère",
+    "code": "15012",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune d’Arpajon-sur-Cère",
+    "title": "Colis de fêtes remis aux aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents du repas sur demande",
+    "note": "En janvier 2016, les élus ont préparé et remis des colis garnis de produits achetés chez les commerçants locaux aux personnes ne pouvant assister au repas des aînés. Les visites, les convives et les friandises remises en EHPAD sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.arpajonsurcere.com/uploads/578f376e57000891921462.pdf#page=5",
+        "title": "Le Mag d’Arpajon n° 8, mars 2016, p. 5",
+        "publisher": "Commune d’Arpajon-sur-Cère",
+        "date": "2016-03",
+        "locator": "Le bulletin rétrospectif indique que les absents ont reçu les colis du CCAS et de la mairie. Il ne chiffre pas directement les colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Maurs",
+    "code": "15122",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Maurs",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Maurs",
+    "note": "Les aînés ont reçu des colis gourmands de produits maursois à la place du traditionnel repas de Noël 2021 annulé pour raison sanitaire.",
+    "sources": [
+      {
+        "url": "https://www.ville-maurs.fr/mairie/le-mot-du-maire/",
+        "title": "Le Mot du Maire, vœux de début 2022",
+        "publisher": "Commune de Maurs",
+        "date": "2022-01",
+        "locator": "Le bilan du maire atteste les remises par le CCAS et la mairie et la provenance locale des produits."
+      }
+    ],
+    "canalRecherche": "publication municipale"
+  },
+  {
+    "city": "Cubzac-les-Ponts",
+    "code": "33143",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Cubzac-les-Ponts",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans",
+    "note": "Les élus ont remis des colis gourmands préparés par un ESAT pendant les fêtes 2021. Aucun total confirmé. Le ballotin et la bouteille remis en mairie aux plus de 65 ans constituent une autre opération.",
+    "sources": [
+      {
+        "url": "https://www.cubzaclesponts.fr/data/rawdata/2022.pdf#page=15",
+        "title": "Bulletin d’information n° 26, 2022, rubrique Solidarité",
+        "publisher": "Commune de Cubzac-les-Ponts",
+        "date": "2022",
+        "locator": "Le bulletin confirme que les élus ont remis les colis gourmands, en les distinguant des autres cadeaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Victor-la-Coste",
+    "code": "30302",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "CCAS et commune de Saint-Victor-la-Coste",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et personnes en situation de handicap",
+    "note": "Les membres du CCAS et les élus ont remis des corbeilles de produits du terroir les 19 et 20 décembre 2020. Elles contenaient notamment du vin, de la confiture, du miel et de la terrine. Aucun total confirmé.",
+    "sources": [
+      {
+        "url": "https://www.saintvictorlacoste.com/wp-content/uploads/2021/08/Bulletin_municipal_2021.pdf#page=14",
+        "title": "Bulletin municipal 2021, p. 14",
+        "publisher": "Commune de Saint-Victor-la-Coste",
+        "date": "2021",
+        "locator": "Le bulletin indique les dates effectives, les publics et le contenu du colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Plozévet",
+    "code": "29215",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS et commune de Plozévet",
+    "title": "Colis de Noël aux aînés en établissement",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 85,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés originaires de Plozévet résidant en établissement",
+    "note": "Le bilan de Noël 2020 recense 85 colis garnis de produits locaux, dont 60 à la résidence de la Trinité et 25 dans d’autres communes. Les établissements peuvent réaliser un achat collectif pour la commune d’origine. Les chèques-cadeaux aux aînés hors établissement n’entrent pas dans ce total.",
+    "sources": [
+      {
+        "url": "https://www.plozevet.bzh/documents/tal_ar_sonerien/Tal%20ar%20Sonerien%20n%C2%B0047%20%28fe%CC%81vrier%202021%29.pdf#page=7",
+        "title": "Tal ar Sonerien n° 47, février 2021, rubrique Vie sociale",
+        "publisher": "Commune de Plozévet",
+        "date": "2021-02",
+        "locator": "Le bulletin distingue les colis effectivement remis en établissement et les chèques-cadeaux hors structures."
+      }
+    ],
+    "canalRecherche": "Archives municipales – domaine de l’annuaire Service Public"
+  }
+]

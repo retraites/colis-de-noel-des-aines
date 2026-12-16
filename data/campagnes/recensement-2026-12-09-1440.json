@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Benoît",
+    "code": "97410",
+    "dept": "974",
+    "region": "La Réunion",
+    "org": "CCAS de Saint-Benoît et Croix-Rouge française",
+    "title": "Colis alimentaires après le cyclone Garance",
+    "year": 2025,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants sinistrés de Saint-Benoît",
+    "note": "Le 10 mars 2025, le CCAS et la Croix-Rouge ont remis des colis alimentaires aux habitants touchés par le cyclone Garance. L’article indique plus de 180 colis pour cette journée sans donner le total exact. Les autres aides matérielles ne sont pas incluses.",
+    "sources": [
+      {
+        "url": "https://www.linfo.re/la-reunion/societe/180-colis-alimentaires-distribues-a-saint-benoit-pour-aider-les-sinistres-du-cyclone-garance-je-suis-tres-content",
+        "title": "180 colis alimentaires distribués à Saint-Benoît pour aider les sinistrés du cyclone Garance",
+        "publisher": "Linfo.re",
+        "date": "2025-03-11",
+        "locator": "Le reportage cite les deux distributeurs et confirme plus de 180 remises le 10 mars."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Saint-Benoît",
+    "code": "97410",
+    "dept": "974",
+    "region": "La Réunion",
+    "org": "Solidarité Insaniyat, avec le CCAS de Saint-Benoît",
+    "title": "Colis alimentaires au Village de la solidarité",
+    "year": 2026,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 200,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles et personnes en situation de précarité identifiées par le CCAS",
+    "note": "Le 28 octobre 2026, le fonds Solidarité Insaniyat a remis 200 colis alimentaires lors du Village de la solidarité organisé par le CCAS. Le CCAS avait identifié les destinataires en amont. Le chiffre ne comprend pas d’autres initiatives annoncées le même jour.",
+    "sources": [
+      {
+        "url": "https://www.linfo.re/la-reunion/societe/saint-benoit-200-colis-alimentaires-distribues-aux-personnes-en-difficulte",
+        "title": "Saint-Benoît : 200 colis alimentaires distribués aux personnes en difficulté",
+        "publisher": "Linfo.re",
+        "date": "2026-10-29",
+        "locator": "Le compte rendu détaille les remises et le rôle du CCAS, corroboré par Imaz Press."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Vogüé",
+    "code": "07348",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Vogüé, commission Action sociale",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans inscrits et résidents vogüéens en établissement",
+    "note": "Le bulletin municipal de janvier 2026 confirme les remises de colis gourmands avant les fêtes de 2025. Les élus de la commission Action sociale ont distribué les colis, avec une remise de douceurs aux résidents en établissement. Aucun nombre de colis n’est publié.",
+    "sources": [
+      {
+        "url": "https://www.mairie-vogue.com/uploads/documents/flash-municipal-janvier-2026-FR-237.pdf#page=3",
+        "title": "Flash municipal de Vogüé, janvier 2026",
+        "publisher": "Commune de Vogüé",
+        "date": null,
+        "locator": "Page 3, rubrique Action sociale : remise effective confirmée."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Vogüé",
+    "code": "07348",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Vogüé, commission Action sociale",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune inscrits, dont résidents en établissement",
+    "note": "Le bulletin municipal de janvier 2024 indique que les élus ont commencé à remettre les colis gourmands le 13 décembre 2023. Environ 60 étaient concernés par l’opération ; faute de bilan final distinct, ce chiffre n’est pas repris comme décompte remis.",
+    "sources": [
+      {
+        "url": "https://www.mairie-vogue.com/uploads/documents/flash-municipal-janvier-2024-FR-150.pdf#page=2",
+        "title": "Flash municipal de Vogüé, janvier 2024",
+        "publisher": "Commune de Vogüé",
+        "date": null,
+        "locator": "Page 2 : début effectif des remises le 13 décembre."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Les Clayes-sous-Bois",
+    "code": "78165",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS des Clayes-sous-Bois",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 265,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits des Clayes-sous-Bois",
+    "note": "Le magazine municipal confirme qu’en décembre 2021 les aînés ont reçu 180 colis simples et 85 pour couples, soit 265 colis pour 350 personnes, avec notamment des remises à l’Espace Jacqueline-Auriol et du portage par le CCAS.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/les-clayes-le-mag-le-mag-continuons-investir-pour-7956669",
+        "title": "Les Clayes Le Mag, janvier-février 2022",
+        "publisher": "Commune des Clayes-sous-Bois",
+        "date": null,
+        "locator": "Rubrique « Solidarité avec nos aînés » : remises, nombres par format et distinction avec les 350 bénéficiaires."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

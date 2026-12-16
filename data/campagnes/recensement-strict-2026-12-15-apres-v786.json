@@ -1,0 +1,95 @@
+[
+  {
+    "city": "La Verpillière",
+    "code": "38537",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de La Verpillière",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "Le CCAS a remis des colis alimentaires entre le 13 et le 15 décembre 2021 en remplacement du repas de Noël. Ils contenaient notamment de la volaille, des pâtes artisanales, du foie gras, du pain d’épices et des chocolats. Quelques colis restaient à livrer sur les 620 prévus : le nombre exact de remises n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2021/12/17/isere-la-verpilliere-noel-en-avance-pour-les-seniors",
+        "title": "La Verpillière. Noël en avance pour les seniors",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2021-12-17",
+        "locator": "Retour du 17 décembre sur les permanences et les colis restant à livrer."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Les Islettes",
+    "code": "55253",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune des Islettes et comité des fêtes",
+    "title": "Colis de douceurs de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Pour Noël 2022, des bénévoles ont apporté aux aînés des colis de douceurs choisis par la municipalité et le comité des fêtes. Le reportage ne donne ni effectif, ni détail des produits, ni seuil d’âge.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2022/12/22/les-rennes-ont-guide-le-traineau-des-cadeaux-aux-aines",
+        "title": "Les Islettes. Les rennes ont guidé le traîneau des cadeaux aux aînés",
+        "publisher": "L’Est Républicain",
+        "date": "2022-12-22",
+        "locator": "Retour du 22 décembre sur la tournée de distribution."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Les Islettes",
+    "code": "55253",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune des Islettes et comité des fêtes",
+    "title": "Sacs de douceurs de Noël remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "À Noël 2024, l’équipe municipale et le comité des fêtes ont distribué aux aînés des sacs remplis de douceurs. La distribution est distincte du repas organisé quelques semaines plus tôt. Le reportage ne donne ni quantité, ni détail des produits, ni jour précis.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2024/12/28/un-colis-de-noel-et-un-sourire",
+        "title": "Les Islettes. Un colis de Noël et un sourire",
+        "publisher": "L’Est Républicain",
+        "date": "2024-12-28",
+        "locator": "Bilan de la remise de Noël distincte du repas des aînés."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  }
+]

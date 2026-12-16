@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Dijon",
+    "code": "21231",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Dijon",
+    "title": "Colis de Noël des seniors",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 4600,
+    "approx": false,
+    "amount": 109900,
+    "amountKind": "budget",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune.",
+    "note": "Le rapport affiche un budget distinct de 109 900 € pour les colis, sans indication du montant effectivement payé.",
+    "sources": [
+      {
+        "url": "https://www.dijon.fr/wp-content/uploads/sites/24/2024/11/RA_CCAS_2023.pdf#page=33",
+        "title": "Rapport d’activité 2023 du CCAS",
+        "publisher": "CCAS de Dijon",
+        "date": null,
+        "locator": "Page 33, bilan de 4 600 colis remis distinct du repas et du spectacle."
+      }
+    ],
+    "canalRecherche": "rapport"
+  },
+  {
+    "city": "Saint-Martin-Belle-Roche",
+    "code": "71448",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Saint-Martin-Belle-Roche",
+    "title": "Colis de Noël du CCAS",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 187,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Public du CCAS.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.saintmartinbelleroche.fr/download00010002.aspx?f=.%2Fiso_album%2F15_-_informations_municipales__fevrier_2023.pdf#page=2",
+        "title": "Informations municipales, février 2023",
+        "publisher": "Commune de Saint-Martin-Belle-Roche",
+        "date": null,
+        "locator": "La rubrique CCAS rend compte de 187 colis remis en décembre précédant la parution."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Martin-Belle-Roche",
+    "code": "71448",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Saint-Martin-Belle-Roche",
+    "title": "Colis de Noël du CCAS",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Public du CCAS.",
+    "note": "Quantité non précisée.",
+    "sources": [
+      {
+        "url": "https://www.saintmartinbelleroche.fr/download00010002.aspx?f=.%2Fiso_album%2Fcm_du_18.12.23.pdf#page=8",
+        "title": "Compte rendu du conseil municipal du 18 décembre 2023",
+        "publisher": "Commune de Saint-Martin-Belle-Roche",
+        "date": "2023-12-18",
+        "locator": "Le conseil fait le bilan de la remise déjà effectuée dans la rubrique CCAS."
+      }
+    ],
+    "canalRecherche": "PV"
+  },
+  {
+    "city": "Montbard",
+    "code": "21425",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Montbard",
+    "title": "Colis de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes visées par l’opération municipale.",
+    "note": "857 personnes destinataires selon la maire ; les 120 paquets remis aux résidents de l’EHPAD sont décomptés séparément.",
+    "sources": [
+      {
+        "url": "https://echodescommunes.fr/actualite_2259_laurence-porte-veut-preparer-aujourd-hui-le-montbard-de-demain.html",
+        "title": "Laurence Porte veut préparer aujourd’hui le Montbard de demain",
+        "publisher": "Écho des communes",
+        "date": null,
+        "locator": "Bilan des vœux de la maire, retour sur l’opération réalisée en 2017."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Lans",
+    "code": "71253",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Lans",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 44,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 72 ans n’ayant pas participé au banquet d’octobre.",
+    "note": "17 colis doubles et 27 colis simples ; le total compte les colis remis et non les bénéficiaires.",
+    "sources": [
+      {
+        "url": "https://www.info-chalon.com/articles/2024/12/12/95720/colis-de-fin-d-annee-les-aines-lanniaux-ont-re-u-la-visite-du-ccas-ce-week-end/",
+        "title": "Colis de fin d’année : les ainés lanniaux ont reçu la visite du CCAS ce week-end",
+        "publisher": "Info Chalon",
+        "date": "2024-12-12",
+        "locator": "Le reportage détaillé attribue les 44 remises à la tournée du CCAS du 8 décembre 2024."
+      }
+    ],
+    "canalRecherche": "presse"
+  }
+]

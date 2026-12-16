@@ -1,0 +1,33 @@
+[
+  {
+    "city": "Franois",
+    "code": "25258",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Franois",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés empêchés d’assister au repas de Noël ; âge minimal non indiqué.",
+    "note": "Le bulletin confirme que les aînés qui ne pouvaient venir au repas de Noël ont reçu un colis gourmand. La date de remise, le nombre de colis et leur composition précise ne sont pas indiqués. Le 16 décembre et les 130 personnes concernent le repas.",
+    "sources": [
+      {
+        "url": "https://www.franois.fr/wp-content/uploads/2024/01/1-BULLETIN-Decembre-2023.pdf#page=14",
+        "title": "Bulletin municipal de Franois, décembre 2023",
+        "publisher": "Commune de Franois",
+        "date": null,
+        "locator": "PDF p. 14, rubrique « Repas des anciens »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

@@ -1,0 +1,95 @@
+[
+  {
+    "city": "Saint-Marcel-de-Félines",
+    "code": "42254",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Marcel-de-Félines, commission des solidarités",
+    "title": "Colis de fin d’année remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 35,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas pu participer au repas",
+    "note": "Les Brèves félinoises confirment 35 colis remis en complément du repas du 10 décembre 2025. Le contenu exact n’est pas décrit.",
+    "sources": [
+      {
+        "url": "https://saint-marcel-de-felines.fr/wp-content/uploads/2026/04/Breves-Felinoises-70.pdf#page=4",
+        "title": "Les Brèves Félinoises n°70",
+        "publisher": "Commune de Saint-Marcel-de-Félines",
+        "date": null,
+        "locator": "Page 4, rubrique Colis des aînés : 35 colis distribués"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Marcellaz",
+    "code": "74162",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Marcellaz",
+    "title": "Colis de Noël livrés aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 33,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 80 ans et plus",
+    "note": "Le Mag’ printemps 2025 confirme 33 colis de Noël livrés dans le bilan de fin 2024. Les 55 convives du repas du 17 novembre 2024 sont distincts. La composition des colis n’est pas donnée.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/34598/2025/mag_marcellaz_hiver_2025_bd.pdf#page=13",
+        "title": "Marcellaz Le Mag’, printemps 2025",
+        "publisher": "Commune de Marcellaz",
+        "date": null,
+        "locator": "Pages 12–13 : 33 colis livrés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Étienne-du-Bois",
+    "code": "01350",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Étienne-du-Bois",
+    "title": "Colis de Noël remis aux seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 174,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le Progrès confirme la remise de 174 colis aux seniors par le CCAS en décembre 2025. Le contenu de cette édition n’est pas détaillé dans l’extrait public ; ne pas lui attribuer celui des années précédentes.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2025/12/14/le-centre-communal-d-action-sociale-remet-174-colis-aux-seniors",
+        "title": "Le centre communal d’action sociale remet 174 colis aux seniors",
+        "publisher": "Le Progrès",
+        "date": "2025-12-14",
+        "locator": "Titre et chapeau du reportage sur la remise effective"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

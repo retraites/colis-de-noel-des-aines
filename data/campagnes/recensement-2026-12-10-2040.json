@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Moisson",
+    "code": "78410",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune de Moisson",
+    "title": "Colis de dégustation de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Moisson",
+    "note": "Après l’annulation du repas, les élus ont remis des colis de dégustation avant Noël 2020, accompagnés d’un cyclamen et d’un mot ou dessin d’enfant. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.moisson.fr/src/vivre-a-moisson/aerostier/aerostier-n67.pdf#page=8",
+        "title": "L’Aérostier, n° 67, p. 14–15",
+        "publisher": "Commune de Moisson",
+        "date": "2021",
+        "locator": "Le bulletin rétrospectif distingue les colis alimentaires du cyclamen et confirme leur remise par les élus."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Vaulx-Milieu",
+    "code": "38530",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Vaulx-Milieu",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents âgés de 70 ans et plus",
+    "note": "80 colis de produits locaux ont été remis à l’ECVM les 12 et 14 décembre 2023 et 69 autres livrés à domicile le 16. Le CCAS a aussi remis des colis aux résidents en établissement, sans en préciser le nombre. Le total final n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/5f42a22f4aa1811d53e11c1ab7cb7765",
+        "title": "Vaulx Nouvelles, n° 39, p. 4",
+        "publisher": "Commune de Vaulx-Milieu",
+        "date": "2024-01",
+        "locator": "Le bulletin distingue les retraits, les livraisons à domicile et les remises en établissement."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Vaulx",
+    "code": "74292",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Vaulx",
+    "title": "Paniers garnis de fin d’année aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 16,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans",
+    "note": "Le procès-verbal du 7 janvier 2022 fait le point sur la réunion du CCAS du 13 décembre 2021 et recense 16 paniers garnis distribués. Ne pas confondre Vaulx en Haute-Savoie et Vaulx-Milieu en Isère.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/786465e903c297260ef198de0f18719f",
+        "title": "Procès-verbal du conseil municipal du 7 janvier 2022, §14",
+        "publisher": "Commune de Vaulx",
+        "date": "2022-01-07",
+        "locator": "Le point rétrospectif CCAS mentionne la distribution de 16 paniers ; la date exacte des remises n’est pas donnée."
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Fix-Saint-Geneys",
+    "code": "43095",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Fix-Saint-Geneys",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’au moins 65 ans inscrits sur la liste électorale",
+    "note": "Le 21 décembre 2020, les élus ont livré à domicile des colis composés de produits des commerces locaux. Environ 40 ont été confectionnés ; le nombre exact livré n’est pas indiqué. Les 24 cadeaux livrés aux enfants sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.fixstgeneys.fr/userfile/documents/maquette%20bulletin%20N%C2%B02%20fini.pdf#page=4",
+        "title": "Bulletin municipal n° 2, p. 3",
+        "publisher": "Commune de Fix-Saint-Geneys",
+        "date": "2021",
+        "locator": "Le bulletin décrit la livraison à domicile après la confection et distingue les cadeaux des enfants."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Limons",
+    "code": "63196",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Limons",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 75 ans et plus, y compris en EHPAD",
+    "note": "Le CCAS a confectionné 61 colis gourmands. Le bulletin municipal relate le goûter du 18 décembre 2018 et confirme que les absents et résidents en EHPAD ont reçu leur colis ; pas de décompte final séparé.",
+    "sources": [
+      {
+        "url": "https://www.limons.fr/userfile/fichier-telechargement/1628683021-BAT_16p_web_BM_20181255.pdf#page=12",
+        "title": "Bulletin municipal, rubrique CCAS, p. 12",
+        "publisher": "Commune de Limons",
+        "date": null,
+        "locator": "Le bulletin rapporte des remises réalisées et indique 61 colis confectionnés, sans décompte effectif distinct."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

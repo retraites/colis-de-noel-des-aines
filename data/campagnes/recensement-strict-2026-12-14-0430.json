@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Saint-Macaire",
+    "code": "33435",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Saint-Macaire (conseil municipal)",
+    "title": "Colis de friandises et boîtes de chocolats de Noël des aînés",
+    "year": 1984,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées n’ayant pas participé au repas de fin d’année et pensionnaires de la maison de retraite.",
+    "note": "Le compte rendu, classé début janvier 1985, décrit les remises par les conseillers municipaux les samedi 22 et dimanche 23 décembre 1984 : des boîtes de chocolats aux aînés empêchés d’assister au repas, puis des colis de friandises aux pensionnaires de la maison de retraite. Aucun total n’est indiqué. Les cadeaux aux enfants sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.invideoveritas.com/images/saintmacaire/PDF/1985.pdf#page=3",
+        "title": "Noël pour tous — coupure de presse de Saint-Macaire, recueil 1985",
+        "publisher": "Presse locale de Saint-Macaire, archive InvideoVeritas",
+        "date": "1985-01-02",
+        "locator": "P. 2–3 du PDF ; titre et datation manuscrite 2/1 p. 2 ; récit de la remise p. 3."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Scy-Chazelles",
+    "code": "57642",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Scy-Chazelles",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2003,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 70 ans vivant seules, ou de plus de 75 ans vivant en couple, selon le bulletin.",
+    "note": "Le bilan en cours de campagne atteste le début des remises en main propre à la mi-décembre 2003. Les plateaux comprenaient notamment foie gras, terrines, confiseries et chocolats. Le bulletin indique 145 colis individuels et 40 pour couples pour 225 personnes dans l’opération, sans attester le total final remis à la date d’impression.",
+    "sources": [
+      {
+        "url": "https://www.mairie-scy-chazelles.fr/fileadmin/user_upload/scy-chazelles/Fichier_pdf/Archive/Ancien_bulletin_les_Echos/echos_n__27-compressed.pdf#page=5",
+        "title": "Les Échos de Scy-Chazelles n° 27 — C’est aussi Noël pour nos aînés",
+        "publisher": "Commune de Scy-Chazelles",
+        "date": null,
+        "locator": "P. 5, « C’est aussi Noël pour nos aînés » ; couverture datée de décembre 2003."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Basly",
+    "code": "14044",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune de Basly",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune qui n’ont pas pu se joindre au repas communal.",
+    "note": "Le bulletin municipal de janvier 2026 atteste la remise par les élus de colis gourmands le 13 décembre 2025. Le repas communal du lendemain est distinct. Le bulletin ne donne ni effectif ni détail des produits.",
+    "sources": [
+      {
+        "url": "https://basly.fr/wp-content/uploads/2015/02/Bulletin_Municipal_2026.pdf#page=13",
+        "title": "Bulletin municipal de Basly, janvier 2026 — Remise des colis de Noël aux aînés",
+        "publisher": "Commune de Basly",
+        "date": null,
+        "locator": "P. 13, « Remise des colis de Noël aux aînés le 13 décembre » ; couverture janvier 2026."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Blagnac",
+    "code": "31069",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Blagnac",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Blagnacais de 67 ans et plus, ayant répondu favorablement au courrier de la commune.",
+    "note": "Le reportage confirme les retraits en salle des fêtes de coffrets garnis, notamment de foie gras, canard, terrines, chocolat et pain d’épice. La commune a commandé 1 700 simples et 850 doubles, après 1 665 réponses individuelles et 834 de couples. Ni les commandes ni les réponses ne sont un bilan du nombre remis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2026/12/14/les-seniors-ont-recupere-leur-coffret-de-noel-13701990.php",
+        "title": "Blagnac. Les seniors ont récupéré leur coffret de Noël",
+        "publisher": "La Dépêche du Midi",
+        "date": "2026-12-14",
+        "locator": "Reportage libre du 14 décembre 2026, passages sur les retraits, les commandes et la composition."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  }
+]

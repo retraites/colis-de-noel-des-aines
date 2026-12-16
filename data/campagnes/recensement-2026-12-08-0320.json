@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Grésy-sur-Aix",
+    "code": "73128",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Grésy-sur-Aix",
+    "title": "Paniers-repas de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 276,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés habitant la commune",
+    "note": "276 paniers-repas ont été distribués. Le reportage distingue les 350 paniers préparés du nombre effectivement remis.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2020/12/21/276-colis-de-noel-distribues-aux-aines-de-la-commune",
+        "title": "276 colis de Noël distribués aux aînés de la commune",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-21",
+        "locator": "Le reportage de décembre précise qu’il s’agissait de paniers-repas remis par la commune, et donne le total distribué."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Azé",
+    "code": "41010",
+    "dept": "41",
+    "region": "Centre-Val de Loire",
+    "org": "Commune d’Azé",
+    "title": "Colis gourmands des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 148,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus",
+    "note": "148 colis préparés et distribués pour Noël 2020, avec des produits alimentaires du commerce local. Le seuil habituel de 70 ans était abaissé à 65 ans cette année-là.",
+    "sources": [
+      {
+        "url": "https://www.aze-41.fr/wp-content/uploads/2021/11/ECHO-DE-LA-VALLEE-2020.pdf#page=35",
+        "title": "L’Écho de la vallée n°38, p. 35",
+        "publisher": "Commune d’Azé (Loir-et-Cher)",
+        "date": null,
+        "locator": "Le bulletin indique les 148 colis distribués, leur public et des produits alimentaires les composant."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Geoirs",
+    "code": "38387",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Geoirs",
+    "title": "Colis gourmands des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 90,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le reportage de décembre documente 90 colis gourmands remis, avec participation de la maire et d’élus.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2020/12/28/90-colis-gourmands-ont-ete-distribues-aux-anciens-du-village",
+        "title": "90 colis gourmands ont été distribués aux anciens du village",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-28",
+        "locator": "Titre et reportage local attestent les remises et l’intervention de l’équipe municipale."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Azé",
+    "code": "41010",
+    "dept": "41",
+    "region": "Centre-Val de Loire",
+    "org": "Commune d’Azé",
+    "title": "Colis gourmands des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 90,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans ayant répondu au courrier de la mairie",
+    "note": "Un peu plus de 90 colis préparés et distribués ; le bulletin signale notamment huit colis pour les résidents d’EHPAD.",
+    "sources": [
+      {
+        "url": "https://www.aze-41.fr/wp-content/uploads/2024/10/Echo-de-la-Vallee-2023-site-web.pdf#page=55",
+        "title": "L’Écho de la vallée 2023, Colis des aînés, p. 55",
+        "publisher": "Commune d’Azé (Loir-et-Cher)",
+        "date": null,
+        "locator": "Le bilan communal atteste les remises et détaille les produits alimentaires dans les colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Azé",
+    "code": "41010",
+    "dept": "41",
+    "region": "Centre-Val de Loire",
+    "org": "Commune d’Azé",
+    "title": "Colis gourmands des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 109,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants à partir de 70 ans ayant répondu au courrier de la mairie",
+    "note": "109 colis remis : 45 pour les hommes, 55 pour les femmes et 9 pour les résidents d’EHPAD. Les trois formats comportaient des denrées.",
+    "sources": [
+      {
+        "url": "https://www.aze-41.fr/wp-content/uploads/2025/11/Echo-de-la-Vallee-2024-web.pdf#page=64",
+        "title": "L’Écho de la vallée 2024, Colis des aînés, p. 64",
+        "publisher": "Commune d’Azé (Loir-et-Cher)",
+        "date": null,
+        "locator": "Le bilan municipal donne les trois nombres distribués et détaille les denrées."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

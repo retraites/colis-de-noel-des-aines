@@ -1,0 +1,140 @@
+[
+  {
+    "city": "Montigny-lès-Vesoul",
+    "code": "70363",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Montigny-lès-Vesoul",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2013,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus ayant choisi le colis.",
+    "note": "Le bilan municipal du 23 janvier 2014 indique que les aînés d’au moins 70 ans qui avaient choisi le colis plutôt que le repas ont reçu, durant les fêtes de fin d’année 2013, des produits salés et sucrés lors de visites du CCAS. Le bilan cite 21 personnes seules et 9 couples, sans donner un décompte explicite de colis.",
+    "sources": [
+      {
+        "url": "https://www.montigny-les-vesoul.eu/index.php?IdPage=1422302285",
+        "title": "Archives municipales 2014 : repas avec le centre communal d’action sociale",
+        "publisher": "Commune de Montigny-lès-Vesoul",
+        "date": "2014-01-23",
+        "locator": "Article daté du 23 janvier 2014 ; il relate les visites avec colis salés et sucrés pendant les fêtes précédentes."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Boeil-Bezing",
+    "code": "64133",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Boeil-Bezing",
+    "title": "Corbeilles gourmandes de Noël des aînés",
+    "year": 2010,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 80,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant pas se déplacer pour le repas.",
+    "note": "Pour Noël 2010, quelque 80 aînés qui ne pouvaient pas se déplacer ont reçu une corbeille de produits du terroir de chez Laguilhon. Une soixantaine d’habitants de 70 ans et plus ont participé au repas du 11 décembre, distinct de la distribution. Le bulletin ne précise pas le jour de remise des corbeilles.",
+    "sources": [
+      {
+        "url": "https://www.boeil-bezing.fr/wp-content/uploads/2022/07/Bulletin-Municipal-BOEIL-BEZING-2010-1.pdf#page=5",
+        "title": "Bulletin municipal de Boeil-Bezing 2010 : repas et colis de Noël",
+        "publisher": "Commune de Boeil-Bezing",
+        "date": null,
+        "locator": "Double page 8–9, première page imprimée, rubrique « Repas et colis de Noël ». Original scanné, page lue visuellement."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Barjac",
+    "code": "30029",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "CCAS de Barjac",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2002,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 106,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 75 ans qui n’ont pas participé au repas des aînés.",
+    "note": "Le bilan municipal atteste environ 106 colis de Noël distribués aux plus de 75 ans qui n'avaient pas participé au repas des aînés. Il décrit un colis de « bonnes choses », sans liste d'ingrédients. Le caractère alimentaire est corroboré par les deux éditions municipales adjacentes qui décrivent précisément la même opération du CCAS auprès du même public (friandises, rillettes et vin en 2001 ; douceurs en 2003). Ne pas attribuer ces produits précis à 2002. Le repas, le goûter en maison de retraite et les bons d'achat sont des mesures distinctes.",
+    "sources": [
+      {
+        "url": "https://www.barjac.fr/app/download/14327121932/rmbarjac2002.pdf?t=1594042156#page=20",
+        "title": "Revue municipale de Barjac 2002, Activité Centre Communal d'Action Sociale",
+        "publisher": "Commune de Barjac",
+        "date": null,
+        "locator": "Original scanné, constat visuel sous « Colis de Noël » ; la page imprimée 19 date le repas associé du 15 décembre 2002."
+      },
+      {
+        "url": "https://www.barjac.fr/app/download/14327121532/rmbarjac2001.pdf?t=1594042156#page=20",
+        "title": "Revue municipale de Barjac 2001, Colis de Noël",
+        "publisher": "Commune de Barjac",
+        "date": null,
+        "locator": "Corroboration de la nature habituelle du colis pour le même public, aucun report de la composition."
+      },
+      {
+        "url": "https://www.barjac.fr/app/download/14327122532/rmbarjac2003.pdf?t=1594042156#page=19",
+        "title": "Revue municipale de Barjac 2003, Activités du C.C.A.S.",
+        "publisher": "Commune de Barjac",
+        "date": null,
+        "locator": "Original scanné vérifié visuellement ; douceur alimentaire en 2003, 100 préparés mais aucun décompte de remis."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Scy-Chazelles",
+    "code": "57642",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Scy-Chazelles",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus.",
+    "note": "Le compte rendu municipal de décembre 2026 relate deux distributions aux habitants de 75 ans et plus, dans le bas puis le haut du village. La Cave de l’Ami Fritz a préparé 254 coffrets gourmands, 127 pour les personnes seules et 127 pour les couples. Des coffrets restaient à remettre à domicile ou à retirer en mairie ; le nombre effectivement remis n’est pas précisé. Le goûter accompagnait la remise, mais ne faisait pas partie du coffret.",
+    "sources": [
+      {
+        "url": "https://www.mairie-scy-chazelles.fr/evenements-recents",
+        "title": "La magie de Noël réchauffe le cœur de nos aînés à Scy-Chazelles",
+        "publisher": "Commune de Scy-Chazelles",
+        "date": null,
+        "locator": "Premier compte rendu de la série d’événements municipaux de décembre 2026, juste au-dessus du concert du 6 décembre 2026 ; l’article ne précise pas les jours de remise."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Sallanches",
+    "code": "74256",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville et CCAS de Sallanches",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1369,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le magazine municipal rapporte 1 369 colis garnis distribués, dont 144 livrés par les jeunes de la Maison Bleue. Les places de spectacle offertes séparément ne sont pas incluses.",
+    "sources": [
+      {
+        "url": "https://sallanchesmontblanc.com/sites/default/files/Sallanches-mag16_web-en-planches.pdf#page=3",
+        "title": "Sallanches Mag n°16 (janvier 2026)",
+        "publisher": "Ville de Sallanches",
+        "date": null,
+        "locator": "p. 3 du PDF, chiffres du Noël des aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Megève",
+    "code": "74173",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Megève",
+    "title": "Colis de Noël aux aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "Le bulletin indique près de 550 colis de produits locaux et de gourmandises distribués en décembre. Ce bilan du CCAS ne ventile pas par commune ; aucun total propre à Megève n’est déduit.",
+    "sources": [
+      {
+        "url": "https://mairie.megeve.fr/wp-content/uploads/2018/02/LETTRE-DE-MEGEVE-34-LD.pdf#page=21",
+        "title": "La Lettre de Megève n°34 (hiver 2017–2018)",
+        "publisher": "Commune de Megève",
+        "date": null,
+        "locator": "p. 21, « Un cadeau à Noël »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal – relance sur domaine"
+  },
+  {
+    "city": "Megève",
+    "code": "74173",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Megève",
+    "title": "Colis de Noël aux aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "La Lettre de Megève atteste les remises et cite le foie gras, le pain d’épices, la confiture, le vin et le chocolat. Le total n’est pas repris : ce bulletin indique 566 remises, le bilan de mandat 564, sans précision permettant de les réconcilier.",
+    "sources": [
+      {
+        "url": "https://mairie.megeve.fr/wp-content/uploads/2019/04/LETTRE-DE-MEGEVE-37-LD.pdf#page=26",
+        "title": "La Lettre de Megève n°37 (hiver–printemps 2019)",
+        "publisher": "Commune de Megève",
+        "date": null,
+        "locator": "p. 26, « Les colis du CCAS »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal – relance sur domaine"
+  },
+  {
+    "city": "La Muraz",
+    "code": "74193",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de La Muraz",
+    "title": "Colis de Noël aux aînés",
+    "year": 2009,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 65 ans et plus",
+    "note": "Le bulletin rapporte une distribution par les élus et le CCAS. Les colis contenaient notamment terrine, pâté, fruits et confiture. Les boîtes de chocolats distribuées en établissement sont distinctes.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/09116ec997dc30c4920ef3606905cac8",
+        "title": "Bulletin municipal de La Muraz (décembre 2009)",
+        "publisher": "Commune de La Muraz",
+        "date": null,
+        "locator": "Rubrique « Distribution des colis pour les aînés »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "La Muraz",
+    "code": "74193",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de La Muraz",
+    "title": "Colis de fin d’année aux aînés",
+    "year": 2010,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 65 ans et plus",
+    "note": "Le bulletin relate la distribution communale du 21 décembre 2010 et décrit les terrines, fruits, confitures, boissons et chocolats. Pas de total chiffré.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/0224030bbed99c01da9563e0af021b12",
+        "title": "Bulletin municipal de La Muraz (décembre 2010)",
+        "publisher": "Commune de La Muraz",
+        "date": null,
+        "locator": "Rubrique « 21 décembre 2010 - Colis de fin d’année »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

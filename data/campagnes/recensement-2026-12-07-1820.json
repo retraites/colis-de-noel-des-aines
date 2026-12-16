@@ -1,0 +1,226 @@
+[
+  {
+    "city": "Moncontour",
+    "code": "86161",
+    "dept": "86",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Moncontour (Vienne)",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Pas de quantité ou de date précise de tournée.",
+    "sources": [
+      {
+        "url": "https://www.moncontour-de-poitou.fr/wp-content/uploads/2026/03/Proces-Verbal-reunion-du-Conseil-du-Jeudi-22-Janvier-2026.pdf#page=7",
+        "title": "Procès-verbal du conseil du 22 janvier 2026",
+        "publisher": "Mairie de Moncontour (Vienne)",
+        "date": "2026-01-22",
+        "locator": "Le procès-verbal fait état de retours de bénéficiaires à propos des colis de Noël qui leur étaient destinés."
+      }
+    ],
+    "canalRecherche": "proces-verbal"
+  },
+  {
+    "city": "Vouneuil-sur-Vienne",
+    "code": "86298",
+    "dept": "86",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Vouneuil-sur-Vienne",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 170,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus inscrits sur les listes électorales.",
+    "note": "50 colis pour couples et 120 colis pour personnes seules.",
+    "sources": [
+      {
+        "url": "https://def773hwqc19t.cloudfront.net/website/uploads/9026/2023/vouneuil_bulletin_fevrier_2023_v4.pdf#page=3",
+        "title": "Bulletin municipal de février 2023",
+        "publisher": "Mairie de Vouneuil-sur-Vienne",
+        "date": "2023-02",
+        "locator": "Le bulletin chiffre les colis gourmands remis pour les fêtes."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Vouneuil-sur-Vienne",
+    "code": "86298",
+    "dept": "86",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Vouneuil-sur-Vienne",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 179,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus inscrits sur les listes électorales.",
+    "note": "64 colis pour couples et 115 pour personnes seules ; les cadeaux aux agents sont distincts et non comptés.",
+    "sources": [
+      {
+        "url": "https://def773hwqc19t.cloudfront.net/website/uploads/9026/2024/vou_bul_fevr_2024_pour_site.pdf#page=3",
+        "title": "Bulletin municipal de février 2024",
+        "publisher": "Mairie de Vouneuil-sur-Vienne",
+        "date": "2024-02",
+        "locator": "Le bulletin chiffre les deux formats de colis de produits locaux réellement remis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Vouzailles",
+    "code": "86299",
+    "dept": "86",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Vouzailles",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 32,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/a06edd72b2c3dbc7233476a02f516c5a",
+        "title": "L’Écho vouzaillais, bulletin municipal n°42",
+        "publisher": "Mairie de Vouzailles",
+        "date": "2025-01-28",
+        "locator": "Le bulletin rétrospectif de 2024 confirme 32 colis remis par la municipalité."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Sauviat-sur-Vige",
+    "code": "87190",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Sauviat-sur-Vige",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://mairie-sauviat-sur-vige.fr/wp-content/uploads/2021/10/Bulletin-16Bd.pdf#page=8",
+        "title": "Bulletin municipal n°16",
+        "publisher": "Mairie de Sauviat-sur-Vige",
+        "date": "2021",
+        "locator": "Le bulletin rétrospectif de 2020 rapporte la remise de colis par les élus avant Noël."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Bonnac-la-Côte",
+    "code": "87020",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Bonnac-la-Côte",
+    "title": "Colis de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés participant à l’après-midi récréative.",
+    "note": "Environ 50 participants, pas un nombre attesté de colis ; d’autres remises étaient encore prévues.",
+    "sources": [
+      {
+        "url": "https://www.bonnac-la-cote.fr/wp-content/uploads/2020/06/5-CM-du-20-12-2019-COMPTE-RENDU-1.pdf#page=8",
+        "title": "Compte rendu du conseil municipal du 20 décembre 2019",
+        "publisher": "Mairie de Bonnac-la-Côte",
+        "date": "2019-12-20",
+        "locator": "Le compte rendu confirme que des colis ont été remis pendant l’après-midi du 19 décembre."
+      }
+    ],
+    "canalRecherche": "proces-verbal"
+  },
+  {
+    "city": "Ambazac",
+    "code": "87002",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS d’Ambazac",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 450,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus.",
+    "note": "Retrait du colis ou inscription au repas de janvier ; aucun total de colis dans l’article. Le bilan municipal indique 450 colis gourmands, distribués le 13 décembre 2025. Ils étaient confectionnés avec des produits locaux par la Ferme de Beauregard. Les 135 repas du 10 janvier sont décomptés séparément.",
+    "sources": [
+      {
+        "url": "https://mairie-ambazac.fr/wp-content/uploads/2026/02/bva-journal63-feb2026-web2.pdf#page=13",
+        "title": "Bien vivre à Ambazac n° 63, février 2026 : Retour sur le Noël solidaire des aînés 2025",
+        "publisher": "Commune d’Ambazac",
+        "date": null,
+        "locator": "P. 13 du PDF, bilan illustré : 450 colis et 135 repas distingués, distribution du 13 décembre 2025."
+      },
+      {
+        "url": "https://mairie-ambazac.fr/2025/12/17/retour-en-images-sur-la-traditionnelle-distribution-du-colis-des-aines/",
+        "title": "Retour en images sur la traditionnelle distribution du colis des aînés",
+        "publisher": "Mairie d’Ambazac",
+        "date": "2025-12-17",
+        "locator": "La mairie relate les retraits du samedi au CCAS, avec la participation des jeunes élus."
+      }
+    ],
+    "canalRecherche": "mairie"
+  }
+]

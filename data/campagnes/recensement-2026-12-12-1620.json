@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Chef",
+    "code": "38374",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Chef",
+    "title": "Colis gourmands des aînés de Saint-Chef",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 318,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Saint-Chef âgés de 75 ans et plus",
+    "note": "Le reportage de décembre 2021 indique que les élus et bénévoles ont effectivement distribué 318 colis, composés principalement de produits locaux.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2021/12/12/des-colis-distribues-aux-75-ans-et-plus",
+        "title": "Des colis distribués aux 75 ans et plus",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2021-12-12",
+        "locator": "Le texte accessible indique à la fois le total remis et la nature des colis."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Apprieu",
+    "code": "38013",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS d’Apprieu",
+    "title": "Colis gourmands de Noël des aînés d’Apprieu",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Apprieu de 70 ans et plus",
+    "note": "La Gazette n°110 confirme les remises en mairie le 13 décembre 2025 et la remise à domicile aux personnes ne pouvant se déplacer. La Gazette n°109 indique le choix de produits alimentaires dans le cadre de la même campagne. Aucun total n’est donné.",
+    "sources": [
+      {
+        "url": "https://www.apprieu.fr/wp-content/uploads/sites/2/2025/12/gazette-Apprieu-110.pdf#page=7",
+        "title": "Gazette d’Apprieu n° 110, décembre 2025 – février 2026",
+        "publisher": "Commune d’Apprieu",
+        "date": null,
+        "locator": "P. 7 : retour sur le 13 décembre ; n°109 p. 4 : produits du colis et calendrier."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Boulogne-sur-Gesse",
+    "code": "31080",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Boulogne-sur-Gesse",
+    "title": "Colis gourmands de Noël des aînés de Boulogne-sur-Gesse",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Boulogne-sur-Gesse",
+    "note": "La publication de la mairie revient sur la distribution par le CCAS et les visites à domicile. Elle décrit des poches de gâteries, sans donner de quantité.",
+    "sources": [
+      {
+        "url": "https://station.illiwap.com/fr/public/31080fr/actu/les-colis-du-ccas-pour-nos-aines-un-geste-de-reconfort",
+        "title": "Les colis du CCAS pour nos aînés, un geste de réconfort",
+        "publisher": "Commune de Boulogne-sur-Gesse",
+        "date": "2025-12-12",
+        "locator": "Le texte municipal décrit la distribution et les visites."
+      }
+    ],
+    "canalRecherche": "actualité municipale Illiwap"
+  },
+  {
+    "city": "Boulogne-sur-Gesse",
+    "code": "31080",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Boulogne-sur-Gesse",
+    "title": "Colis de Noël des aînés de Boulogne-sur-Gesse",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés bénéficiaires du CCAS de Boulogne-sur-Gesse",
+    "note": "Le reportage de décembre 2018 confirme la remise des colis, préparés avec des produits des commerces locaux, aux bénéficiaires venus au goûter. Aucun nombre de colis indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2018/12/27/2931365-le-ccas-invite-les-aines.html",
+        "title": "Le CCAS invite les aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2018-12-27",
+        "locator": "Le reportage relate les remises et le contenu local."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Montesquieu-Volvestre",
+    "code": "31375",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Montesquieu-Volvestre",
+    "title": "Colis gourmands de Noël des aînés de Montesquieu-Volvestre",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés empêchés ou ne souhaitant pas participer au goûter",
+    "note": "Le reportage confirme que les aînés absents ont pu retirer un colis contenant notamment des compotes, du pâté et des petits gâteaux. Aucun total indiqué ; le goûter est une prestation distincte.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2025/12/10/le-traditionnel-gouter-des-aines-de-la-commune-13101435.php",
+        "title": "Le traditionnel goûter des aînés de la commune",
+        "publisher": "La Dépêche du Midi",
+        "date": "2025-12-10",
+        "locator": "Le reportage de décembre décrit l’opération 2025 et les produits remis."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

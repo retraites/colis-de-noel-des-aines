@@ -1,0 +1,281 @@
+[
+  {
+    "city": "Vézac",
+    "code": "15255",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Vézac",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin de janvier 2023 relate la tournée du CCAS auprès des aînés pour leur apporter des douceurs préparées par trois commerces de bouche.",
+    "sources": [
+      {
+        "url": "https://vezac.fr/fr/media/vezac-bulletin-municipal-2022-n40/#page=14",
+        "title": "Bulletin municipal de janvier 2023, p. 14",
+        "publisher": "Commune de Vézac",
+        "date": null,
+        "locator": "Le bulletin de janvier 2023 relate la tournée du CCAS auprès des aînés pour leur apporter des douceurs préparées par trois commerces de bouche."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Vézac",
+    "code": "15255",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Vézac",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 75 ans et plus",
+    "note": "La semaine précédant Noël 2023, le CCAS a distribué des friandises aux personnes de 75 à 80 ans et un colis gourmand aux plus de 80 ans. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://vezac.fr/uploads/65eeda9157759195896205.pdf#page=15",
+        "title": "Bulletin municipal de février 2024, p. 15",
+        "publisher": "Commune de Vézac",
+        "date": null,
+        "locator": "La semaine précédant Noël 2023, le CCAS a distribué des friandises aux personnes de 75 à 80 ans et un colis gourmand aux plus de 80 ans. Aucun total publié."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Vézac",
+    "code": "15255",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Vézac",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan municipal atteste les colis alimentaires de Noël 2024 distribués par le CCAS, préparés avec des commerces et producteurs locaux. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://vezac.fr/fr/media/vezac-2025-bulletn-n42-vf-web/#page=23",
+        "title": "Bulletin municipal de février 2025, p. 23 et 28",
+        "publisher": "Commune de Vézac",
+        "date": null,
+        "locator": "Le bilan municipal atteste les colis alimentaires de Noël 2024 distribués par le CCAS, préparés avec des commerces et producteurs locaux. Aucun total publié."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Tilh",
+    "code": "40316",
+    "dept": "40",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Tilh",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant assister au repas",
+    "note": "Les vœux municipaux de janvier 2025 confirment la remise en décembre 2024 de colis gourmands aux aînés qui ne pouvaient pas se déplacer pour le repas.",
+    "sources": [
+      {
+        "url": "https://www.tilh.fr/vivre-a-tilh/les-actus-de-tilh/voeux-2025",
+        "title": "Vœux 2025",
+        "publisher": "Commune de Tilh",
+        "date": null,
+        "locator": "Les vœux municipaux de janvier 2025 confirment la remise en décembre 2024 de colis gourmands aux aînés qui ne pouvaient pas se déplacer pour le repas."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Bains",
+    "code": "43018",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Bains",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 68,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 67 ans empêchés le jour du repas",
+    "note": "La mairie décompte 68 colis gourmands remis par les élus, avec notamment des terrines, gâteaux et chocolats.",
+    "sources": [
+      {
+        "url": "https://www.bains43.fr/2021/12/21/distribution-de-colis-aux-aines-de-la-commune-2/",
+        "title": "Distribution de colis aux aînés de la commune",
+        "publisher": "Commune de Bains",
+        "date": "2021-12-21",
+        "locator": "La mairie décompte 68 colis gourmands remis par les élus, avec notamment des terrines, gâteaux et chocolats."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Bains",
+    "code": "43018",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Bains",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 72 ans empêchés le jour du repas",
+    "note": "Les conseillers municipaux ont remis un colis gourmand aux aînés empêchés le jour du repas. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://www.bains43.fr/2022/12/20/distribution-de-colis-aux-aines-de-la-commune-3/",
+        "title": "Distribution de colis aux aînés de la commune",
+        "publisher": "Commune de Bains",
+        "date": "2022-12-20",
+        "locator": "Les conseillers municipaux ont remis un colis gourmand aux aînés empêchés le jour du repas. Aucun total publié."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Bains",
+    "code": "43018",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Bains",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 73 ans empêchés le jour du repas",
+    "note": "Les élus ont remis des colis gourmands aux aînés empêchés. Les produits de toilette prévus pour les résidents d’établissements ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.bains43.fr/2023/12/22/distribution-de-colis-aux-aines-de-la-commune-4/",
+        "title": "Distribution de colis aux aînés de la commune",
+        "publisher": "Commune de Bains",
+        "date": "2023-12-22",
+        "locator": "Les élus ont remis des colis gourmands aux aînés empêchés. Les produits de toilette prévus pour les résidents d’établissements ne sont pas inclus."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Bains",
+    "code": "43018",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Bains",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 74 ans empêchés le jour du repas",
+    "note": "La mairie relate la remise de colis gourmands par les élus aux aînés empêchés le jour du repas. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://www.bains43.fr/2024/12/20/distribution-de-colis-aux-aines-de-la-commune-5/",
+        "title": "Distribution de colis aux aînés de la commune",
+        "publisher": "Commune de Bains",
+        "date": "2024-12-20",
+        "locator": "La mairie relate la remise de colis gourmands par les élus aux aînés empêchés le jour du repas. Aucun total publié."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Bains",
+    "code": "43018",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Bains",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans empêchés le jour du repas",
+    "note": "La mairie relate la remise de colis gourmands par les élus aux aînés empêchés le jour du repas de fin d’année. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://www.bains43.fr/2025/12/23/distribution-de-colis-aux-aines-de-la-commune-6/",
+        "title": "Distribution de colis aux aînés de la commune",
+        "publisher": "Commune de Bains",
+        "date": "2025-12-23",
+        "locator": "La mairie relate la remise de colis gourmands par les élus aux aînés empêchés le jour du repas de fin d’année. Aucun total publié."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

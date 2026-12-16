@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Jolimetz",
+    "code": "59325",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Jolimetz",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Distribution du 19 décembre 2022 ; colis de produits du terroir dont du jus de pomme. Aucun total de colis indiqué.",
+    "sources": [
+      {
+        "url": "https://www.commune-jolimetz.fr/wp-content/uploads/2015/02/Vie-municipale-2023.pdf#page=9",
+        "title": "Vie municipale, bulletin 2023",
+        "publisher": "Commune de Jolimetz",
+        "date": null,
+        "locator": "p. 9, « Le 19 décembre : la distribution des colis aux aînés »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Jolimetz",
+    "code": "59325",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Jolimetz",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan municipal de 2023 présente la distribution de décembre ; la photo du colis montre des produits alimentaires dont des biscuits. Aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://www.commune-jolimetz.fr/wp-content/uploads/2015/02/Commune.pdf#page=13",
+        "title": "Vie municipale, bilan de l’année 2023",
+        "publisher": "Commune de Jolimetz",
+        "date": null,
+        "locator": "p. 14 imprimée, « Le Colis des ainés » et photo du colis"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Jolimetz",
+    "code": "59325",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Jolimetz",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remis le 21 décembre 2024 ; le bulletin indique des produits locaux, sans nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.commune-jolimetz.fr/wp-content/uploads/2015/02/Bulletin-Partie-commune.pdf#page=12",
+        "title": "Vie municipale, bulletin 2025",
+        "publisher": "Commune de Jolimetz",
+        "date": null,
+        "locator": "p. 12, « En décembre : le Téléthon et les colis des aînés »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Marcq-en-Barœul",
+    "code": "59378",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Ville de Marcq-en-Barœul et CCAS",
+    "title": "Colis gourmand de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 2500,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Marcquois de 67 ans et plus ayant fait une demande",
+    "note": "Le bulletin de janvier 2026 confirme près de 2 500 colis offerts à l’espace Serge Charles en décembre 2025, non les 3 175 inscrits cités dans le bilan de mandat. La ville décrit ce dispositif annuel comme un colis de gourmandises.",
+    "sources": [
+      {
+        "url": "https://www.marcq-en-baroeul.org/images/idm/pdf/idm_357_janvier_2026_bd.pdf#page=16",
+        "title": "Images de Marcq n°357",
+        "publisher": "Ville de Marcq-en-Barœul",
+        "date": "2026-01",
+        "locator": "p. 16, « En images »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Les Peintures",
+    "code": "33315",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune des Peintures",
+    "title": "Colis gourmand de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Bilan municipal : 250 aînés ont reçu un colis gourmand à domicile fin 2025 (effectif de personnes). Le colis contenait notamment soupe de poisson, terrine, axoa, truffes et vin de la commune.",
+    "sources": [
+      {
+        "url": "https://www.lespeintures.fr/actualites/781318",
+        "title": "Colis festif",
+        "publisher": "Commune des Peintures",
+        "date": "2026-01-15",
+        "locator": "Bilan municipal, paragraphes 1 et 2"
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

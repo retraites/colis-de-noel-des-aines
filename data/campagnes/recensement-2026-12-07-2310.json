@@ -1,0 +1,506 @@
+[
+  {
+    "city": "Saint-Germain-du-Puch",
+    "code": "33413",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Saint-Germain-du-Puch",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans",
+    "note": "Le bilan cite 120 personnes servies, pas un nombre distinct de paniers.",
+    "sources": [
+      {
+        "url": "https://www.mairie-stgermaindupuch.fr/nos-actions/",
+        "title": "Nos actions 2020, solidarité",
+        "publisher": "Commune de Saint-Germain-du-Puch",
+        "date": null,
+        "locator": "Le bilan de 2020 atteste des paniers de douceurs distribués à domicile en fin d’année."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Paul-de-Varces",
+    "code": "38436",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Paul-de-Varces",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "Le CCAS a remis les coffrets le 15 décembre au Ruban ; la gourde offerte était un complément.",
+    "sources": [
+      {
+        "url": "https://www.saintpauldevarces.fr/uploads/4615/spv18-012023.pdf#page=8",
+        "title": "Au cœur de Saint-Paul n°18, janvier 2023",
+        "publisher": "Commune de Saint-Paul-de-Varces",
+        "date": null,
+        "locator": "Le bulletin décrit et illustre la distribution festive et le coffret de produits alimentaires."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Paul-de-Varces",
+    "code": "38436",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Paul-de-Varces",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village",
+    "note": "90 personnes ont reçu un colis ; pas de décompte séparé des colis.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/isere-sud/2018/12/09/les-aines-du-village-invites-en-mairie-pour-recevoir-leur-colis-de-noel",
+        "title": "Les aînés du village invités en mairie pour recevoir leur colis de Noël",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2018-12-09",
+        "locator": "Le reportage de décembre atteste la remise de colis de gourmandises à la mairie."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Villard-Bonnot",
+    "code": "38547",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Villard-Bonnot",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le 11 décembre, au gymnase Jean-Jaurès et à la salle Désiré-Granet. 577 étaient prévus, pas de total final confirmé.",
+    "sources": [
+      {
+        "url": "https://www.villard-bonnot.fr/cms_viewFile.php?dl=1&idtf=9777&path=VB-Infos-n-96.pdf#page=5",
+        "title": "VB Infos n°96, janvier-février 2022",
+        "publisher": "Commune de Villard-Bonnot",
+        "date": null,
+        "locator": "Le bulletin décrit la remise effective de colis constitués de produits locaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Villard-Bonnot",
+    "code": "38547",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Villard-Bonnot",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remis le 7 décembre, sans total publié dans ce retour.",
+    "sources": [
+      {
+        "url": "https://www.villard-bonnot.fr/cms_viewFile.php?dl=1&idtf=12429&path=VB-Infos-n-111.pdf#page=5",
+        "title": "VB Infos n°111, janvier-février 2025",
+        "publisher": "Commune de Villard-Bonnot",
+        "date": null,
+        "locator": "À la rubrique Colis de Noël 2024, le bulletin atteste la remise de coffrets de produits gourmands."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Villard-Bonnot",
+    "code": "38547",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Villard-Bonnot",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 644,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants inscrits âgés d’au moins 70 ans",
+    "note": "644 remis le 13 décembre ; 26 prévus en EHPAD ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.villard-bonnot.fr/cms_viewFile.php?dl=1&idtf=16215&path=VB-Infos-n-115.pdf#page=5",
+        "title": "VB Infos n°115, novembre-décembre 2025",
+        "publisher": "Commune de Villard-Bonnot",
+        "date": null,
+        "locator": "Le bulletin distingue les remises de ce rendez-vous annuel, dont les éditions précédentes décrivent la nature gourmande, des 670 colis commandés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Longeville-lès-Metz",
+    "code": "57412",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "CCAS de Longeville-lès-Metz",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Ménages dont au moins une personne a 70 ans révolus",
+    "note": "Remises le 13 décembre au Centre Robert Henry et à l’Espace Henri Château.",
+    "sources": [
+      {
+        "url": "https://www.mairie-longeville-les-metz.org/fileadmin/user_upload/longeville/01_Decouvrir_Longeville/Vie_municipale/Bulletin_municipal/2025-12_Longeville_Mag__n_5_.pdf#page=17",
+        "title": "Longeville Mag n°5, décembre 2025",
+        "publisher": "Commune de Longeville-lès-Metz",
+        "date": null,
+        "locator": "Le bulletin confirme la remise du colis festif composé de produits locaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Quesnoy-sur-Deûle",
+    "code": "59482",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Quesnoy-sur-Deûle",
+    "title": "Colis alimentaires de Noël",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants bénéficiaires de l’action de solidarité",
+    "note": "Le rapport confirme la remise à des ménages ; pas de total de colis déduit du nombre de bénéficiaires. L’action associative de cadeaux est distincte.",
+    "sources": [
+      {
+        "url": "https://api.neopse.com/rest/site/files/download/2128855#page=15",
+        "title": "Rapport d’orientation budgétaire 2026 du CCAS, p. 15",
+        "publisher": "CCAS de Quesnoy-sur-Deûle",
+        "date": null,
+        "locator": "Le CCAS atteste les distributions de colis alimentaires de Noël en 2025."
+      }
+    ],
+    "canalRecherche": "rapport public du CCAS"
+  },
+  {
+    "city": "Arfons",
+    "code": "81016",
+    "dept": "81",
+    "region": "Occitanie",
+    "org": "Commune d’Arfons",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "Paniers distribués aux aînés pour les fêtes. Pas de total dans le reportage.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2021/01/03/les-echos-du-plateau-9289887.php",
+        "title": "Les échos du plateau",
+        "publisher": "La Dépêche du Midi",
+        "date": "2021-01-03",
+        "locator": "Le compte rendu des fêtes confirme une remise effectuée par la mairie, distincte du service de repas à domicile."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Château-Renard",
+    "code": "45083",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Château-Renard",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans ne participant pas au repas",
+    "note": "Le magazine indique au moins 268 colis de produits festifs ; pas de total exact repris.",
+    "sources": [
+      {
+        "url": "https://www.chateau-renard.fr/userfile/fichier-telechargement/1769970871-la-grande-vie-de-chateau-janvier-26-7bis.pdf#page=3",
+        "title": "La Grande Vie de Château, n°6, janvier 2026",
+        "publisher": "Commune de Château-Renard",
+        "date": null,
+        "locator": "Le bulletin décrit les remises effectuées et détaille le menu de fête des colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Boissettes",
+    "code": "77038",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Boissettes",
+    "title": "Colis gourmands de Noël des aînés remis lors des vœux",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 57,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 70 ans",
+    "note": "La remise a lieu lors des vœux du 11 janvier ; les chèques offerts aux enfants constituent une action distincte. Le CCAS qualifie explicitement cette remise annuelle de janvier de colis de Noël.",
+    "sources": [
+      {
+        "url": "https://boissettes.fr/sites/boissettes.fr/files/media/downloads/boissette-n129-site.pdf#page=4",
+        "title": "La Boissette n°129, p. 4",
+        "publisher": "Commune de Boissettes",
+        "date": null,
+        "locator": "Le bulletin communal indique précisément les 57 colis gourmands remis."
+      },
+      {
+        "url": "https://www.boissettes.fr/fr/ccas",
+        "title": "Le colis de Noël, page du CCAS",
+        "publisher": "Commune de Boissettes",
+        "date": null,
+        "locator": "Rubrique officielle : colis gourmand pour les personnes âgées de 70 ans et plus, distribué chaque année lors des vœux en janvier."
+      }
+    ],
+    "canalRecherche": "bulletin municipal",
+    "id": "77038-2026-colis-gourmands-des-vux-aux-aines"
+  },
+  {
+    "city": "Villard-Bonnot",
+    "code": "38547",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Villard-Bonnot",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Coffrets remis le 12 décembre 2020. Les 570 annoncés en amont ne sont pas un bilan final.",
+    "sources": [
+      {
+        "url": "https://www.villard-bonnot.fr/cms_viewFile.php?dl=1&idtf=9762&path=VB-Infos-n-91.pdf#page=5",
+        "title": "VB Infos n°91, janvier-février 2021",
+        "publisher": "Commune de Villard-Bonnot",
+        "date": null,
+        "locator": "Le bulletin confirme a posteriori la remise des coffrets gastronomiques par le CCAS et les élus."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Le Pian-sur-Garonne",
+    "code": "33323",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune du Pian-sur-Garonne",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 150,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 65 ans et plus optant pour le colis",
+    "note": "Près de 150 colis de produits locaux ont été portés à domicile le 16 décembre 2023 ; le repas a eu lieu séparément en janvier.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/fc2c9e763285758ac11ee979aba763e8",
+        "title": "Bulletin municipal de début 2024",
+        "publisher": "Commune du Pian-sur-Garonne",
+        "date": null,
+        "locator": "Le bulletin rapporte les livraisons effectuées, donne leur ordre de grandeur et décrit le contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal reproduit"
+  },
+  {
+    "city": "Le Pian-sur-Garonne",
+    "code": "33323",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune du Pian-sur-Garonne",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés optant pour le colis",
+    "note": "Remis le 14 décembre 2024, sans total publié dans ce retour. Le repas distinct de janvier 2025 compte 86 aînés inscrits.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/f24fa1b9fc8b2bb5763ec806470a0cf6",
+        "title": "Bulletin municipal de début 2025",
+        "publisher": "Commune du Pian-sur-Garonne",
+        "date": null,
+        "locator": "Le bulletin rapporte les remises effectuées en décembre et décrit le menu des colis locaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal reproduit"
+  },
+  {
+    "city": "Tarbes",
+    "code": "65440",
+    "dept": "65",
+    "region": "Occitanie",
+    "org": "Ville et CCAS de Tarbes",
+    "title": "Paniers gourmands de Noël de l’épicerie solidaire",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles accompagnées par l’épicerie sociale",
+    "note": "Les 180 familles annoncées sont celles de l’épicerie, pas un nombre de paniers. L’action comprend d’autres cadeaux.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2024/12/26/noel-a-lepicerie-solidaire-la-fete-pour-180-familles-a-tarbes-12414500.php",
+        "title": "Noël à l’Épicerie Solidaire : la fête pour 180 familles à Tarbes",
+        "publisher": "La Dépêche du Midi",
+        "date": "2024-12-26",
+        "locator": "Le compte rendu confirme que des paniers gourmands de la mairie ont été remis aux parents à l’occasion de la fête."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Tarbes",
+    "code": "65440",
+    "dept": "65",
+    "region": "Occitanie",
+    "org": "Ville et CCAS de Tarbes",
+    "title": "Paniers gourmands de Noël de l’épicerie solidaire",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles accompagnées par l’épicerie sociale",
+    "note": "Les 180 familles annoncées sont celles de l’épicerie, pas un nombre de paniers. L’action comprend d’autres cadeaux.",
+    "sources": [
+      {
+        "url": "https://www.nrpyrenees.fr/2025/12/18/noel-solidaire-pour-180-familles-a-lepicerie-sociale-13117545.php",
+        "title": "Noël solidaire pour 180 familles à l’épicerie sociale",
+        "publisher": "La Nouvelle République des Pyrénées",
+        "date": "2025-12-18",
+        "locator": "Le reportage de décembre 2025 atteste les paniers gourmands remis aux parents lors de la fête organisée à l’épicerie du CCAS."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

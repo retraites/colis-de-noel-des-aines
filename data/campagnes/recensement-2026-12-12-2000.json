@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Marcel",
+    "code": "71445",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Saint-Marcel",
+    "title": "Corbeilles gourmandes de Noël des aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans",
+    "note": "Le reportage confirme les corbeilles de confitures, de pain d’épices, de terrines et d’autres produits, sans décompte des remises.",
+    "sources": [
+      {
+        "url": "https://www.info-chalon.com/articles/2014/12/14/10420/au-service-des-personnes-agees/",
+        "title": "Au service des personnes âgées",
+        "publisher": "Info-Chalon",
+        "date": "2014-12-14",
+        "locator": "L’article atteste la distribution organisée par le CCAS et détaille les produits alimentaires."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Pujols",
+    "code": "47215",
+    "dept": "47",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Pujols",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2011,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Le reportage relate une remise pendant la tournée municipale de Noël. Environ 400 personnes étaient attributaires, sans total final de colis remis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2011/12/22/1245544-pujols-marie-jeanne-hernandez-une-femme-formidable.html",
+        "title": "Marie-Jeanne Hernandez : une femme formidable !",
+        "publisher": "La Dépêche du Midi",
+        "date": "2011-12-22",
+        "locator": "Le reportage sur une remise à Pujols en Lot-et-Garonne décrit la tournée et la nature gourmande des colis."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Moustier",
+    "code": "47194",
+    "dept": "47",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Moustier",
+    "title": "Colis de douceurs de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin municipal de janvier 2024 confirme la distribution de colis garnis de douceurs à Noël 2023. Les 44 enfants de l’école ne sont pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.moustier.fr/bulletin-municipal/1-janvier-2024.pdf#page=4",
+        "title": "Le Petit Moustérien, janvier 2024, p. 4",
+        "publisher": "Commune de Moustier",
+        "date": null,
+        "locator": "Le mot du maire confirme les remises aux aînés et la nature des colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Cour-et-Buis",
+    "code": "38134",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Cour-et-Buis",
+    "title": "Colis de douceurs des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant assister au repas",
+    "note": "Le CCAS a livré des colis de douceurs à l’automne 2022 aux aînés qui ne pouvaient venir au repas. Il s’agit d’une opération d’automne, pas d’une distribution de Noël datée.",
+    "sources": [
+      {
+        "url": "https://www.couretbuis.fr/file-fetch/205-cour_et_buis_bulletin_web.pdf#page=15",
+        "title": "Bulletin municipal, bilan 2022, p. 15",
+        "publisher": "Commune de Cour-et-Buis",
+        "date": null,
+        "locator": "Le bilan du CCAS décrit les remises et le contenu gourmand."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Tarnos",
+    "code": "40312",
+    "dept": "40",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Ville de Tarnos",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 2400,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Retraités tarnosiens",
+    "note": "Les élus, agents et bénévoles ont effectivement remis 2 400 colis gourmands aux retraités avant Noël 2023. Le numéro est celui de janvier 2024, malgré le chemin de mise en ligne ultérieur.",
+    "sources": [
+      {
+        "url": "https://www.ville-tarnos.fr/wp-content/uploads/2025/07/tc_217_janvier_24.pdf#page=5",
+        "title": "Tarnos Contact n° 217, janvier 2024, p. 5",
+        "publisher": "Ville de Tarnos",
+        "date": null,
+        "locator": "Le retour en images chiffre le nombre de colis gourmands remis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

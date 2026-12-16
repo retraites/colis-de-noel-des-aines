@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Jouques",
+    "code": "13048",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Jouques",
+    "title": "Chocolats de Noël à l’EHPAD",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de l’EHPAD de Jouques",
+    "note": "Le procès-verbal de décembre confirme la remise de chocolats à l’EHPAD. Cette opération est distincte des colis généraux de la mairie et des livraisons départementales, encore non programmées à cette date.",
+    "sources": [
+      {
+        "url": "https://www.jouques.fr/wp-content/uploads/2024/01/PV-CM-du-18-12-2025-pour-le-site.pdf#page=7",
+        "title": "Conseil municipal du 18 décembre 2025, questions diverses",
+        "publisher": "Commune de Jouques",
+        "date": "2025-12-18",
+        "locator": "Le procès-verbal fait le bilan de la distribution des chocolats à l’EHPAD et rapporte les remerciements adressés au CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Mandelieu-la-Napoule",
+    "code": "06079",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Mandelieu-la-Napoule",
+    "title": "Ballotins de chocolats de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 955,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Mandelieu-la-Napoule, à domicile et en établissement",
+    "note": "Le bilan confirme 955 ballotins de chocolats. Les 635 autres colis et les parfums offerts en complément ne sont pas inclus dans ce chiffre.",
+    "sources": [
+      {
+        "url": "https://www.mandelieu.fr/cms_viewFile.php?idtf=134579&path=MLN-Janiver-2022.pdf#page=26",
+        "title": "Magazine municipal de janvier 2022, distribution de Noël",
+        "publisher": "Commune de Mandelieu-la-Napoule",
+        "date": null,
+        "locator": "Le bilan de janvier situe les distributions au mois de décembre 2021 et distingue 955 ballotins de chocolats effectivement distribués."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Mandelieu-la-Napoule",
+    "code": "06079",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Ville et CCAS de Mandelieu-la-Napoule",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 635,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de plus de 75 ans disposant de faibles revenus",
+    "note": "635 colis gourmands remis, notamment avec du foie gras. Plus de mille boîtes de chocolats ont été distribuées séparément ou en complément et ne sont pas additionnées.",
+    "sources": [
+      {
+        "url": "https://www.mandelieu.fr/epublications/15942-toutes-les-publications.htm?download=1780#page=30",
+        "title": "Magazine municipal, Des colis de Noël aux anciens",
+        "publisher": "Commune de Mandelieu-la-Napoule",
+        "date": null,
+        "locator": "Le magazine rapporte les remises commencées la semaine du 5 décembre 2022 et fait le bilan de 635 colis effectivement distribués."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Martin-d'Uriage",
+    "code": "38422",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Martin-d’Uriage",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans ayant choisi le colis",
+    "note": "Les remises effectives se sont déroulées pendant deux jours en décembre 2021. Aucun total confirmé dans la partie accessible.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2021/12/19/des-colis-gourmands-ont-ete-distribues-aux-seniors",
+        "title": "Des colis gourmands ont été distribués aux seniors",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2021-12-19",
+        "locator": "Le reportage décrit la succession des retraits pendant deux jours et attribue les colis gourmands au CCAS."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Scientrier",
+    "code": "74262",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Scientrier",
+    "title": "Paniers gourmands de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Scientrier",
+    "note": "La distribution remplace la journée des anciens annulée en raison du contexte sanitaire. Aucun total n’est fourni dans la partie accessible.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2021/12/19/des-paniers-gourmands-ont-ete-distribues-aux-aines-de-la-ville",
+        "title": "Des paniers gourmands ont été distribués aux aînés de la ville",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2021-12-19",
+        "locator": "Le titre et la légende de la photographie fournie par la mairie établissent la distribution de paniers gourmands en remplacement de la journée des anciens."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

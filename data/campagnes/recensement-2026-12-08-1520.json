@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Bois-de-Céné",
+    "code": "85024",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Bois-de-Céné",
+    "title": "Paniers garnis de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 80,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans",
+    "note": "Paniers apportés au domicile des aînés en décembre 2023.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/124950f016c060ebcdfba43ab053746b",
+        "title": "Bulletin municipal 2024, Accompagner nos aînés",
+        "publisher": "Commune de Bois-de-Céné",
+        "date": "2024",
+        "locator": "Le bilan du CCAS confirme la distribution à domicile de 80 paniers garnis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Vaudeurs",
+    "code": "89432",
+    "dept": "89",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Vaudeurs",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Environ 50 remis le 13 décembre, puis d’autres en mairie ou à domicile. Aucun total final n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.vaudeurs.com/userfile/fichier-telechargement/1709711981-LA-GAZETTE-14.pdf#page=9",
+        "title": "La Gazette de Vaudeurs, no 14, p. 9",
+        "publisher": "Commune de Vaudeurs",
+        "date": "2024",
+        "locator": "Le bulletin décrit les remises effectives et illustre les produits alimentaires dans les coffrets simples et doubles."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Bourg-en-Bresse",
+    "code": "01053",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville de Bourg-en-Bresse",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le magazine indique 1 270 seniors ayant reçu un coffret, distincts des 776 participants au banquet. Il exprime le bilan en bénéficiaires.",
+    "sources": [
+      {
+        "url": "https://www.grandbourg.fr/uploads/Document/59/30213_640_C-est-a-Bourg-n-286-jan-fev-2025-La-renaissance-de-Notre-Dame.pdf#page=13",
+        "title": "C’est à Bourg, no 286, janvier-février 2025, Noël gourmand",
+        "publisher": "Ville de Bourg-en-Bresse",
+        "date": "2025-01",
+        "locator": "Le magazine de la ville confirme les coffrets effectivement remis pour les fêtes de fin d’année 2024."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Creney-près-Troyes",
+    "code": "10115",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Creney-près-Troyes",
+    "title": "Paniers garnis de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 308,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le 4 décembre, 170 colis pour couples et 138 individuels ont été remis à la salle des fêtes.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/0ec49256e5359e4bc0d27747e48bde51",
+        "title": "Vivre à Creney, janvier 2026, CCAS",
+        "publisher": "Commune de Creney-près-Troyes",
+        "date": "2026-01",
+        "locator": "Le bulletin confirme la distribution de 308 paniers de produits régionaux et de gourmandises."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Herlies",
+    "code": "59303",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune d’Herlies",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La mairie indique plus de 220 colis distribués, composés principalement de produits de commerces locaux. Le total exact n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.herlies.fr/actualites/764640",
+        "title": "Herlies fête Noël 2025 : le colis des aînés",
+        "publisher": "Commune d’Herlies",
+        "date": "2025-12-14",
+        "locator": "Le bilan communal atteste les remises par les élus, aidés par les conseils d’enfants et de jeunes."
+      }
+    ],
+    "canalRecherche": "Site municipal"
+  }
+]

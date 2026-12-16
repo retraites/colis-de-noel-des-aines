@@ -1,0 +1,40 @@
+[
+  {
+    "city": "Osny",
+    "code": "95476",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "CCAS d’Osny",
+    "title": "Colis de douceurs de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Osny.",
+    "note": "Le bulletin municipal de janvier 2022 confirme que les aînés ont reçu leur colis de Noël le 16 décembre 2021. L’annonce de la même remise précise que le CCAS proposait un colis salé ou sucré. Ni le nombre remis ni la composition détaillée ne sont indiqués.",
+    "sources": [
+      {
+        "url": "https://osny.fr/sites/osny/files/document/infOsny_NEW_141_janvier-IMP-2-bd.pdf#page=29",
+        "title": "inf’Osny n° 141, Noël féerique à Osny",
+        "publisher": "Ville d’Osny",
+        "date": null,
+        "locator": "Janvier 2022, page 29."
+      },
+      {
+        "url": "https://osny.fr/sites/osny/files/document/infOsny_139_sept.pdf#page=14",
+        "title": "inf’Osny n° 139, Pour recevoir votre colis de Noël",
+        "publisher": "Ville d’Osny",
+        "date": null,
+        "locator": "Septembre 2021, page 14 ; annonce du même retrait."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

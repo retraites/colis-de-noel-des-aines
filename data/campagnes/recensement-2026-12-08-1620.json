@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Noidans-lès-Vesoul",
+    "code": "70388",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Noidans-lès-Vesoul",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Remise constatée à la résidence Villa’Generation. Les 250 colis mentionnés sont le volume prévu ; total final non indiqué.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2020/12/23/le-colis-des-aines-apporte-par-le-pere-noel",
+        "title": "Le colis des aînés apporté par le père Noël",
+        "publisher": "L’Est Républicain",
+        "date": "2020-12-23",
+        "locator": "Le reportage relate une distribution aux aînés organisée par la municipalité et décrit les produits locaux et le foie gras."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Batzendorf",
+    "code": "67023",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Batzendorf",
+    "title": "Paniers gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 100,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Environ une centaine de paniers de produits locaux distribués le 12 décembre selon la légende du reportage.",
+    "sources": [
+      {
+        "url": "https://www.dna.fr/culture-loisirs/2020/12/14/des-paniers-gourmands-pour-les-aines",
+        "title": "Des paniers gourmands pour les aînés",
+        "publisher": "Dernières Nouvelles d’Alsace",
+        "date": "2020-12-14",
+        "locator": "Le reportage confirme la remise effective de produits locaux et mentionne l’équipe municipale et le CCAS."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Kaltenhouse",
+    "code": "67230",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Kaltenhouse",
+    "title": "Paniers gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 174,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Distribution en remplacement de la traditionnelle fête des aînés annulée pour raison sanitaire.",
+    "sources": [
+      {
+        "url": "https://www.dna.fr/culture-loisirs/2020/12/24/174-paniers-gourmands-ont-ete-distribues",
+        "title": "174 paniers gourmands ont été distribués",
+        "publisher": "Dernières Nouvelles d’Alsace",
+        "date": "2020-12-24",
+        "locator": "Le titre atteste la distribution et sa quantité, le texte identifie les organisateurs de l’action des aînés."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Saint-Martin-du-Mont",
+    "code": "01374",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Martin-du-Mont",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 173,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Distribution du 19 décembre dans la commune de l’Ain ; le reportage situe une remise au hameau de Salles.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2020/12/21/173-colis-distribues-aux-seniors",
+        "title": "173 colis distribués aux seniors",
+        "publisher": "Le Progrès",
+        "date": "2020-12-21",
+        "locator": "L’article indique 173 remises, identifie le CCAS et précise la nature gourmande des colis."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Saint-Martin-du-Mont",
+    "code": "01374",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Martin-du-Mont",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Des remises sont constatées le 16 décembre à Confranchette-le-Bas, dans l’Ain. Les 52 annoncés ne constituent pas un total final.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2021/12/17/ccas-52-colis-seront-distribues-cette-annee",
+        "title": "CCAS : 52 colis seront distribués cette année",
+        "publisher": "Le Progrès",
+        "date": "2021-12-17",
+        "locator": "La légende et l’introduction confirment les premières remises de colis gourmands par les élus et le CCAS."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

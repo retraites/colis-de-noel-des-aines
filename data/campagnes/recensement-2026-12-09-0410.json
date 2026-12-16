@@ -1,0 +1,157 @@
+[
+  {
+    "city": "La Châtre-Langlin",
+    "code": "36047",
+    "dept": "36",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de La Châtre-Langlin",
+    "title": "Colis gourmands des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants inscrits âgés de 70 ans ou plus n’ayant pu se rendre au repas et résidents en EHPAD.",
+    "note": "Les 71 personnes mentionnées ont assisté au repas du 16 novembre ; le nombre de colis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://fliphtml5.com/ttwhb/nyni/BULLETIN_MUNICIPAL_2024/",
+        "title": "Le Castelvicontois n° 3, rétrospective 2024",
+        "publisher": "Commune de La Châtre-Langlin",
+        "date": null,
+        "locator": "p. 19, le CCAS confirme la remise aux personnes empêchées et aux résidents en EHPAD."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Port-Sainte-Marie",
+    "code": "47210",
+    "dept": "47",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Port-Sainte-Marie",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 132,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus.",
+    "note": "Livraison à domicile par l’équipe municipale. Les trois corbeilles de douceurs pour l’EHPAD sont distinctes.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/fa06957bcf184416ef28592be3fdeb56",
+        "title": "L’Écho portais, janvier 2026",
+        "publisher": "Commune de Port-Sainte-Marie",
+        "date": null,
+        "locator": "p. 13, retour sur les livraisons à domicile de Noël 2025."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Port-Sainte-Marie",
+    "code": "47210",
+    "dept": "47",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Port-Sainte-Marie",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bulletin relate aussi la remise de paniers garnis aux résidents de l’EHPAD ; aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://www.portsaintemarie.fr/wp-content/uploads/2024/12/PSM-ECHOPORTAIS-JANV2022.pdf#page=4",
+        "title": "L’Écho portais, janvier 2022",
+        "publisher": "Commune de Port-Sainte-Marie",
+        "date": null,
+        "locator": "p. 4, la commune indique avoir reconduit la remise de colis gourmands."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Sainte-Anne-sur-Gervonde",
+    "code": "38358",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Sainte-Anne-sur-Gervonde",
+    "title": "Paniers garnis des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 15,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 75 ans et plus n’ayant pas participé au repas.",
+    "note": "Remise quelques jours après le repas du 4 décembre 2019. Les 48 convives sont distincts.",
+    "sources": [
+      {
+        "url": "https://sainte-anne-sur-gervonde.fr/wp-content/uploads/2020/02/BM-2019.pdf#page=9",
+        "title": "Regards sur Sainte-Anne 2019, bulletin n° 36",
+        "publisher": "Commune de Sainte-Anne-sur-Gervonde",
+        "date": null,
+        "locator": "p. 9, bilan du CCAS : 15 paniers garnis distribués."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Blaise",
+    "code": "74228",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Blaise",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Saint-Blaise en Haute-Savoie.",
+    "note": "Remise avant Noël. Le compte rendu cite les paniers garnis de la Maison du Salève, dont le bulletin de Présilly de l’automne 2021 confirme la nature alimentaire. Quantité non indiquée.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/fc98243a7a52bd55329ae74336c52efd",
+        "title": "Compte rendu du conseil municipal du 24 janvier 2022",
+        "publisher": "Commune de Saint-Blaise",
+        "date": "2022-01-24",
+        "locator": "Rubrique CCAS, confirme la distribution avant Noël 2021."
+      }
+    ],
+    "canalRecherche": "Compte rendu municipal"
+  }
+]

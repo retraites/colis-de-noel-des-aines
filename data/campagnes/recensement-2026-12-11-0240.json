@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Dampierre",
+    "code": "39190",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Mairie de Dampierre",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le bulletin communal décrit les tournées de décembre 2022, dont les remises au foyer-logement le 22 décembre. Les colis contenaient des produits du terroir. Près de 150 colis ont été composés ; le nombre effectivement remis n’est pas isolé.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/11828/2024/bulletin_73_v3.pdf#page=10",
+        "title": "Bulletin municipal n°73, janvier 2024",
+        "publisher": "Commune de Dampierre",
+        "date": null,
+        "locator": "Double page 18–19, récit daté des distributions 2022"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Gallardon",
+    "code": "28168",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Gallardon",
+    "title": "Colis de l’aide alimentaire du CCAS",
+    "year": 2018,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 21,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes accompagnées par le CCAS",
+    "note": "Le bilan communal recense 21 colis de produits secs distribués en 2018. La Banque Alimentaire de Chartres fournissait les denrées ; les 22 bons alimentaires font l’objet d’un décompte distinct.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/66ae183678fc4e53d20ed327cfb20da7",
+        "title": "Bulletin municipal 2019, bilan du CCAS",
+        "publisher": "Commune de Gallardon",
+        "date": null,
+        "locator": "Rubrique « Les aides alimentaires », bilan du CCAS"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Quincieux",
+    "code": "69163",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Quincieux",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne participant pas au repas",
+    "note": "Le magazine municipal confirme une remise avant Noël de colis de produits locaux. Le CCAS et le conseil municipal des enfants en ont préparé 138 ; le nombre effectivement remis n’est pas détaillé. Les 165 convives du repas sont un décompte séparé.",
+    "sources": [
+      {
+        "url": "https://www.quincieux.fr/wp-content/uploads/2026/01/2026-01-INFOMAIRIE-JANV-26-PROD-HD-1.pdf#page=11",
+        "title": "InfoMairie n°25, janvier 2026",
+        "publisher": "Commune de Quincieux",
+        "date": null,
+        "locator": "Page 11, récit de la remise de Noël 2025 et pictogramme « colis préparés »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Prix-lès-Mézières",
+    "code": "08346",
+    "dept": "08",
+    "region": "Grand Est",
+    "org": "Mairie de Prix-lès-Mézières",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 140,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 70 ans et plus",
+    "note": "Le bulletin indique que l’équipe municipale a distribué 140 colis gourmands aux aînés n’ayant pas pu participer au repas initialement prévu le 12 décembre 2021.",
+    "sources": [
+      {
+        "url": "https://www.prix-les-mezieres.fr/sites/default/files/telechargement/pirisien_mag_0.pdf#page=10",
+        "title": "Le Pirisien Mag, bulletin municipal",
+        "publisher": "Commune de Prix-lès-Mézières",
+        "date": null,
+        "locator": "Page 10, bilan des remises et photo des colis"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Gallardon",
+    "code": "28168",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Gallardon",
+    "title": "Colis de l’aide alimentaire du CCAS",
+    "year": 2017,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 29,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes accompagnées par le CCAS",
+    "note": "Le bilan du CCAS indique 29 colis de produits secs distribués en 2017, avec des denrées fournies par la Banque Alimentaire de Chartres. Les 17 bons alimentaires et les commandes de colis de Noël figurent sur des lignes distinctes.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/19597d7d0cca35fa2f5ada2f3c38ef57",
+        "title": "Bulletin municipal 2018, bilan du CCAS",
+        "publisher": "Commune de Gallardon",
+        "date": null,
+        "locator": "Page 16, rubrique « Les aides alimentaires »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Carantec",
+    "code": "29023",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Carantec",
+    "title": "Distributions régulières de colis alimentaires",
+    "year": 2025,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes en difficulté",
+    "note": "La page du CCAS, datée du 4 novembre 2025, décrit des colis alimentaires remis deux fois par mois. La collecte qui permet de les préparer est distincte ; ni le nombre de paniers ni celui des familles n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ville-carantec.com/vie-quotidienne/social-et-solidarite/centre-communal-daction-sociale",
+        "title": "Centre Communal d’Action Sociale, Banque alimentaire",
+        "publisher": "Commune de Carantec",
+        "date": "2025-11-04",
+        "locator": "Rubrique Banque alimentaire et date de mise à jour qui suit les aides."
+      }
+    ],
+    "canalRecherche": "Site municipal"
+  },
+  {
+    "city": "Bouchemaine",
+    "code": "49035",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Bouchemaine",
+    "title": "Distributions régulières de colis alimentaires",
+    "year": 2025,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes aux revenus modestes",
+    "note": "Le magazine d’avril 2025 décrit des distributions alimentaires le mercredi, tous les quinze jours. Les colis rassemblent des denrées de la Banque alimentaire et des compléments du CCAS et de producteurs locaux. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ville-bouchemaine.fr/medias/2025/04/49080-38-avril-2025-web.pdf#page=17",
+        "title": "49.080 no 38, La distribution alimentaire",
+        "publisher": "Commune de Bouchemaine",
+        "date": "2025-04",
+        "locator": "Page 17, dispositif en cours, fréquence et composition."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Vallon-Pont-d'Arc",
+    "code": "07330",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Vallon-Pont-d’Arc",
+    "title": "Colis gourmands des aînés absents au repas",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés empêchés d’assister au repas",
+    "note": "Le magazine confirme que les absents du repas du 9 décembre 2017 ont reçu un colis gourmand. La quantité distribuée n’est pas donnée.",
+    "sources": [
+      {
+        "url": "https://www.mairie-vallon.com/uploads/documents/vallon-mag-2018-FR-79.pdf?1761063190=#page=8",
+        "title": "Vallon Magazine no 5, Repas des aînés",
+        "publisher": "Commune de Vallon-Pont-d’Arc",
+        "date": "2018",
+        "locator": "Page 8, remise aux absents du repas des aînés de décembre 2017."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Domont",
+    "code": "95199",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Commune de Domont",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de 65 ans et plus inscrits",
+    "note": "Le bulletin municipal de décembre 2016 confirme la remise du 7 décembre, avec des chocolats et colis gourmands. Quantité non indiquée.",
+    "sources": [
+      {
+        "url": "https://www.domont.fr/content/download/976/8769/file/12%2B-%2Bd%C3%A9cembre%2B2016.pdf#page=2",
+        "title": "Le Domontois no 222, décembre 2016",
+        "publisher": "Commune de Domont",
+        "date": "2016-12",
+        "locator": "Page 2, distribution du 7 décembre organisée par la municipalité."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Tullins",
+    "code": "38517",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Tullins",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune de 70 ans et plus",
+    "note": "Le reportage de décembre 2020 décrit les remises effectuées le jeudi 17 à la salle des fêtes. Le chiffre de 550 figure dans le titre ; le texte accessible ne permet pas de confirmer le total final remis.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2020/12/19/550-paniers-gourmands-aux-aines",
+        "title": "550 paniers gourmands aux aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-19",
+        "locator": "Légendes et début du reportage confirmant la remise du jeudi."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

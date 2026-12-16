@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Chevilly",
+    "code": "45093",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Chevilly",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans et résidents des établissements visités",
+    "note": "Le bulletin indique 237 habitants pour l’assortiment et une remise distincte de douceurs dans deux établissements, sans total exact des colis.",
+    "sources": [
+      {
+        "url": "https://www.chevilly.fr/userfile/fichier-telechargement/1768897892-Chevilly-infos-Janvier-2026.pdf#page=12",
+        "title": "Chevilly Infos n° 16",
+        "publisher": "Commune de Chevilly",
+        "date": "2026-01",
+        "locator": "p. 12, retour sur la distribution de décembre 2025 et composition des assortiments."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Chevilly",
+    "code": "45093",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Chevilly",
+    "title": "Colis du repas de fête des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 200,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Le chiffre concerne les livraisons à domicile. Les friandises remises en EHPAD sont mentionnées séparément, sans quantité.",
+    "sources": [
+      {
+        "url": "https://www.chevilly.fr/userfile/fichier-telechargement/1684231237-i0w6c210n88bws1.pdf#page=8",
+        "title": "Chevilly Infos n° 7",
+        "publisher": "Commune de Chevilly",
+        "date": "2023-01",
+        "locator": "Retour en images : distribution de colis du repas de fête en décembre 2022."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Chevilly",
+    "code": "45093",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Chevilly",
+    "title": "Pochettes de friandises de Noël à l’EHPAD",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 86,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de l’EHPAD",
+    "note": "Le chiffrage se limite aux pochettes de friandises remises à l’EHPAD. Les 115 colis individuels et 50 colis pour couples sont donnés comme confectionnés, pas comme distribués.",
+    "sources": [
+      {
+        "url": "https://www.chevilly.fr/userfile/fichier-telechargement/1705495264-Calameo-CHEVILLY-INFOS-N10.pdf#page=16",
+        "title": "Chevilly Infos n° 10",
+        "publisher": "Commune de Chevilly",
+        "date": "2024-01",
+        "locator": "Article Colis de Noël : pochettes de friandises effectivement remises à l’EHPAD."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Artenay",
+    "code": "45008",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "Commune d’Artenay",
+    "title": "Paniers de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 185,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Près de 185 paniers, composés avec les commerçants locaux. Ne comprend pas la collecte pour la Banque alimentaire.",
+    "sources": [
+      {
+        "url": "https://www.ville-artenay.fr/wp-content/uploads/2021/01/Le-Petit-Artenaysien-N%C2%B03-BAT.pdf#page=9",
+        "title": "Le Petit Artenaysien n° 3",
+        "publisher": "Commune d’Artenay",
+        "date": "2021-01",
+        "locator": "Rétrospective p. 9 : distribution des colis de Noël et fournisseurs alimentaires."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Is-sur-Tille",
+    "code": "21317",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune d’Is-sur-Tille",
+    "title": "Colis avec gourmandises à l’EHPAD",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents issois de l’EHPAD",
+    "note": "Vingt-quatre résidents ont reçu un colis mixte le 30 janvier. Les plateaux-repas, bons et repas dansant ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://is-sur-tille.fr/sortir/evenements/retour-sur-lactualite/retour-week-end-des-aines.html",
+        "title": "Retour week-end des aînés",
+        "publisher": "Commune d’Is-sur-Tille",
+        "date": "2026-02-03",
+        "locator": "Dernier paragraphe : remise effective de colis contenant des gourmandises aux résidents de l’EHPAD."
+      }
+    ],
+    "canalRecherche": "Site communal"
+  }
+]

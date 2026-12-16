@@ -1,0 +1,188 @@
+[
+  {
+    "city": "Franconville",
+    "code": "95252",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "CCAS de Franconville",
+    "title": "Paniers gourmands de Noël des seniors",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1917,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "Les 24 et 25 novembre 2023, 1 370 colis individuels et 547 colis pour les couples ont été remis au centre socioculturel de l’Épine-Guyon. Les 618 participants au repas de Noël constituent un autre décompte.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/8127895151cac19ed03409fd2ccdd4b7",
+        "title": "Rapport d’activité 2023, dossier FSRIF, rubrique CCAS",
+        "publisher": "Commune de Franconville",
+        "date": "2024",
+        "locator": "Le bilan municipal donne la date de remise, le total des colis et sa ventilation."
+      }
+    ],
+    "canalRecherche": "Document municipal"
+  },
+  {
+    "city": "La Chapelle-Saint-Luc",
+    "code": "10081",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "Centre municipal d’action sociale de La Chapelle-Saint-Luc",
+    "title": "Colis alimentaires d’urgence de l’épicerie sociale",
+    "year": 2020,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 90,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers accompagnés par l’épicerie sociale",
+    "note": "Le bilan de l’épicerie sociale indique 90 colis d’urgence distribués en 2020. Les 78 familles accompagnées ne sont pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/daee21f7e3fd14923ef100abf64caa9b",
+        "title": "Rapport municipal 2020, volet aides alimentaires et épicerie sociale",
+        "publisher": "Commune de La Chapelle-Saint-Luc",
+        "date": "2021-09",
+        "locator": "Le rapport annuel distingue les colis d’urgence effectivement remis des dossiers d’aide alimentaire et des familles suivies."
+      }
+    ],
+    "canalRecherche": "Document municipal"
+  },
+  {
+    "city": "Pabu",
+    "code": "22161",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "CCAS de Pabu",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2011,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 170,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Octogénaires de la commune",
+    "note": "170 colis de Noël sous forme de paniers garnis ont été remis, dont 29 en résidence pour personnes âgées.",
+    "sources": [
+      {
+        "url": "https://www.ville-pabu.fr/wp-content/uploads/2020/02/Pabu-Infos-N33.pdf#page=11",
+        "title": "Pabu Infos n° 33, janvier 2012, p. 11",
+        "publisher": "Commune de Pabu",
+        "date": "2012-01",
+        "locator": "Le bulletin relate les visites de décembre 2011 et le total des colis effectivement distribués."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Châteauneuf-du-Rhône",
+    "code": "26085",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Châteauneuf-du-Rhône",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 314,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants à partir de 65 ans",
+    "note": "154 colis individuels et 160 colis pour les couples ont été remis par la municipalité, le CCAS et les bénévoles.",
+    "sources": [
+      {
+        "url": "https://www.chateauneufdurhone.fr/wp-content/uploads/2025/02/PDF-JANVIER-2025.pdf#page=13",
+        "title": "Bulletin municipal n° 10, janvier 2025, p. 13",
+        "publisher": "Commune de Châteauneuf-du-Rhône",
+        "date": "2025-01",
+        "locator": "La rubrique Seniors indique le nombre exact de colis remis et décrit leur contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Mouans-Sartoux",
+    "code": "06084",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS et service alimentation de Mouans-Sartoux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 200,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors non imposables",
+    "note": "Près de 200 colis composés notamment de produits locaux ont été distribués. Aucun total exact publié.",
+    "sources": [
+      {
+        "url": "https://www.mouans-sartoux.net/wp-content/uploads/2025/04/LFP_62_2025_03-04_WEB.pdf#page=7",
+        "title": "Les Faits Papillon n° 62, mars–avril 2025",
+        "publisher": "Commune de Mouans-Sartoux",
+        "date": "2025-03",
+        "locator": "Le bulletin du printemps 2025 revient sur la distribution de Noël aux aînés et précise l’origine des produits."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Villers-Cotterêts",
+    "code": "02810",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Villers-Cotterêts",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 483,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le CCAS indique avoir distribué 483 colis gourmands, accompagnés d’un sachet de pommes.",
+    "sources": [
+      {
+        "url": "https://www.mairie-villerscotterets.fr/wp-content/uploads/2025/01/Villers-Infos-N%C2%B040.pdf#page=3",
+        "title": "Villers Infos n° 40, janvier–mars 2025",
+        "publisher": "Commune de Villers-Cotterêts",
+        "date": "2025-01",
+        "locator": "Le bulletin municipal confirme le nombre de colis alimentaires distribués à Noël 2024."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

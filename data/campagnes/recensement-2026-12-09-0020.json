@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Tullins",
+    "code": "38517",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Tullins",
+    "title": "Colis de douceurs aux résidents de l’hôpital",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de l’établissement, qu’ils soient ou non de Tullins.",
+    "note": "Le reportage local indique que les élus du CCAS ont remis des colis de douceurs aux résidents de l’hôpital à Noël 2018. La partie publique ne chiffre pas les colis remis.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/isere-sud/2018/12/16/un-colis-de-douceurs-a-l-hopital",
+        "title": "Un colis de douceurs à l’hôpital",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2018-12-16",
+        "locator": "Titre, légende et début du reportage : colis de douceurs et remise effectuée par les élus du CCAS."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  },
+  {
+    "city": "Molsheim",
+    "code": "67300",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune de Molsheim",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Molsheim.",
+    "note": "La distribution municipale de colis gourmands a eu lieu le mercredi 1er décembre 2021 en remplacement du repas. Une cinquantaine correspond à la tournée citée en légende, pas à un total communal établi.",
+    "sources": [
+      {
+        "url": "https://www.dna.fr/societe/2021/12/03/des-colis-gourmands-distribues-aux-aines",
+        "title": "Des colis gourmands distribués aux aînés",
+        "publisher": "Dernières Nouvelles d’Alsace",
+        "date": "2021-12-03",
+        "locator": "La distribution municipale de colis gourmands a eu lieu le mercredi 1er décembre 2021 en remplacement du repas. Une cinquantaine correspond à la tournée citée en légende, pas à un total communal établi."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  },
+  {
+    "city": "Boissise-la-Bertrand",
+    "code": "77039",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Boissise-la-Bertrand",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le magazine municipal confirme le retrait à la mairie fin décembre des colis des aînés, préparés par Les Ducs de Gascogne. Nombre non publié.",
+    "sources": [
+      {
+        "url": "https://www.boissise-la-bertrand.fr/sites/boissise-la-bertrand.fr/files/media/downloads/boissise-mag-100.pdf#page=18",
+        "title": "Boissise’MAG n°100, mars 2018",
+        "publisher": "Ville de Boissise-la-Bertrand",
+        "date": null,
+        "locator": "Le magazine municipal confirme le retrait à la mairie fin décembre des colis des aînés, préparés par Les Ducs de Gascogne. Nombre non publié."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Boissise-la-Bertrand",
+    "code": "77039",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Boissise-la-Bertrand",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le magazine municipal confirme le retrait à la mairie fin décembre des colis des aînés, préparés par Les Ducs de Gascogne. Nombre non publié.",
+    "sources": [
+      {
+        "url": "https://www.boissise-la-bertrand.fr/sites/boissise-la-bertrand.fr/files/media/downloads/boissise-mag-103.pdf#page=5",
+        "title": "Boissise’MAG n°103, mars 2019",
+        "publisher": "Ville de Boissise-la-Bertrand",
+        "date": null,
+        "locator": "Le magazine municipal confirme le retrait à la mairie fin décembre des colis des aînés, préparés par Les Ducs de Gascogne. Nombre non publié."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Boissise-la-Bertrand",
+    "code": "77039",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Boissise-la-Bertrand",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le compte rendu du n°128 confirme la remise du 17 décembre 2025 aux aînés absents du repas. Le n°127 (p. 5 et 20) indique pour cette même remise des paniers garnis et des colis gourmands. Nombre non publié.",
+    "sources": [
+      {
+        "url": "https://boissise-la-bertrand.fr/sites/boissise-la-bertrand.fr/files/media/downloads/boissisien_128_web.pdf#page=15",
+        "title": "Boissise’MAG n°128",
+        "publisher": "Ville de Boissise-la-Bertrand",
+        "date": null,
+        "locator": "Le compte rendu du n°128 confirme la remise du 17 décembre 2025 aux aînés absents du repas. Le n°127 (p. 5 et 20) indique pour cette même remise des paniers garnis et des colis gourmands. Nombre non publié."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  }
+]

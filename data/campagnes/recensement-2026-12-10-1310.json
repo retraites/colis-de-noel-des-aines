@@ -1,0 +1,157 @@
+[
+  {
+    "city": "La Clayette",
+    "code": "71133",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de La Clayette",
+    "title": "Colis gourmands des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés invités au repas du CCAS qui n’ont pas pu y assister.",
+    "note": "Le bulletin de janvier 2024 confirme que le CCAS a fait distribuer des colis gourmands après le repas des aînés de 2023. Les nombres d’invitations et de convives ne permettent pas de déduire le total des colis.",
+    "sources": [
+      {
+        "url": "https://www.mairie-laclayette.fr/wp-content/uploads/2024/02/Lettre-2024-PANNEAU-POCKET-groupe.pdf#page=4",
+        "title": "Lettre municipale de La Clayette n°8, janvier 2024",
+        "publisher": "Commune de La Clayette",
+        "date": null,
+        "locator": "Page 4, compte rendu du repas du CCAS"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Villieu-Loyes-Mollon",
+    "code": "01450",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Villieu-Loyes-Mollon",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 237,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Villieu-Loyes-Mollon de 70 ans et plus.",
+    "note": "Le bilan de décembre 2021 confirme que les bénévoles du CCAS ont distribué 237 colis gourmands à domicile, jusqu’à la veille de Noël.",
+    "sources": [
+      {
+        "url": "https://www.mairievlm.fr/mod_turbolead/upload/file/ONGLETS_SITE_INTERNET/4-COMMUNICATIONS/02%20Tout%20en%20Ain/tout-en-ain-14.pdf#page=29",
+        "title": "Tout en Ain n°14, bulletin municipal",
+        "publisher": "Commune de Villieu-Loyes-Mollon",
+        "date": null,
+        "locator": "Page PDF 29, Décembre 2021"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Guermantes",
+    "code": "77221",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Guermantes",
+    "title": "Paniers garnis de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Guermantes préalablement inscrits.",
+    "note": "Le 12 décembre 2020, plus d’une centaine de paniers garnis ont été distribués en remplacement du repas des aînés. Le nombre exact n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.guermantes.fr/fr/actualites/le-repas-des-aines-sest-adapte-la-pandemie",
+        "title": "Le repas des aînés s’est adapté à la pandémie",
+        "publisher": "Commune de Guermantes",
+        "date": "2021-01-04",
+        "locator": "Bilan municipal de la distribution du 12 décembre 2020"
+      }
+    ],
+    "canalRecherche": "actualité municipale"
+  },
+  {
+    "city": "Sannois",
+    "code": "95582",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Ville et CCAS de Sannois",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Sannois, y compris les habitants de la résidence autonomie Maurice Utrillo.",
+    "note": "Les élus et agents du CCAS ont livré les paniers à domicile à près de 1 500 seniors selon le magazine municipal. Le bulletin ne donne pas de nombre séparé de paniers.",
+    "sources": [
+      {
+        "url": "https://www.ville-sannois.fr/sites/sannois/files/document/2020-12/SANNOIS_janvier_2021_BAT_BD.pdf#page=5",
+        "title": "Sannois Mag, janvier 2021",
+        "publisher": "Ville de Sannois",
+        "date": null,
+        "locator": "Page 5, Rétrospective 2020, Paniers garnis"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Labarthe-sur-Lèze",
+    "code": "31248",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Labarthe-sur-Lèze",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Labarthe-sur-Lèze.",
+    "note": "Le procès-verbal du 15 décembre 2020 confirme que des paniers garnis ont été distribués les jours précédents en remplacement du repas. Le nombre livré n’est pas donné.",
+    "sources": [
+      {
+        "url": "https://labarthesurleze.com/wp-content/uploads/2021/09/20201215_Proces_Verbal.pdf#page=12",
+        "title": "Procès-verbal du conseil municipal du 15 décembre 2020",
+        "publisher": "Commune de Labarthe-sur-Lèze",
+        "date": "2020-12-15",
+        "locator": "Page 12, échanges sur les paniers garnis des aînés"
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  }
+]

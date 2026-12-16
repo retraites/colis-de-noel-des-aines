@@ -1,0 +1,64 @@
+[
+  {
+    "city": "Saint-Loup-Géanges",
+    "code": "71443",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Saint-Loup-Géanges",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus n’ayant pas participé au banquet.",
+    "note": "Le CCAS indique que des colis de gourmandises festives ont été remis à domicile dans la première quinzaine de décembre. Le nombre de colis n’est pas publié. Les coffrets de chocolats de la maison de retraite font l’objet d’une mention distincte.",
+    "sources": [
+      {
+        "url": "https://www.saint-loup-geanges.fr/static/5f03cb2dca72601d72d5156dadbb6051/bm39-janvier--24.pdf#page=7",
+        "title": "Saint-Loup-Géanges, le mag’ n° 39, janvier 2024",
+        "publisher": "Commune de Saint-Loup-Géanges",
+        "date": null,
+        "locator": "PDF p. 7, « Les colis de Noël »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-Geours-de-Maremne",
+    "code": "40261",
+    "dept": "40",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Saint-Geours-de-Maremne",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 60,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 85 ans.",
+    "note": "Le CCAS a distribué 60 colis de Noël contenant des gourmandises de producteurs locaux : sept pour des couples et 53 pour des personnes seules. Le jour précis et le détail des produits ne sont pas publiés.",
+    "sources": [
+      {
+        "url": "https://saint-geours-de-maremne.com/images/VIE-MUNICIPALE/PDF-Publications/ST-GEOUR2019.pdf#page=7",
+        "title": "Bulletin municipal de Saint-Geours-de-Maremne 2019",
+        "publisher": "Commune de Saint-Geours-de-Maremne",
+        "date": null,
+        "locator": "PDF p. 7, rubrique « Les colis de Noël »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

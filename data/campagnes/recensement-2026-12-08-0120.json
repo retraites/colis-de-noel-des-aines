@@ -1,0 +1,250 @@
+[
+  {
+    "city": "Avon",
+    "code": "77014",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Ville et CCAS d’Avon",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2006,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 760,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "760 colis, dont 580 individuels et 180 pour deux personnes, avec des mets festifs.",
+    "sources": [
+      {
+        "url": "https://manualzilla.com/doc/6488171/hier--aujourd-hui",
+        "title": "Hier, aujourd’hui, nº 48, février 2007",
+        "publisher": "Ville d’Avon",
+        "date": null,
+        "locator": "Bilan municipal de la distribution de Noël précédente avec total exact."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Fargeau-Ponthierry",
+    "code": "77407",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Ville et CCAS de Saint-Fargeau-Ponthierry",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 720,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 75 ans et plus",
+    "note": "Plus de 720 paniers garnis distribués début décembre, en commençant par les résidents des Heures Claires.",
+    "sources": [
+      {
+        "url": "https://www.saint-fargeau-ponthierry.fr/fileadmin/Publications_municipales/Magazine_SFP_n__7_-_web.pdf#page=26",
+        "title": "Vivre à Saint-Fargeau-Ponthierry nº 7, nov.–déc. 2021, p. 26",
+        "publisher": "Ville de Saint-Fargeau-Ponthierry",
+        "date": null,
+        "locator": "Bilan municipal au passé : plus de 720 paniers garnis distribués."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Fargeau-Ponthierry",
+    "code": "77407",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Ville et CCAS de Saint-Fargeau-Ponthierry",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 700,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 75 ans",
+    "note": "Près de 700 colis remis. Le dossier municipal décrit des remises du 29 novembre au 6 décembre et détaille les produits alimentaires.",
+    "sources": [
+      {
+        "url": "https://www.saint-fargeau-ponthierry.fr/fileadmin/medias/Publications/V.1_VIVRE_SFP__21.pdf#page=3",
+        "title": "Vivre à Saint-Fargeau-Ponthierry nº 21, nov.–déc. 2024, p. 3 et 17",
+        "publisher": "Ville de Saint-Fargeau-Ponthierry",
+        "date": null,
+        "locator": "Le bilan indique près de 700 colis gourmands distribués durant les fêtes."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Méry-sur-Oise",
+    "code": "95394",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Commune de Méry-sur-Oise",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 450,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "450 colis gourmands remis pour Noël 2021, selon le bilan municipal de janvier.",
+    "sources": [
+      {
+        "url": "https://www.merysuroise.fr/sites/default/files/2024-09/Merydien154_Janvier2022.pdf#page=3",
+        "title": "Le Mérydien nº 154, janvier 2022, p. 3",
+        "publisher": "Commune de Méry-sur-Oise",
+        "date": null,
+        "locator": "Le bulletin indique 450 colis distribués et montre le contenu festif."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Méry-sur-Oise",
+    "code": "95394",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Commune de Méry-sur-Oise",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 430,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le bilan municipal indique 430 colis gourmands effectivement distribués.",
+    "sources": [
+      {
+        "url": "https://www.merysuroise.fr/sites/default/files/2025-02/merydien179fe%CC%81vrier2025web_page-par-page.pdf#page=6",
+        "title": "Le Mérydien nº 179, février 2025, p. 6",
+        "publisher": "Commune de Méry-sur-Oise",
+        "date": null,
+        "locator": "Rétrospective municipale : 430 colis gourmands remis pour Noël 2024."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Choisy-le-Roi",
+    "code": "94022",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "Ville et CCAS de Choisy-le-Roi",
+    "title": "Paniers gourmands de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "Paniers sucrés et salés remis lors des fêtes de fin d’année ; aucun total dans ce compte rendu.",
+    "sources": [
+      {
+        "url": "https://www.choisyleroi.fr/wp-content/uploads/2025/01/16-ChoisyJanvier2025-BD.pdf#page=6",
+        "title": "Vivre à Choisy nº 16, janvier 2025, p. 6",
+        "publisher": "Ville de Choisy-le-Roi",
+        "date": null,
+        "locator": "Bilan municipal : remises avérées, avec légende confirmant le contenu gourmand."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Jouars-Pontchartrain",
+    "code": "78321",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Ville et CCAS de Jouars-Pontchartrain",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 450,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 66 ans",
+    "note": "Plus de 450 colis effectivement remis avant les fêtes, par retrait en mairie et livraison aux personnes ne pouvant se déplacer.",
+    "sources": [
+      {
+        "url": "https://jouars-pontchartrain.fr/wp-content/uploads/2022/04/Journal_2021_janvier.pdf#page=12",
+        "title": "Journal municipal de Jouars-Pontchartrain, janvier 2021, p. 12",
+        "publisher": "Commune de Jouars-Pontchartrain",
+        "date": null,
+        "locator": "Rétrospective datée fin 2020 : plus de 450 colis gourmands remis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Crégy-lès-Meaux",
+    "code": "77143",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Crégy-lès-Meaux",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés bénéficiaires du CCAS",
+    "note": "La mairie indique que plus de 90 personnes ont reçu un colis gourmand, sans décompte distinct des unités remises.",
+    "sources": [
+      {
+        "url": "https://www.cregylesmeaux.fr/2024/12/17/remise-des-coffrets-gourmands-par-le-ccas/",
+        "title": "Remise des coffrets gourmands par le CCAS",
+        "publisher": "Commune de Crégy-lès-Meaux",
+        "date": "2024-12-17",
+        "locator": "Compte rendu municipal de la remise de coffrets gourmands."
+      }
+    ],
+    "canalRecherche": "publication municipale"
+  }
+]

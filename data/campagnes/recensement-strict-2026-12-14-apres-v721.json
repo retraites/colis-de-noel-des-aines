@@ -1,0 +1,233 @@
+[
+  {
+    "city": "Vendeuil",
+    "code": "02775",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Vendeuil",
+    "title": "Colis de Noël alimentaires remis aux aînés",
+    "year": 2007,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 119,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans.",
+    "note": "Le CCAS a confectionné 119 colis de chocolats, biscuits, foie gras et champagne. Le reportage indique que les aînés les ont reçus, et distingue quatre ballotins pour des personnes en maison de retraite.",
+    "sources": [
+      {
+        "url": "https://www.vendeuil02.fr/Textes/AssoCCAS.htm",
+        "title": "Associations de Vendeuil – CCAS",
+        "publisher": "Vendeuil02, reproduction de L’Aisne Nouvelle",
+        "date": null,
+        "locator": "Rubrique « À Vendeuil – Noël dans le canton », illustration référencée au 27 décembre 2007."
+      },
+      {
+        "url": "https://www.vendeuil02.fr/Photos/Articles/2007/AN_20071227_CCAS.jpg",
+        "title": "Photographie et légende du reportage de Noël",
+        "publisher": "L’Aisne Nouvelle, reproduite sur Vendeuil02",
+        "locator": "Illustration de la rubrique ; la référence date du 27 décembre 2007.",
+        "date": null
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Saint-Priest",
+    "code": "69290",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Priest",
+    "title": "Paniers garnis de Noël remis aux retraités",
+    "year": 2010,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Retraités san-priots.",
+    "note": "Le bulletin municipal revient sur les quelque 3 000 retraités qui ont reçu le panier garni du CCAS à Noël 2010. Il s’agit d’un colis festif à emporter, distinct des animations proposées en alternative. Sont cités un feuilleté au saumon, du chapon et une bûche. Aucun décompte exact.",
+    "sources": [
+      {
+        "url": "https://manualzilla.com/doc/6515630/en-france-et-dans-le-monde%E2%80%A6---saint",
+        "title": "Couleurs n°216, janvier 2011",
+        "publisher": "Commune de Saint-Priest, reproduction publique du bulletin",
+        "date": null,
+        "locator": "P. 6, « Avant-goût de fêtes »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Sainte-Suzanne",
+    "code": "25526",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Sainte-Suzanne",
+    "title": "Boîtes garnies de Noël remises aux aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 120,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 70 ans.",
+    "note": "Des bénévoles du CCAS ont apporté 120 boîtes garnies aux aînés pour les fêtes. La photographie de l’opération montre notamment des produits en bocaux. Les bons mentionnés pour les personnes en difficulté sont séparés.",
+    "sources": [
+      {
+        "url": "https://www.agglo-montbeliard.fr/fileadmin/mediatheque_sainte-suzanne/Kiosque/Bulletin_Municipal/2014-2020/Bulletin_Ste_Suzanne_2016-2.pdf#page=13",
+        "title": "Bulletin municipal de Sainte-Suzanne, deuxième semestre 2016",
+        "publisher": "Commune de Sainte-Suzanne",
+        "date": null,
+        "locator": "PDF p. 13, texte et photographie du colis."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Eyragues",
+    "code": "13036",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS d’Eyragues",
+    "title": "Coffrets gourmands de Noël livrés aux aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus, sans condition de revenus.",
+    "note": "Le bulletin de juillet 2019 revient sur près de 700 coffrets gourmands livrés au domicile des aînés l’hiver précédent, avant Noël, par les services techniques pour le CCAS. Le total exact et le détail des produits ne sont pas donnés.",
+    "sources": [
+      {
+        "url": "https://www.eyragues.fr/Pdf/bulletin-municipal/eyraguen_juillet_2019.pdf#page=40",
+        "title": "L’Eyraguen, juillet 2019",
+        "publisher": "Commune d’Eyragues",
+        "date": null,
+        "locator": "PDF p. 40, « Des cadeaux de Noël pour tous les plus de 70 ans »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Oiselay-et-Grachaux",
+    "code": "70393",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune d’Oiselay-et-Grachaux",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés âgés de plus de 75 ans.",
+    "note": "Les conseillers municipaux ont distribué les colis garnis notamment de chocolat, de vin et de mets. Le bulletin mentionne 35 aînés et des colis adaptés pour les résidents en maison de retraite, sans décompte distinct de colis.",
+    "sources": [
+      {
+        "url": "https://oiselay-et-grachaux.fr/wp-content/uploads/sites/483/2021/04/2021-01-gazette-def.pdf#page=5",
+        "title": "Gazette municipale n°7, janvier 2021",
+        "publisher": "Commune d’Oiselay-et-Grachaux",
+        "date": null,
+        "locator": "PDF p. 5, « Noël 2020 », distinct des cadeaux destinés aux enfants."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Cayeux-sur-Mer",
+    "code": "80182",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "CCAS et commune de Cayeux-sur-Mer",
+    "title": "Colis de Noël de produits du terroir remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 775,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés âgés de plus de 65 ans et résidents de la maison de retraite.",
+    "note": "Le bilan de Noël 2020 recense 720 colis distribués en porte-à-porte par les élus et le CCAS, plus 55 pour la maison de retraite. Le conseil municipal de décembre précise que le colis se composait de produits locaux salés et sucrés, sans alcool.",
+    "sources": [
+      {
+        "url": "https://www.cayeux-sur-mer.fr/wp-content/uploads/2021/01/20210104-BIM-n%C2%B0-48-Cayeux-sur-Mer.pdf#page=4",
+        "title": "Bulletin d’information municipale n°48, janvier 2021",
+        "publisher": "Commune de Cayeux-sur-Mer",
+        "date": null,
+        "locator": "PDF p. 4, « Colis de Noël »."
+      },
+      {
+        "url": "https://www.cayeux-sur-mer.fr/wp-content/uploads/2020/12/Compte-rendu-du-conseil-municipal-du-15-d%C3%A9cembre-2020.pdf#page=13",
+        "title": "Compte rendu du conseil municipal du 15 décembre 2020",
+        "publisher": "Commune de Cayeux-sur-Mer",
+        "locator": "PDF p. 13, composition du colis et modalités.",
+        "date": "2020-12-15"
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Biguglia",
+    "code": "2B037",
+    "dept": "2B",
+    "region": "Corse",
+    "org": "Commune et CCAS de Biguglia",
+    "title": "Colis de Noël de produits corses remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 600,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 75 ans et plus.",
+    "note": "Les élus ont remis 600 colis dans les quartiers pour Noël 2025, préparés avec l’appui du CCAS et de bénévoles. Ils contenaient de la charcuterie, du fromage, des douceurs, du miel et des boissons de production locale.",
+    "sources": [
+      {
+        "url": "https://biguglia.corsica/wp-content/uploads/2026/03/Nutiziale-N%C2%B0-23-Avril-2026.pdf#page=15",
+        "title": "Nutiziale n°23, avril 2026",
+        "publisher": "Commune de Biguglia",
+        "date": null,
+        "locator": "PDF p. 15, « 600 colis pour nos anciens »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

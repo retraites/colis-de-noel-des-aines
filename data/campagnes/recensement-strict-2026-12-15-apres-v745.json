@@ -1,0 +1,226 @@
+[
+  {
+    "city": "Huriel",
+    "code": "03128",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune d’Huriel, avec le Comité des œuvres sociales",
+    "title": "Colis de Noël de produits régionaux remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Huriel. Les deux bilans divergent entre 70 ans et plus et plus de 70 ans.",
+    "note": "À la place du repas des anciens, les élus et le Comité des œuvres sociales ont remis des colis comprenant des produits alimentaires d’artisans locaux. Les deux pages donnent des totaux différents ; aucun total unique n’est retenu.",
+    "sources": [
+      {
+        "url": "https://huriel.fr/wp-content/uploads/2023/11/Bulletin_Huriel_2021.pdf#page=15",
+        "title": "Bulletin municipal d’Huriel 2021",
+        "publisher": "Commune d’Huriel",
+        "date": null,
+        "locator": "PDF p. 15, bilan du Comité des œuvres sociales."
+      },
+      {
+        "url": "https://huriel.fr/wp-content/uploads/2023/11/Bulletin_Huriel_2021.pdf#page=6",
+        "title": "Bulletin municipal d’Huriel 2021",
+        "publisher": "Commune d’Huriel",
+        "date": null,
+        "locator": "PDF p. 6, bilan du CCAS : distribution de Noël et produits alimentaires."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Puycapel",
+    "code": "15027",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Puycapel",
+    "title": "Boîtes de chocolats de Noël remises aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 85 ans.",
+    "note": "Le bulletin confirme la remise d’une boîte de chocolats en janvier 2020, dans le cadre du Noël 2019. Nombre de boîtes et date exacte non précisés.",
+    "sources": [
+      {
+        "url": "https://puycapel.fr/wp-content/uploads/2020/07/BM-PUYCAPEL-2020.pdf#page=13",
+        "title": "Bulletin municipal de Puycapel 2020",
+        "publisher": "Commune de Puycapel",
+        "date": null,
+        "locator": "PDF p. 13, synthèse du conseil, rubrique « Colis de Noël »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Sallertaine",
+    "code": "85280",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "Commune de Sallertaine",
+    "title": "Paniers gourmands de fin d’année remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 80 ans et plus qui ne pouvaient pas se déplacer, et résidents de la MARPA mentionnés dans le bilan.",
+    "note": "Les élus ont apporté à domicile des paniers gourmands de fin d’année contenant notamment de la terrine de canard et des biscuits. Le goûter dansant du 7 décembre est distinct. Quantité non indiquée.",
+    "sources": [
+      {
+        "url": "https://www.sallertaine.fr/medias/doc/bulletin-sallertaine-janvier-2025_dUs5.pdf#page=8",
+        "title": "Bulletin municipal de Sallertaine, janvier 2025",
+        "publisher": "Commune de Sallertaine",
+        "date": null,
+        "locator": "PDF p. 8 (p. 14–15 imprimées), affaires sociales, et bilan dans l’éditorial."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Sallertaine",
+    "code": "85280",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "Commune de Sallertaine",
+    "title": "Paniers gourmands de fin d’année remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 80 ans et résidents de la MARPA.",
+    "note": "Le bilan de fin d’année confirme que les élus ont préparé et distribué des paniers gourmands. Nombre et composition précise non indiqués.",
+    "sources": [
+      {
+        "url": "https://www.sallertaine.fr/medias/doc/version-finale-bulletin-sallertaine-janvier-2024_mWcX.pdf#page=2",
+        "title": "Bulletin municipal de Sallertaine, janvier 2024",
+        "publisher": "Commune de Sallertaine",
+        "date": null,
+        "locator": "PDF p. 2, bilan municipal de la fin de l’année 2023."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Sallertaine",
+    "code": "85280",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "Commune de Sallertaine",
+    "title": "Paniers gourmands de fin d’année remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 80 ans.",
+    "note": "Le bilan annuel indique la confection et la distribution de paniers gourmands de fin d’année par les élus. Nombre et composition précise non indiqués.",
+    "sources": [
+      {
+        "url": "https://www.sallertaine.fr/medias/doc/sallertaine-bulletin-janv2023-bd_FXMk.pdf#page=3",
+        "title": "Bulletin municipal de Sallertaine, janvier 2023",
+        "publisher": "Commune de Sallertaine",
+        "date": null,
+        "locator": "PDF p. 3, retour sur les actions de 2022."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Villevieille",
+    "code": "30352",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Villevieille",
+    "title": "Chocolats de fin d’année remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 79,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui n’ont pas pu assister au repas communal.",
+    "note": "Le bulletin indique 79 boîtes de chocolats Courtin distribuées aux aînés qui n’avaient pas pu assister au repas de décembre. Le CCAS et des bénévoles ont participé à l’opération.",
+    "sources": [
+      {
+        "url": "https://www.mairie-villevieille.fr/media/bm_juillet_2023__077765800_1028_21072023.pdf#page=7",
+        "title": "Bulletin municipal de Villevieille, juillet 2023",
+        "publisher": "Commune de Villevieille",
+        "date": null,
+        "locator": "PDF p. 7, bilan du repas des aînés et des colis."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Villevieille",
+    "code": "30352",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Villevieille",
+    "title": "Chocolats de fin d’année remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 85,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui n’ont pas pu assister au repas communal.",
+    "note": "Les bénévoles du CCAS et les élus ont remis 85 ballotins de chocolats Courtin aux aînés absents du repas de fin d’année. Le bulletin ne précise pas le jour de la remise.",
+    "sources": [
+      {
+        "url": "https://www.mairie-villevieille.fr/media/bm_juillet_2024__075667600_1011_10072024.pdf#page=7",
+        "title": "Bulletin municipal de Villevieille, juillet 2024",
+        "publisher": "Commune de Villevieille",
+        "date": null,
+        "locator": "PDF p. 7, bilan du repas des aînés et des colis."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

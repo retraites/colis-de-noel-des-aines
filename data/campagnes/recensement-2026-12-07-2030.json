@@ -1,0 +1,343 @@
+[
+  {
+    "city": "Tourcoing",
+    "code": "59599",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS et ville de Tourcoing",
+    "title": "Colis de Noël des seniors tourquennois",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Tourcoing",
+    "note": "4 972 colis avaient déjà été distribués au 10 décembre. D’autres journées ont suivi ; pas de total définitif.",
+    "sources": [
+      {
+        "url": "https://www.tourcoing.fr/content/download/192334/3581056/file/PPT%2BAQ%2Bdu%2B17%2BDECEMBRE%2B2019%2BNouvelle%2Bmodif-1.pdf#page=38",
+        "title": "Présentation municipale du 17 décembre 2019, p. 38",
+        "publisher": "Ville de Tourcoing",
+        "date": "2019-12-17",
+        "locator": "4 972 colis remis au 10 décembre 2019, selon la présentation."
+      }
+    ],
+    "canalRecherche": "site ou compte rendu municipal"
+  },
+  {
+    "city": "Beaumetz-lès-Loges",
+    "code": "62097",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Beaumetz-lès-Loges",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 160,
+    "approx": false,
+    "amount": 4386.34,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": 27.42,
+    "unitKind": "estime",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "La commune a distribué 160 colis en décembre 2024 pour un coût de 4 386,34 €. La moyenne publiée est de 27,42 € par colis. Le chiffre de 159 porte sur les prévisions de 2025.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/472645246e6e0f8cd1e6544445067db4",
+        "title": "Conseil municipal du 15 octobre 2025",
+        "publisher": "Commune de Beaumetz-lès-Loges",
+        "date": "2025-10-15",
+        "locator": "Le bilan compte 160 colis distribués en décembre 2024."
+      }
+    ],
+    "canalRecherche": "site ou compte rendu municipal"
+  },
+  {
+    "city": "Chambourg-sur-Indre",
+    "code": "37049",
+    "dept": "37",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Chambourg-sur-Indre",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Bilan de la campagne précédente ; chocolats en maison de retraite et collecte du CIAS distincts.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/d0626a7b3ff5e8a91854e132b16c27cd",
+        "title": "Procès-verbal du 13 janvier 2022",
+        "publisher": "Commune de Chambourg-sur-Indre",
+        "date": "2022-01-13",
+        "locator": "Le conseil fait le bilan de la remise de colis de Noël ; aucun total indiqué."
+      }
+    ],
+    "canalRecherche": "site ou compte rendu municipal"
+  },
+  {
+    "city": "Phalempin",
+    "code": "59462",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Phalempin",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Remise à la salle des fêtes le 15 décembre 2023 ; spectacle distinct. Total non publié.",
+    "sources": [
+      {
+        "url": "https://www.phalempin.fr/2023/12/20/colis-de-noel-et-spectacle-des-aines-2023/",
+        "title": "Colis de Noël et spectacle des aînés 2023",
+        "publisher": "Commune de Phalempin",
+        "date": "2023-12-20",
+        "locator": "Le bilan confirme la distribution par les élus le 15 décembre."
+      }
+    ],
+    "canalRecherche": "site ou compte rendu municipal"
+  },
+  {
+    "city": "Phalempin",
+    "code": "59462",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Phalempin",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Remise à la salle des fêtes le 15 décembre, distincte du spectacle. Total inconnu.",
+    "sources": [
+      {
+        "url": "https://www.phalempin.fr/2022/12/16/colis-de-noel-2/",
+        "title": "Colis de Noël",
+        "publisher": "Commune de Phalempin",
+        "date": "2022-12-16",
+        "locator": "L’article municipal relate la distribution du 15 décembre 2022."
+      }
+    ],
+    "canalRecherche": "site ou compte rendu municipal"
+  },
+  {
+    "city": "Saint-Martin-Boulogne",
+    "code": "62758",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Saint-Martin-Boulogne",
+    "title": "Colis de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1650,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Valeur approchée lue sur le graphique rétrospectif du CCAS, distincte du portage de repas à domicile.",
+    "sources": [
+      {
+        "url": "https://ccas.saintmartinboulogne.fr/wp-content/uploads/2025/04/ROB-CCAS_SAD-2025-tampon.pdf#page=12",
+        "title": "Débat d’orientation budgétaire 2025, Les colis de Noël, p. 12",
+        "publisher": "CCAS de Saint-Martin-Boulogne",
+        "date": "2025-03-28",
+        "locator": "Le graphique du bilan indique environ 1650 colis en 2019."
+      }
+    ],
+    "canalRecherche": "rapport du CCAS"
+  },
+  {
+    "city": "Saint-Martin-Boulogne",
+    "code": "62758",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Saint-Martin-Boulogne",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1700,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Valeur approchée lue sur le graphique rétrospectif du CCAS, distincte du portage de repas à domicile.",
+    "sources": [
+      {
+        "url": "https://ccas.saintmartinboulogne.fr/wp-content/uploads/2025/04/ROB-CCAS_SAD-2025-tampon.pdf#page=12",
+        "title": "Débat d’orientation budgétaire 2025, Les colis de Noël, p. 12",
+        "publisher": "CCAS de Saint-Martin-Boulogne",
+        "date": "2025-03-28",
+        "locator": "Le graphique du bilan indique environ 1700 colis en 2020."
+      }
+    ],
+    "canalRecherche": "rapport du CCAS"
+  },
+  {
+    "city": "Saint-Martin-Boulogne",
+    "code": "62758",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Saint-Martin-Boulogne",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1800,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Valeur approchée lue sur le graphique rétrospectif du CCAS, distincte du portage de repas à domicile.",
+    "sources": [
+      {
+        "url": "https://ccas.saintmartinboulogne.fr/wp-content/uploads/2025/04/ROB-CCAS_SAD-2025-tampon.pdf#page=12",
+        "title": "Débat d’orientation budgétaire 2025, Les colis de Noël, p. 12",
+        "publisher": "CCAS de Saint-Martin-Boulogne",
+        "date": "2025-03-28",
+        "locator": "Le graphique du bilan indique environ 1800 colis en 2021."
+      }
+    ],
+    "canalRecherche": "rapport du CCAS"
+  },
+  {
+    "city": "Saint-Martin-Boulogne",
+    "code": "62758",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Saint-Martin-Boulogne",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1850,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Valeur approchée lue sur le graphique rétrospectif du CCAS, distincte du portage de repas à domicile.",
+    "sources": [
+      {
+        "url": "https://ccas.saintmartinboulogne.fr/wp-content/uploads/2025/04/ROB-CCAS_SAD-2025-tampon.pdf#page=12",
+        "title": "Débat d’orientation budgétaire 2025, Les colis de Noël, p. 12",
+        "publisher": "CCAS de Saint-Martin-Boulogne",
+        "date": "2025-03-28",
+        "locator": "Le graphique du bilan indique environ 1850 colis en 2022."
+      }
+    ],
+    "canalRecherche": "rapport du CCAS"
+  },
+  {
+    "city": "Lapugnoy",
+    "code": "62489",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Lapugnoy",
+    "title": "Colis de fin d’année de Lapugnoy",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers avec aîné ou titulaire d’une CMI Invalidité",
+    "note": "Bilan communal de la campagne 2025, quantité non renseignée.",
+    "sources": [
+      {
+        "url": "https://www.lapugnoy.fr/20251222pm/",
+        "title": "Distribution des colis de fin d’année",
+        "publisher": "Commune de Lapugnoy",
+        "date": "2025-12-22",
+        "locator": "Le bilan de la ville confirme les colis remis aux foyers éligibles."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Lapugnoy",
+    "code": "62489",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Lapugnoy",
+    "title": "Colis de fin d’année de Lapugnoy",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers avec aîné ou titulaire d’une CMI Invalidité",
+    "note": "Tournée de réveillon auprès des titulaires d’une CMI Invalidité inscrits ; le total communal n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.lapugnoy.fr/20241224/",
+        "title": "Distribution des colis de fin d’année",
+        "publisher": "Commune de Lapugnoy",
+        "date": "2024-12-24",
+        "locator": "Les élus relatent leur tournée de remise le 24 décembre."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

@@ -1,0 +1,64 @@
+[
+  {
+    "city": "Auterive",
+    "code": "31033",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Ville d’Auterive",
+    "title": "Ballotins de chocolats de Noël remis aux aînés des deux EHPAD",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents des deux EHPAD concernés, exclusivement pour les ballotins.",
+    "note": "Le bulletin municipal confirme que les résidents des deux EHPAD ont reçu le ballotin de chocolat traditionnel. Les bons d’achat adressés aux autres aînés constituent une opération distincte, hors de cette fiche. Nombre de ballotins et jour de remise non publiés.",
+    "sources": [
+      {
+        "url": "https://www.auterive31.fr/wp-content/uploads/2026/01/Mag_JANV26_n22_web.pdf#page=15",
+        "title": "Le Mag d’Auterive n° 22, janvier 2026",
+        "publisher": "Commune d’Auterive",
+        "date": null,
+        "locator": "PDF p. 15, encadré « Un bon cadeau pour Noël », dernier paragraphe."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Osny",
+    "code": "95476",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Ville d’Osny",
+    "title": "Colis de douceurs de Noël remis aux seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 852,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors osnyssois, âge minimal non indiqué.",
+    "note": "Le bulletin rapporte 852 colis de douceurs de Noël effectivement distribués en drive le 12 décembre 2024. Le détail des aliments n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://osny.fr/sites/osny/files/document/infosny_new_159_janvier.pdf#page=29",
+        "title": "Inf’Osny n° 159, janvier 2025",
+        "publisher": "Commune d’Osny",
+        "date": null,
+        "locator": "PDF p. 29, rétrospective sur les colis de douceurs de Noël."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

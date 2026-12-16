@@ -1,0 +1,219 @@
+[
+  {
+    "city": "Éloie",
+    "code": "90037",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune d’Éloie",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 141,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2025/12/22/141-colis-de-fin-d-annee-pour-les-aines",
+        "title": "141 colis de fin d’année pour les aînés",
+        "publisher": "L’Est Républicain",
+        "date": "2025-12-22",
+        "locator": "Le compte rendu confirme 141 colis effectivement distribués à la Maison du temps libre."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Demangevelle",
+    "code": "70202",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Demangevelle",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 19,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bilan des vœux de janvier 2026 revient sur l’année 2025.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/politique/2026/01/28/ceremonie-des-voeux-le-maire-a-rappele-la-situation-concernant-l-eau-potable",
+        "title": "Cérémonie des vœux à Demangevelle",
+        "publisher": "L’Est Républicain",
+        "date": "2026-01-28",
+        "locator": "Le maire indique que 19 colis de Noël ont été distribués aux anciens."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Danjoutin",
+    "code": "90032",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Danjoutin",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Aucun nombre dans le passage accessible.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/culture-loisirs/2025/12/09/derriere-la-distribution-de-colis-aux-aines-des-benevoles-mobilises",
+        "title": "Derrière la distribution de colis aux aînés, des bénévoles mobilisés",
+        "publisher": "L’Est Républicain",
+        "date": "2025-12-09",
+        "locator": "Le reportage relate la distribution de colis de Noël à la Maison pour tous."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Vandoncourt",
+    "code": "25586",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS et commune de Vandoncourt",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 145,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2021/12/15/145-colis-de-noel-distribues-aux-aines-de-la-commune",
+        "title": "145 colis de Noël distribués aux aînés de la commune",
+        "publisher": "L’Est Républicain",
+        "date": "2021-12-15",
+        "locator": "L’article indique 145 colis livrés à domicile par les élus et le CCAS."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Sivry-la-Perche",
+    "code": "55489",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune de Sivry-la-Perche",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 32,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus.",
+    "note": "16 couples et 16 personnes seules, un colis par ménage.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/social/2025/12/27/des-colis-gourmands-pour-les-aines",
+        "title": "Des colis gourmands pour les aînés",
+        "publisher": "L’Est Républicain",
+        "date": "2025-12-27",
+        "locator": "Le compte rendu décrit la remise municipale du 21 décembre à 16 couples et 16 personnes seules."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Cousance",
+    "code": "39173",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Cousance",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 120,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans ayant choisi le colis plutôt que le repas.",
+    "note": "Le titre indique plus de 120, sans total exact.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2025/12/15/plus-de-120-colis-distribues-aux-aines",
+        "title": "Plus de 120 colis distribués aux aînés",
+        "publisher": "Le Progrès",
+        "date": "2025-12-15",
+        "locator": "Le reportage atteste la remise des colis les 11 et 12 décembre 2025 à l’espace Victor-Hugo."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Dasle",
+    "code": "25196",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS et commune de Dasle",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 130,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2021/12/19/130-colis-distribues-aux-aines-pour-noel",
+        "title": "130 colis distribués aux aînés pour Noël",
+        "publisher": "L’Est Républicain",
+        "date": "2021-12-19",
+        "locator": "Le titre chiffre la remise à 130 colis et le texte rapporte la distribution par les élus et bénévoles du CCAS."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  }
+]

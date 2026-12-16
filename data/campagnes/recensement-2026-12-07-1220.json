@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Lavernose-Lacasse",
+    "code": "31287",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Lavernose-Lacasse",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 455,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 66 ans.",
+    "note": "Le nombre de participants au goûter n’est pas celui des colis. Le reportage précise que 455 colis ont été distribués en 2025.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2025/12/26/toujours-plus-de-succes-pour-la-buche-des-aines-au-fil-des-annees-13131391.php",
+        "title": "Toujours plus de succès, pour la bûche des aînés au fil des années",
+        "publisher": "La Dépêche du Midi",
+        "date": "2025-12-26",
+        "locator": "Le reportage de décembre décrit la remise d’un colis gourmand par famille, après le temps festif du CCAS."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Missillac",
+    "code": "44098",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Missillac et commune",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 685,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de plus de 70 ans inscrits sur les listes électorales ; Missillacais en maison de retraite.",
+    "note": "636 colis à domicile et 49 en maisons de retraite. Les quantités 2020 ne sont pas incluses.",
+    "sources": [
+      {
+        "url": "https://www.missillac.fr/wp-content/uploads/2022/11/BAT-Les-Echos-de-Missillac-Hiver-2021-POUR-WEB_compressed-1.pdf#page=3",
+        "title": "Les Échos de Missillac, hiver 2021",
+        "publisher": "Commune de Missillac",
+        "date": null,
+        "locator": "Le bulletin indique les deux décomptes de remises effectuées en décembre 2021."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "La Fare-les-Oliviers",
+    "code": "13037",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de La Fare-les-Oliviers",
+    "title": "Colis de Noël des seniors",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 370,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le repas des aînés et les attentions aux résidents de l’EHPAD sont distincts du chiffre publié pour les colis.",
+    "sources": [
+      {
+        "url": "https://www.lafarelesoliviers.com/wp-content/uploads/2024/06/Mantesada-95.pdf#page=3",
+        "title": "La Mantesada n° 95 : Un Noël des seniors festif et solidaire",
+        "publisher": "Commune de La Fare-les-Oliviers",
+        "date": null,
+        "locator": "Le bulletin indique 370 colis remis début décembre, dans son retour sur les fêtes de 2023."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Lambesc",
+    "code": "13050",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Lambesc",
+    "title": "Colis de Noël gourmand des seniors",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune.",
+    "note": "Possibilité de retrait ultérieur au CCAS ; pas de bilan chiffré.",
+    "sources": [
+      {
+        "url": "https://www.lambesc.fr/seniors-retour-sur-la-distribution-des-colis-de-noel/",
+        "title": "Seniors : Retour sur la distribution des colis de Noël",
+        "publisher": "Commune de Lambesc",
+        "date": "2023-12-14",
+        "locator": "La mairie revient sur la remise des colis durant la semaine."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Bordères-sur-l'Échez",
+    "code": "65100",
+    "dept": "65",
+    "region": "Occitanie",
+    "org": "CCAS et commune de Bordères-sur-l’Échez",
+    "title": "Colis gourmands de Noël",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 503,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus, dont résidents en EHPAD.",
+    "note": "480 colis dans la commune et 23 en EHPAD ; le titre arrondit à 500 et le repas relève d’une autre action.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2025/12/22/ccas-400-seniors-invites-a-la-fete-et-500-colis-distribues-13126838.php",
+        "title": "CCAS : 400 seniors invités à la fête et 500 colis distribués",
+        "publisher": "La Dépêche du Midi",
+        "date": "2025-12-22",
+        "locator": "Le corps de l’article confirme les deux décomptes de distribution."
+      }
+    ],
+    "canalRecherche": "presse"
+  }
+]

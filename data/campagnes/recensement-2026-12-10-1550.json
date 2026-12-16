@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Is-sur-Tille",
+    "code": "21317",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Ville d’Is-sur-Tille",
+    "title": "Plateaux-repas du week-end des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 326,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Issois de plus de 69 ans.",
+    "note": "La mairie rapporte que 326 aînés ont reçu un plateau-repas livré par les élus et les bénévoles le 1er février 2025. Les 162 bons restaurant, les repas en salle et la visite à l’EHPAD sont distincts.",
+    "sources": [
+      {
+        "url": "https://is-sur-tille.fr/sortir/evenements/retour-sur-lactualite/retour-sur-le-weekend-des-aines.html",
+        "title": "Retour sur le weekend des aînés",
+        "publisher": "Ville d’Is-sur-Tille",
+        "date": "2025-02-05",
+        "locator": "Bilan municipal des repas livrés"
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Is-sur-Tille",
+    "code": "21317",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Ville et CCAS d’Is-sur-Tille",
+    "title": "Repas à domicile du week-end des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 360,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Is-sur-Tille.",
+    "note": "La mairie indique 360 repas livrés à domicile le dimanche 7 février 2021 par les élus, le CCAS, les restaurateurs et des bénévoles. Les bons d’achat et les cadeaux à l’hôpital ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.is-sur-tille.fr/sortir/evenements/retour-sur-lactualite/week-end-des-aines.html",
+        "title": "Week-end des aînés",
+        "publisher": "Ville d’Is-sur-Tille",
+        "date": "2021-02-07",
+        "locator": "Bilan municipal des livraisons du 7 février"
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Sandrans",
+    "code": "01393",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commission des affaires sociales de Sandrans",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 17,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le compte rendu relate la distribution de 17 paniers gourmands par les membres de la commission municipale le 8 décembre 2021.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/politique/2021/12/09/17-paniers-gourmands-distribues",
+        "title": "17 paniers gourmands distribués",
+        "publisher": "Le Progrès",
+        "date": "2021-12-09",
+        "locator": "Titre, photographies et extrait de l’édition du 9 décembre"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Feillens",
+    "code": "01159",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Feillens",
+    "title": "Colis gourmands de Noël livrés en établissements",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 40,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune résidant en établissement.",
+    "note": "La presse locale rapporte 40 colis gourmands déposés par l’équipe municipale dans des maisons de retraite et EHPAD. La source ne confirme pas de remise individuelle par le maire aux résidents.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/culture-loisirs/2020/12/24/40-colis-gourmands-distribues-dans-les-maisons-de-retraite-et-ehpad",
+        "title": "40 colis gourmands distribués dans les maisons de retraite et Ehpad",
+        "publisher": "Le Progrès",
+        "date": "2020-12-24",
+        "locator": "Titre et légende du dépôt dans les établissements"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "La Chapelle-sur-Coise",
+    "code": "69042",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de La Chapelle-sur-Coise et brancardiers de Lourdes",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 44,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus.",
+    "note": "Le compte rendu confirme 44 colis de douceurs distribués à domicile par le CCAS et les brancardiers de Lourdes. La première tournée a eu lieu le 5 décembre 2020.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/culture-loisirs/2020/12/18/remise-des-colis-aux-anciens",
+        "title": "Remise des colis aux anciens",
+        "publisher": "Le Progrès",
+        "date": "2020-12-18",
+        "locator": "Compte rendu direct du portage"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Roost-Warendin",
+    "code": "59509",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Roost-Warendin",
+    "title": "Colis gourmands de Noël",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 806,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés et bénéficiaires du CCAS",
+    "note": "806 colis distribués le 10 décembre 2024 à la salle des fêtes et à la maison de quartier de Belleforière. Ils contenaient notamment des brioches et d’autres douceurs.",
+    "sources": [
+      {
+        "url": "https://www.ville-roostwarendin.fr/medias/2024/12/4-Pages-infos-voeux-janvier-2025-A4.pdf#page=5",
+        "title": "Infos et vœux, janvier 2025, PDF p. 5",
+        "publisher": "Commune de Roost-Warendin",
+        "date": "2025-01",
+        "locator": "Retour municipal sur la remise du 10 décembre, toutes catégories confondues."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Roost-Warendin",
+    "code": "59509",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Roost-Warendin",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 900,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Près de 900 colis alimentaires remis à la salle des fêtes ou à la maison de quartier de Belleforière ; aucun chiffre exact n’est donné.",
+    "sources": [
+      {
+        "url": "https://www.ville-roostwarendin.fr/medias/2018/01/WEB-ROOSTWARENDIN_Info-voeux_A4_jan-2018.pdf#page=5",
+        "title": "Infos et vœux n° 45, janvier 2018, PDF p. 5",
+        "publisher": "Commune de Roost-Warendin",
+        "date": "2018-01",
+        "locator": "Le bulletin confirme la distribution de près de 900 colis des fêtes 2017."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Roost-Warendin",
+    "code": "59509",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS de Roost-Warendin",
+    "title": "Colis de produits frais à Belleforière",
+    "year": 2023,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 60,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires de l’aide alimentaire",
+    "note": "La commune et le CCAS ont remis 60 colis à la maison de quartier le 16 novembre 2023. Produits frais de producteurs nordistes, notamment poireaux, carottes, œufs et lait. Le Département du Nord a fourni les colis.",
+    "sources": [
+      {
+        "url": "https://www.ville-roostwarendin.fr/medias/2024/01/WEB-4-pages-infos-voeux-janvier-2024-A4.pdf#page=4",
+        "title": "Infos et vœux, janvier 2024, PDF p. 4",
+        "publisher": "Commune de Roost-Warendin",
+        "date": "2024-01",
+        "locator": "Le bulletin précise le nombre de paniers effectivement remis et distingue le fournisseur des distributeurs."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Guérigny",
+    "code": "58131",
+    "dept": "58",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Guérigny",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les élus ont remis les colis au domicile des aînés. Ils ont été composés à partir de produits des commerces locaux. Le total n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ville-guerigny.fr/wp-content/uploads/2023/09/Bulletin-Fevrier-2021.pdf#page=4",
+        "title": "Bulletin municipal, février 2021, PDF p. 4",
+        "publisher": "Commune de Guérigny",
+        "date": "2021-02",
+        "locator": "Retour municipal sur la distribution à domicile de Noël 2020."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Wervicq-Sud",
+    "code": "59656",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Wervicq-Sud",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 435,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Sur deux jours, 285 colis individuels et 150 colis pour couples ont été remis. Une tournée a aussi permis d’aller voir les personnes qui ne pouvaient pas se déplacer. Opération distincte des colis alimentaires solidaires.",
+    "sources": [
+      {
+        "url": "https://www.wervicq-sud.com/wp-content/uploads/2021/04/vivre_a_Wervicq-Sud_Janvier_-_Mars_2021_compressed.pdf#page=21",
+        "title": "Vivre à Wervicq-Sud, n° 19, janvier–mars 2021, p. 21",
+        "publisher": "Commune de Wervicq-Sud",
+        "date": "2021-01",
+        "locator": "Bilan municipal des fêtes 2020 avec décompte des deux formats de colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Martin-Valmeroux",
+    "code": "15202",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Martin-Valmeroux",
+    "title": "Colis de Noël de produits locaux",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Destinataires des colis des fêtes",
+    "note": "Le bulletin rétrospectif indique que l’équipe municipale a distribué des colis garnis notamment de terrine d’Aubrac, de miel et de confiseries d’Auvergne. Aucun nombre ni âge indiqué dans ce passage.",
+    "sources": [
+      {
+        "url": "https://www.saint-martin-valmeroux.fr/images/BULLETINS-MUNICIPAUX/Bulletin_fvrier_2022_PDF_A4.pdf#page=13",
+        "title": "Bulletin municipal n°7, février 2022, p. 13",
+        "publisher": "Commune de Saint-Martin-Valmeroux",
+        "date": "2022-02",
+        "locator": "Rubrique Colis de Noël : distribution et composition alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Martignat",
+    "code": "01237",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Martignat",
+    "title": "Paniers garnis de fin d’année remis en EHPAD",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents d’EHPAD",
+    "note": "Le compte rendu du repas des aînés du 18 novembre 2023 mentionne plusieurs paniers garnis distribués en EHPAD, indépendamment de la douzaine de repas livrés à domicile. Aucun nombre de paniers ni date distincte de remise précisés.",
+    "sources": [
+      {
+        "url": "https://www.martignat.com/wafx_res/Files/MI_N91.pdf#page=5",
+        "title": "Martignat Info n°91, p. 5",
+        "publisher": "Commune de Martignat",
+        "date": null,
+        "locator": "Bilan du repas des aînés 2023 et du volet distinct des paniers garnis distribués en EHPAD."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Seignosse",
+    "code": "40296",
+    "dept": "40",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Seignosse",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés bénéficiaires du CCAS",
+    "note": "En remplacement du repas des aînés, le CCAS a composé un colis de produits locaux. Le bulletin atteste des remises en mairie jusqu’au 24 décembre 2020, sans total.",
+    "sources": [
+      {
+        "url": "https://www.seignosse.fr/sites/seignosse/files/2025-01/sei-la-nouvelle-04.pdf#page=5",
+        "title": "La Nouvelle n°4, janvier-février 2021, p. 5",
+        "publisher": "Commune de Seignosse",
+        "date": "2021-01",
+        "locator": "Rubrique Noël gourmand : remises effectives et produits locaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Maromme",
+    "code": "76410",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Ville de Maromme",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits auprès du pôle Solidarité",
+    "note": "Le magazine municipal relate des remises à l’espace Beaumarchais, salle François-Villon et dans les résidences autonomie, avec une sélection de produits alimentaires pour un repas de fête. Aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://maromme.fr/wp-content/uploads/2026/06/MarommeMaVilleJanvier2026web_compressed-2.pdf#page=16",
+        "title": "Maromme ma ville, janvier 2026, p. 16",
+        "publisher": "Ville de Maromme",
+        "date": "2026-01",
+        "locator": "Rétrospective des remises des fêtes 2025, distinctes des colis pour les personnes en précarité."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Ambrumesnil",
+    "code": "76004",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune d’Ambrumesnil",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le retour municipal du 17 décembre 2022 décrit la distribution financée par la mairie. Les aînés pouvaient choisir entre un colis garni et un bon chez deux commerces. Aucun total de colis, et les bons ne sont pas comptés.",
+    "sources": [
+      {
+        "url": "https://www.ambrumesnil.fr/lactualite-municipale.html",
+        "title": "Informations locales, compte rendu du 17 décembre 2022",
+        "publisher": "Commune d’Ambrumesnil",
+        "date": "2022-12-17",
+        "locator": "Le compte rendu du rendez-vous de Noël distingue les colis garnis des bons."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]
