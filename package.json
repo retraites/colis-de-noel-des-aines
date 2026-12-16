@@ -22,6 +22,7 @@
     "supercluster": "8.0.1"
   },
   "devDependencies": {
+    "postcss": "8.5.23",
     "vite": "8.0.13"
   }
 }
