@@ -37,6 +37,67 @@ class Comptes(unittest.TestCase):
 
 
 class Actes(unittest.TestCase):
+    def test_libelles_francais_et_recoupement_de_l_emetteur_recia(self):
+        url = "https://publication-actes.fr/OpenData/200057255/Deliberation/2025/56084/" + "a" * 64 + ".pdf"
+        texte = ("Code SIRET de la collectivité;Date d'adoption de la délibération;Objet de la délibération;"
+                 "Lien vers le document de la délibération\n"
+                 "20005725500230;23/06/2025;Repas des aînés et distribution de colis;" + url)
+        liens = {"200057255": ("45191", "commune")}
+        _, pistes = s.extraire(texte.encode("cp1252"), s.RECIA, liens)
+        self.assertEqual(pistes[0]["url"], url)
+        self.assertEqual(pistes[0]["code"], "45191")
+        self.assertIn("perimetreMixte", pistes[0]["indices"])
+        self.assertNotIn("noel", pistes[0]["indices"])
+        for lien in (url + "?token=1", url.replace("200057255", "200057250")):
+            _, pistes = s.extraire(texte.replace(url, lien).encode(), s.RECIA, liens)
+            self.assertEqual(pistes[0]["url"], pistes[0]["source"])
+
+    def test_identifiant_annuel_sans_invention_de_date(self):
+        texte = ("coll_siret,delib_id,delib_date,delib_objet\n"
+                 "21420218600018,2025.00123,,Colis des seniors pour Noël\n"
+                 "21420218600018,2024.00123,,Colis des seniors pour Noël\n"
+                 "21420218600018,2025.00124,2024-12-01,Colis des seniors pour Noël\n")
+        _, pistes = s.extraire(texte.encode(), "a"*24, {"214202186": ("42218", "commune")})
+        self.assertEqual(len(pistes), 1)
+        self.assertIsNone(pistes[0]["date"])
+        self.assertIn("anneeIdentifiant", pistes[0]["indices"])
+
+    def test_siret_arrondi_sans_reconstitution_ni_confusion_de_portail(self):
+        texte = ('coll_siret;delib_date;delib_objet\n2,64401E+13;2025-11-15;Colis des seniors pour Noël\n').encode()
+        refs = {"264400516": ("44069", "ccas"), "214402109": ("44210", "commune")}
+        self.assertFalse(s.extraire(texte, "a"*24, refs)[1])
+        self.assertFalse(s.extraire(texte, "a"*24, refs, "214402109")[1])
+        self.assertEqual(s.extraire(texte, "a"*24, refs, "264400516")[1][0]["code"], "44069")
+        self.assertFalse(s.extraire(texte.replace(b"2,64401E+13", b"21440210900018"), "a"*24, refs, "264400516")[1])
+
+    def test_catalogue_inclut_toutes_les_pages_et_ne_duplique_pas_les_ressources(self):
+        url = "https://data.haute-garonne.fr/api/explore/v2.1/catalog/datasets/exemple/exports/csv"
+        def reponse(lien):
+            numero = int(lien.rsplit("page=", 1)[1])
+            jeu = dict(id=s.scdl.MEGALIS if numero == 1 else "a"*24, resources=[
+                dict(format="csv", id="a"*36, url=url + "?use_labels=true", title="Délibérations de 2025")])
+            return s.brut(dict(total=2, data=[jeu], next_page="suite" if numero == 1 else None))
+        with patch.object(s, "lire", side_effect=reponse) as lire:
+            fichiers, requetes = s.catalogue()
+        self.assertEqual(lire.call_count, len(s.REQUETES)*2)
+        self.assertEqual(len(fichiers), 1)
+        self.assertEqual(fichiers["a"*36][1]["url"], url)
+        self.assertTrue(all(q["jeux"] == 2 for q in requetes))
+
+    def test_recuperer_un_jeu_cache_par_un_chevauchement_de_pages(self):
+        def reponse(lien):
+            numero = int(lien.rsplit("page=", 1)[1])
+            second = "sort=-created" in lien
+            jeu = dict(id="a"*24 if second else s.scdl.MEGALIS, resources=[
+                dict(format="csv", id=("a" if second else "b") * 36,
+                     url="https://static.data.gouv.fr/test.csv", title="Délibérations de 2025")])
+            return s.brut(dict(total=2, data=[jeu], next_page="suite" if numero == 1 and not second else None))
+        with patch.object(s, "lire", side_effect=reponse) as lire, patch.object(s, "REQUETES", [{"q":"essai"}]):
+            fichiers, requetes = s.catalogue()
+        self.assertEqual(lire.call_count, 3)
+        self.assertEqual(len(fichiers), 2)
+        self.assertEqual(requetes[0]["jeux"], 2)
+
     def test_perimetre(self):
         texte = "Choix du prestataire pour les colis de Noël des aînés"
         self.assertIn("achat", s.indices(texte, 2025))
@@ -82,6 +143,45 @@ class Actes(unittest.TestCase):
             with self.assertRaises(ValueError):
                 s.lire("https://exemple.fr/jeu.csv")
             ouvrir.assert_not_called()
+
+    def test_panne_megalis_conserve_les_pistes_et_les_autres_regions_avancent(self):
+        ressources = {"a": (s.scdl.MEGALIS, dict(url="https://static.data.gouv.fr/a", last_modified="v1"))}
+
+        def extraire(data, *args):
+            breton = data == b"bretagne"
+            return ({"etat": "lu", "rattachees": 13000},
+                    [dict(code="22001" if breton else "45191", id="acte-" + data.decode())])
+
+        with patch.object(s, "extraire", side_effect=extraire):
+            with patch.object(s, "lire", return_value=b"bretagne"):
+                initial = s.importer(ressources, {}, {})
+            ressources["a"][1]["last_modified"] = "v2"
+            ressources["b"] = (s.RECIA, dict(url="https://static.data.gouv.fr/b", last_modified="v1"))
+
+            def panne(url):
+                if url.endswith("/a"):
+                    raise TimeoutError()
+                return b"loiret"
+
+            with patch.object(s, "lire", side_effect=panne):
+                reprise = s.importer(ressources, {}, initial)
+                self.assertEqual({p["code"] for p in reprise["pistes"]}, {"22001", "45191"})
+                sauvegarde = reprise["ressources"][0]
+                self.assertEqual(sauvegarde["sha256"], initial["ressources"][0]["sha256"])
+                self.assertEqual(sauvegarde["revision"], initial["ressources"][0]["revision"])
+                self.assertEqual(sauvegarde["reemploi"], "indisponibiliteTemporaire")
+                self.assertEqual(s.importer(ressources, {}, reprise), reprise)
+                with self.assertRaises(ValueError):
+                    s.importer(ressources, {}, {})
+                with self.assertRaises(ValueError):
+                    s.importer({"b": ressources["b"]}, {}, initial)
+            with patch.object(s, "lire", return_value=b"bretagne") as acces:
+                retabli = s.importer(ressources, {}, reprise)
+                acces.assert_called_once_with(ressources["a"][1]["url"])
+                self.assertNotIn("reemploi", retabli["ressources"][0])
+            with patch.object(s, "lire", side_effect=s.HTTPError("url", 404, "absent", None, None)):
+                with self.assertRaises(ValueError):
+                    s.importer(ressources, {}, initial)
 
 
 if __name__ == "__main__":
