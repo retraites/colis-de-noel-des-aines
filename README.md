@@ -2,6 +2,8 @@
 
 ## Veille automatisée pour Noël 2025
 
+Chaque heure, le [contrôle de publication](.github/workflows/coherence-pages.yml) compare la révision de `main` à celle servie par GitHub Pages. Après le délai de propagation et trois lectures infructueuses du marqueur, il peut demander une seule republication par révision. La publication repasse tous les tests. Un écart persistant déclenche une erreur visible dans GitHub Actions.
+
 Chaque jour à 03 h 17 UTC, la [collecte nationale](.github/workflows/sources.yml) relève les déclarations DECP et les avis BOAMP, les [délibérations et les comptes de CCAS](public/donnees/sources-locales.md), les compléments à l’annuaire DILA et les révisions du recensement Insee de 2023. Les rapprochements se font par identifiants institutionnels. Les différents millésimes géographiques restent distincts. Un changement de série ou de périmètre suspend l’import concerné.
 
 Les [avis à relire](data/marches-a-relire.json) et les [pistes de délibérations](public/donnees/pistes-scdl-2025.json) orientent les recherches. Seule la relecture documentaire peut conduire à une nouvelle fiche ou à une dépense attestée. Les totaux annuels des CCAS ne sont jamais imputés aux colis. Une source inaccessible est réessayée séparément. Le registre conserve ses dernières données vérifiées.

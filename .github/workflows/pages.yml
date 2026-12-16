@@ -1,4 +1,5 @@
 name: Vérifier et publier le registre
+run-name: ${{ inputs.reprise_coherence == 'oui' && format('Rattrapage Pages {0}', github.sha) || 'Vérifier et publier le registre' }}
 on:
   push:
     branches: [main]
@@ -33,6 +34,12 @@ on:
       - 'public/donnees/population-65-plus*'
       - 'public/donnees/couverture-communes.csv'
   workflow_dispatch:
+    inputs:
+      reprise_coherence:
+        description: Reprise automatique après contrôle de la version publique
+        type: choice
+        options: ['non', 'oui']
+        default: 'non'
 
 permissions:
   contents: read
