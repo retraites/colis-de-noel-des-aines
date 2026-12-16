@@ -4,6 +4,7 @@ import millesimes from "../public/donnees/millesimes-communes.json";
 const annees = Object.keys(millesimes).sort().reverse();
 const sources = [
   ["campagnes.csv", "Campagnes"],
+  ["territoires.csv", "Nouvelles campagnes vérifiées"],
   ["marches.csv", "Marchés publics"],
   ["paiements.csv", "Paiements justifiés des colis"],
   ["population-65-plus.csv", "Population de 65 ans ou plus · Insee 2023"],
@@ -42,6 +43,7 @@ function Index() {
       <h2>Données et sources</h2>
       <nav className="base-links" aria-label="Fichiers JSON">
         <a href="/donnees/campagnes.json" download>Campagnes · JSON</a>
+        <a href="/donnees/territoires.json" download>Nouvelles campagnes vérifiées · JSON</a>
         <a href="/donnees/marches.json" download>Marchés · JSON</a>
         <a href="/donnees/paiements.json" download>Paiements justifiés des colis · JSON</a>
         <a href="/donnees/population-65-plus.json" download>Population de 65 ans ou plus · JSON</a>

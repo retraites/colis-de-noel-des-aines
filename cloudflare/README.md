@@ -88,6 +88,27 @@ La taille maximale de cet envoi est de 8 Mio. Un lot invalide ou une erreur d’
 
 Le formulaire vérifie aussi les identifiants de `data/contrats.json` avec un index séparé limité à la commune, au département, au code INSEE et à l’année. Une personne connaissant l’identifiant d’un marché brut peut donc déposer une pièce avant sa sélection publique. Ce dépôt n’est pas une validation. L’index supplémentaire est réservé au formulaire. Il n’étend ni l’édition des dépenses ni les droits d’intégration de la rédaction.
 
+## Relais des campagnes territoriales
+
+La migration `0009_territoires.sql` crée la table indépendante `instantane_territoires`. Les scripts appellent `/api/territoires` en HTTPS, avec `Authorization: Bearer …`, sans origine navigateur ni paramètre dans l’adresse.
+
+- `HEAD` avec l’une des deux clés vérifie l’accès et le schéma. La réponse 204 est vide.
+- `POST` avec `CLE_AUTOMATE` et `Content-Type: application/json` remplace la liste entière en une transaction. La réponse 204 est vide.
+- `GET` avec `CLE_EDITION` renvoie le dernier instantané JSON avec le statut 200. La lecture ne consomme aucune décision.
+
+Le seul champ de premier niveau est `territoires`. Le corps est limité à 8 Mio pour 1 000 décisions au maximum, regroupées par lots de 100 dans D1. Chaque couple code INSEE et année est unique. Une décision comporte exactement six champs.
+
+| Champ | Valeurs admises |
+|---|---|
+| `code` | Code INSEE sur cinq caractères, y compris les codes commençant par 2A ou 2B |
+| `annee` | Entier de 2004 à 2099 |
+| `etat` | `annonce`, `remise` ou `partielle` |
+| `organisme` | `commune`, `ccas` ou `autre` |
+| `source` | URL HTTPS publique canonique de 2 048 caractères au maximum, sans paramètre, ancre, secret ni coordonnées |
+| `page` | Entier de 1 à 9 999 pour une URL terminée par `.pdf` sans distinction de casse, ou 0 pour un article |
+
+Un envoi volontaire de `{"territoires":[]}` efface la liste. En cas d’échec de la collecte, suspendre l’envoi. Un lot invalide ou une erreur d’écriture laisse intacte la liste précédente. Le Worker contrôle la structure et les liens sans les ouvrir. Les scripts doivent confirmer le caractère officiel de la pièce et vérifier la commune, l’année et l’état de la distribution. Aucune décision territoriale ne documente à elle seule une dépense.
+
 ## Relais des paiements validés
 
 Appliquer la migration `0008_paiements.sql` avant d’activer les scripts. La table `instantane_paiements` est indépendante de la liste des marchés, des propositions et de la file d’édition. Les appels à `/api/paiements` passent en HTTPS avec `Authorization: Bearer …`, sans origine navigateur ni paramètre dans l’adresse. La réponse ne peut pas être mise en cache.
@@ -106,12 +127,14 @@ Le seul champ de premier niveau est `paiements`, un tableau de 0 à 1 000 décis
 | `taxe` | `null`, `HT` ou `TTC` |
 | `source` | URL HTTPS publique canonique de 2 048 caractères au maximum, terminée par `.pdf` sans distinction de casse, sans ancre, paramètre, secret ni coordonnées |
 | `page` | Entier de 1 à 9 999 |
-| `marches` | Tableau obligatoire de 1 à 40 identifiants distincts au format du relais des marchés, triés dans l’ordre ASCII croissant, ou `[]` pour une campagne déjà publiée sans marché associé au paiement |
+| `marches` | Tableau obligatoire de 1 à 40 identifiants distincts au format du relais des marchés, triés dans l’ordre ASCII croissant, ou `[]` pour une campagne identifiée sans marché associé au paiement |
 | `payeur` | `commune` ou `ccas` |
 
 Le corps est limité à 16 Mio. D1 conserve uniquement les décisions courantes, réparties par groupes de 50 au maximum. Un lot invalide ou une erreur d’écriture laisse intacte la liste précédente. Sérialiser les envois. En cas d’échec de la collecte, suspendre l’envoi. Un envoi volontaire de `{"paiements":[]}` efface la liste courante.
 
-Pour `"marches":[]`, le Worker exige une fiche de campagne du même code INSEE et du même Noël dans son index public. Un marché seul ne suffit pas. Le script de publication vérifie à nouveau cette condition sur le catalogue courant. Une liste vide ne crée aucun lien avec d’autres marchés de la commune. Le champ absent ou nul est refusé.
+Pour `"marches":[]`, le Worker exige une campagne du même code INSEE et du même Noël dans son index public ou, entre deux déploiements, dans l’instantané territorial validé. Un marché seul ne suffit pas. Le script de publication doit vérifier à nouveau l’existence de la campagne sur le catalogue courant. Une liste vide ne crée aucun lien avec d’autres marchés de la commune. Le champ absent ou nul est refusé.
+
+Sérialiser les deux transmissions. À l’ajout, envoyer les territoires avant les paiements. Pour retirer l’unique rattachement d’un paiement, actualiser les paiements avant les territoires. Les deux instantanés ont des transactions distinctes. Si la seule référence territoriale d’un paiement disparaît avant son intégration à l’index du Worker, la lecture de la liste des paiements renvoie 503 sans effacer les données. Rétablir la référence, renvoyer une liste cohérente ou redéployer le Worker à partir du catalogue actualisé.
 
 Le Worker vérifie la structure et écarte les liens contenant des secrets ou coordonnées reconnaissables. Il n’ouvre aucun PDF. Les scripts des deux dépôts doivent vérifier la provenance publique du document, la preuve du paiement à la page indiquée et le lien avec les éventuels marchés cités. Une consultation ou une attribution seule ne démontre aucun paiement.
 

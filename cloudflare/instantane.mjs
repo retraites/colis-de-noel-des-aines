@@ -33,8 +33,27 @@ export function idMarche(id) {
 // Les noms des tables et les limites sont fixés ici, jamais tirés de la requête.
 const services = {
   marches: {table:"instantane_marches", parPartie:100, octets:8*1024*1024, erreur:"Liste de marchés non conforme."},
+  territoires: {table:"instantane_territoires", parPartie:100, octets:8*1024*1024, erreur:"Liste des territoires non conforme."},
   paiements: {table:"instantane_paiements", parPartie:50, octets:16*1024*1024, erreur:"Liste de paiements non conforme."}
 };
+
+// La même vérification couvre la lecture par l'éditeur et les références
+// territoriales utilisables entre deux déploiements du catalogue.
+export async function lireInstantane(db,nom,conforme) {
+  const {table,parPartie}=services[nom];
+  const [lot]=await db.batch([db.prepare("SELECT partie,contenu FROM "+table+" ORDER BY partie")]);
+  const lignes=[];
+  for (const [index,ligne] of lot.results.entries()) {
+    if (ligne.partie!==index) throw new Error("Instantané incomplet.");
+    const partie=JSON.parse(ligne.contenu);
+    if (!Array.isArray(partie) || partie.length<1 || partie.length>parPartie ||
+        (index+1<lot.results.length && partie.length!==parPartie)) throw new Error("Partie invalide.");
+    lignes.push(...partie);
+  }
+  const contenu={[nom]:lignes};
+  if (!await conforme(contenu,db)) throw new Error("Instantané invalide.");
+  return contenu;
+}
 
 export function relais(nom,conforme) {
   const {table,parPartie,octets,erreur:invalide}=services[nom];
@@ -49,22 +68,6 @@ export function relais(nom,conforme) {
     }
     await db.batch(requetes);
     return succes();
-  }
-
-  async function lireInstantane(db) {
-    const [lot]=await db.batch([db.prepare("SELECT partie,contenu FROM "+table+" ORDER BY partie")]);
-    const lignes=[];
-    for (const [index,ligne] of lot.results.entries()) {
-      if (ligne.partie!==index) throw new Error("Instantané incomplet.");
-      const partie=JSON.parse(ligne.contenu);
-      if (!Array.isArray(partie) || partie.length<1 || partie.length>parPartie ||
-          (index+1<lot.results.length && partie.length!==parPartie)) throw new Error("Partie invalide.");
-      lignes.push(...partie);
-    }
-    // Aucun accès à la file des dépenses, aux propositions ou aux données de relecture.
-    const contenu={[nom]:lignes};
-    if (!conforme(contenu)) throw new Error("Instantané invalide.");
-    return Response.json(contenu,{headers});
   }
 
   return async function traiter(request,env,lire) {
@@ -89,13 +92,13 @@ export function relais(nom,conforme) {
         await env.DB.batch([env.DB.prepare("SELECT partie,contenu FROM "+table+" LIMIT 0")]);
         return succes();
       }
-      if (method==="GET") return await lireInstantane(env.DB);
+      if (method==="GET") return Response.json(await lireInstantane(env.DB,nom,conforme),{headers});
       if (!/^application\/json(?:\s*;\s*charset\s*=\s*(?:"utf-8"|utf-8))?$/i.test(request.headers.get("Content-Type") || "")) {
         return echec(415,"Le contenu doit être au format JSON.");
       }
       const {contenu,erreur}=await lire(request,octets);
       if (erreur) return echec(erreur,"Envoi illisible ou trop volumineux.");
-      if (!conforme(contenu)) return echec(400,invalide);
+      if (!await conforme(contenu,env.DB)) return echec(400,invalide);
       return await remplacer(env.DB,contenu[nom]);
     } catch {
       return echec(503,"Synchronisation momentanément indisponible.");

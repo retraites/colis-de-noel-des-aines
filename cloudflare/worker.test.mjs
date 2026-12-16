@@ -598,6 +598,7 @@ const paiements = (env,options) => relais(env,options,"/api/paiements");
 function configPaiements(t) {
   const contexte=configMarches(t);
   contexte.local.exec(readFileSync(new URL("migrations/0008_paiements.sql",import.meta.url),"utf8"));
+  contexte.local.exec(readFileSync(new URL("migrations/0009_territoires.sql",import.meta.url),"utf8"));
   return contexte;
 }
 
@@ -730,4 +731,128 @@ test("les 1 000 paiements sont remplacés ou effacés en bloc sans toucher aux a
   assert.equal(local.prepare("SELECT COUNT(*) AS n FROM propositions").get().n,1);
   assert.deepEqual(await (await relais(env)).json(),paquet);
   assert.deepEqual(await (await edition(env)).json(),{editions:[]});
+});
+
+// Une décision territoriale documente un exercice, jamais un paiement.
+const territoire = {
+  code:"06108",annee:2025,etat:"remise",organisme:"ccas",
+  source:"https://mairie.example.org/bulletins/No%C3%ABl-2025.PdF",page:1
+};
+const communes = {territoires:[territoire]};
+const territoires = (env,options) => relais(env,options,"/api/territoires");
+
+test("le relais territorial refuse les navigateurs, les paramètres, les accès croisés et les envois trop longs",async t=>{
+  const {env,local}=configPaiements(t);
+  for (const cle of [env.CLE_EDITION,env.CLE_AUTOMATE]) {
+    const rep=await territoires(env,{method:"HEAD",cle});
+    assert.equal(rep.status,204);
+    assert.equal(await rep.text(),"");
+    assert.match(rep.headers.get("Cache-Control"),/private, no-store/);
+    assert.equal(rep.headers.has("Access-Control-Allow-Origin"),false);
+  }
+  for (const [options,statut] of [
+    [{cle:""},401],[{headers:admin(local)},401],[{cle:env.CLE_AUTOMATE},403],
+    [{cle:env.CLE_EDITION,corps:communes},403],[{method:"DELETE"},405],
+    [{headers:{Origin:origin},method:"OPTIONS"},403],[{headers:{"Sec-Fetch-Site":"none"}},403],
+    [{params:"?page=2"},400],[{params:"?id=1",corps:communes},400],
+    [{corps:communes,headers:{"Content-Type":"text/plain"}},415],
+    [{corps:communes,headers:{"Content-Length":"8388609"}},413],
+    [{corps:communes,brut:"{"},400]
+  ]) {
+    const rep=await territoires(env,options);
+    assert.equal(rep.status,statut);
+    assert.equal(rep.headers.has("Access-Control-Allow-Origin"),false);
+  }
+  const doubles={...env,CLE_AUTOMATE:env.CLE_EDITION};
+  assert.equal((await territoires(doubles)).status,401);
+  assert.equal((await territoires(doubles,{corps:communes})).status,401);
+  assert.equal((await territoires({...env,LECTURES:{limit:async()=>({success:false})}})).status,429);
+  assert.deepEqual(await (await territoires(env)).json(),{territoires:[]});
+});
+
+test("les territoires distinguent la page d'un PDF et l'article public, sans texte ou montant",async t=>{
+  const {env}=configPaiements(t);
+  const article={...territoire,code:"2B042",etat:"annonce",organisme:"commune",annee:2004,
+                 source:"https://mairie.example.org/actualites/colis-de-noel",page:0};
+  const valides={territoires:[territoire,article,{...territoire,annee:2099,organisme:"autre",etat:"partielle",page:9999}]};
+  const rep=await territoires(env,{corps:valides});
+  assert.equal(rep.status,204);
+  assert.equal(await rep.text(),"");
+  for (const corps of [null,[],{},paquet,virement,{territoires:null},{territoires:[null]},{...communes,issue:1},
+                       {territoires:[territoire,{...territoire,organisme:"commune",etat:"annonce"}]}]) {
+    assert.equal((await territoires(env,{corps})).status,400);
+  }
+  for (const champs of [
+    {code:6108},{code:"6108"},{code:"2b001"},{code:"0A123"},{annee:2003},{annee:2100},{annee:"2025"},
+    {etat:"verse"},{etat:null},{organisme:"CCAS"},{organisme:"autres"},{organisme:undefined},
+    {page:0},{page:1.5},{page:"1"},{page:10000},{page:undefined},{source:article.source},
+    {centimes:123},{observations:"privé"},{fiche:"inconnue"},{paiements:[]},{id:"visiteur"},
+    ...[null,1,"",avis,achat,territoire.source+"#page=1",article.source+"?doc=1",article.source+"?",
+      article.source+"#",article.source+"%3Fid=1",article.source+"%23page",article.source+"%40exemple.org",
+      article.source+"/06-12-34-56-78",article.source+"/github_pat_prive",article.source+"/token/secret",
+      article.source+"%0D",article.source+"a".repeat(2048),"http://mairie.example.org/bilan",
+      "https://nom:secret@mairie.example.org/","https://127.0.0.1/","https://mairie.example.org/a/../b"]
+      .map(source=>({source,page:0})),
+  ]) {
+    assert.equal((await territoires(env,{corps:{territoires:[{...territoire,...champs}]}})).status,400);
+  }
+  assert.deepEqual(await (await territoires(env)).json(),valides);
+});
+
+test("1 000 décisions territoriales sont remplacées ou retirées en bloc sans toucher aux autres tables",async t=>{
+  const {env,local}=configPaiements(t);
+  await envoi(env,{...example,observations:"Dossier confidentiel"});
+  assert.equal((await paiements(env,{corps:virement})).status,204);
+  assert.equal((await relais(env,{corps:paquet})).status,204);
+  assert.equal((await territoires(env,{corps:communes})).status,204);
+  const mille={territoires:Array.from({length:1000},(_,i)=>({...territoire,code:String(10000+i)}))};
+  assert.equal((await territoires(env,{corps:{territoires:[...mille.territoires,territoire]}})).status,400);
+  local.exec("CREATE TRIGGER panne BEFORE INSERT ON instantane_territoires WHEN NEW.partie=1 BEGIN SELECT RAISE(ABORT,'incident'); END;");
+  assert.equal((await territoires(env,{corps:mille})).status,503);
+  assert.deepEqual(await (await territoires(env)).json(),communes);
+  local.exec("DROP TRIGGER panne");
+  assert.equal((await territoires(env,{corps:mille})).status,204);
+  assert.deepEqual(await (await territoires(env)).json(),mille);
+  assert.equal(local.prepare("SELECT COUNT(*) AS n FROM instantane_territoires").get().n,10);
+  assert.equal((await territoires(env,{corps:{territoires:[]}})).status,204);
+  assert.deepEqual(await (await territoires(env)).json(),{territoires:[]});
+  assert.equal(local.prepare("SELECT COUNT(*) AS n FROM propositions").get().n,1);
+  assert.deepEqual(await (await relais(env)).json(),paquet);
+  assert.deepEqual(await (await paiements(env)).json(),virement);
+  assert.deepEqual(await (await edition(env)).json(),{editions:[]});
+});
+
+test("une campagne nouvelle peut rattacher un paiement sans marché au même code et exercice uniquement",async t=>{
+  const {env,local}=configPaiements(t);
+  // Un exercice futur de test reste absent de l'index déployé.
+  const nouvelle={...territoire,annee:2098};
+  const direct={...paiement,code:nouvelle.code,annee:nouvelle.annee,marches:[]};
+  const corps={paiements:[direct,paiement]};
+  assert.equal((await paiements(env,{corps})).status,400);
+  assert.equal((await territoires(env,{corps:{territoires:[nouvelle]}})).status,204);
+  assert.deepEqual(await (await paiements(env)).json(),{paiements:[]});
+  assert.equal((await paiements(env,{corps})).status,204);
+  for (const champs of [
+    {code:"06109"},{annee:2097},{marches:null},{marches:undefined},{marches:["inconnu"]},
+    {centimes:0},{page:0},{source:"https://mairie.example.org/article"},{payeur:"autre"}
+  ]) {
+    const rep=await paiements(env,{corps:{paiements:[{...direct,...champs}]}});
+    assert.equal(rep.status,400);
+  }
+  assert.deepEqual(await (await paiements(env)).json(),corps);
+
+  // Un instantané territorial altéré ne livre ni son contenu ni les paiements qui en dépendent.
+  local.prepare("UPDATE instantane_territoires SET contenu=?").run(JSON.stringify([{...nouvelle,note:"confidentiel"}]));
+  for (const rep of [await territoires(env),await paiements(env),await paiements(env,{corps})]) {
+    assert.equal(rep.status,503);
+    assert.doesNotMatch(await rep.text(),/confidentiel/);
+  }
+  assert.equal((await territoires(env,{corps:{territoires:[]}})).status,204);
+  assert.equal((await paiements(env,{corps})).status,400);
+  assert.equal((await paiements(env)).status,503);
+  // Le retrait n'efface aucun paiement. Un nouvel envoi rétablit une liste cohérente.
+  assert.equal(local.prepare("SELECT COUNT(*) AS n FROM instantane_paiements").get().n,1);
+  const classique={paiements:[{...direct,code:"91114",annee:2025},paiement]};
+  assert.equal((await paiements(env,{corps:classique})).status,204);
+  assert.deepEqual(await (await paiements(env)).json(),classique);
 });

@@ -7,6 +7,7 @@ from unittest.mock import patch
 
 from scripts import editions_marches as edition
 from scripts import editions_paiements
+from scripts import editions_territoires
 from scripts import marches_valides as mv
 
 
@@ -94,10 +95,11 @@ class PublicationMarches(unittest.TestCase):
         filtre = workflow.split("  pull_request:\n")[1].split("  workflow_dispatch:")[0]
         self.assertIn("paths-ignore:", filtre)
         self.assertEqual({l.strip()[3:-1] for l in filtre.splitlines() if l.strip().startswith("- '")},
-                         {*edition.EXPORTS, *editions_paiements.EXPORTS,
-                          "data/marches-valides/*.json", "data/paiements-valides/*.json"})
+                         {*edition.EXPORTS, *editions_paiements.EXPORTS, *editions_territoires.EXPORTS,
+                          "data/marches-valides/*.json", "data/paiements-valides/*.json",
+                          "data/territoires-valides/*.json"})
         self.assertIn("push:\n    branches: [main]\n  pull_request:", workflow)
-        for action in ("marches.yml","paiements.yml","pages.yml"):
+        for action in ("marches.yml","paiements.yml","territoires.yml","pages.yml"):
             s = (mv.ROOT / ".github/workflows" / action).read_text(encoding="utf-8")
             for test in ("npm test", "node --test", "unittest discover"):
                 self.assertIn(test, s)

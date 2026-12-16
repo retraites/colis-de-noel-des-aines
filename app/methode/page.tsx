@@ -304,6 +304,21 @@ export default function Page() {
               restent en attente. Un marché ne prouve ni la remise des colis ni la
               somme effectivement payée.
             </p>
+            <h3>Comment les nouvelles campagnes sont-elles vérifiées ?</h3>
+            <p>
+              Pour Noël 2025, Dot recherche les campagnes, puis une seconde tâche
+              relit la pièce originale. Avant la publication automatique, le registre
+              contrôle l’origine municipale du document, le public, la période et
+              l’étape de distribution. Chaque fiche cite sa source, avec la page
+              lorsqu’il s’agit d’un PDF.
+            </p>
+            <p>
+              Une annonce reste signalée comme telle jusqu’à ce qu’une nouvelle
+              pièce atteste une remise. Une distribution partielle compte parmi les
+              remises documentées et porte une mention explicite. Les résultats
+              incertains restent en attente. L’absence de pièce ne permet pas de
+              conclure à l’absence de colis.
+            </p>
             <h3>Comment vérifions-nous le total payé ?</h3>
             <p>
               Dot recherche le justificatif de la commune ou du CCAS, y compris
@@ -709,6 +724,8 @@ export default function Page() {
               {[
                 ["campagnes.csv", "Campagnes · CSV"],
                 ["campagnes.json", "Campagnes · JSON"],
+                ["territoires.csv", "Nouvelles campagnes vérifiées · CSV"],
+                ["territoires.json", "Nouvelles campagnes vérifiées · JSON"],
                 ["tarifs.csv", "Tarifs par format et pièces justificatives · CSV"],
                 ["marches.csv", "Marchés · CSV"],
                 ["marches.json", "Marchés · JSON"],
