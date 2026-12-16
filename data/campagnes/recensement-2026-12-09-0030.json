@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Chirongui",
+    "code": "97606",
+    "dept": "976",
+    "region": "Mayotte",
+    "org": "Commune et CCAS de Chirongui, avec associations locales",
+    "title": "Distribution de colis de collations scolaires reconvertis en aide alimentaire",
+    "year": 2020,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 4100,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles en difficulté et autres bénéficiaires du CCAS dans les villages de Chirongui.",
+    "note": "En avril 2020, la commune et le CCAS ont organisé la redistribution de collations fournies dans le cadre du dispositif scolaire, avec des associations. Le reportage confirme 4 100 sachets alimentaires distribués (sandwichs, yaourts, fruits et madeleines). Les bons d’achat relèvent d’une action distincte.",
+    "sources": [
+      {
+        "url": "https://old1.lejournaldemayotte.com/2020/04/04/chirongui-aussi-a-releve-avec-succes-le-defi-de-la-distribution-des-collations-scolaires/",
+        "title": "Chirongui a relevé le défi de la distribution des collations scolaires",
+        "publisher": "Le Journal de Mayotte",
+        "date": "2020-04-04",
+        "locator": "En avril 2020, la commune et le CCAS ont organisé la redistribution de collations fournies dans le cadre du dispositif scolaire, avec des associations. Le reportage confirme 4 100 sachets alimentaires distribués (sandwichs, yaourts, fruits et madeleines). Les bons d’achat relèvent d’une action distincte."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  },
+  {
+    "city": "Corbeilles",
+    "code": "45103",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Corbeilles",
+    "title": "Remise de colis alimentaires en décembre",
+    "year": 2023,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 9,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles et personnes seules.",
+    "note": "Le procès-verbal du 19 décembre confirme neuf colis alimentaires effectivement distribués le 14 décembre à la salle du Gâtinais.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/d4caa1176d1b84fbcf9ac7e58681ef7a",
+        "title": "Procès-verbal du conseil municipal du 19 décembre 2023",
+        "publisher": "Commune de Corbeilles",
+        "date": "2023-12-19",
+        "locator": "Le procès-verbal du 19 décembre confirme neuf colis alimentaires effectivement distribués le 14 décembre à la salle du Gâtinais."
+      }
+    ],
+    "canalRecherche": "Procès-verbal municipal relu, copie"
+  },
+  {
+    "city": "La Roche-Blanche",
+    "code": "44222",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Élus et CCAS de La Roche-Blanche (Loire-Atlantique)",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 156,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bulletin municipal de décembre 2024 indique que les élus du CCAS ont distribué 156 colis gourmands. Il s’agit de La Roche-Blanche en Loire-Atlantique, dans le Pays d’Ancenis.",
+    "sources": [
+      {
+        "url": "https://www.larocheblanche.fr/fileadmin/user_upload/Info_Vert_272_D%C3%A9cembre_2024.pdf#page=2",
+        "title": "Info Vert n°272, décembre 2024",
+        "publisher": "Commune de La Roche-Blanche (44)",
+        "date": null,
+        "locator": "Le bulletin municipal de décembre 2024 indique que les élus du CCAS ont distribué 156 colis gourmands. Il s’agit de La Roche-Blanche en Loire-Atlantique, dans le Pays d’Ancenis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Coupvray",
+    "code": "77132",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Coupvray",
+    "title": "Colis gourmands de Noël",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 130,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le magazine municipal confirme 130 colis gourmands distribués les 15, 16 et 17 novembre 2021 pour Noël. Il décrit notamment le vin et les terrines des paniers.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/coupvray-mag-n-10-janvier-2022-la-municipalite-vous-4056259",
+        "title": "Coupvray mag n°10, janvier 2022",
+        "publisher": "Commune de Coupvray",
+        "date": null,
+        "locator": "Le magazine municipal confirme 130 colis gourmands distribués les 15, 16 et 17 novembre 2021 pour Noël. Il décrit notamment le vin et les terrines des paniers."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu, copie"
+  },
+  {
+    "city": "Sainte-Suzanne",
+    "code": "25526",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Sainte-Suzanne (Doubs)",
+    "title": "Colis de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus de Sainte-Suzanne dans le Doubs.",
+    "note": "Le bulletin municipal confirme que les membres du CCAS ont remis à Noël des colis garnis de produits du Sud-Ouest. Il évoque 130 colis dans l’opération mais précise que quelques-uns n’ont pas été remis avant Noël : total final non établi.",
+    "sources": [
+      {
+        "url": "https://www.mairiepontderoide.fr/fileadmin/mediatheque_sainte-suzanne/Kiosque/Bulletin_Municipal/2014-2020/Bulletin_Ste_Suzanne_2017-2.pdf#page=11",
+        "title": "Bulletin municipal de Sainte-Suzanne, n°2 de 2017",
+        "publisher": "Commune de Sainte-Suzanne (Doubs)",
+        "date": null,
+        "locator": "Le bulletin municipal confirme que les membres du CCAS ont remis à Noël des colis garnis de produits du Sud-Ouest. Il évoque 130 colis dans l’opération mais précise que quelques-uns n’ont pas été remis avant Noël : total final non établi."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu, copie dans le kiosque communal"
+  }
+]

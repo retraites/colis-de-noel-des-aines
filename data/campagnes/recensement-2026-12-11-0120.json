@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Genis-Laval",
+    "code": "69204",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Genis-Laval",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le conseil municipal du 21 décembre revient sur la distribution effectuée la semaine précédente. La ville décrit le programme annuel comme un colis gourmand : https://www.saintgenislaval.fr/mes-services/seniors/les-rendez-vous-seniors. Aucun décompte dans le procès-verbal.",
+    "sources": [
+      {
+        "url": "https://www.saintgenislaval.fr/include/viewFile.php?idtf=15311&path=b5%2F15311_465_PV_CM_20231221.pdf#page=2",
+        "title": "Procès-verbal du conseil municipal du 21 décembre 2023",
+        "publisher": "Ville de Saint-Genis-Laval",
+        "date": "2023-12-21",
+        "locator": "p. 2, évocation au passé de la distribution"
+      }
+    ],
+    "canalRecherche": "archives municipales"
+  },
+  {
+    "city": "Saint-Genis-Laval",
+    "code": "69204",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Genis-Laval",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus",
+    "note": "Le Progrès confirme la distribution. Le titre évoque près de 2 000 colis tandis que le chapeau dénombre approximativement les personnes bénéficiaires ; aucun chiffre exact n’est retenu. La ville précise la nature gourmande du programme annuel : https://www.saintgenislaval.fr/mes-services/seniors/les-rendez-vous-seniors.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/culture-loisirs/2024/12/17/pres-de-2000-colis-de-noel-ont-ete-distribues-aux-seniors",
+        "title": "Près de 2000 colis de Noël ont été distribués aux seniors",
+        "publisher": "Le Progrès",
+        "date": "2024-12-17",
+        "locator": "Titre et chapeau du compte rendu ; programme gourmand sur la page du CCAS"
+      }
+    ],
+    "canalRecherche": "presse locale recoupée avec le CCAS"
+  },
+  {
+    "city": "Cuffy",
+    "code": "18082",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Cuffy",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 152,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 63 ans et plus",
+    "note": "Le bulletin municipal de janvier 2024 donne le nombre effectivement distribué lors des fêtes de fin 2023.",
+    "sources": [
+      {
+        "url": "https://www.mairie-cuffy.fr/userfile/fichier-telechargement/1704708404-bulletin-municipal-janvier-2024.pdf#page=12",
+        "title": "Bulletin municipal de janvier 2024",
+        "publisher": "Mairie de Cuffy",
+        "date": null,
+        "locator": "p. 12, section « Colis de Noël »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Fréthun",
+    "code": "62360",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Fréthun, commission sociale",
+    "title": "Colis de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 139,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Le bulletin chiffre 139 colis remis à domicile et montre des conserves, produits alimentaires et bouteilles. Le bon alimentaire prévu par le conseil municipal est distinct et n’est pas compté dans les colis.",
+    "sources": [
+      {
+        "url": "https://www.frethun.fr/wp-content/uploads/2019/09/BULLETIN-2019_HD-copie.pdf#page=17",
+        "title": "Bulletin municipal de Fréthun 2019",
+        "publisher": "Ville de Fréthun",
+        "date": null,
+        "locator": "p. 17, distribution à domicile et photographies des produits"
+      }
+    ],
+    "canalRecherche": "archives municipales"
+  },
+  {
+    "city": "Fréthun",
+    "code": "62360",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Fréthun",
+    "title": "Colis de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Le bulletin municipal confirme la distribution le lundi 23 décembre 2019. La photographie de la rubrique montre les denrées du colis. Le nombre de 154 désigne les aînés concernés, pas un décompte séparé des colis.",
+    "sources": [
+      {
+        "url": "https://www.frethun.fr/wp-content/uploads/2020/03/2020-en-A4-1.pdf#page=30",
+        "title": "Bulletin municipal de Fréthun 2020",
+        "publisher": "Ville de Fréthun",
+        "date": null,
+        "locator": "p. 30, compte rendu de la distribution et photographie des produits"
+      }
+    ],
+    "canalRecherche": "archives municipales"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Chalais",
+    "code": "16073",
+    "dept": "16",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Chalais",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de 65 ans et plus, inscrits sur les listes électorales ou nouvellement arrivés et déclarés à la mairie.",
+    "note": "Le bulletin indique que 292 personnes seules et 117 couples ont reçu un colis gourmand composé de produits achetés dans les commerces locaux. Les colis annoncés pour les agents communaux sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.chalais.net/upload/medias/bulletin-municipal-n2-2021-web.pdf#page=15",
+        "title": "ChalaisMag n° 2, décembre 2021",
+        "publisher": "Commune de Chalais",
+        "date": null,
+        "locator": "PDF p. 15, « Social : Colis de Noël ». "
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Fontenay-lès-Briis",
+    "code": "91243",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Fontenay-lès-Briis",
+    "title": "Colis gourmands de fin d’année remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus ne participant pas au repas de fin d’année.",
+    "note": "Le CCAS a distribué près de 90 colis gourmands durant la semaine suivant le repas du 9 décembre 2022. La composition n’est pas détaillée.",
+    "sources": [
+      {
+        "url": "https://www.fontenay-les-briis.fr/wp-content/uploads/LDF-Avril-2023.pdf#page=12",
+        "title": "La Lettre de Fontenay-lès-Briis n° 140, avril 2023",
+        "publisher": "Commune de Fontenay-lès-Briis",
+        "date": null,
+        "locator": "PDF p. 12, bilan du repas et des colis des aînés."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Hermeville",
+    "code": "76357",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune d’Hermeville",
+    "title": "Colis de Noël avec ballotins de chocolats remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 81,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés à partir de 63 ans.",
+    "note": "Le 3 décembre, la commune a distribué 81 colis à emporter, avec un menu de fête, des petits pains et des ballotins de chocolat. Ce n’était pas un repas servi sur place.",
+    "sources": [
+      {
+        "url": "https://www.hermeville.fr/sites/default/files/media/downloads/bulletin-complet-hermeville-2022-web.pdf#page=48",
+        "title": "Bulletin municipal d’Hermeville 2022",
+        "publisher": "Commune d’Hermeville",
+        "date": null,
+        "locator": "PDF p. 48–49, rubrique « Le colis des Aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Mers-sur-Indre",
+    "code": "36120",
+    "dept": "36",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Mers-sur-Indre, comité social",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés concernés par le repas annulé ; âge minimal non indiqué pour 2020.",
+    "note": "Le comité social a commencé la remise le 11 décembre 2020. Les colis de Noël contenaient des produits salés et sucrés et une boisson, achetés auprès de commerces locaux.",
+    "sources": [
+      {
+        "url": "https://mers-sur-indre-village.fr/wp-content/uploads/sites/144/2023/03/2021-Bulletin-01.pdf#page=13",
+        "title": "Bulletin municipal de Mers-sur-Indre 2021",
+        "publisher": "Commune de Mers-sur-Indre",
+        "date": null,
+        "locator": "PDF p. 13, « Les colis des séniors »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Mers-sur-Indre",
+    "code": "36120",
+    "dept": "36",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Mers-sur-Indre, comité social",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de 70 ans et plus ayant choisi le colis.",
+    "note": "Le comité social a remis les colis après leur confection le 4 décembre. Ils contenaient notamment du Vouvray, de la rillonée du Berry, des gâteaux, des produits apéritifs, des asperges et des chocolats. Date exacte de remise non précisée.",
+    "sources": [
+      {
+        "url": "https://mers-sur-indre-village.fr/wp-content/uploads/sites/144/2025/01/2025-Bulletin-01.pdf#page=18",
+        "title": "Bulletin municipal de Mers-sur-Indre 2025",
+        "publisher": "Commune de Mers-sur-Indre",
+        "date": null,
+        "locator": "PDF p. 17–18, le repas de Noël et les colis des séniors."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "city": "Communay",
+    "code": "69272",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Communay",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bulletin de janvier 2022 revient sur les colis de Noël remis par le CCAS aux aînés à la fin de 2021. Ils contenaient des produits alimentaires du Sud-Ouest et une conserve des Jardins de Lucie. Les colis spécifiques des résidents en EHPAD sont distincts. Le bulletin ne précise ni la quantité ni le jour de remise.",
+    "sources": [
+      {
+        "url": "https://www.communay.fr/images/bulletins/bm85_janvier2022.pdf#page=6",
+        "title": "Bulletin municipal de Communay n° 85, janvier 2022, p. 6",
+        "publisher": "Commune de Communay",
+        "date": null,
+        "locator": "Page 6, encadré « Honneur aux Aînés ! »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

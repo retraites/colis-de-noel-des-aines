@@ -1,0 +1,95 @@
+[
+  {
+    "city": "Loupiac",
+    "code": "81149",
+    "dept": "81",
+    "region": "Occitanie",
+    "org": "Commune de Loupiac et comité des fêtes",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; âge minimal non indiqué.",
+    "note": "À la fin de 2023, lors des festivités de Noël, le comité des fêtes et l’équipe municipale ont remis le colis gourmand traditionnel aux aînés. Le nombre, la date précise et le détail des aliments ne sont pas publiés.",
+    "sources": [
+      {
+        "url": "https://mairie-loupiac-tarn.fr/wp-content/uploads/2024/02/buljjanvier2024-site.pdf#page=8",
+        "title": "L’Écho de Loupiac n° 31, janvier 2024",
+        "publisher": "Commune de Loupiac",
+        "date": null,
+        "locator": "PDF p. 8, rubrique « Le mot du comité des fêtes », bilan de fin 2023."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Épannes",
+    "code": "79112",
+    "dept": "79",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune d’Épannes",
+    "title": "Colis gourmands de fin d’année remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans.",
+    "note": "La commune a distribué des colis gourmands fin décembre 2020 en remplacement du repas des aînés. Le compte rendu mentionne 158 personnes bénéficiaires, sans décompte distinct des colis ni détail des aliments.",
+    "sources": [
+      {
+        "url": "https://www.epannes.fr/wp-content/uploads/2021/12/627005.pdf#page=3",
+        "title": "Compte rendu du conseil municipal du 12 janvier 2021",
+        "publisher": "Commune d’Épannes",
+        "date": "2021-01-12",
+        "locator": "PDF p. 3, rubrique « Voeux 2021 »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Le Vigan",
+    "code": "46334",
+    "dept": "46",
+    "region": "Occitanie",
+    "org": "CCAS du Vigan-en-Quercy",
+    "title": "Colis gourmands de Noël remis à domicile aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 90 ans et plus qui ne pouvaient venir au goûter de Noël.",
+    "note": "Les membres du CCAS ont remis à domicile un colis gourmand aux aînés concernés pour Noël 2022. Le bulletin ne donne pas de quantité ni de jour de remise. Les douceurs servies au goûter constituent une opération distincte.",
+    "sources": [
+      {
+        "url": "https://www.levigan46.fr/userfile/fichier-telechargement/1690466303-Bulletin-municipal-n16---juin-2023.pdf#page=1",
+        "title": "La Gazette du Vigan n° 16, juin 2023",
+        "publisher": "Commune du Vigan-en-Quercy",
+        "date": null,
+        "locator": "PDF p. 1, rubrique « Goûter de Noël 2022 », dernier paragraphe."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

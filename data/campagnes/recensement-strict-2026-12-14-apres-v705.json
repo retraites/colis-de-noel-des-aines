@@ -1,0 +1,257 @@
+[
+  {
+    "city": "Sceaux",
+    "code": "92071",
+    "dept": "92",
+    "region": "Île-de-France",
+    "org": "Ville de Sceaux",
+    "title": "Coffrets de chocolats de fin d’année remis par la Ville",
+    "year": 2002,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Public mixte : personnes handicapées et bénéficiaires du maintien à domicile de la Ville, dont des aînés.",
+    "note": "Le bulletin de février 2003 rapporte la remise de boîtes de chocolats par les services municipaux lors des fêtes de fin d’année 2002. Le total de 260 couvre l’ensemble des personnes handicapées et des usagers du maintien à domicile ; le nombre pour les aînés seuls n’est pas publié. Le bulletin municipal n°329 de septembre 2003, p. 15, confirme que le service municipal intervenait auprès des personnes âgées.",
+    "sources": [
+      {
+        "url": "https://archives.sceaux.fr/sites/default/files/files_d6/am_sceaux_bm_0323_2003_fevrier_0.pdf#page=7",
+        "title": "Sceaux magazine n°323, février 2003 : Quand nos aînés font la fête…",
+        "publisher": "Ville de Sceaux",
+        "date": null,
+        "locator": "PDF p. 7, rubrique Reportages ; page originale contrôlée visuellement."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Saint-Xandre",
+    "code": "17414",
+    "dept": "17",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS et élus de Saint-Xandre",
+    "title": "980 ballotins de chocolats de fin d’année remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 980,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus.",
+    "note": "Les élus ont remis 980 ballotins de chocolats en porte-à-porte pour les fêtes de fin d’année 2023.",
+    "sources": [
+      {
+        "url": "https://www.saint-xandre.fr/wp-content/uploads/2024/07/BM-St-Xandre-N%C2%B08-web.pdf#page=14",
+        "title": "Saint-Xandre Actu n°8, bilan du CCAS 2023",
+        "publisher": "Commune de Saint-Xandre",
+        "date": null,
+        "locator": "PDF et page imprimée 14, original contrôlé visuellement."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Morsang-sur-Seine",
+    "code": "91435",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune de Morsang-sur-Seine",
+    "title": "Ballotins de chocolats de fin d’année remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Pour les fêtes de fin d’année de décembre 2022, les conseillers municipaux ont distribué des ballotins de chocolats aux aînés. Le nombre remis n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.mairie-morsangsurseine.fr/ad_attachment/Le_Tambour/107/Tambour%20107.pdf#page=3",
+        "title": "Le Tambour n°107, avril 2023",
+        "publisher": "Commune de Morsang-sur-Seine",
+        "date": null,
+        "locator": "PDF p. 3, distribution de chocolats aux seniors, page contrôlée visuellement."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Gimont",
+    "code": "32147",
+    "dept": "32",
+    "region": "Occitanie",
+    "org": "Commune de Gimont",
+    "title": "Ballotins de chocolats de fin d’année remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus.",
+    "note": "Les élus ont remis en mains propres des ballotins de chocolats issus d’artisans locaux pour les fêtes de fin d’année 2020. L’article indique des centaines de ballotins sans total précis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2021/01/12/solidarite-des-chocolats-ont-ete-distribues-aux-aines-gimontois-9306030.php",
+        "title": "Solidarité : des chocolats ont été distribués aux aînés gimontois",
+        "publisher": "La Dépêche du Midi",
+        "date": "2021-01-12",
+        "locator": "Article original en accès libre, paragraphes décrivant l’opération et les remises."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "La Grande-Motte",
+    "code": "34344",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "Ville de La Grande-Motte",
+    "title": "Près de 1 900 boîtes de chocolats de Noël remises aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1900,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Les élus et agents municipaux ont distribué près de 1 900 boîtes de chocolats au Palais des Congrès. Le repas des aînés et ses convives ne sont pas inclus dans ce chiffre.",
+    "sources": [
+      {
+        "url": "https://www.lagrandemotte.fr/?action=view&data=WzE1NiwiZjIzZGI4YWI1MjdlIiwwLDAsMTI0LDFd&endpoint=view_in_browser&mailpoet_router=",
+        "title": "Infolettre du 12 décembre 2025, Chocolats et repas",
+        "publisher": "Commune de La Grande-Motte",
+        "date": "2025-12-12",
+        "locator": "Rubrique d’ouverture, infolettre municipale publiquement accessible."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Joué-lès-Tours",
+    "code": "37122",
+    "dept": "37",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Joué-lès-Tours",
+    "title": "4 500 ballotins de chocolats de Noël remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 4500,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors jocondiens ; la Ville indique plus de 75 ans dans son actualité de décembre 2025.",
+    "note": "Le magazine municipal confirme 4 500 ballotins de chocolats remis aux seniors pour la campagne de Noël ouverte en décembre 2025. Les repas de janvier 2026, décrits dans un encadré séparé, ne sont pas comptés.",
+    "sources": [
+      {
+        "url": "https://www.jouelestours.fr/wp-content/uploads/kiosque/JMV-138.pdf#page=23",
+        "title": "Joué ma Ville n°138, mars-avril 2026",
+        "publisher": "Commune de Joué-lès-Tours",
+        "date": null,
+        "locator": "PDF p. 23, Chocolats de Noël, page originale contrôlée visuellement."
+      },
+      {
+        "url": "https://www.jouelestours.fr/solidarite-jocondienne-distribution-de-chocolats/",
+        "title": "Solidarité jocondienne : distribution de chocolats",
+        "publisher": "Commune de Joué-lès-Tours",
+        "date": "2025-12-30",
+        "locator": "Article municipal du 30 décembre 2025 ; CCAS, public de plus de 75 ans et remises à domicile."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Fragnes-La Loyère",
+    "code": "71204",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Fragnes-La Loyère",
+    "title": "59 colis alimentaires de Noël remis aux aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 59,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au banquet.",
+    "note": "Les élus et le CCAS ont distribué le 12 décembre 41 colis individuels et 18 colis pour deux personnes, soit 59 colis gourmands. Les cinq colis solidaires distincts ne sont pas comptés.",
+    "sources": [
+      {
+        "url": "https://www.info-chalon.com/articles/2026/12/14/116508/fragnes-la-loyere-des-colis-pour-les-seniors-et-noel-solidaire-pour-les-personnes-en-difficulte/",
+        "title": "Fragnes La Loyère : des colis pour les seniors et Noël solidaire pour les personnes en difficulté",
+        "publisher": "Info-Chalon",
+        "date": "2026-12-14",
+        "locator": "Article original en accès libre, paragraphes sur la distribution aux seniors."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Champforgeuil",
+    "code": "71081",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Champforgeuil",
+    "title": "Colis de Noël de produits locaux remis aux aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits de plus de 70 ans.",
+    "note": "Le CCAS a remis des colis garnis de produits locaux le 12 décembre. Le reportage annonce un total de 230 colis pour l’opération mais mentionne aussi des livraisons à domicile à venir : le total effectivement remis le jour même n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://www.info-chalon.com/articles/2026/12/14/116516/champforgeuil-230-colis-de-noel-offerts-aux-seniors-pour-noel/",
+        "title": "Champforgeuil : 230 colis de Noël offerts aux seniors pour Noël",
+        "publisher": "Info-Chalon",
+        "date": "2026-12-14",
+        "locator": "Article original en accès libre, date, remise et confection indiquées."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  }
+]

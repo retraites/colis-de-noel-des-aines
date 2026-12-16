@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Copponex",
+    "code": "74088",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Copponex",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents de la sortie du CCAS",
+    "note": "Le CCAS et la commune ont remis avant Noël 2025 des colis garnis aux aînés n’ayant pas participé à la sortie au canal de Savières. Aucun total confirmé.",
+    "sources": [
+      {
+        "url": "https://s8a9fba8a0de7e6e8.jimcontent.com/download/version/1760953919/module/11301013652/name/Bulletin%20municipal%2006.2025.pdf#page=24",
+        "title": "Bulletin municipal n° 26, rubrique CCAS",
+        "publisher": "Commune de Copponex",
+        "date": null,
+        "locator": "La rubrique atteste la remise au passé et montre les denrées du colis. L’édito et la sortie rattachent le bilan à 2025."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Tourville-la-Rivière",
+    "code": "76705",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune de Tourville-la-Rivière",
+    "title": "Colis de Noël des seniors",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Tourville-la-Rivière",
+    "note": "La remise a eu lieu en décembre 2023 ; 199 personnes ont choisi le colis de produits locaux. Le nombre exact de colis remis n’est pas détaillé. Les chèques cadeaux, choisis par 309 personnes, sont distincts.",
+    "sources": [
+      {
+        "url": "https://tourville-la-riviere.fr/wp-content/uploads/2024/04/tourville_ensemble_jan_fev24.pdf#page=17",
+        "title": "Tourville ensemble, janvier-février 2024, p. 17",
+        "publisher": "Commune de Tourville-la-Rivière",
+        "date": "2024-01",
+        "locator": "Le bulletin décrit une distribution déjà réalisée, les colis de producteurs locaux et l’alternative en bons."
+      }
+    ],
+    "canalRecherche": "Archives municipales – domaine de l’annuaire Service Public"
+  },
+  {
+    "city": "Porte-de-Savoie",
+    "code": "73151",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Porte-de-Savoie",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le CCAS et les élus ont remis des colis garnis à la place du repas des aînés annulé pendant la crise sanitaire. Aucun total publié. Les papillotes des enfants ne sont pas incluses.",
+    "sources": [
+      {
+        "url": "https://www.porte-de-savoie.fr/wp-content/uploads/2021/02/BM_fevrier_2021-Copie_compressed.pdf#page=7",
+        "title": "Bulletin municipal n° 2, février 2021, rubrique CCAS",
+        "publisher": "Commune de Porte-de-Savoie",
+        "date": "2021-02",
+        "locator": "Le bulletin rétrospectif atteste la distribution et l’illustre, séparément des papillotes des enfants."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Chênex",
+    "code": "74069",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Chênex",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le conseil municipal a fait le bilan en décembre 2023 de la livraison des colis de produits locaux, appréciés par les aînés. Aucun total de colis remis confirmé.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/4c7ad20e04713fd6b7fa78b088d536de",
+        "title": "Procès-verbal du conseil municipal du 12 décembre 2023, p. 2",
+        "publisher": "Commune de Chênex",
+        "date": "2023-12-12",
+        "locator": "Le conseil parle de l’accueil des colis après livraison. Le PV du 14 novembre précise la commande de denrées locales et de miel : https://politique.pappers.fr/commune/document/885fdf83e8ff326e560f2e404cf7bb6d."
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Stenay",
+    "code": "55502",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune de Stenay",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Stenay",
+    "note": "La municipalité a organisé la distribution de colis gourmands en décembre 2023 pour 250 personnes âgées. Le nombre de personnes ne donne pas un décompte séparé de paniers. Les friandises de l’EHPAD sont distinctes.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2023/12/28/les-lutins-de-la-municipalite-sur-la-breche",
+        "title": "Les lutins de la municipalité sur la brèche",
+        "publisher": "L’Est Républicain",
+        "date": "2023-12-28",
+        "locator": "Le reportage de décembre atteste la distribution déjà accomplie de colis gourmands."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

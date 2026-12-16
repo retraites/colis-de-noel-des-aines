@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Haudivillers",
+    "code": "60302",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS d’Haudivillers",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 160,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus",
+    "note": "La commune confirme 160 colis gourmands remis le 17 décembre à la salle polyvalente. La brioche et les boissons servies sur place sont distinctes. Texte municipal intégral lu dans l’index public ; la page d’origine redirigeait lors du contrôle direct.",
+    "sources": [
+      {
+        "url": "https://haudi.fr/fr/nw/1882350/1324260/larbre-de-noel-des-aines",
+        "title": "L’Arbre de Noël des aînés",
+        "publisher": "Commune d’Haudivillers",
+        "date": "2022-12-17",
+        "locator": "Paragraphe final : 160 colis effectivement remis"
+      }
+    ],
+    "canalRecherche": "article municipal indexé"
+  },
+  {
+    "city": "Haudivillers",
+    "code": "60302",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "CCAS d’Haudivillers",
+    "title": "Colis gastronomiques de Noël remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La remise a eu lieu le 16 décembre à la salle polyvalente. Le bon d’achat de 10 € offert par un commerçant est distinct ; aucun nombre de colis remis n’est publié.",
+    "sources": [
+      {
+        "url": "https://haudi.fr/fr/nw/1882350/1862369/colis-de-noel-des-aines-1",
+        "title": "Colis de Noël des aînés",
+        "publisher": "Commune d’Haudivillers",
+        "date": "2023-12-16",
+        "locator": "Compte rendu de la remise du 16 décembre"
+      }
+    ],
+    "canalRecherche": "article municipal"
+  },
+  {
+    "city": "Fontenay-le-Vicomte",
+    "code": "91244",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune de Fontenay-le-Vicomte",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas de Noël",
+    "note": "Le bulletin confirme la distribution lors du marché de Noël du 20 décembre 2025. Les quelque 90 personnes réunies au repas ne sont pas un nombre de colis. La composition de cette édition n’est pas détaillée.",
+    "sources": [
+      {
+        "url": "https://www.fontenaylevicomte.fr/mod_turbolead/upload/file/Le%20blongios%20Nain%2083%20SITE.pdf#page=15",
+        "title": "Le Blongios Nain n°83, janvier 2026",
+        "publisher": "Commune de Fontenay-le-Vicomte",
+        "date": "2026-01",
+        "locator": "pp. 15–16 : colis distribués et date du marché de Noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Les Ayvelles",
+    "code": "08040",
+    "dept": "08",
+    "region": "Grand Est",
+    "org": "Commune des Ayvelles",
+    "title": "Paniers de Noël remis aux aînés à domicile",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le bulletin rétrospectif et sa photo attestent le panier de produits remis au domicile par les conseillers municipaux. Un bon d’achat dans les commerces est mentionné séparément. Ni total ni jour précis de la tournée ne sont donnés.",
+    "sources": [
+      {
+        "url": "https://lesayvelles.fr/wp-content/uploads/2026/02/BULLETIN-75-FEVRIER-2026.pdf#page=14",
+        "title": "Le Trait d’Union ayvellois n°75, février 2026",
+        "publisher": "Commune des Ayvelles",
+        "date": "2026-02",
+        "locator": "p. 14, Les colis de nos Anciens : remise et photographie du panier"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

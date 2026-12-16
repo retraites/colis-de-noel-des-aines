@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Baie-Mahault",
+    "code": "97103",
+    "dept": "971",
+    "region": "Guadeloupe",
+    "org": "Commune de Baie-Mahault",
+    "title": "Paniers du Cœur",
+    "year": 2022,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers baie-mahaultiens bénéficiaires",
+    "note": "La fiche du Projet alimentaire territorial de la Ville classe l’opération Paniers du Cœur comme réalisée, à destination de 400 foyers. La revue de presse ORSaG renvoie à un article de France-Antilles de l’édition des 23–25 décembre 2022 qui confirme des paniers distribués à 400 familles. Cela documente des foyers bénéficiaires, pas un décompte vérifié des paniers.",
+    "sources": [
+      {
+        "url": "https://france-pat.fr/pat/pat-de-baie-mahault/",
+        "title": "France PAT : Projet alimentaire territorial de la Ville de Baie-Mahault",
+        "publisher": "Réseau national des projets alimentaires territoriaux",
+        "date": null,
+        "locator": "Actions d’accessibilité sociale, Paniers du Cœur : action réalisée. Année recoupée avec la revue de presse ORSaG de décembre 2022."
+      }
+    ],
+    "canalRecherche": "Projet alimentaire territorial et revue de presse"
+  },
+  {
+    "city": "Bonne",
+    "code": "74040",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Bonne",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le reportage de décembre 2021 confirme que le CCAS de Bonne a participé à la distribution de paniers garnis de Noël, déjà engagée les 20 et 21 décembre. Pas de total dans le texte accessible. Cette opération concerne Bonne, et non Ambilly.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2021/12/22/des-paniers-de-noel-pour-les-aines-de-la-commune",
+        "title": "Des paniers de Noël pour les aînés de la commune, 22 décembre 2021",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2021-12-22",
+        "locator": "En-tête Bonne, chapeau décrivant la remise et légende du reportage."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Mougins",
+    "code": "06085",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Mougins",
+    "title": "Colis d’aide alimentaire du CCAS",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 35,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Public accompagné par le CCAS",
+    "note": "Le rapport d’orientations budgétaires 2026 récapitule 35 colis alimentaires dans le bilan social de 2024. Les colis de Noël et les secours de fin d’année ont des lignes séparées et ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://mougins.fr/wp-content/themes/Divi-child-mougins/publication_actes_clogik/exports/conseil%20d%27administration%20du%20ccas%20du%20jeudi%2029%20janvier%202026/document/1547.pdf",
+        "title": "Rapport d’orientations budgétaires 2026 du CCAS, bilan des aides sociales",
+        "publisher": "CCAS de Mougins",
+        "date": "2026-01-29",
+        "locator": "Rubrique « Aides et suivis sociaux » : ligne « Colis alimentaires : 38 (2024 : 35) »."
+      }
+    ],
+    "canalRecherche": "Rapport du CCAS"
+  },
+  {
+    "city": "Mougins",
+    "code": "06085",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Mougins",
+    "title": "Colis d’aide alimentaire du CCAS",
+    "year": 2025,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 38,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Public accompagné par le CCAS",
+    "note": "Le rapport d’orientations budgétaires 2026 récapitule 38 colis alimentaires dans le bilan social de 2025. Les 10 remis du 17 février au 24 mars dans le registre du CCAS ne doivent pas être ajoutés au bilan annuel. Les colis de Noël ont une ligne séparée.",
+    "sources": [
+      {
+        "url": "https://mougins.fr/wp-content/themes/Divi-child-mougins/publication_actes_clogik/exports/conseil%20d%27administration%20du%20ccas%20du%20jeudi%2029%20janvier%202026/document/1547.pdf",
+        "title": "Rapport d’orientations budgétaires 2026 du CCAS, bilan des aides sociales",
+        "publisher": "CCAS de Mougins",
+        "date": "2026-01-29",
+        "locator": "Rubrique « Aides et suivis sociaux » : ligne « Colis alimentaires : 38 (2024 : 35) »."
+      }
+    ],
+    "canalRecherche": "Rapport du CCAS"
+  },
+  {
+    "city": "Vence",
+    "code": "06157",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune et CCAS de Vence",
+    "title": "Sachets gourmands de Noël en EHPAD",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents des EHPAD La Vençoise et La Conque",
+    "note": "Le magazine municipal confirme qu’en fin d’année 2020 des sachets gourmands de produits locaux ont été distribués aux résidents des deux EHPAD. Les autres colis offerts aux personnes âgées isolées sont mentionnés séparément, sans détail de composition. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://vence.fr/wp-content/uploads/2021/02/vence-et-vous-n3-site-internet.pdf#page=4",
+        "title": "Vence & Vous no 3, Retour sur les fêtes de fin d’année 2020",
+        "publisher": "Commune de Vence",
+        "date": "2021-02",
+        "locator": "Article sur les fêtes de décembre 2020 : mention explicite de la remise de sachets gourmands dans les deux EHPAD."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

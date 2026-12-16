@@ -1,0 +1,95 @@
+[
+  {
+    "city": "Schwobsheim",
+    "code": "67461",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune de Schwobsheim",
+    "title": "Colis de Noël de produits locaux remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; seuil d’âge non indiqué.",
+    "note": "Le conseil municipal a distribué les colis de Noël préparés le 19 décembre 2020, après l’annulation de la fête des aînés prévue début 2021. Ils contenaient notamment miel, confiture, ail, terrine, leckerli, chocolats, tisane, bière de Noël et vin. Date précise de remise et quantité non indiquées.",
+    "sources": [
+      {
+        "url": "https://www.schwobsheim.fr/wp-content/uploads/2021/06/Bulletin-2021.pdf#page=20",
+        "title": "Bulletin communal de Schwobsheim 2021",
+        "publisher": "Commune de Schwobsheim",
+        "date": null,
+        "locator": "PDF p. 20, rétrospective « Distribution des colis »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Lisses",
+    "code": "91340",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Lisses",
+    "title": "Colis de Noël de gourmandises remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Lisses et du Béguinage ; seuil d’âge non indiqué.",
+    "note": "Le bulletin confirme la distribution de colis contenant des gourmandises et des cadeaux. Le repas de Noël du 16 décembre est distinct. Quantité et date de la remise non indiquées.",
+    "sources": [
+      {
+        "url": "https://www.ville-lisses.fr/wp-content/uploads/2024/01/lisses-mag-135-vby-VM1-MAM.pdf#page=15",
+        "title": "Lisses Mag n° 135, janvier 2024",
+        "publisher": "Commune de Lisses",
+        "date": null,
+        "locator": "PDF p. 15, « Le CCAS au service des seniors »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Massiac",
+    "code": "15119",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Massiac",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés âgés de 75 ans et plus.",
+    "note": "La municipalité et le CCAS ont offert des colis gourmands de Noël aux aînés ; les élus les ont remis à domicile. Le bulletin mentionne aussi les maisons de retraite, sans décompte ni ventilation.",
+    "sources": [
+      {
+        "url": "https://massiac.fr/wp-content/uploads/2021/02/bulletin-municipal-2020.pdf#page=6",
+        "title": "Bulletin municipal de Massiac, décembre 2020",
+        "publisher": "Commune de Massiac",
+        "date": null,
+        "locator": "PDF p. 6, bilan du CCAS."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

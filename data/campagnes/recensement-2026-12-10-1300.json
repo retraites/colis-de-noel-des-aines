@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Hauterive",
+    "code": "03126",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Hauterive (Allier)",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans ayant choisi le colis plutôt que le repas.",
+    "note": "Le bulletin 2022 atteste la distribution des colis gourmands la semaine précédant Noël 2022. Le repas alternatif s’est tenu le 22 janvier 2023 ; le nombre d’inscrits au repas n’est pas celui des colis.",
+    "sources": [
+      {
+        "url": "https://mairie-hauterive.fr/wp-content/uploads/sites/242/2023/09/BM-2022-BD.pdf#page=11",
+        "title": "Bulletin municipal Hauterive 2022",
+        "publisher": "Commune de Hauterive (Allier)",
+        "date": null,
+        "locator": "Page 11, Le CCAS"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Benoît",
+    "code": "97410",
+    "dept": "974",
+    "region": "La Réunion",
+    "org": "Commune et CCAS de Saint-Benoît, avec le Département de La Réunion",
+    "title": "Paniers fraîcheur pendant le confinement",
+    "year": 2020,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes vulnérables repérées par le réseau associatif de Saint-Benoît.",
+    "note": "Le bulletin municipal décrit des livraisons à domicile de 200 paniers fraîcheur chaque vendredi par les agents municipaux, avec fourniture des paniers par le Département. Il indique plus de 2 000 paniers livrés dans ce passage. Le chiffre de près de 3 000 mentionné dans un autre encadré n’est pas additionné, faute de périmètres distincts vérifiés.",
+    "sources": [
+      {
+        "url": "https://www.saint-benoit.re/uploads/news/mairie/SB%20HS%20BDplanche.pdf#page=4",
+        "title": "Magazine de Saint-Benoît, édition spéciale Covid-19",
+        "publisher": "Commune de Saint-Benoît (La Réunion)",
+        "date": null,
+        "locator": "Pages imprimées 6–7, bilan du confinement"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Pibrac",
+    "code": "31417",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Ville de Pibrac",
+    "title": "Colis gourmands des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Pibrac de plus de 66 ans.",
+    "note": "Le bulletin d’avril 2021 confirme que des colis gourmands ont été remis en janvier 2021, en remplacement du repas des aînés annulé pendant la crise sanitaire. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://ville-pibrac.fr/wp-content/uploads/2023/06/LEcho_de_lEsplanade_N3.pdf#page=2",
+        "title": "L’Écho de l’Esplanade n°3, avril 2021",
+        "publisher": "Ville de Pibrac",
+        "date": null,
+        "locator": "Page 2, Distribution des colis aux aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Hauterive",
+    "code": "03126",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Hauterive (Allier)",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 71 ans ayant choisi le colis plutôt que le repas.",
+    "note": "Le bulletin confirme la distribution de colis gourmands la semaine précédant Noël 2024. Le repas alternatif s’est tenu le 26 janvier 2025 et son nombre d’inscrits n’est pas celui des colis.",
+    "sources": [
+      {
+        "url": "https://mairie-hauterive.fr/wp-content/uploads/sites/242/2025/02/Bulletin-Hauterive-2024-internet_compressed.pdf",
+        "title": "Bulletin municipal Hauterive 2024",
+        "publisher": "Commune de Hauterive (Allier)",
+        "date": null,
+        "locator": "Rubrique CCAS, colis gourmands avant Noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bar-le-Duc",
+    "code": "55029",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Ville de Bar-le-Duc",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1200,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Bar-le-Duc de plus de 70 ans souhaitant recevoir un colis.",
+    "note": "La municipalité indique avoir distribué environ 1 200 colis salés et sucrés lors de l’opération du 16 décembre 2023. Le bulletin décrit aussi des remises en établissement sans ventilation permettant de les additionner.",
+    "sources": [
+      {
+        "url": "https://www.barleduc.fr/fileadmin/user_upload/mediatheque/ville/Kiosque/Barinfos/02WEB-BarInfo276-FEVRIER2024.pdf#page=8",
+        "title": "Bar Infos n°276, février 2024",
+        "publisher": "Ville de Bar-le-Duc",
+        "date": null,
+        "locator": "Page PDF 8, Des colis gourmands pour les seniors"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

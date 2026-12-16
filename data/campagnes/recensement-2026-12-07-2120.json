@@ -1,0 +1,436 @@
+[
+  {
+    "city": "Ablon",
+    "code": "14001",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune d’Ablon",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 119,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 70 ans",
+    "note": "Tournée à domicile des élus ; 119 colis festifs selon le reportage.",
+    "sources": [
+      {
+        "url": "https://www.honfleur-infos.com/ablon-119-colis-de-noel-distribues-aux-anciens-de-la-commune/",
+        "title": "Ablon : 119 colis de Noël distribués aux anciens de la commune",
+        "publisher": "Honfleur-Infos",
+        "date": "2024-12-11",
+        "locator": "Reportage sur la distribution municipale du samedi."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Basly",
+    "code": "14044",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "CCAS de Basly",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2013,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 33,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 70 ans n’ayant pas participé au repas",
+    "note": "Remises le samedi 14 décembre 2013. Le repas a eu lieu dans la commune voisine de Colleville-Montgomery ; le CCAS est celui de Basly.",
+    "sources": [
+      {
+        "url": "https://basly.fr/wp-content/uploads/2015/02/Bulletin-municipal_2014.pdf#page=9",
+        "title": "Bulletin municipal de 2014",
+        "publisher": "Commune de Basly",
+        "date": null,
+        "locator": "Rubrique dédiée aux 33 colis gourmands remis aux aînés du village."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bréville-les-Monts",
+    "code": "14106",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune de Bréville-les-Monts",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remise de colis de produits locaux en décembre 2020. Le total n’est pas indiqué. Les colis remis séparément aux agents ne sont pas chiffrés.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/70494f4f5eb66d5eaabd3cfd2bc36bc0",
+        "title": "Procès-verbal du conseil municipal du 10 décembre 2020",
+        "publisher": "Commune de Bréville-les-Monts",
+        "date": "2020-12-10",
+        "locator": "Informations diverses, point E : le procès-verbal fait état de la distribution."
+      }
+    ],
+    "canalRecherche": "procès-verbal"
+  },
+  {
+    "city": "Chazé-sur-Argos",
+    "code": "49089",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "Commune de Chazé-sur-Argos",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 58,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes vivant seules, âgées de 70 ans et plus",
+    "note": "Colis composés de chocolats et biscuits locaux. Le bulletin publié en 2026 précise qu’il s’agit de 2024.",
+    "sources": [
+      {
+        "url": "https://www.sic-candeen.fr/wp-content/uploads/2026/02/4908900-bulletin-2025.pdf#page=9",
+        "title": "Bulletin communal 2026",
+        "publisher": "Commune de Chazé-sur-Argos",
+        "date": null,
+        "locator": "Rubrique de la commission communale des affaires sociales : 58 colis distribués dans le cadre de l’opération 2024."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bagnoles de l'Orne Normandie",
+    "code": "61483",
+    "dept": "61",
+    "region": "Normandie",
+    "org": "CCAS de Bagnoles de l’Orne Normandie",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 330,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés optant pour le colis plutôt que le repas",
+    "note": "72 colis couple et 258 individuels distribués du 9 au 11 décembre 2024, soit 402 personnes. Les colis d’établissements ne sont pas décomptés séparément.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/22662/2025/bulletin_municipal_n10_-_janvier_2025.pdf#page=56",
+        "title": "Bulletin municipal n°10, janvier 2025",
+        "publisher": "Commune de Bagnoles de l’Orne Normandie",
+        "date": null,
+        "locator": "Le compte rendu distingue 330 colis réalisés et distribués de 402 personnes."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bagnoles de l'Orne Normandie",
+    "code": "61483",
+    "dept": "61",
+    "region": "Normandie",
+    "org": "CCAS de Bagnoles de l’Orne Normandie",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 299,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 70 ans optant pour le colis plutôt que le repas",
+    "note": "En 2023, 71 colis couple et 228 individuels ont été distribués ; 370 personnes bénéficiaires.",
+    "sources": [
+      {
+        "url": "https://def773hwqc19t.cloudfront.net/website/uploads/22662/2024/bulletin_municipal_n9_-_fevrier_2024_2640dd4e.pdf#page=38",
+        "title": "Bulletin municipal n°9, février 2024",
+        "publisher": "Commune de Bagnoles de l’Orne Normandie",
+        "date": null,
+        "locator": "Rubrique « Colis de Noël ou repas » : colis de produits locaux ou régionaux distribués par élus et bénévoles."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Freneuse",
+    "code": "76282",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS de Freneuse (Seine-Maritime)",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 153,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers et personnes aînées",
+    "note": "80 colis couple et 73 colis individuels distribués ; deux boîtes de chocolat en EHPAD sont mentionnées à part.",
+    "sources": [
+      {
+        "url": "https://www.freneuse76.fr/municipalite/le-ccas",
+        "title": "Bilan de l’activité du CCAS 2023",
+        "publisher": "Commune de Freneuse",
+        "date": null,
+        "locator": "Le bilan officiel fournit deux catégories de colis, plus les boîtes de chocolat séparées."
+      }
+    ],
+    "canalRecherche": "bilan du CCAS"
+  },
+  {
+    "city": "Freneuse",
+    "code": "76282",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS de Freneuse (Seine-Maritime)",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 150,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés, seuls ou en couple",
+    "note": "78 colis couple et 72 colis individuels. Deux boîtes de chocolat pour des personnes en EHPAD ne sont pas ajoutées au total des colis.",
+    "sources": [
+      {
+        "url": "https://www.freneuse76.fr/municipalite/le-ccas",
+        "title": "Bilan de l’activité du CCAS 2022",
+        "publisher": "Commune de Freneuse",
+        "date": null,
+        "locator": "Le bilan distingue 230 personnes, les deux catégories de colis et les boîtes de chocolat."
+      }
+    ],
+    "canalRecherche": "bilan du CCAS"
+  },
+  {
+    "city": "Montivilliers",
+    "code": "76447",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS de Montivilliers",
+    "title": "Colis de Noël des aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1003,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 70 ans",
+    "note": "Le nombre de colis distribués est distinct des 255 personnes au repas des anciens.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/ef1131c70ffa74eedb21eefd63e09f29",
+        "title": "Compte rendu du conseil municipal du 29 juin 2015",
+        "publisher": "Commune de Montivilliers",
+        "date": "2015-06-29",
+        "locator": "Bilan social de 2014, page 80 : 1 003 colis de Noël distribués."
+      }
+    ],
+    "canalRecherche": "procès-verbal"
+  },
+  {
+    "city": "Falaise",
+    "code": "14258",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune et CCAS de Falaise (Calvados)",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 540,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "75 ans et plus",
+    "note": "Première édition : commencé le 1er décembre, achevé le 17 décembre 2021. Les 540 colis commandés ont effectivement tous été remis.",
+    "sources": [
+      {
+        "url": "https://www.falaise.fr/wp-content/uploads/2022/04/Falaise-Moi-4_Avril-2022_web.pdf#page=2",
+        "title": "Falaise & moi n°4, avril 2022",
+        "publisher": "Commune de Falaise",
+        "date": null,
+        "locator": "Rubrique « Franc succès pour la distribution des colis de Noël » : lancement, lieux de remise et total."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bourguébus",
+    "code": "14092",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune de Bourguébus",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 161,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "65 ans et plus",
+    "note": "161 colis remis. Les 55 ballotins de chocolats et gâteaux offerts en EHPAD sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.bourguebus.fr/wp-content/uploads/2021/08/gazette-bourguebus-janvier-2021.pdf#page=2",
+        "title": "La Gazette de Bourguébus, janvier 2021",
+        "publisher": "Commune de Bourguébus",
+        "date": null,
+        "locator": "Rubrique sur les remises municipales de Noël 2020."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bourguébus",
+    "code": "14092",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune de Bourguébus",
+    "title": "Colis festifs des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 117,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "65 ans et plus, en alternative au repas",
+    "note": "117 colis de produits festifs remis, distincts des repas.",
+    "sources": [
+      {
+        "url": "https://www.bourguebus.fr/wp-content/uploads/2023/01/Gazette-Bourguebus-N27-BDef.pdf#page=4",
+        "title": "La Gazette de Bourguébus n°27, janvier 2023",
+        "publisher": "Commune de Bourguébus",
+        "date": null,
+        "locator": "Le bulletin annonce le bilan rétrospectif des remises 2022."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Soliers",
+    "code": "14675",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "CCAS et commune de Soliers",
+    "title": "Colis gourmands des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés optant pour le colis plutôt que le repas",
+    "note": "Colis de douceurs distribués le 12 décembre 2019 par les agents municipaux. Aucun nombre dans le bulletin.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/9796f6070fdeeb023d18d96cec628cfb",
+        "title": "Soliers Infos, janvier 2020",
+        "publisher": "Commune de Soliers",
+        "date": null,
+        "locator": "Le CCAS indique une remise effective la semaine suivant le repas."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Montivilliers",
+    "code": "76447",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Ville de Montivilliers",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1510,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "70 ans et plus",
+    "note": "Le magazine de janvier–février 2026 fait le bilan de la fin de 2025.",
+    "sources": [
+      {
+        "url": "https://www.ville-montivilliers.fr/wp-content/uploads/2025/12/Montivilliers-magazine-Janvier-fevrier-2026-.pdf#page=6",
+        "title": "Montivilliers Magazine, janvier–février 2026",
+        "publisher": "Ville de Montivilliers",
+        "date": null,
+        "locator": "Le « chiffre du mois » est le total de 1 510 colis effectivement distribués."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

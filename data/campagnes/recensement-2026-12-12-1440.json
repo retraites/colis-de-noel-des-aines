@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Boussens",
+    "code": "31084",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Boussens",
+    "title": "Colis de fêtes des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 127,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune qui n’ont pas participé au repas",
+    "note": "Le bilan du second semestre 2024 confirme 127 colis remis par les conseillers municipaux, distincts du repas. Une photo montre des produits alimentaires du colis.",
+    "sources": [
+      {
+        "url": "https://mairie-boussens.fr/_attachment/accueil-article-6/BOUSSENS%20BULLETIN%20JANV%202025%20mail.pdf?download=true#page=4",
+        "title": "Vivre à Boussens, bulletin du second semestre 2024, p. 4",
+        "publisher": "Commune de Boussens",
+        "date": "2025-01",
+        "locator": "Bilan municipal et photographie du contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Chassignieu",
+    "code": "38089",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Chassignieu",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 35,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La commission lien social et solidarité a remis 35 colis aux aînés le 14 décembre 2023. Le bulletin décrit notamment terrine, biscuits, jus de pomme et confiture.",
+    "sources": [
+      {
+        "url": "https://chassignieu.fr/upload/imgPage/554/bulletinChassignieu-n%C2%B046_2024_compressed-ccc-20034.pdf#page=15",
+        "title": "Bulletin municipal n° 46, janvier 2024, p. 15",
+        "publisher": "Commune de Chassignieu",
+        "date": "2024-01",
+        "locator": "Bilan communal : date, quantité remise et composition."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Dammartin-Marpain",
+    "code": "39188",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Dammartin-Marpain",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus de la commune et de ses hameaux",
+    "note": "Le reportage de début janvier relate les remises par le maire aux aînés en fin d’année 2023, dont la doyenne. Aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2024/01/05/un-colis-gourmand-remis-a-la-doyenne-du-village",
+        "title": "Un colis gourmand remis à la doyenne du village",
+        "publisher": "Le Progrès",
+        "date": "2024-01-05",
+        "locator": "Le reportage confirme que la remise concerne les aînés et non une seule personne."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Cubzac-les-Ponts",
+    "code": "33143",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Cubzac-les-Ponts",
+    "title": "Colis gourmands des aînés, campagne de début 2020",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans",
+    "note": "Dans le bilan associé au repas de janvier 2020, la commune indique que les élus ont apporté à domicile des colis gourmands fabriqués par l’ESAT Saint-Jean. Les 84 personnes seules et 10 couples décrivent les bénéficiaires, pas un total explicitement compté de colis.",
+    "sources": [
+      {
+        "url": "https://www.cubzaclesponts.fr/data/rawdata/2020.pdf#page=7",
+        "title": "Bulletin municipal n° 24, 2020, p. 7",
+        "publisher": "Commune de Cubzac-les-Ponts",
+        "date": "2020",
+        "locator": "Rubrique Noël partagé : remises à domicile et origine du contenu."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Alban",
+    "code": "31467",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS et commune de Saint-Alban",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés empêchés d’assister au repas communal",
+    "note": "Le reportage distingue le repas des aînés et les colis gourmands remis lors des permanences des 14 et 15 décembre 2016. Pas de total de colis indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2016/12/21/2482818-jolie-fin-d-annee-avec-le-ccas.html",
+        "title": "Jolie fin d’année avec le CCAS",
+        "publisher": "La Dépêche du Midi",
+        "date": "2016-12-21",
+        "locator": "Reportage daté : retraits effectifs lors des deux permanences."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

@@ -1,0 +1,219 @@
+[
+  {
+    "city": "La Forêt-sur-Sèvre",
+    "code": "79123",
+    "dept": "79",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS et commune de La Forêt-sur-Sèvre",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "296 colis réalisés dont 23 prévus pour les maisons de retraite, pas de décompte final des remises.",
+    "sources": [
+      {
+        "url": "https://www.laforetsursevre.com/medias/2021/02/BULLETIN-LA-FORET-2021-compresse.pdf#page=28",
+        "title": "Bulletin municipal de 2021",
+        "publisher": "Mairie de La Forêt-sur-Sèvre",
+        "date": "2021",
+        "locator": "Le bulletin confirme la distribution le 28 novembre 2020 à la place du repas annuel, avec livraisons à domicile et en établissement."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "La Forêt-sur-Sèvre",
+    "code": "79123",
+    "dept": "79",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS et commune de La Forêt-sur-Sèvre",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 54,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "38 colis à domicile, 16 en maison de retraite. Les 174 repas à emporter ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.laforetsursevre.com/medias/2022/01/BULLETIN-LA-FORET.pdf#page=24",
+        "title": "Bulletin municipal de janvier 2022",
+        "publisher": "Mairie de La Forêt-sur-Sèvre",
+        "date": "2022-01",
+        "locator": "Le bilan du repas annuel confirme les remises de 54 colis de commerçants locaux, distinctes de la distribution des repas."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "La Forêt-sur-Sèvre",
+    "code": "79123",
+    "dept": "79",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS et commune de La Forêt-sur-Sèvre",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 51,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant se déplacer et résidents en maison de retraite.",
+    "note": "27 colis pour une personne, 15 pour des couples et 9 en maison de retraite.",
+    "sources": [
+      {
+        "url": "https://www.laforetsursevre.com/medias/2023/03/Bulletin-La-Foret-sur-Sevre-2023.pdf#page=13",
+        "title": "Bulletin municipal n°8",
+        "publisher": "Mairie de La Forêt-sur-Sèvre",
+        "date": "2023",
+        "locator": "Le bulletin rétrospectif indique les trois catégories de colis de producteurs locaux remis avec le repas annuel des aînés."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "La Forêt-sur-Sèvre",
+    "code": "79123",
+    "dept": "79",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS et commune de La Forêt-sur-Sèvre",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 39,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents du repas pour raison de santé.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.laforetsursevre.com/medias/2024/03/Bulletin-2024-internet.pdf#page=13",
+        "title": "Bulletin municipal de 2024",
+        "publisher": "Mairie de La Forêt-sur-Sèvre",
+        "date": "2024",
+        "locator": "Le bulletin rapporte qu’un colis de produits locaux a été remis à chacune des 39 personnes."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "La Forêt-sur-Sèvre",
+    "code": "79123",
+    "dept": "79",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS et commune de La Forêt-sur-Sèvre",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 31,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents du repas pour raison de santé.",
+    "note": "Distinct du repas du 23 novembre 2024.",
+    "sources": [
+      {
+        "url": "https://www.laforetsursevre.com/medias/2025/02/Bulletin-2025.pdf#page=15",
+        "title": "Bulletin municipal n°10, janvier 2025",
+        "publisher": "Mairie de La Forêt-sur-Sèvre",
+        "date": "2025-01",
+        "locator": "Le bulletin confirme 31 colis distribués aux absents du repas annuel."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Rivedoux-Plage",
+    "code": "17297",
+    "dept": "17",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Rivedoux-Plage",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 130,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Les 22 boîtes de chocolats pour les EHPAD sont distinctes et non incluses.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/4a6f1a1de03095bc8295c7bee2d87e15",
+        "title": "Compte rendu du conseil municipal du 7 avril 2022",
+        "publisher": "Mairie de Rivedoux-Plage",
+        "date": "2022-04-07",
+        "locator": "Le compte rendu restitue le rapport du CCAS qui confirme 130 colis de Noël distribués en 2021."
+      }
+    ],
+    "canalRecherche": "proces-verbal"
+  },
+  {
+    "city": "Fontenay-aux-Roses",
+    "code": "92032",
+    "dept": "92",
+    "region": "Île-de-France",
+    "org": "CCAS de Fontenay-aux-Roses",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le total de 456 inclut des cadeaux non alimentaires en maison de retraite ; pas de total alimentaire retenu.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/16d3e7cdd51b2b03e505838812f8fa44",
+        "title": "Rapport d’activité 2024 du CCAS",
+        "publisher": "Mairie et CCAS de Fontenay-aux-Roses",
+        "date": "2025-07-15",
+        "locator": "Le rapport confirme la remise de colis gourmands simples ou couples, distincts des coffrets non alimentaires."
+      }
+    ],
+    "canalRecherche": "rapport"
+  }
+]

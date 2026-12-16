@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Conliège",
+    "code": "39164",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Conliège",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Conliège",
+    "note": "Le compte rendu du 14 décembre indique que les aînés ont reçu un colis gourmand distribué par les membres du CCAS dans le contexte sanitaire. Aucun total de colis n’est indiqué dans la partie publique de l’article.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2020/12/14/les-aines-ont-recu-un-colis-gourmand-distribue-par-les-membres-du-ccas",
+        "title": "Les aînés ont reçu un colis gourmand distribué par les membres du CCAS",
+        "publisher": "Le Progrès",
+        "date": "2020-12-14",
+        "locator": "Le titre et les éléments publics d’identification établissent la commune, le millésime et la remise par le CCAS."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Nanteuil-lès-Meaux",
+    "code": "77330",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Nanteuil-lès-Meaux",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 457,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Nanteuil-lès-Meaux",
+    "note": "Le magazine municipal paru au deuxième trimestre 2015 rapporte que 457 colis composés d’un assortiment gourmand ont été distribués aux aînés en décembre 2014.",
+    "sources": [
+      {
+        "url": "https://fr.doczz.net/doc/657692/pdf---2-17-mo---nanteuil-l%C3%A8s",
+        "title": "Magazine d’information de Nanteuil-lès-Meaux, rubrique Zoom arrière, p. 3",
+        "publisher": "Commune de Nanteuil-lès-Meaux",
+        "date": "2015",
+        "locator": "Le magazine municipal archivé atteste la distribution et sa quantité, très différente d’une estimation de bénéficiaires."
+      }
+    ],
+    "canalRecherche": "bulletin municipal archivé"
+  },
+  {
+    "city": "Saché",
+    "code": "37205",
+    "dept": "37",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Saché (Conseil des sages)",
+    "title": "Colis de fin d’année de produits locaux",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 70 ans",
+    "note": "Le bulletin de janvier 2025 rend compte de la distribution des colis de fin 2024. Les produits ont été choisis après dégustation et conditionnés dans des sacs à pain. Nombre non indiqué.",
+    "sources": [
+      {
+        "url": "https://www.sache.fr/wp-content/uploads/2025/01/SACHE-LE-N%C2%B065-janv-2025-WEB.pdf#page=5",
+        "title": "Saché Le Mag, n°65, janvier 2025",
+        "publisher": "Commune de Saché",
+        "date": "2025-01",
+        "locator": "Rubrique « Colis de fin d’année pour les personnes de plus de 70 ans » : produits locaux et distribution effectivement réalisée."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "La Flachère",
+    "code": "38166",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de La Flachère",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "La distribution a commencé en mairie le 18 décembre 2025 et devait se poursuivre les 22 et 23 décembre, puis en janvier pour les retardataires. Les 48 colis (25 simples, 23 doubles) sont prévus ; le total effectivement remis est inconnu.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2025/12/20/la-distribution-des-colis-aux-aines-se-poursuit-en-debut-de-semaine-prochaine",
+        "title": "La distribution des colis aux aînés se poursuit en début de semaine prochaine",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-20",
+        "locator": "Le compte rendu confirme le début effectif le 18 décembre et la nature de panier garni, pas le total final."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Abzac",
+    "code": "33001",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS d’Abzac",
+    "title": "Colis d’aide alimentaire",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Ménages bénéficiaires de l’aide alimentaire",
+    "note": "Le procès-verbal du CCAS décrit les distributions de denrées deux fois par semaine, avec la participation d’Abzac Solidarité. Les 28 familles, 59 personnes et 9 bons alimentaires ne donnent pas le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/c73fad1485d01f3c23e6b95bdf8f7a1b",
+        "title": "Procès-verbal du conseil d’administration du CCAS, 27 novembre 2024",
+        "publisher": "CCAS d’Abzac",
+        "date": "2024-11-27",
+        "locator": "Le point sur la distribution décrit les colis alimentaires déjà remis, distincts des bons."
+      }
+    ],
+    "canalRecherche": "procès-verbal CCAS"
+  },
+  {
+    "city": "Arcisses",
+    "code": "28236",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS d’Arcisses",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 380,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Arcisses et résidents de la MARPA",
+    "note": "Remises : 217 colis individuels, 138 pour des couples et 25 pour la MARPA. Foie gras, tartinade de homard, vins et gourmandises sucrées.",
+    "sources": [
+      {
+        "url": "https://www.arcisses.fr/userfile/fichier-telechargement/1774532815-Copie-de-Copie-de-Copie-de-Bulletin-dinformation-municipale-6.pdf#page=12",
+        "title": "Arcisses Infos, février 2026, PDF p. 12",
+        "publisher": "Commune d’Arcisses",
+        "date": "2026-02",
+        "locator": "Bilan municipal des fêtes 2025, avec le détail des colis effectivement distribués."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Arcisses",
+    "code": "28236",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS d’Arcisses",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 320,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Arcisses",
+    "note": "Environ 320 remises à la mi-décembre. Les paniers contenaient notamment du foie gras, des terrines, du pain d’épices et des vins.",
+    "sources": [
+      {
+        "url": "https://www.arcisses.fr/userfile/fichier-telechargement/1657025348-ARCISSES-INFOS-fevrier-2022.pdf#page=9",
+        "title": "Arcisses Infos, février 2022, PDF p. 9",
+        "publisher": "Commune d’Arcisses",
+        "date": "2022-02",
+        "locator": "Retour municipal sur la distribution effectuée en décembre 2021 ; le chiffre est approximatif."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Nicolas-de-Redon",
+    "code": "44185",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Saint-Nicolas-de-Redon",
+    "title": "Paniers gourmands de la Fête des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 201,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 74 ans et plus, y compris en EHPAD",
+    "note": "Le bilan indique 201 paniers distribués, dont 27 en EHPAD. Les 129 convives du repas et les 120 choix de don aux associations ne sont pas des paniers.",
+    "sources": [
+      {
+        "url": "https://saintnicolasderedon.fr/fete-des-aines/",
+        "title": "Fête des aînés : bilan de 2023",
+        "publisher": "Commune de Saint-Nicolas-de-Redon",
+        "date": "2025-09-23",
+        "locator": "Le bilan municipal rattache les 201 paniers gourmands à l’édition 2023 de la Fête des aînés ; la date du repas n’est pas celle des remises."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Creys-Mépieu",
+    "code": "38139",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Creys-Mépieu",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 100,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le reportage fait état de plus de 100 colis, contenant des chocolats et des produits locaux, à l’occasion de la tournée du 21 décembre. Le total exact n’est pas donné.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2024/12/22/les-aines-ont-recu-des-chocolats-et-des-produits-locaux",
+        "title": "Les aînés ont reçu des chocolats et des produits locaux",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2024-12-22",
+        "locator": "Retour sur la remise des colis de Noël ; plus de 100, et non exactement 100."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

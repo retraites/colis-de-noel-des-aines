@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Anzin-Saint-Aubin",
+    "code": "62037",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "CCAS d’Anzin-Saint-Aubin",
+    "title": "Colis de Noël distribués aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 260,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Anzin-Saint-Aubin ayant choisi le colis plutôt que le repas",
+    "note": "Le bulletin municipal de janvier-février 2026 rapporte environ 260 colis de Noël distribués par le CCAS fin 2025. Le repas est une option distincte ; le contenu du colis n’est pas décrit dans ce bilan.",
+    "sources": [
+      {
+        "url": "https://ville-anzin-saint-aubin.fr/wp-content/uploads/2026/01/DASA-n%C2%B0137-web.pdf#page=9",
+        "title": "DASA n°137, janvier–février 2026",
+        "publisher": "Commune d’Anzin-Saint-Aubin",
+        "date": "2026-01",
+        "locator": "p. 9, Noël des aînés : environ 260 colis distribués"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Domagné",
+    "code": "35096",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "CCAS de Domagné",
+    "title": "Colis de Noël remis aux aînés en maison de retraite",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Domagnéens résidant en maison de retraite",
+    "note": "Le bulletin de décembre 2021 relate que les membres du CCAS ont apporté les traditionnels colis de Noël aux résidents originaires de la commune. Le repas des seniors et l’aide alimentaire du secteur sont distincts. Pas de total ni de composition indiqués.",
+    "sources": [
+      {
+        "url": "https://www.domagne.fr/assets/uploads/Publications/Domag_78.pdf#page=14",
+        "title": "Domag’ n°78, décembre 2021",
+        "publisher": "Commune de Domagné",
+        "date": "2021-12",
+        "locator": "PDF p. 14, rubrique Social : les membres du CCAS ont apporté les colis"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Seyssinet-Pariset",
+    "code": "38485",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville de Seyssinet-Pariset",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Seyssinet-Pariset",
+    "note": "Le retour en images sur les fêtes municipales du 2 au 23 décembre 2025 identifie la remise de colis aux aînés dans une photo datée du 6 décembre. Ne permet ni de compter les remises ni d’établir le contenu des colis.",
+    "sources": [
+      {
+        "url": "https://seyssinet-pariset.fr/retour-en-image-les-joyeuses-fetes-de-seyssinet-pariset/",
+        "title": "Retour en images : Les Joyeuses Fêtes de Seyssinet-Pariset",
+        "publisher": "Ville de Seyssinet-Pariset",
+        "date": "2025-12",
+        "locator": "Rétrospective communale : photo de la remise du 6 décembre"
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Châteauneuf-du-Pape",
+    "code": "84037",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Ville et CCAS de Châteauneuf-du-Pape",
+    "title": "Corbeilles de Noël remises aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants non imposables de 65 ans et plus selon le reportage",
+    "note": "La première permanence de distribution de corbeilles et de bons est attestée par le reportage du 19 décembre 2025. Le titre compte plus de 200 bénéficiaires pour les deux prestations, sans décompte séparé de corbeilles. Ni détail du contenu ni quantité physique retenue.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2025/12/19/plus-de-200-beneficiaires-de-bons-d-achat-et-corbeilles-de-noel",
+        "title": "Plus de 200 bénéficiaires de bons d’achat et corbeilles de Noël",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-19",
+        "locator": "Légende et récit de la première permanence"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Bar-le-Duc",
+    "code": "55029",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Ville de Bar-le-Duc",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1300,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans inscrits au colis",
+    "note": "Le reportage du 12 décembre 2026 fait état de près de 1 300 colis distribués à la salle des fêtes. Colis de produits locaux. Les quelque 180 aînés ayant choisi la galette à La Barroise ne sont pas à ajouter. Date et lieu concordent avec le programme municipal.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2026/12/12/pres-de-1-300-colis-distribues-aux-seniors",
+        "title": "Près de 1 300 colis distribués aux seniors",
+        "publisher": "L’Est Républicain",
+        "date": "2026-12-12",
+        "locator": "Le journal décrit les retraits du samedi matin et donne un total approximatif"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Moncel-sur-Seille",
+    "code": "54374",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "CCAS de Moncel-sur-Seille",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le bulletin indique que les membres du CCAS ont distribué les colis entre le 18 et le 24 décembre 2020. Les paniers contenaient des produits régionaux préparés par le maraîcher Le Jardin d’Abby. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://mairiedemoncelsurseille.com/wp-content/uploads/2021/06/Gdm-22.pdf#page=2",
+        "title": "Gazette de Moncel-sur-Seille n°22, quatrième trimestre 2020, p. 2",
+        "publisher": "Commune de Moncel-sur-Seille",
+        "date": "2020",
+        "locator": "Rubrique « Distribution de colis » : dates, public, acteur et nature."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Vic-sur-Seille",
+    "code": "57712",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune de Vic-sur-Seille",
+    "title": "Colis gourmands « Made in Vic » des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 65 ans ne participant pas au repas communal",
+    "note": "La municipalité atteste la distribution du 2 décembre. Les bénévoles avaient assemblé 58 colis simples et 53 doubles, contenant biscuits, fruits et papillotes. Aucun total distinct des colis effectivement remis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.vic-sur-seille.fr/actualites_f/le-colis-made-in-vic-distribue-aux-aines/",
+        "title": "Le colis « Made in Vic » distribué aux Aînés",
+        "publisher": "Commune de Vic-sur-Seille",
+        "date": "2023-12-02",
+        "locator": "Actualité municipale publiée le 2 décembre 2023 : remise et composition, quantité assemblée seulement."
+      }
+    ],
+    "canalRecherche": "Site municipal"
+  },
+  {
+    "city": "Vic-sur-Seille",
+    "code": "57712",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune de Vic-sur-Seille",
+    "title": "Colis gourmands « Made in Vic » des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 111,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne participant pas au repas communal",
+    "note": "L’équipe municipale indique avoir distribué 54 colis individuels et 57 doubles, soit 111. Les colis étaient garnis de produits de commerces locaux, dont des boulangeries-pâtisseries.",
+    "sources": [
+      {
+        "url": "https://www.vic-sur-seille.fr/actualites_f/colis-des-anciens-made-in-vic-2/",
+        "title": "Colis des Anciens « Made in Vic »",
+        "publisher": "Commune de Vic-sur-Seille",
+        "date": "2024-12-02",
+        "locator": "Actualité municipale publiée le 2 décembre 2024 ; quantité de colis distribués par format."
+      }
+    ],
+    "canalRecherche": "Site municipal"
+  },
+  {
+    "city": "Vic-sur-Seille",
+    "code": "57712",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune de Vic-sur-Seille",
+    "title": "Colis gourmands « Tout Vic » des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant ou ne souhaitant pas participer au repas communal",
+    "note": "Le 16 décembre, la commune indique que les colis alimentaires viennent d’être distribués. Elle dénombre 68 colis simples et 54 doubles réalisés, pas un total distinct distribué. Les colis contenaient des produits de boulangers-pâtissiers et des fruits.",
+    "sources": [
+      {
+        "url": "https://www.vic-sur-seille.fr/actualites_f/le-colis-tout-vic/",
+        "title": "Le colis « Tout Vic »",
+        "publisher": "Commune de Vic-sur-Seille",
+        "date": "2025-12-16",
+        "locator": "Actualité municipale : remise déclarée, composition et quantité réalisée."
+      }
+    ],
+    "canalRecherche": "Site municipal"
+  },
+  {
+    "city": "Sainte-Adresse",
+    "code": "76552",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS de Sainte-Adresse",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans ; familles accompagnées également visées, sans ventilation",
+    "note": "Le magazine municipal relate la distribution en mairie à la mi-décembre. Deux commerces de Sainte-Adresse ont fourni des spécialités normandes. Le bulletin ne donne ni total ni ventilation entre aînés et familles.",
+    "sources": [
+      {
+        "url": "https://www.ville-sainte-adresse.fr/wp-content/uploads/2022/03/Magazine-des-dionysiens-n%C2%B041.pdf#page=15",
+        "title": "Magazine des Dionysiens n°41, début 2016, p. 15",
+        "publisher": "Commune de Sainte-Adresse",
+        "date": "2016",
+        "locator": "Rubrique Colis de Noël, remise, périmètre et fournisseur ; l’éditorial date le numéro."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

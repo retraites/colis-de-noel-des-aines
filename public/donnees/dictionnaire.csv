@@ -1,0 +1,53 @@
+﻿Champ;Définition
+id;Identifiant stable de la campagne ou de la pièce de marché.
+city;Nom du territoire documenté ou de la commune de l’acheteur.
+code;Code INSEE communal, identifiant du territoire collectif ou vide si le périmètre est supracommunal.
+dept;Code officiel du département ou de la collectivité.
+region;Région ou collectivité de rattachement.
+year;Année de campagne ou année de publication/notification du marché.
+org;Organisme qui organise la distribution ou achète.
+title;Objet de la campagne ou intitulé du marché/lot.
+family;festif ou festif-solidaire pour les paniers de Noël et de fin d’année des aînés.
+q;Nombre de paniers ou quantité prévue au marché. Voir le statut, le qualificatif et la note.
+stage;Campagnes : distribue, achete, annonce, prepare, inconnu. Marchés : consultation, attribution, execution.
+approx;"Vrai lorsque le volume est arrondi ou borné ; voir la note."
+amount;Montant global en euros courants du périmètre indiqué. Champ vide si non établi.
+amountKind;Nature du montant. Campagnes : depense, commande, budget, devis, valeur, inconnu. Marchés : nature indiquée par la pièce.
+tax;HT ou TTC. Vide si non précisé par la pièce.
+unit;Campagnes : montant unitaire en euros. Marchés : qualificatif textuel de q.
+unitKind;Campagnes : prix publié, valeur déclarée, estimé/calculé ou inconnu.
+unitTax;Assiette fiscale du montant unitaire.
+tarifs;Liste JSON des tarifs par format. Chaque objet associe format, nature (prix, plafond, budget, devis, valeur, estime ou participation), montant en euros, maximum éventuel, tax et sourceIndex (indice de la pièce à partir de zéro). Voir tarifs.csv pour les lignes par tarif.
+unitPrice;Marchés : prix par unité lorsqu’il est connu.
+unitPriceMin;Marchés : minimum publié par unité, en euros.
+unitPriceMax;Marchés : maximum publié par unité, en euros.
+eligibility;Bénéficiaires et conditions connues.
+note;Lecture du document, calcul éventuel et limites du périmètre.
+observations;Mesure complémentaire : libellé, valeur et indice de sa source (à partir de 0).
+sources;Liste des pièces et champs url, title, publisher, date et locator (repère dans le document).
+date;Date de notification ou de publication selon le stade.
+period;Durée ou période d’achat indiquée.
+supplier;Titulaire ou fournisseur documenté.
+scope;Portée géographique de l’achat, si disponible.
+exercice_des_pieces;Année retenue pour les campagnes et les pièces de marché. Tous désigne l’ensemble des exercices.
+annee_du_referentiel;Année du Code officiel géographique au 1er janvier utilisé pour cette ligne.
+code_insee;Code communal de cinq caractères, à importer en texte dans un tableur.
+departement_ou_collectivite;Code du département ou de la collectivité de rattachement de la commune au 1er janvier.
+statut_documentaire;Pièce la plus probante rattachée à la commune pour la période choisie.
+fiches_campagne;Nombre de fiches de campagne directement rattachées à ce code pour la période.
+dont_remises_documentees;Nombre de ces fiches attestant au moins une remise effective ou un pointage partiel.
+notices_ou_lots;Nombre de notices ou lots rattachés au code de la commune pour la période.
+dossier;Chemin de la fiche du territoire dans le registre du collectif, pour le millésime choisi.
+etat_enquete;Progression du dossier annuel sur sources ouvertes, avec historique séparé des pièces de marché et de campagne.
+intitules_parcourus;Nombre d’objets distincts examinés dans les fonds d’actes rattachés au code de l’année.
+correspondances_avant_verification;Intitulés correspondant aux expressions de recherche avant lecture. Ils peuvent être hors champ.
+constats_sur_pieces;Vérifications publiées dans le journal documentaire de cette édition pour cette commune et cet exercice.
+absence_limitee_documentee;Une pièce établit l’absence de colis pour un public ou un dispositif spécifique.
+nombre_annuel_remis_confirme;Volume annuel renseigné lors d’une clôture complète. Un zéro exige un constat explicite couvrant tous les organismes.
+depense_annuelle_constatee_euros;Dépense constatée, en euros, pour le périmètre d’un inventaire annuel clos. Un champ vide signifie que la dépense reste inconnue.
+cout_moyen_comparable_euros;Dépense divisée par les colis remis uniquement lorsque ces deux mesures ont un périmètre comparable.
+sources_des_constats;Adresses publiques des pièces examinées dans le journal.
+fonds_parcourus;Adresses des exports publics d’intitulés de délibérations exploités pour cette commune-année.
+piece_editoriale;Adresse de la pièce principale et des pièces complémentaires citées dans la dernière décision éditoriale.
+actes_en_attente_de_lecture;Nombre de PDF publics de la deuxième sélection Mégalis dont la lecture individuelle reste à effectuer pour ce code et cette année d’acte.
+liens_des_actes_en_attente;Adresses des PDF encore à examiner dans cette sélection.

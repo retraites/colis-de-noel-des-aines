@@ -1,0 +1,250 @@
+[
+  {
+    "city": "Gannat",
+    "code": "03118",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville de Gannat",
+    "title": "Colis gourmands du Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 200,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus.",
+    "note": "Plus de 200 colis remis ; les quelque 600 chèques-cadeaux sont distincts et ne sont pas comptés.",
+    "sources": [
+      {
+        "url": "https://ville-gannat.fr/wp-content/uploads/2026/01/Gannat-Le-mag-Janvier-web.pdf#page=4",
+        "title": "Le Mag de Gannat, janvier 2026, p. 4",
+        "publisher": "Ville de Gannat",
+        "date": null,
+        "locator": "Le bulletin confirme plus de 200 colis de produits locaux distribués lors du Noël des seniors du 25 novembre 2025."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Ilpize",
+    "code": "43195",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Ilpize",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 32,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants éligibles à partir de 70 ans.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://mairiest-ilpize.fr/wp-content/uploads/2025/07/BULLETIN-45-janvier-2025.pdf#page=8",
+        "title": "Bulletin municipal n°45, janvier 2025, p. 8",
+        "publisher": "Commune de Saint-Ilpize",
+        "date": null,
+        "locator": "Le compte rendu confirme que 32 colis ont été remis le 18 décembre 2024."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Treteau",
+    "code": "03289",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Treteau",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Doyens de la commune et personnes hospitalisées ou alitées qui ne pouvaient venir au repas.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/e798862eb0365ed71e0dcb52d3d382df",
+        "title": "PV du conseil municipal du 21 novembre 2024",
+        "publisher": "Commune de Treteau",
+        "date": "2024-11-21",
+        "locator": "Le conseil confirme que des colis avaient été distribués l’année précédente. Le repas de janvier 2025 relève d’une autre échéance."
+      }
+    ],
+    "canalRecherche": "pv"
+  },
+  {
+    "city": "Monistrol-sur-Loire",
+    "code": "43137",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Monistrol-sur-Loire",
+    "title": "Colis de Noël des seniors",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 565,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus n’ayant pas participé au banquet et résidents d’Ehpad.",
+    "note": "330 colis pour personnes seules, 160 pour couples et 75 pour résidents de l’Ehpad. Les 280 convives participaient à un banquet distinct.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2026/12/05/ccas-565-colis-offerts-aux-seniors-de-la-commune",
+        "title": "CCAS : 565 colis offerts aux seniors de la commune",
+        "publisher": "Le Progrès",
+        "date": "2026-12-05",
+        "locator": "Le reportage relate les remises du 4 décembre et distingue les trois groupes de colis effectivement distribués."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Jullianges",
+    "code": "43108",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Jullianges",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 30,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Administrés de plus de 75 ans qui n’ont pas participé au repas.",
+    "note": "Le titre indique une trentaine de colis. Les 36 personnes dont cinq couples ne sont pas un nombre exact de colis.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2025/12/21/la-commune-a-distribue-une-trentaine-de-colis-pour-les-aines",
+        "title": "La commune a distribué une trentaine de colis pour les aînés",
+        "publisher": "Le Progrès",
+        "date": "2025-12-21",
+        "locator": "Le reportage confirme les remises effectuées par la municipalité après le repas."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Tossiat",
+    "code": "01422",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Tossiat",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 85 ans.",
+    "note": "Le conseil municipal du 8 janvier 2026 situe la remise le 20 décembre 2025.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2025/12/23/des-colis-composes-de-produits-locaux-distribues-aux-plus-de-85-ans",
+        "title": "Des colis composés de produits locaux distribués aux plus de 85 ans",
+        "publisher": "Le Progrès",
+        "date": "2025-12-23",
+        "locator": "Le reportage confirme la remise effective de colis de produits locaux ; le PV municipal confirme sa date."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Tossiat",
+    "code": "01422",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Tossiat",
+    "title": "Colis de Noël des seniors",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 85 ans et plus.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2026/11/29/le-ccas-a-distribue-les-colis-de-noel-aux-seniors-du-village",
+        "title": "Le CCAS a distribué les colis de Noël aux seniors du village",
+        "publisher": "Le Progrès",
+        "date": "2026-11-29",
+        "locator": "Le reportage indique que le CCAS a distribué les colis de Noël aux seniors du village."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "La Fouillouse",
+    "code": "42097",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de La Fouillouse",
+    "title": "Colis de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis plutôt que le repas.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/politique/2026/12/05/les-personnes-agees-ont-ete-gatees-avant-les-fetes-de-fin-d-annee",
+        "title": "Les personnes âgées ont été gâtées avant les fêtes de fin d’année",
+        "publisher": "Le Progrès",
+        "date": "2026-12-05",
+        "locator": "Le reportage et sa légende décrivent des personnes venues retirer le colis en mairie le jeudi 3 décembre."
+      }
+    ],
+    "canalRecherche": "presse"
+  }
+]

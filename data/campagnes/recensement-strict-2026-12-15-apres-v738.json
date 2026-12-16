@@ -1,0 +1,64 @@
+[
+  {
+    "city": "Ver-lès-Chartres",
+    "code": "28403",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Ver-lès-Chartres",
+    "title": "Colis de spécialités gastronomiques de Noël remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans qui n’ont pas participé au repas des aînés.",
+    "note": "Le bulletin rapporte que la municipalité a déposé des colis de spécialités gastronomiques locales chez les aînés concernés. Ni le nombre ni la date exacte ne sont indiqués.",
+    "sources": [
+      {
+        "url": "https://www.mairie-verleschartres.com/medias/files/bulletin-2023-parution-2024.pdf#page=13",
+        "title": "Bulletin municipal 2023, paru en 2024",
+        "publisher": "Commune de Ver-lès-Chartres",
+        "date": null,
+        "locator": "PDF p. 13, rubrique de Noël."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Pagny-la-Ville",
+    "code": "21474",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Pagny-la-Ville",
+    "title": "Colis alimentaires de fin d’année remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le conseil municipal confirme que les colis de fin d’année 2020 ont été distribués aux anciens et mentionne des clémentines données par les fournisseurs. Les élus et leur équipe ont préparé les colis, livrés gratuitement à domicile. Nombre et date exacte non indiqués.",
+    "sources": [
+      {
+        "url": "https://www.pagnylaville.com/wp-content/uploads/2021/03/cr-du-conseil-du-25-fevrier-2021.pdf#page=2",
+        "title": "Compte rendu du conseil municipal du 25 février 2021",
+        "publisher": "Commune de Pagny-la-Ville",
+        "date": "2021-02-25",
+        "locator": "PDF p. 2, bilan des colis de fin d’année."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Fay-de-Bretagne",
+    "code": "44056",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Fay-de-Bretagne",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 184,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 74 ans n’ayant pas participé au repas et résidents d’EHPAD",
+    "note": "Le bilan distingue 121 colis à domicile et 63 colis remis à l’EHPAD Saint-Joseph.",
+    "sources": [
+      {
+        "url": "https://faydebretagne.fr/fileadmin/documents/Fay-de-Bretagne/Documents/Bulletins_d_informations_municipales/MAIFABR_bulletin_Janvier_2022.pdf#page=16",
+        "title": "Bulletin municipal de janvier 2022, Vie municipale",
+        "publisher": "Commune de Fay-de-Bretagne",
+        "date": "2022-01",
+        "locator": "Le bulletin indique les quantités par mode de distribution et confirme la remise effective."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Martin-d'Hères",
+    "code": "38421",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Martin-d’Hères",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1770,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "1 210 paniers individuels et 560 pour couples, remis dans les maisons de quartier et à la résidence autonomie Pierre-Sémard.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2024/12/13/des-paniers-gourmands-pour-un-noel-chaleureux",
+        "title": "Des paniers gourmands pour un Noël chaleureux",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2024-12-13",
+        "locator": "Le compte rendu confirme que les 1 210 paniers individuels et 560 doubles ont été préparés et distribués."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Reignier-Ésery",
+    "code": "74220",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Reignier-Ésery",
+    "title": "Colis de Noël de produits locaux pour les aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "550 aînés ont reçu un colis le 14 décembre ; le compte rendu donne le nombre de bénéficiaires.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2024/12/16/550-aines-ont-recu-des-produits-de-commerces-locaux-dans-leur-colis-de-noel",
+        "title": "550 aînés ont reçu des produits de commerces locaux dans leur colis de Noël",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2024-12-16",
+        "locator": "Le compte rendu confirme la remise effective et l’origine locale des produits."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Choisy",
+    "code": "74076",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Choisy (Haute-Savoie)",
+    "title": "Colis gourmands de Noël remis à domicile",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 56,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans",
+    "note": "56 remis le 19 décembre ; les huit autres annoncés en EHPAD ne sont pas inclus dans le chiffre attesté.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2025/12/21/64-colis-de-fin-d-annee-distribues-cette-annee-aux-plus-de-80-ans",
+        "title": "64 colis de fin d’année distribués cette année aux plus de 80 ans",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-21",
+        "locator": "Le corps de l’article distingue 56 colis gourmands déjà remis et huit annonces, malgré le titre récapitulatif."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Is-sur-Tille",
+    "code": "21317",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS d’Is-sur-Tille",
+    "title": "Paniers gourmands du week-end des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 152,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "152 paniers gourmands distribués, à distinguer des 291 bons d’achat également remis et du repas.",
+    "sources": [
+      {
+        "url": "https://www.is-sur-tille.fr/sortir/evenements/retour-sur-lactualite/repas-des-aines-4.html",
+        "title": "Repas des aînés",
+        "publisher": "Commune d’Is-sur-Tille",
+        "date": "2020-02-04",
+        "locator": "Le compte rendu municipal de février 2020 atteste la distribution et sépare paniers et bons."
+      }
+    ],
+    "canalRecherche": "Actualité municipale"
+  }
+]

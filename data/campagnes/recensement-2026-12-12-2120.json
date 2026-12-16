@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Tréminis",
+    "code": "38514",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Tréminis",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis plutôt que le repas",
+    "note": "Le bulletin indique que les colis gourmands ont été distribués le samedi 13 décembre 2025 au matin aux aînés ayant choisi cette option. Le nombre remis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://treminis.fr/wp-content/uploads/sites/413/2026/01/echo-72-janvier-26-site.pdf#page=10",
+        "title": "L’Écho de Tréminis n°72, Les événements festifs",
+        "publisher": "Commune de Tréminis",
+        "date": "2026-01",
+        "locator": "Le bulletin rétrospectif atteste la distribution du 13 décembre 2025."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Tréminis",
+    "code": "38514",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Tréminis",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas communal",
+    "note": "Le bulletin de bilan 2024 confirme que les absents du repas des aînés du 6 décembre ont reçu un colis gourmand à domicile. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://treminis.fr/wp-content/uploads/sites/413/2025/02/echo-68-fevrier-25-site.pdf",
+        "title": "L’Écho de Tréminis n°68, Vie communale",
+        "publisher": "Commune de Tréminis",
+        "date": "2025-02",
+        "locator": "Le récit de la fête des aînés indique des remises à domicile le matin du repas."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Tréminis",
+    "code": "38514",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Tréminis",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas communal",
+    "note": "Les élues ont porté un colis gourmand aux absents du repas communal du 8 décembre 2023. Les personnes citées comme invitées ou convives ne constituent pas un décompte de colis.",
+    "sources": [
+      {
+        "url": "https://treminis.fr/wp-content/uploads/sites/413/2024/02/echo-64-fevrier-2024-site.pdf",
+        "title": "L’Écho de Tréminis n°64, bilan de la fête des aînés",
+        "publisher": "Commune de Tréminis",
+        "date": "2024-02",
+        "locator": "Le bulletin confirme la visite aux absents et la remise de colis gourmands."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Tréminis",
+    "code": "38514",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Tréminis",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas communal",
+    "note": "Le 18 décembre 2022, les jeunes conseillers municipaux ont accompagné les élues lors de la distribution des colis gourmands aux absents du repas de fin d’année.",
+    "sources": [
+      {
+        "url": "https://treminis.fr/wp-content/uploads/sites/413/2023/02/echo-60-fevrier-2023-site-1.pdf",
+        "title": "L’Écho de Tréminis n°60, Conseil municipal des jeunes",
+        "publisher": "Commune de Tréminis",
+        "date": "2023-02",
+        "locator": "Le compte rendu du conseil des jeunes confirme sa participation à cette remise."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Chamrousse",
+    "code": "38567",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Chamrousse",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "Le bulletin municipal de l’été 2021 rapporte une remise de colis de produits locaux la veille de Noël 2020 à environ 45 habitants. Le bulletin ne donne pas de total distinct des colis.",
+    "sources": [
+      {
+        "url": "https://mairiechamrousse.com/wp-content/uploads/2021/08/Cham28_Ete21-20p.pdf#page=6",
+        "title": "Chamrousse Le Mag n°28, été 2021",
+        "publisher": "Commune de Chamrousse",
+        "date": "2021",
+        "locator": "Le bulletin confirme la remise effective des colis de produits de Chamrousse ou de l’Isère."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

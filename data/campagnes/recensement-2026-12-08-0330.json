@@ -1,0 +1,188 @@
+[
+  {
+    "city": "Chirac",
+    "code": "16100",
+    "dept": "16",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Chirac",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 130,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 70 ans ou plus",
+    "note": "Les élus ont confectionné et distribué 130 colis de Noël aux habitants de 70 ans et plus. Le bulletin illustre les denrées préparées; le PV de septembre mentionne l’achat à Super U.",
+    "sources": [
+      {
+        "url": "https://www.mairie-chirac.com/upload/ARCHIVES/bulletin_chirac_2021.pdf#page=7",
+        "title": "Bulletin municipal de Chirac 2021, p. 7",
+        "publisher": "Commune de Chirac (Charente)",
+        "date": null,
+        "locator": "Les élus ont confectionné et distribué 130 colis de Noël aux habitants de 70 ans et plus. Le bulletin illustre les denrées préparées; le PV de septembre mentionne l’achat à Super U."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Chirac",
+    "code": "16100",
+    "dept": "16",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Chirac",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 144,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 70 ans ou plus",
+    "note": "La lettre de janvier rend compte des colis du Noël écoulé : 144 remis, dont cinq en maison de retraite, avec des produits de commerces locaux et du miel.",
+    "sources": [
+      {
+        "url": "https://www.mairie-chirac.com/upload/ARCHIVES/Infos_n1_Janvier_2023_Chirac.pdf#page=1",
+        "title": "Lettre d’informations de Chirac n°1, janvier 2023",
+        "publisher": "Commune de Chirac (Charente)",
+        "date": null,
+        "locator": "La lettre de janvier rend compte des colis du Noël écoulé : 144 remis, dont cinq en maison de retraite, avec des produits de commerces locaux et du miel."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Nersac",
+    "code": "16244",
+    "dept": "16",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Nersac / CCAS",
+    "title": "Coffrets gourmands des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 75 ans ou plus au 31 décembre 2020",
+    "note": "Le bulletin de janvier 2021 confirme que le coffret gourmand a remplacé le repas annulé. L’annonce municipale du 7 décembre situait le retrait à partir du 15 décembre 2020. Ni quantité, ni date exacte des différentes remises ne sont données.",
+    "sources": [
+      {
+        "url": "https://mairie-nersac.fr/wp-content/uploads/2021/02/BM-janvier-2021-site.pdf#page=11",
+        "title": "Bulletin municipal de janvier 2021, p. 11",
+        "publisher": "Commune de Nersac",
+        "date": null,
+        "locator": "Le bulletin de janvier 2021 confirme que le coffret gourmand a remplacé le repas annulé. L’annonce municipale du 7 décembre situait le retrait à partir du 15 décembre 2020. Ni quantité, ni date exacte des différentes remises ne sont données."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Château-Landon",
+    "code": "77099",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Château-Landon",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 325,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés optant pour le colis",
+    "note": "La commune indique 325 colis Esprit Gourmet offerts en décembre 2023, dont 101 colis duo.",
+    "sources": [
+      {
+        "url": "https://chateau-landon.com/wp-content/uploads/2020/07/Newsletter-janvier-2024.pdf#page=4",
+        "title": "Newsletter de janvier 2024, p. 4",
+        "publisher": "Commune de Château-Landon",
+        "date": null,
+        "locator": "La commune indique 325 colis Esprit Gourmet offerts en décembre 2023, dont 101 colis duo."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Château-Landon",
+    "code": "77099",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Château-Landon",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 320,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés optant pour le colis",
+    "note": "Le bilan municipal indique 320 colis Ducs de Gascogne offerts : 214 solo et 106 duo.",
+    "sources": [
+      {
+        "url": "https://chateau-landon.com/wp-content/uploads/2020/07/Newsletter-janv-2025.pdf#page=5",
+        "title": "Newsletter de janvier 2025, p. 5",
+        "publisher": "Commune de Château-Landon",
+        "date": null,
+        "locator": "Le bilan municipal indique 320 colis Ducs de Gascogne offerts : 214 solo et 106 duo."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Château-Landon",
+    "code": "77099",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Château-Landon",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 399,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés optant pour le colis",
+    "note": "Les élus ont distribué 399 colis du 15 au 17 décembre 2025 : 298 solo et 101 duo, complétés par un sac de farine.",
+    "sources": [
+      {
+        "url": "https://chateau-landon.com/wp-content/uploads/2026/01/Newsletter-janvier-2026.pdf#page=5",
+        "title": "Newsletter de janvier 2026, p. 5",
+        "publisher": "Commune de Château-Landon",
+        "date": null,
+        "locator": "Les élus ont distribué 399 colis du 15 au 17 décembre 2025 : 298 solo et 101 duo, complétés par un sac de farine."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

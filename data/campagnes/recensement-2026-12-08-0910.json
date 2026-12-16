@@ -1,0 +1,164 @@
+[
+  {
+    "city": "Mazangé",
+    "code": "41131",
+    "dept": "41",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Mazangé",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 139,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés bénéficiaires",
+    "note": "Le loto et le goûter ont été annulés. Le bulletin indique que les 139 colis de produits principalement locaux ont été retirés ou distribués par des élus.",
+    "sources": [
+      {
+        "url": "https://www.mazange.fr/pdf/bm/Bulletin_Municipal_2022.pdf#page=14",
+        "title": "Bulletin Municipal 2022, Action sociale",
+        "publisher": "Mairie de Mazangé",
+        "date": "2022",
+        "locator": "Page 14 : 139 colis confectionnés, puis retirés ou distribués à l’occasion des fêtes 2021."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Mazangé",
+    "code": "41131",
+    "dept": "41",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Mazangé",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 140,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans et leurs conjoints",
+    "note": "Le bulletin indique 140 colis distribués dont six en maison de retraite. Le coffret de produits est distinct du bon d’achat joint.",
+    "sources": [
+      {
+        "url": "https://mazange.fr/pdf/bm/Bulletin_Municipal_2025.pdf#page=10",
+        "title": "Bulletin Municipal 2025, Loto et colis des anciens",
+        "publisher": "Mairie de Mazangé",
+        "date": "2025",
+        "locator": "Page 10 : le bilan de fin d’année accompagnant les vœux pour 2025 confirme 140 colis distribués."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Le Vaudoué",
+    "code": "77485",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune du Vaudoué",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 150,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La mairie a remis 150 colis de spécialités du Gâtinais. Les bons d’achat sont une opération distincte.",
+    "sources": [
+      {
+        "url": "https://www.levaudoue.fr/wp-content/uploads/2024/03/2024-LE-MESSAGER-2024.pdf#page=4",
+        "title": "Le Messager 2024, bilan des fêtes",
+        "publisher": "Mairie du Vaudoué",
+        "date": "2024",
+        "locator": "Le bulletin indique 150 colis de spécialités locales effectivement remis en mairie pour les fêtes 2023."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Le Vaudoué",
+    "code": "77485",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune du Vaudoué",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 155,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin confirme la remise en mairie de 155 colis de produits locaux. Le décompte ne comprend pas les bons d’achat.",
+    "sources": [
+      {
+        "url": "https://www.levaudoue.fr/wp-content/uploads/2026/02/LE-MESSAGER-2026-Definitif.pdf#page=8",
+        "title": "Le Messager 2026, Les bons et colis de Noël 2025",
+        "publisher": "Mairie du Vaudoué",
+        "date": "2026",
+        "locator": "Le bulletin indique 155 colis de spécialités locales remis aux aînés en mairie en 2025."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Les Arcs",
+    "code": "83004",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune des Arcs-sur-Argens",
+    "title": "Colis gourmands de Noël à Notre-Dame",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de la maison de retraite Notre-Dame",
+    "note": "Le bulletin confirme la remise du 17 décembre à Notre-Dame. À la Salésienne il rapporte une animation et un goûter, pas des colis. La distribution du 11 décembre au château Morard est distincte et n’est pas incluse. La revue municipale sur le site de la commune confirme le colis gourmand remis aux résidents de Notre-Dame le 17 décembre 2025. Elle se distingue du goûter de La Salésienne et des opérations des 11 décembre (Morard) ou de portage des repas, non comptées ici.",
+    "sources": [
+      {
+        "url": "https://www.mairie-les-arcs-sur-argens.fr/wp-content/uploads/2026/02/13281-MAIRIE_DES_ARCS-RevueMunicipale_210x297mm_Web.pdf#page=18",
+        "title": "Revue municipale des Arcs-sur-Argens, février 2026 — Noël dans les maisons de retraite",
+        "publisher": "Commune des Arcs-sur-Argens",
+        "date": null,
+        "locator": "P. 18 du PDF original, « Noël à la maison de retraite Notre-Dame et à La Salésienne », 17 décembre 2025."
+      },
+      {
+        "url": "https://politique.pappers.fr/commune/document/993cc1f60975047cd06a195b99065490",
+        "title": "Revue municipale des Arcs-sur-Argens, février 2026",
+        "publisher": "Mairie des Arcs-sur-Argens",
+        "date": "2026-02",
+        "locator": "La revue municipale confirme la remise de colis gourmands aux résidents de Notre-Dame le 17 décembre 2025."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

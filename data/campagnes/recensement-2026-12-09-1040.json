@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Roquevaire",
+    "code": "13086",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Roquevaire",
+    "title": "Colis gourmands de Noël",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 152,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires du dispositif de Noël du CCAS",
+    "note": "Le magazine municipal confirme 152 colis distribués le 3 décembre 2024. Les 137 mandats distribués dans le même dispositif ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://ville-de-roquevaire.fr/wp-content/uploads/2025/04/2025-roquevaire-magazine-55.pdf#page=16",
+        "title": "Roquevaire Magazine no 55, Distribution de colis gourmands",
+        "publisher": "Commune de Roquevaire",
+        "date": null,
+        "locator": "Page 16, bilan du 3 décembre ; mandats dénombrés à part."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Roquevaire",
+    "code": "13086",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Roquevaire",
+    "title": "Colis gourmands de Noël",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 151,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Roquevairois de plus de 65 ans bénéficiaires du dispositif",
+    "note": "Le CCAS et les élues ont distribué 151 colis gourmands le lundi 4 décembre 2023. Une boîte de tisane offerte à cette occasion n’est pas comptée comme un second colis.",
+    "sources": [
+      {
+        "url": "https://ville-de-roquevaire.fr/wp-content/uploads/2025/02/2024-roquevaire-magazine-52.pdf#page=17",
+        "title": "Roquevaire Magazine no 52, Distribution des colis de Noël par le CCAS",
+        "publisher": "Commune de Roquevaire",
+        "date": "2024",
+        "locator": "Page 17, bilan de la remise du lundi 4 décembre 2023."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Roquevaire",
+    "code": "13086",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Roquevaire",
+    "title": "Colis gourmands de fin d’année",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés sous conditions et personnes bénéficiant d’aides ou d’une pension d’invalidité",
+    "note": "Le magazine d’hiver 2023 confirme des remises à 188 personnes le 1er décembre 2022. Le chiffre désigne les destinataires, sans décompte séparé des colis.",
+    "sources": [
+      {
+        "url": "https://ville-de-roquevaire.fr/wp-content/uploads/2025/02/2023-roquevaire-magazine-49.pdf#page=29",
+        "title": "Roquevaire Magazine no 49, Distribution de colis gourmands",
+        "publisher": "Commune de Roquevaire",
+        "date": "2023",
+        "locator": "Page 29, dates, catégories de public et nombre de destinataires."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Roquevaire",
+    "code": "13086",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Roquevaire",
+    "title": "Colis gourmands de Noël",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 166,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires du dispositif de Noël du CCAS",
+    "note": "Le CCAS a distribué 166 colis gourmands le 1er décembre 2021. Les mandats et les boîtes de chocolats distribuées en parallèle ne sont pas intégrés à ce total.",
+    "sources": [
+      {
+        "url": "https://ville-de-roquevaire.fr/wp-content/uploads/2025/02/2021-roquevaire-magazine-45.pdf#page=6",
+        "title": "Roquevaire Magazine no 45, Distribution des colis et mandats de Noël",
+        "publisher": "Commune de Roquevaire",
+        "date": null,
+        "locator": "Rubrique Noël solidaire, décompte des colis et distinction des chocolats et mandats."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Briollay",
+    "code": "49048",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "Commune et CCAS de Briollay",
+    "title": "Colis gourmands des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans concernés, absents du repas du 3 octobre 2021",
+    "note": "Le journal municipal confirme que les élus et le CCAS ont distribué en janvier 2022 des colis composés de produits de commerces de Briollay. Le repas avait eu lieu en octobre 2021 ; le bilan n’indique pas de quantité.",
+    "sources": [
+      {
+        "url": "https://www.briollay.fr/medias/2020/09/Briollaytain_n5_def-1.pdf#page=10",
+        "title": "Le Briollaytain no 5, Colis gourmand distribué par le CCAS et les élus",
+        "publisher": "Commune de Briollay",
+        "date": "2022",
+        "locator": "Page 10, bilan daté par le repas d’octobre 2021 et composition du colis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

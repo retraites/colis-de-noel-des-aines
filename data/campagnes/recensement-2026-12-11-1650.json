@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Rousies",
+    "code": "59514",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS de Rousies",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La distribution s’est déroulée le 14 décembre 2024, avec les élus et les membres d’associations. La rubrique du CCAS compte ensemble 874 colis et coquilles de Noël ; le total des seuls colis n’est pas isolé.",
+    "sources": [
+      {
+        "url": "https://www.mairie-rousies.fr/wp-content/uploads/sites/22/koba-documents/bulletin-municipal-2024-v4.pdf#page=5",
+        "title": "Bulletin municipal, bilan de décembre 2024, PDF p. 2 et 5",
+        "publisher": "Commune de Rousies",
+        "date": "2024-12",
+        "locator": "L’édito date la remise et la rubrique du CCAS précise l’unité du décompte."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Marly",
+    "code": "59383",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Ville et CCAS de Marly (Nord)",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1600,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits de 67 ans et plus",
+    "note": "Les 12 et 13 décembre 2022, 1 600 colis de produits locaux ont été remis sur trois sites. Les sacs contenaient notamment des gaufres, du jus de pomme et des préparations de canard et de volaille.",
+    "sources": [
+      {
+        "url": "https://www.marly.fr/images/Pleine_Page_77_-_Web.pdf#page=10",
+        "title": "Pleine Page n° 77, p. 19",
+        "publisher": "Ville de Marly",
+        "date": "2023",
+        "locator": "Le bulletin rétrospectif distingue les 1 600 colis remis des inscriptions pour Noël 2023."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Marly",
+    "code": "59383",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Ville et CCAS de Marly (Nord)",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1500,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le rapport annuel du CCAS compte 1 500 colis remis aux aînés en trois lieux ; le magazine dit plus de 1 500 et confirme des produits locaux. Le décompte est indiqué comme approximatif. Les 160 colis bien-être en EHPAD sont distincts et ne sont pas ajoutés.",
+    "sources": [
+      {
+        "url": "https://www.marly.fr/images/pleine-page/WEB_-_PP81_-_PAGE_PAR_PAGE_ok.pdf#page=20",
+        "title": "Pleine Page n° 81 et rapport d’activité du CCAS 2023, p. 25",
+        "publisher": "Ville et CCAS de Marly",
+        "date": "2024",
+        "locator": "Le magazine municipal confirme les remises ; le rapport du CCAS précise le périmètre et le décompte."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Pontfaverger-Moronvilliers",
+    "code": "51440",
+    "dept": "51",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Pontfaverger-Moronvilliers",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 68 ans et plus ne pouvant pas venir au repas",
+    "note": "Le CCAS et le conseil municipal des jeunes ont remis des colis comprenant notamment chocolats, champagne et bûchettes. 192 colis ont été préparés le 9 décembre ; le nombre effectivement remis n’est pas précisé. Le bon de 10 € est un complément.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/ecd28f650ed01808e86e09de02d3da64",
+        "title": "Informations municipales, début 2024, rubrique Noël des aînés",
+        "publisher": "Commune de Pontfaverger-Moronvilliers",
+        "date": "2024",
+        "locator": "La commune confirme le dépôt des colis auprès des aînés, sans décompte distinct des remises."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Charleville-Mézières",
+    "code": "08105",
+    "dept": "08",
+    "region": "Grand Est",
+    "org": "CCAS de Charleville-Mézières",
+    "title": "Colis de Noël du CCAS",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1180,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors et personnes en situation de handicap sous conditions de ressources",
+    "note": "Le bulletin municipal dénombre 1 180 colis distribués en 2014 et présente le dispositif comme un repas festif à emporter. Les 567 foyers ayant reçu des tickets-service sont comptés séparément. Les dates de retrait annoncées concernent 2015.",
+    "sources": [
+      {
+        "url": "https://manualzilla.com/doc/6459845/carolo-mag---n%C2%B0192---septembre-2015--pdf---5-13-mo-",
+        "title": "Carolo Mag n° 192, septembre 2015, p. 27 (reproduction)",
+        "publisher": "Ville de Charleville-Mézières",
+        "date": "2015-09",
+        "locator": "Le magazine municipal rétrospectif distingue explicitement le total 2014 et l’annonce pour 2015."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

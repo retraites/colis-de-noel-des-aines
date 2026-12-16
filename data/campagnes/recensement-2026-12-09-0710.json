@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Pierre",
+    "code": "97416",
+    "dept": "974",
+    "region": "La Réunion",
+    "org": "CCAS et commune de Saint-Pierre avec des partenaires locaux",
+    "title": "Colis alimentaires après le cyclone Garance",
+    "year": 2025,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles touchées par le cyclone",
+    "note": "Le conseil municipal confirme des colis fournis par le CCAS et des entreprises. Plus de 120 ont été remis à partir du don d’un commerce ; ce décompte ne correspond pas au total municipal.",
+    "sources": [
+      {
+        "url": "https://www.saintpierre.re/sites/default/files/2025-04/Proces-verbal%2020250311%20avec%20PV%20signature%20v2.PDF#page=49",
+        "title": "Procès-verbal du conseil municipal du 11 mars 2025",
+        "publisher": "Commune de Saint-Pierre",
+        "date": "2025-03-11",
+        "locator": "Rubrique Divers : retour sur les remises de colis alimentaires après Garance."
+      }
+    ],
+    "canalRecherche": "Procès-verbal municipal"
+  },
+  {
+    "city": "Le Lamentin",
+    "code": "97213",
+    "dept": "972",
+    "region": "Martinique",
+    "org": "CCAS du Lamentin avec le Snack Elizé",
+    "title": "Paniers garnis de l’Arbre de Noël solidaire",
+    "year": 2024,
+    "family": "festif-solidaire",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles accompagnées par le CCAS",
+    "note": "L’opération du 18 décembre a touché dix familles. Le CCAS distingue les paniers des bons et des jouets, sans dénombrer les paniers.",
+    "sources": [
+      {
+        "url": "https://ccas-lelamentin.fr/des-fetes-de-fin-dannee-solidaires-avec-le-ccas-du-lamentin/",
+        "title": "Des fêtes de fin d’année solidaires avec le CCAS du Lamentin",
+        "publisher": "CCAS du Lamentin",
+        "date": "2025-01-08",
+        "locator": "Le service Inclusion sociale confirme la remise effective de paniers garnis aux familles en décembre 2024."
+      }
+    ],
+    "canalRecherche": "Site du CCAS"
+  },
+  {
+    "city": "Livry-Gargan",
+    "code": "93046",
+    "dept": "93",
+    "region": "Île-de-France",
+    "org": "Commune de Livry-Gargan",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus",
+    "note": "Le magazine municipal compte 785 bénéficiaires. La remise à l’Espace Jules-Verne a été suivie d’une livraison à domicile ; le total exact de colis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.livry-gargan.fr/Statics/_Publications/LG_Magazine/2025/LG_Mag__242_web.pdf#page=24",
+        "title": "LG Mag’ n° 242",
+        "publisher": "Commune de Livry-Gargan",
+        "date": "2025-01",
+        "locator": "Page 24 : bilan de la remise de colis de Noël gourmands au titre des fêtes 2024."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Andrésy",
+    "code": "78015",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune d’Andrésy",
+    "title": "Paniers repas de Noël des seniors",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 68 ans et plus",
+    "note": "La Ville a distribué les colis le 8 décembre. La presse mentionne 1 133 bénéficiaires, avec un titre indiquant plus de mille colis, mais sans total exact des colis.",
+    "sources": [
+      {
+        "url": "https://tr78.fr/wp-content/uploads/PDF/2021/GAZETTE-50-L1512-N279.pdf#page=5",
+        "title": "Plus de 1 000 colis de Noël distribués aux seniors",
+        "publisher": "La Gazette en Yvelines",
+        "date": "2021-12-15",
+        "locator": "Retour sur la remise du 8 décembre à Andrésy et la composition des paniers repas."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Challes-les-Eaux",
+    "code": "73064",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Challes-les-Eaux",
+    "title": "Colis gourmands pour les aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 650,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 72 à 89 ans",
+    "note": "La presse confirme la remise à la mairie ; 650 colis annoncés comme distribués dans le titre et 650 bénéficiaires ayant reçu chacun un colis dans le texte.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/savoie/2018/02/16/650-colis-gourmands-distribues-aux-aines-de-la-commune",
+        "title": "650 colis gourmands distribués aux aînés de la commune",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2018-02-16",
+        "locator": "Le compte rendu confirme le nombre de colis gourmands effectivement remis."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

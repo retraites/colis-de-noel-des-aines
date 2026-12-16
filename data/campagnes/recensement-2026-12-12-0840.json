@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Villate",
+    "code": "31580",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS et commune de Villate",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 65 ans et plus de la commune",
+    "note": "Le CCAS et les élus ont remis des colis gourmands. Les 175 aînés sont des personnes (84 hommes et 91 femmes) ; le nombre de colis n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://mairie-villate.fr/_resource/MAIRIE/VILLATE%20INFOS/VILLATE%20INFOS%20N%C2%B0%2050%20JANVIER%202022%20ppoint%202.pdf?download=true#page=8",
+        "title": "Villate Infos n°50, janvier 2022, p. 8",
+        "publisher": "Commune de Villate",
+        "date": "2022-01",
+        "locator": "Le bilan municipal des festivités confirme la remise et la nature gourmande."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lézigneux",
+    "code": "42122",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Lézigneux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 148,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 71 ans",
+    "note": "148 colis remis, dont une quarantaine de doubles destinés aux couples. Miel, terrines, saucissons et autres denrées locales. Les remises annoncées en maison de retraite ne sont pas ajoutées.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/politique/2020/12/24/pas-de-repas-mais-148-colis-de-noel-distribues",
+        "title": "Pas de repas mais 148 colis de Noël distribués",
+        "publisher": "Le Progrès",
+        "date": "2020-12-24",
+        "locator": "Le reportage donne le total déjà distribué, distingue les doubles et détaille les produits."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Lagnes",
+    "code": "84062",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Lagnes",
+    "title": "Colis de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés bénéficiaires du CCAS",
+    "note": "Le reportage confirme au moins une livraison à domicile le 16 décembre de colis contenant des gourmandises ; pas de bilan du nombre total.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/edition-vaucluse/2019/12/19/les-colis-de-noel-du-ccas-sont-arrives",
+        "title": "Les colis de Noël du CCAS sont arrivés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2019-12-19",
+        "locator": "Le passage public du reportage atteste une remise et le contenu du colis."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Tartaras",
+    "code": "42307",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Tartaras",
+    "title": "Colis gourmand des fêtes de fin d’année pour certains aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Hommes âgés n’ayant pas participé au repas du 11 janvier 2025",
+    "note": "Le PV confirme un cadeau aux absents du repas : colis de vin et gourmandise pour les hommes, orchidée pour les femmes. Les 69 personnes concernées par le programme et les 38 convives ne sont pas le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/b50ad016741b0961c8c3237f7f8cf1ca",
+        "title": "Procès-verbal du conseil municipal du 29 janvier 2025",
+        "publisher": "Commune de Tartaras",
+        "date": "2025-01-29",
+        "locator": "Le maire dresse le bilan du repas et confirme les cadeaux des absents, leur contenu et leur distinction."
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Mutzig",
+    "code": "67313",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Mutzig",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus de la commune",
+    "note": "À la place du repas annulé, les élus ont remis des colis à retirer en mairie ou livrés à domicile. Aucun total de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.villedemutzig.fr/wp-content/uploads/2023/06/mutzig-mag-juin2021-a-publier.pdf#page=9",
+        "title": "Mutzig Mag, juin 2021, p. 9",
+        "publisher": "Ville de Mutzig",
+        "date": "2021-06",
+        "locator": "Rétrospective municipale et photographie du colis ouvert montrant les denrées."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

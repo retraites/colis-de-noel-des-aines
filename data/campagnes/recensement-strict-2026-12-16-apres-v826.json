@@ -1,0 +1,257 @@
+[
+  {
+    "city": "Labbeville",
+    "code": "95328",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "CCAS de Labbeville",
+    "title": "Colis de Noël alimentaires remis aux aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés repérés sur la liste électorale, éligibilité à partir de leur 70e année selon le bulletin.",
+    "note": "Le bulletin confirme que le CCAS a distribué les colis de Noël lors de visites à domicile le 21 décembre 2019. Il décrit selon les bénéficiaires de quoi composer un repas festif ou une boîte de chocolats, avec une jacinthe offerte en plus. Il mentionne 82 bénéficiaires, sans nombre de colis par formule.",
+    "sources": [
+      {
+        "url": "https://labbeville.fr/wp-content/uploads/2023/04/BIM51-Janvier-2020.pdf#page=16",
+        "title": "Bulletin d’informations municipales n° 51, Colis de Noël 2019",
+        "publisher": "Commune de Labbeville",
+        "date": null,
+        "locator": "Janvier 2020, page 16."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Montréal-la-Cluse",
+    "code": "01265",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Montréal-la-Cluse",
+    "title": "Colis gourmands de Noël livrés aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis de Noël.",
+    "note": "Le magazine municipal confirme que les agents techniques ont livré à domicile les colis gourmands de Noël le jeudi 18 décembre 2025 aux aînés ayant choisi cette option du CCAS. Le repas est distinct. L’âge minimal pour le colis, la composition détaillée et le nombre distribué ne sont pas précisés.",
+    "sources": [
+      {
+        "url": "https://www.montreal-lacluse.fr/wp-content/uploads/pdf/mon-mag/Mon-Mag-23.pdf#page=7",
+        "title": "Mon Mag n° 23, Les aînés mis à l’honneur",
+        "publisher": "Commune de Montréal-la-Cluse",
+        "date": null,
+        "locator": "Décembre 2025, page 7."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Noyarey",
+    "code": "38281",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Noyarey",
+    "title": "Colis alimentaires remis aux aînés pour Noël",
+    "year": 2013,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ayant choisi le colis plutôt que le repas de Noël.",
+    "note": "Le bulletin du 1er trimestre 2014 revient sur le Noël 2013 des aînés : il relate le retrait des colis à emporter et décrit le foie gras, le vin et les gourmandises du carton 2013. Il indique 195 personnes ayant préféré retirer le colis et distingue les 40 participants au repas du 1er décembre. Le nombre de colis n’est pas indiqué séparément.",
+    "sources": [
+      {
+        "url": "https://www.noyarey.fr/wp-content/uploads/2014/02/Noyarey%E2%80%A2N18.pdf#page=8",
+        "title": "Noyarey Actu n° 18, Repas de Noël des anciens",
+        "publisher": "Commune de Noyarey",
+        "date": null,
+        "locator": "1er trimestre 2014, page 8, rubrique CCAS."
+      },
+      {
+        "url": "https://www.noyarey.fr/wp-content/uploads/2012/06/Noyarey%E2%80%A2N17bis.pdf#page=3",
+        "title": "Noyarey Actu n° 17 bis, Éditorial",
+        "publisher": "Commune de Noyarey",
+        "date": null,
+        "locator": "4e trimestre 2013, page 3."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Reilhac",
+    "code": "15160",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Reilhac",
+    "title": "Colis de friandises de Noël remis aux aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 70 ans, résidant dans la commune et inscrits sur la liste électorale, selon le bulletin.",
+    "note": "Le bulletin municipal rapporte que le CCAS est passé dans les rues et hameaux le 19 décembre 2015 pour remettre aux aînés des colis de friandises. Les boîtes de chocolats destinées aux personnes en établissement relevaient d’une remise distincte. Aucun nombre de colis indiqué.",
+    "sources": [
+      {
+        "url": "https://www.reilhac.fr/fr/media/bulletin-municipal-2015/#page=37",
+        "title": "Bulletin municipal 2015, Les Colis de Noël",
+        "publisher": "Commune de Reilhac",
+        "date": null,
+        "locator": "Page 37, rubrique CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Reilhac",
+    "code": "15160",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Reilhac",
+    "title": "Colis de friandises de Noël remis aux aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 70 ans, résidant dans la commune et inscrits sur la liste électorale, selon le bulletin.",
+    "note": "Le bulletin municipal rapporte que le CCAS est passé dans les rues et hameaux le 16 décembre 2017 pour remettre aux aînés des colis de friandises. Les boîtes de chocolats destinées aux personnes en établissement relevaient d’une remise distincte. Aucun nombre de colis indiqué.",
+    "sources": [
+      {
+        "url": "https://www.reilhac.fr/fr/media/bulletin-municipal-2017/#page=41",
+        "title": "Bulletin municipal 2017, Les Colis de Noël",
+        "publisher": "Commune de Reilhac",
+        "date": null,
+        "locator": "Page 41, rubrique CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Marseillette",
+    "code": "11220",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune de Marseillette",
+    "title": "Boîtes de chocolats de Noël offertes aux aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés invités à la fête de Noël de la municipalité.",
+    "note": "Le journal rapporte qu’une boîte de chocolats a été offerte aux aînés lors de la fête de Noël organisée par la municipalité à la salle du Peuple. Les corbeilles de loto et le goûter pris sur place étaient distincts. La date précise de remise, le nombre de boîtes et l’âge minimal ne sont pas indiqués.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2017/12/30/2713276-le-gouter-des-aines.html",
+        "title": "Le goûter des Aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2017-12-30",
+        "locator": "Article du 30 décembre 2017, rubrique Marseillette."
+      }
+    ],
+    "canalRecherche": "presse locale libre"
+  },
+  {
+    "city": "Carcassonne",
+    "code": "11069",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune de Carcassonne, au hameau de Villalbe",
+    "title": "Chocolats de Noël remis aux aînés du hameau de Villalbe",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans du hameau de Villalbe ayant reçu l’invitation municipale.",
+    "note": "Le journal rapporte la remise de boîtes de chocolats de Noël le 15 décembre 2020 par la municipalité au foyer Jacques-Ricard, sur invitation. La source concerne le hameau de Villalbe, pas l’ensemble de Carcassonne. Aucun nombre de boîtes n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2020/12/24/cadeaux-aux-aines-de-villalbe-une-tradition-qui-tient-bon-9275507.php",
+        "title": "Carcassonne. Cadeaux aux aînés de Villalbe : une tradition qui tient bon",
+        "publisher": "La Dépêche du Midi",
+        "date": "2020-12-24",
+        "locator": "Article du 24 décembre 2020, hameau de Villalbe."
+      }
+    ],
+    "canalRecherche": "presse locale libre"
+  },
+  {
+    "city": "Déville-lès-Rouen",
+    "code": "76216",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune de Déville-lès-Rouen",
+    "title": "Colis de Noël gourmands distribués aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1300,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune ; âge minimal non indiqué dans cet article.",
+    "note": "Le bulletin municipal de janvier 2022 indique que 1 300 colis de Noël comprenant des denrées gourmandes et festives ont été distribués aux seniors en décembre 2021. Aucun jour de remise ni détail des aliments n’est indiqué dans le passage.",
+    "sources": [
+      {
+        "url": "https://deville-les-rouen.fr/wp-content/uploads/2022/01/deville-infos-278.pdf#page=2",
+        "title": "Déville Infos n° 278, Colis de Noël des aînés",
+        "publisher": "Commune de Déville-lès-Rouen",
+        "date": null,
+        "locator": "Janvier 2022, page 2."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

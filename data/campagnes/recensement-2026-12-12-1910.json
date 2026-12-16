@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Froideconche",
+    "code": "70258",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Froideconche",
+    "title": "Colis gourmands des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Froideconche",
+    "note": "L’article de fin décembre 2020 rapporte la distribution. Les sept personnes mentionnées ont participé à la distribution et ne donnent pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2020/12/30/les-anciens-ont-ete-gates",
+        "title": "Froideconche. Les anciens ont été gâtés",
+        "publisher": "L’Est Républicain",
+        "date": "2020-12-30",
+        "locator": "L’article désigne des colis gourmands pour les aînés et la légende confirme la distribution effectuée."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Autun",
+    "code": "71014",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune d’Autun",
+    "title": "Ballotins de chocolats de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1426,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 80 ans, à domicile ou en établissement",
+    "note": "La Ville a confirmé rétrospectivement que 1 426 ballotins ont été distribués lors de la campagne 2025, lancée le 10 décembre. Ce sont des ballotins de chocolats, pas des paniers assortis.",
+    "sources": [
+      {
+        "url": "https://actu.autun.com/actualite/des-chocolats-pour-nos-aines-a-lapproche-des-fetes/",
+        "title": "Des chocolats pour nos aînés à l’approche des fêtes, rappel de l’édition précédente",
+        "publisher": "Ville d’Autun",
+        "date": "2026-12-09",
+        "locator": "Le retour municipal confirme le total déjà annoncé le 10 décembre 2025."
+      }
+    ],
+    "canalRecherche": "actualité municipale"
+  },
+  {
+    "city": "Autun",
+    "code": "71014",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune d’Autun",
+    "title": "Ballotins de chocolats de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 80 ans, à domicile ou en établissement",
+    "note": "Remises engagées à compter du 9 décembre. La Ville mentionne 1 650 ballotins et indique dans le même texte que la tournée se poursuit jusqu’au 20 décembre ; le total final n’est pas saisi.",
+    "sources": [
+      {
+        "url": "https://actu.autun.com/actualite/des-chocolats-pour-nos-aines-a-lapproche-des-fetes/",
+        "title": "Des chocolats pour nos aînés à l’approche des fêtes",
+        "publisher": "Ville d’Autun",
+        "date": "2026-12-09",
+        "locator": "La Ville relate une remise engagée de ballotins à domicile et en établissement ; le périmètre et le bilan de fin de tournée restent à vérifier."
+      }
+    ],
+    "canalRecherche": "actualité municipale"
+  },
+  {
+    "city": "Labarthe-sur-Lèze",
+    "code": "31248",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Labarthe-sur-Lèze",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans inscrits sur les listes électorales",
+    "note": "Les élus et le CCAS ont commencé les remises à domicile le 10 décembre 2022. L’article montre une remise et décrit des gourmandises pour le repas de fête, sans total.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2022/12/20/distribution-des-colis-de-noel-10879495.php",
+        "title": "Distribution des colis de Noël",
+        "publisher": "La Dépêche du Midi",
+        "date": "2022-12-20",
+        "locator": "Le récit et la légende de la photo attestent la remise ; le retrait en janvier pour certaines personnes est distinct du constat initial."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Labarthe-sur-Lèze",
+    "code": "31248",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Labarthe-sur-Lèze",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 500,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans inscrits sur les listes électorales",
+    "note": "Près de 500 colis gourmands avaient déjà été distribués au moment du reportage du 27 décembre 2023 ; la tournée avait commencé le 16 décembre et des retraits restaient possibles en janvier.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2023/12/27/des-douceurs-pour-les-aines-11665076.php",
+        "title": "Des douceurs pour les aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2023-12-27",
+        "locator": "Le récit indique près de 500 colis distribués ; ce chiffre est arrondi et ne représente pas nécessairement le bilan final."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

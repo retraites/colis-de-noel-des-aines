@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Gruchet-le-Valasse",
+    "code": "76329",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS de Gruchet-le-Valasse",
+    "title": "Colis gastronomiques de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ayant choisi le colis ; certains résidents de Guy de Maupassant livrés à domicile.",
+    "note": "Le bulletin municipal confirme la distribution à la salle Pierre-Meurice les 8 et 9 décembre 2022 et des remises à domicile à la résidence Guy de Maupassant. Les 389 personnes inscrites pour le colis ne sont pas un total remis.",
+    "sources": [
+      {
+        "url": "https://www.gruchet-le-valasse.fr/wp-content/uploads/2023/01/BULLETIN-1-2023.pdf#page=9",
+        "title": "Bulletin municipal de Gruchet-le-Valasse, janvier 2023",
+        "publisher": "Commune de Gruchet-le-Valasse",
+        "date": null,
+        "locator": "Page 9 : distribution les 8 et 9 décembre et remise préalable à des résidents, colis gastronomiques. Page 27 : compte rendu de la remise en résidence."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Chambonas",
+    "code": "07050",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Chambonas",
+    "title": "Colis de Noël aux résidents de l’hôpital des Cévennes ardéchoises",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 55,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de l’établissement, dont des personnes extérieures à la commune.",
+    "note": "Le CCAS de Chambonas a remis 55 colis de douceurs le 19 décembre 2025. Les 107 colis du CCAS des Vans sont comptés séparément.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2025/12/22/des-douceurs-offertes-pour-noel-aux-residents-de-l-hopital",
+        "title": "Des douceurs offertes pour Noël aux résidents de l’hôpital",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-22",
+        "locator": "Le CCAS de Chambonas a remis 55 colis de douceurs le 19 décembre 2025. Les 107 colis du CCAS des Vans sont comptés séparément."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  },
+  {
+    "city": "Les Vans",
+    "code": "07334",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS des Vans",
+    "title": "Colis de Noël aux résidents de l’hôpital des Cévennes ardéchoises",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 107,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de l’établissement.",
+    "note": "Le CCAS des Vans a remis 107 colis de douceurs le 19 décembre 2025. Les 55 colis remis par le CCAS de Chambonas sont comptés séparément.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2025/12/22/des-douceurs-offertes-pour-noel-aux-residents-de-l-hopital",
+        "title": "Des douceurs offertes pour Noël aux résidents de l’hôpital",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-22",
+        "locator": "Le CCAS des Vans a remis 107 colis de douceurs le 19 décembre 2025. Les 55 colis remis par le CCAS de Chambonas sont comptés séparément."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  },
+  {
+    "city": "Apprieu",
+    "code": "38013",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS d’Apprieu",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans.",
+    "note": "Le reportage local confirme que les aînés sont venus le 14 décembre en mairie retirer les colis contenant des mets, emballés dans des glacières. Le nombre remis n’est pas indiqué dans l’extrait public.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2024/12/15/chants-et-mets-de-noel-les-sages-apprelans-ont-ete-gates",
+        "title": "Chants et mets de Noël : les sages apprelans ont été gâtés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2024-12-15",
+        "locator": "Le reportage local confirme que les aînés sont venus le 14 décembre en mairie retirer les colis contenant des mets, emballés dans des glacières. Le nombre remis n’est pas indiqué dans l’extrait public."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  },
+  {
+    "city": "Sarrians",
+    "code": "84122",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS et commune de Sarrians",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Sarriannais de plus de 72 ans.",
+    "note": "Le reportage confirme que l’équipe du CCAS et les élus ont remis des colis gourmands aux aînés. Le nombre effectivement remis n’est pas indiqué dans la partie publique.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2020/12/13/un-colis-gourmand-pour-les-seniors",
+        "title": "Un colis gourmand pour les seniors",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-13",
+        "locator": "Le reportage confirme que l’équipe du CCAS et les élus ont remis des colis gourmands aux aînés. Le nombre effectivement remis n’est pas indiqué dans la partie publique."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  }
+]

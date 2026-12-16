@@ -1,0 +1,157 @@
+[
+  {
+    "city": "La Chapelaude",
+    "code": "03055",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de La Chapelaude",
+    "title": "Colis gourmands des aînés remis en avril",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 163,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 65 ans et plus",
+    "note": "Le CCAS indique que 163 colis sucrés et salés ont été distribués à la Maison de Village le 2 avril 2022 en remplacement du repas des aînés.",
+    "sources": [
+      {
+        "url": "https://www.lachapelaude03.fr/wp-content/uploads/2024/02/Bulletin-La-Chapelaude-2023-26012023.pdf#page=6",
+        "title": "Bulletin municipal de La Chapelaude 2023, bilan CCAS",
+        "publisher": "Commune de La Chapelaude",
+        "date": null,
+        "locator": "Le bulletin confirme la date, le contenu alimentaire et les 163 remises distinctes du repas annulé."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Douvres",
+    "code": "01149",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Douvres",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 17,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents au repas pour raison de santé ou en établissement",
+    "note": "Le CCAS a distribué sept colis pour couples, six colis individuels et quatre colis en maison de retraite le 17 décembre 2025, soit 17 colis au total.",
+    "sources": [
+      {
+        "url": "https://douvres.fr/mercredi-17-decembre-2025-le-ccas-a-distribue-les-colis-de-noel/",
+        "title": "Le CCAS a distribué les colis de Noël",
+        "publisher": "Commune de Douvres",
+        "date": "2025-12-17",
+        "locator": "La mairie détaille les remises de colis de douceurs, confirmées par le bulletin de janvier 2026."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Douvres",
+    "code": "01149",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Douvres",
+    "title": "Colis de friandises de Noël des aînés",
+    "year": 2012,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents au repas et résidents en maison de retraite",
+    "note": "Le bulletin de juin 2013 rapporte que le CCAS a remis des colis de friandises avant Noël 2012. Il mentionne environ 40 personnes visitées et cinq bénéficiaires en maison de retraite, sans décompte distinct de colis.",
+    "sources": [
+      {
+        "url": "https://douvres.fr/wp-content/uploads/2016/03/Bulletin_n_25.pdf#page=15",
+        "title": "Bulletin municipal n°25, juin 2013, rubrique CCAS",
+        "publisher": "Commune de Douvres",
+        "date": null,
+        "locator": "Le bulletin rapporte les visites et remises effectives de colis de friandises."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Argences",
+    "code": "14020",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune d’Argences",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents au repas",
+    "note": "La ville rapporte avoir reçu les aînés absents au repas et leur avoir remis un coffret gourmand le samedi 5 décembre 2026. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://argences.com/",
+        "title": "Distribution des colis pour les aînés à Argences, publication municipale relayée sur le site",
+        "publisher": "Commune d’Argences",
+        "date": "2026-12-05",
+        "locator": "La publication officielle datée confirme les remises du 5 décembre et les gourmandises dans les coffrets."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Soliers",
+    "code": "14675",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "CCAS de Soliers",
+    "title": "Colis-repas gourmands des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas",
+    "note": "Le CCAS a distribué des valisettes contenant un repas festif le vendredi 16 décembre 2022 aux aînés qui n’avaient pas participé au repas collectif. Le total n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/96da282001ef06aa5886922efdd969ed",
+        "title": "Le Solarien n°34, avril 2023, bilan CCAS",
+        "publisher": "Commune de Soliers",
+        "date": null,
+        "locator": "Le bulletin municipal publié en avril 2023 confirme la distribution de valisettes de repas pour Noël 2022."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

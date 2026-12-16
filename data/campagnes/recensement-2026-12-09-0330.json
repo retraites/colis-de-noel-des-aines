@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Miserey-Salines",
+    "code": "25381",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Miserey-Salines",
+    "title": "Colis gourmands des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 65 ans et plus.",
+    "note": "Le bulletin municipal 2021 confirme que le repas des aînés a été remplacé par la distribution de colis gourmands aux habitants à partir de 65 ans. Aucun total n’est donné.",
+    "sources": [
+      {
+        "url": "https://miserey-salines.fr/wp-content/uploads/2022/01/Bulletin_municipal_2021.pdf#page=9",
+        "title": "Bulletin municipal 2021, actions sociales et culturelles",
+        "publisher": "Commune de Miserey-Salines",
+        "date": null,
+        "locator": "Le bulletin municipal 2021 confirme que le repas des aînés a été remplacé par la distribution de colis gourmands aux habitants à partir de 65 ans. Aucun total n’est donné."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Caulnes",
+    "code": "22032",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune et CCAS de Caulnes",
+    "title": "Boîtes de chocolats aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 143,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans.",
+    "note": "Le compte rendu des vœux du 9 janvier 2026 fait état de 143 boîtes de chocolats distribuées en 2025 aux personnes de plus de 80 ans. Le repas de 73 personnes et les colis d’aide alimentaire de 36 familles concernent d’autres actions.",
+    "sources": [
+      {
+        "url": "https://hebdo-armor.fr/2026/01/22/caulnes-ceremonie-des-voeux-marina-le-moal-confirme-sa-candidature-aux-municipales/",
+        "title": "Caulnes : compte rendu de la cérémonie des vœux",
+        "publisher": "Hebdo d’Armor",
+        "date": "2026-01-22",
+        "locator": "Le compte rendu des vœux du 9 janvier 2026 fait état de 143 boîtes de chocolats distribuées en 2025 aux personnes de plus de 80 ans. Le repas de 73 personnes et les colis d’aide alimentaire de 36 familles concernent d’autres actions."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  },
+  {
+    "city": "Sceaux",
+    "code": "92071",
+    "dept": "92",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Sceaux",
+    "title": "Ballotins de chocolat des vœux aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 430,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés bénéficiaires du CCAS, y compris les résidents d’EHPAD.",
+    "note": "Le rapport d’activité 2025 présenté au conseil municipal du 19 février 2026 comptabilise 430 ballotins de chocolats distribués en janvier 2025 lors des vœux aux aînés, dont 248 aux résidents des EHPAD (inclus, pas en plus).",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/783776b001f72c914a69e4df0b7c2fad",
+        "title": "Rapport d’activité des services municipaux 2025, vœux aux seniors",
+        "publisher": "Ville de Sceaux",
+        "date": null,
+        "locator": "Le rapport distingue 430 ballotins remis, dont 248 en EHPAD, de la participation à la galette."
+      }
+    ],
+    "canalRecherche": "Rapport d’activité municipal relu (copie indexée)"
+  },
+  {
+    "city": "Chatuzange-le-Goubet",
+    "code": "26088",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Chatuzange-le-Goubet",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 660,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune de plus de 70 ans.",
+    "note": "Le bulletin municipal de décembre 2024–janvier 2025 atteste 660 colis gourmands distribués. Les plus de 350 personnes venues en mairie ne sont qu’une partie de l’opération; des colis ont aussi été remis à domicile.",
+    "sources": [
+      {
+        "url": "https://www.chatuzangelegoubet.fr/files/Images/Chatumag/2025/Chatuassoc%27%20n%C2%B0%2032%20D%C3%A9c%20-%20Jan%202025%20BD.pdf#page=8",
+        "title": "Le Chatu’Assoc n°32, rubrique Chatu en bref",
+        "publisher": "Commune de Chatuzange-le-Goubet",
+        "date": null,
+        "locator": "Le bulletin indique 660 colis effectivement distribués."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Bouvesse-Quirieu",
+    "code": "38054",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Bouvesse-Quirieu",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 150,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 70 ans et plus.",
+    "note": "Le bilan municipal indique qu’environ 150 colis ont été remis le 10 décembre 2022 à l’Espace Les Sources. Le colis contenait notamment du foie gras et de la terrine. Le nombre est approximatif.",
+    "sources": [
+      {
+        "url": "https://bouvessequirieu.com/wp-content/uploads/2025/02/2023-BMBQ.pdf#page=16",
+        "title": "Bulletin municipal 2022, vie des commissions, CCAS",
+        "publisher": "Commune de Bouvesse-Quirieu",
+        "date": null,
+        "locator": "Le CCAS décrit la distribution, la date et les produits des colis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  }
+]

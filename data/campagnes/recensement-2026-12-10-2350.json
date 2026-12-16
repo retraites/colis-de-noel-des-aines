@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Rives-du-Couesnon",
+    "code": "35282",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "CCAS de Rives-du-Couesnon",
+    "title": "Colis de Noël alimentaires et d’hygiène aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés originaires de la commune vivant en maison de retraite",
+    "note": "Le bulletin indique que le CCAS a distribué des colis alimentaires et d’hygiène en décembre 2020. Trente ont été déposés à l’accueil des établissements ; le nombre de remises individuelles n’est pas ventilé.",
+    "sources": [
+      {
+        "url": "https://www.rivesducouesnon.fr/voy_content/uploads/2021/07/BM5_Rives-Du-Couesnon_planches-vDef210622BD.pdf#page=14",
+        "title": "Bulletin municipal, été 2021",
+        "publisher": "Commune de Rives-du-Couesnon",
+        "date": "2021-07",
+        "locator": "p. 14, « Colis de Noël » : campagne de décembre 2020 et contenu des colis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal – recherche complémentaire"
+  },
+  {
+    "city": "Épinay-sous-Sénart",
+    "code": "91215",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune d’Épinay-sous-Sénart",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 354,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants inscrits de 70 ans et plus",
+    "note": "354 colis remis à la Maison des Arts et de la Culture, à la Maison de santé Sainte-Hélène ou à domicile, avec l’aide de la Brigade des Solidarités.",
+    "sources": [
+      {
+        "url": "https://www.ville-epinay-senart.fr/wp-content/uploads/book/spinobase_174_janv_fev-sm.pdf#page=22",
+        "title": "Spinobase n° 174, janvier–février 2026",
+        "publisher": "Commune d’Épinay-sous-Sénart",
+        "date": "2026-01",
+        "locator": "p. 22, « Colis Seniors Noël 2025 » : article municipal attestant les 354 remises."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal – recherche complémentaire"
+  },
+  {
+    "city": "Mesves-sur-Loire",
+    "code": "58164",
+    "dept": "58",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Mesves-sur-Loire",
+    "title": "Colis de Noël aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le conseil municipal de janvier 2025 rapporte les retours des aînés sur les colis distribués ; certains les auraient souhaités moins sucrés. Quantité non indiquée.",
+    "sources": [
+      {
+        "url": "https://www.mesves-sur-loire.fr/userfile/documents/PV%20DU%2029%20JANVIER%202025.pdf#page=5",
+        "title": "Procès-verbal du conseil municipal du 29 janvier 2025",
+        "publisher": "Commune de Mesves-sur-Loire",
+        "date": "2025-01-29",
+        "locator": "p. 5, questions diverses : retours sur les colis alimentaires remis en fin d’année."
+      }
+    ],
+    "canalRecherche": "Archives municipales – domaine de l’annuaire Service Public"
+  },
+  {
+    "city": "Chazay-d'Azergues",
+    "code": "69052",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Chazay-d’Azergues",
+    "title": "Colis gourmands de Noël aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Chazay-d’Azergues, dont personnes empêchées",
+    "note": "Le bulletin de janvier 2022 atteste du portage en décembre 2021 de colis ou de chèques cadeaux, sans total séparé. La page communale décrit le colis garni distinct des chèques.",
+    "sources": [
+      {
+        "url": "https://mairiechazaydazergues.fr/pdf/CHAZAY%20INFOS%20JANVIER%202022.pdf#page=1",
+        "title": "Chazay Infos n° 214, janvier 2022",
+        "publisher": "Commune de Chazay-d’Azergues",
+        "date": "2022-01",
+        "locator": "p. 1 : distribution à domicile en décembre ; composition du colis précisée par la page communale « Senior »."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal – recherche complémentaire"
+  },
+  {
+    "city": "Chazay-d'Azergues",
+    "code": "69052",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Chazay-d’Azergues",
+    "title": "Colis gourmands de Noël aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus",
+    "note": "Le bulletin de juin 2026 revient sur la remise de décembre 2025 et sur la validité des chèques pour les personnes ayant choisi cette autre option. Le nombre de colis gourmands remis n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.mairiechazaydazergues.fr/wp-content/uploads/2026/05/CHAZAY-INFOS-JUIN-2026.pdf#page=1",
+        "title": "Chazay Infos, juin 2026",
+        "publisher": "Commune de Chazay-d’Azergues",
+        "date": "2026-06",
+        "locator": "« Chèque cadeau colis des seniors » : remise de décembre, recoupée avec le calendrier de 2025 et la page communale « Senior »."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal – recherche complémentaire"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Cléder",
+    "code": "29030",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Cléder",
+    "title": "Chocolats de Noël aux aînés en établissement",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents en établissement",
+    "note": "Le bulletin de février 2022 indique que les résidents des EHPAD et fondations ont reçu des chocolats pour Noël 2021. Aucun total n’est indiqué. Les colis à domicile sont une action distincte.",
+    "sources": [
+      {
+        "url": "https://www.cleder.fr/data/medias/journaux/bulletin-annuel/bulletin_annuel2022.pdf#page=12",
+        "title": "Bulletin municipal de Cléder, février 2022, bilan des actions de solidarité",
+        "publisher": "Commune de Cléder",
+        "date": null,
+        "locator": "Le bilan municipal distingue la distribution de chocolats de la remise de colis aux aînés à domicile."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Cléder",
+    "code": "29030",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Cléder",
+    "title": "Chocolats de Noël aux aînés en établissement",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents en établissement",
+    "note": "Le bilan du CCAS confirme des chocolats offerts aux résidents des EHPAD fin 2022, sans décompte. Les colis à domicile sont une action distincte.",
+    "sources": [
+      {
+        "url": "https://www.cleder.fr/data/medias/journaux/bulletin-annuel/bulletin_municipal_2023.pdf#page=12",
+        "title": "Bulletin municipal de Cléder, janvier 2023, bilan des actions de solidarité",
+        "publisher": "Commune de Cléder",
+        "date": null,
+        "locator": "Le bilan municipal distingue la distribution de chocolats de la remise de colis aux aînés à domicile."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Cléder",
+    "code": "29030",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Cléder",
+    "title": "Chocolats de Noël aux aînés en établissement",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents en établissement",
+    "note": "Le bilan des activités 2023 et la légende de la visite en établissement documentent la distribution de chocolats de Noël. Aucun total n’est indiqué. Les colis à domicile sont une action distincte.",
+    "sources": [
+      {
+        "url": "https://www.cleder.fr/data/medias/journaux/bulletin-annuel/bulletin_municipal_2024.pdf#page=13",
+        "title": "Bulletin municipal de Cléder, janvier 2024, bilan des actions de solidarité",
+        "publisher": "Commune de Cléder",
+        "date": null,
+        "locator": "Le bilan municipal distingue la distribution de chocolats de la remise de colis aux aînés à domicile."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Cléder",
+    "code": "29030",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Cléder",
+    "title": "Chocolats de Noël aux aînés en établissement",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents en établissement",
+    "note": "Le bulletin de janvier 2025 documente la remise de chocolats de Noël à l’EHPAD de Mestioual en fin d’année 2024, sans total indiqué. Les colis à domicile sont une action distincte.",
+    "sources": [
+      {
+        "url": "https://www.cleder.fr/data/medias/journaux/bulletin-annuel/bulletin_municipale_2025.pdf#page=13",
+        "title": "Bulletin municipal de Cléder, janvier 2025, bilan des actions de solidarité",
+        "publisher": "Commune de Cléder",
+        "date": null,
+        "locator": "Le bilan municipal distingue la distribution de chocolats de la remise de colis aux aînés à domicile."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Mont-l'Étroit",
+    "code": "54379",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Mont-l’Étroit",
+    "title": "Colis de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La mairie confirme que le maire et le conseil municipal ont remis des boîtes de produits festifs le 1er décembre 2026. La publication détaille notamment des terrines, du foie gras et des chocolats, sans indiquer le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://montletroit.fr/infos/calendrier/colis-des-aines/",
+        "title": "Colis des aînés, retour sur la remise du 1er décembre 2026",
+        "publisher": "Commune de Mont-l’Étroit",
+        "date": "2026-12-03",
+        "locator": "Le compte rendu municipal atteste la date de remise et la composition alimentaire."
+      }
+    ],
+    "canalRecherche": "mairie"
+  }
+]

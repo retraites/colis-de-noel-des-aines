@@ -1,0 +1,95 @@
+[
+  {
+    "city": "Creil",
+    "code": "60175",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Commune de Creil",
+    "title": "Coffrets gourmands de fin d’année remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés creillois de 67 ans et plus.",
+    "note": "Des coffrets gourmands ont été distribués le 8 décembre 2022. Le nombre et la composition détaillée ne sont pas publiés. Les repas de Noël organisés séparément ne sont pas comptés.",
+    "sources": [
+      {
+        "url": "https://www.creil.fr/files/mag-agenda/Mag_janvier-fevrier-2023_web.pdf#page=9",
+        "title": "Magazine municipal de Creil n° 27, janvier–février 2023",
+        "publisher": "Commune de Creil",
+        "date": null,
+        "locator": "PDF p. 9, bilan de fin d’année des activités des seniors."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Hermeville",
+    "code": "76357",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune d’Hermeville",
+    "title": "Paniers gourmands de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 7,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; âge minimal non indiqué.",
+    "note": "Les élus ont remis sept paniers gourmands contenant notamment confiture, rillettes de saumon et pâtes de fruits. Les 63 colis-repas proposés en alternative et les chèques de l’année précédente ne sont pas compris dans ce nombre.",
+    "sources": [
+      {
+        "url": "https://www.hermeville.fr/sites/default/files/media/downloads/bulletin-2021-compresse.pdf#page=36",
+        "title": "Bulletin municipal d’Hermeville 2021",
+        "publisher": "Commune d’Hermeville",
+        "date": null,
+        "locator": "PDF p. 36, rubrique « Colis des aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Villedieu-sur-Indre",
+    "code": "36241",
+    "dept": "36",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Villedieu-sur-Indre",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2009,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 295,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 67 ans pour la remise à domicile.",
+    "note": "Le CCAS a distribué 295 colis à domicile, avec notamment terrine de lapin, chapon, champignons, fruits, chocolats, sablés et vin. Les 75 colis de composition différente remis en maisons de retraite sont signalés séparément. Le repas collectif annoncé pour janvier n’est pas compté.",
+    "sources": [
+      {
+        "url": "https://villedieusurindreblog.wordpress.com/2009/12/21/le-ccas-offre-un-repas-de-noel-aux-anciens/",
+        "title": "Le CCAS offre un repas de Noël aux anciens",
+        "publisher": "Blog local de Villedieu-sur-Indre",
+        "date": "2009-12-21",
+        "locator": "Billet du 21 décembre 2009, bilan de la distribution avant Noël."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  }
+]

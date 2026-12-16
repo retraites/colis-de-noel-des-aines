@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Beauzelle",
+    "code": "31056",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Beauzelle",
+    "title": "Sacs gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Beauzelle inscrits",
+    "note": "Le CCAS a distribué les 20 et 21 décembre 2021 des sacs garnis de mets sucrés et salés. Les friandises du spectacle pour enfants sont un événement distinct ; aucun total pour les aînés n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.beauzelle.fr/wp-content/uploads/2023/07/web_BI_2_hiver_2022.pdf#page=8",
+        "title": "Bulletin municipal de Beauzelle n°2, hiver 2022, p. 8",
+        "publisher": "Ville de Beauzelle",
+        "date": "2022",
+        "locator": "Bilan municipal de décembre 2021 : dates de distribution et nature des sacs confirmées."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lens",
+    "code": "62498",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Ville de Lens",
+    "title": "Colis de Noël des aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1700,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés lensois de plus de 80 ans",
+    "note": "Près de 1 700 colis de denrées festives ont été remis selon le magazine municipal, avec tournée à domicile et possibilité de retrait en cas d’absence. Le chiffre est approximatif.",
+    "sources": [
+      {
+        "url": "https://villedelens.fr/documents/107/Lens-Mag-mars-2016.pdf#page=4",
+        "title": "Lens Mag, mars 2016, p. 4",
+        "publisher": "Ville de Lens",
+        "date": "2016-03",
+        "locator": "Le bilan municipal rattache ce chiffre aux dons de Noël 2015 et mentionne les produits alimentaires dans les colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lens",
+    "code": "62498",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Ville de Lens",
+    "title": "Colis festifs de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 2500,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés lensois à partir de 75 ans",
+    "note": "Le bilan municipal indique 2 500 colis remis en porte-à-porte en décembre 2017. Le magazine municipal de décembre 2017 détaille le contenu du colis de la même édition : terrines, pintade, jus de pomme et autres produits.",
+    "sources": [
+      {
+        "url": "https://villedelens.fr/media/documents/Lens-Mag-janvier-2018-1.pdf#page=11",
+        "title": "Lens Mag, janvier 2018, p. 11",
+        "publisher": "Ville de Lens",
+        "date": "2018-01",
+        "locator": "Bilan rétrospectif des remises. Composition : Lens Mag de décembre 2017, page 4 du PDF."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bousbecque",
+    "code": "59098",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Bousbecque",
+    "title": "Colis et coquilles de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Bousbecque inscrits, seuil municipal de 65 ans",
+    "note": "Le bulletin confirme la distribution du 6 décembre 2023 et identifie le fournisseur des colis alimentaires. La coquille de Noël est distincte. Les 517 correspondent à une commande mêlant colis et coquilles, et non à un total de paniers remis.",
+    "sources": [
+      {
+        "url": "https://www.bousbecque.fr/wp-content/uploads/2024/09/Mag-avril-2024mini.pdf#page=8",
+        "title": "Magazine de Bousbecque, avril 2024, p. 8",
+        "publisher": "Commune de Bousbecque",
+        "date": "2024-04",
+        "locator": "Compte rendu de la remise et identification du fournisseur de coffrets gourmands, Maison Sudreau."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Ferrière-la-Grande",
+    "code": "59230",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Ferrière-la-Grande, avec les commerçants locaux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans de Ferrière-la-Grande",
+    "note": "Selon Canal FM, plus de 700 colis ont été offerts. Les commerçants de Ferrière-la-Grande ont contribué en produits locaux. Le seuil rapporté ne constitue pas un total exact.",
+    "sources": [
+      {
+        "url": "https://www.canalfm.fr/news/en-bref-sur-maubeuge-et-dans-le-val-de-sambre-pour-ce-vendredi-11-decembre-2020-33471",
+        "title": "Un joli geste solidaire des commerçants de Ferrière-la-Grande, 11 décembre 2020",
+        "publisher": "Canal FM",
+        "date": "2020-12-11",
+        "locator": "La rubrique consacrée à Ferrière-la-Grande confirme les remises et les produits locaux."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

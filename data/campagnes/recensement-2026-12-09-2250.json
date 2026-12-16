@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Vers-Pont-du-Gard",
+    "code": "30346",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "CCAS et élus de Vers-Pont-du-Gard",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 57,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans n’ayant pas participé au repas",
+    "note": "Le magazine municipal confirme 57 colis distribués. Il qualifie le cadeau de gustatif sans détailler la composition.",
+    "sources": [
+      {
+        "url": "https://vers-pont-du-gard.fr/index.php/fr/?Itemid=1000000000000&catid=156&format=&id=58&option=com_dropfiles&preview=1&task=frontfile.download#page=13",
+        "title": "Le magazine de Vers, Colis de fin d’année",
+        "publisher": "Commune de Vers-Pont-du-Gard",
+        "date": null,
+        "locator": "La rubrique du CCAS décrit les distributions commencées avant Noël 2018 et indique le total remis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Pouzilhac",
+    "code": "30207",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune de Pouzilhac",
+    "title": "Cadeaux gourmands et colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Pouzilhac",
+    "note": "Le bulletin distingue le cadeau gourmand au repas du 17 décembre 2022 et le colis gourmand remis aux absents. Aucun total de colis indiqué.",
+    "sources": [
+      {
+        "url": "https://fliphtml5.com/ionxx/gvxq/Gazette_N1_2023_web/",
+        "title": "Gazette n° 1, Repas des aînés",
+        "publisher": "Commune de Pouzilhac",
+        "date": null,
+        "locator": "La gazette situe le repas au 17 décembre 2022 et confirme que les absents ont également reçu un colis gourmand."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "La Boussac",
+    "code": "35034",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "CCAS de La Boussac",
+    "title": "Colis gourmands des aînés absents du repas annuel",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 85 ans absentes du repas",
+    "note": "Le repas du 29 septembre 2024 avait lieu dans la salle d’Épiniac, prêtée à La Boussac. Le bulletin confirme une remise aux absents et ne donne pas leur nombre ; les plus de 100 participants et les trois doyens distingués ne sont pas ajoutés.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/b52d9422c76572c0d8c2ba87e4fcaa24",
+        "title": "La Boussac en bref n° 57, Centre communal d’action sociale",
+        "publisher": "Commune de La Boussac",
+        "date": null,
+        "locator": "Le bulletin municipal de décembre 2024 indique que les absents âgés de plus de 85 ans ont reçu un colis gourmand."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Plobannalec-Lesconil",
+    "code": "29165",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Plobannalec-Lesconil avec la Banque Alimentaire de Quimper",
+    "title": "Colis alimentaires du CCAS",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants bénéficiaires de l’aide alimentaire communale",
+    "note": "Le bilan dénombre près de 50 bénéficiaires, pas le nombre de colis distribués. Plus de 850 kg correspondent à la collecte de novembre, pas au poids total effectivement remis.",
+    "sources": [
+      {
+        "url": "https://www.plobannalec-lesconil.bzh/wp-content/uploads/2025/02/PLOBA_mag_JANV_2025.pdf#page=7",
+        "title": "Magazine municipal de janvier 2025, Aide alimentaire",
+        "publisher": "Commune de Plobannalec-Lesconil",
+        "date": null,
+        "locator": "Le bilan des bénéficiaires 2024 décrit les colis effectivement fournis, mêlant denrées collectées et produits frais ou surgelés."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Héric",
+    "code": "44073",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Commune d’Héric, élus et bénévoles",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 438,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Héric",
+    "note": "Le bulletin communal précise que les 438 colis préparés par une épicerie locale ont été distribués avant Noël, après leur enlèvement le 16 décembre 2020.",
+    "sources": [
+      {
+        "url": "https://heric.fr/fileadmin/documents/Heric/Magazines/Modele_Heric_Infos_janvier_2021.pdf#page=2",
+        "title": "Héric Infos de janvier 2021, Colis des aînés",
+        "publisher": "Commune d’Héric",
+        "date": null,
+        "locator": "Le bilan municipal de janvier 2021 indique 438 colis gourmands et leur distribution effective par les élus et bénévoles avant Noël 2020."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

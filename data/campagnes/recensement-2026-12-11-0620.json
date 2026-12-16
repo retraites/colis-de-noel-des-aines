@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Penchard",
+    "code": "77358",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Penchard",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Penchard",
+    "note": "Le magazine de décembre 2021 confirme la remise du 11 décembre aux aînés inscrits de plus de 70 ans. Le panier contenait des spécialités bretonnes, dont des tartinables de poisson, du cidre et des biscuits. Le nombre remis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.penchard.fr/sites/default/files/2022-01/Petit_Penchardais_Dec_2021_107.pdf#page=26",
+        "title": "Le Petit Penchardais n°107",
+        "publisher": "Commune de Penchard",
+        "date": "2021-12",
+        "locator": "P. 26 : date de la remise et produits alimentaires, synthèse p. 12."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Penchard",
+    "code": "77358",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Penchard",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Penchard",
+    "note": "Remise confirmée le 17 décembre 2022 par le bulletin communal. Le colis contenait notamment du saumon fumé, du foie gras, du confit de canard et du chocolat ; aucun nombre remis n’est précisé.",
+    "sources": [
+      {
+        "url": "https://www.penchard.fr/sites/default/files/2023-01/Le-Petit-Penchardais-Decembre-2022-111.pdf#page=12",
+        "title": "Le Petit Penchardais n°111",
+        "publisher": "Commune de Penchard",
+        "date": "2022-12",
+        "locator": "P. 12 : remise effective et composition, collation sur place distincte."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Penchard",
+    "code": "77358",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Penchard",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans inscrits en mairie",
+    "note": "Le bulletin municipal confirme la distribution le 16 décembre 2023. Le colis contenait notamment du saumon fumé, du confit de canard et des chocolats. Le récit détaillé ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://www.penchard.fr/sites/default/files/2024-01/Le%20Petit%20Penchardais%20115%20-%2012-2023.pdf#page=7",
+        "title": "Le Petit Penchardais n°115",
+        "publisher": "Commune de Penchard",
+        "date": "2023-12",
+        "locator": "Page 7 : remise et contenu. Le 17 décembre cité ailleurs dans le numéro ne correspond pas à la date donnée par le retour détaillé ; pas de total retenu."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Prunet",
+    "code": "15156",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Prunet (Cantal)",
+    "title": "Colis gourmands des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 24,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas du CCAS",
+    "note": "Le bulletin municipal confirme que 24 colis de produits locaux ont été livrés lors de la campagne 2022, dont un en maison de retraite. Les participants au repas constituent un groupe distinct.",
+    "sources": [
+      {
+        "url": "https://www.communedeprunet15.fr/userfile/fichier-telechargement/1697612296-bat_bulletin_prunet.pdf#page=14",
+        "title": "Bulletin municipal de Prunet 2023",
+        "publisher": "Commune de Prunet (Cantal)",
+        "date": "2023",
+        "locator": "Page 14 : bilan du repas 2022, composition et 24 colis livrés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Legé",
+    "code": "44081",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Commune de Legé",
+    "title": "Paniers garnis de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 186,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 80 ans et plus selon le bulletin",
+    "note": "Le bulletin municipal de janvier à mars 2026 confirme 186 colis livrés en fin d’année 2025 : 150 individuels et 36 destinés à des couples. La page municipale du CCAS identifie l’opération annuelle comme une distribution de paniers garnis ; le bulletin ne détaille pas le contenu de cette édition.",
+    "sources": [
+      {
+        "url": "https://www.ville-lege44.fr/wp-content/uploads/2026/01/maquette_bulletin_municipal_janvier2026web.pdf#page=3",
+        "title": "Bulletin communal n°150",
+        "publisher": "Commune de Legé",
+        "date": "2026-01",
+        "locator": "Bilan municipal : colis livrés, pas personnes. Nature de l’opération par la page CCAS https://www.ville-lege44.fr/vivre/social-et-solidarite/centre-communal-daction-sociale/"
+      }
+    ],
+    "canalRecherche": "bulletin et page CCAS"
+  }
+]

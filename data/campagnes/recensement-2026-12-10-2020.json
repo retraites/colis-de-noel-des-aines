@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Jean-Ligoure",
+    "code": "87151",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Saint-Jean-Ligoure",
+    "title": "Colis gourmands des aînés en remplacement du repas",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés d’au moins 75 ans selon le bulletin",
+    "note": "Le bulletin d’hiver montre le contenu d’un colis offert lors de la campagne de fin 2018. Il mentionne une confection locale à Saint-Yrieix-la-Perche et une alternative au repas. Aucun total n’est donné.",
+    "sources": [
+      {
+        "url": "https://saintjeanligoure.fr/wp-content/uploads/sites/323/2024/04/Telecharger-Fe%CC%81vrier-2019-Revue-municipale.pdf#page=35",
+        "title": "Chabatz d’Entrar, février 2019, rubrique Colis des aînés",
+        "publisher": "Commune de Saint-Jean-Ligoure",
+        "date": "2019-02",
+        "locator": "La photographie légendée par la mairie documente un colis offert, avec produits alimentaires ; année de campagne distincte de celle du bulletin."
+      }
+    ],
+    "canalRecherche": "archives municipales du domaine officiel"
+  },
+  {
+    "city": "Trévol",
+    "code": "03290",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Trévol",
+    "title": "Colis de Noël des aînés absents du repas",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 33,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 82 ans n’ayant pas participé au repas du CCAS",
+    "note": "Le conseil municipal du 18 décembre 2023 confirme la distribution de 33 colis aux aînés absents du repas. Le Cellier des Bourbons avait été retenu pour les confectionner. Le PV distingue 16 ballotins de chocolat destinés aux résidents en EHPAD et deux autres à la résidence Ages et Vie : ils ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/5a59a226d45c5bd8ff224d3ae82f2cf4",
+        "title": "Procès-verbaux des conseils municipaux des 16 octobre et 18 décembre 2023",
+        "publisher": "Commune de Trévol",
+        "date": "2023-12-18",
+        "locator": "Les 33 colis effectivement remis sont distingués des 16 ballotins pour les résidents en établissement."
+      }
+    ],
+    "canalRecherche": "archives municipales du domaine officiel et PV"
+  },
+  {
+    "city": "Sceaux",
+    "code": "92071",
+    "dept": "92",
+    "region": "Île-de-France",
+    "org": "Ville de Sceaux",
+    "title": "Ballotins de chocolat des vœux aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 500,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés scéens, dont des résidents des établissements",
+    "note": "Le rapport annuel 2024 chiffre à 500 les ballotins distribués en janvier, dont 260 aux résidents des établissements. Ce chiffre n’est pas à ajouter aux 430 d’une autre édition en 2025.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/2c0bce5b27fd3b17e6e47de3d239e606",
+        "title": "Rapport d’activité des services 2024, rubrique seniors",
+        "publisher": "Ville de Sceaux",
+        "date": "2025",
+        "locator": "Le rapport distingue la quantité totale distribuée du sous-total remis en établissement."
+      }
+    ],
+    "canalRecherche": "bilan municipal"
+  },
+  {
+    "city": "Druillat",
+    "code": "01151",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Druillat",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 50,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de Druillat",
+    "note": "Le Progrès rapporte 50 colis distribués le mardi 21 décembre à la salle du conseil. Les colis comprenaient notamment une bûche et des produits du territoire.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2021/12/21/cinquante-colis-de-noel-distribues-aux-personnes-agees-par-le-centre-communal-d-action-sociale",
+        "title": "Cinquante colis de Noël distribués aux personnes âgées par le centre communal d’action sociale",
+        "publisher": "Le Progrès",
+        "date": "2021-12-21",
+        "locator": "Le titre dénombre les remises ; l’archive du journal et la reprise de l’article confirment les produits locaux."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Vallées en Champagne",
+    "code": "02053",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "Commune de Vallées en Champagne, avec le maire délégué de La Chapelle-Monthodon",
+    "title": "Colis gourmands de Noël dans le bourg de La Chapelle-Monthodon",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus du bourg historique",
+    "note": "Le reportage de décembre 2021 confirme les remises à domicile de sacs garnis, notamment de foie gras, pain d’épices et chocolats. Ne pas extrapoler à toute la commune nouvelle ; aucun total disponible.",
+    "sources": [
+      {
+        "url": "https://www.axomois.fr/2021/12/20/vall%C3%A9es-en-champagne-la-chapelle-monthodon-le-p%C3%A8re-no%C3%ABl-a-livr%C3%A9-%C3%A0-domicile-les-a%C3%AEn%C3%A9s-de-la-commune-d%C3%A9l%C3%A9gu%C3%A9e/",
+        "title": "Le Père Noël a livré à domicile les aînés de la commune déléguée",
+        "publisher": "Axomois",
+        "date": "2021-12-20",
+        "locator": "La presse locale a décrit les remises et le contenu du colis sur le périmètre du bourg historique."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

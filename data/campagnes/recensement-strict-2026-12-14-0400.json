@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Tivernon",
+    "code": "45325",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Tivernon",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le 12 décembre 2020, l’équipe municipale a porté à domicile des coffrets gourmands de Noël aux aînés dans 23 foyers. Le bulletin ne précise pas le nombre exact de coffrets. Les cadeaux des enfants sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.tivernon.fr/wp-content/uploads/2021/12/Bulletin-municipal-2021.pdf#page=16",
+        "title": "Bulletin municipal de Tivernon n° 21 – Rétrospective 2020–2021",
+        "publisher": "Commune de Tivernon",
+        "date": null,
+        "locator": "P. 15 imprimée (p. 16 du PDF), « Le Père Noël n’oublie pas enfants et aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-Laurent-d'Aigouze",
+    "code": "30276",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "CCAS de Saint-Laurent-d’Aigouze",
+    "title": "Coffrets gourmands de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 350,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bilan de janvier 2022 fait état de 350 coffrets gourmands distribués pour les fêtes de fin d’année 2021 par le CCAS. Le coffret « bien-être » remis en EHPAD est distinct ; son effectif n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://ville-saint-laurent-daigouze.fr/wp-content/uploads/2025/08/PERSPECTIVES_WEB.pdf#page=7",
+        "title": "Perspectives, magazine d’information municipale, janvier 2022 – Distribution des colis aux aînés",
+        "publisher": "Commune de Saint-Laurent-d’Aigouze",
+        "date": null,
+        "locator": "P. 7, « Distribution des colis aux aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Rouxmesnil-Bouteilles",
+    "code": "76545",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune de Rouxmesnil-Bouteilles (commission des Aînés)",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bilan municipal et sa galerie attestent la remise de colis gourmands de Noël les 14 et 15 décembre 2021. Les 410 aînés étaient invités, ce n’est pas un décompte des remises. Un bon de 5 € complétait le colis alimentaire. Les retraits tardifs étaient possibles jusqu’au 3 janvier 2022.",
+    "sources": [
+      {
+        "url": "https://www.rouxmesnil-bouteilles.fr/distribution-des-colis-de-noel-aux-aines/",
+        "title": "Distribution des colis de Noël aux aînés",
+        "publisher": "Commune de Rouxmesnil-Bouteilles",
+        "date": "2021-12-17",
+        "locator": "Bilan municipal du 17 décembre 2021 et galerie de la distribution."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Le Pont-de-Claix",
+    "code": "38317",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune du Pont-de-Claix",
+    "title": "Colis de Noël des aînés",
+    "year": 2010,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 70 ans.",
+    "note": "Le bulletin municipal de janvier–février 2011 atteste la distribution de plus de 1 250 colis de Noël en décembre 2010. Deux formules étaient proposées : un colis traditionnel avec foie gras et terrine, ou un colis douceur à base de chocolat. Total exact non indiqué.",
+    "sources": [
+      {
+        "url": "https://www.pontdeclaix.fr/sites/default/files/publications/documents/Sur%20le%20Pont%20n%C2%B015.pdf#page=4",
+        "title": "Sur le Pont n° 15, janvier–février 2011 — Colis de Noël",
+        "publisher": "Commune du Pont-de-Claix",
+        "date": null,
+        "locator": "P. 4, « Colis de Noël »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Le Pont-de-Claix",
+    "code": "38317",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune du Pont-de-Claix",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2013,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1000,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées ou en situation de handicap de plus de 65 ans, selon le bulletin.",
+    "note": "Le bulletin municipal confirme environ 1 000 colis de Noël remis les 17 et 18 décembre 2013, sur plusieurs sites dont une résidence de personnes âgées. Il distingue les formules « douceur » et « tradition » ; le visuel de la remise montre un coffret ouvert contenant des produits alimentaires. La composition précise de ce millésime n’est pas donnée.",
+    "sources": [
+      {
+        "url": "https://www.pontdeclaix.fr/sites/default/files/publications/documents/Sur%20le%20Pont%20n%C2%B033.pdf#page=5",
+        "title": "Sur le Pont n° 33, janvier–février 2014 — Colis de Noël",
+        "publisher": "Commune du Pont-de-Claix",
+        "date": null,
+        "locator": "P. 5, « Colis de Noël »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "La Farlède",
+    "code": "83054",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de La Farlède",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés farlédois",
+    "note": "Les remises se sont déroulées les 8, 9 et 10 décembre. Plus de 380 personnes ont reçu un colis ; cette borne n’est pas saisie comme un total physique exact. Le bulletin décrit notamment des chocolats et de la blanquette de canard. Le repas du 3 décembre est distinct.",
+    "sources": [
+      {
+        "url": "https://img1.wsimg.com/blobby/go/c4c9bd70-c479-44c3-aa3b-3d1140ff6bca/AS-BM24-26022016-ok-5.4.pdf#page=4",
+        "title": "Le magazine des Farlédois n°24, mars 2016, p. 4",
+        "publisher": "Commune de La Farlède",
+        "date": null,
+        "locator": "Le magazine municipal rétrospectif décrit les dates de remise et la composition des boîtes."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Cuverville",
+    "code": "14215",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune de Cuverville",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de la commune",
+    "note": "La remise a eu lieu le 13 décembre 2025. Le reportage photographique montre des coffrets garnis, avec bouteilles et produits conditionnés. Aucun total publié. La remise de chocolats aux enfants le 18 décembre est distincte.",
+    "sources": [
+      {
+        "url": "https://www.cuverville.fr/wp-content/uploads/Cuverville-vous-n%C2%B063.pdf#page=11",
+        "title": "Cuverville & vous n°63, janvier 2026, p. 11",
+        "publisher": "Commune de Cuverville",
+        "date": null,
+        "locator": "Le reportage municipal rétrospectif date la remise aux personnes âgées et montre les paniers."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Blennes",
+    "code": "77035",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Blennes",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 22,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus",
+    "note": "Le bulletin compte 22 colis de produits du terroir, pour personnes seules ou couples, et 26 bons d’achat sur le marché. Le total de 22 exclut les bons.",
+    "sources": [
+      {
+        "url": "https://cms.blennes.fr/uploads/BI_94_definitif_8fb9eba2c2.pdf#page=11",
+        "title": "Blennes Infos n°94, printemps 2024, p. 11",
+        "publisher": "Commune de Blennes",
+        "date": null,
+        "locator": "Le compte rendu du CCAS décrit les paniers et distingue 22 remises physiques de 26 bons."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Blennes",
+    "code": "77035",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Blennes",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de plus de 65 ans",
+    "note": "Le repas n’a pas eu lieu et le CCAS a distribué au choix un colis gourmand ou un bon d’achat. Le bulletin indique qu’un peu plus de la moitié a choisi le colis, sans total exact des colis. Il décrit notamment foie gras, pintade, terrine et risotto.",
+    "sources": [
+      {
+        "url": "https://cms.blennes.fr/uploads/BLENNES_INFOS_88_3_a92b3bad49.pdf#page=4",
+        "title": "Blennes Infos n°88, printemps 2021, p. 4",
+        "publisher": "Commune de Blennes",
+        "date": null,
+        "locator": "Le bulletin rétrospectif confirme le cadeau de Noël effectivement distribué et distingue le colis alimentaire du bon."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Julien-du-Verdon",
+    "code": "04183",
+    "dept": "04",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Saint-Julien-du-Verdon",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus, ainsi que personnel communal",
+    "note": "Les élus ont remis des paniers garnis de produits locaux confectionnés par la Maison des Produits des Gorges du Verdon. Le récit évoque environ 57 bénéficiaires en incluant le personnel, sans décompte de paniers ni ventilation entre publics. Aucun repas collectif cette année.",
+    "sources": [
+      {
+        "url": "https://fr.scribd.com/document/550559706/journal-pdf-de-Decembre-2021",
+        "title": "Verdon-info, journal de décembre 2021, p. 27",
+        "publisher": "Verdon-info",
+        "date": null,
+        "locator": "Le reportage de Noël 2021 attribue la remise effective au conseil municipal et décrit des paniers de produits locaux."
+      }
+    ],
+    "canalRecherche": "presse associative locale"
+  }
+]

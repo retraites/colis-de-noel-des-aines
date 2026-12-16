@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Bias",
+    "code": "47027",
+    "dept": "47",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Bias et CCAS",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Bias (Lot-et-Garonne)",
+    "note": "Le 1er décembre, à la cantine scolaire, les aînés sont repartis avec un colis composé principalement de produits locaux. Le compte rendu évoque environ 135 personnes réunies à la rencontre, sans chiffrer les colis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2026/12/11/un-apres-midi-sous-le-signe-du-partage-entre-les-generations-13697505.php",
+        "title": "Un après-midi sous le signe du partage entre les générations",
+        "publisher": "La Dépêche du Midi",
+        "date": "2026-12-11",
+        "locator": "La presse rapporte les remises après le goûter du 1er décembre, à l’initiative du CCAS."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Cadillac-sur-Garonne",
+    "code": "33081",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS et commune de Cadillac-sur-Garonne",
+    "title": "Colis gourmands des aînés en janvier 2025",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents du repas communal du 11 janvier",
+    "note": "Le bulletin municipal confirme que des absents du repas du 11 janvier 2025 ont reçu leur colis gourmand et précise que la distribution se poursuit. Aucun nombre final.",
+    "sources": [
+      {
+        "url": "https://cadillacsurgaronne.fr/wp-content/uploads/2025/01/543-Janvier-fevrier-2025-1.pdf#page=4",
+        "title": "Bien Vivre Cadillac n°543, janvier–février 2025, p. 4",
+        "publisher": "Commune de Cadillac-sur-Garonne",
+        "date": "2025-01",
+        "locator": "Le bulletin accompagne le récit des premières remises d’une photo du colis alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Mérilheu",
+    "code": "65310",
+    "dept": "65",
+    "region": "Occitanie",
+    "org": "École, familles et élus municipaux de Mérilheu",
+    "title": "Colis mixtes de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Villageois de plus de 80 ans",
+    "note": "Le maire et deux conseillères municipales ont distribué entre Noël 2024 et le jour de l’an des cadeaux mêlant gourmandises, jeux et vêtements. Vingt colis confectionnés, sans décompte distinct à la remise. Le surtitre de presse indique Bagnères-de-Bigorre ; l’identification du maire en exercice par BANATIC situe l’opération à Mérilheu.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2025/01/27/les-enfants-de-lecole-ont-honore-leurs-aines-12472327.php",
+        "title": "Les enfants de l’école ont honoré leurs aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2025-01-27",
+        "locator": "Le récit atteste la distribution et les gourmandises ; attribution recoupée avec BANATIC, commune 65310."
+      }
+    ],
+    "canalRecherche": "presse locale et annuaire officiel"
+  },
+  {
+    "city": "Fontenilles",
+    "code": "31188",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Fontenilles",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Fontenilles",
+    "note": "Le bulletin municipal confirme la distribution en mairie les 10, 11 et 12 décembre 2024 de coffrets de la Maison Eymet Village. Il chiffre 309 bénéficiaires et environ 106 convives au repas distinct ; pas de décompte séparé des colis.",
+    "sources": [
+      {
+        "url": "https://www.ville-fontenilles.fr/wp-content/uploads/2024/12/FONTENILLES_INFO_janvier2025_210x275mm.pdf#page=12",
+        "title": "Fontenilles Info, janvier 2025, p. 12",
+        "publisher": "Commune de Fontenilles",
+        "date": "2025-01",
+        "locator": "Le bilan municipal donne les dates de retrait et le nombre de personnes ayant bénéficié du coffret gourmand."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lentigny",
+    "code": "42120",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Lentigny",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Lentigny",
+    "note": "L’article rétrospectif du 26 décembre confirme la remise d’un colis gourmand par le CCAS aux seniors. Aucun nombre dans le passage accessible.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/edition-loire-nord/2019/12/26/les-colis-de-noel-ont-ete-distribues",
+        "title": "Les colis de Noël ont été distribués",
+        "publisher": "Le Progrès",
+        "date": "2019-12-26",
+        "locator": "La légende éditoriale et le titre établissent l’organisateur, les remises et le caractère gourmand."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

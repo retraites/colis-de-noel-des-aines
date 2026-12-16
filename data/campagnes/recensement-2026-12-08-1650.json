@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Portiragnes",
+    "code": "34209",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "CCAS de Portiragnes",
+    "title": "Colis d’aide alimentaire du CCAS",
+    "year": 2025,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 465,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Ménages admis par le CCAS",
+    "note": "Somme des onze mois du graphique : 48 + 42 + 39 + 55 + 40 + 36 + 46 + 35 + 42 + 34 + 48. Pas de distribution en août. Le total est un nombre de colis, pas de personnes.",
+    "sources": [
+      {
+        "url": "https://www.ville-portiragnes.fr/wp-content/uploads/2026/02/DCM-CM-du-24-02-2026.pdf#page=38",
+        "title": "Rapport d’activité 2025 du CCAS de Portiragnes, annexé à la délibération du 24 février 2026, p. 4",
+        "publisher": "Commune de Portiragnes",
+        "date": "2026-02-24",
+        "locator": "Le rapport atteste des remises en 2025 et présente une série mensuelle distincte des nombres de familles et bénéficiaires."
+      }
+    ],
+    "canalRecherche": "Bilan CCAS"
+  },
+  {
+    "city": "Salles",
+    "code": "33498",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Salles en Gironde",
+    "title": "Colis hebdomadaires d’aide alimentaire du CCAS",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Ménages admis sous condition de ressources",
+    "note": "13 516 kg de denrées distribuées à 108 personnes réparties en 52 foyers. Les 2 347 passages ne sont pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.villedesalles.fr/wp-content/uploads/2025/04/Rapport-dactivit%C3%A9s-CCAS-2024-tampon-2.pdf#page=17",
+        "title": "Rapport d’activité 2024 du CCAS de Salles, p. 17",
+        "publisher": "CCAS de Salles",
+        "date": "2025-03-24",
+        "locator": "Le rapport atteste la distribution en 2024 et décrit les colis gratuits de denrées sèches, fruits, légumes et produits frais."
+      }
+    ],
+    "canalRecherche": "Bilan CCAS"
+  },
+  {
+    "city": "Ploeren",
+    "code": "56164",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS de Ploeren",
+    "title": "Colis alimentaires d’urgence du CCAS",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 16,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants confrontés à un besoin alimentaire immédiat",
+    "note": "Partenariat avec la Banque alimentaire. Les colis contiennent des denrées sèches et des produits d’hygiène de première nécessité.",
+    "sources": [
+      {
+        "url": "https://www.ploeren.bzh/wp-content/uploads/2024/12/MAG-Poeren-n%C2%B0165-web.pdf#page=9",
+        "title": "Mag Ploeren no 165, décembre 2024, p. 9",
+        "publisher": "Commune de Ploeren",
+        "date": "2024-12",
+        "locator": "Le magazine municipal confirme seize colis alimentaires distribués en 2024 et décrit le dispositif d’urgence du CCAS."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Gennes-Val-de-Loire",
+    "code": "49261",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Gennes-Val-de-Loire",
+    "title": "Colis alimentaires de la Banque alimentaire",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles accompagnées par le CCAS",
+    "note": "Environ 4 000 kg de denrées pour une vingtaine de familles pendant la saison du 1er mars au 30 novembre. Le nombre de colis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.gennesvaldeloire.fr/medias/2025/01/LA_LETTRE_JANVIER_AVRIL_2025_WEB.pdf#page=10",
+        "title": "La Lettre, janvier–avril 2025, p. 10",
+        "publisher": "Commune de Gennes-Val-de-Loire",
+        "date": "2025-01",
+        "locator": "Le bilan municipal atteste la distribution de denrées sous forme de colis par le CCAS et les bénévoles en 2024."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Chardogne",
+    "code": "55101",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune de Chardogne",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village",
+    "note": "Remise à domicile pour les fêtes. Nombre de colis non indiqué dans la partie publique de l’article.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/social/2024/12/27/les-meres-noel-gatent-les-aines",
+        "title": "Les mères Noël gâtent les aînés",
+        "publisher": "L’Est Républicain",
+        "date": "2024-12-27",
+        "locator": "Le reportage et sa légende décrivent les colis gourmands remis au domicile des aînés par la municipalité à Noël."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

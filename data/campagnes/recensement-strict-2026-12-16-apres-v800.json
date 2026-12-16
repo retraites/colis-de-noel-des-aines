@@ -1,0 +1,33 @@
+[
+  {
+    "city": "Villaudric",
+    "code": "31581",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Villaudric",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "Le 19 décembre 2020, la commune et le CCAS ont remis aux aînés des coffrets garnis de confitures, terrines, douceurs, vin local et d’un livret, en remplacement du repas de Noël annulé. Le nombre remis n’est pas indiqué. Un retrait en mairie a été organisé pour les absents ; le portage à domicile était annoncé mais sa réalisation n’est pas attestée par ce bulletin.",
+    "sources": [
+      {
+        "url": "https://villaudric.fr/wp-content/uploads/2021/04/carnet-janvier-2021.pdf#page=3",
+        "title": "Le Carnet de Villaudric n° 444, janvier-février 2021",
+        "publisher": "Commune de Villaudric",
+        "date": null,
+        "locator": "Page PDF 3, rubrique Des colis offerts à nos aînés ; bilan municipal, page PDF 4."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

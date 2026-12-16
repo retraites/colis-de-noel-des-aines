@@ -1,0 +1,102 @@
+[
+  {
+    "city": "Brignais",
+    "code": "69027",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Œuvre municipale des Cheveux Blancs de Brignais",
+    "title": "Colis alimentaires et boîtes de chocolats de Noël des aînés",
+    "year": 1970,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 218,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Brignais âgés d’au moins 70 ans.",
+    "note": "Le bulletin municipal rapporte que le jour de Noël 1970, 145 aînés ont reçu une boîte de chocolats et 73 colis de produits alimentaires ont aussi été distribués. Le bilan communal indique 218 bénéficiaires pour ces deux catégories distinctes.",
+    "sources": [
+      {
+        "url": "https://brignais.com/wp-content/uploads/bm01_web.pdf#page=10",
+        "title": "Bulletin municipal de Brignais n° 1, été 1971 — « Le comité d’aide aux Cheveux Blancs »",
+        "publisher": "Commune de Brignais",
+        "date": null,
+        "locator": "P. 10 du fichier, colonne « Le comité d’aide aux Cheveux Blancs » ; scan de la page contrôlé visuellement, date et décomptes lisibles."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Brignais",
+    "code": "69027",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Œuvre municipale des Cheveux Blancs de Brignais",
+    "title": "Paniers garnis et boîtes de chocolats de Noël des aînés",
+    "year": 1972,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 241,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de Brignais ; âge seuil non établi pour cette édition.",
+    "note": "Le bulletin municipal de 1973 atteste la distribution de paniers garnis ou de boîtes de chocolats pour Noël à 241 personnes âgées. Le bilan d’activité de l’Œuvre municipale, publié en 1977, date la distribution de Noël 1972 et distingue 76 paniers de 165 boîtes de chocolats, soit 241 présents alimentaires. Il indique une dépense de 8 751,80 F, distincte du produit de la souscription.",
+    "sources": [
+      {
+        "url": "https://brignais.com/wp-content/uploads/bm03_web.pdf#page=4",
+        "title": "Bulletin municipal de Brignais n° 3 (1973) — « Nos Cheveux Blancs »",
+        "publisher": "Commune de Brignais",
+        "date": null,
+        "locator": "P. 5 imprimée, p. 4 du fichier. Rétrospective, distribution à 241 personnes âgées puis événement du 7 janvier 1973 ; page originale contrôlée visuellement."
+      },
+      {
+        "url": "https://brignais.com/wp-content/uploads/bm05_web.pdf#page=16",
+        "title": "Bulletin municipal de Brignais n° 5 (1977) — Œuvre municipale des Cheveux Blancs, « Son activité »",
+        "publisher": "Commune de Brignais",
+        "date": null,
+        "locator": "P. 29 imprimée, p. 16 du fichier, tableau de l’activité (Noël 1972) et composition du bureau ; page originale contrôlée visuellement."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Nivolas-Vermelle",
+    "code": "38276",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Nivolas-Vermelle",
+    "title": "Colis de friandises de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans de la commune.",
+    "note": "Le reportage relate la remise de colis de friandises aux aînés le 12 décembre 2026, par des équipes associant le CCAS, les élus et des volontaires. Il décrit 13 équipes, mais pas le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2026/12/13/colis-des-aines-ils-se-sont-mobilises-pour-la-distribution-des-friandises",
+        "title": "Nivolas-Vermelle. Colis des aînés : ils se sont mobilisés pour la distribution des friandises",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2026-12-13",
+        "locator": "Reportage libre du 13 décembre 2026 ; article complet et date vérifiés hors connexion."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Marcillat-en-Combraille",
+    "code": "03161",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Marcillat-en-Combraille",
+    "title": "Colis de produits locaux pour les aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 130,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 65 ans et plus ne pouvant se déplacer",
+    "note": "Le bulletin de juin 2016 confirme 130 colis de produits locaux distribués aux personnes qui ne pouvaient venir au repas du 10 janvier 2016. Les 80 convives sont distincts.",
+    "sources": [
+      {
+        "url": "https://marcillatcombraille.fr/content/uploads/2018/02/BM_Marcillat-17-web.pdf#page=7",
+        "title": "Bulletin municipal n°17, juin 2016",
+        "publisher": "Commune de Marcillat-en-Combraille",
+        "date": "2016-06",
+        "locator": "Page 7, rubrique Les anciens ont partagé un repas animé."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Sainte-Thérence",
+    "code": "03261",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Sainte-Thérence",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 29,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus",
+    "note": "Le bulletin municipal confirme qu’un colis de produits approvisionnés localement a été distribué dans chacun des 29 foyers en 2020, en remplacement du repas annulé.",
+    "sources": [
+      {
+        "url": "https://www.sainte-therence.fr/userfile/fichier-telechargement/1661520749-Bulletin-municipal-2020.pdf#page=10",
+        "title": "Bulletin municipal 2020",
+        "publisher": "Commune de Sainte-Thérence",
+        "date": null,
+        "locator": "Page 10, un colis par foyer et contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Sainte-Thérence",
+    "code": "03261",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Sainte-Thérence",
+    "title": "Paniers garnis de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 28,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus",
+    "note": "Le bulletin confirme la distribution de fin 2021 par les élus et identifie le lot de 28 colis approvisionné localement, avec entre autres terrines, confiture et friandises.",
+    "sources": [
+      {
+        "url": "https://www.sainte-therence.fr/userfile/fichier-telechargement/1649226286-2022-01-Gazette-2021-site.pdf#page=19",
+        "title": "Gazette 2021 de Sainte-Thérence",
+        "publisher": "Commune de Sainte-Thérence",
+        "date": "2022-01",
+        "locator": "Page 19, remise constatée et contenu des 28 colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Sainte-Thérence",
+    "code": "03261",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Sainte-Thérence",
+    "title": "Colis de Noël de produits locaux pour les aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin retrace la remise au cours de décembre 2023 d’un colis de produits locaux à des aînés de la commune. Le nombre remis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.sainte-therence.fr/userfile/fichier-telechargement/1705916608-bulletin-municipal.pdf#page=12",
+        "title": "Bulletin municipal de Sainte-Thérence, bilan 2023",
+        "publisher": "Commune de Sainte-Thérence",
+        "date": null,
+        "locator": "Page 12, article Colis des aînés et photographie du contenu."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Suze-la-Rousse",
+    "code": "26345",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Suze-la-Rousse",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le Dauphiné Libéré confirme les remises de colis de gourmandises par les élus en mairie les 17 et 19 décembre 2022. Aucun total n’est indiqué dans la partie accessible.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2022/12/20/les-aines-ont-recu-leur-colis-de-noel",
+        "title": "Les aînés ont reçu leur colis de Noël",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2022-12-20",
+        "locator": "Article et légende du 20 décembre, deux journées de remise constatées."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

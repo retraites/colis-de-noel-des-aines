@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Plan-d'Orgon",
+    "code": "13076",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Plan-d’Orgon",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans inscrits sur les listes électorales",
+    "note": "Le bulletin indique plus de 250 coffrets garnis remis les 10 et 11 décembre, sans total exact. La distribution du Club de l’Amitié est distincte.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/plan-d-orgon-l-ancienne-gare-un-nouvel-espace-paysage-9557988",
+        "title": "Plan d’Orgon, le journal municipal n° 37",
+        "publisher": "Commune de Plan-d’Orgon",
+        "date": "2021",
+        "locator": "Page 16, « Colis de Noël » : distribution par les élus et description des coffrets."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel, copie publique"
+  },
+  {
+    "city": "Fonbeauzard",
+    "code": "31186",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Fonbeauzard",
+    "title": "Colis gourmands des aînés remis en janvier",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés empêchés d’assister au repas et signalés à la mairie",
+    "note": "Remis début janvier 2025. Les 190 convives du repas du 11 janvier ne sont pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.ville-fonbeauzard.fr/_resource/Echo%20%28journal%20commune%29/2025/ECHO%20N%C2%B0103%20-%2002-2025%20%28web%29.pdf?download=true#page=20",
+        "title": "L’Écho de Fonbeauzard n° 103",
+        "publisher": "Commune de Fonbeauzard",
+        "date": "2025-02",
+        "locator": "Page 20, « Ambiance charleston au repas des aînés ! » : colis gourmands remis début janvier."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel"
+  },
+  {
+    "city": "Saint-Ondras",
+    "code": "38434",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Saint-Ondras",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 70,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le compte rendu du 21 décembre confirme la remise du 17 décembre. Le total est donné comme approximatif en légende.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2022/12/21/les-aines-de-la-commune-ont-recu-un-colis-gourmand",
+        "title": "Les aînés de la commune ont reçu un colis gourmand",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2022-12-21",
+        "locator": "Titre, légende et début du compte rendu : quelque 70 colis remis."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Saint-Ondras",
+    "code": "38434",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Saint-Ondras",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 60,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus",
+    "note": "Remis le 20 décembre par le conseil municipal et le CCAS.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2025/12/23/60-colis-de-noel-ont-ete-distribues-aux-aines-de-la-commune",
+        "title": "60 colis de Noël ont été distribués aux aînés de la commune",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-23",
+        "locator": "Le compte rendu indique 60 colis gourmands remis aux personnes âgées de 75 ans et plus."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Saint-Jean-d'Avelanne",
+    "code": "38398",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Saint-Jean-d’Avelanne",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remis lors des tournées du 14 décembre par les bénévoles du CCAS. Aucun total confirmé dans le texte accessible.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2024/12/16/les-benevoles-du-ccas-ont-distribue-les-colis-aux-aines",
+        "title": "Les bénévoles du CCAS ont distribué les colis aux aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2024-12-16",
+        "locator": "L’article confirme un colis gourmand municipal apporté aux aînés lors de la tournée."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

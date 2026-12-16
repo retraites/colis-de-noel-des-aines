@@ -1,0 +1,64 @@
+[
+  {
+    "city": "Guevenatten",
+    "code": "68114",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune de Guevenatten",
+    "title": "Paniers garnis de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bulletin confirme la remise d’un panier garni à chacun des aînés présents à la fête de Noël et la livraison du même cadeau à domicile pour les absents. La photographie montre un panier de produits emballés. Le jour exact et le nombre ne sont pas publiés.",
+    "sources": [
+      {
+        "url": "https://www.guevenatten.fr/uploads/PDF/Echo-herisson/Egel%20Echo%202022%20fusionn%C3%A9_compressed.pdf#page=12",
+        "title": "Egel Echo, bulletin municipal de Guevenatten, 2022",
+        "publisher": "Commune de Guevenatten",
+        "date": null,
+        "locator": "PDF p. 12, article « Saint Nicolas & Noël », texte et photo des paniers."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "La Bretonnière-la-Claye",
+    "code": "85036",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "Commune de La Bretonnière-la-Claye",
+    "title": "Paniers garnis de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans de la commune, à domicile ou en maison de retraite.",
+    "note": "Le bulletin confirme que 14 couples et 35 personnes seules ont reçu un colis. Les deux photos de la rubrique montrent des paniers garnis de bocaux et de bouteilles.",
+    "sources": [
+      {
+        "url": "https://labretonnierelaclaye.fr/sites/labretonnierelaclaye.fr/files/2022-12/Bulletin%20la%20bretonniere%20janvier%202022.pdf#page=9",
+        "title": "Bulletin municipal de La Bretonnière-La Claye, janvier 2022",
+        "publisher": "Commune de La Bretonnière-la-Claye",
+        "date": null,
+        "locator": "PDF p. 9 / p. 7 imprimée, « Noël 2021 » ; bilan et photographies."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

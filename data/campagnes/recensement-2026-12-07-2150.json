@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Calan",
+    "code": "56029",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS de Calan",
+    "title": "Colis gourmands des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 80 ans",
+    "note": "Le bilan de la fin de l’année 2023 confirme la distribution par le CCAS ; pas de décompte.",
+    "sources": [
+      {
+        "url": "https://www.calan56.fr/bulletin-municipal/9-janvier-2024.pdf#page=13",
+        "title": "Bulletin municipal de janvier 2024",
+        "publisher": "Commune de Calan",
+        "date": null,
+        "locator": "Page 13 : le CCAS a distribué un colis gourmand aux personnes de plus de 80 ans."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Dolay",
+    "code": "56212",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "Commune de Saint-Dolay",
+    "title": "Colis alimentaires de Noël des familles",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles en difficulté",
+    "note": "Les denrées viennent d’une collecte de la Banque alimentaire et la commune les distribue. Cinq familles bénéficiaires, pas de nombre de colis. Les colis de toilette des résidents sont une opération séparée.",
+    "sources": [
+      {
+        "url": "https://www.saintdolay.fr/media/26-2-bulletin-st-dolay-147-fev-26-pc.pdf#page=6",
+        "title": "Bulletin municipal n°147, février 2026",
+        "publisher": "Commune de Saint-Dolay",
+        "date": null,
+        "locator": "Page 6 : le bulletin indique la remise de colis de Noël en 2025 à cinq familles."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Virigneux",
+    "code": "42336",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Virigneux",
+    "title": "Colis gourmands des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés à domicile et en maison de retraite",
+    "note": "Douze colis remis à des habitants et quelques autres en maison de retraite. Pas de total exact.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2025/12/10/elus-et-employes-communaux-se-sont-joints-aux-aines",
+        "title": "Élus et employés communaux se sont joints aux aînés",
+        "publisher": "Le Progrès",
+        "date": "2025-12-10",
+        "locator": "L’article confirme la distribution en parallèle du repas annuel."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Lézigneux",
+    "code": "42122",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Lézigneux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 121,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 73 ans n’ayant pas choisi le repas",
+    "note": "Le bilan distingue 60 colis simples, 44 doubles (comptés comme 44 colis) et 17 pour les résidents de maisons de retraite.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2025/12/22/les-colis-pour-les-seniors-ont-ete-distribues-par-le-centre-communal-d-action-sociale",
+        "title": "Les colis pour les séniors ont été distribués par le Centre communal d’action sociale",
+        "publisher": "Le Progrès",
+        "date": "2025-12-22",
+        "locator": "Le titre confirme la remise ; le texte détaille les trois catégories de colis gourmands."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Quéven",
+    "code": "56185",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS de Quéven",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "75 ans et plus, habituellement absents du repas",
+    "note": "La remise était en cours au 21 décembre. La mairie annonce plus de 250 colis offerts, sans total exact achevé ; le contenu associe gourmandises et produits de beauté.",
+    "sources": [
+      {
+        "url": "https://www.queven.com/actualites/remise-des-colis-de-noel-aux-aines-de-la-commune/",
+        "title": "Remise des colis de Noël aux aînés de la commune",
+        "publisher": "Commune de Quéven",
+        "date": "2020-12-21",
+        "locator": "La mairie confirme les remises commencées par le CCAS et la présence de gourmandises dans les colis."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

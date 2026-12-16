@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Labrousse",
+    "code": "15085",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Labrousse",
+    "title": "Colis des aînés de fin d’année",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 38,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://mairie-labrousse.fr/fr/media/pv-du-cm-du-23-12-2025/#page=2",
+        "title": "PV du conseil municipal du 23 décembre 2025",
+        "publisher": "Commune de Labrousse",
+        "date": "2025-12-23",
+        "locator": "À la rubrique CCAS, le conseil indique que 38 colis ont effectivement été distribués."
+      }
+    ],
+    "canalRecherche": "pv"
+  },
+  {
+    "city": "Labrousse",
+    "code": "15085",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Labrousse",
+    "title": "Colis des aînés de fin d’année",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 37,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://mairie-labrousse.fr/fr/media/pv-du-cm-du-23-decembre-2024/#page=2",
+        "title": "PV du conseil municipal du 23 décembre 2024",
+        "publisher": "Commune de Labrousse",
+        "date": "2024-12-23",
+        "locator": "À la rubrique CCAS, le conseil indique que 37 colis ont été distribués aux bénéficiaires n’ayant pas participé au repas."
+      }
+    ],
+    "canalRecherche": "pv"
+  },
+  {
+    "city": "Prunet",
+    "code": "15156",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Prunet (Cantal)",
+    "title": "Colis gourmands des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 31,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 75 ans n’ayant pas participé au repas.",
+    "note": "Produits fermiers de L’Écho Paysan ; 42 personnes ont assisté au repas, distinct des colis.",
+    "sources": [
+      {
+        "url": "https://www.communedeprunet15.fr/userfile/documents/2025/prunet-bulletin-municipal-2025-site-web.pdf#page=19",
+        "title": "Bulletin municipal 2025, p. 19",
+        "publisher": "Commune de Prunet",
+        "date": null,
+        "locator": "La rétrospective relate le repas du 7 décembre 2024 et les 31 colis effectivement distribués en alternative."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Roumégoux",
+    "code": "15166",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Roumégoux (Cantal)",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 75 ans.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/c977b4e58f4dd3e2678c08337f308aef",
+        "title": "Compte rendu de la séance du 13 décembre 2022",
+        "publisher": "Commune de Roumégoux",
+        "date": "2022-12-13",
+        "locator": "En questions diverses, le conseil confirme la remise du samedi 10 décembre 2022."
+      }
+    ],
+    "canalRecherche": "pv"
+  },
+  {
+    "city": "Marcolès",
+    "code": "15117",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Marcolès",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 52,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 80 ans.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://marcoles.fr/wp-content/uploads/2025/01/Bulletin-Municipal-Janvier-2025.pdf#page=15",
+        "title": "Bulletin municipal de janvier 2025, p. 15",
+        "publisher": "Commune de Marcolès",
+        "date": null,
+        "locator": "Le bilan communal indique que les bénévoles du CCAS ont effectivement distribué 52 colis aux aînés."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

@@ -1,0 +1,405 @@
+[
+  {
+    "city": "Le Pont-de-Beauvoisin",
+    "code": "38315",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS du Pont-de-Beauvoisin (Isère)",
+    "title": "Colis de Noël en EHPAD",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de l’EHPAD Le Thomassin",
+    "note": "La remise a eu lieu le 5 janvier 2026 ; ne pas attribuer à la commune homonyme en Savoie. Quantité non publiée.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2026/01/06/les-colis-de-noel-du-ccas-distribues-a-l-ehpad",
+        "title": "Les colis de Noël du CCAS distribués à l’EHPAD",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2026-01-06",
+        "locator": "Le reportage atteste la remise des colis municipaux aux résidents le 5 janvier."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Saint-Baldoph",
+    "code": "73225",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Baldoph",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 165,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 72 ans et plus, option colis",
+    "note": "165 colis remis en mairie ; les 111 convives du repas dansant ne sont pas un chiffre de colis.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/files/news/attachments/2865/2025219205258873259_bulletin-saint_baldoph-fevrier-2025-def.pdf#page=14",
+        "title": "Bulletin municipal de Saint-Baldoph, février 2025, p. 14",
+        "publisher": "Commune de Saint-Baldoph",
+        "date": "2025-02",
+        "locator": "Le bilan du Noël 2024 donne 165 colis remis en mairie."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Velanne",
+    "code": "38531",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Velanne",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Remises par les membres du CCAS et les bénévoles le 6 décembre 2025. Quantité non publiée.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2025/12/09/les-aines-de-la-commune-ont-recu-les-colis-de-noel",
+        "title": "Les aînés de la commune ont reçu les colis de Noël",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-09",
+        "locator": "Le reportage indique que les colis ont été distribués aux aînés le 6 décembre."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Arandon-Passins",
+    "code": "38297",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS d’Arandon-Passins",
+    "title": "Colis gourmands du CCAS",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 72 ans et plus",
+    "note": "180 colis étaient à remettre ; quelques bénéficiaires absents devaient faire l’objet d’un second passage. Pas de total final attesté.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2025/12/09/les-aines-de-la-commune-ont-recu-les-colis-gourmands-du-ccas",
+        "title": "Les aînés de la commune ont reçu les colis gourmands",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-09",
+        "locator": "Le reportage confirme les remises officielles du 6 décembre."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Saint-Étienne-de-Saint-Geoirs",
+    "code": "38384",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Étienne-de-Saint-Geoirs",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 379,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 70 ans et plus ayant choisi le colis",
+    "note": "379 remises dont 33 en établissement, à ne pas additionner. Produits des commerces et producteurs locaux.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2025/12/09/379-colis-remis-aux-anciens-de-la-commune",
+        "title": "379 colis remis aux anciens de la commune",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-09",
+        "locator": "L’article indique 379 colis distribués par les élus et le CCAS."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Boën-sur-Lignon",
+    "code": "42019",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Boën-sur-Lignon",
+    "title": "Colis de Noël du CCAS",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 310,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "310 colis locaux remis au 11 décembre 2025 ; les 84 restant à remettre ne sont pas inclus. Le chiffre est un minimum, pas un total final.",
+    "sources": [
+      {
+        "url": "https://station.illiwap.com/index.php/fr/public/42019/actu/repas-et-colis-ccas",
+        "title": "Repas et colis CCAS",
+        "publisher": "Commune de Boën-sur-Lignon",
+        "date": "2025-12-11",
+        "locator": "Le panneau municipal annonce 310 colis déjà distribués."
+      }
+    ],
+    "canalRecherche": "panneau municipal officiel"
+  },
+  {
+    "city": "Saint-Hilaire-Cusson-la-Valmitte",
+    "code": "42235",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Hilaire-Cusson-la-Valmitte",
+    "title": "Colis de Noël aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés résidant en établissement",
+    "note": "Le CCAS visite des aînés résidant hors commune ; l’organisateur demeure celui de Saint-Hilaire-Cusson-la-Valmitte. Aucun total communal établi.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2025/12/17/les-aines-ont-recu-des-visiteurs-pour-les-colis-de-noel",
+        "title": "Les aînés ont reçu des visiteurs pour les colis de Noël",
+        "publisher": "Le Progrès",
+        "date": "2025-12-17",
+        "locator": "La presse confirme la remise de colis gourmands par les membres du CCAS."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Charvieu-Chavagneux",
+    "code": "38085",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Charvieu-Chavagneux",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "La tournée de décembre est confirmée, mais 745 était le nombre prévu, pas le total effectivement remis.",
+    "sources": [
+      {
+        "url": "https://www.charvieu-chavagneux.fr/colis-de-noel-2024/",
+        "title": "Colis de Noël 2024",
+        "publisher": "Commune de Charvieu-Chavagneux",
+        "date": "2024-12-18",
+        "locator": "Le bilan municipal indique que les élus et bénévoles ont procédé à la distribution."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Charvieu-Chavagneux",
+    "code": "38085",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Charvieu-Chavagneux",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 735,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "Environ 735 colis distribués pendant la tournée du 16 décembre. Retraits restants possibles en mairie.",
+    "sources": [
+      {
+        "url": "https://www.charvieu-chavagneux.fr/distribution-des-colis-de-noel/",
+        "title": "Distribution des colis de Noël",
+        "publisher": "Commune de Charvieu-Chavagneux",
+        "date": "2023-12-19",
+        "locator": "Le reportage municipal confirme quelque 735 colis distribués."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Charvieu-Chavagneux",
+    "code": "38085",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Charvieu-Chavagneux",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 500,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés éligibles",
+    "note": "500 colis effectivement portés à domicile. Le chiffre de 700 comprend des colis à retirer et n’est pas utilisé comme total remis.",
+    "sources": [
+      {
+        "url": "https://www.charvieu-chavagneux.fr/les-benevoles-de-la-commune-distribuent-700-colis-de-noel-aux-seniors/",
+        "title": "Les bénévoles de la Commune distribuent des colis de Noël",
+        "publisher": "Commune de Charvieu-Chavagneux",
+        "date": "2020-12-17",
+        "locator": "La commune confirme le portage à domicile de 500 colis ; le reste n’est pas confirmé."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Chasse-sur-Rhône",
+    "code": "38087",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Chasse-sur-Rhône",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 500,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "Près de 500 colis remis à la salle Jean Marion le 7 décembre, sans ajouter les retraits restants ni les convives.",
+    "sources": [
+      {
+        "url": "https://www.chasse-sur-rhone.fr/les-colis-de-fin-dannee-distribues-aux-aines/",
+        "title": "Les colis de fin d’année distribués aux aînés",
+        "publisher": "Commune de Chasse-sur-Rhône",
+        "date": "2022-12-08",
+        "locator": "Le bilan de la ville atteste près de 500 colis distribués."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Torchefelon",
+    "code": "38508",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Torchefelon",
+    "title": "Colis de Noël du CCAS",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 45,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus inscrits",
+    "note": "22 colis pour les 80 ans et plus et 23 pour les 70–79 ans à la mi-décembre. Un seul colis par couple ; le repas a été annulé.",
+    "sources": [
+      {
+        "url": "https://www.torchefelon.fr/ad_attachment/Bulletin_Municipal/Bulletin%202020.pdf#page=14",
+        "title": "Bulletin municipal de Torchefelon, bilan 2020, p. 12",
+        "publisher": "Commune de Torchefelon",
+        "date": "2020",
+        "locator": "Le bulletin confirme deux groupes distincts, de 22 et 23 colis distribués."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lalley",
+    "code": "38204",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Lalley",
+    "title": "Colis de Noël aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 42,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "42 colis de produits principalement locaux remis aux aînés le 19 décembre.",
+    "sources": [
+      {
+        "url": "https://lalley.fr/index.php/2020/12/19/distribution-des-colis-de-noel-aux-aines-de-lalley/",
+        "title": "Distribution des colis de Noël aux aînés de la commune",
+        "publisher": "Commune de Lalley",
+        "date": "2020-12-19",
+        "locator": "La commune confirme 42 colis distribués le 19 décembre 2020."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

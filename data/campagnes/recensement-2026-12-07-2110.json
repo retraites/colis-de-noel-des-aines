@@ -1,0 +1,374 @@
+[
+  {
+    "city": "Aussonne",
+    "code": "31032",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS d’Aussonne",
+    "title": "Colis de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 440,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 75 ans",
+    "note": "Le bilan de 2021 donne le total déjà distribué en 2019.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2021/12/14/aines-les-colis-de-noel-ont-ete-distribues-aux-75-ans-9990930.php",
+        "title": "Aînés : les colis de Noël ont été distribués",
+        "publisher": "La Dépêche du Midi",
+        "date": "2021-12-14",
+        "locator": "L’article récapitule et distingue les nombres remis au titre des trois campagnes."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Aussonne",
+    "code": "31032",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS d’Aussonne",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 469,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 75 ans",
+    "note": "Le bilan de 2021 donne le total déjà distribué en 2020.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2021/12/14/aines-les-colis-de-noel-ont-ete-distribues-aux-75-ans-9990930.php",
+        "title": "Aînés : les colis de Noël ont été distribués",
+        "publisher": "La Dépêche du Midi",
+        "date": "2021-12-14",
+        "locator": "L’article récapitule et distingue les nombres remis au titre des trois campagnes."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Aussonne",
+    "code": "31032",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS d’Aussonne",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 503,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 75 ans",
+    "note": "Remise le 11 décembre 2021 par le CCAS et les élus.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2021/12/14/aines-les-colis-de-noel-ont-ete-distribues-aux-75-ans-9990930.php",
+        "title": "Aînés : les colis de Noël ont été distribués",
+        "publisher": "La Dépêche du Midi",
+        "date": "2021-12-14",
+        "locator": "L’article récapitule et distingue les nombres remis au titre des trois campagnes."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Aussonne",
+    "code": "31032",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS d’Aussonne et élus municipaux",
+    "title": "Colis de Noël des aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 75 ans",
+    "note": "Remises à domicile en décembre 2016, avec participation du conseil municipal des enfants. Quantité non indiquée.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2016/12/13/2477582-les-colis-de-noel-ont-ete-distribues.html",
+        "title": "Les colis de Noël ont été distribués",
+        "publisher": "La Dépêche du Midi",
+        "date": "2016-12-13",
+        "locator": "Reportage sur la tournée de distribution à domicile."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Flourens",
+    "code": "31184",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Flourens",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Plus de 200 colis remis le 19 décembre 2020. Total exact non donné.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2020/12/22/distribution-des-colis-de-noel-9271546.php",
+        "title": "Distribution des colis de Noël",
+        "publisher": "La Dépêche du Midi",
+        "date": "2020-12-22",
+        "locator": "Reportage sur la remise effective des paniers garnis par le CCAS."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Boussens",
+    "code": "31084",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Boussens",
+    "title": "Colis de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant se déplacer",
+    "note": "La centaine de convives concerne le repas ; aucun total de colis n’est publié.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2017/12/21/2708399-une-centaine-d-aines-au-repas-de-noel.html",
+        "title": "Une centaine d’aînés au repas de Noël",
+        "publisher": "La Dépêche du Midi",
+        "date": "2017-12-21",
+        "locator": "L’article distingue le repas municipal et les colis remis aux personnes ne pouvant se déplacer."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Saint-Plancard",
+    "code": "31513",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Saint-Plancard et association de la MARPA",
+    "title": "Colis gourmands de Noël de la MARPA",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 16,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents et personnel de la MARPA",
+    "note": "Remise à l’initiative de la maire de Saint-Plancard, avec l’association. Seize colis de confiseries remis au total, dont six destinés au personnel.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2020/12/31/cadeaux-de-noel-a-la-marpa-de-saint-plancard-9286150.php",
+        "title": "Cadeaux de Noël à la Marpa de Saint-Plancard",
+        "publisher": "La Dépêche du Midi",
+        "date": "2020-12-31",
+        "locator": "L’article identifie l’initiative municipale et la remise par les élus, et donne le total dont la part du personnel."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Nersac",
+    "code": "16244",
+    "dept": "16",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Nersac",
+    "title": "Colis de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 75 ans optant pour le colis",
+    "note": "Remise à la mi-décembre 2017 par les élus. Le repas de janvier était l’autre option.",
+    "sources": [
+      {
+        "url": "https://mairie-nersac.fr/wp-content/uploads/2018/08/BM-2018-02-n%C2%B060.pdf#page=2",
+        "title": "Bulletin municipal n°60, février 2018",
+        "publisher": "Commune de Nersac",
+        "date": null,
+        "locator": "Le bulletin certifie la distribution de la mi-décembre."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lespinasse",
+    "code": "31293",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Lespinasse",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 148,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Le journal distingue les 148 colis distribués la veille du repas et les 133 convives du repas.",
+    "sources": [
+      {
+        "url": "https://www.ville-lespinasse.fr/wp-content/uploads/2019/08/LESPINASSE-JANV-FEV-linfo-Ville-2018-quatre.pdf#page=5",
+        "title": "L’info Ville, janvier-février 2018",
+        "publisher": "Commune de Lespinasse",
+        "date": null,
+        "locator": "Rubrique « Ça s’est passé » : bilan de Noël 2017 avec le nombre de colis effectivement distribués."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Sanilhac",
+    "code": "24312",
+    "dept": "24",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Sanilhac (Dordogne)",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui optent pour un panier plutôt que le repas",
+    "note": "Les élus ont remis des paniers de produits locaux les 6 et 13 décembre 2025. Le magazine ne donne pas de quantité.",
+    "sources": [
+      {
+        "url": "https://www.sanilhac-perigord.fr/files/2025/12/BD_Mag-sanilhac-Decembre-2025_04122025.pdf#page=9",
+        "title": "Magazine de Sanilhac, décembre 2025",
+        "publisher": "Commune de Sanilhac",
+        "date": null,
+        "locator": "Rubrique « Livraison des colis de Noël » : réception effective des paniers et deux journées de remise."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Eaunes",
+    "code": "31165",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS d’Eaunes",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés et personnes en situation de handicap",
+    "note": "Plus de 450 colis remis en décembre 2022, sans chiffre exact.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2023/02/01/le-bilan-et-les-projets-de-la-ville-10965811.php",
+        "title": "Le bilan et les projets de la ville",
+        "publisher": "La Dépêche du Midi",
+        "date": "2023-02-01",
+        "locator": "Le reportage sur les vœux récapitule la distribution réalisée par le CCAS en décembre 2022."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Eaunes",
+    "code": "31165",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS d’Eaunes",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "70 ans et plus, personnes en situation de handicap",
+    "note": "Le bulletin identifie 560 foyers bénéficiaires, pas un nombre distinct de colis ; des colis restants ont été mobilisés pour une aide exceptionnelle.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/la-municipalite-vous-souhaite-de-bonnes-fetes-le-2671838",
+        "title": "Le Trait d’Union, fin 2020",
+        "publisher": "Commune d’Eaunes",
+        "date": null,
+        "locator": "Page 13 : le bulletin relate la remise effective aux personnes qui le souhaitaient."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

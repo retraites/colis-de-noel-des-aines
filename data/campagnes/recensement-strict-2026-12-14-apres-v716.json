@@ -1,0 +1,312 @@
+[
+  {
+    "city": "Sornac",
+    "code": "19261",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Sornac",
+    "title": "Colis gourmands de Noël offerts aux aînés",
+    "year": 2013,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 65,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ayant reçu un colis gourmand.",
+    "note": "Le bulletin municipal confirme 51 colis simples et 14 colis pour les couples, préparés par Ducs de Gascogne. Les 11 colis beauté et les 45 convives du repas de fin d’année ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://sornac.fr/wp-content/uploads/2024/03/MON-BULLETIN-N%C2%B0-87-fevrier-2014.pdf#page=3",
+        "title": "Le Lien sornacois n° 87, février 2014",
+        "publisher": "Commune de Sornac",
+        "date": null,
+        "locator": "P. 3, « Les colis de Noël et nos aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Sornac",
+    "code": "19261",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Sornac",
+    "title": "Colis gourmands de Noël remis aux aînés par les élus",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Sornacois de plus de 70 ans.",
+    "note": "Le bulletin atteste la remise par les élus d’un colis gourmand à chaque habitant de plus de 70 ans, en remplacement du repas annulé à cause de la crise sanitaire. La photo montre le contenu alimentaire. Aucun effectif n’est donné.",
+    "sources": [
+      {
+        "url": "https://sornac.fr/wp-content/uploads/2022/05/108-MARS-2021-Le-lien-sornacois.pdf#page=10",
+        "title": "Le Lien sornacois n° 108, mars 2021",
+        "publisher": "Commune de Sornac",
+        "date": null,
+        "locator": "P. 8 imprimée, PDF p. 10, « Préparation des fêtes de Noël »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Neauphle-le-Vieux",
+    "code": "78443",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS de Neauphle-le-Vieux",
+    "title": "Coffrets gourmands de Noël remis aux aînés à domicile",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés d’au moins 72 ans ayant demandé le colis.",
+    "note": "Le CCAS a livré à domicile des coffrets gourmands le 16 décembre 2023. Aucun total de colis n’est publié ; les 45 convives correspondent au repas distinct du lendemain.",
+    "sources": [
+      {
+        "url": "https://www.mairie-neauphlelevieux.fr/iso_album/bulletin_janvier_2024.pdf#page=5",
+        "title": "Bulletin municipal de Neauphle-le-Vieux, janvier 2024",
+        "publisher": "Commune de Neauphle-le-Vieux",
+        "date": null,
+        "locator": "P. 5, « Colis et repas de Noël »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Neauphle-le-Vieux",
+    "code": "78443",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS de Neauphle-le-Vieux",
+    "title": "Coffrets gourmands de Noël distribués aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés d’au moins 72 ans ayant demandé le colis.",
+    "note": "Le bulletin confirme la distribution de coffrets gourmands le 10 décembre 2022 par les membres du CCAS. Aucun total de colis n’est publié ; les 38 convives correspondent au repas distinct du lendemain.",
+    "sources": [
+      {
+        "url": "https://www.mairie-neauphlelevieux.fr/iso_album/bulletin_janvier_2023.pdf#page=5",
+        "title": "Bulletin municipal de Neauphle-le-Vieux, janvier 2023",
+        "publisher": "Commune de Neauphle-le-Vieux",
+        "date": null,
+        "locator": "P. 5, « Colis et repas de Noël »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Le Tremblay-sur-Mauldre",
+    "code": "78623",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS du Tremblay-sur-Mauldre",
+    "title": "Colis gourmands de Noël distribués aux aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 66,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "La commune atteste la distribution de 45 colis individuels et 21 colis pour couples, soit 66 colis gourmands. Le repas des seniors est un dispositif séparé.",
+    "sources": [
+      {
+        "url": "https://www.letremblaysurmauldre.fr/vivre-ensemble/action-sociale/services-et-laide-au-quotidien/",
+        "title": "Services et l’aide au quotidien – Colis de Noël",
+        "publisher": "Commune du Tremblay-sur-Mauldre",
+        "date": null,
+        "locator": "Rubrique « Colis de Noël », récapitulatif 2014 et 2015."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Le Tremblay-sur-Mauldre",
+    "code": "78623",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS du Tremblay-sur-Mauldre",
+    "title": "Colis gourmands de Noël distribués aux aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 68,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "La commune atteste la distribution de 47 colis individuels et 21 colis pour couples, soit 68 colis gourmands. Le repas des seniors est un dispositif séparé.",
+    "sources": [
+      {
+        "url": "https://www.letremblaysurmauldre.fr/vivre-ensemble/action-sociale/services-et-laide-au-quotidien/",
+        "title": "Services et l’aide au quotidien – Colis de Noël",
+        "publisher": "Commune du Tremblay-sur-Mauldre",
+        "date": null,
+        "locator": "Rubrique « Colis de Noël », récapitulatif 2014 et 2015."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Le Barp",
+    "code": "33029",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS du Barp",
+    "title": "Colis gourmands de Noël remis aux aînés à domicile",
+    "year": 2011,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 65,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans ne pouvant assister au repas des aînés.",
+    "note": "Le CCAS et les élus ont remis à domicile 65 colis de gourmandises, à 53 personnes seules et 12 couples. Le bulletin situe le début de la tradition en 2007, sans donner de bilan par année antérieure.",
+    "sources": [
+      {
+        "url": "https://www.ville-le-barp.fr/fileadmin/user_upload/demo/documents/bm9ok.pdf#page=4",
+        "title": "Bulletin municipal du Barp n° 9, janvier 2012",
+        "publisher": "Commune du Barp",
+        "date": null,
+        "locator": "P. 7 imprimée, PDF p. 4, « Distribution des colis de Noël aux personnes âgées »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Brignais",
+    "code": "69027",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Œuvre municipale des Cheveux Blancs de Brignais",
+    "title": "Boîtes de chocolats de Noël offertes aux aînés",
+    "year": 1973,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 166,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Brignais ; âge seuil non établi pour cette édition.",
+    "note": "Le bilan rétrospectif de l’Œuvre municipale recense 166 boîtes de chocolats et 86 autres colis. Seules les boîtes de chocolats sont comptées ici, faute de détail sur le contenu des autres colis. La dépense globale du bilan est de 10 376,76 F, distincte des recettes de la souscription.",
+    "sources": [
+      {
+        "url": "https://brignais.com/wp-content/uploads/bm05_web.pdf#page=16",
+        "title": "Bulletin municipal de Brignais n° 5, 1977 — Œuvre municipale des Cheveux Blancs",
+        "publisher": "Commune de Brignais",
+        "date": null,
+        "locator": "P. 29 imprimée, PDF p. 16, bilan « Son activité », Noël 1973. Page originale vérifiée visuellement."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Brignais",
+    "code": "69027",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Œuvre municipale des Cheveux Blancs de Brignais",
+    "title": "Boîtes de chocolats de Noël offertes aux aînés",
+    "year": 1974,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 148,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Brignais ; âge seuil non établi pour cette édition.",
+    "note": "Le bilan rétrospectif de l’Œuvre municipale recense 148 boîtes de chocolats et 94 autres colis. Seules les boîtes de chocolats sont comptées ici, faute de détail sur le contenu des autres colis. La dépense globale du bilan est de 12 447,47 F, distincte des recettes de la souscription.",
+    "sources": [
+      {
+        "url": "https://brignais.com/wp-content/uploads/bm05_web.pdf#page=16",
+        "title": "Bulletin municipal de Brignais n° 5, 1977 — Œuvre municipale des Cheveux Blancs",
+        "publisher": "Commune de Brignais",
+        "date": null,
+        "locator": "P. 29 imprimée, PDF p. 16, bilan « Son activité », Noël 1974. Page originale vérifiée visuellement."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Brignais",
+    "code": "69027",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Œuvre municipale des Cheveux Blancs de Brignais",
+    "title": "Boîtes de chocolats de Noël offertes aux aînés",
+    "year": 1975,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 152,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Brignais ; âge seuil non établi pour cette édition.",
+    "note": "Le bilan rétrospectif de l’Œuvre municipale recense 152 boîtes de chocolats et 102 autres colis. Seules les boîtes de chocolats sont comptées ici, faute de détail sur le contenu des autres colis. La dépense globale du bilan est de 11 603,82 F, distincte des recettes de la souscription.",
+    "sources": [
+      {
+        "url": "https://brignais.com/wp-content/uploads/bm05_web.pdf#page=16",
+        "title": "Bulletin municipal de Brignais n° 5, 1977 — Œuvre municipale des Cheveux Blancs",
+        "publisher": "Commune de Brignais",
+        "date": null,
+        "locator": "P. 29 imprimée, PDF p. 16, bilan « Son activité », Noël 1975. Page originale vérifiée visuellement."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

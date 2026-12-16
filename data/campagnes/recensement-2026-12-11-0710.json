@@ -1,0 +1,64 @@
+[
+  {
+    "city": "Boz",
+    "code": "01057",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Boz",
+    "title": "Plateaux-repas de Noël à domicile",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Boz",
+    "note": "Le bulletin municipal confirme des plateaux-repas festifs livrés à domicile le 12 décembre 2020 à la place du repas collectif. Des colis ont aussi été remis aux personnes hospitalisées, sans détail de contenu ni quantité ; ils ne sont pas inclus dans cette mention.",
+    "sources": [
+      {
+        "url": "https://communeboz.fr/wp-content/uploads/2021/02/Definitif-Ptit-burrhin.pdf#page=20",
+        "title": "Le P’tit Burrhin, édition 2021",
+        "publisher": "Commune de Boz",
+        "date": "2021",
+        "locator": "Page 20, réception de plateaux à domicile le 12 décembre."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Boz",
+    "code": "01057",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Boz",
+    "title": "Plateaux-repas de Noël à domicile",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Boz",
+    "note": "Le bulletin municipal confirme le remplacement du repas collectif par des plateaux-repas livrés à domicile le 11 décembre 2021 par le CCAS. Les colis pour les personnes hospitalisées sont signalés à part, sans description ni quantités.",
+    "sources": [
+      {
+        "url": "https://communeboz.fr/wp-content/uploads/2022/02/ptit-burrhin-2022.pdf#page=21",
+        "title": "Le P’tit Burrhin, édition 2022",
+        "publisher": "Commune de Boz",
+        "date": "2022",
+        "locator": "Page 21, portage effectué par les membres du CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

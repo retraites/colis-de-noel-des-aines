@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Longuenée-en-Anjou",
+    "code": "49200",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Longuenée-en-Anjou en partenariat avec Saint-Clément-de-la-Place",
+    "title": "Distribution régulière de colis alimentaires",
+    "year": 2020,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers accompagnés par l’aide alimentaire des deux communes",
+    "note": "En août 2020, la mairie décrit les distributions de colis un mercredi sur deux dans un local du centre technique de Longuenée-en-Anjou. Une vingtaine de foyers bénéficient alors du service des deux communes ; ce n’est ni un nombre de colis remis ni un total propre à Longuenée-en-Anjou. Ne pas dupliquer automatiquement l’opération sous le code de Saint-Clément-de-la-Place.",
+    "sources": [
+      {
+        "url": "https://www.longuenee-en-anjou.fr/actualites/la-banque-alimentaire-recherche-des-benevoles/",
+        "title": "La Banque Alimentaire recherche des bénévoles, 20 août 2020",
+        "publisher": "Commune de Longuenée-en-Anjou",
+        "date": "2020-08-20",
+        "locator": "Rubrique « Fonctionnement » : distribution bimensuelle décrite au présent et foyers bénéficiaires à la date de publication."
+      }
+    ],
+    "canalRecherche": "Site municipal"
+  },
+  {
+    "city": "Cotignac",
+    "code": "83046",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Cotignac et commune de Cotignac",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 370,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants inscrits sur les listes électorales âgés d'au moins 75 ans",
+    "note": "Le bilan communal indique 370 colis distribués. La photographie de l’article montre les produits alimentaires en pots.",
+    "sources": [
+      {
+        "url": "https://mairiecotignac.fr/wp-content/uploads/2025/04/Bulletin-Cotignac-2024-new_compressed.pdf#page=20",
+        "title": "Bulletin municipal de Cotignac, bilan 2024",
+        "publisher": "Commune de Cotignac",
+        "date": null,
+        "locator": "Page 20, rubrique CCAS : total de colis distribués et photographie du coffret."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Cotignac",
+    "code": "83046",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Cotignac",
+    "title": "Colis gourmands de Noël livrés à domicile",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Les bénévoles du CCAS ont préparé 380 coffrets mêlant notamment miel, huile d’olive, pâte de coing et pâté. Les membres du CCFF ont aidé à les distribuer à domicile. Le bulletin ne donne pas de total remis.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/373d437ad9ddedb864f880fa48da1bfb",
+        "title": "L’Écho du Rocher, bulletin municipal 2019–2020",
+        "publisher": "Commune de Cotignac",
+        "date": null,
+        "locator": "Éditorial et rubrique « Colis de Noël du CCAS », préparation et distribution à domicile en 2020."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Villes-sur-Auzon",
+    "code": "84148",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS et commune de Villes-sur-Auzon",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 86,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans",
+    "note": "Le bulletin indique la distribution de 86 colis de produits locaux. Le repas des aînés, également mentionné, est distinct.",
+    "sources": [
+      {
+        "url": "https://www.villes-sur-auzon.fr/source/Lettre%20Aux%20Villois%20Janvier%202025%20en%20ligne.pdf#page=12",
+        "title": "La Lettre aux Villois, janvier 2025",
+        "publisher": "Commune de Villes-sur-Auzon",
+        "date": null,
+        "locator": "Rubrique « Noël à tout âge » : 86 colis distribués pendant les fêtes 2024."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Villes-sur-Auzon",
+    "code": "84148",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS et commune de Villes-sur-Auzon",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 80 ans et plus, dont des résidents en EHPAD",
+    "note": "Le bulletin de janvier 2021 rend compte de la distribution de Noël 2020 par les bénévoles du CCAS, dans la commune et dans les EHPAD fréquentés par ses aînés. Pas de total dans le texte.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/la-lettre-aux-villois-l-avenir-n-est-pas-ce-qui-va-1840987",
+        "title": "La Lettre aux Villois n° 77, janvier 2021",
+        "publisher": "Commune de Villes-sur-Auzon",
+        "date": null,
+        "locator": "Page 8, rubrique CCAS : remise effective de colis de gourmandises."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

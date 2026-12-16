@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Cheppes-la-Prairie",
+    "code": "51148",
+    "dept": "51",
+    "region": "Grand Est",
+    "org": "Commune de Cheppes-la-Prairie",
+    "title": "Colis gourmands des vœux aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Cheppes-la-Prairie",
+    "note": "La commune indique le 27 décembre 2020 que la remise est déjà en cours. Aucun total de colis ni inventaire des produits n’est communiqué.",
+    "sources": [
+      {
+        "url": "https://mairiedecheppes.fr/",
+        "title": "Actualités communales du 27 décembre 2020",
+        "publisher": "Commune de Cheppes-la-Prairie",
+        "date": "2020-12-27",
+        "locator": "L’actualité municipale confirme des colis gourmands en cours de remise, sans bilan final."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Montchauvet",
+    "code": "78417",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune de Montchauvet",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Montchauvet (Yvelines)",
+    "note": "Dans le retour sur les fêtes de fin d’année 2022, la commune relate le choix entre un colis gourmand et un repas à La Jument Verte. Le nombre de colis n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://montchauvet.fr/wp-content/uploads/2023/05/bulletin81-avril2023-V1interactif-1.pdf#page=6",
+        "title": "Bulletin municipal n° 81, retour sur les fêtes 2022, p. 6",
+        "publisher": "Mairie de Montchauvet",
+        "date": "2023-04",
+        "locator": "Le bilan rétrospectif distingue les colis gourmands du repas et des cadeaux pour enfants."
+      }
+    ],
+    "canalRecherche": "archives municipales du domaine officiel"
+  },
+  {
+    "city": "Porte-de-Savoie",
+    "code": "73151",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Porte-de-Savoie",
+    "title": "Colis gastronomiques de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 80,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Porte-de-Savoie ayant choisi le colis",
+    "note": "Le Dauphiné Libéré dénombre 80 colis distribués. Le colis gastronomique est l’alternative au repas festif. Le passage accessible ne détaille pas toutes les conditions d’âge du volet colis.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2024/12/14/80-colis-de-noel-ont-ete-distribues-aux-aines",
+        "title": "80 colis de Noël ont été distribués aux aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2024-12-14",
+        "locator": "Le titre compte 80 remises et le texte précise la nature gastronomique du colis et l’alternative au repas."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Reignier-Ésery",
+    "code": "74220",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Reignier-Ésery et commune",
+    "title": "Colis de Noël de commerçants et producteurs locaux",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Reignier-Ésery",
+    "note": "La distribution était en cours le 10 décembre 2020. Les élus et le CCAS étaient chargés de la tournée d’un peu moins de 500 sacs, sans bilan final disponible dans la source.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2020/12/10/pres-de-500-colis-de-noel-sont-actuellement-distribues-aux-aines-de-la-commune",
+        "title": "Près de 500 colis de Noël sont actuellement distribués aux aînés de la commune",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-10",
+        "locator": "L’article confirme le déroulement de la remise et la provenance des produits ; le total final n’est pas connu."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Chainaz-les-Frasses",
+    "code": "74054",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Chainaz-les-Frasses",
+    "title": "Paniers gourmands de fin d’année pour les aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de Chainaz-les-Frasses",
+    "note": "Le conseil municipal du 15 décembre 2021 fait le bilan de la remise déjà réalisée. Le bon pour le repas a été remis dans le même temps, sans être compté comme panier. Le nombre remis n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/5e6eb1f7e5908e90965c0f3befa92445",
+        "title": "Compte rendu du conseil municipal du 15 décembre 2021, Repas des aînés et animation de Noël",
+        "publisher": "Commune de Chainaz-les-Frasses",
+        "date": "2021-12-15",
+        "locator": "Le conseil confirme que la distribution des paniers gourmands est terminée ; distincte du bon repas."
+      }
+    ],
+    "canalRecherche": "compte rendu municipal"
+  }
+]

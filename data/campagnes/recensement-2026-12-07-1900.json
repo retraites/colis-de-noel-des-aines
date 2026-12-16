@@ -1,0 +1,219 @@
+[
+  {
+    "city": "Le Glaizil",
+    "code": "05062",
+    "dept": "05",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune du Glaizil",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans.",
+    "note": "Les conseillers municipaux ont remis les paniers à domicile ; le total n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2025/12/15/des-colis-de-noel-distribues-aux-seniors",
+        "title": "Des colis de Noël distribués aux seniors",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-15",
+        "locator": "Le reportage relate les visites à domicile et décrit le panier gourmand."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Le Monêtier-les-Bains",
+    "code": "05079",
+    "dept": "05",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS du Monêtier-les-Bains",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants permanents de plus de 73 ans ; aînés en établissement.",
+    "note": "Le bilan compte 154 habitants bénéficiaires et 12 coffrets remis en établissement sans préciser le total global des colis.",
+    "sources": [
+      {
+        "url": "https://www.monetier.com/sites/default/files/bulletins-municipaux/2026-01/echo-monetier-ndeg11.pdf#page=21",
+        "title": "L’Écho du Monêtier n°11, p. 21",
+        "publisher": "Commune du Monêtier-les-Bains",
+        "date": null,
+        "locator": "Le bulletin décrit les remises au goûter du 6 décembre 2025, en mairie, à domicile et en établissement."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Le Monêtier-les-Bains",
+    "code": "05079",
+    "dept": "05",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS du Monêtier-les-Bains",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 73 ans.",
+    "note": "Les 115 bénéficiaires du bilan sont des personnes seules ou des couples ; 12 colis supplémentaires en établissement étaient annoncés, sans confirmation dans ce bulletin.",
+    "sources": [
+      {
+        "url": "https://www.monetier.com/sites/default/files/bulletins-municipaux/2025-09/echo-monetier-ndeg9.pdf#page=21",
+        "title": "L’Écho du Monêtier n°9, p. 21",
+        "publisher": "Commune du Monêtier-les-Bains",
+        "date": null,
+        "locator": "Le bulletin communal du millésime 2024 confirme que le CCAS a remis les colis au goûter et à domicile."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Martin-en-Vercors",
+    "code": "26315",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Martin-en-Vercors",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 67,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "Le bulletin distingue ce colis du repas 2022 reporté au printemps 2023.",
+    "sources": [
+      {
+        "url": "https://stmartinenvercors.fr/wp-content/uploads/sites/219/2024/02/BM-46-Noir-et-blanc1-1.pdf#page=11",
+        "title": "Bulletin municipal n°46, p. 11",
+        "publisher": "Commune de Saint-Martin-en-Vercors",
+        "date": null,
+        "locator": "Le bulletin confirme la distribution de 67 colis gourmands en fin d’année 2023."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Montboucher-sur-Jabron",
+    "code": "26191",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Montboucher-sur-Jabron",
+    "title": "Sacs gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le titre donne 65 seniors, pas un décompte distinct des sacs remis.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2025/12/07/la-distribution-des-colis-de-noel-de-la-ville-a-fait-le-bonheur-de-65-seniors",
+        "title": "La distribution des colis de Noël de la Ville a fait le bonheur de 65 seniors",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-07",
+        "locator": "La presse locale décrit l’accueil par les élus le 5 décembre 2025 et les sacs gourmands remis."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Moustiers-Sainte-Marie",
+    "code": "04135",
+    "dept": "04",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Moustiers-Sainte-Marie",
+    "title": "Paniers gourmands remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 100,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Plus de 100 paniers remis en une journée sur près de 140 préparés ; le total final n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://www.ville-moustiers-sainte-marie.fr/distribution-de-paniers-gourmands-aux-aines/",
+        "title": "Distribution de paniers gourmands aux aînés",
+        "publisher": "Commune de Moustiers-Sainte-Marie",
+        "date": "2022-02-08",
+        "locator": "Article et index municipal de février 2022 : remise à domicile, en remplacement du repas de cette année."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Valensole",
+    "code": "04230",
+    "dept": "04",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Valensole",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 425,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans ou plus.",
+    "note": "Produits de fête ; le bulletin confirme les remises du 2 décembre.",
+    "sources": [
+      {
+        "url": "https://www.valensole.fr/wp-content/uploads/2024/07/BULLETIN-JUIL-2024.pdf#page=3",
+        "title": "Le Valensolais, juillet 2024, p. 3",
+        "publisher": "Commune de Valensole",
+        "date": null,
+        "locator": "Le bilan communal chiffre 425 colis alimentaires effectivement offerts le 2 décembre 2023."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

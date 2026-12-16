@@ -1,0 +1,188 @@
+[
+  {
+    "city": "Bénéjacq",
+    "code": "64109",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Bénéjacq",
+    "title": "Colis gourmands des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 74,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 85 ans et plus",
+    "note": "74 colis de produits locaux remis en janvier, dont 62 pour des personnes vivant seules et 12 pour des couples. Distribution distincte du repas de mars.",
+    "sources": [
+      {
+        "url": "https://benejacq.fr/wp-content/uploads/2023/11/BAT_Benejacq-newsletter_Mai-2024.pdf#page=6",
+        "title": "Bulletin municipal de mai 2024, p. 6",
+        "publisher": "Commune de Bénéjacq",
+        "date": null,
+        "locator": "Le bulletin indique les colis distribués en janvier et précise la composition locale et gourmande."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Montardon",
+    "code": "64399",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Montardon",
+    "title": "Paniers-repas de terroir des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 368,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 67 ans",
+    "note": "La commune a remplacé le repas annulé par 368 paniers de produits du terroir livrés le dernier week-end de janvier.",
+    "sources": [
+      {
+        "url": "https://www.montardon.org/wp-content/uploads/2021/04/MONTARDON-LesEchos45_arvil-2021.pdf#page=11",
+        "title": "Les Échos de Montardon n° 45, avril 2021, p. 11",
+        "publisher": "Commune de Montardon",
+        "date": null,
+        "locator": "Le bilan municipal donne 368 paniers garnis distribués, et précise leur remise à domicile."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Valencin",
+    "code": "38519",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Valencin",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "La distribution de Noël a été maintenue en 2020 malgré l’annulation du repas. Les paniers contenaient des produits de producteurs et artisans locaux ; aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.valencin.fr/upload/document/0002/210205-110248-bulletin-municipal-2021-valencin.pdf#page=14",
+        "title": "Bulletin municipal 2021, Vie municipale, p. 14",
+        "publisher": "Commune de Valencin",
+        "date": null,
+        "locator": "Le bilan 2020 du CCAS décrit la distribution et énumère les denrées garnissant les paniers."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Valencin",
+    "code": "38519",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Valencin",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 135,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 70 ans ne participant pas au repas",
+    "note": "Le 11 décembre 2021, 135 colis contenant des produits locaux ont été distribués.",
+    "sources": [
+      {
+        "url": "https://www.valencin.fr/upload/document/0003/220201-100259-bulletin-version-finale.pdf#page=16",
+        "title": "Bulletin municipal 2022, Vie municipale, p. 16",
+        "publisher": "Commune de Valencin",
+        "date": null,
+        "locator": "Le CCAS indique le nombre de colis de produits locaux effectivement remis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Charantonnay",
+    "code": "38081",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Charantonnay",
+    "title": "Colis gourmands des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis",
+    "note": "Distribution le 7 décembre à la mairie, avec les jeunes du conseil municipal des enfants. Aucun nombre de colis remis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/5ae18638b8fde447d77be82aef0d5d45",
+        "title": "Bulletin municipal 2025, Le repas des aînés",
+        "publisher": "Commune de Charantonnay",
+        "date": null,
+        "locator": "Le bulletin identifie les colis gourmands, le fournisseur choisi par le CCAS et la remise effective du 7 décembre."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Valencin",
+    "code": "38519",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Valencin",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 70 ans ne participant pas au repas",
+    "note": "Le 10 décembre 2022, le CCAS a distribué des colis confectionnés avec des produits locaux. Le bilan ne donne pas le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.valencin.fr/upload/document/0003/230216-080218-valencin-bulletin-municipal_2023.pdf#page=11",
+        "title": "Bulletin municipal 2023, bilan du CCAS p. 11",
+        "publisher": "Commune de Valencin",
+        "date": null,
+        "locator": "Le bilan indique la date de remise effective, les destinataires et l’origine alimentaire locale."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

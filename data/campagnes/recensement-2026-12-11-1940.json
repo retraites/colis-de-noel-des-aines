@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Épouville",
+    "code": "76238",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune et CCAS d’Épouville",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La distribution du 10 décembre 2022 est attestée. Elle est distincte du repas annuel des aînés.",
+    "sources": [
+      {
+        "url": "https://www.epouville.com/sites/default/files/media/downloads/epouville_moulin-a-paroles_2023.pdf#page=18",
+        "title": "Le Moulin à paroles, édition 2023, p. 18",
+        "publisher": "Commune d’Épouville",
+        "date": "2023-01",
+        "locator": "Le bilan municipal indique la date de remise du colis gourmand, sans total."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Épouville",
+    "code": "76238",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune et CCAS d’Épouville",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Colis remis le 16 décembre 2023 par le CCAS et les élus. Ils contenaient des produits de bouche, en plus d’un almanach et d’un filet à provisions.",
+    "sources": [
+      {
+        "url": "https://www.epouville.com/sites/default/files/media/downloads/01_-_lepouvillette_janvier_2024.pdf#page=4",
+        "title": "L’Épouvillette, janvier 2024, p. 4",
+        "publisher": "Commune d’Épouville",
+        "date": "2024-01",
+        "locator": "Le bulletin confirme la remise et mentionne explicitement les produits alimentaires ; pas de décompte."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Fontenelle",
+    "code": "90048",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Fontenelle (Territoire de Belfort)",
+    "title": "Paniers gourmands de fin d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés seuls et en couple",
+    "note": "La commune a organisé une remise de paniers de produits locaux aux fêtes de fin d’année 2022. Le chiffre de l’édition 2024 ne concerne pas cette campagne.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2023/01/02/les-seniors-au-centre-de-toutes-les-attentions-de-la-municipalite",
+        "title": "L’Est Républicain, 2 janvier 2023",
+        "publisher": "L’Est Républicain",
+        "date": "2023-01-02",
+        "locator": "Le reportage daté confirme des paniers gourmands effectivement remis aux aînés, sans en préciser le nombre."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Grâces",
+    "code": "22067",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "CCAS de Grâces",
+    "title": "Paniers garnis et chocolats des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 85 ans et plus, absents du repas du 11 novembre",
+    "note": "Les personnes à domicile ont reçu des paniers garnis et des chocolats début 2019. Le total de 101 inclut aussi les cadeaux contenant des produits de beauté et des chocolats en maison de retraite : aucun total isolé pour les paniers.",
+    "sources": [
+      {
+        "url": "https://www.graces.fr/wp-content/uploads/2022/01/BM_62.pdf#page=10",
+        "title": "Bulletin municipal de Grâces n°62, 2019, p. 10",
+        "publisher": "Commune de Grâces",
+        "date": "2019",
+        "locator": "Le bilan du CCAS atteste les remises et distingue le contenu des colis selon le public."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Yvias",
+    "code": "22390",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune d’Yvias",
+    "title": "Chocolats de Noël livrés par les élus",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants bénéficiant des visites de Noël",
+    "note": "Au conseil du 18 décembre 2020, les élus font le bilan des livraisons de chocolats et de colis de Noël. Ni le nombre de livraisons ni le contenu de tous les autres colis ne sont précisés.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/900a1e04816931ce3f3804143f9f9609",
+        "title": "Procès-verbal du conseil municipal du 18 décembre 2020",
+        "publisher": "Commune d’Yvias",
+        "date": "2020-12-18",
+        "locator": "Le procès-verbal atteste la livraison effective de chocolats par les élus."
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  }
+]

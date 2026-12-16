@@ -1,0 +1,95 @@
+[
+  {
+    "city": "Samer",
+    "code": "62773",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Samer",
+    "title": "Colis de Noël de produits locaux pour les aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune, dont les résidents d’établissements de soins",
+    "note": "Le 18 décembre, plus de 810 personnes sont venues chercher leur colis. Les remises en établissement sont également mentionnées, sans total exact des colis.",
+    "sources": [
+      {
+        "url": "https://www.ville-samer.fr/wa_res/files/VDB_74_Janv_2026.pdf?t=bf0cd9f0_47eb_4178_ba89_71872dd18214#page=6",
+        "title": "La Voix du Bourg, janvier 2026",
+        "publisher": "Commune de Samer",
+        "date": "2026-01",
+        "locator": "Retour sur la remise du 18 décembre de colis contenant chocolats, cuisses de canard et gâteaux."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Drap",
+    "code": "06054",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune et CCAS de Drap",
+    "title": "Remise de chocolats de Noël en EHPAD",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents en EHPAD",
+    "note": "Les chocolats des résidents figurent dans le bilan des fêtes 2021, séparément des colis classiques remis aux autres aînés.",
+    "sources": [
+      {
+        "url": "https://www.ville-drap.fr/wp-content/uploads/2016/01/jddn55-2022-janvier-fevrier-2022-sitepdf.pdf#page=8",
+        "title": "Journal de Drap n° 55",
+        "publisher": "Commune de Drap",
+        "date": "2022-01",
+        "locator": "Retour sur les fêtes de fin d’année : distribution des chocolats dans les EHPAD."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Drap",
+    "code": "06054",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune et CCAS de Drap",
+    "title": "Chocolats de Noël remis aux résidents des EHPAD",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents en EHPAD",
+    "note": "Le bulletin distingue les chocolats en établissement, les colis des autres aînés et le repas offert le 10 décembre.",
+    "sources": [
+      {
+        "url": "https://www.ville-drap.fr/wp-content/uploads/2026/02/jddn79-site-2.pdf#page=14",
+        "title": "Journal de Drap n° 79",
+        "publisher": "Commune de Drap",
+        "date": "2026-01",
+        "locator": "Retour en images : distribution de chocolats dans les EHPAD au titre de Noël 2025."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

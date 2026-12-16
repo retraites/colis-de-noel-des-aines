@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Meyrié",
+    "code": "38230",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Meyrié",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 75 ans et plus",
+    "note": "Le reportage de décembre 2024 atteste des remises de paniers gourmands préparés par le CCAS. Le chiffre de 113 additionne les personnes ayant reçu un panier et celles ayant reçu une carte-cadeau ; aucun nombre de paniers n’est publié séparément.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2024/12/15/une-tradition-de-generosite-et-de-partage",
+        "title": "Une tradition de générosité et de partage",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2024-12-15",
+        "locator": "Le chapeau et le premier paragraphe confirment les remises et les deux types de présents."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Linthelles",
+    "code": "51323",
+    "dept": "51",
+    "region": "Grand Est",
+    "org": "Commune de Linthelles",
+    "title": "Paniers garnis de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Linthelles",
+    "note": "Le compte rendu du 25 février 2025 confirme la remise en fin d’année précédente de paniers garnis confectionnés par l’épicerie Comme à la Grange de Fère-Champenoise. Il dénombre 22 administrés destinataires, sans décompte séparé des paniers.",
+    "sources": [
+      {
+        "url": "https://panneau-pocket.s3.gra.perf.cloud.ovh.net/source/sign_pdf/1149781936807c9cfb039a2.58258256-1745340879.pdf#page=1",
+        "title": "Conseil municipal de Linthelles du 25 février 2025",
+        "publisher": "Commune de Linthelles",
+        "date": "2025-02-25",
+        "locator": "Page 1 : bilan de la distribution, nombre d’administrés et référence de l’épicerie."
+      }
+    ],
+    "canalRecherche": "Compte rendu municipal"
+  },
+  {
+    "city": "Jonage",
+    "code": "69279",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Jonage",
+    "title": "Colis de Noël des aînés à domicile",
+    "year": 2013,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 388,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Le 14 décembre 2013, les élus et le CCAS ont remis 245 colis individuels et 143 pour couples. Les 11 colis de chocolats et confiseries remis séparément en maison de retraite ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.mairiedejonage.com/app/uploads/2017/01/1438265042-Vivrea768Jonage20141sur4.pdf#page=17",
+        "title": "Vivre à Jonage, bulletin municipal 2014",
+        "publisher": "Commune de Jonage",
+        "date": "2014",
+        "locator": "Page 17 : détail de la remise et du contenu alimentaire des colis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Jonage",
+    "code": "69279",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Jonage",
+    "title": "Colis de Noël des aînés à domicile",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 268,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus ayant choisi le colis",
+    "note": "Le 12 décembre 2015, les élus ont remis 170 colis individuels et 98 pour couples. Les boîtes de chocolats remises séparément à environ dix résidents de maisons de retraite ne sont pas incluses.",
+    "sources": [
+      {
+        "url": "https://www.mairiedejonage.com/app/uploads/2017/01/1455182856-BMJonage2016light1-1.pdf#page=12",
+        "title": "Vivre à Jonage, bulletin municipal 2016",
+        "publisher": "Commune de Jonage",
+        "date": "2016",
+        "locator": "Page 12 : remise, nombres et composition alimentaire."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Arinthod",
+    "code": "39016",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune d’Arinthod",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 53,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Arinthod",
+    "note": "La municipalité a distribué 53 colis gourmands aux aînés pour Noël 2024.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2024/12/21/des-colis-gourmands-pour-rechauffer-le-noel-des-aines",
+        "title": "Des colis gourmands pour réchauffer le Noël des aînés",
+        "publisher": "Le Progrès",
+        "date": "2024-12-21",
+        "locator": "Titre, légende et début publics : nature, année, nombre et distribution effective par la municipalité."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

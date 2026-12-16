@@ -1,0 +1,71 @@
+[
+  {
+    "city": "Terres-de-Haute-Charente",
+    "code": "16192",
+    "dept": "16",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Terres-de-Haute-Charente",
+    "title": "Boîtes de chocolats offertes pour Noël en EHPAD",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune accueillis en EHPAD ; âge minimum inconnu.",
+    "note": "Le CCAS indique avoir offert pour Noël des boîtes de chocolats à ses 35 aînés accueillis en EHPAD. Le bilan publié en juillet 2020 couvre l’hiver 2019–2020. Les quelque 350 colis évoqués juste avant correspondent à une autre remise, à domicile, et ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://terresdehautecharente.fr/wp-content/uploads/2026/07/3-tdch-juillet-2020-web-n%C2%B03.pdf#page=12",
+        "title": "Magazine municipal n° 3, juillet 2020",
+        "publisher": "Commune de Terres-de-Haute-Charente",
+        "date": null,
+        "locator": "Page imprimée et PDF 12, rubrique CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Aubin-du-Plain",
+    "code": "79238",
+    "dept": "79",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Saint-Aubin-du-Plain",
+    "title": "Colis de Noël distribués aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; âge minimum non indiqué.",
+    "note": "Le compte rendu du 10 janvier 2022 confirme la distribution le 20 décembre 2021. Le compte rendu du 13 décembre 2021 indique l’achat de bocaux de foie gras pour ces colis. La composition florale évoquée dans les comptes rendus est distincte ; le nombre de colis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://saintaubinduplain.fr/content/uploads/CR-1-du-10-janvier-2022.pdf#page=3",
+        "title": "Compte rendu du conseil municipal du 10 janvier 2022",
+        "publisher": "Commune de Saint-Aubin-du-Plain",
+        "date": "2022-01-10",
+        "locator": "PDF page 3, commission Vivre Ensemble."
+      },
+      {
+        "url": "https://saintaubinduplain.fr/content/uploads/CR-12-du-13-decembre-2021.pdf#page=3",
+        "title": "Compte rendu du conseil municipal du 13 décembre 2021",
+        "publisher": "Commune de Saint-Aubin-du-Plain",
+        "date": "2021-12-13",
+        "locator": "Page PDF 3 pour le foie gras, page 6 pour la remise prévue le 20 décembre."
+      }
+    ],
+    "canalRecherche": "délibérations municipales"
+  }
+]

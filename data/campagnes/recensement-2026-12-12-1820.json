@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Mios",
+    "code": "33284",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Mios",
+    "title": "Colis gourmands de Noël des aînés de Mios",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors bénéficiaires du CCAS de Mios",
+    "note": "Le 17 décembre 2024, les colis ont été remis en salle. Les élus les ont aussi livrés à domicile aux personnes empêchées. Le magazine montre le coffret alimentaire et ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://www.villemios.fr/wp-content/uploads/2024/12/MIOS-MAG38-241216-WEB.pdf#page=13",
+        "title": "Mios le Mag n°38, décembre 2024 à mars 2025, p. 24–25",
+        "publisher": "Commune de Mios",
+        "date": "2024-12",
+        "locator": "Récit de la remise et description visuelle du coffret de denrées ; le menu du repas de janvier est distinct."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Fleurbaix",
+    "code": "62338",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS de Fleurbaix",
+    "title": "Colis gourmands de Noël des aînés de Fleurbaix",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "Retraits le 10 décembre 2022 et livraisons à domicile par les bénévoles. Le colis contenait notamment café, chocolat, gaufres et confiture. Les 300 aînés réunis ne sont pas un compte final des colis ; des bénéficiaires ont fait don du leur.",
+    "sources": [
+      {
+        "url": "https://www.fleurbaix.fr/images/kiosque/2022/ECHO_57.pdf#page=18",
+        "title": "L’Écho de Fleurbaix n°57, octobre 2022 à janvier 2023, p. 18",
+        "publisher": "Commune de Fleurbaix",
+        "date": "2023-01",
+        "locator": "Retour municipal sur les retraits, les livraisons et le contenu du colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Cintegabelle",
+    "code": "31145",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Cintegabelle",
+    "title": "Paniers gourmands de Noël des aînés de Cintegabelle",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans",
+    "note": "Les élus ont remis des paniers de produits de la ferme Le Grand Sirié le 19 décembre 2020. Environ 350 correspond à l’effectif des aînés de cet âge dans la commune, pas à un nombre de paniers remis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2020/12/24/cintegabelle-cadeaux-de-noel-pour-les-aines-9275926.php",
+        "title": "Cintegabelle : cadeaux de Noël pour les aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2020-12-24",
+        "locator": "Compte rendu daté après la distribution, avec contenu alimentaire et organisateur."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Ville-sur-Yron",
+    "code": "54581",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "CCAS de Ville-sur-Yron",
+    "title": "Colis gourmands de Noël des aînés de Ville-sur-Yron",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 35,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés bénéficiaires du CCAS",
+    "note": "La gazette d’hiver 2025 atteste 35 colis de produits locaux préparés et distribués pour les fêtes 2024. Les produits proviennent d’exploitations de Meurthe-et-Moselle.",
+    "sources": [
+      {
+        "url": "https://villesuryron.fr/wp-content/uploads/2019/03/GAZETTE-HIVER-2025-.pdf#page=6",
+        "title": "Gazette d’hiver 2025, p. 6",
+        "publisher": "Commune de Ville-sur-Yron",
+        "date": "2025",
+        "locator": "Retour sur la remise et quantité explicitement distribuée, avec contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Laxou",
+    "code": "54304",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Ville de Laxou",
+    "title": "Colis gourmands de Noël des aînés de Laxou",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans inscrits",
+    "note": "Le reportage du 8 décembre 2023 confirme des remises de colis gourmands déjà effectuées aux aînés inscrits. Aucun total de colis n’est établi.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/social/2023/12/08/des-colis-gourmands-pour-les-aines",
+        "title": "Des colis gourmands pour les aînés",
+        "publisher": "L’Est Républicain",
+        "date": "2023-12-08",
+        "locator": "Le titre et le texte précisent le caractère gourmand, et la légende atteste des remises."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

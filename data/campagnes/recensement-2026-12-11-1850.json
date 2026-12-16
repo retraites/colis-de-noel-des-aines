@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Rodilhan",
+    "code": "30356",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Rodilhan",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Après l’annulation du repas, la commune a distribué par son CCAS des colis alimentaires aux aînés pour Noël 2021. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.rodilhan.fr/phocadownload/le_rodilhanais/le_rodilhanais_www-2022-02.pdf#page=7",
+        "title": "Le Rodilhanais, février 2022, p. 7",
+        "publisher": "Commune de Rodilhan",
+        "date": "2022-02",
+        "locator": "Le magazine municipal rapporte la distribution effective de colis alimentaires en remplacement du repas."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Aucamville",
+    "code": "82005",
+    "dept": "82",
+    "region": "Occitanie",
+    "org": "Commune d’Aucamville (Tarn-et-Garonne)",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 62,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus",
+    "note": "L’équipe municipale a distribué en fin d’année 45 coffrets gourmands pour les personnes seules et 17 pour les couples, soit 62 colis. Gimont est le lieu du fournisseur, pas la commune qui a distribué.",
+    "sources": [
+      {
+        "url": "https://www.aucamville.fr/fileadmin/Collectivites/Aucamville/01_Vie_Municipale/Bulletin_municipal/bulletin_2022_.pdf#page=13",
+        "title": "Bulletin municipal 2021–2022, p. 13",
+        "publisher": "Commune d’Aucamville (Tarn-et-Garonne)",
+        "date": "2022",
+        "locator": "Le bulletin municipal chiffre les remises et identifie des coffrets alimentaires."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Symphorien-sur-Coise",
+    "code": "69238",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Symphorien-sur-Coise",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de l’EHPAD",
+    "note": "Le bulletin municipal de mars 2023 relate la visite des élus en décembre 2022 à l’EHPAD pour remettre des colis gourmands. Pas de total dans le bulletin, pas d’extrapolation à l’ensemble de la commune.",
+    "sources": [
+      {
+        "url": "https://www.saint-symphorien-sur-coise.fr/images/bulletins/VE_112-mars.pdf#page=3",
+        "title": "Magazine municipal n° 112, mars 2023",
+        "publisher": "Commune de Saint-Symphorien-sur-Coise",
+        "date": "2023-03",
+        "locator": "Rétrospective municipale : visite de décembre consacrée à la remise d’un colis gourmand aux résidents."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Jolivet",
+    "code": "54281",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "CCAS de Jolivet",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "Le CCAS a livré des colis gourmands à domicile aux aînés ayant choisi le colis plutôt que le repas. Le nombre remis pour cette édition n’est pas établi ; les 75 colis de 2024 sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2023/12/21/des-colis-gourmands-pour-les-aines-de-plus-de-70-ans",
+        "title": "L’Est Républicain, 21 décembre 2023",
+        "publisher": "L’Est Républicain",
+        "date": "2023-12-21",
+        "locator": "Le début du reportage de décembre décrit la tournée déjà effectuée par le CCAS."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Lillebonne",
+    "code": "76384",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Ville de Lillebonne",
+    "title": "Colis gastronomiques de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La Ville rapporte des remises à 1 275 personnes début décembre 2019. Le coffret gastronomique contenait notamment du foie gras et du coq au vin. Le nombre de personnes est donné, pas un décompte distinct de colis. Les chèques cadeaux et les coffrets de soins en maison de retraite sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.lillebonne.fr/upload/Vie-municipale/Publications-municipales/la_voix_romaine_106.pdf#page=26",
+        "title": "La Voix romaine n° 106, janvier-février 2020, p. 26",
+        "publisher": "Ville de Lillebonne",
+        "date": "2020-01",
+        "locator": "Le magazine municipal confirme les remises et distingue le coffret alimentaire des autres cadeaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

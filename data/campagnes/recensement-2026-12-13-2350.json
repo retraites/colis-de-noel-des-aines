@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Genvry",
+    "code": "60270",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "CCAS et commune de Genvry",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village",
+    "note": "Les paniers ont été remis le dimanche 1er décembre 2024 pendant le marché de Noël. Un livre sur le village complétait le colis gourmand. La publication ne donne pas de total. Ne pas reprendre le nombre de 41 d’une autre page.",
+    "sources": [
+      {
+        "url": "https://www.genvry.fr/genvry-a-lheure-de-noel/",
+        "title": "Genvry à l’heure de Noël",
+        "publisher": "Commune de Genvry",
+        "date": null,
+        "locator": "Récit de la remise lors du marché du dimanche 1er décembre et référence à l’exposition de novembre 2023"
+      }
+    ],
+    "canalRecherche": "publication municipale"
+  },
+  {
+    "city": "Coupvray",
+    "code": "77132",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Coupvray",
+    "title": "Paniers gourmands de Noël remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 68 ans inscrits au CCAS",
+    "note": "Le magazine confirme plus de 140 paniers remis aux aînés n’ayant pas participé au repas. Nombre exact non indiqué.",
+    "sources": [
+      {
+        "url": "https://www.coupvray.fr/wp-content/uploads/2025/12/COUPVRAY-MAG-JANVIER-VF-1.pdf#page=22",
+        "title": "Coupvray Mag n°34, janvier 2026",
+        "publisher": "Commune de Coupvray",
+        "date": "2026-01",
+        "locator": "P. 22 : retour sur le repas et la remise des paniers en décembre 2025."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Launaguet",
+    "code": "31282",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS et commune de Launaguet",
+    "title": "Colis gourmands de fin d’année remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant assister au repas organisé par la mairie",
+    "note": "Le bulletin publié début 2023 indique que les élus ont remis des colis gourmands en mains propres pour la fin d’année 2022. Aucun total de colis publié.",
+    "sources": [
+      {
+        "url": "https://www.mairie-launaguet.fr/wp-content/uploads/2023/02/7140-Launaguetinfo43-PRINT_compressed.pdf#page=5",
+        "title": "Launaguet Info n°43, février–avril 2023",
+        "publisher": "Commune de Launaguet",
+        "date": "2023-02",
+        "locator": "Page 5 du PDF, compte rendu de la remise pour les fêtes précédentes"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Chaponost",
+    "code": "69043",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Chaponost",
+    "title": "Colis de douceurs salées et sucrées remis pour Noël",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Chaponois de plus de 80 ans",
+    "note": "Le bulletin d’hiver confirme les remises des 15 et 16 décembre 2022. Les colis contenaient un assortiment salé et sucré, accompagné d’une invitation au thé dansant du 1er février 2023 ; le nombre de colis n’est pas donné.",
+    "sources": [
+      {
+        "url": "https://www.mairie-chaponost.fr/fileadmin/documents/Chap_info/chap_info__73_hiver2022.pdf#page=24",
+        "title": "Chap’Info n°73, hiver 2022",
+        "publisher": "Commune de Chaponost",
+        "date": "2022-12",
+        "locator": "PDF p.24, rubrique Vie sociale et solidarités"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Sept-Sorts",
+    "code": "77448",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Sept-Sorts",
+    "title": "Colis gourmands de fin d’année remis à domicile",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Sept-Sorts",
+    "note": "Le Septsortais de janvier 2022 confirme la remise à domicile de colis gourmands aux aînés en remplacement de la sortie du CCAS. Le total et le menu ne sont pas indiqués. Les friandises offertes lors de l’animation destinée aux enfants sont distinctes.",
+    "sources": [
+      {
+        "url": "https://www.sept-sorts.fr/wp-content/uploads/2022/01/Le-Septsortais-n%C2%B0-40-Janvier-2022.pdf#page=5",
+        "title": "Le Septsortais n°40, janvier 2022",
+        "publisher": "Commune de Sept-Sorts",
+        "date": "2022-01",
+        "locator": "PDF p.5, rubrique Commission Communication"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

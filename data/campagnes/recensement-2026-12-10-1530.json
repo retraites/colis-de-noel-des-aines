@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Arnouville",
+    "code": "95019",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "CCAS d’Arnouville",
+    "title": "Colis de Noël des aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 800,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "Le magazine communal de décembre 2016 confirme 800 colis de produits du terroir distribués par le CCAS. Le repas des aînés est une opération distincte.",
+    "sources": [
+      {
+        "url": "https://arnouville95.fr/sites/arnouville/files/document/arnouville_mag_65.pdf#page=7",
+        "title": "Actualités d’Arnouville, décembre 2016",
+        "publisher": "Commune d’Arnouville",
+        "date": null,
+        "locator": "Page 7, Les colis de Noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Succieu",
+    "code": "38498",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Succieu",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le compte rendu du 19 décembre confirme la remise des colis par le CCAS et les élus et décrit le choix de produits de producteurs locaux. Aucun total n’est établi dans la partie accessible.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2020/12/19/dans-les-colis-de-noel-des-produits-locaux-pour-les-aines",
+        "title": "Dans les colis de Noël, des produits locaux pour les aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-19",
+        "locator": "Chapeau et légendes du compte rendu de la distribution"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Crachier",
+    "code": "38136",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Action sociale de la commune de Crachier",
+    "title": "Colis de friandises pour les doyens",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 2,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Deux doyens de la commune.",
+    "note": "L’édition du 24 décembre rapporte qu’un colis de friandises a été porté à chacun des deux doyens par des bénévoles de l’action sociale. Pas d’extrapolation aux autres aînés.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2020/12/24/des-colis-de-friandises-pour-les-doyens-de-la-commune",
+        "title": "Des colis de friandises pour les doyens de la commune",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-24",
+        "locator": "Titre et extrait du compte rendu dans les archives de l’édition du 24 décembre"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Is-sur-Tille",
+    "code": "21317",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Ville et CCAS d’Is-sur-Tille",
+    "title": "Repas à domicile du week-end des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 319,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Is-sur-Tille.",
+    "note": "La mairie dénombre 319 repas livrés à domicile le 5 février 2022 en remplacement du repas dansant annulé. Les 356 bons d’achat sont distincts et ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.is-sur-tille.fr/sortir/evenements/retour-sur-lactualite/week-end-des-aines-2022.html",
+        "title": "Week-end des aînés 2022",
+        "publisher": "Ville d’Is-sur-Tille",
+        "date": "2022-02-07",
+        "locator": "Bilan municipal des livraisons du samedi 5 février"
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Is-sur-Tille",
+    "code": "21317",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Ville et CCAS d’Is-sur-Tille",
+    "title": "Plateaux-repas du week-end des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 215,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Issois de plus de 68 ans.",
+    "note": "Le bilan municipal indique que 215 aînés ont choisi le plateau-repas, parmi les deux formules portées à domicile le 4 février 2023. Les 373 bons, le repas pris en salle et les colis distincts de l’EHPAD ne sont pas ajoutés.",
+    "sources": [
+      {
+        "url": "https://www.is-sur-tille.fr/sortir/evenements/retour-sur-lactualite/week-end-des-aines-1.html",
+        "title": "Week-end des aînés",
+        "publisher": "Ville d’Is-sur-Tille",
+        "date": "2023-02-07",
+        "locator": "Bilan municipal du week-end des 3, 4 et 5 février"
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

@@ -1,0 +1,281 @@
+[
+  {
+    "city": "Valcourt",
+    "code": "52500",
+    "dept": "52",
+    "region": "Grand Est",
+    "org": "Commune de Valcourt",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 62,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus qui ne pouvaient ou ne souhaitaient pas assister au repas communal des aînés.",
+    "note": "Le maire, ses adjoints et des conseillers municipaux ont distribué le 21 décembre 62 colis isothermes, dont 47 pour une personne et 15 pour deux. Ils contenaient un repas de fête de l’entrée au dessert accompagné de vin. La distribution de colis était distincte du repas communal des aînés.",
+    "sources": [
+      {
+        "url": "https://commune-de-valcourt-24.webself.net/accueil",
+        "title": "Distribution des colis de Noël aux aînés",
+        "publisher": "Commune de Valcourt",
+        "date": null,
+        "locator": "Rubrique Actualités, entrée du samedi 21 décembre 2019."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Le Petit-Quevilly",
+    "code": "76498",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune et CCAS du Petit-Quevilly",
+    "title": "Coffrets gourmands de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 750,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune ; le bilan ne donne pas de seuil d’âge.",
+    "note": "Le repas de fin d’année ayant été annulé, la ville a confié à La Poste la remise à domicile de 750 coffrets aux seniors sélectionnés par le CCAS. Ils contenaient notamment du thé, des petits gâteaux, du chocolat et des terrines. La tournée de décembre s’est achevée deux jours avant la fin prévue.",
+    "sources": [
+      {
+        "url": "https://www.lapostegroupe.com/fr/actualite/veille-sociale-et-panier-gourmand-pour-750-seniors-du-petit-quevilly",
+        "title": "Veille sociale et panier gourmand pour 750 seniors du Petit-Quevilly",
+        "publisher": "La Poste Groupe",
+        "date": "2021-01-11",
+        "locator": "Bilan de l’opérateur qui a effectué la remise, notamment « Un service de lien social »."
+      }
+    ],
+    "canalRecherche": "rapport de l’opérateur de distribution"
+  },
+  {
+    "city": "Tilloy-lès-Mofflaines",
+    "code": "62817",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS de Tilloy-lès-Mofflaines",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 153,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune ; seuil d’âge inconnu.",
+    "note": "Le 22 décembre 2018, les membres du CCAS et du conseil municipal ont remis 153 colis de Noël aux aînés. Ils avaient composé ces colis principalement avec des produits régionaux pour le réveillon de Noël ; les denrées ne sont pas détaillées.",
+    "sources": [
+      {
+        "url": "https://www.tilloylesmofflaines.fr/vie-municipale/bulletins-municipaux?download=60%3Abulletin-juianvier-2019#page=7",
+        "title": "Bulletin municipal de janvier 2019",
+        "publisher": "Commune de Tilloy-lès-Mofflaines",
+        "date": null,
+        "locator": "Page imprimée 6 / PDF 7, « Distribution des colis aux aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Alboussière",
+    "code": "07007",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS d’Alboussière",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 46,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 73 ans.",
+    "note": "Le reportage fait état de 46 colis de Noël distribués par des bénévoles, dans le cadre du CCAS. Il cite des papillotes, du pâté d’Ardèche et du vin rouge. Les savons sont mentionnés pour les résidents de la maison de retraite. Le nombre de colis remis en établissement et la date précise de distribution ne sont pas détaillés.",
+    "sources": [
+      {
+        "url": "https://www.tf1info.fr/regions/video-des-colis-de-noel-pour-les-anciens-en-ardeche-2204771.html",
+        "title": "Des colis de Noël pour les anciens en Ardèche",
+        "publisher": "TF1 Info",
+        "date": "2021-12-16",
+        "locator": "Texte du reportage, bilan à Alboussière."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Bourganeuf",
+    "code": "23030",
+    "dept": "23",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Bourganeuf",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 65 ans domiciliées dans la commune et personnes résidant en EHPAD.",
+    "note": "Le bulletin municipal indique qu’en 2023, au moins 65 habitants ont bénéficié de l’opération. Les élus municipaux ont apporté les colis alimentaires au domicile des aînés. La composition et le nombre de colis ne sont pas précisés. Le goûter de janvier, rapporté à part, est distinct.",
+    "sources": [
+      {
+        "url": "https://bourganeuf.fr/wp-content/uploads/2024/04/BGF-Info-Avril-2024-numero-199.pdf#page=7",
+        "title": "BGF Info n° 199, avril 2024",
+        "publisher": "Commune de Bourganeuf",
+        "date": null,
+        "locator": "Page PDF 7, Action sociale, Colis des aînés."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-Georges-de-Mons",
+    "code": "63349",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Georges-de-Mons",
+    "title": "Colis de Noël livrés aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 146,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans.",
+    "note": "Le CCAS indique que 146 colis de Noël ont été livrés à domicile. Les producteurs locaux retenus fournissaient notamment du miel, des confitures et des biscuits. Les 31 colis de savonnerie remis en EHPAD sont distincts et ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.ville-st-georges-de-mons.fr/userfile/fichier-telechargement/1705418452-bulletinM-StGeorges-2024-HD.pdf#page=8",
+        "title": "Bulletin municipal de Saint-Georges-de-Mons, 2024",
+        "publisher": "Commune de Saint-Georges-de-Mons",
+        "date": null,
+        "locator": "Page PDF 8, rubrique CCAS, Colis de Noël."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Mesves-sur-Loire",
+    "code": "58164",
+    "dept": "58",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Mesves-sur-Loire",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 45,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents du repas communal de Noël ; seuil d’âge non indiqué dans ce passage.",
+    "note": "Le bulletin indique que les conseillers municipaux ont distribué 45 colis alimentaires aux aînés absents du repas de Noël 2016. Les huit corbeilles de produits de beauté sont distinctes. Le 11 décembre est la date du repas, pas nécessairement celle de la remise.",
+    "sources": [
+      {
+        "url": "https://mesves-sur-loire.fr/uploads/ptit%20mesverois/2017/2017%20hiver.pdf#page=13",
+        "title": "Le p’tit Mesverois, hiver 2017",
+        "publisher": "Commune de Mesves-sur-Loire",
+        "date": null,
+        "locator": "Page PDF 13, Noël des aînés."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Savonnières-en-Perthois",
+    "code": "55477",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune de Savonnières-en-Perthois",
+    "title": "Colis de friandises de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village ; aucun âge minimum indiqué.",
+    "note": "L’Est Républicain rapporte la remise de colis de friandises aux aînés, par l’intermédiaire des conseillers municipaux, avant Noël 2020. Le reportage ne donne ni quantité ni date exacte de remise.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/culture-loisirs/2020/12/19/le-pere-noel-chaleureusement-accueilli-dans-le-sud-meusien",
+        "title": "Le Père Noël chaleureusement accueilli dans le Sud meusien",
+        "publisher": "L’Est Républicain",
+        "date": "2020-12-19",
+        "locator": "Paragraphe « Savonnières-en-Perthois », reportage photo."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Villeneuve-d'Amont",
+    "code": "25621",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Villeneuve-d’Amont",
+    "title": "Colis de Noël portés à domicile aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus.",
+    "note": "L’équipe municipale a apporté à leur domicile des colis préparés par une épicerie et comprenant notamment un pot de miel. Le savon et la carte de vœux accompagnaient le colis. Le bulletin confirme 28 personnes bénéficiaires, mais pas de nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.villeneuve25270.fr/wp-content/uploads/2025/01/Bulletin-municipal-n%C2%B03-Janvier-2023.pdf#page=4",
+        "title": "Bulletin municipal n° 3, janvier 2023",
+        "publisher": "Commune de Villeneuve-d’Amont",
+        "date": null,
+        "locator": "Page PDF 4, « Colis de Noël de nos aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Dampierre-sur-Avre",
+    "code": "28124",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Dampierre-sur-Avre",
+    "title": "Plateaux festifs remis aux aînés absents du banquet",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 43,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ne pouvant pas venir au banquet",
+    "note": "Le compte rendu du 11 novembre 2022 atteste 20 colis duo et 23 colis solo remis, soit 43 colis. Les portions duo ne sont pas comptées comme deux colis.",
+    "sources": [
+      {
+        "url": "https://dampierresuravre.fr/vie-culturelle/agenda-des-manifestations/",
+        "title": "Manifestations et cérémonies, commémoration du 11 novembre 2022",
+        "publisher": "Commune de Dampierre-sur-Avre",
+        "date": "2022-11-11",
+        "locator": "La rubrique du 11 novembre 2022 confirme la remise du plateau festif et le détail solo/duo."
+      }
+    ],
+    "canalRecherche": "bilan municipal"
+  },
+  {
+    "city": "Langé",
+    "code": "36092",
+    "dept": "36",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Langé",
+    "title": "Colis de Noël des aînés avec du miel communal",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Langé",
+    "note": "Un article municipal du 23 mars 2022 rappelle que les aînés ont reçu, dans leur colis du Noël précédent, un pot de miel récolté par la commune. Le nombre de colis et le reste de la composition ne sont pas indiqués.",
+    "sources": [
+      {
+        "url": "https://mairie-lange.fr/2022/03/23/en-presence-dun-essaim-dabeilles/",
+        "title": "En présence d’un essaim d’abeilles",
+        "publisher": "Commune de Langé",
+        "date": "2022-03-23",
+        "locator": "Le rappel au passé et la date de publication situent les colis au Noël 2021 ; le pot de miel communal est attesté."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Voreppe",
+    "code": "38565",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Voreppe",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 400,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 74 ans",
+    "note": "Le bulletin de janvier 2025 indique que près de 400 colis ont été offerts au Noël précédent. Remises en mairie, à la résidence Charminelle et à domicile. Le chiffre est approximatif, sans ventilation.",
+    "sources": [
+      {
+        "url": "https://www.voreppe.fr/sites/default/files/publications/202501_emoi.pdf#page=6",
+        "title": "Émoi n°213, janvier 2025, p. 6",
+        "publisher": "Commune de Voreppe",
+        "date": "2025-01",
+        "locator": "Bilan de la remise et distinction du colis gourmand, du repas festif et du repas au restaurant."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Gretz-Armainvilliers",
+    "code": "77215",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS et commune de Gretz-Armainvilliers",
+    "title": "Colis de Noël de produits du terroir pour les aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 780,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Gretz-Armainvilliers",
+    "note": "Le bulletin rapporte plus de 780 colis remis en salle ou à domicile en décembre 2023, avec des gourmandises et des produits du terroir. 780 est un seuil et non le total exact.",
+    "sources": [
+      {
+        "url": "https://www.gretz-armainvilliers.fr/wp-content/uploads/2024/08/EXE-mag-GRETZ-N%C2%B0131-bdef_compressed-1_compressed-compresse_compressed_compressed_compressed.pdf#page=30",
+        "title": "L’Écoute gretzoise n°131, p. 30",
+        "publisher": "Commune de Gretz-Armainvilliers",
+        "date": "2024",
+        "locator": "La rétrospective datée de décembre 2023 décrit remises, contenu et seuil dépassé."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Gretz-Armainvilliers",
+    "code": "77215",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Gretz-Armainvilliers",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 840,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 70 ans",
+    "note": "Le bulletin municipal confirme 840 colis de produits régionaux et de friandises effectivement distribués en décembre 2024.",
+    "sources": [
+      {
+        "url": "https://www.gretz-armainvilliers.fr/wp-content/uploads/2025/07/BAT_EXE-mag-GRETZ-N%C2%B0133.pdf#page=17",
+        "title": "L’Écoute gretzoise n°133, p. 17",
+        "publisher": "Commune de Gretz-Armainvilliers",
+        "date": "2025",
+        "locator": "Rétrospective des remises du 20 décembre 2024 : quantité et composition."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

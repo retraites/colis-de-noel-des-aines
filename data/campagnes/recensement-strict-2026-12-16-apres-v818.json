@@ -1,0 +1,33 @@
+[
+  {
+    "city": "Baulon",
+    "code": "35016",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "CCAS de Baulon",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 55,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Baulonnais âgés de 77 ans et plus.",
+    "note": "Le bulletin municipal de février–mars 2024 indique que le CCAS a distribué en décembre 2023 55 colis gourmands et locaux, confectionnés par une épicerie de la commune. La composition détaillée n’est pas donnée.",
+    "sources": [
+      {
+        "url": "https://www.baulon.fr/medias/sites/2/2024/02/Le-ptit-baulonnais-N25-Fevrier-Mars-2024.pdf#page=2",
+        "title": "Le P’tit Baulonnais n° 25, Colis de Noël",
+        "publisher": "Commune de Baulon",
+        "date": null,
+        "locator": "Février–mars 2024, page 2."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

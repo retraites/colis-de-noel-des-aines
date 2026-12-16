@@ -1,0 +1,95 @@
+[
+  {
+    "city": "Castéra-Verduzan",
+    "code": "32083",
+    "dept": "32",
+    "region": "Occitanie",
+    "org": "CCAS de Castéra-Verduzan",
+    "title": "Colis solidaires de Noël remis aux aînés",
+    "year": 2023,
+    "family": "festif-solidaire",
+    "stage": "distribue",
+    "q": 48,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans vivant seuls",
+    "note": "La tournée s’est achevée le 23 décembre 2023 ; les élus ont remis 48 colis. La presse donne une valeur d’environ 30 € par colis, sans total de dépenses, et mentionne des chocolats offerts par un commerce.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2023/12/25/a-castera-verduzan-des-colis-solidaires-distribues-aux-personnes-isolees-ou-seules-11662511.php",
+        "title": "Des colis solidaires distribués aux personnes isolées ou seules",
+        "publisher": "La Dépêche du Midi",
+        "date": "2023-12-25",
+        "locator": "Article : 48 remises et fin de tournée"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Châtel-Saint-Germain",
+    "code": "57134",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "CCAS de Châtel-Saint-Germain avec les élus",
+    "title": "Colis de Noël de produits locaux remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 150,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Le bulletin de janvier 2023 confirme 150 colis distribués par le CCAS et les élus à la fin de 2022 : confiture, terrine, plat préparé, pain d’épice et vin.",
+    "sources": [
+      {
+        "url": "https://www.chatel-saint-germain.fr/wp-content/uploads/2023/01/www.chatel-saint-germain.fr-chatel-st-germain-bulletin-municipal-janvier-2023-bat-3.pdf#page=14",
+        "title": "Bulletin municipal de janvier 2023",
+        "publisher": "Commune de Châtel-Saint-Germain",
+        "date": "2023-01",
+        "locator": "Page 26 imprimée, rubrique CCAS : 150 colis confectionnés et distribués"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Rompon",
+    "code": "07198",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commission des affaires sociales de Rompon",
+    "title": "Colis de fin d’année aux aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis plutôt que le repas",
+    "note": "Le bulletin de bilan 2019 rapporte que les aînés ayant choisi le colis ont reçu un assortiment de douceurs. Repas collectif distinct. Aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://rompon.fr/wp-content/uploads/2020/06/BM-2019-site-internet_compressed-1.pdf#page=26",
+        "title": "Rompon Mag, bilan 2019 et vœux 2020",
+        "publisher": "Commune de Rompon",
+        "date": "2020-01",
+        "locator": "Page 26, rubrique Colis de la commission des affaires sociales"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

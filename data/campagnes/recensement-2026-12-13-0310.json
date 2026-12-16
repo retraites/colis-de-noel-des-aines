@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Auberchicourt",
+    "code": "59024",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune d’Auberchicourt",
+    "title": "Colis de Noël des aînés livrés à domicile",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Auberchicourt",
+    "note": "Le bulletin municipal de janvier 2026 relate les premières remises à domicile à partir du vendredi 5 décembre 2025. Le procès-verbal du 7 octobre atteste le choix du fournisseur de coffrets gastronomiques Lou Berret et la commande de 380 colis solo et 185 duo. Ces 565 achats ne sont pas un bilan des remises. Ne pas ajouter les ballotins des goûters commandés séparément.",
+    "sources": [
+      {
+        "url": "https://www.auberchicourt.fr/wp-content/uploads/sites/62/2026/02/Bulletin-janvier-2026-VF4_compressed.pdf#page=24",
+        "title": "Auberchicourt ça bouge, janvier 2026, p. 24",
+        "publisher": "Commune d’Auberchicourt",
+        "date": null,
+        "locator": "Remise à domicile relatée par le bulletin ; nature du colis corroborée par le PV d’attribution du 7 octobre 2025, commission des affaires sociales."
+      }
+    ],
+    "canalRecherche": "bulletin municipal et PV"
+  },
+  {
+    "city": "Durtal",
+    "code": "49127",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Durtal",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Durtalois inscrits de plus de 70 ans",
+    "note": "Retraits de coffrets gourmands le 22 décembre 2021 à l’Odyssée. Le corps de l’article parle de 339 colis préparés pour 628 personnes recensées et de nombreux retraits, même si une légende indique 339 distribués ; total non retenu.",
+    "sources": [
+      {
+        "url": "https://www.ville-durtal.fr/wp-content/uploads/2016/09/20220131-linfo_n119.pdf#page=6",
+        "title": "L’Info n°119, hiver 2022, p. 2 et 10",
+        "publisher": "Commune de Durtal",
+        "date": null,
+        "locator": "La rubrique Solidarité rapporte les retraits du 22 décembre. Distinct de la visite EHPAD de janvier."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Crozon",
+    "code": "29042",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "Commune de Crozon",
+    "title": "Colis de Noël aux spécialités locales",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "La commune confirme la remise du 9 décembre aux plus de 75 ans de spécialités locales, dans quatre lieux. Le chiffre de 1 125 inclut 150 colis EHPAD pour janvier ; ne pas présenter le programme comme bilan de retrait. Valeur par colis indiquée par la mairie : 29 €.",
+    "sources": [
+      {
+        "url": "https://www.intramuros.org/crozon/actualites/1079026",
+        "title": "Compte rendu de la distribution des colis de Noël",
+        "publisher": "Commune de Crozon",
+        "date": "2026-12-10",
+        "locator": "Remises effectuées à Crozon, Morgat, Tal ar Groas et au Fret : une même action communale."
+      }
+    ],
+    "canalRecherche": "application municipale IntraMuros"
+  },
+  {
+    "city": "Danjoutin",
+    "code": "90032",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Danjoutin",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Le reportage de décembre atteste la remise des colis gourmands aux plus de 75 ans. Il annonce 257 (200 solos + 57 couples), mais Danjout’infos n°87 p.12 indique 200 colis distribués en 2022. Retenir la remise, pas le total contesté.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2022/12/11/257",
+        "title": "Le chiffre | Danjoutin. 257",
+        "publisher": "L’Est Républicain",
+        "date": "2022-12-11",
+        "locator": "Distribution du samedi à la Maison pour tous, confirmée par le bulletin de mi-mandat ; chiffre divergent."
+      }
+    ],
+    "canalRecherche": "presse locale et bulletin municipal"
+  },
+  {
+    "city": "Pontcarré",
+    "code": "77374",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Pontcarré",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant pas assister au repas des anciens",
+    "note": "Le bulletin de janvier–mars 2026 relate deux journées de remise de colis garnis en mairie, les 13 et 20 décembre 2025, aux aînés qui ne pouvaient pas participer au repas du 9 décembre. Les boîtes de chocolats offertes aux personnes n’ayant bénéficié ni du repas ni du colis sont distinctes. Pas de total de colis publié.",
+    "sources": [
+      {
+        "url": "https://www.mairiepontcarre.fr/wp-content/uploads/2026/04/Bulletin123-202602-Janvier-Fevrier-Mars-18269.pdf#page=12",
+        "title": "Bulletin municipal de Pontcarré n°123, janvier–mars 2026, p. 12",
+        "publisher": "Commune de Pontcarré",
+        "date": null,
+        "locator": "Le retour sur les deux journées atteste les remises. Édition distincte de celle de 2024."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

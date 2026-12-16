@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Vétraz-Monthoux",
+    "code": "74298",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Vétraz-Monthoux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Premiers retraits le 6 décembre en mairie. Le PV du 15 décembre comptait 400 remises à ce stade ; le bulletin indique 500 préparés, sans total final.",
+    "sources": [
+      {
+        "url": "https://www.vetraz-monthoux.fr/app/uploads/2026/01/Mairie-Vetraz-Monthoux-Magazine-hiver-2025-pour-site-avec-compression.pdf#page=11",
+        "title": "Magazine municipal no 19, hiver 2025–2026, p. 11",
+        "publisher": "Commune de Vétraz-Monthoux",
+        "date": "2026-01",
+        "locator": "Le bulletin confirme les retraits effectifs et illustre la composition alimentaire des colis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Sauvessanges",
+    "code": "63412",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Sauvessanges",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents du repas communal",
+    "note": "Distribution en décembre, à domicile ou en établissement, à la suite du repas du samedi 16 novembre 2024.",
+    "sources": [
+      {
+        "url": "https://www.sauvessanges.fr/userfile/fichier-telechargement/1753359955-BM-SAUV-2025---VF2.pdf#page=11",
+        "title": "Bulletin municipal 2025, Visites aux aînés",
+        "publisher": "Commune de Sauvessanges",
+        "date": "2025",
+        "locator": "Le bilan publié en 2025 confirme les colis gourmands remis après le repas de novembre 2024."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Varilhes",
+    "code": "09324",
+    "dept": "09",
+    "region": "Occitanie",
+    "org": "CCAS de Varilhes",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune qui n’avaient pas participé au repas",
+    "note": "Le bulletin indique 266 aînés ayant reçu un colis pour les fêtes 2024, séparément des 81 participants au repas.",
+    "sources": [
+      {
+        "url": "https://ville-varilhes.fr/images/pages/votre-mairie/bulletin-municipal/Bulletin_2025.pdf#page=7",
+        "title": "Bulletin municipal de Varilhes no 104, décembre 2025, p. 7",
+        "publisher": "Commune de Varilhes",
+        "date": "2025-12",
+        "locator": "Le bulletin distingue les colis gourmands remis pour les fêtes 2024 de la tournée de décembre 2025."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Caussade",
+    "code": "82037",
+    "dept": "82",
+    "region": "Occitanie",
+    "org": "Commune de Caussade",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le procès-verbal de décembre 2025 indique que plus de 900 paniers avaient été retirés l’année précédente. Les 1 000 correspondent à la commande 2025, pas au bilan 2024.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/fd59bc27ced567c0223b847116abd595",
+        "title": "Procès-verbal du conseil municipal du 1er décembre 2025",
+        "publisher": "Commune de Caussade",
+        "date": "2025-12-01",
+        "locator": "Le conseil municipal confirme les retraits effectifs de l’édition de Noël 2024."
+      }
+    ],
+    "canalRecherche": "Procès-verbal municipal"
+  },
+  {
+    "city": "Saint-Martin-d'Uriage",
+    "code": "38422",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Martin-d’Uriage",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune qui n’avaient pas choisi le repas",
+    "note": "Le magazine indique que 160 personnes et 240 couples ont reçu un colis. Ce bilan distingue les catégories de bénéficiaires et ne donne pas de total explicite de colis.",
+    "sources": [
+      {
+        "url": "https://mairie.saintmartinduriage.fr/wp-content/uploads/2025/05/MAG-SMU-218-WEB.pdf#page=5",
+        "title": "Magazine municipal de Saint-Martin-d’Uriage no 218, p. 5",
+        "publisher": "Commune de Saint-Martin-d’Uriage",
+        "date": "2025",
+        "locator": "Le magazine communal confirme que les colis gourmands ont bien été remis pour les fêtes 2024."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

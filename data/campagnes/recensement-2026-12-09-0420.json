@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Sainte-Anne-sur-Gervonde",
+    "code": "38358",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Sainte-Anne-sur-Gervonde",
+    "title": "Paniers garnis des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas de Noël.",
+    "note": "Remise le 16 décembre 2017 ; les 56 personnes mentionnées ont répondu à l’invitation au repas.",
+    "sources": [
+      {
+        "url": "https://sainte-anne-sur-gervonde.fr/wp-content/uploads/2018/07/relecture-BM_SAINTE-ANNE_2017-Final.pdf#page=11",
+        "title": "Regards sur Sainte-Anne 2017, bulletin n° 34",
+        "publisher": "Commune de Sainte-Anne-sur-Gervonde",
+        "date": null,
+        "locator": "p. 10 imprimée (p. 11 PDF), remise confirmée par le CCAS."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Veauchette",
+    "code": "42324",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Veauchette",
+    "title": "Coffrets gourmands des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 77,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Veauchette.",
+    "note": "Le journal attribue la distribution aux élus et au CCAS ; pas de ventilation vérifiée.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2023/12/20/77-coffrets-gourmands-offerts-aux-aines",
+        "title": "77 coffrets gourmands offerts aux aînés",
+        "publisher": "Le Progrès",
+        "date": "2023-12-20",
+        "locator": "Bilan publié le 20 décembre, titre et extrait public."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Communay",
+    "code": "69272",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Communay",
+    "title": "Colis gourmands de fin d’année",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Communay.",
+    "note": "Le conseil municipal des enfants a participé à la distribution ; les colis étaient accompagnés de cartes de vœux. Pas de total confirmé.",
+    "sources": [
+      {
+        "url": "https://www.communay.fr/images/combm95.pdf#page=1",
+        "title": "Communay, bulletin municipal n° 95, janvier 2023",
+        "publisher": "Commune de Communay",
+        "date": null,
+        "locator": "Éditorial et p. 2 : retour sur la remise des colis gourmands des fêtes 2022."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Veauchette",
+    "code": "42324",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Veauchette",
+    "title": "Coffrets gourmands des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Veauchette.",
+    "note": "Le journal relate la remise par les élus et le CCAS le samedi précédant le 23 décembre. Pas de total confirmé.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/edition-loire-centre/2019/12/23/le-ccas-a-gate-les-aines",
+        "title": "Le CCAS a gâté les aînés",
+        "publisher": "Le Progrès",
+        "date": "2019-12-23",
+        "locator": "Extrait public : les élus et le CCAS ont distribué les coffrets gourmands."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Phaffans",
+    "code": "90080",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Phaffans et Association socio culturelle et sportive",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 65 ans ayant choisi le colis plutôt que le repas.",
+    "note": "Retrait de colis à la salle de loisirs, en présence d’élus et de l’association. Aucun total confirmé.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/social/2024/12/26/des-colis-gourmands-pour-les-aines",
+        "title": "Des colis gourmands pour les aînés",
+        "publisher": "L’Est Républicain",
+        "date": "2024-12-26",
+        "locator": "L’article confirme le retrait des colis par les aînés et le rôle de la commune et de l’association."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

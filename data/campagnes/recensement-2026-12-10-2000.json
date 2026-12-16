@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Sougy-sur-Loire",
+    "code": "58280",
+    "dept": "58",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Sougy-sur-Loire",
+    "title": "Colis de Noël portés aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 68 ans et aînés en EHPAD",
+    "note": "Le journal municipal confirme la tournée du 21 décembre 2025. Le compte rendu du 24 octobre identifie les colis achetés au Comptoir Gourmand pour cette date. Le récit mentionne 94 cadeaux et six résidents en EHPAD sans préciser s’ils s’ajoutent au décompte.",
+    "sources": [
+      {
+        "url": "https://www.sougysurloire.com/votre-mairie/journal-de-bord/",
+        "title": "Journal de bord et compte rendu municipal du 24 octobre 2025",
+        "publisher": "Ville de Sougy-sur-Loire",
+        "date": "2025-12",
+        "locator": "Le CCAS est effectivement passé le dimanche 21 décembre ; le PV communal précise qu’il s’agissait des colis de Noël."
+      }
+    ],
+    "canalRecherche": "archives municipales du domaine officiel"
+  },
+  {
+    "city": "Plumelec",
+    "code": "56172",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS de Plumelec",
+    "title": "Paniers garnis des aînés ne pouvant venir au repas",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 55,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Plumelec empêchés de se déplacer",
+    "note": "Le bilan du CCAS consigne 55 paniers portés aux personnes qui ne pouvaient venir au repas du 9 novembre 2025. Les 84 plaids remis en établissement sont distincts et ne sont pas comptés.",
+    "sources": [
+      {
+        "url": "https://panneau-pocket.s3.gra.perf.cloud.ovh.net/source/sign_pdf/73229355697794e94095f7.01895269-1769444585.pdf#page=22",
+        "title": "Bulletin municipal 2025, rubrique Action sociale, p. 22",
+        "publisher": "Commune de Plumelec",
+        "date": "2026-01",
+        "locator": "Le bulletin rétrospectif distingue les 55 paniers des 84 plaids et des 180 convives."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Proville",
+    "code": "59476",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Proville",
+    "title": "Colis de Noël alimentaires livrés aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 495,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Proville âgés de 70 ans et plus",
+    "note": "Le CCAS a livré à domicile les colis majoritairement alimentaires le samedi 21 décembre 2024. Les 495 colis correspondaient à 665 personnes.",
+    "sources": [
+      {
+        "url": "https://proville.fr/wp-content/uploads/2025/02/proville-passio-A3_n%C2%B019_fevrier_25.pdf#page=11",
+        "title": "Proville Passionnément, n° 19, Actions du CCAS",
+        "publisher": "Mairie de Proville",
+        "date": "2025-02",
+        "locator": "Le bulletin confirme le jour de la remise et distingue colis distribués et personnes."
+      }
+    ],
+    "canalRecherche": "archives municipales du domaine officiel"
+  },
+  {
+    "city": "Saint-Nicolas-du-Tertre",
+    "code": "56230",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "Commune de Saint-Nicolas-du-Tertre",
+    "title": "Colis gourmands remplaçant le repas des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 62,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Saint-Nicolas-du-Tertre",
+    "note": "En remplacement du repas de fin d’année 2020, 62 colis ont été confectionnés. Une trentaine ont été remis le 4 décembre en retrait ; tous les autres ont été portés à domicile. Les paniers contenaient des produits alimentaires.",
+    "sources": [
+      {
+        "url": "https://saint-nicolas-du-tertre.fr/wp-content/uploads/sites/381/2024/10/janvier-2021.pdf#page=18",
+        "title": "Bulletin municipal de janvier 2021, Colis à nos aînés, p. 18",
+        "publisher": "Commune de Saint-Nicolas-du-Tertre",
+        "date": "2021-01",
+        "locator": "Le bilan confirme le retrait d’une partie des 62 colis et la livraison de tous les autres."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Cysoing",
+    "code": "59168",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Cysoing",
+    "title": "Sachets de Noël avec brioche et miel pour les aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Cysoing",
+    "note": "Le colis habituel a été remplacé par un bon d’achat supplémentaire ; le sachet remis comprenait aussi une coquille et un pot de miel ainsi qu’une revue. Pas de total dans le bulletin.",
+    "sources": [
+      {
+        "url": "https://www.cysoing.fr/wp-content/uploads/2018/02/Bulletin-Municipal-fev-2021-bd.pdf#page=28",
+        "title": "Bulletin municipal de février 2021, rétrospective, p. 28",
+        "publisher": "Ville de Cysoing",
+        "date": "2021-02",
+        "locator": "Le reportage municipal montre les remises et précise les deux produits alimentaires ; les bons ne sont pas comptés séparément."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

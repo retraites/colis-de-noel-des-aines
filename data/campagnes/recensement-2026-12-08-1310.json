@@ -1,0 +1,188 @@
+[
+  {
+    "city": "Artenay",
+    "code": "45008",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "Commune d’Artenay et son CCAS",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 200,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 75 ans",
+    "note": "Les élus ont remis 200 colis de produits locaux en décembre.",
+    "sources": [
+      {
+        "url": "https://www.ville-artenay.fr/wp-content/uploads/2025/02/Le-Petit-Artenaysien-N%C2%B015-version-numerique.pdf#page=4",
+        "title": "Le Petit Artenaysien, n° 15",
+        "publisher": "Commune d’Artenay",
+        "date": "2025-02",
+        "locator": "Le bulletin municipal de février 2025 atteste leur distribution en décembre 2024 et décrit leur contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Villeneuve-la-Guyard",
+    "code": "89460",
+    "dept": "89",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Villeneuve-la-Guyard",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remis en décembre par les élus, le CCAS et les bénévoles ; produits locaux pour l’apéritif.",
+    "sources": [
+      {
+        "url": "https://www.villeneuve-la-guyard.fr/static/7ff65beb16242688ad60dc68e03caa5d/bulletin-municipal-vlg-info-maquette-finale.pdf#page=4",
+        "title": "Bulletin municipal, bilan de l’action du CCAS",
+        "publisher": "Commune de Villeneuve-la-Guyard",
+        "date": null,
+        "locator": "Le bilan distingue la distribution de décembre 2024 de l’annonce de l’édition de décembre 2025."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Apollinaire-de-Rias",
+    "code": "07214",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Apollinaire-de-Rias",
+    "title": "Colis de Noël de produits du terroir",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 48,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de 65 ans et plus choisissant le panier plutôt que le repas",
+    "note": "Le décompte de 48 colis est distinct des 30 personnes présentes au repas de Noël.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/d32d133a766a002f2f3ac840d25b7cf3",
+        "title": "Bulletin municipal 2026, bilan du CCAS",
+        "publisher": "Commune de Saint-Apollinaire-de-Rias",
+        "date": "2026-01",
+        "locator": "Le bulletin de janvier 2026 atteste la distribution et sa nature alimentaire dans le bilan 2025 du CCAS."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal (copie indexée)"
+  },
+  {
+    "city": "Vourles",
+    "code": "69268",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Vourles",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 60,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés bénéficiaires du CCAS",
+    "note": "Remise le 13 décembre en salle du conseil. Les dessins des écoliers accompagnaient les colis.",
+    "sources": [
+      {
+        "url": "https://www.vourles.fr/wp-content/uploads/2025/02/174-Janvier-2024.pdf#page=11",
+        "title": "Vourles Mag n° 174, Ça se passe à Vourles",
+        "publisher": "Commune de Vourles",
+        "date": "2024-01",
+        "locator": "Le bulletin municipal de janvier 2024 confirme que 60 colis gourmands ont été remis aux invités le mercredi 13 décembre."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Villarzel-du-Razès",
+    "code": "11417",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune de Villarzel-du-Razès",
+    "title": "Colis de Noël de produits locaux pour les aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le maire et deux conseillers ont assuré la distribution. Le chiffre de 16 concerne les personnes, pas un nombre distinct de colis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2024/12/31/les-echos-du-village-de-villarzel-du-razes-12420539.php",
+        "title": "Les échos du village de Villarzel-du-Razès",
+        "publisher": "La Dépêche du Midi",
+        "date": "2024-12-31",
+        "locator": "Le compte rendu local atteste la distribution par les élus et la composition en produits locaux."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Waldwisse",
+    "code": "57740",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune de Waldwisse",
+    "title": "Paniers garnis remis aux doyens lors du repas des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Doyens présents au repas municipal",
+    "note": "Les paniers ont été remis aux doyens, pas à l’ensemble des convives.",
+    "sources": [
+      {
+        "url": "https://www.waldwisse.info/2025",
+        "title": "La municipalité célèbre ses aînés autour d’un repas",
+        "publisher": "Commune de Waldwisse",
+        "date": null,
+        "locator": "Le compte rendu communal indique la remise de paniers garnis aux doyens présents lors du repas du 23 novembre."
+      }
+    ],
+    "canalRecherche": "Actualité municipale"
+  }
+]

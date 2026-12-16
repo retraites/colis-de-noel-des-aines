@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Grisy-les-Plâtres",
+    "code": "95287",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Commune de Grisy-les-Plâtres",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2009,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village",
+    "note": "Le bulletin de février 2010 confirme la remise du colis gourmand lors du goûter du samedi 19 décembre 2009. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://grisylesplatres.fr/sites/grisylesplatres/files/document/2019-11/infos_grisy_2010_02.pdf#page=3",
+        "title": "Infos Grisy, février 2010",
+        "publisher": "Commune de Grisy-les-Plâtres",
+        "date": "2010-02",
+        "locator": "p. 4 imprimée, rubrique Après-midi festifs"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Jarnac",
+    "code": "16167",
+    "dept": "16",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Ville de Jarnac",
+    "title": "Colis festifs de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 567,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le repas de Noël a été remplacé par 567 colis festifs, remis à la salle polyvalente ou portés à domicile. Les 184 sachets gourmands par ailleurs remis dans deux résidences ne sont pas inclus dans le chiffre.",
+    "sources": [
+      {
+        "url": "https://www.ville-de-jarnac.fr/wp-content/uploads/2021/07/BULLETIN-MUNICIPAL-N%C2%B01-valide.pdf#page=7",
+        "title": "Les Trois Chabots n°1, juillet 2021",
+        "publisher": "Ville de Jarnac",
+        "date": "2021-07",
+        "locator": "p. 7 — Colis festifs"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Tournes",
+    "code": "08457",
+    "dept": "08",
+    "region": "Grand Est",
+    "org": "CCAS de Tournes",
+    "title": "Coffrets garnis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 88,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan du CCAS confirme la livraison à domicile de 88 coffrets garnis. Ne pas ajouter les convives du repas des aînés.",
+    "sources": [
+      {
+        "url": "https://www.tournes.fr/wp-content/uploads/2024/05/Tournesinfo15.pdf#page=17",
+        "title": "Tournes Info n°15, janvier 2023",
+        "publisher": "Commune de Tournes",
+        "date": "2023-01",
+        "locator": "p. 17 — 88 colis de Noël distribués aux aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Tournes",
+    "code": "08457",
+    "dept": "08",
+    "region": "Grand Est",
+    "org": "CCAS de Tournes",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 100,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas",
+    "note": "Le CCAS a livré environ 100 colis gourmands en porte-à-porte après le repas du 3 décembre, aux aînés qui n’y avaient pas participé.",
+    "sources": [
+      {
+        "url": "https://www.tournes.fr/wp-content/uploads/2024/05/BT62.pdf#page=7",
+        "title": "Bulletin de Tournes n°62 du 20 décembre 2023",
+        "publisher": "Commune de Tournes",
+        "date": "2023-12-20",
+        "locator": "p. 7 — Informations aux habitants"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Bauzély",
+    "code": "30233",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune de Saint-Bauzély",
+    "title": "Colis gourmands des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village",
+    "note": "Les élus ont remis des colis garnis de produits locaux le mercredi 18 janvier 2023. Le bulletin rattache l’opération aux fêtes de fin d’année 2022, sans préciser de quantité.",
+    "sources": [
+      {
+        "url": "https://www.mairiesaintbauzely.fr/wp-content/uploads/sites/7/2023/06/%C3%A9cho-St-Bau-44.pdf#page=8",
+        "title": "L’Écho de Saint-Bauzély n°44",
+        "publisher": "Commune de Saint-Bauzély",
+        "date": "2023",
+        "locator": "p. 8 — Les colis aux aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

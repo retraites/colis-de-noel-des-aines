@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Montmelard",
+    "code": "71316",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CIAS du territoire de Montmelard",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 44,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Montmelard à domicile et en établissement",
+    "note": "Le CIAS indique qu’un colis a été remis à chacune des 39 personnes visitées à domicile et à chacune de cinq autres personnes hébergées en établissement, soit 44 colis pour les aînés de Montmelard. Les photos de la même page montrent des produits alimentaires. Ne pas rattacher les remises aux communes où se trouvent les établissements.",
+    "sources": [
+      {
+        "url": "https://www.montmelard.fr/uploads/montmelard/compte%20rendu/Bulletin%20Municipal%202023%20%20-%20N%C2%B0%2028.pdf#page=21",
+        "title": "Bulletin municipal de Montmelard n° 28, p. 19 imprimée (p. 21 du PDF)",
+        "publisher": "Commune de Montmelard",
+        "date": "2023",
+        "locator": "Le bilan date la tournée et décrit les remises ; lecture visuelle de la page illustrant le contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Le Mée-sur-Seine",
+    "code": "77285",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Ville du Mée-sur-Seine",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 67 ans inscrites en mairie",
+    "note": "Le bulletin municipal indique que les élus et bénévoles ont remis les colis de fin d’année à domicile le dimanche 12 décembre 2021. Il décrit le contenu comme des mets ; aucun total de colis n’est publié.",
+    "sources": [
+      {
+        "url": "https://www.lemeesurseine.fr/wp-content/uploads/2022/03/Le-Mee-Actualites-132.pdf#page=2",
+        "title": "Le Mée Actualités n° 132, mars-avril 2022, p. 2",
+        "publisher": "Ville du Mée-sur-Seine",
+        "date": "2022-03",
+        "locator": "Le bulletin précise le dimanche 12 décembre, la remise et la nature alimentaire du colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Julien-sur-Reyssouze",
+    "code": "01367",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Julien-sur-Reyssouze",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 33,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Saint-Julien-sur-Reyssouze",
+    "note": "Le Progrès atteste la distribution par le CCAS le samedi 2 décembre 2023 et indique 33 colis distribués. La légende précise qu’ils contenaient brioche et chocolats.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2023/12/03/trente-trois-colis-distribues-par-l-action-sociale",
+        "title": "Trente-trois colis distribués par l’Action sociale",
+        "publisher": "Le Progrès",
+        "date": "2023-12-03",
+        "locator": "L’article et sa légende confirment l’année, l’organisateur, le total remis et la nature alimentaire."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Sainte-Suzanne",
+    "code": "25526",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Sainte-Suzanne (Doubs)",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans de Sainte-Suzanne dans le Doubs",
+    "note": "Le bulletin du second semestre 2020 rapporte les colis gourmands de produits locaux offerts aux plus de 70 ans la semaine précédant Noël par le CCAS. Les bons d’achat et les paquets mixtes remis en établissement sont décrits à part. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.agglo-montbeliard.fr/fileadmin/mediatheque_sainte-suzanne/Kiosque/Bulletin_Municipal/2020-2026/Bulletin_Ste_Suzanne_2020-2.pdf#page=9",
+        "title": "Bulletin municipal de Sainte-Suzanne, second semestre 2020, p. 9",
+        "publisher": "Commune de Sainte-Suzanne (Doubs)",
+        "date": "2021",
+        "locator": "Le bulletin date l’opération et confirme les colis gourmands offerts, distincts des bons."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bourogne",
+    "code": "90017",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Bourogne",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans de Bourogne",
+    "note": "Le bulletin de janvier 2022 rapporte qu’environ 130 habitants ont reçu un colis gourmand de Noël préparé par trois commerces alimentaires locaux. Les 20 colis offerts au régiment relèvent d’une opération séparée et ne sont pas inclus. Le bulletin ne donne pas de total physique exact des remises aux aînés.",
+    "sources": [
+      {
+        "url": "https://www.bourogne.fr/mb-magazine-06.pdf#page=4",
+        "title": "Bulletin municipal de Bourogne n° 6, janvier 2022, p. 4",
+        "publisher": "Commune de Bourogne",
+        "date": "2022-01",
+        "locator": "L’archive municipale rapporte une remise effective aux anciens et nomme les commerces préparateurs."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

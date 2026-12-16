@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Cliousclat",
+    "code": "26097",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Cliousclat",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Cliousclat",
+    "note": "Le CCAS a commencé la distribution de colis de Noël le 15 décembre 2020. Le reportage précise qu’ils contenaient des produits fermiers. Aucun total final n’est vérifié.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2020/12/16/la-distribution-des-colis-de-noel-a-commence",
+        "title": "La distribution des colis de Noël a commencé",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-16",
+        "locator": "Introduction et légende publiques : distribution commencée par le CCAS et contenu fermier."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Moncel-sur-Seille",
+    "code": "54374",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Moncel-sur-Seille",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 65,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 70 ans et plus",
+    "note": "La mairie et les bénévoles ont distribué 65 colis aux aînés, comprenant notamment des chocolats, des bonbons, de la terrine et des gâteaux salés et sucrés.",
+    "sources": [
+      {
+        "url": "https://mairiedemoncelsurseille.com/wp-content/uploads/2026/03/Gdm-42.pdf#page=2",
+        "title": "Gazette de Moncel-sur-Seille n° 42, quatrième trimestre 2025",
+        "publisher": "Commune de Moncel-sur-Seille",
+        "date": "2026-01",
+        "locator": "PDF p. 2, rubrique « Colis de Noël »."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Sulpice",
+    "code": "01387",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Sulpice",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 21,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "La commission sociale du conseil municipal a distribué 21 colis de Noël en décembre 2025. Les colis contenaient des produits locaux et ont été préparés par la coopérative de Saint-Didier-d’Aussiat.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/culture-loisirs/2025/12/21/les-aines-ont-recu-leur-colis-de-noel",
+        "title": "Les aînés ont reçu leur colis de Noël",
+        "publisher": "Le Progrès",
+        "date": "2025-12-21",
+        "locator": "Reportage : nombre de remises, destinataires et composition alimentaire."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Breuschwickersheim",
+    "code": "67065",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune de Breuschwickersheim",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis",
+    "note": "L’archive municipale de 2021 atteste la distribution des colis des aînés. Le procès-verbal du 22 octobre indique que ces coffrets provenaient de Vinamos, fournisseur de coffrets alimentaires. Pas de total ni de composition détaillée vérifiés.",
+    "sources": [
+      {
+        "url": "https://breuschwickersheim.fr/galeries/evenements-et-manifestations-2021/",
+        "title": "Évènements et manifestations 2021",
+        "publisher": "Commune de Breuschwickersheim",
+        "date": "2021",
+        "locator": "Galerie : distribution. Le procès-verbal du 22 octobre identifie le fournisseur : https://breuschwickersheim.fr/wp-content/uploads/2022/01/CR-CM-du-22-octobre-2021-pour-affichage-et-site.pdf#page=3"
+      }
+    ],
+    "canalRecherche": "Site municipal et compte rendu"
+  },
+  {
+    "city": "Rully",
+    "code": "71378",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Rully",
+    "title": "Colis gourmands de printemps des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans",
+    "note": "Le magazine municipal revient sur la tournée du CCAS à la Quasimodo 2022. Les colis préparés avec l’épicerie du village contenaient notamment chocolat, panettone, dattes et anis. Le nombre remis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://mairie-rully.fr/wp-content/uploads/2022/07/VFinale_Rully-Mag-juillet-BasseDef.pdf#page=13",
+        "title": "Rully Mag, juillet 2022",
+        "publisher": "Commune de Rully",
+        "date": "2022-07",
+        "locator": "Page 13 : bilan de la tournée de printemps, produits et épicerie."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

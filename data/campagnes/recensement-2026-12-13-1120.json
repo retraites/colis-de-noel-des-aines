@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Arzal",
+    "code": "56004",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS d’Arzal",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans absents du repas",
+    "note": "Le CCAS et les enfants du conseil municipal ont remis les colis en décembre 2025. Les 134 convives du repas des aînés du 7 novembre sont distincts. Pas de quantité ni de détail de contenu pour cette édition.",
+    "sources": [
+      {
+        "url": "https://www.arzal.bzh/wp-content/uploads/2026/01/BAT-Valide.pdf#page=9",
+        "title": "Bulletin municipal d’Arzal, janvier 2026",
+        "publisher": "Commune d’Arzal",
+        "date": "2026-01",
+        "locator": "p. 9, rubriques Repas du CCAS et CME ; distribution corroborée par la page CCAS"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Arzal",
+    "code": "56004",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS d’Arzal",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans qui le souhaitent",
+    "note": "La commune confirme que 81 personnes ont reçu un colis en décembre 2022. Ce chiffre est conservé comme nombre de bénéficiaires. La source n’isole pas par ailleurs un total de colis ni la composition de cette édition.",
+    "sources": [
+      {
+        "url": "https://www.arzal.bzh/citoyenne/cohesion-sociale-solidarite/ccas/",
+        "title": "CCAS d’Arzal, Distribution des colis de Noël",
+        "publisher": "Commune d’Arzal",
+        "date": null,
+        "locator": "Rubrique décembre 2022 : remise confirmée à 81 personnes"
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Vouneuil-sur-Vienne",
+    "code": "86298",
+    "dept": "86",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Vouneuil-sur-Vienne",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 171,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus inscrits sur les listes électorales",
+    "note": "L’équipe municipale a remis 70 colis aux couples et 101 aux personnes seules, soit 171 colis de produits locaux. Les douceurs distribuées aux résidents de l’EHPAD et l’opération de la banque alimentaire sont distinctes.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/22309/2026/maquette_2_26_-_v4.pdf#page=8",
+        "title": "Bulletin municipal de février 2026",
+        "publisher": "Commune de Vouneuil-sur-Vienne",
+        "date": "2026-02",
+        "locator": "pp. 14–15, PDF p. 8, Distribution des colis de Noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Vaulx-en-Velin",
+    "code": "69256",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville de Vaulx-en-Velin",
+    "title": "Colis gourmands de fin d’année remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 2900,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le journal municipal indique près de 2 900 colis remis dans six points. Les bénéficiaires choisissaient entre les versions saveur et terroir. Le total est approximatif, distinct de la prévision 2026.",
+    "sources": [
+      {
+        "url": "https://vaulx-en-velin.net/wp-content/uploads/2025/12/vaulx-en-velin-journal-vmag-17-decembre-2025-numero-333.pdf#page=2",
+        "title": "Vaulx-en-Velin Journal n°333",
+        "publisher": "Ville de Vaulx-en-Velin",
+        "date": "2025-12-17",
+        "locator": "p. 2, La Ville gâte ses aînés, bilan des remises"
+      }
+    ],
+    "canalRecherche": "journal municipal"
+  },
+  {
+    "city": "Saint-Cergues",
+    "code": "74229",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Cergues",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 141,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits de la commune",
+    "note": "Le bilan de presse dénombre 46 colis doubles remis et 95 colis simples, soit 141 colis retirés en mairie. Les 143 correspondent aux inscriptions, pas au nombre de colis remis.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2025/12/14/143-aines-ont-profite-du-colis-de-noel",
+        "title": "143 aînés ont profité du colis de Noël",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-14",
+        "locator": "Article : 46 colis doubles et 95 simples reçus"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

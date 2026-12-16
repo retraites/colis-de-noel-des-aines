@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Gevry",
+    "code": "39252",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Gevry, commission Seniors",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus n’ayant pas participé au repas du 11 novembre",
+    "note": "Le reportage de décembre 2021 confirme que les membres de la commission municipale ont livré des colis gourmands le 21 décembre. Aucun décompte repris.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/culture-loisirs/2021/12/22/les-colis-de-noel-ont-ete-distribues",
+        "title": "Les colis de Noël ont été distribués",
+        "publisher": "Le Progrès",
+        "date": null,
+        "locator": "Remise municipale à domicile aux aînés le 21 décembre 2021."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Boeil-Bezing",
+    "code": "64133",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Boeil-Bezing",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2004,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 85,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 70 ans et plus",
+    "note": "Le bulletin municipal compte 85 paniers remis le 11 décembre ; il mentionne séparément une cinquantaine de convives au repas.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/50315b7409991d4d6353c3518ec603b7",
+        "title": "Bulletin municipal 2004, Colis de Noël et repas",
+        "publisher": "Mairie de Boeil-Bezing",
+        "date": null,
+        "locator": "Un compte rendu municipal atteste la distribution de 85 paniers garnis le samedi 11 décembre 2004."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Montmelard",
+    "code": "71316",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CIAS du territoire de Montmelard",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Montmelard",
+    "note": "Le conseil municipal confirme les remises des 13 et 14 décembre 2024. Les colis provenaient de La Boisette et d’achats complémentaires en supermarché.",
+    "sources": [
+      {
+        "url": "https://www.montmelard.fr/uploads/montmelard/compte%20rendu/PV%20CONSEIL%20MUNICIPAL%20DU%2017-12-2024.pdf#page=6",
+        "title": "Procès-verbal du conseil municipal du 17 décembre 2024",
+        "publisher": "Mairie de Montmelard",
+        "date": "2024-12-17",
+        "locator": "Page 6 : le procès-verbal confirme que les colis du CIAS ont bien été distribués aux aînés."
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Montmelard",
+    "code": "71316",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CIAS du territoire de Montmelard",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de la commune âgées de plus de 75 ans",
+    "note": "Le bulletin communal fait état de livraisons par le CIAS à Montmelard et détaille les commerçants fournisseurs.",
+    "sources": [
+      {
+        "url": "https://www.montmelard.fr/uploads/montmelard/documents/bulletin-municipal/Bulletin%20municipal%202025.pdf#page=25",
+        "title": "Bulletin municipal 2025, rubrique CIAS",
+        "publisher": "Mairie de Montmelard",
+        "date": null,
+        "locator": "Page 25 : remise par le CIAS de colis contenant notamment des produits alimentaires."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "La Chaussée-sur-Marne",
+    "code": "51141",
+    "dept": "51",
+    "region": "Grand Est",
+    "org": "Commune de La Chaussée-sur-Marne",
+    "title": "Colis de douceurs des aînés empêchés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés trop âgés pour se déplacer",
+    "note": "Le bulletin communal rapporte que les aînés empêchés ont reçu un colis de douceurs. La participation des villages voisins au repas ne permet pas de leur attribuer les remises.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/e8b66fab4343a301f6c32a3f4fd303ff",
+        "title": "Bulletin municipal de décembre 2023, rubrique Repas des aînés",
+        "publisher": "Mairie de La Chaussée-sur-Marne",
+        "date": "2023-12",
+        "locator": "Page 9 : le bulletin distingue la remise du colis de douceurs du repas en salle."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

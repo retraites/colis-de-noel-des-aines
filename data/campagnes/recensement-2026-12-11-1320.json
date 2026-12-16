@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Villegusien-le-Lac",
+    "code": "52529",
+    "dept": "52",
+    "region": "Grand Est",
+    "org": "Commune de Villegusien-le-Lac",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus de la commune nouvelle",
+    "note": "Le conseil municipal rapporte des remerciements après la livraison des colis gourmands, en remplacement du repas annulé. Aucun total de colis.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/c9e3c8c460bfa700cb0c36b07a89f734",
+        "title": "Conseil municipal du 16 décembre 2020, questions diverses",
+        "publisher": "Commune de Villegusien-le-Lac",
+        "date": "2020-12-16",
+        "locator": "Le PV municipal indique que les colis gourmands avaient déjà été livrés."
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Fillières",
+    "code": "54194",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Fillières",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2013,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 71,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Fillières",
+    "note": "Le maire confirme 71 colis effectivement distribués. Le compte rendu décrit des produits lorrains, dont terrines, foie gras et financiers.",
+    "sources": [
+      {
+        "url": "https://www.fillieres.fr/articles.php?lng=fr&pg=4903",
+        "title": "Noël avant l’heure pour les anciens, décembre 2013",
+        "publisher": "Commune de Fillières (reprise du Républicain lorrain)",
+        "date": "2013-12",
+        "locator": "Compte rendu avec nombre de remises et composition, reproduit sur le site communal."
+      }
+    ],
+    "canalRecherche": "presse reprise par la commune"
+  },
+  {
+    "city": "Villeneuve-lès-Maguelone",
+    "code": "34337",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "CCAS de Villeneuve-lès-Maguelone",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 692,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Remise du 9 décembre : 327 colis couples et 365 individuels. Le bilan décrit un panier avec une bouteille de vin. Opération distincte des 24 colis d’urgence.",
+    "sources": [
+      {
+        "url": "https://www.villeneuvelesmaguelone.fr/wp-content/uploads/2024/03/2024DCC09-publi.pdf#page=21",
+        "title": "Rapport d’activité 2023 du CCAS, p. 21",
+        "publisher": "Commune de Villeneuve-lès-Maguelone",
+        "date": "2024-03",
+        "locator": "Remise du 9 décembre 2023, total distribué et nature du colis."
+      }
+    ],
+    "canalRecherche": "rapport CCAS"
+  },
+  {
+    "city": "Villeneuve-lès-Maguelone",
+    "code": "34337",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "CCAS de Villeneuve-lès-Maguelone",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 724,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Remise du 7 décembre : 339 colis couples et 385 individuels. Le bilan précise qu’une bouteille de vin achetée chez un commerçant local accompagnait chaque colis. Opération distincte des 17 colis d’urgence.",
+    "sources": [
+      {
+        "url": "https://www.villeneuvelesmaguelone.fr/wp-content/uploads/2025/03/PV-CA1-06-03-2025.pdf#page=26",
+        "title": "Bilan 2024 du CCAS, PV du 6 mars 2025, p. 26",
+        "publisher": "Commune de Villeneuve-lès-Maguelone",
+        "date": "2025-03-06",
+        "locator": "Remise du 7 décembre 2024, total distribué et nature du colis."
+      }
+    ],
+    "canalRecherche": "rapport CCAS"
+  }
+]

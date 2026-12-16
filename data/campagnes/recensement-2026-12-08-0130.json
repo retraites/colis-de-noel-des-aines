@@ -1,0 +1,343 @@
+[
+  {
+    "city": "Lempire",
+    "code": "02417",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "Commune de Lempire",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 34,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 60 ans et plus",
+    "note": "34 aînés ont chacun reçu leur colis à domicile, composé de 12 produits alimentaires.",
+    "sources": [
+      {
+        "url": "https://www.lempire.fr/wp-content/uploads/2019/08/Gazette-37.pdf#page=38",
+        "title": "Gazette nº 37, p. 38",
+        "publisher": "Commune de Lempire",
+        "date": null,
+        "locator": "Le bulletin indique la remise à domicile du colis à chacun des 34 aînés et en décrit la composition."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lempire",
+    "code": "02417",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "Commune de Lempire",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Tournée à domicile le 22 décembre 2023 ; 30 bénéficiaires mentionnés, sans décompte séparé des unités.",
+    "sources": [
+      {
+        "url": "https://www.lempire.fr/wp-content/uploads/2024/08/Gazette-47.pdf#page=42",
+        "title": "Gazette nº 47, p. 42",
+        "publisher": "Commune de Lempire",
+        "date": null,
+        "locator": "Compte rendu municipal daté et composition gourmande illustrée."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lempire",
+    "code": "02417",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "Commune de Lempire",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Produits frais et festifs remis à domicile le 20 décembre 2024. Le bulletin recense 30 bénéficiaires, pas de décompte distinct des unités.",
+    "sources": [
+      {
+        "url": "https://www.lempire.fr/wp-content/uploads/2025/08/Gazette-49.pdf#page=31",
+        "title": "Gazette nº 49, p. 10 et 31",
+        "publisher": "Commune de Lempire",
+        "date": null,
+        "locator": "Le bilan et le calendrier rétrospectif attestent les remises ; le bulletin décrit un colis festif."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Boves",
+    "code": "80131",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS de Boves",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 215,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "62 colis pour les couples et 153 colis individuels distribués au moment du bilan du 11 décembre ; 17 restant à remettre ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/fb7baaa81736d9b625d817530fa56591",
+        "title": "Procès-verbal du conseil municipal du 11 décembre 2025",
+        "publisher": "Commune de Boves",
+        "date": "2025-12-11",
+        "locator": "Le procès-verbal distingue les colis effectivement remis des unités encore disponibles et mentionne la nature alimentaire de l’opération."
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Châtelus-Malvaleix",
+    "code": "23057",
+    "dept": "23",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Châtelus-Malvaleix",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 31,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "31 colis alimentaires locaux remis la semaine précédant Noël : 24 colis individuels et 7 pour des couples.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/files/news/attachments/665/202421162657963818_bulletin-janvier-2024.pdf#page=16",
+        "title": "Bulletin de janvier 2024, p. 16 et Journal municipal 2024, p. 20",
+        "publisher": "Commune de Châtelus-Malvaleix",
+        "date": null,
+        "locator": "Le bulletin municipal de janvier compte 31 remises ; le journal municipal 2024 décrit les produits alimentaires achetés chez les commerces de la commune."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Châtelus-Malvaleix",
+    "code": "23057",
+    "dept": "23",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Châtelus-Malvaleix",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 44,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les colis étaient composés de produits achetés dans les commerces de la commune. Le bilan municipal de novembre 2025 indique que 44 colis avaient été distribués l’année précédente.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/68aec38a9c252a429a1893796f9ead0f",
+        "title": "Procès-verbal municipal du 26 novembre 2025 et Les 4 Cadrans, avril 2025",
+        "publisher": "Commune de Châtelus-Malvaleix",
+        "date": "2025-11-26",
+        "locator": "Le procès-verbal revient sur les 44 remises de 2024 ; le journal municipal d’avril 2025 confirme les colis gourmands de Noël 2024."
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Bacouel-sur-Selle",
+    "code": "80050",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "Commune de Bacouël-sur-Selle",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Tournée à domicile du 8 décembre 2020, sans quantité publiée.",
+    "sources": [
+      {
+        "url": "https://www.bacouel-sur-selle.fr/colis-des-aines-2020/",
+        "title": "Colis des aînés 2020",
+        "publisher": "Commune de Bacouël-sur-Selle",
+        "date": "2025-12-01",
+        "locator": "Le compte rendu republié en 2025 date la distribution du 8 décembre 2020 et précise qu’il s’agissait de colis gourmands remis à domicile."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Bacouel-sur-Selle",
+    "code": "80050",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "Commune de Bacouël-sur-Selle",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remis à domicile le 13 décembre 2023 ; panier gourmand complété par une bouteille pour les couples éligibles.",
+    "sources": [
+      {
+        "url": "https://www.bacouel-sur-selle.fr/colis-de-noel-2023/",
+        "title": "Colis de Noël 2023",
+        "publisher": "Commune de Bacouël-sur-Selle",
+        "date": "2024-01-14",
+        "locator": "Le compte rendu municipal décrit une remise effective au domicile des aînés et précise la composition."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Bacouel-sur-Selle",
+    "code": "80050",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "Commune de Bacouël-sur-Selle",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 101,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus",
+    "note": "101 colis de produits locaux remis à domicile le 18 décembre : 56 pour des personnes seules et 45 colis pour des couples.",
+    "sources": [
+      {
+        "url": "https://www.bacouel-sur-selle.fr/le-colis-des-aines-2024/",
+        "title": "Le colis des aînés 2024",
+        "publisher": "Commune de Bacouël-sur-Selle",
+        "date": "2025-01-07",
+        "locator": "Le bilan confirme 56 colis pour les personnes seules et 45 pour les couples, sans confondre colis et personnes."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Bacouel-sur-Selle",
+    "code": "80050",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "Commune de Bacouël-sur-Selle",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 100,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "Plus de 100 colis simples et doubles, contenant des denrées de producteurs locaux, remis à partir du 19 décembre.",
+    "sources": [
+      {
+        "url": "https://www.bacouel-sur-selle.fr/colis-des-aines-2025/",
+        "title": "Colis des aînés 2025",
+        "publisher": "Commune de Bacouël-sur-Selle",
+        "date": "2026-01-05",
+        "locator": "Bilan municipal : plus de 100 unités effectivement remises pour Noël 2025."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Cayeux-sur-Mer",
+    "code": "80182",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "Ville et CCAS de Cayeux-sur-Mer",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remise attestée le 8 décembre 2021. Une comparaison en 2022 mentionne 700 pour 2021 sans distinguer le volume préparé et celui effectivement remis.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/5f034f93e39dfd87d1e77d75fc2c92c0",
+        "title": "Compte rendu du conseil municipal du 9 décembre 2021",
+        "publisher": "Ville de Cayeux-sur-Mer",
+        "date": "2021-12-09",
+        "locator": "Le compte rendu évoque la distribution de la veille. Le site municipal décrit le colis gourmand offert par le CCAS et la commune chaque année."
+      }
+    ],
+    "canalRecherche": "compte rendu municipal"
+  }
+]

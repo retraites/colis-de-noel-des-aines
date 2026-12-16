@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Pédernec",
+    "code": "22164",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune et CCAS de Pédernec",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 120,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans.",
+    "note": "Le CCAS et les élus ont remis à domicile 120 colis, dont 34 pour des couples. Chocolats, pâté, crêpes et café figuraient dans les colis.",
+    "sources": [
+      {
+        "url": "https://www.pedernec.fr/images/BM-pdf/Bulletin-Mars-2016-N-62.pdf#page=4",
+        "title": "Bulletin municipal de Pédernec n° 62, mars 2016 : Colis de Noël",
+        "publisher": "Commune de Pédernec",
+        "date": null,
+        "locator": "P. 4 : distribution avant Noël ; 34 colis pour les couples et 86 individuels."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Pédernec",
+    "code": "22164",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune et CCAS de Pédernec",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 135,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus.",
+    "note": "Les élus et le CCAS ont distribué 135 colis de produits locaux à domicile le 20 décembre 2014. Les couples ont reçu un colis plus garni, et non deux.",
+    "sources": [
+      {
+        "url": "https://www.pedernec.fr/images/BM-pdf/Bulletin-Mars-2015-59.pdf#page=2",
+        "title": "Bulletin municipal de Pédernec n° 59, mars 2015 : Colis de Noël à nos aînés",
+        "publisher": "Commune de Pédernec",
+        "date": null,
+        "locator": "P. 2 : compte rendu du 20 décembre, livraison des 135 colis de produits locaux."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Lespesses",
+    "code": "62500",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Lespesses",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 57,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans.",
+    "note": "Les élus ont remis 57 colis aux aînés dans les jours précédant Noël 2014. Ils contenaient notamment du foie gras, une brioche et du champagne.",
+    "sources": [
+      {
+        "url": "https://lespesses62.fr/wp-content/uploads/2015/02/bulletin_n-31.pdf#page=8",
+        "title": "Bulletin d’information de Lespesses n° 31, janvier 2015 : Colis de Noël",
+        "publisher": "Commune de Lespesses",
+        "date": null,
+        "locator": "PDF p. 8 : bilan de la tournée et composition."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Vaux-sur-Seine",
+    "code": "78638",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS de Vaux-sur-Seine",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2005,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 70,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bulletin d’hiver 2006 atteste la remise de 70 colis alimentaires à la fin de 2005, dont 20 pour des couples. Le contenu comprenait notamment du foie gras, une terrine de caille, de la dinde aux marrons et des douceurs.",
+    "sources": [
+      {
+        "url": "https://www.vauxsurseine.fr/wp-content/uploads/2018/06/VauxMag34hiver06.pdf#page=22",
+        "title": "Vaux magazine n° 34, hiver 2006 : Colis des Anciens",
+        "publisher": "Commune de Vaux-sur-Seine",
+        "date": null,
+        "locator": "P. 22 (bilan saison 2005, voir aussi les vœux pour 2006 en couverture) : 50 colis individuels et 20 pour les couples."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

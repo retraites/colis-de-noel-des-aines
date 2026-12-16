@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Ablon",
+    "code": "14001",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune d’Ablon",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 121,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Ablon nés avant le 31 décembre 1953",
+    "note": "Le 16 décembre 2023, les équipes municipales se sont réparti 121 colis et ont rendu visite à autant de foyers. Les colis contenaient notamment biscuits, chocolats, café, apéritif et plats préparés.",
+    "sources": [
+      {
+        "url": "https://www.ablon.fr/distribution-du-colis-de-noel-2023/",
+        "title": "Distribution du colis de Noël 2023",
+        "publisher": "Commune d’Ablon",
+        "date": "2023-12",
+        "locator": "Le compte rendu municipal dénombre les colis lors de la tournée et décrit le contenu gourmand."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Razac-sur-l'Isle",
+    "code": "24350",
+    "dept": "24",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Razac-sur-l’Isle",
+    "title": "Colis de Noël gourmands des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans inscrits sur les listes électorales communales",
+    "note": "Le bulletin municipal de janvier 2026 confirme que la mairie a distribué les colis de Noël aux aînés de la commune répondant aux critères. Il décrit notamment des douceurs, sans indiquer le nombre de colis remis.",
+    "sources": [
+      {
+        "url": "https://razacsurlisle.fr/files/2025/12/Copie-de-n%C2%B027-6-2.pdf#page=3",
+        "title": "Le Razacois n°27, janvier 2026, p. 3",
+        "publisher": "Commune de Razac-sur-l’Isle",
+        "date": "2026-01",
+        "locator": "La rétrospective communale confirme la distribution à Noël 2025 et décrit le contenu."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Villers-Cotterêts",
+    "code": "02810",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Villers-Cotterêts et commune",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 398,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Villers-Cotterêts",
+    "note": "Le CCAS a distribué 267 colis pour une personne et 131 pour deux personnes, soit 398 colis remis. L’édition contient des douceurs. Les 54 colis prévus pour la maison de retraite Le Grand Bosquet ne sont pas inclus faute de bilan de remise.",
+    "sources": [
+      {
+        "url": "https://www.mairie-villerscotterets.fr/wp-content/uploads/2026/01/Villers-Infos-N%C2%B044-web.pdf#page=12",
+        "title": "Villers Infos n°44, janvier–mars 2026, p. 12",
+        "publisher": "Commune de Villers-Cotterêts",
+        "date": "2026-01",
+        "locator": "Le magazine municipal rapporte les remises du 12 décembre 2025 et distingue ces lots des 54 colis seulement prévus."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Montaigu-Vendée",
+    "code": "85146",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "Commune de Montaigu-Vendée et CCAS",
+    "title": "Colis de janvier des aînés de Saint-Georges-de-Montaigu",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 350,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus de la commune déléguée",
+    "note": "Le 12 janvier 2021, 350 colis de produits locaux ont été distribués en drive pour remplacer le goûter des aînés. Il s’agit du secteur de Saint-Georges-de-Montaigu, pas d’un total pour l’ensemble de Montaigu-Vendée.",
+    "sources": [
+      {
+        "url": "https://www.montaigu-vendee.com/wp-content/uploads/sites/2/2021/03/magazine-mars-2021-Mon-Mag-Ma-Ville-4-printemps-2021-montaigu-vendee.pdf#page=30",
+        "title": "Mon Mag Ma Ville n°4, printemps 2021, p. 30",
+        "publisher": "Commune de Montaigu-Vendée",
+        "date": "2021-03",
+        "locator": "Article de la rubrique Saint-Georges-de-Montaigu, avant la rubrique Saint-Hilaire-de-Loulay."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Montaigu-Vendée",
+    "code": "85146",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "Élus de la commune déléguée de Saint-Hilaire-de-Loulay, Montaigu-Vendée",
+    "title": "Coffrets gourmands de Noël des aînés de Saint-Hilaire-de-Loulay",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 353,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune déléguée de Saint-Hilaire-de-Loulay",
+    "note": "Les élus ont offert 353 coffrets de gourmandises loulaysiennes après l’annulation du goûter d’octobre 2020. Les colis étaient accompagnés de réalisations des écoliers pour Noël et les vœux de 2021. Aucun total pour l’ensemble de Montaigu-Vendée n’est déduit.",
+    "sources": [
+      {
+        "url": "https://www.montaigu-vendee.com/wp-content/uploads/sites/2/2021/03/magazine-mars-2021-Mon-Mag-Ma-Ville-4-printemps-2021-montaigu-vendee.pdf#page=31",
+        "title": "Mon Mag Ma Ville n°4, printemps 2021, p. 31",
+        "publisher": "Commune de Montaigu-Vendée",
+        "date": "2021-03",
+        "locator": "La rubrique Saint-Hilaire-de-Loulay dénombre 353 coffrets effectivement offerts pour Noël, événement distinct du drive de Saint-Georges."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Vennecy",
+    "code": "45333",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Vennecy",
+    "title": "Colis gourmands des aînés absents du repas communal",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Vennecy qui n’ont pas pu assister au repas",
+    "note": "Le bulletin municipal 2024 revient sur le repas du 19 novembre 2023 et sur les colis gourmands remis par les élus aux absents. Aucune quantité de colis n’est indiquée ; la centaine de personnes concerne le repas.",
+    "sources": [
+      {
+        "url": "https://www.vennecy.fr/sites/default/files/media/document/2024-02/BULLETIN%20MUNICIPAL%202024.pdf#page=18",
+        "title": "Bulletin municipal 2024, p. 18",
+        "publisher": "Commune de Vennecy",
+        "date": "2024-02",
+        "locator": "Le bulletin confirme la distribution par les élus, distincte du repas de novembre."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Geneuille",
+    "code": "25265",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Geneuille",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 118,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Geneuille",
+    "note": "Le bulletin rétrospectif indique 118 colis gourmands distribués pour l’édition de 2023. Les 77 bons repas constituent une option distincte et ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://def773hwqc19t.cloudfront.net/website/uploads/3111/2023/bca_2023.pdf#page=14",
+        "title": "Bulletin communal annuel 2023, rubrique Séniors & Solidarité, p. 13",
+        "publisher": "Commune de Geneuille",
+        "date": "2023",
+        "locator": "Le bulletin distingue les 118 remises des bons repas et du repas relatif à l’édition précédente."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Mondeville",
+    "code": "14437",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune de Mondeville",
+    "title": "Colis gourmands de Noël de produits locaux aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 904,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Mondeville (Calvados)",
+    "note": "Le 16 janvier 2021, les élus ont distribué 904 colis à 1 251 aînés, en remplacement du repas de Noël. Les produits venaient du Calvados et de la Manche et les bénévoles de la Coop 5 pour 100 ont assemblé les colis.",
+    "sources": [
+      {
+        "url": "https://www.mondeville.fr/wp-content/uploads/2021/06/200x280_MagMondeville143_ISSUU.pdf#page=4",
+        "title": "Magazine municipal n° 143, hiver 2021, pp. 4–5",
+        "publisher": "Commune de Mondeville",
+        "date": "2021",
+        "locator": "Le magazine précise la date de remise, le nombre de paniers et le nombre distinct de bénéficiaires."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Étienne-de-Chomeil",
+    "code": "15185",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Étienne-de-Chomeil",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Saint-Étienne-de-Chomeil",
+    "note": "Le bulletin confirme une distribution par le CCAS en remplacement du repas de Noël annulé en 2020. Aucun décompte de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.saint-etienne-de-chomeil.fr/userfile/fichier-telechargement/1621432848-2020-Les-nouvelles-de-St-Etienne.pdf#page=2",
+        "title": "Les Nouvelles de Saint-Étienne, p. 2",
+        "publisher": "Commune de Saint-Étienne-de-Chomeil",
+        "date": null,
+        "locator": "Le récit municipal présente les remises comme effectuées, pas comme une simple intention."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lescar",
+    "code": "64335",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Lescar",
+    "title": "Colis gourmands des aînés à l’occasion du repas de janvier",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Lescar empêchés d’assister au repas du 14 janvier",
+    "note": "Les élus ont remis des colis gourmands offerts par la ville lors de permanences ou à domicile à ceux qui ne pouvaient venir au repas de janvier 2023. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.lescar.fr/fileadmin/medias/Publications/MIL_070_janvier_fevrier_2023.pdf#page=9",
+        "title": "Le Mensuel d’information lescarien n° 70, janvier–février 2023, p. 9",
+        "publisher": "Commune de Lescar",
+        "date": "2023-02",
+        "locator": "Le bulletin confirme les deux modalités effectives de remise et la nature gourmande."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

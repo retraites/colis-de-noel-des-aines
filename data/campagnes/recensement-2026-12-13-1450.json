@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Diesen",
+    "code": "57765",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune de Diesen",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les jeunes du conseil municipal ont remis des colis garnis principalement de produits régionaux et locaux. Pas de total établi.",
+    "sources": [
+      {
+        "url": "https://www.mairiediesen.com/media/diesen_infos_numero_3_2023_compressed__002899900_0906_11012024.pdf#page=25",
+        "title": "Diesen Infos n°3, édition 2023",
+        "publisher": "Commune de Diesen",
+        "date": "2024-01",
+        "locator": "p. 25, Compte rendu de la distribution"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Argenteuil",
+    "code": "95018",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Ville et CCAS d’Argenteuil",
+    "title": "Corbeilles gourmandes remises à domicile",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Argenteuillais de plus de 65 ans inscrits auprès du CCAS",
+    "note": "La tournée s’est poursuivie jusqu’au 23 décembre 2020 auprès de plus de 5 000 Argenteuillais. Ce chiffre est celui des personnes et ne constitue pas un décompte séparé des corbeilles.",
+    "sources": [
+      {
+        "url": "https://www.argenteuil.fr/sites/default/files/media/downloads/argenteuil-en-seine-ma-ville-ndeg21-janvier-2021.pdf#page=4",
+        "title": "Argenteuil Ma Ville n°21, janvier 2021",
+        "publisher": "Ville d’Argenteuil",
+        "date": "2021-01",
+        "locator": "p. 4, Retours sur"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Argenteuil",
+    "code": "95018",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "CCAS d’Argenteuil",
+    "title": "Corbeilles gourmandes remises aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 65 ans inscrits ; le dispositif concerne aussi les résidents en EHPAD",
+    "note": "Les premières remises sont attestées en décembre 2022. Le 13 décembre est la fin prévue des distributions et non une date de bilan final. Pas de quantité.",
+    "sources": [
+      {
+        "url": "https://www.argenteuil.fr/sites/default/files/media/downloads/maquette_mag42_web.pdf#page=5",
+        "title": "Argenteuil Ma Ville n°42, décembre 2022",
+        "publisher": "Ville d’Argenteuil",
+        "date": "2022-12",
+        "locator": "p. 5, Noël avant l’heure"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Argenteuil",
+    "code": "95018",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Ville d’Argenteuil",
+    "title": "Corbeilles gourmandes des fêtes remises aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "Le conseil du 13 décembre évoque les distributions parmi les événements des dernières semaines. Aucun total ni détail du contenu.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/d11eb7774b7087b2e72788df8c92aacc",
+        "title": "Procès-verbal du conseil municipal du 13 décembre 2023",
+        "publisher": "Ville d’Argenteuil",
+        "date": "2023-12-13",
+        "locator": "Interventions liminaires, événements des dernières semaines"
+      }
+    ],
+    "canalRecherche": "PV municipal"
+  }
+]

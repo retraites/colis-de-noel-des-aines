@@ -1,0 +1,8 @@
+node_modules
+out
+work
+prive
+.git
+.env*
+**/*.sqlite*
+**/*redaction*.json

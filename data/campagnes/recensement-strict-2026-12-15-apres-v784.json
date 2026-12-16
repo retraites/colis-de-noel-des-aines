@@ -1,0 +1,33 @@
+[
+  {
+    "city": "Leyr",
+    "code": "54315",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "CCAS de Leyr",
+    "title": "Coffrets gourmands de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 118,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 70 ans et plus.",
+    "note": "Le bulletin municipal de février 2022 confirme que le CCAS a remis 118 coffrets gourmands lors de sa tournée de Noël 2021. Le corps du texte indique le samedi 11 décembre, malgré la mention de novembre dans l’intertitre. Le bulletin ne détaille pas le contenu des coffrets ; le menu de la cantine concerne une autre opération.",
+    "sources": [
+      {
+        "url": "https://www.leyr.fr/data/uploads/pdf/petit_leyrois_3.pdf#page=8",
+        "title": "Le Petit Leyrois n° 3, février 2022, p. 8",
+        "publisher": "Commune de Leyr",
+        "date": null,
+        "locator": "Page 8, retour sur la tournée du CCAS et les colis de Noël."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

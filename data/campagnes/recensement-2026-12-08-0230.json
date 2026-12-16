@@ -1,0 +1,250 @@
+[
+  {
+    "city": "Bermerain",
+    "code": "59069",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Bermerain",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Remise le 21 décembre à la salle des fêtes. Le bulletin montre les produits alimentaires du colis, sans indiquer le nombre remis.",
+    "sources": [
+      {
+        "url": "https://bermerainmairie.fr/wp-content/uploads/sites/216/2023/07/BM-2022.pdf#page=13",
+        "title": "L’Écho bermerinois, rétrospective 2022, p. 13",
+        "publisher": "Commune de Bermerain",
+        "date": null,
+        "locator": "Le compte rendu situe la remise et montre les denrées."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bermerain",
+    "code": "59069",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Bermerain",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Remise lors d’un moment convivial à la salle des fêtes. Le bilan décrit les denrées mais n’indique pas de nombre.",
+    "sources": [
+      {
+        "url": "https://bermerainmairie.fr/wp-content/uploads/sites/216/2024/02/BM-retrospective-2023-web.pdf#page=18",
+        "title": "L’Écho bermerinois, rétrospective 2023, p. 18",
+        "publisher": "Commune de Bermerain",
+        "date": null,
+        "locator": "Le bulletin municipal décrit la remise effective de colis de denrées."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bermerain",
+    "code": "59069",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Bermerain",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Les colis de denrées ont été remis le mercredi 18 décembre. Aucun nombre n’est donné.",
+    "sources": [
+      {
+        "url": "https://bermerainmairie.fr/wp-content/uploads/sites/216/2025/02/BM-2024.pdf#page=12",
+        "title": "L’Écho bermerinois, rétrospective 2024, Noël",
+        "publisher": "Commune de Bermerain",
+        "date": null,
+        "locator": "Le compte rendu municipal confirme la distribution et sa nature alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Raillencourt-Sainte-Olle",
+    "code": "59488",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Raillencourt-Sainte-Olle",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 405,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "405 coffrets garnis simples ou doubles remis à domicile les 10 et 11 décembre par les élus et le CCAS.",
+    "sources": [
+      {
+        "url": "https://www.raillencourt.fr/wp-content/uploads/2021/01/flash-janvier-2021-web.pdf#page=5",
+        "title": "RSO Infos de janvier 2021, distribution de 405 colis de Noël",
+        "publisher": "Commune de Raillencourt-Sainte-Olle",
+        "date": null,
+        "locator": "Le titre donne le total de 405 ; le texte décrit la tournée et les coffrets garnis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Raillencourt-Sainte-Olle",
+    "code": "59488",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Raillencourt-Sainte-Olle",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 400,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 65 ans",
+    "note": "Plus de 400 colis gourmands, avec des retraits complémentaires à la mairie après les permanences du 14 décembre.",
+    "sources": [
+      {
+        "url": "https://www.raillencourt.fr/wp-content/uploads/2023/02/flash-fevrier-2023-1.pdf#page=4",
+        "title": "Flash de février 2023, p. 4",
+        "publisher": "Commune de Raillencourt-Sainte-Olle",
+        "date": null,
+        "locator": "Le bilan confirme une distribution, puis le retrait à la mairie de nombreux colis restant."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Raillencourt-Sainte-Olle",
+    "code": "59488",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Raillencourt-Sainte-Olle",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 420,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Le bilan dénombre 172 coffrets gourmands pour les couples et 248 coffrets individuels, soit 420 unités.",
+    "sources": [
+      {
+        "url": "https://www.raillencourt.fr/wp-content/uploads/2024/01/RSO-INFOS-janvier-2024.pdf#page=9",
+        "title": "RSO Infos de janvier 2024, p. 9",
+        "publisher": "Commune de Raillencourt-Sainte-Olle",
+        "date": null,
+        "locator": "Le bilan dénombre explicitement les deux formats de coffrets distribués."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Raillencourt-Sainte-Olle",
+    "code": "59488",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Raillencourt-Sainte-Olle",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 415,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Le bilan dénombre 232 coffrets pour les couples et 183 colis individuels, soit 415 unités.",
+    "sources": [
+      {
+        "url": "https://www.raillencourt.fr/wp-content/uploads/2025/08/RSO-INFOS-Fevrier-25.pdf#page=6",
+        "title": "RSO Infos de février 2025, Le Noël dans la commune",
+        "publisher": "Commune de Raillencourt-Sainte-Olle",
+        "date": null,
+        "locator": "La mairie confirme que le CCAS a fait distribuer les deux formats de coffrets gourmands."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Raillencourt-Sainte-Olle",
+    "code": "59488",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Raillencourt-Sainte-Olle",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Des valisettes de gourmandises salées et sucrées ont été distribuées. La mairie annonce 410 en tout mais les deux chiffres de ventilation cités donnent 418 ; pas de total retenu.",
+    "sources": [
+      {
+        "url": "https://www.raillencourt.fr/boites-et-colis-de-noel/",
+        "title": "Boîtes et colis de Noël",
+        "publisher": "Commune de Raillencourt-Sainte-Olle",
+        "date": "2025-12-20",
+        "locator": "Le compte rendu confirme la remise effective et le contenu malgré un total incohérent."
+      }
+    ],
+    "canalRecherche": "compte rendu municipal"
+  }
+]

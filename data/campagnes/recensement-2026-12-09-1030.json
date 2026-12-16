@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Courcelles",
+    "code": "90027",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Courcelles (Territoire de Belfort)",
+    "title": "Paniers garnis des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 18,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 65 ans ayant choisi le panier",
+    "note": "Le reportage confirme la remise d’un panier de produits locaux à chacune des dix-huit personnes le 20 décembre 2025. Les dix personnes ayant choisi le repas à Réchésy sont distinctes.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2025/12/23/dix-huit-personnes-ont-recu-leur-panier-garni-de-fin-d-annee",
+        "title": "Dix-huit personnes ont reçu leur panier garni de fin d’année",
+        "publisher": "L’Est Républicain",
+        "date": "2025-12-23",
+        "locator": "Décompte de la remise et produits de l’épicier ambulant du Sud Territoire."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Mazan",
+    "code": "84072",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Mazan",
+    "title": "Colis de Noël gourmands des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Mazanais de 80 ans et plus inscrits auprès du CCAS",
+    "note": "Le compte rendu confirme que des colis alimentaires dont du foie gras ont remplacé le repas des aînés. Les cinquante repas du titre relèvent d’une opération distincte ; le nombre de colis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2020/12/27/le-ccas-a-offert-50-repas-pour-noel",
+        "title": "Le CCAS a offert 50 repas pour Noël",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-27",
+        "locator": "Début du reportage : repas remplacé par le colis, composition et opération de repas distincte."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Entre-deux-Guiers",
+    "code": "38155",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS d’Entre-deux-Guiers",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les élus et bénévoles ont remis les paniers gourmands au cours de leur tournée du 16 décembre 2023. Les 23 personnes mentionnées sont les participants à la distribution, non le nombre de paniers.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2023/12/17/la-mairie-mobilisee-pour-la-tournee-des-paniers-gourmands-de-noel",
+        "title": "La mairie mobilisée pour la tournée des paniers gourmands de Noël",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2023-12-17",
+        "locator": "Chapô et légende, tournée attestée et bénévoles dénombrés séparément."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Saint-Just-Chaleyssin",
+    "code": "38408",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Saint-Just-Chaleyssin",
+    "title": "Colis de gourmandises de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés concernés par la tournée communale",
+    "note": "Le reportage indique que les élus et bénévoles du CCAS ont effectué la tournée de colis gourmands. Les 263 du titre désignent des aînés, sans décompte séparé des colis.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2020/12/23/des-gourmandises-de-noel-pour-263-aines-de-la-commune",
+        "title": "Des gourmandises de Noël pour 263 aînés de la commune",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-23",
+        "locator": "Titre, légende et début du reportage confirmant la tournée."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

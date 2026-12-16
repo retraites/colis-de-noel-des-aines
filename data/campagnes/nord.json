@@ -1,0 +1,2784 @@
+[
+  {
+    "city": "Amiens",
+    "code": "80021",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "year": 2014,
+    "org": "Ville d’Amiens et CCAS",
+    "title": "Paniers gourmands à domicile",
+    "q": 7654,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 70257.5,
+    "amountKind": "commande",
+    "tax": null,
+    "unit": 8.95,
+    "unitKind": "prix",
+    "unitTax": null,
+    "eligibility": "Amiénois de plus de 75 ans inscrits sur les listes électorales.",
+    "note": "La Ville finance 7 850 paniers commandés. Le CCAS distribue les paniers aux aînés et propose une association pour les reliquats.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2023-10/HFR201955.pdf#page=30",
+        "title": "Rapport d’observations définitives sur le CCAS d’Amiens",
+        "publisher": "Chambre régionale des comptes Hauts-de-France",
+        "date": "2019-06-21",
+        "locator": "§ 2.1.6.1.2, p. 28 du rapport (p. 30 du PDF), tableau des paniers"
+      }
+    ]
+  },
+  {
+    "city": "Amiens",
+    "code": "80021",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "year": 2014,
+    "org": "Ville d’Amiens et CCAS",
+    "title": "Paniers douceurs en EHPAD",
+    "q": 1200,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 6000,
+    "amountKind": "commande",
+    "tax": null,
+    "unit": 5,
+    "unitKind": "prix",
+    "unitTax": null,
+    "eligibility": "Personnes âgées résidant dans les EHPAD d’Amiens.",
+    "note": "Le budget communal couvre 1 200 paniers de friandises commandés. La quantité retrace les paniers remis aux résidents.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2023-10/HFR201955.pdf#page=30",
+        "title": "Rapport d’observations définitives sur le CCAS d’Amiens",
+        "publisher": "Chambre régionale des comptes Hauts-de-France",
+        "date": "2019-06-21",
+        "locator": "§ 2.1.6.1.2, p. 28 du rapport (p. 30 du PDF), tableau des paniers"
+      }
+    ]
+  },
+  {
+    "city": "Amiens",
+    "code": "80021",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "year": 2015,
+    "org": "Ville d’Amiens et CCAS",
+    "title": "Paniers gourmands à domicile",
+    "q": 7403,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 70414.5,
+    "amountKind": "commande",
+    "tax": null,
+    "unit": 8.97,
+    "unitKind": "prix",
+    "unitTax": null,
+    "eligibility": "Amiénois de plus de 75 ans inscrits sur les listes électorales.",
+    "note": "La Ville finance 7 850 paniers commandés. Le CCAS distribue les paniers aux aînés et propose une association pour les reliquats.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2023-10/HFR201955.pdf#page=30",
+        "title": "Rapport d’observations définitives sur le CCAS d’Amiens",
+        "publisher": "Chambre régionale des comptes Hauts-de-France",
+        "date": "2019-06-21",
+        "locator": "§ 2.1.6.1.2, p. 28 du rapport (p. 30 du PDF), tableau des paniers"
+      }
+    ]
+  },
+  {
+    "city": "Amiens",
+    "code": "80021",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "year": 2015,
+    "org": "Ville d’Amiens et CCAS",
+    "title": "Paniers douceurs en EHPAD",
+    "q": 1188,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 6000,
+    "amountKind": "commande",
+    "tax": null,
+    "unit": 5,
+    "unitKind": "prix",
+    "unitTax": null,
+    "eligibility": "Personnes âgées résidant dans les EHPAD d’Amiens.",
+    "note": "Le budget communal couvre 1 200 paniers de friandises commandés. La quantité retrace les paniers remis aux résidents.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2023-10/HFR201955.pdf#page=30",
+        "title": "Rapport d’observations définitives sur le CCAS d’Amiens",
+        "publisher": "Chambre régionale des comptes Hauts-de-France",
+        "date": "2019-06-21",
+        "locator": "§ 2.1.6.1.2, p. 28 du rapport (p. 30 du PDF), tableau des paniers"
+      }
+    ]
+  },
+  {
+    "city": "Amiens",
+    "code": "80021",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "year": 2016,
+    "org": "Ville d’Amiens et CCAS",
+    "title": "Paniers gourmands à domicile",
+    "q": 7752,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 70336,
+    "amountKind": "commande",
+    "tax": null,
+    "unit": 8.96,
+    "unitKind": "prix",
+    "unitTax": null,
+    "eligibility": "Amiénois de plus de 75 ans inscrits sur les listes électorales.",
+    "note": "La Ville finance 7 850 paniers commandés. Le CCAS distribue les paniers aux aînés et propose une association pour les reliquats.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2023-10/HFR201955.pdf#page=30",
+        "title": "Rapport d’observations définitives sur le CCAS d’Amiens",
+        "publisher": "Chambre régionale des comptes Hauts-de-France",
+        "date": "2019-06-21",
+        "locator": "§ 2.1.6.1.2, p. 28 du rapport (p. 30 du PDF), tableau des paniers"
+      }
+    ]
+  },
+  {
+    "city": "Amiens",
+    "code": "80021",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "year": 2016,
+    "org": "Ville d’Amiens et CCAS",
+    "title": "Paniers douceurs en EHPAD",
+    "q": 1194,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 6000,
+    "amountKind": "commande",
+    "tax": null,
+    "unit": 5,
+    "unitKind": "prix",
+    "unitTax": null,
+    "eligibility": "Personnes âgées résidant dans les EHPAD d’Amiens.",
+    "note": "Le budget communal couvre 1 200 paniers de friandises commandés. La quantité retrace les paniers remis aux résidents.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2023-10/HFR201955.pdf#page=30",
+        "title": "Rapport d’observations définitives sur le CCAS d’Amiens",
+        "publisher": "Chambre régionale des comptes Hauts-de-France",
+        "date": "2019-06-21",
+        "locator": "§ 2.1.6.1.2, p. 28 du rapport (p. 30 du PDF), tableau des paniers"
+      }
+    ]
+  },
+  {
+    "city": "Amiens",
+    "code": "80021",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "year": 2017,
+    "org": "Ville d’Amiens et CCAS",
+    "title": "Paniers gourmands à domicile",
+    "q": 7018,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 70414.5,
+    "amountKind": "commande",
+    "tax": null,
+    "unit": 8.97,
+    "unitKind": "prix",
+    "unitTax": null,
+    "eligibility": "Amiénois de plus de 75 ans inscrits sur les listes électorales.",
+    "note": "La Ville finance 7 850 paniers commandés. Le CCAS distribue les paniers aux aînés et propose une association pour les reliquats.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2023-10/HFR201955.pdf#page=30",
+        "title": "Rapport d’observations définitives sur le CCAS d’Amiens",
+        "publisher": "Chambre régionale des comptes Hauts-de-France",
+        "date": "2019-06-21",
+        "locator": "§ 2.1.6.1.2, p. 28 du rapport (p. 30 du PDF), tableau des paniers"
+      }
+    ]
+  },
+  {
+    "city": "Amiens",
+    "code": "80021",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "year": 2017,
+    "org": "Ville d’Amiens et CCAS",
+    "title": "Paniers douceurs en EHPAD",
+    "q": 1199,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 6137.7,
+    "amountKind": "commande",
+    "tax": null,
+    "unit": 5.12,
+    "unitKind": "prix",
+    "unitTax": null,
+    "eligibility": "Personnes âgées résidant dans les EHPAD d’Amiens.",
+    "note": "Le budget communal couvre 1 200 paniers de friandises commandés. La quantité retrace les paniers remis aux résidents.",
+    "sources": [
+      {
+        "url": "https://www.ccomptes.fr/sites/default/files/2023-10/HFR201955.pdf#page=30",
+        "title": "Rapport d’observations définitives sur le CCAS d’Amiens",
+        "publisher": "Chambre régionale des comptes Hauts-de-France",
+        "date": "2019-06-21",
+        "locator": "§ 2.1.6.1.2, p. 28 du rapport (p. 30 du PDF), tableau des paniers"
+      }
+    ]
+  },
+  {
+    "city": "Amiens",
+    "code": "80021",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "year": 2024,
+    "org": "Ville d’Amiens",
+    "title": "Paniers gourmands à domicile",
+    "q": 1185,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Amiénois d’au moins 75 ans.",
+    "note": "9 890 courriers ont été adressés aux habitants. Le nombre de paniers effectivement retirés reste à documenter. Le bilan présenté au conseil municipal indique 1 185 paniers gourmands remis à des personnes à domicile en 2024. Les 1 100 paniers en établissement cités à part ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.amiens.fr/Actualites/75-ans-et-plus-les-paniers-gourmands-en-approche",
+        "title": "75 ans et plus, les paniers gourmands en approche",
+        "publisher": "Ville d’Amiens",
+        "date": "2024-11-27",
+        "locator": "Journal des Amiénois, n° 1099"
+      },
+      {
+        "url": "https://www.amiens.fr/content/download/85500/1697342/file/4_Proc%C3%A8s-verbal%2Bde%2Bla%2Bs%C3%A9ance%2Bdu%2B11%2Bd%C3%A9cembre%2B2025.pdf#page=9",
+        "title": "Procès-verbal du conseil municipal du 11 décembre 2025",
+        "publisher": "Ville d’Amiens",
+        "date": null,
+        "locator": "Page 9 du PDF, présentation du bilan 2024 de l’action envers les seniors."
+      }
+    ]
+  },
+  {
+    "city": "Amiens",
+    "code": "80021",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "year": 2025,
+    "org": "Ville d’Amiens",
+    "title": "Paniers gourmands à domicile",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus vivant à domicile.",
+    "note": "La Ville a adressé plus de 8 000 courriers d’invitation et prévoit de remettre les paniers non réclamés aux associations. Le bilan municipal des fêtes 2025 confirme les remises, dont des livraisons à domicile. Plus de 9 800 paniers ont été offerts tous lieux confondus ; le nombre propre à ce public n’est pas ventilé.",
+    "sources": [
+      {
+        "url": "https://www.amiens.fr/Actualites/Du-1er-au-12-12-La-Ville-d-Amiens-distribue-les-Paniers-gourmands-a-ses-aines",
+        "title": "Distribution des paniers gourmands du 1er au 12 décembre",
+        "publisher": "Ville d’Amiens",
+        "date": "2025-11-24",
+        "locator": "Conditions de retrait et distribution en établissement"
+      },
+      {
+        "url": "https://www.amiens.fr/Actualites/Ceremonie-des-voeux-2026-d-Hubert-de-Jenlis-et-Alain-Gest",
+        "title": "Cérémonie des vœux 2026",
+        "publisher": "Ville d’Amiens",
+        "date": null,
+        "locator": "Retour sur l’année 2025, passage sur les paniers gourmands, dont certains livrés à domicile."
+      }
+    ]
+  },
+  {
+    "city": "Amiens",
+    "code": "80021",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "year": 2025,
+    "org": "Ville d’Amiens",
+    "title": "Paniers douceurs en EHPAD",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents des maisons de retraite d’Amiens.",
+    "note": "Un assortiment de friandises est annoncé pour les maisons de retraite en décembre.",
+    "sources": [
+      {
+        "url": "https://www.amiens.fr/Actualites/Du-1er-au-12-12-La-Ville-d-Amiens-distribue-les-Paniers-gourmands-a-ses-aines",
+        "title": "Distribution des paniers gourmands du 1er au 12 décembre",
+        "publisher": "Ville d’Amiens",
+        "date": "2025-11-24",
+        "locator": "Conditions de retrait et distribution en établissement"
+      }
+    ]
+  },
+  {
+    "city": "Amiens",
+    "code": "80021",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "year": 2026,
+    "org": "Ville d’Amiens",
+    "title": "Paniers gourmands à domicile",
+    "q": 8600,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus vivant à domicile.",
+    "note": "Quantité annoncée pour les mairies de secteur. Retraits et portage à domicile du 30 novembre au 11 décembre.",
+    "sources": [
+      {
+        "url": "https://www.amiens.fr/Actualites/Fetes-de-fin-d-annee-la-Ville-d-Amiens-offre-pres-de-9-700-paniers-gourmands-aux-seniors-amienois",
+        "title": "Près de 9 700 paniers annoncés pour les fêtes",
+        "publisher": "Ville d’Amiens",
+        "date": null,
+        "locator": "Répartition entre domicile et EHPAD, campagne du 30 novembre au 11 décembre 2026"
+      }
+    ]
+  },
+  {
+    "city": "Amiens",
+    "code": "80021",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "year": 2026,
+    "org": "Ville d’Amiens",
+    "title": "Paniers douceurs en EHPAD",
+    "q": 1100,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents d’EHPAD à Amiens.",
+    "note": "Les friandises sont destinées aux résidents en établissement. Le nombre final de remises reste à documenter.",
+    "sources": [
+      {
+        "url": "https://www.amiens.fr/Actualites/Fetes-de-fin-d-annee-la-Ville-d-Amiens-offre-pres-de-9-700-paniers-gourmands-aux-seniors-amienois",
+        "title": "Près de 9 700 paniers annoncés pour les fêtes",
+        "publisher": "Ville d’Amiens",
+        "date": null,
+        "locator": "Répartition entre domicile et EHPAD, campagne du 30 novembre au 11 décembre 2026"
+      }
+    ]
+  },
+  {
+    "city": "La Roche-sur-Yon",
+    "code": "85191",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "year": 2010,
+    "org": "CCAS de La Roche-sur-Yon",
+    "title": "Colis de Noël à domicile",
+    "q": 174,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 4082.8,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées accompagnées par le CCAS, seules ou en couple.",
+    "note": "130 colis simples à 22,6 € et 44 colis couples à 28,5 €. Montant des achats publié dans l’annexe.",
+    "sources": [
+      {
+        "url": "https://larochesuryon.fr/app/uploads/2025/10/delib_ccas_1avr25.pdf#page=66",
+        "title": "CCAS, évolution des achats et des bénéficiaires des colis de Noël",
+        "publisher": "CCAS de La Roche-sur-Yon",
+        "date": "2025-04-01",
+        "locator": "Annexe « Festivités », p. 66–67 du PDF, tableaux des aides et des tarifs"
+      }
+    ]
+  },
+  {
+    "city": "La Roche-sur-Yon",
+    "code": "85191",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "year": 2011,
+    "org": "CCAS de La Roche-sur-Yon",
+    "title": "Colis de Noël à domicile",
+    "q": 160,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 3889.65,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées accompagnées par le CCAS, seules ou en couple.",
+    "note": "125 colis simples à 23 € et 35 colis couples à 29 €. Montant des achats publié dans l’annexe.",
+    "sources": [
+      {
+        "url": "https://larochesuryon.fr/app/uploads/2025/10/delib_ccas_1avr25.pdf#page=66",
+        "title": "CCAS, évolution des achats et des bénéficiaires des colis de Noël",
+        "publisher": "CCAS de La Roche-sur-Yon",
+        "date": "2025-04-01",
+        "locator": "Annexe « Festivités », p. 66–67 du PDF, tableaux des aides et des tarifs"
+      }
+    ]
+  },
+  {
+    "city": "La Roche-sur-Yon",
+    "code": "85191",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "year": 2012,
+    "org": "CCAS de La Roche-sur-Yon",
+    "title": "Colis de Noël à domicile",
+    "q": 185,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 4610,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées accompagnées par le CCAS, seules ou en couple.",
+    "note": "139 colis simples à 23,5 € et 46 colis couples à 29,5 €. Montant des achats publié dans l’annexe.",
+    "sources": [
+      {
+        "url": "https://larochesuryon.fr/app/uploads/2025/10/delib_ccas_1avr25.pdf#page=66",
+        "title": "CCAS, évolution des achats et des bénéficiaires des colis de Noël",
+        "publisher": "CCAS de La Roche-sur-Yon",
+        "date": "2025-04-01",
+        "locator": "Annexe « Festivités », p. 66–67 du PDF, tableaux des aides et des tarifs"
+      }
+    ]
+  },
+  {
+    "city": "La Roche-sur-Yon",
+    "code": "85191",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "year": 2013,
+    "org": "CCAS de La Roche-sur-Yon",
+    "title": "Colis de Noël à domicile",
+    "q": 202,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 4963,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées accompagnées par le CCAS, seules ou en couple.",
+    "note": "166 colis simples à 24 € et 36 colis couples à 30 €. Montant des achats publié dans l’annexe.",
+    "sources": [
+      {
+        "url": "https://larochesuryon.fr/app/uploads/2025/10/delib_ccas_1avr25.pdf#page=66",
+        "title": "CCAS, évolution des achats et des bénéficiaires des colis de Noël",
+        "publisher": "CCAS de La Roche-sur-Yon",
+        "date": "2025-04-01",
+        "locator": "Annexe « Festivités », p. 66–67 du PDF, tableaux des aides et des tarifs"
+      }
+    ]
+  },
+  {
+    "city": "La Roche-sur-Yon",
+    "code": "85191",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "year": 2014,
+    "org": "CCAS de La Roche-sur-Yon",
+    "title": "Colis de Noël à domicile",
+    "q": 188,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 4656,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées accompagnées par le CCAS, seules ou en couple.",
+    "note": "164 colis simples à 24,5 € et 24 colis couples à 30,5 €. Montant des achats publié dans l’annexe.",
+    "sources": [
+      {
+        "url": "https://larochesuryon.fr/app/uploads/2025/10/delib_ccas_1avr25.pdf#page=66",
+        "title": "CCAS, évolution des achats et des bénéficiaires des colis de Noël",
+        "publisher": "CCAS de La Roche-sur-Yon",
+        "date": "2025-04-01",
+        "locator": "Annexe « Festivités », p. 66–67 du PDF, tableaux des aides et des tarifs"
+      }
+    ]
+  },
+  {
+    "city": "La Roche-sur-Yon",
+    "code": "85191",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "year": 2015,
+    "org": "CCAS de La Roche-sur-Yon",
+    "title": "Colis de Noël à domicile",
+    "q": 176,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 4432,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées accompagnées par le CCAS, seules ou en couple.",
+    "note": "156 colis simples à 24,5 € et 20 colis couples à 30,5 €. Montant des achats publié dans l’annexe.",
+    "sources": [
+      {
+        "url": "https://larochesuryon.fr/app/uploads/2025/10/delib_ccas_1avr25.pdf#page=66",
+        "title": "CCAS, évolution des achats et des bénéficiaires des colis de Noël",
+        "publisher": "CCAS de La Roche-sur-Yon",
+        "date": "2025-04-01",
+        "locator": "Annexe « Festivités », p. 66–67 du PDF, tableaux des aides et des tarifs"
+      }
+    ]
+  },
+  {
+    "city": "La Roche-sur-Yon",
+    "code": "85191",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "year": 2016,
+    "org": "CCAS de La Roche-sur-Yon",
+    "title": "Colis de Noël à domicile",
+    "q": 160,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 4166.19,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées accompagnées par le CCAS, seules ou en couple.",
+    "note": "135 colis simples à 24,5 € et 25 colis couples à 30,5 €. Montant des achats publié dans l’annexe.",
+    "sources": [
+      {
+        "url": "https://larochesuryon.fr/app/uploads/2025/10/delib_ccas_1avr25.pdf#page=66",
+        "title": "CCAS, évolution des achats et des bénéficiaires des colis de Noël",
+        "publisher": "CCAS de La Roche-sur-Yon",
+        "date": "2025-04-01",
+        "locator": "Annexe « Festivités », p. 66–67 du PDF, tableaux des aides et des tarifs"
+      }
+    ]
+  },
+  {
+    "city": "La Roche-sur-Yon",
+    "code": "85191",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "year": 2017,
+    "org": "CCAS de La Roche-sur-Yon",
+    "title": "Colis de Noël à domicile",
+    "q": 138,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 3447,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées accompagnées par le CCAS, seules ou en couple.",
+    "note": "127 colis simples à 24,5 € et 11 colis couples à 30,5 €. Montant des achats publié dans l’annexe.",
+    "sources": [
+      {
+        "url": "https://larochesuryon.fr/app/uploads/2025/10/delib_ccas_1avr25.pdf#page=66",
+        "title": "CCAS, évolution des achats et des bénéficiaires des colis de Noël",
+        "publisher": "CCAS de La Roche-sur-Yon",
+        "date": "2025-04-01",
+        "locator": "Annexe « Festivités », p. 66–67 du PDF, tableaux des aides et des tarifs"
+      }
+    ]
+  },
+  {
+    "city": "La Roche-sur-Yon",
+    "code": "85191",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "year": 2018,
+    "org": "CCAS de La Roche-sur-Yon",
+    "title": "Colis de Noël à domicile",
+    "q": 154,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 3851,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées accompagnées par le CCAS, seules ou en couple.",
+    "note": "141 colis simples à 24,5 € et 13 colis couples à 30,5 €. Montant des achats publié dans l’annexe.",
+    "sources": [
+      {
+        "url": "https://larochesuryon.fr/app/uploads/2025/10/delib_ccas_1avr25.pdf#page=66",
+        "title": "CCAS, évolution des achats et des bénéficiaires des colis de Noël",
+        "publisher": "CCAS de La Roche-sur-Yon",
+        "date": "2025-04-01",
+        "locator": "Annexe « Festivités », p. 66–67 du PDF, tableaux des aides et des tarifs"
+      }
+    ]
+  },
+  {
+    "city": "La Roche-sur-Yon",
+    "code": "85191",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "year": 2019,
+    "org": "CCAS de La Roche-sur-Yon",
+    "title": "Colis de Noël à domicile",
+    "q": 199,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 5756,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées accompagnées par le CCAS, seules ou en couple.",
+    "note": "186 colis simples à 26 € et 13 colis couples à 32,5 €. Montant des achats publié dans l’annexe.",
+    "sources": [
+      {
+        "url": "https://larochesuryon.fr/app/uploads/2025/10/delib_ccas_1avr25.pdf#page=66",
+        "title": "CCAS, évolution des achats et des bénéficiaires des colis de Noël",
+        "publisher": "CCAS de La Roche-sur-Yon",
+        "date": "2025-04-01",
+        "locator": "Annexe « Festivités », p. 66–67 du PDF, tableaux des aides et des tarifs"
+      }
+    ]
+  },
+  {
+    "city": "La Roche-sur-Yon",
+    "code": "85191",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "year": 2020,
+    "org": "CCAS de La Roche-sur-Yon",
+    "title": "Colis de Noël à domicile",
+    "q": 213,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 5642,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées accompagnées par le CCAS, seules ou en couple.",
+    "note": "197 colis simples à 26 € et 16 colis couples à 32,5 €. Montant des achats publié dans l’annexe.",
+    "sources": [
+      {
+        "url": "https://larochesuryon.fr/app/uploads/2025/10/delib_ccas_1avr25.pdf#page=66",
+        "title": "CCAS, évolution des achats et des bénéficiaires des colis de Noël",
+        "publisher": "CCAS de La Roche-sur-Yon",
+        "date": "2025-04-01",
+        "locator": "Annexe « Festivités », p. 66–67 du PDF, tableaux des aides et des tarifs"
+      }
+    ]
+  },
+  {
+    "city": "La Roche-sur-Yon",
+    "code": "85191",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "year": 2021,
+    "org": "CCAS de La Roche-sur-Yon",
+    "title": "Colis de Noël à domicile",
+    "q": 218,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 5746,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées accompagnées par le CCAS, seules ou en couple.",
+    "note": "206 colis simples à 26 € et 12 colis couples à 32,5 €. Montant des achats publié dans l’annexe.",
+    "sources": [
+      {
+        "url": "https://larochesuryon.fr/app/uploads/2025/10/delib_ccas_1avr25.pdf#page=66",
+        "title": "CCAS, évolution des achats et des bénéficiaires des colis de Noël",
+        "publisher": "CCAS de La Roche-sur-Yon",
+        "date": "2025-04-01",
+        "locator": "Annexe « Festivités », p. 66–67 du PDF, tableaux des aides et des tarifs"
+      }
+    ]
+  },
+  {
+    "city": "La Roche-sur-Yon",
+    "code": "85191",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "year": 2022,
+    "org": "CCAS de La Roche-sur-Yon",
+    "title": "Colis de Noël à domicile",
+    "q": 254,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 7257,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées accompagnées par le CCAS, seules ou en couple.",
+    "note": "236 colis simples à 26 € et 18 colis couples à 32 €. Montant des achats publié dans l’annexe.",
+    "sources": [
+      {
+        "url": "https://larochesuryon.fr/app/uploads/2025/10/delib_ccas_1avr25.pdf#page=66",
+        "title": "CCAS, évolution des achats et des bénéficiaires des colis de Noël",
+        "publisher": "CCAS de La Roche-sur-Yon",
+        "date": "2025-04-01",
+        "locator": "Annexe « Festivités », p. 66–67 du PDF, tableaux des aides et des tarifs"
+      }
+    ]
+  },
+  {
+    "city": "La Roche-sur-Yon",
+    "code": "85191",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "year": 2023,
+    "org": "CCAS de La Roche-sur-Yon",
+    "title": "Colis de Noël à domicile",
+    "q": 232,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 6471,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées accompagnées par le CCAS, seules ou en couple.",
+    "note": "219 colis simples à 27,5 € et 13 colis couples à 34,5 €. Montant des achats publié dans l’annexe. Le ROB 2026 donne 7 308 € pour l’exercice. L’annexe des achats est retenue pour suivre la campagne.",
+    "sources": [
+      {
+        "url": "https://larochesuryon.fr/app/uploads/2025/10/delib_ccas_1avr25.pdf#page=66",
+        "title": "CCAS, évolution des achats et des bénéficiaires des colis de Noël",
+        "publisher": "CCAS de La Roche-sur-Yon",
+        "date": "2025-04-01",
+        "locator": "Annexe « Festivités », p. 66–67 du PDF, tableaux des aides et des tarifs"
+      },
+      {
+        "url": "https://larochesuryon.fr/app/uploads/2026/02/delib_ccas_17fev26.pdf#page=10",
+        "title": "Orientations budgétaires 2026",
+        "publisher": "CCAS de La Roche-sur-Yon",
+        "date": "2026-02-17",
+        "locator": "Tableau « Colis de Noël » et ventilation des crédits"
+      }
+    ]
+  },
+  {
+    "city": "La Roche-sur-Yon",
+    "code": "85191",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "year": 2024,
+    "org": "CCAS de La Roche-sur-Yon",
+    "title": "Colis de Noël à domicile",
+    "q": 251,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 7049,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "65 ans ou plus, retraité ou inapte, vivant à domicile à La Roche-sur-Yon, sous plafond de ressources.",
+    "note": "230 colis simples à 27,5 € et 21 colis couples à 34,5 €. Montant des achats publié dans l’annexe. Le ROB 2026 donne 6 471 € pour l’exercice. L’annexe des achats est retenue pour suivre la campagne.",
+    "sources": [
+      {
+        "url": "https://larochesuryon.fr/app/uploads/2025/10/delib_ccas_1avr25.pdf#page=66",
+        "title": "CCAS, évolution des achats et des bénéficiaires des colis de Noël",
+        "publisher": "CCAS de La Roche-sur-Yon",
+        "date": "2025-04-01",
+        "locator": "Annexe « Festivités », p. 66–67 du PDF, tableaux des aides et des tarifs"
+      },
+      {
+        "url": "https://larochesuryon.fr/app/uploads/2026/02/delib_ccas_17fev26.pdf#page=10",
+        "title": "Orientations budgétaires 2026",
+        "publisher": "CCAS de La Roche-sur-Yon",
+        "date": "2026-02-17",
+        "locator": "Tableau « Colis de Noël » et ventilation des crédits"
+      }
+    ]
+  },
+  {
+    "city": "La Roche-sur-Yon",
+    "code": "85191",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "year": 2025,
+    "org": "CCAS de La Roche-sur-Yon",
+    "title": "Colis de Noël à domicile",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": 8000,
+    "amountKind": "budget",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors yonnais éligibles à l’aide du CCAS.",
+    "note": "8 000 € sont prévus pour les achats. 2 000 € supplémentaires financent l’animation et ses frais. Tarif prévu de 27,50 € par colis simple et de 34,50 € par colis couple.",
+    "sources": [
+      {
+        "url": "https://larochesuryon.fr/app/uploads/2025/03/delib_ccas_25fev25.pdf#page=22",
+        "title": "Orientations budgétaires du CCAS pour 2025",
+        "publisher": "CCAS de La Roche-sur-Yon",
+        "date": "2025-02-25",
+        "locator": "Achat de colis et frais de distribution, budget prévisionnel"
+      }
+    ]
+  },
+  {
+    "city": "La Roche-sur-Yon",
+    "code": "85191",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "year": 2026,
+    "org": "CCAS de La Roche-sur-Yon",
+    "title": "Colis de Noël à domicile",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": 8000,
+    "amountKind": "budget",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors yonnais éligibles à l’aide du CCAS.",
+    "note": "8 000 € sont prévus pour les achats. 2 000 € supplémentaires financent l’animation et ses frais. Tarif prévu de 27,50 € par colis simple et de 34,50 € par colis couple.",
+    "sources": [
+      {
+        "url": "https://larochesuryon.fr/app/uploads/2026/02/delib_ccas_17fev26.pdf#page=10",
+        "title": "Orientations budgétaires 2026",
+        "publisher": "CCAS de La Roche-sur-Yon",
+        "date": "2026-02-17",
+        "locator": "Tableau « Colis de Noël » et ventilation des crédits"
+      }
+    ]
+  },
+  {
+    "city": "Calais",
+    "code": "62193",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "year": 2024,
+    "org": "Ville de Calais",
+    "title": "Colis de Noël des aînés",
+    "q": 9150,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors calaisiens de plus de 70 ans selon le rapport.",
+    "note": "L’APF a préparé les colis, qui comprenaient notamment des produits du terroir local.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/69511c1d64b3e71f48caef316a269a53",
+        "title": "Rapport sur le développement durable 2024–2025",
+        "publisher": "Ville de Calais (copie sur Pappers Politique)",
+        "date": "2026-04-07",
+        "locator": "Conseil municipal, CM 2026-049, p. 58–59"
+      }
+    ]
+  },
+  {
+    "city": "Calais",
+    "code": "62193",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "year": 2024,
+    "org": "CCAS de Calais",
+    "title": "Colis solidaires aux familles",
+    "q": 2500,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers bénéficiaires des dispositifs d’action sociale de Calais.",
+    "note": "Colis de denrées essentielles et festives assemblés par l’APF et accompagnés d’un chèque-cadeau.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/69511c1d64b3e71f48caef316a269a53",
+        "title": "Rapport sur le développement durable 2024–2025",
+        "publisher": "Ville de Calais (copie sur Pappers Politique)",
+        "date": "2026-04-07",
+        "locator": "Conseil municipal, CM 2026-049, p. 58–59"
+      }
+    ],
+    "family": "festif-solidaire"
+  },
+  {
+    "city": "Calais",
+    "code": "62193",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "year": 2025,
+    "org": "Ville de Calais",
+    "title": "Colis de Noël des aînés",
+    "q": 9350,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 450000,
+    "amountKind": "budget",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants nés au plus tard le 31 décembre 1955.",
+    "note": "455 colis ont été remis aux résidents des neuf établissements du CCAS dans le cadre de la distribution. Le montant indiqué est l’enveloppe budgétaire de 2025.",
+    "sources": [
+      {
+        "url": "https://www.calais.fr/fileadmin/mediatheque_calais/Kiosque/CalaisMag_Janvier.pdf#page=25",
+        "title": "Calais Mag n° 187, bilan des fêtes",
+        "publisher": "Ville de Calais",
+        "date": null,
+        "locator": "Janvier 2026, p. 25, colis des aînés et colis solidaires"
+      },
+      {
+        "url": "https://www.calais.fr/budget-2026/fonctionnement",
+        "title": "Budget de fonctionnement 2026",
+        "publisher": "Ville de Calais",
+        "date": null,
+        "locator": "Rubrique « Accompagnements des aînés », crédits 2026 et rappel 2025"
+      },
+      {
+        "url": "https://www.calais.fr/fileadmin/mediatheque_calais/Kiosque/2025_-_Calais_Mag_-_Septembre_-_Web.pdf#page=23",
+        "title": "Calais Mag n° 183, critères d’inscription",
+        "publisher": "Ville de Calais",
+        "date": null,
+        "locator": "Septembre 2025, p. 23"
+      }
+    ]
+  },
+  {
+    "city": "Calais",
+    "code": "62193",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "year": 2025,
+    "org": "CCAS de Calais",
+    "title": "Colis solidaires aux familles",
+    "q": 2500,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles bénéficiaires de l’action sociale du CCAS.",
+    "note": "Chaque foyer a reçu un colis et un chèque-cadeau de 30 € le 17 décembre. Cette somme correspond au chèque.",
+    "sources": [
+      {
+        "url": "https://www.calais.fr/fileadmin/mediatheque_calais/Kiosque/CalaisMag_Janvier.pdf#page=25",
+        "title": "Calais Mag n° 187, bilan des fêtes",
+        "publisher": "Ville de Calais",
+        "date": null,
+        "locator": "Janvier 2026, p. 25, colis des aînés et colis solidaires"
+      }
+    ],
+    "family": "festif-solidaire"
+  },
+  {
+    "city": "Calais",
+    "code": "62193",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "year": 2026,
+    "org": "Ville de Calais",
+    "title": "Colis de Noël des aînés",
+    "q": 13200,
+    "stage": "annonce",
+    "approx": false,
+    "amount": 650000,
+    "amountKind": "budget",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Calaisiens d’au moins 65 ans dans l’année.",
+    "note": "Remise prévue les 8, 9 et 10 décembre. L’âge d’accès passe à 65 ans. Enveloppe inscrite en fonctionnement.",
+    "sources": [
+      {
+        "url": "https://www.calais.fr/budget-2026/fonctionnement",
+        "title": "Budget de fonctionnement 2026",
+        "publisher": "Ville de Calais",
+        "date": null,
+        "locator": "Rubrique « Accompagnements des aînés », crédits 2026 et rappel 2025"
+      },
+      {
+        "url": "https://www.mavilledecalais.fr/lettre-aux-calaisiens-du-calais-mag-de-decembre/",
+        "title": "Lettre de la maire, reproduite du Calais Mag de décembre",
+        "publisher": "Ma Ville de Calais",
+        "date": null,
+        "locator": "Éditorial, campagne 2026"
+      }
+    ]
+  },
+  {
+    "city": "Saint-Martin-Boulogne",
+    "code": "62758",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "year": 2023,
+    "org": "CCAS de Saint-Martin-Boulogne",
+    "title": "Colis de Noël des aînés",
+    "q": 1800,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Saint-Martin-Boulogne de 70 ans et plus.",
+    "note": "Volume rétrospectif de décembre 2023 indiqué dans le texte du rapport.",
+    "sources": [
+      {
+        "url": "https://ccas.saintmartinboulogne.fr/wp-content/uploads/2024/04/ROB-CCAS_SAD-2024-tampon.pdf#page=12",
+        "title": "Rapport d’orientations budgétaires 2024",
+        "publisher": "CCAS de Saint-Martin-Boulogne",
+        "date": "2024-03-26",
+        "locator": "P. 12, texte « Les colis de Noël »"
+      }
+    ]
+  },
+  {
+    "city": "Saint-Martin-Boulogne",
+    "code": "62758",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "year": 2024,
+    "org": "CCAS de Saint-Martin-Boulogne",
+    "title": "Colis de Noël des aînés",
+    "q": 1950,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 75000,
+    "amountKind": "budget",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Saint-Martin-Boulogne de 70 ans et plus.",
+    "note": "Le bilan recense 1 950 colis remis, contre 1 850 initialement prévus. La dépense prévisionnelle est donnée à environ 75 000 €.",
+    "sources": [
+      {
+        "url": "https://ccas.saintmartinboulogne.fr/wp-content/uploads/2025/04/ROB-CCAS_SAD-2025-tampon.pdf#page=12",
+        "title": "Rapport d’orientations budgétaires 2025",
+        "publisher": "CCAS de Saint-Martin-Boulogne",
+        "date": "2025-03-25",
+        "locator": "P. 12, texte « Les colis de Noël »"
+      },
+      {
+        "url": "https://ccas.saintmartinboulogne.fr/wp-content/uploads/2024/04/ROB-CCAS_SAD-2024-tampon.pdf#page=12",
+        "title": "Rapport d’orientations budgétaires 2024",
+        "publisher": "CCAS de Saint-Martin-Boulogne",
+        "date": "2024-03-26",
+        "locator": "P. 12, texte « Les colis de Noël »"
+      }
+    ]
+  },
+  {
+    "city": "Saint-Martin-Boulogne",
+    "code": "62758",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "year": 2025,
+    "org": "CCAS de Saint-Martin-Boulogne",
+    "title": "Colis de Noël des aînés",
+    "q": 1950,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 82000,
+    "amountKind": "budget",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Saint-Martin-Boulogne de 70 ans et plus.",
+    "note": "Le rapport 2026 confirme les remises. L’exercice précédent prévoyait environ 82 000 € entre les fournisseurs.",
+    "sources": [
+      {
+        "url": "https://ccas.saintmartinboulogne.fr/wp-content/uploads/2026/05/ROB-CCAS_SAD-2026-tampon.pdf#page=11",
+        "title": "Rapport d’orientations budgétaires 2026",
+        "publisher": "CCAS de Saint-Martin-Boulogne",
+        "date": "2026-04-21",
+        "locator": "P. 11, texte « Les colis de Noël »"
+      },
+      {
+        "url": "https://ccas.saintmartinboulogne.fr/wp-content/uploads/2025/04/ROB-CCAS_SAD-2025-tampon.pdf#page=12",
+        "title": "Rapport d’orientations budgétaires 2025",
+        "publisher": "CCAS de Saint-Martin-Boulogne",
+        "date": "2025-03-25",
+        "locator": "P. 12, texte « Les colis de Noël »"
+      }
+    ]
+  },
+  {
+    "city": "Sarzeau",
+    "code": "56240",
+    "dept": "56",
+    "region": "Bretagne",
+    "year": 2021,
+    "org": "CCAS de Sarzeau",
+    "title": "Colis gourmands des aînés",
+    "q": 874,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 75 ans et plus ayant choisi le colis.",
+    "note": "Le chiffre correspond aux réponses en faveur du colis enregistrées dans le bilan rétrospectif.",
+    "sources": [
+      {
+        "url": "https://data.megalis.bretagne.bzh/OpenData/265600833/Deliberation/2025/889364/e8a967b8bee74d2208ec642c0a58628f6f5cdc49ac25f2dd968d83d18312324a.pdf#page=15",
+        "title": "Bilan d’activité 2024 du CCAS",
+        "publisher": "CCAS de Sarzeau",
+        "date": "2025-06-18",
+        "locator": "Chapitre « Le Noël des aînés », p. 13–16, réponses et compositions"
+      }
+    ]
+  },
+  {
+    "city": "Sarzeau",
+    "code": "56240",
+    "dept": "56",
+    "region": "Bretagne",
+    "year": 2022,
+    "org": "CCAS de Sarzeau",
+    "title": "Colis gourmands des aînés",
+    "q": 750,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 76 ans et plus ayant choisi le colis.",
+    "note": "Le bilan rétrospectif dénombre les demandes de colis, sans indiquer le nombre retiré.",
+    "sources": [
+      {
+        "url": "https://data.megalis.bretagne.bzh/OpenData/265600833/Deliberation/2025/889364/e8a967b8bee74d2208ec642c0a58628f6f5cdc49ac25f2dd968d83d18312324a.pdf#page=15",
+        "title": "Bilan d’activité 2024 du CCAS",
+        "publisher": "CCAS de Sarzeau",
+        "date": "2025-06-18",
+        "locator": "Chapitre « Le Noël des aînés », p. 13–16, réponses et compositions"
+      }
+    ]
+  },
+  {
+    "city": "Sarzeau",
+    "code": "56240",
+    "dept": "56",
+    "region": "Bretagne",
+    "year": 2023,
+    "org": "CCAS de Sarzeau",
+    "title": "Colis gourmands des aînés",
+    "q": 680,
+    "stage": "prepare",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": 18.33,
+    "unitKind": "prix",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 77 ans et plus ayant choisi le colis.",
+    "note": "Sur les paniers préparés, 16 restés au CCAS après relance ont été donnés aux Restos du Cœur.",
+    "sources": [
+      {
+        "url": "https://www.sarzeau.fr/medias/2024/04/CCAS-Bilan_general_2023-Vfinale.pdf#page=12",
+        "title": "Bilan d’activité 2023 du CCAS",
+        "publisher": "CCAS de Sarzeau",
+        "date": null,
+        "locator": "Mars 2024, « Formule 2 – Le colis », p. 11–13"
+      }
+    ]
+  },
+  {
+    "city": "Sarzeau",
+    "code": "56240",
+    "dept": "56",
+    "region": "Bretagne",
+    "year": 2024,
+    "org": "CCAS de Sarzeau",
+    "title": "Colis gourmands des aînés",
+    "q": 620,
+    "stage": "prepare",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": 17.44,
+    "unitKind": "prix",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 78 ans et plus ayant choisi le colis.",
+    "note": "Le CCAS indique qu’environ 20 colis restant après la période de retrait ont été remis aux Restos du Cœur.",
+    "sources": [
+      {
+        "url": "https://data.megalis.bretagne.bzh/OpenData/265600833/Deliberation/2025/889364/e8a967b8bee74d2208ec642c0a58628f6f5cdc49ac25f2dd968d83d18312324a.pdf#page=15",
+        "title": "Bilan d’activité 2024 du CCAS",
+        "publisher": "CCAS de Sarzeau",
+        "date": "2025-06-18",
+        "locator": "Chapitre « Le Noël des aînés », p. 13–16, réponses et compositions"
+      }
+    ]
+  },
+  {
+    "city": "Sarzeau",
+    "code": "56240",
+    "dept": "56",
+    "region": "Bretagne",
+    "year": 2025,
+    "org": "CCAS de Sarzeau",
+    "title": "Colis gourmands des aînés",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": 22.4,
+    "unitKind": "prix",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 79 ans et plus ayant choisi le colis.",
+    "note": "Les élus ont aussi livré des colis à domicile. Une trentaine restaient au CCAS après les relances. La remise a commencé le 12 décembre 2025 dans trois lieux. Les 570 correspondent au nombre de colis choisis, pas au nombre effectivement distribué ; le total exact remis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.sarzeau.fr/medias/2026/09/PV-CA-17-06-2026.pdf#page=20",
+        "title": "Bilan d’activité 2025 du CCAS",
+        "publisher": "CCAS de Sarzeau",
+        "date": "2026-06-17",
+        "locator": "Annexe 2026-012, p. 16–17 : remise du 12 décembre à trois points et à domicile ; 570 choisis et une trentaine restée au CCAS."
+      }
+    ]
+  },
+  {
+    "city": "Sarzeau",
+    "code": "56240",
+    "dept": "56",
+    "region": "Bretagne",
+    "year": 2023,
+    "org": "CCAS de Sarzeau",
+    "title": "Colis de Noël solidarité",
+    "q": 30,
+    "stage": "prepare",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": 16.97,
+    "unitKind": "prix",
+    "unitTax": null,
+    "eligibility": "Personnes et familles suivies par l’accueil social du CCAS.",
+    "note": "Sacs de produits festifs destinés aux foyers suivis par l’accueil social.",
+    "sources": [
+      {
+        "url": "https://www.sarzeau.fr/medias/2024/04/CCAS-Bilan_general_2023-Vfinale.pdf#page=12",
+        "title": "Bilan d’activité 2023 du CCAS",
+        "publisher": "CCAS de Sarzeau",
+        "date": null,
+        "locator": "Mars 2024, « Formule 2 – Le colis », p. 11–13"
+      }
+    ],
+    "family": "festif-solidaire"
+  },
+  {
+    "city": "Sarzeau",
+    "code": "56240",
+    "dept": "56",
+    "region": "Bretagne",
+    "year": 2024,
+    "org": "CCAS de Sarzeau",
+    "title": "Colis de Noël solidarité",
+    "q": 30,
+    "stage": "prepare",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": 16.36,
+    "unitKind": "prix",
+    "unitTax": null,
+    "eligibility": "Personnes et familles suivies par l’accueil social du CCAS.",
+    "note": "Repas complet réalisé avec le traiteur Saveurs et Gourmandises.",
+    "sources": [
+      {
+        "url": "https://data.megalis.bretagne.bzh/OpenData/265600833/Deliberation/2025/889364/e8a967b8bee74d2208ec642c0a58628f6f5cdc49ac25f2dd968d83d18312324a.pdf#page=15",
+        "title": "Bilan d’activité 2024 du CCAS",
+        "publisher": "CCAS de Sarzeau",
+        "date": "2025-06-18",
+        "locator": "Chapitre « Le Noël des aînés », p. 13–16, réponses et compositions"
+      }
+    ],
+    "family": "festif-solidaire"
+  },
+  {
+    "city": "Sarzeau",
+    "code": "56240",
+    "dept": "56",
+    "region": "Bretagne",
+    "year": 2025,
+    "org": "CCAS de Sarzeau",
+    "title": "Colis de Noël solidarité",
+    "q": 30,
+    "stage": "prepare",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": 23.77,
+    "unitKind": "prix",
+    "unitTax": null,
+    "eligibility": "Personnes et familles suivies par l’accueil social du CCAS.",
+    "note": "Rillette de poisson, parmentier, crêpes et chocolats composent le colis.",
+    "sources": [
+      {
+        "url": "https://www.sarzeau.fr/medias/2026/09/PV-CA-17-06-2026.pdf#page=20",
+        "title": "Bilan d’activité 2025 du CCAS",
+        "publisher": "CCAS de Sarzeau",
+        "date": "2026-06-17",
+        "locator": "Annexe 2026-012, Noël des aînés, compositions et bilans des retraits"
+      }
+    ],
+    "family": "festif-solidaire"
+  },
+  {
+    "city": "Sarzeau",
+    "code": "56240",
+    "dept": "56",
+    "region": "Bretagne",
+    "year": 2023,
+    "org": "CCAS de Sarzeau",
+    "title": "Colis de friandises en EHPAD",
+    "q": 155,
+    "stage": "prepare",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": 9.77,
+    "unitKind": "prix",
+    "unitTax": null,
+    "eligibility": "Personnes hébergées en EHPAD.",
+    "note": "Les résidents de la résidence des Chênes ont participé à la confection. Le bilan décrit les chocolats et pâtes de fruits.",
+    "sources": [
+      {
+        "url": "https://www.sarzeau.fr/medias/2024/04/CCAS-Bilan_general_2023-Vfinale.pdf#page=12",
+        "title": "Bilan d’activité 2023 du CCAS",
+        "publisher": "CCAS de Sarzeau",
+        "date": null,
+        "locator": "Mars 2024, « Formule 2 – Le colis », p. 11–13"
+      }
+    ]
+  },
+  {
+    "city": "Couëron",
+    "code": "44047",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "year": 2024,
+    "org": "CCAS de Couëron",
+    "title": "Colis de produits locaux des aînés",
+    "q": 140,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 3525.25,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 80 ans, ou moins de 80 ans empêchés pour raisons de santé de participer au repas.",
+    "note": "140 colis remis en main propre par les élèves du lycée Audubon. Le bilan indique le coût global. La convention plafonne la participation sur fournitures à 18,75 € par colis, sans ventilation des autres frais.",
+    "sources": [
+      {
+        "url": "https://www.ville-coueron.fr/wp-content/uploads/2025/02/20250130_CCAS_CA_DELIB_VF.pdf#page=89",
+        "title": "Conseil d’administration, bilan des actions auprès des aînés",
+        "publisher": "CCAS de Couëron",
+        "date": "2025-01-30",
+        "locator": "P. 89, action auprès des personnes âgées"
+      },
+      {
+        "url": "https://www.ville-coueron.fr/wp-content/uploads/2024/10/2024_44_Audubon_CONV_DELIB_VF-1.pdf#page=4",
+        "title": "Convention avec le lycée professionnel Jean-Jacques Audubon",
+        "publisher": "CCAS de Couëron",
+        "date": "2024-10-03",
+        "locator": "Délibération 2024-44, convention, articles 1 et 3"
+      }
+    ]
+  },
+  {
+    "city": "Pont-Aven",
+    "code": "29217",
+    "dept": "29",
+    "region": "Bretagne",
+    "year": 2024,
+    "org": "CCAS de Pont-Aven",
+    "title": "Colis de Noël des aînés",
+    "q": 175,
+    "stage": "annonce",
+    "approx": false,
+    "amount": 3500,
+    "amountKind": "budget",
+    "tax": null,
+    "unit": 19.65,
+    "unitKind": "prix",
+    "unitTax": null,
+    "eligibility": "Aînés de Pont-Aven choisissant le colis.",
+    "note": "Budget alimentaire de 3 500 € pour 175 colis. Le devis retient 19,65 € de produits par colis. Une enveloppe de 100 € couvre les emballages. Au 8 octobre, 128 inscriptions étaient enregistrées.",
+    "sources": [
+      {
+        "url": "https://data.megalis.bretagne.bzh/OpenData/262902620/Deliberation/2024/727520/00038a37f922a9bede6a41a9387235a8de7b431dbc33b30e7ae25f793c384451.pdf#page=1",
+        "title": "Organisation des colis de Noël",
+        "publisher": "CCAS de Pont-Aven",
+        "date": "2024-10-08",
+        "locator": "P. 1–2, composition et emballage. Comptes 60623 et 6232"
+      }
+    ]
+  },
+  {
+    "city": "La Bouëxière",
+    "code": "35031",
+    "dept": "35",
+    "region": "Bretagne",
+    "year": 2024,
+    "org": "CCAS de La Bouëxière",
+    "title": "Colis de Noël des aînés",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 3415,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne souhaitant pas participer au repas ou ne pouvant s’y rendre.",
+    "note": "Le CCAS publie séparément le coût des colis, du repas et de l’animation en établissement.",
+    "sources": [
+      {
+        "url": "https://www.mairie-labouexiere.fr/wp-content/uploads/sites/4/2025/06/Bulletin_Contact_160_juin_2025_web.pdf#page=11",
+        "title": "Contact n° 160, activité du CCAS en 2024",
+        "publisher": "Ville de La Bouëxière",
+        "date": null,
+        "locator": "Juin 2025, p. 10–11, actions en faveur du lien social"
+      }
+    ]
+  },
+  {
+    "city": "Grand-Champ",
+    "code": "56067",
+    "dept": "56",
+    "region": "Bretagne",
+    "year": 2025,
+    "org": "CCAS de Grand-Champ",
+    "title": "Colis de Noël des aînés",
+    "q": 50,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 863.56,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": 17.27,
+    "unitKind": "estime",
+    "unitTax": null,
+    "eligibility": "Aînés empêchés pour raisons de santé, habitants de plus de 80 ans ayant répondu et résidents d’EHPAD selon les conditions du bilan.",
+    "note": "Remises à domicile en décembre 2025 et janvier 2026. Le coût publié couvre le contenu des colis. Les contenants sont exclus.",
+    "sources": [
+      {
+        "url": "https://data.megalis.bretagne.bzh/OpenData/265600809/Deliberation/2026/1025257/a78d51d1076107a9546712c9ad5b69161ec1e22e5e73b233d63b8c668193a4e0.pdf#page=19",
+        "title": "Rapport d’activité 2025 du pôle Solidarité",
+        "publisher": "CCAS de Grand-Champ",
+        "date": "2026-02-10",
+        "locator": "P. 19, « Colis de Noël aux aînés »"
+      }
+    ]
+  },
+  {
+    "city": "Chaumes-en-Retz",
+    "code": "44005",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "year": 2025,
+    "org": "Ville et CCAS de Chaumes-en-Retz",
+    "title": "Colis à domicile pour les aînés",
+    "q": 298,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans n’ayant pas participé au repas des aînés.",
+    "note": "En décembre, élus et membres du CCAS ont remis à domicile 193 colis simples et 105 colis pour couples, soit 298 paniers au total.",
+    "sources": [
+      {
+        "url": "https://www.chaumesenretz.fr/wp-content/uploads/2025/12/BulletinJanvierSite_compressed.pdf#page=6",
+        "title": "Bulletin municipal n° 27",
+        "publisher": "Ville de Chaumes-en-Retz",
+        "date": null,
+        "locator": "Janvier 2026, p. 6, « Des colis de Noël attendus »"
+      }
+    ]
+  },
+  {
+    "city": "Blainville-sur-Orne",
+    "code": "14076",
+    "dept": "14",
+    "region": "Normandie",
+    "year": 2019,
+    "org": "Ville de Blainville-sur-Orne",
+    "title": "Colis de Noël des seniors",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune concernés par l’action municipale.",
+    "note": "Le bilan dénombre 357 bénéficiaires. Il ne précise ni le nombre de paniers physiques ni le coût isolé des colis.",
+    "sources": [
+      {
+        "url": "https://www.blainville-sur-orne.fr/upload/document/Compte_rendu_ACTION_SOCIALE_du_11_decembre_2024.pdf#page=4",
+        "title": "Compte rendu de la commission municipale Action sociale",
+        "publisher": "Ville de Blainville-sur-Orne",
+        "date": "2024-12-11",
+        "locator": "P. 4, animation senior, bilan financier"
+      }
+    ]
+  },
+  {
+    "city": "Blainville-sur-Orne",
+    "code": "14076",
+    "dept": "14",
+    "region": "Normandie",
+    "year": 2023,
+    "org": "Ville de Blainville-sur-Orne",
+    "title": "Colis de Noël des seniors",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune concernés par l’action municipale.",
+    "note": "Le bilan dénombre 674 bénéficiaires. Il ne précise ni le nombre de paniers physiques ni le coût isolé des colis.",
+    "sources": [
+      {
+        "url": "https://www.blainville-sur-orne.fr/upload/document/Compte_rendu_ACTION_SOCIALE_du_11_decembre_2024.pdf#page=4",
+        "title": "Compte rendu de la commission municipale Action sociale",
+        "publisher": "Ville de Blainville-sur-Orne",
+        "date": "2024-12-11",
+        "locator": "P. 4, animation senior, bilan financier"
+      }
+    ]
+  },
+  {
+    "city": "Blainville-sur-Orne",
+    "code": "14076",
+    "dept": "14",
+    "region": "Normandie",
+    "year": 2024,
+    "org": "Ville de Blainville-sur-Orne",
+    "title": "Colis de Noël des seniors",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune concernés par l’action municipale.",
+    "note": "Le bilan dénombre 674 bénéficiaires. Il ne précise ni le nombre de paniers physiques ni le coût isolé des colis.",
+    "sources": [
+      {
+        "url": "https://www.blainville-sur-orne.fr/upload/document/Compte_rendu_ACTION_SOCIALE_du_11_decembre_2024.pdf#page=4",
+        "title": "Compte rendu de la commission municipale Action sociale",
+        "publisher": "Ville de Blainville-sur-Orne",
+        "date": "2024-12-11",
+        "locator": "P. 4, animation senior, bilan financier"
+      }
+    ]
+  },
+  {
+    "city": "Blainville-sur-Orne",
+    "code": "14076",
+    "dept": "14",
+    "region": "Normandie",
+    "year": 2025,
+    "org": "Ville de Blainville-sur-Orne",
+    "title": "Colis de Noël des seniors",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 15605,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune concernés par l’action municipale.",
+    "note": "La commission chiffre les colis séparément du repas. Elle décrit le volume de distribution comme stable sans le chiffrer.",
+    "sources": [
+      {
+        "url": "https://www.blainville-sur-orne.fr/upload/document/Compte_rendu_CASS_du_10_decembre_2025.pdf#page=3",
+        "title": "Compte rendu de la commission municipale Action sociale",
+        "publisher": "Ville de Blainville-sur-Orne",
+        "date": "2025-12-10",
+        "locator": "P. 3, dépenses des colis de Noël"
+      }
+    ]
+  },
+  {
+    "city": "Moreuil",
+    "code": "80570",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "year": 2023,
+    "org": "Ville de Moreuil",
+    "title": "Colis de fin d’année des aînés",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": 15,
+    "unitKind": "valeur",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 70 ans et plus selon le bulletin.",
+    "note": "Le colis de produits festifs est valorisé à 15 €. Il s’ajoute à un bon d’achat de 15 €. Les colis ont été remis à domicile les 6 et 7 décembre.",
+    "sources": [
+      {
+        "url": "https://moreuil.com/magazine/moreuil-site/29/Janvier%202024.pdf#page=8",
+        "title": "Moreuil Infos, bilan des colis de fin d’année",
+        "publisher": "Ville de Moreuil",
+        "date": null,
+        "locator": "Janvier 2024, p. 8, rubrique Solidarités"
+      }
+    ]
+  },
+  {
+    "city": "Cuincy",
+    "code": "59165",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "year": 2023,
+    "org": "Ville de Cuincy",
+    "title": "Colis de Noël des aînés",
+    "q": 1285,
+    "stage": "annonce",
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Cuincynois âgés de 68 ans et plus.",
+    "note": "Lors du débat d’octobre, l’adjointe annonce un ordre de grandeur de 1 285 colis. Le maire situe le coût entre 15 et 20 € par colis.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/9c2d015fb3d2b44ab64694d0284a4ff4",
+        "title": "Procès-verbal du conseil municipal",
+        "publisher": "Ville de Cuincy (copie sur Pappers Politique)",
+        "date": "2023-10-12",
+        "locator": "Délibération DEL2023_056, p. 12–14"
+      }
+    ]
+  },
+  {
+    "city": "Dunkerque",
+    "code": "59183",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "year": 2020,
+    "org": "CCAS de Dunkerque",
+    "title": "Colis des seniors à domicile",
+    "q": 7000,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors dunkerquois bénéficiant de la campagne de fin d’année.",
+    "note": "Pendant la crise sanitaire, les colis ont été livrés au domicile des bénéficiaires. La Mission seniors de la Ville a été créée en janvier 2021.",
+    "sources": [
+      {
+        "url": "https://www.ville-dunkerque.fr/fileadmin/user_upload/Conseils_municipaux/2021/2021-06-28/2021-06-28-PV-CM-DK.pdf#page=10",
+        "title": "Procès-verbal du conseil municipal, politique en faveur des seniors",
+        "publisher": "Ville de Dunkerque",
+        "date": "2021-06-28",
+        "locator": "P. 10, bilan de la campagne colis, passeports et banquet"
+      }
+    ]
+  },
+  {
+    "city": "Dunkerque",
+    "code": "59183",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "year": 2023,
+    "org": "Ville et CCAS de Dunkerque",
+    "title": "Panier de produits régionaux",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors domiciliés à Dunkerque à partir de l’année de leurs 62 ans, selon les modalités de la campagne.",
+    "note": "La charte décrit le panier et les prestations entre lesquelles les seniors peuvent choisir.",
+    "sources": [
+      {
+        "url": "https://www.ville-dunkerque.fr/fileadmin/user_upload/Actualites/2023/CHARTE_DES_BONNES_PRATIQUES_POUR_LA_CAMPAGNE_COLIS_maj_10.10.2023_-_Diffusion_interne.pdf#page=3",
+        "title": "Charte de bonnes pratiques de la campagne seniors",
+        "publisher": "Ville de Dunkerque",
+        "date": "2023-10-10",
+        "locator": "Articles 1 et 2, conditions et description du bonus"
+      }
+    ]
+  },
+  {
+    "city": "Nantes",
+    "code": "44109",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "year": 2024,
+    "org": "Ville et CCAS de Nantes",
+    "title": "Colis cadeaux gourmands",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Nantais de plus de 60 ans à faibles revenus.",
+    "note": "Retrait du 2 au 31 décembre. Le service indique environ 2 000 bénéficiaires par an sans publier de bilan chiffré propre à 2024.",
+    "sources": [
+      {
+        "url": "https://metropole.nantes.fr/actualites/seniors-les-colis-cadeaux-sont-arrives",
+        "title": "Seniors, les colis cadeaux sont arrivés",
+        "publisher": "Ville de Nantes et Nantes Métropole",
+        "date": "2024-12-02",
+        "locator": "Déclaration du service prestations du CCAS"
+      }
+    ]
+  },
+  {
+    "city": "Rouen",
+    "code": "76540",
+    "dept": "76",
+    "region": "Normandie",
+    "year": 2014,
+    "org": "Ville de Rouen",
+    "title": "Colis gastronomiques de Noël",
+    "q": 8600,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de Rouen visées par l’opération municipale.",
+    "note": "Le bilan distingue 8 600 colis gastronomiques et 925 coffrets de toilette en EHPAD. Seuls les colis alimentaires sont comptés. Le reportage précise que le dispositif municipal concernait les plus de 70 ans et proposait des produits festifs, notamment foie gras et chocolats. Son ordre de grandeur rétrospectif n’est pas un décompte de 2014 : conserver les 8 600 colis du bilan municipal. La restriction mentionnée pour Noël 2015 est une annonce et non une remise attestée.",
+    "sources": [
+      {
+        "url": "https://www.ici.fr/infos/economie-social/plus-de-colis-de-noel-pour-7000-retraites-rouen-1446651924",
+        "title": "Plus de colis de Noël pour 7000 retraités à Rouen",
+        "publisher": "ICI Normandie (Radio France)",
+        "date": "2015-11-04",
+        "locator": "Reportage du 4 novembre 2015, rappel du dispositif antérieur instauré en 2009."
+      },
+      {
+        "url": "https://rouen.fr/sites/default/files/cm/2016-11-14/9-1ann1.pdf#page=27",
+        "title": "Rapport sur la dotation de solidarité urbaine, actions 2014",
+        "publisher": "Ville de Rouen",
+        "date": "2016-11-14",
+        "locator": "Annexe 9.1, p. 27, « L’opération colis de Noël »"
+      }
+    ]
+  },
+  {
+    "city": "Lille",
+    "code": "59350",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "year": 2026,
+    "org": "Ville de Lille",
+    "title": "Colis de fin d’année",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 70 ans non imposables, ou habitants répondant aux critères d’AAH, d’invalidité ou de retraite détaillés par la Ville.",
+    "note": "L’inscription se fait en ligne ou dans les mairies de quartier, jusqu’au 18 décembre.",
+    "sources": [
+      {
+        "url": "https://www.lille.fr/vauban-esquermes/Actualites/Colis-de-fin-d-annee-2026-inscriptions",
+        "title": "Colis de fin d’année 2026, inscriptions",
+        "publisher": "Ville de Lille",
+        "date": null,
+        "locator": "Conditions d’accès et calendrier 2026 pour les quartiers lillois"
+      }
+    ]
+  },
+  {
+    "city": "Le Havre",
+    "code": "76351",
+    "dept": "76",
+    "region": "Normandie",
+    "year": 2026,
+    "org": "Ville du Havre et CCAS",
+    "title": "Coffret de dégustation des seniors",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidence au Havre, naissance avant le 1er janvier 1957 et plafond de revenu fiscal selon le foyer.",
+    "note": "La Ville signale des difficultés d’approvisionnement dans plusieurs points de retrait. Le total livré reste à documenter.",
+    "sources": [
+      {
+        "url": "https://lehavre.fr/services-au-quotidien/solidarite-association/colis-de-noel",
+        "title": "Colis de Noël, calendrier et conditions",
+        "publisher": "Ville du Havre",
+        "date": null,
+        "locator": "Campagne 2026, modalités d’obtention et avis sur les points de distribution"
+      }
+    ]
+  },
+  {
+    "city": "Quimper",
+    "code": "29232",
+    "dept": "29",
+    "region": "Bretagne",
+    "year": 2023,
+    "org": "Ville et CCAS de Quimper",
+    "title": "Colis de Noël des aînés",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Quimpérois de 70 ans et plus qui choisissent le colis.",
+    "note": "Période de retrait annoncée du 5 décembre 2023 au 5 janvier 2024. Le repas communal constitue l’autre option.",
+    "sources": [
+      {
+        "url": "https://www.quimper.bzh/actualite/38962/3-inscription-a-l-offre-de-noel-pour-les-aines.htm",
+        "title": "Campagne d’inscription à l’offre de Noël",
+        "publisher": "Ville de Quimper",
+        "date": "2023-10-17",
+        "locator": "Conditions d’inscription et calendrier des retraits"
+      }
+    ]
+  },
+  {
+    "city": "Quimper",
+    "code": "29232",
+    "dept": "29",
+    "region": "Bretagne",
+    "year": 2024,
+    "org": "Ville et CCAS de Quimper",
+    "title": "Colis de Noël des aînés",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Quimpérois de 70 ans et plus qui choisissent le colis.",
+    "note": "Période de retrait annoncée du 3 décembre 2024 au 3 janvier 2025. Le repas communal constitue l’autre option.",
+    "sources": [
+      {
+        "url": "https://www.quimper.bzh/actualite/43095/3-lancement-de-la-campagne-d-inscription-a-l-offre-de-noel-pour-les-aines.htm",
+        "title": "Campagne d’inscription à l’offre de Noël",
+        "publisher": "Ville de Quimper",
+        "date": "2024-09-27",
+        "locator": "Conditions d’inscription et calendrier des retraits"
+      }
+    ]
+  },
+  {
+    "city": "Quimper",
+    "code": "29232",
+    "dept": "29",
+    "region": "Bretagne",
+    "year": 2026,
+    "org": "Ville et CCAS de Quimper",
+    "title": "Colis de Noël des aînés",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Quimpérois de 71 ans et plus qui choisissent le colis.",
+    "note": "Période de retrait annoncée du 2 décembre 2026 au 8 janvier 2027. Le repas communal constitue l’autre option.",
+    "sources": [
+      {
+        "url": "https://www.quimper.bzh/actualite/52122/3-inscription-aux-colis-de-noel-pour-les-aines.htm",
+        "title": "Campagne d’inscription à l’offre de Noël",
+        "publisher": "Ville de Quimper",
+        "date": "2026-10-27",
+        "locator": "Conditions d’inscription et calendrier des retraits"
+      }
+    ]
+  },
+  {
+    "city": "Tourcoing",
+    "code": "59599",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "year": 2021,
+    "org": "CCAS de Tourcoing",
+    "title": "Colis gourmands de fin d’année",
+    "q": 12000,
+    "stage": "annonce",
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Tourquennois à partir de 65 ans.",
+    "note": "Le magazine annonce près de 12 000 colis. Le chèque de 20 €, proposé en alternative, est une prestation distincte.",
+    "sources": [
+      {
+        "url": "https://www.tourcoing.fr/content/download/262211/4538695/version/1/file/242web%2B%2B%2Bliens.pdf#page=5",
+        "title": "Tourcoing Info n° 242, campagne des colis de Noël",
+        "publisher": "Ville de Tourcoing",
+        "date": "2021-11-18",
+        "locator": "P. 5, campagne annoncée à partir du 24 novembre"
+      }
+    ]
+  },
+  {
+    "city": "Tourcoing",
+    "code": "59599",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "year": 2022,
+    "org": "CCAS de Tourcoing",
+    "title": "Colis gourmands de fin d’année",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans selon le magazine municipal.",
+    "note": "Choix entre un colis gourmand et un chèque pour les commerces de la ville. Le retrait débute le 22 novembre.",
+    "sources": [
+      {
+        "url": "https://www.tourcoing.fr/wp-content/uploads/2025/11/TourcoingInfon273.pdf#page=7",
+        "title": "Tourcoing Info n° 273, cadeaux aux seniors",
+        "publisher": "Ville de Tourcoing",
+        "date": "2022-11-17",
+        "locator": "P. 7, campagne des cadeaux aux seniors"
+      }
+    ]
+  },
+  {
+    "city": "Tourcoing",
+    "code": "59599",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "year": 2024,
+    "org": "CCAS de Tourcoing",
+    "title": "Colis gourmands de fin d’année",
+    "q": 5000,
+    "stage": "distribue",
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors tourquennois bénéficiaires de la campagne de fin d’année.",
+    "note": "Le bilan indique près de 5 000 colis et 5 500 chèques-cadeaux. Les chèques sont comptés à part.",
+    "sources": [
+      {
+        "url": "https://www.tourcoing.fr/content/download/317080/5204946/version/1/file/Tempo37_WEB.pdf#page=4",
+        "title": "Tempo n° 37, colis seniors de fin d’année",
+        "publisher": "Ville de Tourcoing",
+        "date": null,
+        "locator": "Printemps 2025, p. 4, rubrique Solidarité"
+      }
+    ]
+  },
+  {
+    "city": "Tourcoing",
+    "code": "59599",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "year": 2025,
+    "org": "Ville et CCAS de Tourcoing",
+    "title": "Colis gourmands de fin d’année",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors tourquennois bénéficiaires du cadeau de fin d’année.",
+    "note": "Le panier contient des produits des Hauts-de-France. Le choix du colis ou du chèque-cadeau est possible lors du retrait.",
+    "sources": [
+      {
+        "url": "https://www.tourcoing.fr/2025/10/30/distribution-du-traditionnel-cadeau-de-fin-dannee-edition-2025",
+        "title": "Distribution du cadeau de fin d’année 2025",
+        "publisher": "Ville de Tourcoing",
+        "date": "2025-10-30",
+        "locator": "Modalités et lieux de distribution"
+      }
+    ]
+  },
+  {
+    "city": "Saumur",
+    "code": "49328",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "year": 2024,
+    "org": "CCAS de Saumur",
+    "title": "Paniers garnis des fêtes solidaires",
+    "q": 280,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles résidant à Saumur, quotient familial inférieur ou égal à 503 €.",
+    "note": "165 familles ont reçu des paniers le 12 décembre. Le total comprend 190 colis adultes, 60 pour enfants et 30 pour bébés.",
+    "sources": [
+      {
+        "url": "https://www.ville-saumur.fr/actualites/fetes-solidaires-du-ccas-retour-sur-une-initiative-chaleureuse-et-solidaire",
+        "title": "Bilan des fêtes solidaires du CCAS",
+        "publisher": "Ville de Saumur",
+        "date": "2024-12-13",
+        "locator": "Rubrique « Distribution de colis alimentaires »"
+      }
+    ],
+    "family": "festif-solidaire"
+  },
+  {
+    "city": "Saumur",
+    "code": "49328",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "year": 2025,
+    "org": "CCAS de Saumur",
+    "title": "Paniers garnis des fêtes solidaires",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles résidant à Saumur, quotient familial inférieur ou égal à 503 €.",
+    "note": "Le CCAS annonce un colis par adulte à partir de 21 ans pour la distribution du 4 décembre.",
+    "sources": [
+      {
+        "url": "https://www.ville-saumur.fr/grands-projets/fetes-solidaires-du-ccas-inscriptions-2",
+        "title": "Fêtes solidaires du CCAS, inscriptions",
+        "publisher": "Ville de Saumur",
+        "date": null,
+        "locator": "Novembre 2025, conditions et calendrier pour le 4 décembre"
+      }
+    ],
+    "family": "festif-solidaire"
+  },
+  {
+    "city": "Saumur",
+    "code": "49328",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "year": 2026,
+    "org": "CCAS de Saumur",
+    "title": "Paniers garnis des fêtes solidaires",
+    "q": 219,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles résidant à Saumur, quotient familial inférieur ou égal à 503 €.",
+    "note": "Le 3 décembre, le CCAS a distribué 165 colis pour adultes, 38 pour enfants et 16 pour bébés, soit 219 au total.",
+    "sources": [
+      {
+        "url": "https://www.ville-saumur.fr/actualites/les-fetes-solidaires-du-ccas-4",
+        "title": "Bilan des fêtes solidaires 2026",
+        "publisher": "Ville de Saumur",
+        "date": "2026-12-05",
+        "locator": "Distribution du 3 décembre 2026 à la salle des Hauts Quartiers"
+      }
+    ],
+    "family": "festif-solidaire"
+  },
+  {
+    "city": "Langueux",
+    "code": "22106",
+    "dept": "22",
+    "region": "Bretagne",
+    "year": 2020,
+    "org": "Ville de Langueux",
+    "title": "Colis gourmands des aînés",
+    "q": 586,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 71 ans, y compris les résidents des établissements cités.",
+    "note": "La Ville a remplacé le repas pendant la crise sanitaire. Les colis de commerçants locaux ont été retirés ou livrés à domicile par les élus du 14 au 18 décembre.",
+    "sources": [
+      {
+        "url": "https://www.langueux.fr/medias/2020/12/BREVES-327_VF_BD.pdf#page=10",
+        "title": "Brèves n° 327, colis gourmands pour les aînés",
+        "publisher": "Ville de Langueux",
+        "date": null,
+        "locator": "P. 10, bilan des distributions de décembre 2020"
+      }
+    ]
+  },
+  {
+    "city": "La Chapelle-Saint-Aubin",
+    "code": "72065",
+    "dept": "72",
+    "region": "Pays de la Loire",
+    "year": 2025,
+    "org": "CCAS de La Chapelle-Saint-Aubin",
+    "title": "Colis de Noël des aînés",
+    "q": 300,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 69 ans.",
+    "note": "Distribution en mairie et portage à domicile le 5 décembre, à l’occasion du mini-salon du bien vieillir.",
+    "sources": [
+      {
+        "url": "https://www.lachapellesaintaubin.fr/wp-content/uploads/2026/02/Bulletin-n%C2%B0115-Site.pdf#page=15",
+        "title": "Le Petit Capellau n° 115",
+        "publisher": "Commune de La Chapelle-Saint-Aubin",
+        "date": null,
+        "locator": "Janvier 2026, p. 15, « Remise des colis et mini salon »"
+      }
+    ]
+  },
+  {
+    "city": "Le Horps",
+    "code": "53116",
+    "dept": "53",
+    "region": "Pays de la Loire",
+    "year": 2020,
+    "org": "Commune et CCAS du Horps",
+    "title": "Colis gourmands des aînés",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": 15,
+    "unitKind": "valeur",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans.",
+    "note": "Le conseil fixe la valeur du colis à 15 € et demande au CCAS de financer la moitié de la dépense. Trois commerces locaux fournissent les produits.",
+    "sources": [
+      {
+        "url": "https://www.le-horps.fr/download/103/compte-rendu-conseil-muncipal/3351/09-novembre-2020.pdf#page=5",
+        "title": "Délibération municipale sur les colis des aînés",
+        "publisher": "Commune du Horps",
+        "date": "2020-11-09",
+        "locator": "Délibération 2020/005, p. 5, imputation à l’article 6232"
+      }
+    ]
+  },
+  {
+    "city": "Val-de-Reuil",
+    "code": "27701",
+    "dept": "27",
+    "region": "Normandie",
+    "year": 2020,
+    "org": "Ville de Val-de-Reuil",
+    "title": "Colis de fin d’année des seniors",
+    "q": 1179,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Val-de-Reuil.",
+    "note": "Les élus et les agents ont distribué les colis entre le 9 et le 16 décembre.",
+    "sources": [
+      {
+        "url": "https://www.valdereuil.fr/wp-content/uploads/2021/02/PV_20201216.pdf#page=12",
+        "title": "Procès-verbal du conseil municipal",
+        "publisher": "Ville de Val-de-Reuil",
+        "date": "2020-12-16",
+        "locator": "P. 12, informations du maire, « Colis de fin d’année »"
+      }
+    ]
+  },
+  {
+    "city": "Val-de-Reuil",
+    "code": "27701",
+    "dept": "27",
+    "region": "Normandie",
+    "year": 2025,
+    "org": "CCAS de Val-de-Reuil",
+    "title": "Colis de Noël des seniors",
+    "q": 1303,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Val-de-Reuil.",
+    "note": "Le rapport indique plus de 1 000 colis délivrés en une journée en décembre. Le nombre exact reste à documenter. Le procès-verbal municipal publié ultérieurement précise le total 2025 : 1 303 colis distribués, dont 1 087 en une journée le 12 décembre. Les 1 484 recensés correspondent à un autre décompte.",
+    "sources": [
+      {
+        "url": "https://www.valdereuil.fr/wp-content/uploads/2026/01/D260101-RAPPORT-DORIENTATION-BUDGETAIRE-2026.pdf#page=7",
+        "title": "Rapport d’orientation budgétaire 2026",
+        "publisher": "CCAS de Val-de-Reuil",
+        "date": "2026-01-14",
+        "locator": "Délibération 26/01/01, bilan des actions de décembre 2025"
+      },
+      {
+        "url": "https://www.valdereuil.fr/wp-content/uploads/2026/11/PV-CM-du-10-octobre-2026-V0-SA.pdf#page=13",
+        "title": "Procès-verbal du conseil municipal, rubrique Colis des seniors",
+        "publisher": "Ville de Val-de-Reuil",
+        "date": null,
+        "locator": "Page 13 du PDF, ligne Bilan 2025 : 1 303 colis distribués, dont 1 087 le 12 décembre 2025."
+      }
+    ]
+  },
+  {
+    "city": "Val-de-Reuil",
+    "code": "27701",
+    "dept": "27",
+    "region": "Normandie",
+    "year": 2026,
+    "org": "CCAS de Val-de-Reuil",
+    "title": "Colis de Noël des seniors",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans révolus.",
+    "note": "Le conseil d’administration vote les critères d’attribution et l’imputation au compte 6232, fêtes et cérémonies.",
+    "sources": [
+      {
+        "url": "https://www.valdereuil.fr/wp-content/uploads/2026/11/D261107-Colis-de-Noel-Seniors.pdf#page=2",
+        "title": "Action en faveur des seniors, colis de Noël",
+        "publisher": "CCAS de Val-de-Reuil",
+        "date": "2026-11-17",
+        "locator": "Délibération 26/11/07, critères d’attribution et imputation"
+      }
+    ]
+  },
+  {
+    "city": "Cherbourg-en-Cotentin",
+    "code": "50129",
+    "dept": "50",
+    "region": "Normandie",
+    "year": 2022,
+    "org": "CCAS de Cherbourg-en-Cotentin",
+    "title": "Colis de Noël des seniors",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors accompagnés par la direction Autonomie.",
+    "note": "Des jeunes du dispositif C’Citoyen ont participé aux distributions et aux actions du service de lutte contre l’isolement.",
+    "sources": [
+      {
+        "url": "https://www.cherbourg.fr/fileadmin/user_upload/Ma_ville/Vie_politique/actes_reglementaires_du_CCAS/CA_du_CCAS/DEL_2023_016_DOB_2023_-_Presentation_ROB.pdf#page=9",
+        "title": "Rapport d’orientations budgétaires 2023",
+        "publisher": "CCAS de Cherbourg-en-Cotentin",
+        "date": null,
+        "locator": "Bilan 2022 de la direction Autonomie, p. 9"
+      }
+    ]
+  },
+  {
+    "city": "Cherbourg-en-Cotentin",
+    "code": "50129",
+    "dept": "50",
+    "region": "Normandie",
+    "year": 2023,
+    "org": "Ville et CCAS de Cherbourg-en-Cotentin",
+    "title": "Colis de Noël des seniors",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors accompagnés dans les actions de lutte contre l’isolement.",
+    "note": "La Ville indique 450 bénéficiaires des livraisons, réalisées avec des jeunes du dispositif C’Citoyen. Elle ne détaille pas le nombre de paniers physiques.",
+    "sources": [
+      {
+        "url": "https://www.cherbourg.fr/fileadmin/user_upload/Ma_ville/Vie_politique/Les_conseils_municipaux/deliberations/2024/avril_2024/11_-_DEL2024_062A_-_rapport_developpement_durable.pdf#page=50",
+        "title": "Rapport sur la situation en matière de développement durable 2023",
+        "publisher": "Ville de Cherbourg-en-Cotentin",
+        "date": "2024-04-10",
+        "locator": "Délibération DEL2024_062A, p. 50, lutte contre l’isolement"
+      }
+    ]
+  },
+  {
+    "city": "Argentan",
+    "code": "61006",
+    "dept": "61",
+    "region": "Normandie",
+    "year": 2021,
+    "org": "Ville d’Argentan",
+    "title": "Coffrets-repas de Noël",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées bénéficiaires de l’opération municipale.",
+    "note": "La consultation distingue le lot 1 des coffrets pour couples ou personnes seules et le lot 2 de restauration collective. L’avis décrit les achats envisagés.",
+    "sources": [
+      {
+        "url": "https://www.argentan.fr/wp-content/uploads/2021/07/20210726_repas_colis_noel_personnes_agees_rc.pdf#page=2",
+        "title": "Règlement de consultation des coffrets-repas de Noël",
+        "publisher": "Ville d’Argentan",
+        "date": null,
+        "locator": "Juillet 2021, lot 1, articles 1 et 2"
+      }
+    ]
+  },
+  {
+    "city": "Alençon",
+    "code": "61001",
+    "dept": "61",
+    "region": "Normandie",
+    "year": 2020,
+    "org": "CCAS d’Alençon",
+    "title": "Colis de Noël de l’aide alimentaire",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Alençonnais inscrits auprès des structures d’aide alimentaire.",
+    "note": "Dans son plan de relance, le CCAS décrit une distribution destinée à tous les inscrits des structures d’aide alimentaire.",
+    "sources": [
+      {
+        "url": "https://alencon.fr/fileadmin/user_upload/VILLE/Actualites/Ville-Actu-2021/rap-VILLE-2020_V2-BD.pdf#page=22",
+        "title": "Rapport d’activité 2020 de la Ville",
+        "publisher": "Ville d’Alençon",
+        "date": null,
+        "locator": "P. 22, centre communal d’action sociale"
+      }
+    ],
+    "family": "festif-solidaire"
+  },
+  {
+    "city": "Bernay",
+    "code": "27056",
+    "dept": "27",
+    "region": "Normandie",
+    "year": 2026,
+    "org": "CCAS de Bernay",
+    "title": "Colis de Noël des aînés",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bernayens de plus de 65 ans inscrits auprès du CCAS.",
+    "note": "Le retrait des colis gourmands est annoncé pour le lundi 14 décembre à la Maison des associations.",
+    "sources": [
+      {
+        "url": "https://www.bernaylaville.fr/actualites/colis-de-noel-un-moment-de-partage-pour-nos-aines/",
+        "title": "Colis de Noël, modalités de retrait",
+        "publisher": "Ville de Bernay",
+        "date": null,
+        "locator": "Distribution 2026, calendrier et lieu"
+      },
+      {
+        "url": "https://www.bernaylaville.fr/action-sociale/colis-de-noel-et-repas-des-cheveux-blancs/",
+        "title": "Colis de Noël et repas des cheveux blancs",
+        "publisher": "CCAS de Bernay",
+        "date": null,
+        "locator": "Conditions d’attribution 2026"
+      }
+    ]
+  },
+  {
+    "city": "Ectot-l’Auber",
+    "code": "76227",
+    "dept": "76",
+    "region": "Normandie",
+    "year": 2023,
+    "org": "CCAS d’Ectot-l’Auber",
+    "title": "Paniers garnis de Noël",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans.",
+    "note": "Le bilan cite 73 bénéficiaires. La commande envisagée prévoyait 20 colis doubles et 31 simples, fournis par Aux Trois Petits Grains de Bonheur. Le décompte final par type reste à vérifier.",
+    "sources": [
+      {
+        "url": "https://def773hwqc19t.cloudfront.net/website/uploads/5459/2024/le_ptit_ectotais_2023_compresse.pdf#page=13",
+        "title": "Le P’tit Ectotais, bulletin municipal",
+        "publisher": "Commune d’Ectot-l’Auber",
+        "date": "2024-01-20",
+        "locator": "P. 13, distribution des 12 et 14 décembre, et comptes rendus du conseil"
+      }
+    ]
+  },
+  {
+    "city": "Soissons",
+    "code": "02722",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "year": 2023,
+    "org": "Ville de Soissons",
+    "title": "Colis de Noël des seniors",
+    "q": 1872,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors soissonnais, en foyer individuel, en couple ou en EHPAD.",
+    "note": "Le total additionne 1 200 colis individuels, 350 pour couples et 322 en EHPAD. La Ville a aussi distribué 1 200 bons d’achat.",
+    "sources": [
+      {
+        "url": "https://www.soissons.fr/2023/12/21/un-noel-chaleureux-pour-les-seniors-de-soissons/",
+        "title": "Bilan des fêtes de fin d’année pour les seniors",
+        "publisher": "Ville de Soissons",
+        "date": "2023-12-21",
+        "locator": "Répartition entre colis individuels, couples et EHPAD"
+      }
+    ]
+  },
+  {
+    "city": "Saint-Quentin",
+    "code": "02691",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "year": 2026,
+    "org": "Ville et CCAS de Saint-Quentin",
+    "title": "Colis de Noël des seniors",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans non imposables sur les revenus 2025.",
+    "note": "Dépôt des demandes en octobre. La commune prévoit un rendez-vous de retrait sur présentation des justificatifs.",
+    "sources": [
+      {
+        "url": "https://www.saint-quentin.fr/134-le-3eme-age.htm",
+        "title": "Colis et repas de fin d’année",
+        "publisher": "Ville de Saint-Quentin",
+        "date": null,
+        "locator": "Conditions de résidence, de ressources et de retrait de la campagne 2026"
+      }
+    ]
+  },
+  {
+    "city": "Beauvais",
+    "code": "60057",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "year": 2024,
+    "org": "CCAS de Beauvais",
+    "title": "Colis gourmands des seniors",
+    "q": 7900,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Beauvaisiens de plus de 60 ans et leur conjoint.",
+    "note": "La presse locale, qui interroge la direction du CCAS, indique 7 900 colis. Parmi eux, 700 ont été portés à domicile.",
+    "sources": [
+      {
+        "url": "https://www.lobservateurdebeauvais.fr/seniors-colis-noel-ccas/",
+        "title": "Bilan de la distribution des colis de Noël",
+        "publisher": "L’Observateur de Beauvais",
+        "date": "2024-11-29",
+        "locator": "Reportage, partie sur les retraits et légende du décompte"
+      }
+    ]
+  },
+  {
+    "city": "Beauvais",
+    "code": "60057",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "year": 2025,
+    "org": "CCAS de Beauvais",
+    "title": "Colis gourmands des seniors",
+    "q": 8000,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Beauvaisiens de plus de 60 ans et leur conjoint.",
+    "note": "Le reportage est publié pendant le retrait. Le total annoncé inclut les envois aux résidences et à domicile.",
+    "sources": [
+      {
+        "url": "https://www.lobservateurdebeauvais.fr/colis-noel-ccas-drive/",
+        "title": "La distribution des 8 000 colis commence à l’Elispace",
+        "publisher": "L’Observateur de Beauvais",
+        "date": "2025-11-25",
+        "locator": "Entretien avec la directrice du CCAS et logistique du retrait"
+      },
+      {
+        "url": "https://www.beauvaisis.fr/app/uploads/1/2025/10/CCAS-Programme-Senior-95x200-Sept-Dec-2025.pdf#page=9",
+        "title": "Programme seniors septembre–décembre 2025",
+        "publisher": "CCAS de Beauvais",
+        "date": null,
+        "locator": "P. 9, modalités de distribution"
+      }
+    ]
+  },
+  {
+    "city": "Beauvais",
+    "code": "60057",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "year": 2026,
+    "org": "CCAS de Beauvais",
+    "title": "Colis gourmands des seniors",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Retraités beauvaisiens inscrits au dispositif.",
+    "note": "L’ESAT ANRH de Beauvais a confectionné 8 200 colis. La direction du CCAS signale 700 livraisons à domicile ou en résidence lors du reportage. Les retraits ont été constatés le 24 novembre 2026 au Sabl’ier. Les 8 200 colis préparés ne constituent pas un décompte final des remises.",
+    "sources": [
+      {
+        "url": "https://www.lobservateurdebeauvais.fr/8-200-colis-noel-seniors/",
+        "title": "8 200 colis de Noël offerts aux seniors de Beauvais",
+        "publisher": "L’Observateur de Beauvais",
+        "date": "2026-11-24",
+        "locator": "Reportage du 24 novembre au Sabl’ier, retraits en cours constatés lors du reportage ; 8 200 préparés et prévus sur la semaine."
+      },
+      {
+        "url": "https://www.beauvaisis.fr/app/uploads/1/2026/09/CCAS-Programme-Senior-95x200-SEPT-DEC-2026-MOD.pdf",
+        "title": "Programme seniors septembre–décembre 2026",
+        "publisher": "CCAS de Beauvais",
+        "date": null,
+        "locator": "Section « Distribution colis », 23–27 novembre 2026"
+      }
+    ]
+  },
+  {
+    "city": "Prémesques",
+    "code": "59470",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "year": 2024,
+    "org": "Ville de Prémesques",
+    "title": "Colis de Noël des aînés",
+    "q": 250,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 70 ans et plus de la commune.",
+    "note": "La municipalité prévoit qu’environ un tiers des colis sera livré à domicile. Les paniers contiennent des produits festifs, notamment coquille, chocolats et crémant.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/724462a2a1f0e15f9bc9992254bb2d84",
+        "title": "Procès-verbal du conseil municipal",
+        "publisher": "Ville de Prémesques (copie sur Pappers Politique)",
+        "date": "2024-12-09",
+        "locator": "P. 16, annonce de la distribution du samedi suivant"
+      }
+    ]
+  }
+]

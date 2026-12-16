@@ -1,0 +1,188 @@
+[
+  {
+    "city": "Montiers-sur-Saulx",
+    "code": "55348",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune de Montiers-sur-Saulx",
+    "title": "Paniers garnis de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 80,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village",
+    "note": "La presse distingue 30 colis pour des couples et 50 pour des personnes seules. Le chiffre de 80 porte sur les colis.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2020/12/26/80",
+        "title": "Le chiffre : 80",
+        "publisher": "L’Est Républicain",
+        "date": "2020-12-26",
+        "locator": "Le compte rendu confirme que les colis ont été remis et décrit le remplacement du repas par des paniers garnis."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Saint-Nizier-de-Fornas",
+    "code": "42266",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Saint-Nizier-de-Fornas",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 31,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La commune et le CCAS ont distribué les colis le 20 décembre 2025.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2025/12/22/31-cadeaux-distribues-aux-anciens-de-la-commune",
+        "title": "31 cadeaux distribués aux anciens de la commune",
+        "publisher": "Le Progrès",
+        "date": "2025-12-22",
+        "locator": "Le compte rendu confirme que 31 colis avec des chocolats et produits locaux ont été remis."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Beaune",
+    "code": "21054",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Beaune",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Beaunois de plus de 75 ans ayant choisi le colis",
+    "note": "67 colis remis le premier matin, le 7 décembre, et plus de 900 prévus sur l’ensemble de la campagne. Le total final n’est pas publié par cette source.",
+    "sources": [
+      {
+        "url": "https://www.info-beaune.com/articles/2026/12/08/17602/beaune-noel-des-aines-plus-de-900-colis-gourmands-et-un-banquet-pour-750-convives-la-chaleur-humaine-au-coeur-des-fetes/",
+        "title": "Noël des aînés à Beaune",
+        "publisher": "Info Beaune",
+        "date": "2026-12-08",
+        "locator": "Le compte rendu détaille les produits alimentaires et atteste les premiers retraits, sans bilan final."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Pontoise",
+    "code": "95500",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Ville de Pontoise, service seniors",
+    "title": "Paniers gourmands de fin d’année",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune ayant choisi le panier plutôt que le banquet",
+    "note": "Le bulletin indique que plus de 1 000 seniors ont reçu un panier le 11 décembre. Le chiffre est exprimé en bénéficiaires.",
+    "sources": [
+      {
+        "url": "https://ville-pontoise.fr/sites/default/files/2025-12/NOUS-CEST-PONTOISE_12_JANVIER%202026_web.pdf#page=14",
+        "title": "Nous, c’est Pontoise, janvier 2026, p. 14",
+        "publisher": "Ville de Pontoise",
+        "date": "2026-01",
+        "locator": "Le bulletin confirme la remise du 11 décembre à l’espace Cordeliers et détaille des produits gourmands."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Hayange",
+    "code": "57306",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Ville et CCAS de Hayange",
+    "title": "Paniers garnis de la nouvelle année",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors absents des repas de la nouvelle année",
+    "note": "La mairie indique plus de 1 100 paniers distribués. Les plus de 650 convives des repas sont un autre chiffre.",
+    "sources": [
+      {
+        "url": "https://ville-hayange.fr/2025/01/21/repas-de-la-nouvelle-annee-a-hayange/",
+        "title": "Repas de la nouvelle année à Hayange",
+        "publisher": "Ville de Hayange",
+        "date": "2025-01-21",
+        "locator": "Le bilan municipal rattache les paniers effectivement distribués aux repas de janvier 2025."
+      }
+    ],
+    "canalRecherche": "Site municipal"
+  },
+  {
+    "city": "Saint-Rémy-sur-Durolle",
+    "code": "63393",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Saint-Rémy-sur-Durolle",
+    "title": "Paniers gourmands des aînés en établissement",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune en EHPAD ou en maison de retraite",
+    "note": "Le bulletin distingue les paniers reçus en établissement des chèques cadeaux distribués au goûter ou en mairie.",
+    "sources": [
+      {
+        "url": "https://www.saintremysurdurolle.fr/userfile/fichier-telechargement/1771318696-Lettre-Saint-Remois-Janvier-2026-2.pdf#page=5",
+        "title": "La Lettre Saint-Rémoise, janvier 2026, Le goûter des aînés",
+        "publisher": "Commune de Saint-Rémy-sur-Durolle",
+        "date": "2026-01",
+        "locator": "Le compte rendu municipal atteste les paniers gourmands remis pour les fêtes de décembre 2025."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

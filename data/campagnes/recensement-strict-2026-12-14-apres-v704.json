@@ -1,0 +1,219 @@
+[
+  {
+    "city": "Eyzerac",
+    "code": "24171",
+    "dept": "24",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune d’Eyzerac",
+    "title": "Colis garnis de Noël aux aînés",
+    "year": 2002,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 60,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; seuil d’âge non indiqué dans cet article.",
+    "note": "Le bulletin de vœux 2003 revient sur les fêtes écoulées : la municipalité a remis 60 colis à ses aînés. Il décrit notamment du foie gras, une terrine de pintade, des gâteaux secs, des chocolats et une bûche pâtissière.",
+    "sources": [
+      {
+        "url": "https://www.eyzerac.fr/wp-content/uploads/sites/2/2018/08/BULLETIN-2003.pdf#page=8",
+        "title": "Bulletin municipal d’Eyzerac 2003, « Colis de Noël »",
+        "publisher": "Commune d’Eyzerac",
+        "date": null,
+        "locator": "PDF p. 8, rubrique « Colis de Noël » ; couverture et vœux p. 2 vérifiés visuellement pour dater le bilan de Noël 2002."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Rancourt-sur-Ornain",
+    "code": "55414",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune de Rancourt-sur-Ornain",
+    "title": "Colis de douceurs de fin d’année aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village. Le seuil des plus de 60 ans concerne le goûter annulé, pas nécessairement les colis.",
+    "note": "Le journal rapporte après coup que le maire et son premier adjoint ont remis les colis de douceurs aux aînés pour les fêtes de fin d’année 2020. Le goûter habituel a été annulé ; il ne s’agit pas de denrées servies lors d’un repas. Le nombre de colis et le détail des produits ne sont pas publiés.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/culture-loisirs/2020/12/27/un-colis-rempli-de-douceurs-offert-aux-aines",
+        "title": "Rancourt-sur-Ornain : Un colis rempli de douceurs offert aux aînés",
+        "publisher": "L’Est Républicain",
+        "date": "2020-12-27",
+        "locator": "Article original en accès libre du 27 décembre 2020, titre et paragraphe sur la tournée des élus."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Bachy",
+    "code": "59042",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Bachy",
+    "title": "Colis de Noël du CCAS aux aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés reçus au goûter du CCAS ; seuil d’âge non indiqué.",
+    "note": "Le bulletin communal relate la remise effective d’un colis alimentaire de Noël à chaque aîné présent le 20 décembre 2014. Il contenait notamment foie gras, volaille, rillettes de saumon, truffes en chocolat et biscuits. Le colis à emporter est distinct du goûter sur place ; aucun nombre total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://mairie-bachy.fr/IMG/pdf/mensuel_150_dec_2014-presse.pdf#page=2",
+        "title": "Le Petit Bachynois n°150, décembre 2014",
+        "publisher": "Commune de Bachy",
+        "date": null,
+        "locator": "Rubrique Vie du village, samedi 20 décembre, passage sur le colis et son contenu, PDF p. 2."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-Junien",
+    "code": "87154",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Saint-Junien",
+    "title": "2 250 colis alimentaires de Noël remis aux aînés",
+    "year": 2002,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 2250,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Saint-Juniauds de plus de 65 ans.",
+    "note": "Le bulletin municipal de janvier 2003 indique que le maire et les élus ont remis 2 250 colis pour Noël 2002. Ils contenaient des friandises, des gâteaux, du chocolat, du vin rouge et des terrines.",
+    "sources": [
+      {
+        "url": "https://archives.saint-junien.fr/wp-content/uploads/2021/07/Le-Ptit-Bonjour-n%C2%B010-janvier-2003.pdf#page=1",
+        "title": "Le P’tit Bonjour n°10, janvier 2003",
+        "publisher": "Ville de Saint-Junien",
+        "date": null,
+        "locator": "PDF p. 1, colonne de droite, rubrique « Colis » ; page originale contrôlée visuellement."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Sainte-Suzanne",
+    "code": "25526",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Sainte-Suzanne",
+    "title": "76 colis culinaires de Noël offerts aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 76,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus, éligibles au dispositif du CCAS.",
+    "note": "Le bulletin municipal confirme que le CCAS a offert 76 colis alimentaires à Noël 2024. Ils étaient constitués de préparations culinaires de la Maison du Bocal à Valentigney. Les bons d’achat également offerts par le CCAS sont distincts et ne sont pas comptés.",
+    "sources": [
+      {
+        "url": "https://www.sainte-suzanne-doubs.fr/fileadmin/mediatheque_sainte-suzanne/Kiosque/Bulletin_Municipal/2020-2026/Bulletin_municipal_-_1er_semestre_2025.pdf#page=11",
+        "title": "Bulletin municipal de Sainte-Suzanne, premier semestre 2025",
+        "publisher": "Commune de Sainte-Suzanne (Doubs)",
+        "date": null,
+        "locator": "PDF p. 11, rubrique CCAS « Colis de Noël 2024 »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-André-les-Alpes",
+    "code": "04173",
+    "dept": "04",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commission extra-municipale d’action sociale de Saint-André-les-Alpes",
+    "title": "Paniers alimentaires de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans de la commune.",
+    "note": "La commission communale a remis des paniers garnis à l’occasion du goûter des aînés du 11 décembre 2022. La photographie municipale identifie les paniers de Noël et montre des bocaux et articles alimentaires. Les 95 personnes seules et 26 couples correspondent aux invitations, pas à un décompte indépendant des paniers effectivement remis.",
+    "sources": [
+      {
+        "url": "https://www.saint-andre-les-alpes.fr/images/reflet/Reflets-2023-web.pdf#page=6",
+        "title": "Reflets, bulletin municipal 2023",
+        "publisher": "Commune de Saint-André-les-Alpes",
+        "date": null,
+        "locator": "PDF p. 6, p. imprimée 10, rubrique de la commission ; photo « Le colis de Noël » contrôlée visuellement."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Aubazines",
+    "code": "19013",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune d’Aubazines",
+    "title": "Paniers alimentaires de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 80 ans ou plus.",
+    "note": "Pour Noël 2021, l’équipe municipale a confectionné puis remis les colis le samedi 18 décembre. Ils contenaient notamment du confit de canard, des terrines, des produits du terroir et du chocolat ; des articles non alimentaires accompagnaient les denrées. Le nombre remis n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/12768/2025/revue-septembre-2022.pdf#page=11",
+        "title": "Aubazine Mag n° 4, février 2022",
+        "publisher": "Commune d’Aubazines",
+        "date": null,
+        "locator": "PDF p. 11, rubrique « Un présent pour nos anciens à l’approche de Noël » ; couverture et sommaire contrôlés."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

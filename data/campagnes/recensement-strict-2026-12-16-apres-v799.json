@@ -1,0 +1,33 @@
+[
+  {
+    "city": "Cuers",
+    "code": "83049",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Ville de Cuers et CCAS",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 580,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; âge minimum non indiqué dans le bilan.",
+    "note": "Le magazine municipal annonce un minimum de 580 colis gourmands remis pour Noël 2021 par la Ville et le CCAS. Une photo du même article montre un panier ouvert contenant des produits alimentaires, dont des bocaux. La distribution de boîtes de chocolats en maisons de retraite, également mentionnée, est distincte et n’est pas incluse.",
+    "sources": [
+      {
+        "url": "https://www.cuers.fr/app/uploads/2023/03/CM3.pdf#page=4",
+        "title": "Cuers’Mag n° 3, mars 2022",
+        "publisher": "Ville de Cuers",
+        "date": null,
+        "locator": "Page imprimée 6, page PDF 4 (double page), rubrique Cuers fête Noël avec ses seniors."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

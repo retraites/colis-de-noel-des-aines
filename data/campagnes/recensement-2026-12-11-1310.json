@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Gretz-Armainvilliers",
+    "code": "77215",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Gretz-Armainvilliers",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 800,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Gretz-Armainvilliers",
+    "note": "La rétrospective municipale indique plus de 800 colis distribués en décembre 2022 ; ne pas présenter 800 comme le total exact.",
+    "sources": [
+      {
+        "url": "https://www.gretz-armainvilliers.fr/wp-content/uploads/2023/09/EG129_compressed.pdf#page=27",
+        "title": "L’Écoute gretzoise n°129, p. 27",
+        "publisher": "Commune de Gretz-Armainvilliers",
+        "date": "2023",
+        "locator": "L’article rétrospectif daté du 16 décembre 2022 donne le nombre et la nature gourmande des remises."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Seine-Port",
+    "code": "77447",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Seine-Port",
+    "title": "Colis gourmands de Noël des aînés, saveurs de Corse",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Seine-Port",
+    "note": "La gazette municipale de janvier 2025 documente la remise des colis du Noël précédent et précise que leur thème était les saveurs de Corse. Pas de total de colis.",
+    "sources": [
+      {
+        "url": "https://www.seine-port.fr/wp-content/uploads/2025/01/Gazette-N%C2%B0102-Janvier-2025.pdf#page=3",
+        "title": "Gazette de Seine-Port n°102, janvier 2025, p. 3",
+        "publisher": "Commune de Seine-Port",
+        "date": "2025-01",
+        "locator": "La rétrospective photographique rend compte de la distribution des colis de Noël des aînés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Salvadour",
+    "code": "19240",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Saint-Salvadour",
+    "title": "Colis de Noël de produits locaux pour les aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Saint-Salvadour ayant choisi le colis",
+    "note": "Le bulletin de janvier 2024 relate le Noël des anciens de décembre 2023 : les élus ont préparé et distribué des colis de produits locaux. Le chiffre de 51 correspond aux convives du repas, pas aux colis.",
+    "sources": [
+      {
+        "url": "https://www.saint-salvadour.fr/wp-content/uploads/sites/7/2024/02/Bulletin-municipal-n-16-janvier-2024-1.pdf#page=10",
+        "title": "Le Petit Journal de Saint-Salvadour, n°16, p. 10",
+        "publisher": "Commune de Saint-Salvadour",
+        "date": "2024-01",
+        "locator": "Le récit au passé confirme les colis distribués par les élus et leur composition locale."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Villeneuve-lès-Maguelone",
+    "code": "34337",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "CCAS de Villeneuve-lès-Maguelone",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 705,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "705 colis effectivement distribués, dont 334 pour des couples et 371 individuels. Le bilan décrit les produits alimentaires achetés auprès de commerçants locaux. Les bénéficiaires du portage de repas ont reçu leur colis à domicile.",
+    "sources": [
+      {
+        "url": "https://www.villeneuvelesmaguelone.fr/wp-content/uploads/2023/03/DELIBERATIONS-PUBLIEES.pdf#page=23",
+        "title": "Rapport d’activité 2022 du CCAS, p. 23",
+        "publisher": "Commune de Villeneuve-lès-Maguelone",
+        "date": "2023-03-27",
+        "locator": "Bilan de la remise du 10 décembre 2022, avec nombre, ventilation et composition."
+      }
+    ],
+    "canalRecherche": "rapport CCAS"
+  }
+]

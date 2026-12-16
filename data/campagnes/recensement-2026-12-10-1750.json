@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Bauzély",
+    "code": "30233",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune de Saint-Bauzély",
+    "title": "Colis de produits locaux des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 60,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village",
+    "note": "Le bulletin de l’été 2022 confirme le portage à domicile d’environ 60 colis de produits locaux pour la nouvelle année, à la place du goûter.",
+    "sources": [
+      {
+        "url": "https://www.mairiesaintbauzely.fr/wp-content/uploads/sites/7/2022/08/42-Echo-St-Bau-.pdf#page=5",
+        "title": "L’Écho de Saint-Bauzély n°42",
+        "publisher": "Commune de Saint-Bauzély",
+        "date": "2022",
+        "locator": "p. 5 — Les colis aux aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Bauzély",
+    "code": "30233",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune de Saint-Bauzély",
+    "title": "Colis gourmands des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 60,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village",
+    "note": "Le conseil municipal a remis à domicile 60 colis le vendredi 26 janvier 2024. Ils contenaient notamment huile d’olive, pâté, olives et confiseries.",
+    "sources": [
+      {
+        "url": "https://www.mairiesaintbauzely.fr/wp-content/uploads/sites/7/2024/07/46-Echo-de-St-Bau.pdf#page=3",
+        "title": "L’Écho de Saint-Bauzély n°46",
+        "publisher": "Commune de Saint-Bauzély",
+        "date": "2024",
+        "locator": "p. 3 — Distribution des colis aux aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Rombas",
+    "code": "57591",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Ville et CCAS de Rombas",
+    "title": "Colis gourmands de Noël",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 70 ans et plus, ou titulaires d’une carte d’invalidité à 80 % ou plus",
+    "note": "Plus de 1 200 colis comprenant notamment terrines, boissons et douceurs ont été distribués en mairie en décembre 2021. Le total exact n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/18857bf28d1caff171dae87bb017116b",
+        "title": "Rombas, le Mag, février 2022",
+        "publisher": "Ville de Rombas",
+        "date": "2022-02",
+        "locator": "p. 21 — 1200 colis de Noël pour les séniors rombasiens"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Artix",
+    "code": "64061",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS d’Artix",
+    "title": "Coffrets gourmands du Nouvel An des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas assisté au repas",
+    "note": "Le bulletin municipal confirme la remise d’un coffret gourmand d’une épicerie fine de la commune aux aînés n’ayant pas assisté au repas du nouvel an 2024. Aucun total de colis indiqué.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/ae6096078f54d443881d69dddaad29ac",
+        "title": "Artix Infos n°47",
+        "publisher": "Ville d’Artix",
+        "date": "2024",
+        "locator": "Rubrique Colis Gourmands — Les seniors en pleine forme pour fêter 2024"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Artix",
+    "code": "64061",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS d’Artix",
+    "title": "Coffrets gourmands du Nouvel An des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas assisté au repas",
+    "note": "Les aînés qui n’ont pas pu assister au repas du 19 janvier ont reçu un coffret gourmand élaboré par l’épicerie fine de la commune. Le nombre de 250 concerne seulement les convives.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/4410f026bdac30689f3d379e6449c6fc",
+        "title": "Artix Infos n°50, avril 2025",
+        "publisher": "Ville d’Artix",
+        "date": "2025-04",
+        "locator": "Vœux aux seniors artisiens : repas et coffrets gourmands"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

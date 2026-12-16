@@ -1,0 +1,1880 @@
+[
+  {
+    "city": "Cholet",
+    "code": "49099",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "year": 2020,
+    "org": "CCAS de Cholet",
+    "title": "Les Paniers du Planty",
+    "q": 7098,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 17283.04,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Ménages de Cholet, y compris du Puy-Saint-Bonnet, rencontrant des difficultés financières.",
+    "note": "691 foyers inscrits. La Banque alimentaire fournit les denrées. Montant du poste de distribution alimentaire du CCAS. Les cantines, chèques et bons ont leur propre ligne. Les dons en nature ne sont pas chiffrés.",
+    "sources": [
+      {
+        "url": "https://www.cholet.fr/download/down/20260408_ccas%2Brapport%2Bactivite%2B2025.pdf#page=62",
+        "title": "Rapport annuel du CCAS 2025",
+        "publisher": "CCAS de Cholet",
+        "date": null,
+        "locator": "PDF p. 62, page imprimée 83, graphique du nombre de colis délivrés."
+      },
+      {
+        "url": "https://www.cholet.fr/download/down/20260408_ccas%2Brapport%2Bactivite%2B2025.pdf#page=59",
+        "title": "Aides facultatives de 2020 à 2025",
+        "publisher": "CCAS de Cholet",
+        "date": null,
+        "locator": "PDF p. 59, page imprimée 80, colonne « Distribution alimentaire »."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Cholet",
+    "code": "49099",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "year": 2021,
+    "org": "CCAS de Cholet",
+    "title": "Les Paniers du Planty",
+    "q": 8104,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 17190.36,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Ménages de Cholet, y compris du Puy-Saint-Bonnet, rencontrant des difficultés financières.",
+    "note": "637 foyers inscrits. La Banque alimentaire fournit les denrées. Montant du poste de distribution alimentaire du CCAS. Les cantines, chèques et bons ont leur propre ligne. Les dons en nature ne sont pas chiffrés.",
+    "sources": [
+      {
+        "url": "https://www.cholet.fr/download/down/20260408_ccas%2Brapport%2Bactivite%2B2025.pdf#page=62",
+        "title": "Rapport annuel du CCAS 2025",
+        "publisher": "CCAS de Cholet",
+        "date": null,
+        "locator": "PDF p. 62, page imprimée 83, graphique du nombre de colis délivrés."
+      },
+      {
+        "url": "https://www.cholet.fr/download/down/20260408_ccas%2Brapport%2Bactivite%2B2025.pdf#page=59",
+        "title": "Aides facultatives de 2020 à 2025",
+        "publisher": "CCAS de Cholet",
+        "date": null,
+        "locator": "PDF p. 59, page imprimée 80, colonne « Distribution alimentaire »."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Cholet",
+    "code": "49099",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "year": 2022,
+    "org": "CCAS de Cholet",
+    "title": "Les Paniers du Planty",
+    "q": 10116,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 18747.27,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Ménages de Cholet, y compris du Puy-Saint-Bonnet, rencontrant des difficultés financières.",
+    "note": "745 foyers inscrits. La Banque alimentaire fournit les denrées. Montant du poste de distribution alimentaire du CCAS. Les cantines, chèques et bons ont leur propre ligne. Les dons en nature ne sont pas chiffrés.",
+    "sources": [
+      {
+        "url": "https://www.cholet.fr/download/down/20260408_ccas%2Brapport%2Bactivite%2B2025.pdf#page=62",
+        "title": "Rapport annuel du CCAS 2025",
+        "publisher": "CCAS de Cholet",
+        "date": null,
+        "locator": "PDF p. 62, page imprimée 83, graphique du nombre de colis délivrés."
+      },
+      {
+        "url": "https://www.cholet.fr/download/down/20260408_ccas%2Brapport%2Bactivite%2B2025.pdf#page=59",
+        "title": "Aides facultatives de 2020 à 2025",
+        "publisher": "CCAS de Cholet",
+        "date": null,
+        "locator": "PDF p. 59, page imprimée 80, colonne « Distribution alimentaire »."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Cholet",
+    "code": "49099",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "year": 2023,
+    "org": "CCAS de Cholet",
+    "title": "Les Paniers du Planty",
+    "q": 8178,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 17605.59,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Ménages de Cholet, y compris du Puy-Saint-Bonnet, rencontrant des difficultés financières.",
+    "note": "742 foyers inscrits. La Banque alimentaire fournit les denrées. Montant du poste de distribution alimentaire du CCAS. Les cantines, chèques et bons ont leur propre ligne. Les dons en nature ne sont pas chiffrés.",
+    "sources": [
+      {
+        "url": "https://www.cholet.fr/download/down/20260408_ccas%2Brapport%2Bactivite%2B2025.pdf#page=62",
+        "title": "Rapport annuel du CCAS 2025",
+        "publisher": "CCAS de Cholet",
+        "date": null,
+        "locator": "PDF p. 62, page imprimée 83, graphique du nombre de colis délivrés."
+      },
+      {
+        "url": "https://www.cholet.fr/download/down/20260408_ccas%2Brapport%2Bactivite%2B2025.pdf#page=59",
+        "title": "Aides facultatives de 2020 à 2025",
+        "publisher": "CCAS de Cholet",
+        "date": null,
+        "locator": "PDF p. 59, page imprimée 80, colonne « Distribution alimentaire »."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Cholet",
+    "code": "49099",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "year": 2024,
+    "org": "CCAS de Cholet",
+    "title": "Les Paniers du Planty",
+    "q": 9827,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Ménages de Cholet, y compris du Puy-Saint-Bonnet, rencontrant des difficultés financières.",
+    "note": "678 foyers inscrits. La Banque alimentaire fournit les denrées. Le graphique indique 16 622,90 € et le tableau 16 744,78 € pour la distribution alimentaire. Montant laissé ouvert.",
+    "sources": [
+      {
+        "url": "https://www.cholet.fr/download/down/20260408_ccas%2Brapport%2Bactivite%2B2025.pdf#page=62",
+        "title": "Rapport annuel du CCAS 2025",
+        "publisher": "CCAS de Cholet",
+        "date": null,
+        "locator": "PDF p. 62, page imprimée 83, graphique du nombre de colis délivrés."
+      },
+      {
+        "url": "https://www.cholet.fr/download/down/20260408_ccas%2Brapport%2Bactivite%2B2025.pdf#page=59",
+        "title": "Aides facultatives de 2020 à 2025",
+        "publisher": "CCAS de Cholet",
+        "date": null,
+        "locator": "PDF p. 59, page imprimée 80, colonne « Distribution alimentaire »."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Cholet",
+    "code": "49099",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "year": 2025,
+    "org": "CCAS de Cholet",
+    "title": "Les Paniers du Planty",
+    "q": 12693,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 21996.74,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Ménages de Cholet, y compris du Puy-Saint-Bonnet, rencontrant des difficultés financières.",
+    "note": "804 foyers inscrits. La Banque alimentaire fournit les denrées. Montant du poste de distribution alimentaire du CCAS. Les cantines, chèques et bons ont leur propre ligne. Les dons en nature ne sont pas chiffrés. Le tableau est cohérent avec le total des aides alimentaires ; le graphique de la même page donne un autre montant.",
+    "sources": [
+      {
+        "url": "https://www.cholet.fr/download/down/20260408_ccas%2Brapport%2Bactivite%2B2025.pdf#page=62",
+        "title": "Rapport annuel du CCAS 2025",
+        "publisher": "CCAS de Cholet",
+        "date": null,
+        "locator": "PDF p. 62, page imprimée 83, graphique du nombre de colis délivrés."
+      },
+      {
+        "url": "https://www.cholet.fr/download/down/20260408_ccas%2Brapport%2Bactivite%2B2025.pdf#page=59",
+        "title": "Aides facultatives de 2020 à 2025",
+        "publisher": "CCAS de Cholet",
+        "date": null,
+        "locator": "PDF p. 59, page imprimée 80, colonne « Distribution alimentaire »."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Sancerrois",
+    "code": "SECTEUR-SANCERROIS",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "year": 2023,
+    "org": "Le Petit Panier, avec les communes du Sancerrois",
+    "title": "Le Petit Panier",
+    "q": 1989,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes orientées par un travailleur social dans les communes du secteur de Sancerre.",
+    "note": "Bilan du secteur entier en 24 distributions pour 111 familles. Retrait à Sancerre. Les communes mettent à disposition un véhicule et du personnel.",
+    "sources": [
+      {
+        "url": "https://www.comcompsv.fr/userfile/fichier-telechargement/1793872128-Telecharher-PV-juillet-a-dec-2025.pdf#page=48",
+        "title": "Conseil communautaire du 11 décembre 2025",
+        "publisher": "Communauté de communes Pays Fort Sancerrois Val de Loire",
+        "date": "2025-12-11",
+        "locator": "PDF p. 48 du recueil, page 14 du procès-verbal, bilan du Petit Panier et ventilation communale."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Sancerre",
+    "code": "18241",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "year": 2024,
+    "org": "Le Petit Panier, avec les communes du Sancerrois",
+    "title": "Le Petit Panier",
+    "q": 495,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants orientés par les travailleurs sociaux. Retrait un jeudi sur deux à Sancerre.",
+    "note": "Part attribuée au lieu de résidence des bénéficiaires (30 familles). Les 14 lignes communales totalisent les 1 563 paniers du secteur. Les communes apportent véhicule et personnel.",
+    "sources": [
+      {
+        "url": "https://www.comcompsv.fr/userfile/fichier-telechargement/1793872128-Telecharher-PV-juillet-a-dec-2025.pdf#page=48",
+        "title": "Conseil communautaire du 11 décembre 2025",
+        "publisher": "Communauté de communes Pays Fort Sancerrois Val de Loire",
+        "date": "2025-12-11",
+        "locator": "PDF p. 48 du recueil, page 14 du procès-verbal, bilan du Petit Panier et ventilation communale."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Saint-Satur",
+    "code": "18233",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "year": 2024,
+    "org": "Le Petit Panier, avec les communes du Sancerrois",
+    "title": "Le Petit Panier",
+    "q": 399,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants orientés par les travailleurs sociaux. Retrait un jeudi sur deux à Sancerre.",
+    "note": "Part attribuée au lieu de résidence des bénéficiaires (28 familles). Les 14 lignes communales totalisent les 1 563 paniers du secteur. Les communes apportent véhicule et personnel.",
+    "sources": [
+      {
+        "url": "https://www.comcompsv.fr/userfile/fichier-telechargement/1793872128-Telecharher-PV-juillet-a-dec-2025.pdf#page=48",
+        "title": "Conseil communautaire du 11 décembre 2025",
+        "publisher": "Communauté de communes Pays Fort Sancerrois Val de Loire",
+        "date": "2025-12-11",
+        "locator": "PDF p. 48 du recueil, page 14 du procès-verbal, bilan du Petit Panier et ventilation communale."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Veaugues",
+    "code": "18272",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "year": 2024,
+    "org": "Le Petit Panier, avec les communes du Sancerrois",
+    "title": "Le Petit Panier",
+    "q": 267,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants orientés par les travailleurs sociaux. Retrait un jeudi sur deux à Sancerre.",
+    "note": "Part attribuée au lieu de résidence des bénéficiaires (15 familles). Les 14 lignes communales totalisent les 1 563 paniers du secteur. Les communes apportent véhicule et personnel.",
+    "sources": [
+      {
+        "url": "https://www.comcompsv.fr/userfile/fichier-telechargement/1793872128-Telecharher-PV-juillet-a-dec-2025.pdf#page=48",
+        "title": "Conseil communautaire du 11 décembre 2025",
+        "publisher": "Communauté de communes Pays Fort Sancerrois Val de Loire",
+        "date": "2025-12-11",
+        "locator": "PDF p. 48 du recueil, page 14 du procès-verbal, bilan du Petit Panier et ventilation communale."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Jalognes",
+    "code": "18116",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "year": 2024,
+    "org": "Le Petit Panier, avec les communes du Sancerrois",
+    "title": "Le Petit Panier",
+    "q": 100,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants orientés par les travailleurs sociaux. Retrait un jeudi sur deux à Sancerre.",
+    "note": "Part attribuée au lieu de résidence des bénéficiaires (5 familles). Les 14 lignes communales totalisent les 1 563 paniers du secteur. Les communes apportent véhicule et personnel.",
+    "sources": [
+      {
+        "url": "https://www.comcompsv.fr/userfile/fichier-telechargement/1793872128-Telecharher-PV-juillet-a-dec-2025.pdf#page=48",
+        "title": "Conseil communautaire du 11 décembre 2025",
+        "publisher": "Communauté de communes Pays Fort Sancerrois Val de Loire",
+        "date": "2025-12-11",
+        "locator": "PDF p. 48 du recueil, page 14 du procès-verbal, bilan du Petit Panier et ventilation communale."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Ménétréol-sous-Sancerre",
+    "code": "18146",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "year": 2024,
+    "org": "Le Petit Panier, avec les communes du Sancerrois",
+    "title": "Le Petit Panier",
+    "q": 86,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants orientés par les travailleurs sociaux. Retrait un jeudi sur deux à Sancerre.",
+    "note": "Part attribuée au lieu de résidence des bénéficiaires (6 familles). Les 14 lignes communales totalisent les 1 563 paniers du secteur. Les communes apportent véhicule et personnel.",
+    "sources": [
+      {
+        "url": "https://www.comcompsv.fr/userfile/fichier-telechargement/1793872128-Telecharher-PV-juillet-a-dec-2025.pdf#page=48",
+        "title": "Conseil communautaire du 11 décembre 2025",
+        "publisher": "Communauté de communes Pays Fort Sancerrois Val de Loire",
+        "date": "2025-12-11",
+        "locator": "PDF p. 48 du recueil, page 14 du procès-verbal, bilan du Petit Panier et ventilation communale."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Sens-Beaujeu",
+    "code": "18249",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "year": 2024,
+    "org": "Le Petit Panier, avec les communes du Sancerrois",
+    "title": "Le Petit Panier",
+    "q": 64,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants orientés par les travailleurs sociaux. Retrait un jeudi sur deux à Sancerre.",
+    "note": "Part attribuée au lieu de résidence des bénéficiaires (5 familles). Les 14 lignes communales totalisent les 1 563 paniers du secteur. Les communes apportent véhicule et personnel.",
+    "sources": [
+      {
+        "url": "https://www.comcompsv.fr/userfile/fichier-telechargement/1793872128-Telecharher-PV-juillet-a-dec-2025.pdf#page=48",
+        "title": "Conseil communautaire du 11 décembre 2025",
+        "publisher": "Communauté de communes Pays Fort Sancerrois Val de Loire",
+        "date": "2025-12-11",
+        "locator": "PDF p. 48 du recueil, page 14 du procès-verbal, bilan du Petit Panier et ventilation communale."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Vinon",
+    "code": "18287",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "year": 2024,
+    "org": "Le Petit Panier, avec les communes du Sancerrois",
+    "title": "Le Petit Panier",
+    "q": 44,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants orientés par les travailleurs sociaux. Retrait un jeudi sur deux à Sancerre.",
+    "note": "Part attribuée au lieu de résidence des bénéficiaires (2 familles). Les 14 lignes communales totalisent les 1 563 paniers du secteur. Les communes apportent véhicule et personnel.",
+    "sources": [
+      {
+        "url": "https://www.comcompsv.fr/userfile/fichier-telechargement/1793872128-Telecharher-PV-juillet-a-dec-2025.pdf#page=48",
+        "title": "Conseil communautaire du 11 décembre 2025",
+        "publisher": "Communauté de communes Pays Fort Sancerrois Val de Loire",
+        "date": "2025-12-11",
+        "locator": "PDF p. 48 du recueil, page 14 du procès-verbal, bilan du Petit Panier et ventilation communale."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Thauvenay",
+    "code": "18262",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "year": 2024,
+    "org": "Le Petit Panier, avec les communes du Sancerrois",
+    "title": "Le Petit Panier",
+    "q": 37,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants orientés par les travailleurs sociaux. Retrait un jeudi sur deux à Sancerre.",
+    "note": "Part attribuée au lieu de résidence des bénéficiaires (2 familles). Les 14 lignes communales totalisent les 1 563 paniers du secteur. Les communes apportent véhicule et personnel.",
+    "sources": [
+      {
+        "url": "https://www.comcompsv.fr/userfile/fichier-telechargement/1793872128-Telecharher-PV-juillet-a-dec-2025.pdf#page=48",
+        "title": "Conseil communautaire du 11 décembre 2025",
+        "publisher": "Communauté de communes Pays Fort Sancerrois Val de Loire",
+        "date": "2025-12-11",
+        "locator": "PDF p. 48 du recueil, page 14 du procès-verbal, bilan du Petit Panier et ventilation communale."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Bué",
+    "code": "18039",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "year": 2024,
+    "org": "Le Petit Panier, avec les communes du Sancerrois",
+    "title": "Le Petit Panier",
+    "q": 22,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants orientés par les travailleurs sociaux. Retrait un jeudi sur deux à Sancerre.",
+    "note": "Part attribuée au lieu de résidence des bénéficiaires (4 familles). Les 14 lignes communales totalisent les 1 563 paniers du secteur. Les communes apportent véhicule et personnel.",
+    "sources": [
+      {
+        "url": "https://www.comcompsv.fr/userfile/fichier-telechargement/1793872128-Telecharher-PV-juillet-a-dec-2025.pdf#page=48",
+        "title": "Conseil communautaire du 11 décembre 2025",
+        "publisher": "Communauté de communes Pays Fort Sancerrois Val de Loire",
+        "date": "2025-12-11",
+        "locator": "PDF p. 48 du recueil, page 14 du procès-verbal, bilan du Petit Panier et ventilation communale."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Sury-en-Vaux",
+    "code": "18258",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "year": 2024,
+    "org": "Le Petit Panier, avec les communes du Sancerrois",
+    "title": "Le Petit Panier",
+    "q": 12,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants orientés par les travailleurs sociaux. Retrait un jeudi sur deux à Sancerre.",
+    "note": "Part attribuée au lieu de résidence des bénéficiaires (1 famille). Les 14 lignes communales totalisent les 1 563 paniers du secteur. Les communes apportent véhicule et personnel.",
+    "sources": [
+      {
+        "url": "https://www.comcompsv.fr/userfile/fichier-telechargement/1793872128-Telecharher-PV-juillet-a-dec-2025.pdf#page=48",
+        "title": "Conseil communautaire du 11 décembre 2025",
+        "publisher": "Communauté de communes Pays Fort Sancerrois Val de Loire",
+        "date": "2025-12-11",
+        "locator": "PDF p. 48 du recueil, page 14 du procès-verbal, bilan du Petit Panier et ventilation communale."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Crézancy-en-Sancerre",
+    "code": "18079",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "year": 2024,
+    "org": "Le Petit Panier, avec les communes du Sancerrois",
+    "title": "Le Petit Panier",
+    "q": 12,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants orientés par les travailleurs sociaux. Retrait un jeudi sur deux à Sancerre.",
+    "note": "Part attribuée au lieu de résidence des bénéficiaires (1 famille). Les 14 lignes communales totalisent les 1 563 paniers du secteur. Les communes apportent véhicule et personnel.",
+    "sources": [
+      {
+        "url": "https://www.comcompsv.fr/userfile/fichier-telechargement/1793872128-Telecharher-PV-juillet-a-dec-2025.pdf#page=48",
+        "title": "Conseil communautaire du 11 décembre 2025",
+        "publisher": "Communauté de communes Pays Fort Sancerrois Val de Loire",
+        "date": "2025-12-11",
+        "locator": "PDF p. 48 du recueil, page 14 du procès-verbal, bilan du Petit Panier et ventilation communale."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Gardefort",
+    "code": "18098",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "year": 2024,
+    "org": "Le Petit Panier, avec les communes du Sancerrois",
+    "title": "Le Petit Panier",
+    "q": 10,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants orientés par les travailleurs sociaux. Retrait un jeudi sur deux à Sancerre.",
+    "note": "Part attribuée au lieu de résidence des bénéficiaires (1 famille). Les 14 lignes communales totalisent les 1 563 paniers du secteur. Les communes apportent véhicule et personnel.",
+    "sources": [
+      {
+        "url": "https://www.comcompsv.fr/userfile/fichier-telechargement/1793872128-Telecharher-PV-juillet-a-dec-2025.pdf#page=48",
+        "title": "Conseil communautaire du 11 décembre 2025",
+        "publisher": "Communauté de communes Pays Fort Sancerrois Val de Loire",
+        "date": "2025-12-11",
+        "locator": "PDF p. 48 du recueil, page 14 du procès-verbal, bilan du Petit Panier et ventilation communale."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Menetou-Râtel",
+    "code": "18144",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "year": 2024,
+    "org": "Le Petit Panier, avec les communes du Sancerrois",
+    "title": "Le Petit Panier",
+    "q": 8,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants orientés par les travailleurs sociaux. Retrait un jeudi sur deux à Sancerre.",
+    "note": "Part attribuée au lieu de résidence des bénéficiaires (2 familles). Les 14 lignes communales totalisent les 1 563 paniers du secteur. Les communes apportent véhicule et personnel.",
+    "sources": [
+      {
+        "url": "https://www.comcompsv.fr/userfile/fichier-telechargement/1793872128-Telecharher-PV-juillet-a-dec-2025.pdf#page=48",
+        "title": "Conseil communautaire du 11 décembre 2025",
+        "publisher": "Communauté de communes Pays Fort Sancerrois Val de Loire",
+        "date": "2025-12-11",
+        "locator": "PDF p. 48 du recueil, page 14 du procès-verbal, bilan du Petit Panier et ventilation communale."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Saint-Bouize",
+    "code": "18200",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "year": 2024,
+    "org": "Le Petit Panier, avec les communes du Sancerrois",
+    "title": "Le Petit Panier",
+    "q": 7,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants orientés par les travailleurs sociaux. Retrait un jeudi sur deux à Sancerre.",
+    "note": "Part attribuée au lieu de résidence des bénéficiaires (1 famille). Les 14 lignes communales totalisent les 1 563 paniers du secteur. Les communes apportent véhicule et personnel.",
+    "sources": [
+      {
+        "url": "https://www.comcompsv.fr/userfile/fichier-telechargement/1793872128-Telecharher-PV-juillet-a-dec-2025.pdf#page=48",
+        "title": "Conseil communautaire du 11 décembre 2025",
+        "publisher": "Communauté de communes Pays Fort Sancerrois Val de Loire",
+        "date": "2025-12-11",
+        "locator": "PDF p. 48 du recueil, page 14 du procès-verbal, bilan du Petit Panier et ventilation communale."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Vaucluse",
+    "code": "DEP-84",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "year": 2021,
+    "org": "Département de Vaucluse",
+    "title": "Paniers solidaires de produits agricoles",
+    "q": 4810,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Jeunes de 16 à 25 ans en difficulté, orientés par les missions locales.",
+    "note": "Le décompte détaillé mentionne 4 810 paniers pour 2 206 jeunes. Le texte de présentation arrondit à 4 800. Produits fournis par En direct de nos fermes via Agrilocal84.",
+    "sources": [
+      {
+        "url": "https://www.vaucluse.fr/fileadmin/Documents_PDF/Nos_territoires/Developpement_durable/2023/Rapport_Developpement_Durable_2022.pdf#page=29",
+        "title": "Rapport de développement durable 2022",
+        "publisher": "Département de Vaucluse",
+        "date": null,
+        "locator": "P. 29, indicateurs sur les paniers solidaires de 2021."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Vaucluse",
+    "code": "DEP-84",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "year": 2022,
+    "org": "Département de Vaucluse",
+    "title": "Paniers solidaires de produits agricoles",
+    "q": 4290,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Jeunes de 16 à 25 ans confrontés à la précarité.",
+    "note": "4 290 paniers dans les chiffres clés. Le texte et l’encadré donnent des effectifs de bénéficiaires différents. Livraison via les missions locales.",
+    "sources": [
+      {
+        "url": "https://www.vaucluse.fr/fileadmin/Documents_PDF/Nos_territoires/Developpement_durable/2024/RDD_2023_VF__1_.pdf#page=32",
+        "title": "Rapport de développement durable 2023",
+        "publisher": "Département de Vaucluse",
+        "date": null,
+        "locator": "P. 32, bilan des distributions de 2022."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Vaucluse",
+    "code": "DEP-84",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "year": 2023,
+    "org": "Département de Vaucluse",
+    "title": "Paniers solidaires de produits agricoles",
+    "q": 3120,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 49374,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Jeunes vauclusiens de 18 à 25 ans.",
+    "note": "Sur 24 semaines, 1 706 jeunes ont reçu des fruits et légumes. L’enveloppe des kits sanitaires est comptabilisée séparément.",
+    "sources": [
+      {
+        "url": "https://www.vaucluse.fr/fileadmin/Documents_PDF/Votre_Conseil_departemental/Budget/Rapport_d_activite/Rapport_d_activit%C3%A9_2023_web.pdf#page=82",
+        "title": "Rapport d’activité des services 2023",
+        "publisher": "Département de Vaucluse",
+        "date": null,
+        "locator": "P. 82, encadré budgétaire et bilan des paniers solidaires."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Vaucluse",
+    "code": "DEP-84",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "year": 2024,
+    "org": "Département de Vaucluse",
+    "title": "Paniers solidaires de produits agricoles",
+    "q": 4150,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 65674,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Jeunes adultes vauclusiens en situation de précarité alimentaire.",
+    "note": "Le bilan social compte 3 269 jeunes. Le volet agricole mentionne séparément 830 paniers aux étudiants, sans préciser le chevauchement. Ces 830 paniers ne sont pas ajoutés.",
+    "sources": [
+      {
+        "url": "https://www.vaucluse.fr/fileadmin/Documents_PDF/Votre_Conseil_departemental/Budget/Rapport_d_activite/RAPPORT_D_ACTIVIT%C3%89_2024.pdf#page=100",
+        "title": "Rapport d’activité des services 2024",
+        "publisher": "Département de Vaucluse",
+        "date": null,
+        "locator": "P. 100, indicateurs du programme jeunesse ; p. 40 pour le volet étudiant."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Gennevilliers",
+    "code": "92036",
+    "dept": "92",
+    "region": "Île-de-France",
+    "year": 2024,
+    "org": "CCAS de Gennevilliers et AMAP solidaire",
+    "title": "Paniers de l’AMAP solidaire",
+    "q": 230,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Ménages orientés par le CCAS.",
+    "note": "La présentation municipale comptabilise 23 distributions de 10 paniers entre juin et octobre.",
+    "sources": [
+      {
+        "url": "https://driaaf.ile-de-france.agriculture.gouv.fr/IMG/pdf/cralim_idf_2024.pdf#page=130",
+        "title": "Retour d’expérience de Gennevilliers au Comité régional de l’alimentation",
+        "publisher": "Ville et CCAS de Gennevilliers / DRIAAF Île-de-France",
+        "date": "2024-10-04",
+        "locator": "Diapositive 130, paniers d’AMAP, bilan 2024 et perspectives 2025."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Gennevilliers",
+    "code": "92036",
+    "dept": "92",
+    "region": "Île-de-France",
+    "year": 2025,
+    "org": "CCAS de Gennevilliers et AMAP solidaire",
+    "title": "Paniers de l’AMAP solidaire",
+    "q": 315,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Ménages orientés par le CCAS.",
+    "note": "Prévision formulée en octobre 2024, à raison de 15 paniers sur 21 semaines. Bilan d’exécution à documenter.",
+    "sources": [
+      {
+        "url": "https://driaaf.ile-de-france.agriculture.gouv.fr/IMG/pdf/cralim_idf_2024.pdf#page=130",
+        "title": "Retour d’expérience de Gennevilliers au Comité régional de l’alimentation",
+        "publisher": "Ville et CCAS de Gennevilliers / DRIAAF Île-de-France",
+        "date": "2024-10-04",
+        "locator": "Diapositive 130, paniers d’AMAP, bilan 2024 et perspectives 2025."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Région d’Audruicq",
+    "code": "EPCI-246200844",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "year": 2023,
+    "org": "CIAS de la région d’Audruicq et Les Anges Gardins",
+    "title": "Paniers solidaires des Jardins de Cocagne",
+    "q": null,
+    "stage": "inconnu",
+    "approx": false,
+    "amount": 2500,
+    "amountKind": "budget",
+    "tax": null,
+    "unit": 11,
+    "unitKind": "valeur",
+    "unitTax": null,
+    "eligibility": "Familles à faibles revenus, inscrites pour trois mois renouvelables.",
+    "note": "L’expérimentation est approuvée et le CIAS propose 2 500 € pour 2023. Valeur de référence de 11 € par panier entier : 4 € CIAS, 4 € réseau Cocagne, 3 € usager. Des demi-paniers sont prévus.",
+    "sources": [
+      {
+        "url": "https://www.ccra.fr/download/votre_institution/organisation/decisions_cias/15-12-22_deliberations_cias.pdf#page=7",
+        "title": "Délibération sur l’expérimentation des paniers solidaires",
+        "publisher": "CIAS de la région d’Audruicq",
+        "date": "2022-12-15",
+        "locator": "PDF p. 7–8, délibération du 15 décembre 2022, modèle de financement et décision."
+      },
+      {
+        "url": "https://www.ccra.fr/download/votre_institution/organisation/decisions_cias/2024/2024_03_28_deliberations.pdf#page=13",
+        "title": "Rapport d’orientation budgétaire 2024",
+        "publisher": "CIAS de la région d’Audruicq",
+        "date": "2024-03-28",
+        "locator": "PDF p. 12–13, démarrage du dispositif et ligne « Paniers solidaires »."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Région d’Audruicq",
+    "code": "EPCI-246200844",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "year": 2024,
+    "org": "CIAS de la région d’Audruicq et Les Anges Gardins",
+    "title": "Paniers solidaires des Jardins de Cocagne",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": 4000,
+    "amountKind": "budget",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles accompagnées par l’épicerie solidaire du CIAS.",
+    "note": "Le rapport d’orientation prévoit 4 000 € de dépenses et 1 500 € de recettes de ventes pour les paniers. Quantité et dépenses exécutées à documenter.",
+    "sources": [
+      {
+        "url": "https://www.ccra.fr/download/votre_institution/organisation/decisions_cias/2024/2024_03_28_deliberations.pdf#page=13",
+        "title": "Rapport d’orientation budgétaire 2024",
+        "publisher": "CIAS de la région d’Audruicq",
+        "date": "2024-03-28",
+        "locator": "PDF p. 12–13, démarrage du dispositif et ligne « Paniers solidaires »."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Montpellier",
+    "code": "34172",
+    "dept": "34",
+    "region": "Occitanie",
+    "year": 2025,
+    "org": "CCAS de Montpellier",
+    "title": "Paniers de fruits et légumes de l’espace Ambroise Croizat",
+    "q": 982,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers accompagnés par le CCAS.",
+    "note": "50 foyers servis. Achat par le CCAS entre 16 et 27 € par panier. Participation de 3 ou 5 € par foyer selon la formule. La répartition entre les formules n’est pas publiée.",
+    "sources": [
+      {
+        "url": "https://www.montpellier.fr/sites/default/files/2026-04/Rapport%20d%27activit%C3%A9%202025%20du%20CCAS%20de%20Montpellier.pdf#page=19",
+        "title": "Rapport d’activité du CCAS 2025",
+        "publisher": "CCAS de Montpellier",
+        "date": null,
+        "locator": "P. 19, Maison de l’alimentation solidaire, encadré sur les paniers."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Grenoble",
+    "code": "38185",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "year": 2021,
+    "org": "Épisol, avec la Ville et le CCAS de Grenoble",
+    "title": "Paniers solidaires des maisons des habitants",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": 8,
+    "unitKind": "prix",
+    "unitTax": null,
+    "eligibility": "Sur inscription pour un trimestre, tarifs selon les ressources.",
+    "note": "Prix d’achat de 8 € pour 3,5 kg de fruits et légumes. Tarifs de 4,50 €, 6 €, 8 € ou 10 €. La Ville contribue selon les revenus.",
+    "sources": [
+      {
+        "url": "https://www.grenoble.fr/uploads/Presse/pse_fichier/c2/1138_451_CP-Soutien-aux-jeunes-Grenoble-accelere.pdf#page=2",
+        "title": "Soutien aux jeunes, distributions alimentaires",
+        "publisher": "Ville de Grenoble",
+        "date": "2021-04-16",
+        "locator": "P. 2, dispositif de paniers d’Épisol et participation municipale."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Grenoble",
+    "code": "38185",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "year": 2026,
+    "org": "Ville de Grenoble",
+    "title": "Paniers santé pour les femmes enceintes",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Femmes enceintes du secteur 6, après l’atelier d’accueil ; durée déterminée par le quotient familial.",
+    "note": "L’expérimentation prévoit 50 places. Panier biologique hebdomadaire pendant un, trois ou six mois. Le nombre de paniers dépend des durées individuelles.",
+    "sources": [
+      {
+        "url": "https://www.grenoble.fr/demarche/1380/659-paniers-sante-des-fruits-et-legumes-bio-pour-les-femmes-enceintes-du-secteur-6.htm",
+        "title": "Paniers santé pour les femmes enceintes du secteur 6",
+        "publisher": "Ville de Grenoble",
+        "date": "2026-11-24",
+        "locator": "Conditions d’inscription et calendrier expérimental."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Saint-Paul",
+    "code": "97415",
+    "dept": "974",
+    "region": "La Réunion",
+    "year": 2024,
+    "org": "CCAS de Saint-Paul et partenaires",
+    "title": "Colis d’octobre et de Noël à Mafate",
+    "q": 160,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles des îlets de Mafate relevant de Saint-Paul.",
+    "note": "Sous-total documenté de deux opérations : 60 colis avec UNIR OI en octobre et 100 colis le 10 décembre avec la Fondation Insaniyat et VEM. Les retraits via la Croix-Rouge et les cadeaux aux écoliers sont exclus.",
+    "sources": [
+      {
+        "url": "https://www.mairie-saintpaul.re/noel-solidaire-et-permanence-sociale-a-mafate/",
+        "title": "Actions solidaires à Mafate en 2024",
+        "publisher": "Ville de Saint-Paul",
+        "date": "2024-12-23",
+        "locator": "Paragraphes sur les distributions d’octobre et du 10 décembre."
+      },
+      {
+        "url": "https://www.megazap.fr/Insaniyat-et-le-CCAS-de-Saint-Paul-s-associent-pour-offrir-une-fin-d-annee-festive-aux-plus-demunis_a13396.html",
+        "title": "À Mafate, le CCAS de Saint-Paul et ses partenaires remettent cent colis de fin d’année",
+        "publisher": "Megazap",
+        "date": "2024-12-13",
+        "locator": "Couverture de la distribution de décembre dans les trois îlets de Mafate."
+      },
+      {
+        "url": "https://www.zinfos974.com/noel-solidaire-et-permanence-sociale-a-mafate/",
+        "title": "La Ville de Saint-Paul relate la remise de cent colis de Noël dans trois îlets de Mafate",
+        "publisher": "Zinfos974",
+        "date": "2024-12-23",
+        "locator": "Couverture de la distribution de décembre dans les trois îlets de Mafate."
+      },
+      {
+        "url": "https://imazpress.com/zoom/saint-paul-noel-solidaire-et-permanence-sociale-a-mafate",
+        "title": "À La Réunion, Imaz Press relaie le bilan de la tournée de Noël du CCAS dans Mafate",
+        "publisher": "Imaz Press Réunion",
+        "date": "2024-12-25",
+        "locator": "Couverture de la distribution de décembre dans les trois îlets de Mafate."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Saint-Laurent-du-Maroni",
+    "code": "97311",
+    "dept": "973",
+    "region": "Guyane",
+    "year": 2008,
+    "org": "CCAS de Saint-Laurent-du-Maroni",
+    "title": "Colis alimentaires du CCAS",
+    "q": 47,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers en difficulté, accompagnés par le CCAS.",
+    "note": "La mission d’inspection distingue les 47 colis des tickets alimentaires. Les 2 500 € cités portent uniquement sur les tickets.",
+    "sources": [
+      {
+        "url": "https://igas.gouv.fr/sites/igas/files/files-spip/pdf/rm2009-147p_programme_d_aide_alimentaire_dans_les_departements_d_outre-mer.pdf#page=36",
+        "title": "Programme d’aide alimentaire dans les départements d’outre-mer",
+        "publisher": "IGAS et CGAAER",
+        "date": null,
+        "locator": "Rapport de décembre 2009, p. 36, paragraphe 158."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Martinique",
+    "code": "CT-972",
+    "dept": "972",
+    "region": "Martinique",
+    "year": 2021,
+    "org": "Collectivité territoriale de Martinique et Banque alimentaire",
+    "title": "Paniers alimentaires pour les étudiants",
+    "q": null,
+    "stage": "inconnu",
+    "approx": false,
+    "amount": 60000,
+    "amountKind": "depense",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Étudiants en situation de précarité alimentaire.",
+    "note": "La collectivité indique avoir attribué 60 000 € à la Banque alimentaire pour les paniers. Les 174 étudiants cités relèvent de l’ensemble des aides du plan.",
+    "sources": [
+      {
+        "url": "https://mandature21-28.collectivitedemartinique.mq/bon-dachat-solidaire-pour-lachat-de-materiels-scolaires/",
+        "title": "Bilan du plan d’urgence pour les étudiants",
+        "publisher": "Collectivité territoriale de Martinique",
+        "date": "2025-01-21",
+        "locator": "Rubrique sur le plan d’urgence étudiant de 2021."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Les Abymes",
+    "code": "97101",
+    "dept": "971",
+    "region": "Guadeloupe",
+    "year": 2020,
+    "org": "Association Fromager, avec le Département de la Guadeloupe et la SIG",
+    "title": "Paniers de Noël des familles de Lacroix",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles du quartier de Lacroix.",
+    "note": "Paniers de denrées locales remis aux familles. Le rapport cite l’aide du Département, de la SIG et d’un donateur. Le repas des enfants est une action distincte.",
+    "sources": [
+      {
+        "url": "https://www.udaf971.fr/app/uploads/sites/73/2023/06/rapport-dactivite-udaf-2020.pdf#page=39",
+        "title": "Rapport d’activité 2020, association Fromager",
+        "publisher": "UDAF de Guadeloupe et association Fromager",
+        "date": null,
+        "locator": "P. 39, activité de Noël au quartier de Lacroix."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Sud de La Réunion",
+    "code": "SECTEUR-SUD-974",
+    "dept": "974",
+    "region": "La Réunion",
+    "year": 2025,
+    "org": "Département de La Réunion, SPPI et AFDAR",
+    "title": "Paniers solidaires au Tampon",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles accompagnées sur les secteurs de l’Entre-Deux, de Trois-Mares et de la Plaine des Cafres.",
+    "note": "Le Département annonce 150 familles servies le 4 décembre, avec une participation de 5 € chacune et un financement départemental de 75 %. La pièce ne dénombre pas séparément les paniers.",
+    "sources": [
+      {
+        "url": "https://www.departement974.fr/actualite/distribution-solidaire-des-paniers-de-fruits-legumes-pour-150-familles-2025-0",
+        "title": "Distribution de paniers au Tampon",
+        "publisher": "Département de La Réunion",
+        "date": "2025-12-04",
+        "locator": "Opération du 4 décembre, financement et participation des familles."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Sud de La Réunion",
+    "code": "SECTEUR-SUD-974",
+    "dept": "974",
+    "region": "La Réunion",
+    "year": 2026,
+    "org": "Département de La Réunion, SPPI et AFDAR",
+    "title": "Paniers solidaires de Saint-Joseph et Saint-Philippe",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles suivies par le service de prévention de Saint-Joseph et Saint-Philippe.",
+    "note": "131 familles visées le 24 novembre, avec des produits agricoles réunionnais. Le nombre de paniers n’est pas individualisé.",
+    "sources": [
+      {
+        "url": "https://departement974.fr/actualite/distribution-solidaire-2026",
+        "title": "Distribution solidaire du 24 novembre",
+        "publisher": "Département de La Réunion",
+        "date": "2026-11-24",
+        "locator": "Secteurs de Saint-Joseph et Saint-Philippe, distribution du 24 novembre."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Acoua",
+    "code": "97601",
+    "dept": "976",
+    "region": "Mayotte",
+    "year": 2025,
+    "org": "CCAS d’Acoua et Secours Islamique France",
+    "title": "Colis de ramadan après le cyclone Chido",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes vulnérables résidant à Acoua, repérées par le CCAS.",
+    "note": "500 ménages servis le 19 mars selon le reportage. L’opérateur dénombre 1 500 colis pour trois localités réunies. Le total de la seule commune reste à documenter.",
+    "sources": [
+      {
+        "url": "https://secours-islamique.org/urgence-mayotte",
+        "title": "Bilan des distributions après Chido",
+        "publisher": "Secours Islamique France",
+        "date": null,
+        "locator": "Distribution de ramadan dans le nord de Mayotte, à Acoua, Tsingoni et Kali Kéni."
+      },
+      {
+        "url": "https://lejournaldemayotte.yt/2025/03/21/a-acoua-une-distribution-de-colis-alimentaires-pour-soulager-les-plus-vulnerables/",
+        "title": "Distribution à Acoua le 19 mars",
+        "publisher": "Le Journal de Mayotte",
+        "date": "2025-03-21",
+        "locator": "Reportage sur place et témoignage du CCAS d’Acoua."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Guyane",
+    "code": "CT-973",
+    "dept": "973",
+    "region": "Guyane",
+    "year": 2020,
+    "org": "Croix-Rouge, préfecture, collectivités et CCAS de Guyane",
+    "title": "Colis d’urgence pendant la crise sanitaire",
+    "q": 17000,
+    "stage": "prepare",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes en précarité alimentaire pendant la crise sanitaire.",
+    "note": "Colis confectionnés par la plateforme Croix-Rouge, financés par l’État. Les communes et CCAS ont participé à la distribution. Les 3,3 M€ concernent l’ensemble du plan, y compris chèques et logistique.",
+    "sources": [
+      {
+        "url": "https://www.guyane.gouv.fr/Actualites/Salle-de-presse/2020/Juillet-2020/Aide-alimentaire-d-urgence-en-Guyane",
+        "title": "Aide alimentaire d’urgence en Guyane",
+        "publisher": "Préfecture de la Guyane",
+        "date": null,
+        "locator": "Bilan de juillet 2020, financement et partenariats."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Le Mont-Dore",
+    "code": "98817",
+    "dept": "988",
+    "region": "Nouvelle-Calédonie",
+    "year": 2024,
+    "org": "CCAS du Mont-Dore et Banque alimentaire de Nouvelle-Calédonie",
+    "title": "Paniers de vivres de la convention avec la Banque alimentaire",
+    "q": 500,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants vulnérables et isolés pendant la crise de mai 2024, en particulier les personnes âgées ou en situation de handicap.",
+    "note": "Les 500 paniers de six kilos correspondent à la distribution supplémentaire couverte par la convention. Le bilan général mentionne aussi des secours aux foyers et aux établissements.",
+    "sources": [
+      {
+        "url": "https://www.mont-dore.nc/sites/default/files/st-nos-publications/Le%20Mon%27Dore%20n%C2%B026.pdf#page=11",
+        "title": "Le Mon’Dore n° 26, août à octobre 2024",
+        "publisher": "Ville du Mont-Dore",
+        "date": null,
+        "locator": "P. 20 et 21 imprimées, « 300 foyers aidés par le CCAS ». Bilan du lot de paniers de six kilos."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Nouméa",
+    "code": "98818",
+    "dept": "988",
+    "region": "Nouvelle-Calédonie",
+    "year": 2024,
+    "org": "CCAS de Nouméa",
+    "title": "Colis d’urgence à domicile",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes bénéficiaires de l’aide sociale empêchées de se déplacer, notamment les personnes âgées ou en situation de handicap.",
+    "note": "Le CCAS indique une trentaine de livraisons hebdomadaires en juin. Il avait demandé 330 colis le 17 mai. Le nombre remis sur l’ensemble de la campagne reste inconnu.",
+    "sources": [
+      {
+        "url": "https://www.noumea.nc/noumea-dynamique/actu-agenda/ccas-ville-noumea-aux-cotes-plus-fragiles",
+        "title": "Le CCAS de la ville de Nouméa aux côtés des plus fragiles",
+        "publisher": "Ville de Nouméa",
+        "date": "2024-06-14",
+        "locator": "Section sur la préparation et la distribution des colis d’urgence et témoignage de la directrice du CCAS."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Papeete",
+    "code": "98735",
+    "dept": "987",
+    "region": "Polynésie française",
+    "year": 2021,
+    "org": "Ville de Papeete, Croix-Rouge et Contrat de ville",
+    "title": "Paniers alimentaires des quartiers prioritaires, format adultes",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": 66.12,
+    "unitKind": "valeur",
+    "unitTax": null,
+    "eligibility": "Adultes des familles en difficulté des quartiers prioritaires sélectionnées par les services municipaux.",
+    "note": "Valeur annoncée de 7 890 francs CFP, convertie avec la parité fixe de l’IEOM et arrondie au centime. La Ville détaille les foyers servis lors de chaque remise, sans ventiler le nombre de paniers par format.",
+    "sources": [
+      {
+        "url": "https://www.papeete.pf/distribution-de-paniers-alimentaires-a-des-familles-de-papeete/",
+        "title": "Distribution de paniers alimentaires à des familles de Papeete",
+        "publisher": "Ville de Papeete",
+        "date": "2021-12-09",
+        "locator": "Compte rendu de la remise du 8 décembre à La Mission et valeur des deux formats."
+      },
+      {
+        "url": "https://www.papeete.pf/des-paniers-alimentaires-pour-dix-nouvelles-familles-de-papeete/",
+        "title": "Des paniers alimentaires pour dix nouvelles familles de Papeete",
+        "publisher": "Ville de Papeete",
+        "date": null,
+        "locator": "Bilan de la troisième distribution et rappel des dates des deux précédentes."
+      },
+      {
+        "url": "https://www.ieom.fr/IMG/rapport_activite_ieom_siege_2021/index-25.html",
+        "title": "Rapport d’activité 2021 de l’Institut d’émission d’outre-mer",
+        "publisher": "IEOM",
+        "date": null,
+        "locator": "P. 25, parité fixe du franc CFP, 1 000 francs CFP pour 8,38 €."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Papeete",
+    "code": "98735",
+    "dept": "987",
+    "region": "Polynésie française",
+    "year": 2021,
+    "org": "Ville de Papeete, Croix-Rouge et Contrat de ville",
+    "title": "Paniers alimentaires des quartiers prioritaires, format enfants",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": 38.0,
+    "unitKind": "valeur",
+    "unitTax": null,
+    "eligibility": "Enfants de moins de 14 ans des familles en difficulté des quartiers prioritaires.",
+    "note": "Valeur annoncée de 4 535 francs CFP, convertie avec la parité fixe de l’IEOM et arrondie au centime. La Ville détaille les foyers servis lors de chaque remise, sans ventiler le nombre de paniers par format.",
+    "sources": [
+      {
+        "url": "https://www.papeete.pf/distribution-de-paniers-alimentaires-a-des-familles-de-papeete/",
+        "title": "Distribution de paniers alimentaires à des familles de Papeete",
+        "publisher": "Ville de Papeete",
+        "date": "2021-12-09",
+        "locator": "Compte rendu de la remise du 8 décembre à La Mission et valeur des deux formats."
+      },
+      {
+        "url": "https://www.papeete.pf/des-paniers-alimentaires-pour-dix-nouvelles-familles-de-papeete/",
+        "title": "Des paniers alimentaires pour dix nouvelles familles de Papeete",
+        "publisher": "Ville de Papeete",
+        "date": null,
+        "locator": "Bilan de la troisième distribution et rappel des dates des deux précédentes."
+      },
+      {
+        "url": "https://www.ieom.fr/IMG/rapport_activite_ieom_siege_2021/index-25.html",
+        "title": "Rapport d’activité 2021 de l’Institut d’émission d’outre-mer",
+        "publisher": "IEOM",
+        "date": null,
+        "locator": "P. 25, parité fixe du franc CFP, 1 000 francs CFP pour 8,38 €."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Punaauia",
+    "code": "98738",
+    "dept": "987",
+    "region": "Polynésie française",
+    "year": 2021,
+    "org": "Ville de Punaauia et Contrat de ville",
+    "title": "Paniers alimentaires des quartiers prioritaires",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles recensées par le service solidarité après une perte d’emploi ou en raison d’une difficulté de ressources.",
+    "note": "Dix familles ont reçu des paniers le 7 décembre. La mairie annonce des remises hebdomadaires et ne publie pas le nombre total de paniers.",
+    "sources": [
+      {
+        "url": "https://www.punaauia.pf/actualites/paniers-solidaires-en-faveur-des-familles-defavorisees/",
+        "title": "Paniers solidaires en faveur des familles défavorisées",
+        "publisher": "Ville de Punaauia",
+        "date": "2021-12-08",
+        "locator": "Remise du 7 décembre, modalités du Contrat de ville et critères du service solidarité."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Pirae, Papeete, Faa’a et Punaauia",
+    "code": "SECTEUR-TAHITI-CAPL",
+    "dept": "987",
+    "region": "Polynésie française",
+    "year": 2021,
+    "org": "Chambre de l’agriculture et de la pêche lagonaire et quatre communes de Tahiti",
+    "title": "Paniers frais des producteurs de Tahiti",
+    "q": 120,
+    "stage": "distribue",
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles en difficulté ou privées d’emploi en raison de la crise sanitaire.",
+    "note": "La Ville de Papeete fait état de plus de 120 familles ayant reçu chacune un panier. Les quatre communes se sont partagé plus de six tonnes de denrées. Le chiffre est une borne inférieure pour l’opération.",
+    "sources": [
+      {
+        "url": "https://www.papeete.pf/operation-solidarite-les-agriculteurs-se-mobilisent-pour-les-familles-en-difficulte/",
+        "title": "Opération solidarité des agriculteurs",
+        "publisher": "Ville de Papeete",
+        "date": "2021-09-24",
+        "locator": "Collecte et distribution du 24 septembre par la Chambre de l’agriculture et les communes."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Grand Besançon Métropole",
+    "code": "EPCI-242500361",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "year": 2020,
+    "org": "Jardins de Cocagne – association Julienne Javel et collectivités du Grand Besançon",
+    "title": "Paniers de légumes solidaires des Jardins de Cocagne",
+    "q": 569,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers aux revenus modestes orientés par les services sociaux, la Mission locale ou les structures d’insertion du Grand Besançon.",
+    "note": "19 foyers et 45 personnes accompagnés en 2020. Les partenaires locaux sont la Métropole, le CCAS et le Département du Doubs.",
+    "sources": [
+      {
+        "url": "https://datasets.grandbesancon.fr/fichiers/delibs/grandBesancon/conseilDeBureau/2021/20210924/00008212.PDF#page=3",
+        "title": "Soutien 2021 à l’opération Paniers solidaires",
+        "publisher": "Grand Besançon Métropole",
+        "date": "2021-09-24",
+        "locator": "P. 2 à 4, projet 2021, résultats 2020 et vote du bureau."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Grand Besançon Métropole",
+    "code": "EPCI-242500361",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "year": 2021,
+    "org": "Jardins de Cocagne – association Julienne Javel et collectivités du Grand Besançon",
+    "title": "Paniers de légumes solidaires des Jardins de Cocagne",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers aux revenus modestes orientés par les services sociaux, la Mission locale ou les structures d’insertion du Grand Besançon.",
+    "note": "Abonnement de 156 € à la charge du foyer pour 47 semaines. Valeur annuelle annoncée de 462 €. La Métropole vote 1 300 € pour le projet, qui comprend les paniers et l’accompagnement.",
+    "sources": [
+      {
+        "url": "https://datasets.grandbesancon.fr/fichiers/delibs/grandBesancon/conseilDeBureau/2021/20210924/00008212.PDF#page=3",
+        "title": "Soutien 2021 à l’opération Paniers solidaires",
+        "publisher": "Grand Besançon Métropole",
+        "date": "2021-09-24",
+        "locator": "P. 2 à 4, projet 2021, résultats 2020 et vote du bureau."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Grand Besançon Métropole",
+    "code": "EPCI-242500361",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "year": 2022,
+    "org": "Jardins de Cocagne – association Julienne Javel et collectivités du Grand Besançon",
+    "title": "Paniers de légumes solidaires des Jardins de Cocagne",
+    "q": 735,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers aux revenus modestes orientés par les services sociaux, la Mission locale ou les structures d’insertion du Grand Besançon.",
+    "note": "27 foyers recensés, dont 19 dans un quartier prioritaire. Les bénéficiaires résident principalement à Besançon.",
+    "sources": [
+      {
+        "url": "https://datasets.grandbesancon.fr/fichiers/delibs/grandBesancon/conseilDeBureau/2023/20230914/00009B66.PDF#page=3",
+        "title": "Soutien 2023 à l’opération Paniers solidaires",
+        "publisher": "Grand Besançon Métropole",
+        "date": "2023-09-14",
+        "locator": "P. 3, bilan 2022 et budget prévisionnel de l’exercice suivant."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Grand Besançon Métropole",
+    "code": "EPCI-242500361",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "year": 2023,
+    "org": "Jardins de Cocagne – association Julienne Javel et collectivités du Grand Besançon",
+    "title": "Paniers de légumes solidaires des Jardins de Cocagne",
+    "q": 791,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers aux revenus modestes orientés par les services sociaux, la Mission locale ou les structures d’insertion du Grand Besançon.",
+    "note": "29 foyers, soit 59 personnes. La Métropole vote 1 300 € pour l’opération et son volet d’accompagnement.",
+    "sources": [
+      {
+        "url": "https://datasets.grandbesancon.fr/fichiers/delibs/grandBesancon/conseilDeBureau/2024/20240912/0000ACE7.PDF#page=3",
+        "title": "Soutien 2024 à l’opération Paniers solidaires",
+        "publisher": "Grand Besançon Métropole",
+        "date": "2024-09-12",
+        "locator": "P. 3 et 4, bilan de 2023 et soutien 2024 de la métropole."
+      },
+      {
+        "url": "https://datasets.grandbesancon.fr/fichiers/delibs/grandBesancon/conseilDeBureau/2023/20230914/00009B66.PDF#page=3",
+        "title": "Soutien 2023 à l’opération Paniers solidaires",
+        "publisher": "Grand Besançon Métropole",
+        "date": "2023-09-14",
+        "locator": "P. 3, bilan 2022 et budget prévisionnel de l’exercice suivant."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Grand Besançon Métropole",
+    "code": "EPCI-242500361",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "year": 2024,
+    "org": "Jardins de Cocagne – association Julienne Javel et collectivités du Grand Besançon",
+    "title": "Paniers de légumes solidaires des Jardins de Cocagne",
+    "q": 1592,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers aux revenus modestes orientés par les services sociaux, la Mission locale ou les structures d’insertion du Grand Besançon.",
+    "note": "1 039 paniers aux ménages adhérents et 553 aux salariés en insertion. 33 ménages recensés, dont un hors de la ville-centre. La Ville accorde 1 500 € et la Métropole 2 000 € pour le programme incluant des ateliers.",
+    "sources": [
+      {
+        "url": "https://datasets.grandbesancon.fr/fichiers/delibs/villeDeBesancon/conseilMunicipal/2025/20250918/0000CAED.PDF#page=3",
+        "title": "Aide à Julienne Javel pour les paniers solidaires",
+        "publisher": "Ville de Besançon",
+        "date": "2025-09-18",
+        "locator": "P. 2 et 3, bilan 2024, prévisions 2025 et financement incluant les ateliers."
+      },
+      {
+        "url": "https://datasets.grandbesancon.fr/fichiers/delibs/grandBesancon/conseilDeBureau/2024/20240912/0000ACE7.PDF#page=3",
+        "title": "Soutien 2024 à l’opération Paniers solidaires",
+        "publisher": "Grand Besançon Métropole",
+        "date": "2024-09-12",
+        "locator": "P. 3 et 4, bilan de 2023 et soutien 2024 de la métropole."
+      },
+      {
+        "url": "https://datasets.grandbesancon.fr/fichiers/delibs/villeDeBesancon/conseilMunicipal/2024/20241212/0000C31E.PDF#page=2",
+        "title": "Aide de la Ville de Besançon à Julienne Javel",
+        "publisher": "Ville de Besançon",
+        "date": "2024-12-12",
+        "locator": "P. 2 et 3, soutien municipal en 2024."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Grand Besançon Métropole",
+    "code": "EPCI-242500361",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "year": 2025,
+    "org": "Jardins de Cocagne – association Julienne Javel et collectivités du Grand Besançon",
+    "title": "Paniers de légumes solidaires des Jardins de Cocagne",
+    "q": 1790,
+    "stage": "annonce",
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers aux revenus modestes orientés par les services sociaux, la Mission locale ou les structures d’insertion du Grand Besançon.",
+    "note": "Objectif de près de 1 790 paniers pour l’équivalent de 43 ménages. La Ville prévoit 2 000 € de soutien pour les paniers et les ateliers. Le budget projet couvre aussi l’accompagnement.",
+    "sources": [
+      {
+        "url": "https://datasets.grandbesancon.fr/fichiers/delibs/villeDeBesancon/conseilMunicipal/2025/20250918/0000CAED.PDF#page=3",
+        "title": "Aide à Julienne Javel pour les paniers solidaires",
+        "publisher": "Ville de Besançon",
+        "date": "2025-09-18",
+        "locator": "P. 2 et 3, bilan 2024, prévisions 2025 et financement incluant les ateliers."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Créonnais",
+    "code": "SECTEUR-CREONNAIS",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "year": 2020,
+    "org": "CIAS du Créonnais et CCAS de Créon et Sadirac",
+    "title": "Colis d’aide alimentaire du Créonnais",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants du Créonnais, sur demande d’un travailleur social accompagnant la famille.",
+    "note": "Le bilan intercommunal donne un poids moyen de 14,18 kg par colis en 2020. Il ne chiffre pas le nombre de colis de l’exercice.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/4473/2025/bilan_mandat_2020-_2025_8_003Iuht.pdf#page=32",
+        "title": "Bilan de mandat 2020 à 2025",
+        "publisher": "Communauté de communes du Créonnais",
+        "date": null,
+        "locator": "P. 32, poids moyen d’un colis en 2020 et 2024."
+      },
+      {
+        "url": "https://www.cc-creonnais.fr/page/aide-alimentaire",
+        "title": "Aide alimentaire du Créonnais",
+        "publisher": "Communauté de communes du Créonnais",
+        "date": null,
+        "locator": "Convention entre CIAS et CCAS, demande par le travailleur social."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Créonnais",
+    "code": "SECTEUR-CREONNAIS",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "year": 2021,
+    "org": "CIAS du Créonnais et CCAS de Créon et Sadirac",
+    "title": "Colis d’aide alimentaire du Créonnais",
+    "q": 2159,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants du Créonnais, sur demande d’un travailleur social accompagnant la famille.",
+    "note": "98 foyers, soit 198 personnes. Le CIAS dénombre 2 159 colis et 32 tonnes de denrées.",
+    "sources": [
+      {
+        "url": "https://www.cc-creonnais.fr/actualites/526809",
+        "title": "Banque alimentaire, bilan 2021 à 2023",
+        "publisher": "Communauté de communes du Créonnais",
+        "date": "2024-11-12",
+        "locator": "Bilan par année pour le territoire du Créonnais."
+      },
+      {
+        "url": "https://www.cc-creonnais.fr/page/aide-alimentaire",
+        "title": "Aide alimentaire du Créonnais",
+        "publisher": "Communauté de communes du Créonnais",
+        "date": null,
+        "locator": "Convention entre CIAS et CCAS, demande par le travailleur social."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Créonnais",
+    "code": "SECTEUR-CREONNAIS",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "year": 2022,
+    "org": "CIAS du Créonnais et CCAS de Créon et Sadirac",
+    "title": "Colis d’aide alimentaire du Créonnais",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants du Créonnais, sur demande d’un travailleur social accompagnant la famille.",
+    "note": "249 personnes aidées. Le bilan dénombre 3 174 portions et environ 26,5 tonnes pour l’année. Le décompte en colis reste à établir.",
+    "sources": [
+      {
+        "url": "https://www.cc-creonnais.fr/actualites/526809",
+        "title": "Banque alimentaire, bilan 2021 à 2023",
+        "publisher": "Communauté de communes du Créonnais",
+        "date": "2024-11-12",
+        "locator": "Bilan par année pour le territoire du Créonnais."
+      },
+      {
+        "url": "https://www.cc-creonnais.fr/page/aide-alimentaire",
+        "title": "Aide alimentaire du Créonnais",
+        "publisher": "Communauté de communes du Créonnais",
+        "date": null,
+        "locator": "Convention entre CIAS et CCAS, demande par le travailleur social."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Créonnais",
+    "code": "SECTEUR-CREONNAIS",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "year": 2023,
+    "org": "CIAS du Créonnais et CCAS de Créon et Sadirac",
+    "title": "Colis d’aide alimentaire du Créonnais",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants du Créonnais, sur demande d’un travailleur social accompagnant la famille.",
+    "note": "256 personnes aidées. Le bilan dénombre 3 025 portions et environ 26,9 tonnes sur l’année. Le décompte en colis reste à établir.",
+    "sources": [
+      {
+        "url": "https://www.cc-creonnais.fr/actualites/526809",
+        "title": "Banque alimentaire, bilan 2021 à 2023",
+        "publisher": "Communauté de communes du Créonnais",
+        "date": "2024-11-12",
+        "locator": "Bilan par année pour le territoire du Créonnais."
+      },
+      {
+        "url": "https://www.cc-creonnais.fr/page/aide-alimentaire",
+        "title": "Aide alimentaire du Créonnais",
+        "publisher": "Communauté de communes du Créonnais",
+        "date": null,
+        "locator": "Convention entre CIAS et CCAS, demande par le travailleur social."
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Créonnais",
+    "code": "SECTEUR-CREONNAIS",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "year": 2024,
+    "org": "CIAS du Créonnais et CCAS de Créon et Sadirac",
+    "title": "Colis d’aide alimentaire du Créonnais",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants du Créonnais, sur demande d’un travailleur social accompagnant la famille.",
+    "note": "256 personnes aidées et 3 512 portions distribuées. Le poids moyen d’un colis est de 8,80 kg. Le nombre de colis reste à établir.",
+    "sources": [
+      {
+        "url": "https://www.cc-creonnais.fr/actualites/605937",
+        "title": "Banque alimentaire de printemps, bilan 2024",
+        "publisher": "Communauté de communes du Créonnais",
+        "date": "2025-04-10",
+        "locator": "Bilan 2024 des distributions du territoire."
+      },
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/4473/2025/bilan_mandat_2020-_2025_8_003Iuht.pdf#page=32",
+        "title": "Bilan de mandat 2020 à 2025",
+        "publisher": "Communauté de communes du Créonnais",
+        "date": null,
+        "locator": "P. 32, poids moyen d’un colis en 2020 et 2024."
+      },
+      {
+        "url": "https://www.cc-creonnais.fr/page/aide-alimentaire",
+        "title": "Aide alimentaire du Créonnais",
+        "publisher": "Communauté de communes du Créonnais",
+        "date": null,
+        "locator": "Convention entre CIAS et CCAS, demande par le travailleur social."
+      }
+    ],
+    "family": "solidarite"
+  }
+]

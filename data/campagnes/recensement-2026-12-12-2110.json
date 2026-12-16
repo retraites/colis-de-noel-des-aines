@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Trémons",
+    "code": "47314",
+    "dept": "47",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Trémons avec l’ACL des 3 Monts",
+    "title": "Colis gourmands des aînés en fin d’année",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan des activités de septembre 2024 à août 2025 atteste l’offre de colis gourmands par l’association en appui aux visites municipales de fin d’année. Aucun nombre n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2025/12/05/une-riche-annee-2025-et-des-projets-pour-2026-13092254.php",
+        "title": "Une riche année 2025 et des projets pour 2026",
+        "publisher": "La Dépêche du Midi",
+        "date": "2025-12-05",
+        "locator": "Le compte rendu rétrospectif distingue l’aide de l’association des visites faites par la commune."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Bordères-sur-l'Échez",
+    "code": "65100",
+    "dept": "65",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Bordères-sur-l’Échez",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 425,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans de la commune, à domicile ou en EHPAD",
+    "note": "Le bilan de fin d’année confirme 425 colis gourmands remis, à domicile et en EHPAD, sans ventilation. Ne pas confondre avec l’édition de 2025.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2024/12/31/425-colis-distribues-aux-aines-a-domicile-et-en-ehpad-12420493.php",
+        "title": "425 colis distribués aux aînés à domicile et en Ehpad",
+        "publisher": "La Dépêche du Midi",
+        "date": "2024-12-31",
+        "locator": "Le récit confirme 425 remises et le caractère gourmand des colis."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Pexiora",
+    "code": "11281",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune de Pexiora",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La presse atteste une première remise en mairie avant la tournée. Les colis comprenaient notamment du foie gras, du vin et des conserves. Les tournées à domicile étaient encore annoncées : aucun total de remises confirmé.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2026/12/12/les-colis-de-noel-ravissent-les-aines-13699310.php",
+        "title": "Les colis de Noël ravissent les aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2026-12-12",
+        "locator": "Le récit distingue une première remise effective de la tournée annoncée."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Bordères-sur-l'Échez",
+    "code": "65100",
+    "dept": "65",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Bordères-sur-l’Échez",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 420,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus de la commune",
+    "note": "Le reportage de fin décembre confirme 420 colis de produits salés et sucrés et une boisson, remis par les élus, le CCAS et des jeunes du centre de loisirs.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2023/12/27/noel-420-colis-de-fete-distribues-aux-75-ans-et-plus-par-le-maire-de-borderes-sur-lechez-11664981.php",
+        "title": "420 colis de fête distribués aux 75 ans et plus",
+        "publisher": "La Dépêche du Midi",
+        "date": "2023-12-27",
+        "locator": "Le récit des tournées donne 420 remises et décrit leur contenu."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Bordères-sur-l'Échez",
+    "code": "65100",
+    "dept": "65",
+    "region": "Occitanie",
+    "org": "Commune de Bordères-sur-l’Échez",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus de la commune",
+    "note": "Le reportage décrit la distribution à domicile en cours et distingue 195 colis pour des personnes seules et 155 pour des couples. Aucun bilan final postérieur n’a été retrouvé ; les bonbons en établissement sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2019/12/19/des-seniors-au-7e-ciel-8614664.php",
+        "title": "Des seniors au 7e ciel",
+        "publisher": "La Dépêche du Midi",
+        "date": "2019-12-19",
+        "locator": "Le reportage décrit les remises de colis gourmands lors de la tournée en cours."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

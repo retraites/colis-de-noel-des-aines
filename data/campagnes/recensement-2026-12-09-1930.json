@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Jaujac",
+    "code": "07107",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Jaujac",
+    "title": "Colis festifs de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 80,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 72 ans inscrites sur les listes électorales",
+    "note": "Environ 80 sacs de produits locaux et papillotes effectivement distribués, d’après le corps de l’article. Le titre dit plus de 80, le corps près de 80 : total exact non établi. Colis distincts des bons d’achat et du repas. La mairie détaille le contenu dans son article du 12 décembre 2022.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2022/12/13/plus-de-80-colis-de-noel-distribues-par-le-ccas",
+        "title": "Plus de 80 colis de Noël distribués par le CCAS",
+        "publisher": "Le Dauphiné libéré",
+        "date": "2022-12-13",
+        "locator": "Le corps de l’article confirme que le CCAS et la mairie ont distribué près de 80 colis festifs aux personnes âgées."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Aubiac",
+    "code": "47016",
+    "dept": "47",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune d’Aubiac",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de la commune",
+    "note": "Le conseil municipal fait le bilan de la réception des coffrets par les bénéficiaires. Ils contenaient vin blanc, terrine, chocolats et petits gâteaux. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://api-politique.pappers.fr/territoire/document/cccfdbfbf14513cbb7ffbc6dd338232c/pdf#page=9",
+        "title": "Procès-verbal du conseil municipal d’Aubiac, point 22",
+        "publisher": "Mairie d’Aubiac",
+        "date": null,
+        "locator": "Point 22 du procès-verbal de décembre 2025 : contenu et retour des bénéficiaires sur les colis distribués."
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Finhan",
+    "code": "82062",
+    "dept": "82",
+    "region": "Occitanie",
+    "org": "CCAS de Finhan",
+    "title": "Paniers gourmands du repas annuel des aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 36,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Finhanais de 65 ans et plus qui ne pouvaient pas se déplacer",
+    "note": "L’article de janvier 2016 fait état de 36 paniers gourmands distribués et distingue neuf colis non alimentaires remis en EHPAD.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2016/01/26/2263621-repas-annuel-du-ccas.html",
+        "title": "Repas annuel du CCAS",
+        "publisher": "La Dépêche du Midi",
+        "date": "2016-01-26",
+        "locator": "Compte rendu du repas annuel de début 2016 : 36 paniers gourmands distribués aux aînés ne pouvant se déplacer."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Finhan",
+    "code": "82062",
+    "dept": "82",
+    "region": "Occitanie",
+    "org": "CCAS de Finhan",
+    "title": "Paniers gourmands de fin d’année des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 34,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Finhanais de 65 ans et plus qui ne pouvaient pas se déplacer",
+    "note": "34 paniers gourmands distribués. Les onze colis EHPAD étaient encore annoncés dans le même article et ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2017/12/23/2710010-menu-de-fete-pour-le-repas-du-ccas.html",
+        "title": "Menu de fête pour le repas du CCAS",
+        "publisher": "La Dépêche du Midi",
+        "date": "2017-12-23",
+        "locator": "Compte rendu de la fin de l’année 2017 : 34 paniers effectivement distribués par le CCAS."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Finhan",
+    "code": "82062",
+    "dept": "82",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Finhan",
+    "title": "Colis gastronomiques de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de plus de 65 ans",
+    "note": "La remise était en cours le 27 décembre 2020 à la salle des fêtes. Les 240 aînés sont le public visé, pas un nombre final confirmé.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2020/12/27/des-colis-festifs-pour-les-aines-finhanais-9279788.php",
+        "title": "Des colis festifs pour les aînés finhanais",
+        "publisher": "La Dépêche du Midi",
+        "date": "2020-12-27",
+        "locator": "L’article constate une remise municipale en cours et décrit des colis de produits gastronomiques."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

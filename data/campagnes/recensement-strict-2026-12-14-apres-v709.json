@@ -1,0 +1,257 @@
+[
+  {
+    "city": "Lironville",
+    "code": "54317",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Lironville",
+    "title": "14 colis de Noël de produits du terroir remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 14,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 70 ans et plus.",
+    "note": "La commune a mandaté saint Nicolas pour remettre les colis de Noël de produits du terroir en porte-à-porte aux 14 habitants concernés.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2020/12/10/14",
+        "title": "Lironville — Le chiffre : 14",
+        "publisher": "L’Est Républicain",
+        "date": "2020-12-10",
+        "locator": "Article intégral du 10 décembre 2020."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Puichéric",
+    "code": "11301",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune de Puichéric",
+    "title": "90 paniers garnis de Noël remis aux aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 90,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 60 ans ne pouvant pas se déplacer pour la fête.",
+    "note": "Les élus ont remis 90 paniers aux personnes qui ne pouvaient venir, à l’occasion de la journée de Noël du 15 décembre. Les colis de friandises en maison de retraite, seulement annoncés, ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2019/12/24/la-municipalite-de-puicheric-a-fete-noel-avec-les-aines-8624306.php",
+        "title": "La municipalité de Puichéric a fêté Noël avec les aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2019-12-24",
+        "locator": "Article intégral du 24 décembre 2019, paragraphe sur les remises."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Mirabeau",
+    "code": "84076",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commission communale d’action sociale de Mirabeau",
+    "title": "120 colis gourmands de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 120,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune.",
+    "note": "Le journal municipal confirme que la commission a distribué 120 colis contenant du vin et des douceurs sucrées et salées pendant les fêtes de fin d’année 2021. Aucun seuil d’âge n’est précisé.",
+    "sources": [
+      {
+        "url": "https://www.mirabeauenluberon.fr/wp-content/uploads/2022/02/echo-de-la-fontaine-hiver2022.pdf#page=13",
+        "title": "L’Écho de la fontaine, n° 27, hiver 2022",
+        "publisher": "Commune de Mirabeau (Vaucluse)",
+        "date": null,
+        "locator": "PDF p. 13, « Des colis de Noël pour les seniors »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Menthon-Saint-Bernard",
+    "code": "74176",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Menthon-Saint-Bernard",
+    "title": "Plus de 120 colis alimentaires de Noël remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés empêchés de venir au repas ou résidant en maison de retraite.",
+    "note": "Le CCAS et les bénévoles ont préparé et remis plus de 120 colis de Noël. La photo de la préparation montre notamment des fruits chargés dans les sacs. Le nombre exact n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.menthon-saint-bernard.fr/IMG/pdf/retrospective_2025-2.pdf#page=35",
+        "title": "Rétrospective 2025 de Menthon-Saint-Bernard",
+        "publisher": "Commune de Menthon-Saint-Bernard",
+        "date": null,
+        "locator": "PDF p. 35, « La préparation des colis de Noël », texte et illustration contrôlés."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Marck",
+    "code": "62548",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Marck",
+    "title": "31 paniers garnis de Noël remis aux aînés de l’EHPAD Les Lilas",
+    "year": 2012,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 31,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de l’EHPAD Les Lilas.",
+    "note": "Le journal rapporte la remise de 31 paniers garnis par les élus lors de la tournée de Noël à l’EHPAD Les Lilas. Le nombre de paniers remis dans les autres foyers n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://www.fichier-pdf.fr/2012/12/28/nord-littoral-du-28-d-cembre-2012/nord-littoral-du-28-d-cembre-2012.pdf#page=19",
+        "title": "Nord Littoral — Les résidents des Lilas ont été choyés",
+        "publisher": "Nord Littoral",
+        "date": "2012-12-28",
+        "locator": "PDF p. 19 (p. imprimée 20), article de Marck et illustration ; fac-similé contrôlé."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Cayeux-sur-Mer",
+    "code": "80182",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS de Cayeux-sur-Mer",
+    "title": "640 colis alimentaires individuels de Noël remis aux aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 640,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées inscrites en mairie ; seuil propre au colis non précisé dans le bilan.",
+    "note": "La commune rapporte 640 colis individuels de Noël distribués en 2015, en salle des fêtes le 1er décembre puis en tournée à domicile le lendemain. La photographie du colis montre des conserves et autres denrées.",
+    "sources": [
+      {
+        "url": "https://www.cayeux-sur-mer.fr/wp-content/uploads/2016/02/BIM-31-Octobre-novembre-d%C3%A9cembre-2015-pages-1-%C3%A0-8.pdf#page=5",
+        "title": "Bulletin d’informations municipales n° 31, octobre–décembre 2015",
+        "publisher": "Commune de Cayeux-sur-Mer",
+        "date": null,
+        "locator": "PDF p. 5, « Les colis de Noël sont désormais individuels », et éditorial de couverture sur les aînés."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Vourles",
+    "code": "69268",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Vourles",
+    "title": "Coffrets gourmands et confiseries de Noël remis aux aînés",
+    "year": 2011,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits ne pouvant participer au repas de Noël ou au voyage de printemps, et résidents de la maison de retraite.",
+    "note": "Le 17 décembre 2011, les élus ont remis des coffrets gourmands à domicile ; le 19 décembre, ils ont offert un coffret de confiseries à chaque résident de la maison de retraite. Le bulletin ne chiffre pas les remises.",
+    "sources": [
+      {
+        "url": "https://manualzilla.com/doc/6445455/janvier-2012---mairie-de-vourles",
+        "title": "Vourles Info, bulletin municipal n° 136, janvier 2012",
+        "publisher": "Commune de Vourles",
+        "date": null,
+        "locator": "p. imprimée 12, « CCAS / Distribution des colis de Noël », reproduction intégrale du bulletin municipal."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-Christol-lez-Alès",
+    "code": "30243",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Saint-Christol-lez-Alès",
+    "title": "398 colis gourmands de Noël remis aux aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 398,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de plus de 70 ans ; plus de condition de ressources pour cette édition.",
+    "note": "Le journal municipal confirme 398 colis de Noël distribués en 2014, dont des remises à domicile à compter du 19 décembre. Le CCAS indique s’être fourni auprès de producteurs de la commune ; son bulletin de février 2017 précise le caractère gourmand de cette opération annuelle. Le chiffre de 2013 n’est pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.saintchristollezales.fr/wp-content/uploads/2020/12/bulletin-saint-christol-20-LD.pdf#page=9",
+        "title": "À Saint Christol, journal municipal n° 20, janvier 2015",
+        "publisher": "Commune de Saint-Christol-lez-Alès",
+        "date": null,
+        "locator": "PDF p. 9, « Affaires sociales : le CCAS », bilan des colis de décembre 2014."
+      },
+      {
+        "url": "https://www.saintchristollezales.fr/wp-content/uploads/2020/12/BULLETIN_28-fevrier-2017-LD.pdf#page=15",
+        "title": "À Saint Christol, journal municipal n° 28, février 2017",
+        "publisher": "Commune de Saint-Christol-lez-Alès",
+        "date": null,
+        "locator": "PDF p. 15, « Des colis de Noël appréciés », caractère gourmand du cadeau annuel."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

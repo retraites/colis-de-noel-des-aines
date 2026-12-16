@@ -1,0 +1,250 @@
+[
+  {
+    "city": "Saint-Hilaire-de-Court",
+    "code": "18214",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Saint-Hilaire-de-Court",
+    "title": "Environ 78 colis alimentaires de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 78,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus.",
+    "note": "Le CCAS a livré environ 78 colis festifs le 19 décembre 2020. Les photos du bulletin montrent notamment des biscuits, des bocaux et une bouteille. Le repas de janvier avait été annulé.",
+    "sources": [
+      {
+        "url": "https://www.saint-hilaire-de-court.fr/userfile/fichier-telechargement/1644395870-BULLETIN-MUNICIPAL-DECEMBRE-2020.pdf#page=13",
+        "title": "La St-Courtine, décembre 2020",
+        "publisher": "Commune de Saint-Hilaire-de-Court",
+        "date": null,
+        "locator": "PDF p. 13, Le Noël du CCAS, photographies des deux formats vérifiées."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-Castin",
+    "code": "64472",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Saint-Castin",
+    "title": "Boîtes de chocolats de fin d’année remises aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans.",
+    "note": "Les membres du conseil municipal ont remis des boîtes de chocolats en décembre 2023 pour les fêtes de fin d’année. Le bulletin ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://def773hwqc19t.cloudfront.net/files/news/attachments/5431/202421910106335944_gazette-saint-castin-janvier-2024.pdf#page=13",
+        "title": "Le Bulletin Municipal de Saint-Castin, janvier 2024",
+        "publisher": "Commune de Saint-Castin",
+        "date": null,
+        "locator": "PDF p. 13, Chocolats offerts aux aînés, page originale contrôlée visuellement."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Roumare",
+    "code": "76541",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS de Roumare",
+    "title": "Ballotins de chocolats de Noël offerts aux aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés participant au goûter de Noël.",
+    "note": "Le CCAS a offert un ballotin de chocolats à chaque participant du goûter de Noël du 11 décembre 2019. Le goûter lui-même n’est pas compté et le bulletin ne publie pas de total de ballotins.",
+    "sources": [
+      {
+        "url": "https://www.roumare.fr/wp-content/uploads/2021/04/bulletin-La-Gazette-de-Roumare-2020.pdf#page=16",
+        "title": "La Gazette de Roumare, janvier 2020",
+        "publisher": "Commune de Roumare",
+        "date": null,
+        "locator": "PDF p. 16, Goûter de Noël des anciens ; couverture et page contrôlées."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Marignac",
+    "code": "31316",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Marignac (Haute-Garonne)",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2013,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés invités par la commune.",
+    "note": "Pour les fêtes de fin d’année 2013, les invités ont reçu des colis contenant de quoi préparer un repas chez eux. Le repas partagé et l’opération pour les enfants sont distincts. Nombre de colis inconnu.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2014/01/10/1791292-marignac-les-enfants-et-les-aines-invites-par-le-maire.html",
+        "title": "Marignac. Les enfants et les aînés invités par le maire",
+        "publisher": "La Dépêche du Midi",
+        "date": "2014-01-10",
+        "locator": "Article original en accès libre, paragraphe sur le Noël des aînés."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Lay-Saint-Christophe",
+    "code": "54305",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "CCAS de Lay-Saint-Christophe",
+    "title": "Près de 380 boîtes gourmandes de Noël distribuées aux aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 380,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 67 ans.",
+    "note": "Le bulletin municipal de janvier 2015 confirme la distribution de près de 380 boîtes gourmandes pour Noël 2014. Le goûter des anciens constituait une action distincte.",
+    "sources": [
+      {
+        "url": "https://www.lay-saint-christophe.fr/wp-content/uploads/2016/01/Lay-Nouvelles-1-Janvier-2015.pdf#page=5",
+        "title": "Lay Nouvelles n°1, janvier 2015",
+        "publisher": "Commune de Lay-Saint-Christophe",
+        "date": null,
+        "locator": "PDF p. 5, Vous avez dit CCAS ?, rubrique Les Colis de Noël, page originale contrôlée."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Aragon",
+    "code": "11011",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune d’Aragon (Aude)",
+    "title": "68 corbeilles de Noël de produits locaux remises aux aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 68,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans de la commune.",
+    "note": "Les élus et des jeunes de la commune ont remis 68 corbeilles de produits locaux préparées par l’épicerie du village, le 20 décembre 2014.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2014/12/24/2017763-une-distribution-entre-generations.html",
+        "title": "Une distribution entre générations",
+        "publisher": "La Dépêche du Midi",
+        "date": "2014-12-24",
+        "locator": "Article ouvert, repère Vie locale / Aude / Aragon et paragraphes sur la remise du 20 décembre."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Belpech",
+    "code": "11033",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune de Belpech",
+    "title": "Colis de Noël de produits régionaux remis aux aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans.",
+    "note": "La municipalité a distribué des colis de produits régionaux préparés par un traiteur et une épicerie de Belpech pour Noël 2018. L’article indique 88 personnes visitées, sans décompte séparé des colis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2019/01/02/2933634-colis-de-noel-une-tradition-pour-nos-aines.html",
+        "title": "Colis de Noël : une tradition pour nos aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2019-01-02",
+        "locator": "Article ouvert du 2 janvier suivant, bilan de la tournée et composition."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Valbonne",
+    "code": "06152",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Bureau d’aide sociale de Valbonne",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 1960,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées bénéficiaires du Bureau d’aide sociale communal.",
+    "note": "Le bulletin municipal, d’après les archives communales, atteste que les colis alimentaires de Noël 1960 ont été distribués à près de 200 personnes âgées. Ils contenaient notamment des pâtes, des conserves, du café, de la confiture et des biscuits. Le nombre de colis distincts n’est pas publié. Les envois aux militaires et les cadeaux aux enfants sont hors de ce décompte.",
+    "sources": [
+      {
+        "url": "https://www.ville-valbonne.fr/wp-content/uploads/sites/6/2025/06/LInfo-470.pdf#page=11",
+        "title": "L’Info n°470, décembre 2024, Les colis et les arbres de Noël d’antan",
+        "publisher": "Commune de Valbonne",
+        "date": null,
+        "locator": "PDF p. 11, rubrique des archives communales ; page et fac-similé coté 2Q2 vérifiés visuellement."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

@@ -1,0 +1,95 @@
+[
+  {
+    "city": "Andelot-Blancheville",
+    "code": "52008",
+    "dept": "52",
+    "region": "Grand Est",
+    "org": "Commune d’Andelot-Blancheville",
+    "title": "Colis de douceurs de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 111,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de la commune.",
+    "note": "Le bulletin communal indique que les conseillers municipaux ont distribué 111 colis de douceurs aux aînés. L’affiche indique le 19 décembre et le titre le 18 : le jour exact n’est pas renseigné. Les friandises distribuées aux enfants à l’école sont une opération distincte.",
+    "sources": [
+      {
+        "url": "https://www.fichier-pdf.fr/2021/01/15/trait-dunion-2020/trait-dunion-2020.pdf#page=8",
+        "title": "Le Trait d’Union n° 1, rétrospective communale 2020",
+        "publisher": "Commune d’Andelot-Blancheville",
+        "date": null,
+        "locator": "PDF p. 8, rubrique « Distribution des colis de Noël », texte et affiche contrôlés."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-Ouen-les-Vignes",
+    "code": "37230",
+    "dept": "37",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Saint-Ouen-les-Vignes",
+    "title": "Colis de spécialités régionales remis aux aînés pour les fêtes",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "Le CCAS a distribué un colis de produits gastronomiques régionaux aux aînés, en remplacement du goûter de fin d’année 2020. Un bon de boulangerie et une carte accompagnaient le colis. Quantité non publiée.",
+    "sources": [
+      {
+        "url": "https://www.saint-ouen-les-vignes.fr/wp-content/uploads/2021/01/bat-bulletin-municipal-01-2021-web2569.pdf#page=2",
+        "title": "Bulletin municipal de Saint-Ouen-les-Vignes, janvier 2021",
+        "publisher": "Commune de Saint-Ouen-les-Vignes",
+        "date": null,
+        "locator": "PDF p. 2, « Distribution de colis à nos aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Fleurie",
+    "code": "69084",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Fleurie",
+    "title": "Colis mixtes de Noël avec produits alimentaires remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Fleurie et résidents de la MARPA La Fleurisienne.",
+    "note": "Le CCAS a distribué environ 100 colis de Noël aux deux publics, sans ventilation. Le bilan mentionne charcuterie, gâteaux, chocolats et crémant ainsi que des produits de beauté.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2024/12/23/fleurie-une-centaine-de-colis-de-noel-distribuee-aux-aines-et-aux-residents-de-la-marpa",
+        "title": "Fleurie : une centaine de colis de Noël distribuée aux aînés et aux résidents de la MARPA",
+        "publisher": "Le Progrès",
+        "date": "2024-12-23",
+        "locator": "Article publié le 23 décembre 2024."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

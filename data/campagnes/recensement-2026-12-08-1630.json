@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Othis",
+    "code": "77349",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS d’Othis",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits au CCAS, âgés de 62 ans et plus",
+    "note": "Retrait le 11 décembre puis tournée à domicile pour les colis non récupérés. Quantité non indiquée.",
+    "sources": [
+      {
+        "url": "https://magjournal77.filousite.org/vie-locale/item/52870-othis-les-colis-de-noel-des-seniors-ont-ete-remis-a-domicile/",
+        "title": "Les colis de Noël des seniors ont été remis à domicile",
+        "publisher": "Magjournal77",
+        "date": "2019-12-17",
+        "locator": "Le reportage décrit les deux modes de remise et identifie les paniers gourmands."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Othis",
+    "code": "77349",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune d’Othis",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Othis",
+    "note": "Plus de 300 seniors venus en salle le 9 décembre; 128 colis livrés à domicile le 12 décembre. Le bilan ne donne pas de total exact de colis pour les deux circuits.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/les-nouvelles-retrospective-othis-9072491",
+        "title": "Les Nouvelles no 192, janvier 2021, p. 10–11",
+        "publisher": "Commune d’Othis",
+        "date": "2021-01",
+        "locator": "Le bulletin municipal décrit la remise de paniers de douceurs à l’Agora et les livraisons à domicile en décembre 2020."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Just-d'Ardèche",
+    "code": "07259",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Just-d’Ardèche",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 100,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans",
+    "note": "Une centaine de paniers remis; la distribution à domicile a lieu le 28 novembre.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2020/11/30/les-colis-gourmands-pour-les-seniors-ont-ete-distribues",
+        "title": "Les colis gourmands pour les seniors ont été distribués",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-11-30",
+        "locator": "Le titre et la légende attestent la remise d’environ cent colis gourmands, le texte identifie le CCAS."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Tossiat",
+    "code": "01422",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Tossiat, commission sociale",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 35,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 85 ans et plus",
+    "note": "Ajout distinct des éditions de 2025 et 2026 ; le CCAS n’est pas indiqué comme distributeur pour cette remise.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2020/12/16/35-colis-gourmands-remis-aux-habitants-de-85-ans-et-plus-par-la-commission-sociale",
+        "title": "35 colis gourmands remis aux habitants de 85 ans et plus par la commission sociale",
+        "publisher": "Le Progrès",
+        "date": "2020-12-16",
+        "locator": "Le titre et la légende attestent 35 colis gourmands remis par la commission sociale et le maire."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Cousance",
+    "code": "39173",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Cousance",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remise municipale dans la cour de la mairie le 15 décembre ; quantité finale non indiquée dans la partie publique.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/politique/2020/12/16/les-colis-gourmands-remis-aux-aines",
+        "title": "Les colis gourmands remis aux aînés",
+        "publisher": "Le Progrès",
+        "date": "2020-12-16",
+        "locator": "Le titre atteste la remise des colis gourmands et l’introduction identifie le maire et les conseillers présents."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

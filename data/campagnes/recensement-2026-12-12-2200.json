@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Billère",
+    "code": "64129",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Billère",
+    "title": "Colis gourmands des aînés en janvier 2025",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 700,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Billère n’ayant pas assisté au repas",
+    "note": "Le magazine municipal d’avril 2025 fait état de près de 700 colis effectivement distribués aux absents du repas du 10 janvier. Ce nombre est arrondi ; les 540 convives ne sont pas inclus. Le magazine de janvier annonçait le retrait le 16 janvier.",
+    "sources": [
+      {
+        "url": "https://www.billere.fr/wp-content/uploads/2025/03/Billere-Mag-N%C2%B0-148-avril-mai-juin-2025.pdf#page=22",
+        "title": "Billère le Mag n°148, avril–juin 2025, p. 22",
+        "publisher": "Commune de Billère",
+        "date": "2025-04",
+        "locator": "Le bilan distingue explicitement les colis distribués des convives du repas."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "La Capelle-lès-Boulogne",
+    "code": "62908",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "CCAS de La Capelle-lès-Boulogne",
+    "title": "Colis de Noël de produits locaux aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 220,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés capellois",
+    "note": "Le bulletin municipal de janvier 2024 atteste 220 colis de produits principalement locaux remis le lundi 18 décembre 2023, lors d’un goûter distinct.",
+    "sources": [
+      {
+        "url": "https://www.communelacapellelesboulogne.fr/application/files/4017/0600/3499/Bulletin_2024_janvier.pdf#page=30",
+        "title": "Bulletin municipal de janvier 2024, p. 30",
+        "publisher": "Commune de La Capelle-lès-Boulogne",
+        "date": "2024-01",
+        "locator": "Le bilan municipal donne explicitement le total remis et la nature des colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Germain-du-Bel-Air",
+    "code": "46267",
+    "dept": "46",
+    "region": "Occitanie",
+    "org": "CCAS et commune de Saint-Germain-du-Bel-Air",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Les élus ont remis à domicile le 18 décembre 2021, pour le CCAS, des paniers contenant notamment pain d’épices, foie gras, terrine et rillettes. Aucun volume publié dans l’article.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2021/12/25/un-beau-cadeau-de-noel-pour-les-seniors-10012514.php",
+        "title": "Un beau cadeau de Noël pour les seniors",
+        "publisher": "La Dépêche du Midi",
+        "date": "2021-12-25",
+        "locator": "Le récit rétrospectif atteste les visites, remises et produits."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Divion",
+    "code": "62270",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Divion",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 291,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de 80 ans et plus",
+    "note": "Le retour municipal confirme 291 paniers salés-sucrés remis les samedi 16 et lundi 18 décembre 2023, avec colis duo pour les couples. Le bilan 292 appartient à Noël 2024 et est distinct.",
+    "sources": [
+      {
+        "url": "https://divion.fr/author/channebouw/",
+        "title": "Un colis salé sucré, actualités municipales",
+        "publisher": "Commune de Divion",
+        "date": null,
+        "locator": "Le bilan municipal rapporte le total remis et la composition ; jours de semaine et contexte de l’archive situent la remise en 2023."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Livinhac-le-Haut",
+    "code": "12130",
+    "dept": "12",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Livinhac-le-Haut",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 65 ans inscrites",
+    "note": "En remplacement du repas de Noël, la commune et le CCAS ont remis à domicile des colis composés de produits gastronomiques de Dordogne. Le journal dénombre 125 personnes ayant reçu leur colis en mains propres, pas un décompte séparé des colis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2020/12/25/livinhac-le-haut-les-municipaux-en-tournee-de-distribution-des-colis-aux-aines-9277303.php",
+        "title": "Les municipaux en tournée de distribution des colis aux aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2020-12-25",
+        "locator": "Le récit local atteste les remises et le caractère alimentaire des colis."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

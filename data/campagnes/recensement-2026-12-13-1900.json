@@ -1,0 +1,312 @@
+[
+  {
+    "city": "Kingersheim",
+    "code": "68166",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Ville de Kingersheim / CCAS",
+    "title": "Colis de Noël distribués aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 830,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Kingersheim",
+    "note": "Le rapport annuel distingue 830 colis distribués des 480 participants à la fête de Noël. Composition, date exacte de remise et âge non indiqués.",
+    "sources": [
+      {
+        "url": "https://www.ville-kingersheim.fr/wp-content/uploads/2026/04/SITE-RAPPORT-DATIVITES-2025.pdf#page=14",
+        "title": "Rapport d’activité 2025, p. 14",
+        "publisher": "Ville de Kingersheim",
+        "date": "2026",
+        "locator": "p.14, bilan quantifié de la fête de Noël des aînés"
+      }
+    ],
+    "canalRecherche": "rapport d’activité municipal"
+  },
+  {
+    "city": "Jumeauville",
+    "code": "78325",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune de Jumeauville et commission d’actions sociales",
+    "title": "Colis de Noël des aînés distribués à domicile",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Le bulletin indique la remise à domicile du 21 décembre 2025 par les élus et la commission d’actions sociales. Quantité et composition non indiquées.",
+    "sources": [
+      {
+        "url": "https://www.mairie-jumeauville.fr/uploads/pdfs/B.M-N-2-2025.pdf#page=16",
+        "title": "Bulletin municipal n°2, année 2025",
+        "publisher": "Commune de Jumeauville",
+        "date": null,
+        "locator": "p.16, Commission actions sociales"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bœrsch",
+    "code": "67052",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "CCAS de Bœrsch",
+    "title": "Colis de Noël des aînés livrés à domicile",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 200,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Bœrsch",
+    "note": "Le CCAS a remis à domicile 200 colis en remplacement du repas de Noël 2020. Produits de producteurs et commerçants locaux, une petite bouteille de la commune jumelle et des cartes d’écoliers ; la boisson n’est pas identifiée.",
+    "sources": [
+      {
+        "url": "https://www.boersch.net/wp-content/uploads/Notre-Ville-30-1.pdf#page=11",
+        "title": "Notre Ville n°30",
+        "publisher": "Commune de Bœrsch",
+        "date": null,
+        "locator": "p.11, Noël des aînés, distribution au passé et total"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Oudrenne",
+    "code": "57531",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune et CCAS d’Oudrenne",
+    "title": "Paniers garnis de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 40,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Octogénaires de la commune, dont quatre en EHPAD",
+    "note": "Le bilan 2020 rapporte environ 40 paniers garnis apportés à la place du repas de fin d’année. Quatre personnes en EHPAD sont incluses, pas à additionner.",
+    "sources": [
+      {
+        "url": "https://www.mairie-oudrenne.fr/medias/files/mag-oudrenne-030321-avec-compression.pdf#page=6",
+        "title": "Magazine communal, La vie de nos villages en 2020",
+        "publisher": "Commune d’Oudrenne",
+        "date": null,
+        "locator": "p.6, Des colis pour les aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Claret",
+    "code": "34078",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "Commune de Claret",
+    "title": "Colis de Noël remis aux aînés à domicile",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Claret",
+    "note": "L’Écho de Claret revient sur les festivités et la visite des élus aux aînés pour le colis traditionnel. Quantité et composition non indiquées.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/32319/2025/19.12_-_echo.pdf#page=11",
+        "title": "L’Écho de Claret, octobre à décembre 2025",
+        "publisher": "Commune de Claret",
+        "date": "2025-12",
+        "locator": "p.11, retour sur les fêtes de fin d’année"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Gagny",
+    "code": "93032",
+    "dept": "93",
+    "region": "Île-de-France",
+    "org": "Ville de Gagny",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Gagny",
+    "note": "Le magazine municipal revient sur une distribution de colis gourmands aux seniors pendant les fêtes de fin 2024. Nombre et composition précise non indiqués.",
+    "sources": [
+      {
+        "url": "https://www.gagny.fr/wp-content/uploads/2025/01/Gagny-Magazine-n%C2%B0109-janvier-fevrier-2025_bd.pdf#page=7",
+        "title": "Gagny Magazine n°109, janvier–février 2025",
+        "publisher": "Ville de Gagny",
+        "date": "2025-01",
+        "locator": "p.7, rétrospective des fêtes de décembre 2024"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Salles-la-Source",
+    "code": "12254",
+    "dept": "12",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Salles-la-Source",
+    "title": "Colis gourmands remis aux aînés en fin d’année",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Salles-la-Source",
+    "note": "Le bulletin indique que les élus et le CCAS sont allés remettre les colis gourmands de fin d’année 2024 aux aînés. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://salleslasource.fr/wp-content/uploads/2025/02/Bulletin-SLS-15-bat-ok_compressed-1.pdf#page=7",
+        "title": "Bulletin municipal n°15",
+        "publisher": "Commune de Salles-la-Source",
+        "date": "2025-02",
+        "locator": "p.7, bilan CCAS « Les colis de Noël »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Avoine",
+    "code": "37011",
+    "dept": "37",
+    "region": "Centre-Val de Loire",
+    "org": "Commune d’Avoine",
+    "title": "Colis de Noël de produits locaux remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 400,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Le bilan municipal indique près de 400 colis composés de produits de producteurs locaux en 2022.",
+    "sources": [
+      {
+        "url": "https://www.ville-avoine.fr/medias/2023/02/Bulletin-70-web.pdf#page=13",
+        "title": "Grains d’Avoine n°70",
+        "publisher": "Commune d’Avoine",
+        "date": "2023-02",
+        "locator": "p.13, Vie locale, bilan des fêtes"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Sainte-Marie-de-Gosse",
+    "code": "40271",
+    "dept": "40",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Sainte-Marie-de-Gosse",
+    "title": "Colis gourmands de fin d’année remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus",
+    "note": "Le bulletin de janvier 2022 confirme le colis gourmand de fin 2021 avec une carte réalisée par les enfants du périscolaire. Aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://saintemariedegosse.fr/images/BulletinMunicipal/Mairie_Ste_Marie_de_Gosse_-_Bulletin_-_Janv2022.pdf#page=8",
+        "title": "Bulletin municipal de janvier 2022",
+        "publisher": "Commune de Sainte-Marie-de-Gosse",
+        "date": "2022-01",
+        "locator": "p.8, rubrique sociale"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Vincennes",
+    "code": "94080",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "Ville et CCAS de Vincennes",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits auprès du CCAS",
+    "note": "Le magazine de janvier 2021 confirme que les élus ont remis des colis à partir du 5 décembre 2020, sans spectacle du fait de la situation sanitaire. Nombre et composition non indiqués.",
+    "sources": [
+      {
+        "url": "https://www.vincennes.fr/sites/default/files/2025-02/Vince773_BD_1.pdf#page=21",
+        "title": "Vincennes Info n°773, janvier 2021",
+        "publisher": "Ville de Vincennes",
+        "date": "2021-01",
+        "locator": "p.21, retour sur les remises"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Bully",
+    "code": "42027",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Bully (Loire)",
+    "title": "Paniers gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 58,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "Le site municipal confirme que les élus ont remis 58 colis de produits locaux le samedi 19 décembre 2020 en remplacement du repas. Le commerce fournisseur de Saint-Germain-Laval n’est pas l’organisateur.",
+    "sources": [
+      {
+        "url": "https://bully-42.fr/2018/06/22/revue-de-presse/",
+        "title": "Le repas des anciens remplacé par un panier gourmand",
+        "publisher": "Commune de Bully",
+        "date": "2020-12",
+        "locator": "Entrée datée par le texte et le samedi 19 décembre 2020, 58 colis distribués par le conseil municipal."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Montalet-le-Bois",
+    "code": "78416",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune de Montalet-le-Bois",
+    "title": "Colis de Noël de produits locaux pour les aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Dans son bilan de l’année 2024, la commune évoque les retours des aînés sur les colis de Noël de produits locaux. Le parc naturel a proposé la formule ; les colis étaient confectionnés par un ESAT. Pas de total publié.",
+    "sources": [
+      {
+        "url": "https://panneau-pocket.s3.gra.perf.cloud.ovh.net/source/sign_pdf/1139601597679899dc685605.65060884-1738054108.pdf#page=5",
+        "title": "Vœux et bilan municipal 2024",
+        "publisher": "Commune de Montalet-le-Bois",
+        "date": "2025-01",
+        "locator": "Passage précédant la section 2025, colis gourmands des seniors et retours après l’opération."
+      }
+    ],
+    "canalRecherche": "publication municipale"
+  },
+  {
+    "city": "Val d'Arcomie",
+    "code": "15108",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Val d’Arcomie",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans",
+    "note": "Le bulletin confirme la distribution de colis aux aînés par les élus en décembre 2021, notamment terrines, miel et biscuits. Les 132 colis correspondent à la préparation ; les 10 colis spécifiques livrés en maison de retraite ne sont pas cumulés avec ce chiffre.",
+    "sources": [
+      {
+        "url": "https://valdarcomie.fr/wp-content/uploads/2022/02/Bulletin-Municipal-Janvier-2022-bis.pdf#page=14",
+        "title": "Bulletin municipal de janvier 2022, Colis de Noël",
+        "publisher": "Commune de Val d’Arcomie",
+        "date": "2022-01",
+        "locator": "Page imprimée 14 : remise par les conseillers et composition alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Clapiers",
+    "code": "34077",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "CCAS de Clapiers",
+    "title": "Distribution de colis du Point de solidarité alimentaire",
+    "year": 2025,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles vulnérables de la commune",
+    "note": "En mai 2025, le bulletin décrit les remises qui se font au Point de solidarité alimentaire ; la collecte annoncée alimente le dispositif mais n’est pas assimilée à la remise. Pas de total annuel publié.",
+    "sources": [
+      {
+        "url": "https://www.ville-clapiers.fr/download/Publications/Clap_infos/ci_96_mai.pdf#page=12",
+        "title": "Clap’infos no 96, Collecte alimentaire",
+        "publisher": "Ville de Clapiers",
+        "date": "2025-05",
+        "locator": "Article local précisant la distribution de colis alimentaires aux familles et le rôle du Point de solidarité."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Clapiers",
+    "code": "34077",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "CCAS de Clapiers",
+    "title": "Distribution hebdomadaire de colis alimentaires",
+    "year": 2022,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers en difficulté",
+    "note": "Le bulletin d’octobre 2022 décrit la distribution de colis de produits secs, frais et surgelés le vendredi soir. Le total de l’année n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.ville-clapiers.fr/download/Publications/Clap_infos/ci_69.pdf#page=4",
+        "title": "Clap’infos no 69, Aide alimentaire du CCAS",
+        "publisher": "Ville de Clapiers",
+        "date": "2022-10",
+        "locator": "Rubrique sur l’aide du CCAS, colis alimentaires distribués le vendredi soir."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

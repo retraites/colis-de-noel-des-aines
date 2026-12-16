@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Villiers-Saint-Frédéric",
+    "code": "78683",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Villiers-Saint-Frédéric",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis",
+    "note": "Le bulletin confirme le retrait, le 12 décembre 2024, de colis de produits artisanaux du terroir. Aucun total de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.mairie-villiers-saint-frederic.fr/wp-content/uploads/2025/02/Villiers-Infos-Janvier-2025.pdf#page=4",
+        "title": "Villiers Infos, janvier 2025, p. 4",
+        "publisher": "Commune de Villiers-Saint-Frédéric",
+        "date": "2025-01",
+        "locator": "Le bulletin montre et décrit la remise effective du 12 décembre 2024."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Montluçon",
+    "code": "03185",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Montluçon",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 500,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors isolés",
+    "note": "Le 9 décembre 2026 à la Maison des Aînés, près de 500 personnes ont reçu chacune un colis de spécialités locales. Nombre approché.",
+    "sources": [
+      {
+        "url": "https://www.radiorva.com/news/locales/24337/montlucon-pres-de-500-colis-de-noel-distribues-aux-seniors-isoles",
+        "title": "RVA, bilan de la remise du 9 décembre",
+        "publisher": "RVA",
+        "date": "2026-12-10",
+        "locator": "Le reportage constate la remise d’un colis individuel à près de 500 aînés."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Saint-Girons",
+    "code": "09261",
+    "dept": "09",
+    "region": "Occitanie",
+    "org": "Commune de Saint-Girons",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de 65 ans et plus",
+    "note": "La mairie rapporte plus de 900 colis alimentaires remis au salon d’honneur. Le total exact et les livraisons à domicile annoncées ne sont pas inclus dans un décompte final.",
+    "sources": [
+      {
+        "url": "https://www.ville-st-girons.fr/actualites-de-la-municipalite/distribution-de-colis-de-noel-aux-aines-de-la-ville/",
+        "title": "Distribution de colis de Noël aux aînés de la ville",
+        "publisher": "Commune de Saint-Girons",
+        "date": "2026-12-08",
+        "locator": "La mairie atteste plus de 900 remises sur place et détaille les produits alimentaires."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Auby",
+    "code": "59028",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune d’Auby",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Auby",
+    "note": "Le magazine municipal confirme la remise effective à la salle Michel Dujardin en décembre 2025 par les élus et le conseil municipal des jeunes. Total non donné. Les colis solidaires du CCAS et les plateaux-repas sont mentionnés séparément.",
+    "sources": [
+      {
+        "url": "https://auby.fr/sites/default/files/2026-02/Auby%20mag%20n%C2%B046-Janvier%3AFe%CC%81vrier%202026.pdf#page=9",
+        "title": "Aubymag n°46, janvier–février 2026, p. 9",
+        "publisher": "Commune d’Auby",
+        "date": "2026-01",
+        "locator": "Rubrique « Des colis de Noël pour nos aînés » : remise de colis gourmands."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Cyr-au-Mont-d'Or",
+    "code": "69191",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Cyr-au-Mont-d’Or",
+    "title": "Colis de Noël livrés aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant se déplacer",
+    "note": "Le retour municipal du 15 décembre 2024 distingue le repas, qui a réuni près de 200 personnes, des colis de gourmandises livrés par les élus aux absents pour raison de mobilité. Pas de total de colis.",
+    "sources": [
+      {
+        "url": "https://www.stcyraumontdor.fr/wp-content/uploads/2025/06/16_SAINT_CYR_JANVIER_2025_WEB.pdf#page=3",
+        "title": "Bulletin municipal n°16, janvier 2025, p. 3",
+        "publisher": "Commune de Saint-Cyr-au-Mont-d’Or",
+        "date": "2025-01",
+        "locator": "Le bulletin confirme la livraison de colis de gourmandises par les élus."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

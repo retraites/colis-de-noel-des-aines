@@ -1,0 +1,64 @@
+[
+  {
+    "city": "Nogent-sur-Seine",
+    "code": "10268",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "Ville de Nogent-sur-Seine",
+    "title": "Colis alimentaires de Noël de l’Âge Vermeil remis aux seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 541,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors ; seuil d’âge non indiqué.",
+    "note": "Les 17 et 18 décembre 2025, les élus et agents du service social ont remis 541 colis en salle Gaston-Béneult, dont 381 individuels et 160 pour les couples. Ils comprenaient notamment biscuits, miel, champagne et terrine de foie gras. Le 16 décembre, 134 colis contenant notamment des gourmandises sucrées ont été remis en EHPAD, hors de ce total.",
+    "sources": [
+      {
+        "url": "https://www.nogentsurseine.fr/galerie/distribution-des-colis-de-noel-aux-seniors",
+        "title": "Distribution des colis de Noël aux séniors",
+        "publisher": "Ville de Nogent-sur-Seine",
+        "date": null,
+        "locator": "Bilan municipal de la distribution des 16 au 18 décembre 2025"
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Lesterps",
+    "code": "16182",
+    "dept": "16",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Lesterps",
+    "title": "Colis de Noël au miel, aux biscuits et aux chocolats remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 82 ans.",
+    "note": "En fin d’année 2025, la commune a distribué un colis de Noël comprenant miel, biscuits, chocolats et calendrier 2026. La quantité et la date précise ne sont pas publiées. La centaine de convives concerne le repas distinct.",
+    "sources": [
+      {
+        "url": "https://www.lesterps.fr/medias/2026/05/LESTERPS-Bulletin-28-Annee-2025.pdf#page=8",
+        "title": "Bulletin municipal de Lesterps n° 28, année 2025",
+        "publisher": "Commune de Lesterps",
+        "date": null,
+        "locator": "PDF p. 8, rubrique « Le repas des aînés », dernier paragraphe"
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

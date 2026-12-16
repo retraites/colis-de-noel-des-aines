@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Montmelard",
+    "code": "71316",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CIAS du territoire de Montmelard",
+    "title": "Colis gourmands de Noël des aînés de Montmelard",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de Montmelard",
+    "note": "Le bulletin atteste une tournée les 6 et 7 décembre 2019, avec photo de remise et mention de la tarte anglaise. Il dénombre 36 colis composés, sans total distinct des colis effectivement remis.",
+    "sources": [
+      {
+        "url": "https://www.montmelard.fr/uploads/montmelard/documents/bulletin-municipal/montmelard-bulletin-municipal-2019.pdf#page=26",
+        "title": "Bulletin municipal de Montmelard, bilan 2019",
+        "publisher": "Commune de Montmelard",
+        "date": null,
+        "locator": "Rubrique Distribution des colis de Noël aux personnes âgées."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Livernon",
+    "code": "46176",
+    "dept": "46",
+    "region": "Occitanie",
+    "org": "Commune de Livernon",
+    "title": "Colis de Noël des aînés de Livernon",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 73,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Livernon de plus de 75 ans",
+    "note": "Les conseillers municipaux ont distribué 73 colis à domicile, avec du vin, des chocolats et un gâteau aux noix. Le bilan renvoie à décembre 2023 ; le dossier de l’hébergeur ne date pas la campagne.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/26071/2026/bulletin_municipal_41.pdf#page=32",
+        "title": "Bulletin municipal de Livernon n° 41, janvier 2024",
+        "publisher": "Commune de Livernon",
+        "date": null,
+        "locator": "Page 32 du PDF : le bilan indique le nombre effectivement distribué."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Livernon",
+    "code": "46176",
+    "dept": "46",
+    "region": "Occitanie",
+    "org": "Commune de Livernon",
+    "title": "Colis gourmands de Noël des aînés de Livernon",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Livernon de 75 ans et plus",
+    "note": "Le bulletin de janvier 2026 revient sur la distribution des colis gourmands aux aînés lors des fêtes de fin d’année 2025. Le bilan ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/26071/2026/bulletin_municipal_43-1_jvmYkR2.pdf#page=35",
+        "title": "Bulletin municipal de Livernon n° 43, janvier 2026",
+        "publisher": "Commune de Livernon",
+        "date": null,
+        "locator": "Page 35 du PDF, rubrique Distribution de colis à nos Aînés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Aubazines",
+    "code": "19013",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune d’Aubazines",
+    "title": "Colis gourmands de Noël des aînés d’Aubazines",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Aubazines de plus de 80 ans",
+    "note": "Le bulletin confirme la remise de colis comprenant du confit de canard, des terrines et des chocolats en décembre 2023. Plus de 60 personnes sont concernées, sans chiffre distinct des colis remis.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/12768/02.24.pdf#page=19",
+        "title": "Aubazine Mag, février 2024",
+        "publisher": "Commune d’Aubazines",
+        "date": null,
+        "locator": "Page 19 : bilan du colis de Noël et composition."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Fameck",
+    "code": "57206",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Ville et CCAS de Fameck",
+    "title": "Colis de Noël des seniors de Fameck",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1623,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Fameck",
+    "note": "Le bilan du CCAS et le rapport d’activités municipal attestent 1 623 colis remis. Le marché de fournitures alimentaires de la même campagne (DECP 20241861270600, Lou Berret) décrit une fourchette de commande, pas les remises.",
+    "sources": [
+      {
+        "url": "https://www.villedefameck.fr/fs/Root/gbjvx-2-18-03-POUR-INTERNET.pdf#page=11",
+        "title": "Compte rendu municipal, bilan 2024 du CCAS de Fameck",
+        "publisher": "Ville de Fameck",
+        "date": "2025-03-18",
+        "locator": "Tableau comparatif 2020–2024 : ligne Nombre de colis remis aux seniors, colonne 2024."
+      }
+    ],
+    "canalRecherche": "bilan et marché de la même campagne"
+  }
+]

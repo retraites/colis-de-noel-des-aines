@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Moisdon-la-Rivière",
+    "code": "44099",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Moisdon-la-Rivière",
+    "title": "Colis de friandises de fin d’année des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 82 ans et plus n’ayant pas participé au repas",
+    "note": "Le CCAS confirme avoir distribué début décembre 2019 des colis de friandises aux personnes âgées de 82 ans et plus n’ayant pas assisté au repas. Aucune quantité publiée.",
+    "sources": [
+      {
+        "url": "https://www.moisdon-la-riviere.fr/wp-content/uploads/2022/03/bulletin-2019-2.pdf#page=13",
+        "title": "Infos municipales, fin 2019, p. 13",
+        "publisher": "Commune de Moisdon-la-Rivière",
+        "date": "2019-12",
+        "locator": "Retour sur l’année du CCAS : remise effective de colis de friandises aux aînés absents."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Moisdon-la-Rivière",
+    "code": "44099",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Moisdon-la-Rivière",
+    "title": "Colis de friandises de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 82 ans n’ayant pu se déplacer",
+    "note": "Le bilan du CCAS confirme une distribution de colis de friandises en fin d’année 2023, distincte du repas de juin ayant réuni 151 convives. Pas de nombre vérifié pour les colis.",
+    "sources": [
+      {
+        "url": "https://www.moisdon-la-riviere.fr/wp-content/uploads/2024/01/BULLETIN-MOISDON-2023-v9-3.pdf#page=9",
+        "title": "Infos municipales 2023, p. 9",
+        "publisher": "Commune de Moisdon-la-Rivière",
+        "date": "2024-01",
+        "locator": "Bilan municipal : colis de friandises distribués aux aînés empêchés de se déplacer."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Moisdon-la-Rivière",
+    "code": "44099",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Moisdon-la-Rivière",
+    "title": "Colis de friandises des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 82 ans et résidents de la maison de retraite empêchés d’assister au repas",
+    "note": "Le bulletin de 2024 rapporte que les membres du CCAS ont remis aux plus de 82 ans et aux résidents de la maison de retraite qui n’avaient pas pu assister au repas du 20 juin un colis de friandises préparé par la boulangerie locale. La date de remise n’est pas donnée ; les 160 personnes correspondent au repas, pas aux colis.",
+    "sources": [
+      {
+        "url": "https://www.moisdon-la-riviere.fr/wp-content/uploads/2025/01/BULLETIN-MOISDON-2024-internet.pdf#page=7",
+        "title": "Bulletin municipal 2024, p. 7",
+        "publisher": "Commune de Moisdon-la-Rivière",
+        "date": "2025-01",
+        "locator": "Le CCAS décrit les colis effectivement reçus et leur composition ; aucun chiffre de remise."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Tarnos",
+    "code": "40312",
+    "dept": "40",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Ville de Tarnos",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 2250,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Tarnos",
+    "note": "Le bilan municipal de février 2026 comptabilise 2 250 colis remis à Noël 2025. Le rendez-vous dans les quartiers du 4 au 9 décembre est distinct du repas de Noël de l’EHPAD.",
+    "sources": [
+      {
+        "url": "https://www.ville-tarnos.fr/wp-content/uploads/2026/02/TC-231-fev-2026.pdf#page=3",
+        "title": "Tarnos Contact n°231, février 2026, p. 3",
+        "publisher": "Ville de Tarnos",
+        "date": "2026-02",
+        "locator": "Le retour en images chiffre les remises. L’agenda municipal date la distribution du 4 au 9 décembre 2025 : https://www.ville-tarnos.fr/agenda/distribution-des-colis-des-noel-pour-les-aines/."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Gond-Pontouvre",
+    "code": "16154",
+    "dept": "16",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Ville de Gond-Pontouvre",
+    "title": "Boîtes de friandises de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 360,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de plus de 80 ans",
+    "note": "Le bulletin constate 360 boîtes de friandises distribuées à domicile par les élus à la fin de décembre 2020. Les 185 boîtes de l’opération du conseil municipal des jeunes à la Providence et les boîtes restantes n’entrent pas dans ce total.",
+    "sources": [
+      {
+        "url": "https://www.gond-pontouvre.fr/wp-content/uploads/2021/04/BULLETIN-N%C2%B059-BAT-OK-compresse.pdf#page=8",
+        "title": "Revue municipale n°59, avril 2021, p. 8",
+        "publisher": "Ville de Gond-Pontouvre",
+        "date": "2021-04",
+        "locator": "Le bilan des actions Covid confirme 360 boîtes sucrées effectivement remises en porte à porte."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

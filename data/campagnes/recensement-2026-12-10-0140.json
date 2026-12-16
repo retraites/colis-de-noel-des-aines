@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Coat-Méal",
+    "code": "29035",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "Commune et CCAS de Coat-Méal",
+    "title": "Paniers gourmands remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits",
+    "note": "Les membres du CCAS ont remis les paniers offerts par la mairie le samedi 9 janvier 2021. Le compte rendu mentionne une trentaine d’aînés inscrits, pas un nombre distinct de paniers.",
+    "sources": [
+      {
+        "url": "https://coat-meal.fr/au-quotidien/actualites/blog-des-actualites?start=140",
+        "title": "Distribution des paniers garnis aux aînés de la commune",
+        "publisher": "Commune de Coat-Méal",
+        "date": null,
+        "locator": "La mairie rapporte la remise par le CCAS et décrit les douceurs sucrées et salées dans les paniers."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Laneuvelotte",
+    "code": "54296",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Laneuvelotte",
+    "title": "Colis garnis remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 60 ans et plus",
+    "note": "En janvier 2021 les élus ont remis des colis garnis en remplacement du rendez-vous annuel. Le bulletin mentionne 125 habitants concernés, sans chiffrer séparément les colis remis.",
+    "sources": [
+      {
+        "url": "https://laneuvelotte.fr/wp-content/uploads/2021/04/Bulletin-V31.03.21.pdf#page=2",
+        "title": "Bulletin municipal de mars 2021, Un présent pour les aînés",
+        "publisher": "Commune de Laneuvelotte",
+        "date": null,
+        "locator": "Le bulletin rapporte les visites de janvier et les colis comportant miel, pain d’épices et terrine."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Brunoy",
+    "code": "91114",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "CCAS de Brunoy",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus",
+    "note": "Le magazine municipal confirme les remises par le CCAS les 18 et 19 décembre 2020, sans total.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/brunoy-ville-solidaire-p-4-ville-de-brunoy-2579431",
+        "title": "Un mois en ville n°197, janvier 2021, Distribution des colis de Noël",
+        "publisher": "Ville de Brunoy",
+        "date": null,
+        "locator": "Le magazine municipal rapporte les remises et détaille des produits dont le foie gras, le canard et les biscuits."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Savigny-sur-Orge",
+    "code": "91589",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Savigny-sur-Orge",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 804,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant assister au banquet",
+    "note": "Le guide municipal donne 804 colis gourmands distribués en 2025. Les participants au banquet sont comptés séparément.",
+    "sources": [
+      {
+        "url": "https://www.savigny.org/wp-content/uploads/2026/04/GuideDesSeniors_2026-2027-PAP.pdf#page=9",
+        "title": "Guide des seniors 2026–2027, chiffres 2025",
+        "publisher": "Ville de Savigny-sur-Orge",
+        "date": null,
+        "locator": "Le bilan municipal affiche le nombre de colis gourmands distribués pour cette année."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Savigny-sur-Orge",
+    "code": "91589",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Savigny-sur-Orge",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 600,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant assister au banquet",
+    "note": "Le bilan municipal des services aux seniors attribue 600 colis gourmands distribués à l’année 2024.",
+    "sources": [
+      {
+        "url": "https://www.savigny.org/wp-content/uploads/2025/10/BD-MAG18_Novembre.Decembre2025.pdf#page=12",
+        "title": "Savigny Le Mag n°18, novembre–décembre 2025, bilan 2024",
+        "publisher": "Ville de Savigny-sur-Orge",
+        "date": null,
+        "locator": "Le bilan municipal affiche le nombre de colis gourmands distribués pour cette année."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

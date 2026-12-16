@@ -1,0 +1,219 @@
+[
+  {
+    "city": "Choisey",
+    "code": "39150",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Choisey",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 29,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans ne pouvant assister au repas pour raison de santé",
+    "note": "Les élus ont livré les colis à domicile à partir du 12 décembre 2022. Les cadeaux des doyens au repas sont une opération distincte.",
+    "sources": [
+      {
+        "url": "https://www.choisey.fr/upl/pdf/bulletin_municipal/2023_JANVIER.pdf#page=8",
+        "title": "Choisey, bulletin municipal de janvier 2023, p. 8",
+        "publisher": "Commune de Choisey",
+        "date": "2023-01",
+        "locator": "Le bulletin confirme que 29 colis gourmands ont été offerts et livrés par les élus."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Corbeilles",
+    "code": "45103",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Corbeilles",
+    "title": "Colis alimentaires de fin d’année du CCAS",
+    "year": 2020,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 11,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles ayant bénéficié de l’aide alimentaire du CCAS",
+    "note": "Les 11 colis ont été remis le 17 décembre 2020 à la salle du Gâtinais. Le PV précise que toutes les familles les ont retirés. Les cadeaux déposés en maison de retraite sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.corbeillesengatinais.fr/images/lienpdf/compte_rendus_conseil/2021/PROCES_VERBAL_en_attente_dapprobation.pdf#page=6",
+        "title": "Corbeilles, procès-verbal du conseil municipal affiché le 2 mars 2021, p. 6",
+        "publisher": "Commune de Corbeilles",
+        "date": "2021-03-02",
+        "locator": "Le compte rendu du CCAS atteste les 11 remises effectivement réalisées le 17 décembre 2020."
+      }
+    ],
+    "canalRecherche": "Procès-verbal municipal"
+  },
+  {
+    "city": "Corbeilles",
+    "code": "45103",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Corbeilles",
+    "title": "Colis alimentaires de fin d’année du CCAS",
+    "year": 2019,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 7,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles suivies par le CCAS",
+    "note": "Le bilan communal dénombre sept colis alimentaires remis en fin d’année au titre de l’aide sociale.",
+    "sources": [
+      {
+        "url": "https://www.corbeillesengatinais.fr/images/lienpdf/bulletinmunicipal.pdf#page=24",
+        "title": "Corbeilles, bulletin municipal 2020, Affaires sociales, p. 24",
+        "publisher": "Commune de Corbeilles",
+        "date": "2020",
+        "locator": "La rubrique du CCAS donne le nombre de colis alimentaires pour 2019, dans le bilan annuel des aides."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Le Bourget-du-Lac",
+    "code": "73051",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS du Bourget-du-Lac",
+    "title": "Corbeilles gourmandes des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 180,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans",
+    "note": "Les élus et les membres du CCAS ont distribué les corbeilles de produits gourmands. Les présents remis au CIAS sont décrits à part et ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.lebourgetdulac.fr/medias/2018/12/Bourget-MAG-n1-janvier-2021.pdf#page=5",
+        "title": "Bourget MAG n° 1, janvier 2021, p. 5",
+        "publisher": "Commune du Bourget-du-Lac",
+        "date": "2021-01",
+        "locator": "Le magazine municipal confirme la distribution de 180 corbeilles gourmandes pour la fin d’année 2020."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Le Kremlin-Bicêtre",
+    "code": "94043",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "Ville du Kremlin-Bicêtre",
+    "title": "Corbeilles gourmandes de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 424,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés en ayant fait la demande",
+    "note": "Les corbeilles de produits gourmands, disponibles avec ou sans alcool, ont été distribuées en décembre 2025.",
+    "sources": [
+      {
+        "url": "https://www.kremlinbicetre.fr/app/uploads/2026/02/MAG_FEVRIER_VDEF_WEB.pdf#page=5",
+        "title": "Magazine municipal du Kremlin-Bicêtre, février 2026, p. 5",
+        "publisher": "Ville du Kremlin-Bicêtre",
+        "date": "2026-02",
+        "locator": "Le chiffre du mois indique 424 corbeilles gourmandes effectivement distribuées en décembre."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Maincy",
+    "code": "77269",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Maincy",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les colis gourmands ont été remis lors du goûter des anciens en fin d’année 2024. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.maincy.fr/wp-content/uploads/2025/06/janvier-2025.pdf#page=2",
+        "title": "Maincy, bulletin municipal de janvier 2025, éditorial p. 2",
+        "publisher": "Commune de Maincy",
+        "date": "2025-01",
+        "locator": "L’éditorial de début 2025 rapporte la remise de colis gourmands au goûter de Noël des aînés les semaines précédentes."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Le Kremlin-Bicêtre",
+    "code": "94043",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "Ville du Kremlin-Bicêtre",
+    "title": "Corbeilles gourmandes de fin d’année",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Retraités inscrits, personnes suivies par le CCAS et les services de solidarité, agents municipaux",
+    "note": "Le compte rendu confirme que des corbeilles ont été offertes à plusieurs publics, sans nombre ni ventilation. Les manifestations de vœux et le banquet sont des opérations distinctes.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/6d74cd0c5a387516d7431cc7a8516dfd",
+        "title": "Le Kremlin-Bicêtre, procès-verbal du conseil municipal du 16 décembre 2021, pp. 36–37",
+        "publisher": "Ville du Kremlin-Bicêtre",
+        "date": "2021-12-16",
+        "locator": "Le maire rend compte de corbeilles gourmandes déjà offertes à ces publics à la fin de l’année 2021."
+      }
+    ],
+    "canalRecherche": "Procès-verbal municipal"
+  }
+]

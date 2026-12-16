@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Berthouville",
+    "code": "27061",
+    "dept": "27",
+    "region": "Normandie",
+    "org": "Commune de Berthouville",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 65 ans et plus inscrits sur la liste électorale, n’ayant pas participé au repas",
+    "note": "Le bulletin de janvier 2026 relate les remises de fin 2025. Aucun total des colis ; les bons d’achat des personnes en établissement ou hospitalisées ne sont pas assimilés aux colis.",
+    "sources": [
+      {
+        "url": "https://berthouville.fr/wp-content/uploads/sites/215/2020/10/Flash-Info-N%C2%B012.pdf#page=3",
+        "title": "Flash Info n°12, janvier 2026, p. 3",
+        "publisher": "Commune de Berthouville",
+        "date": "2026-01",
+        "locator": "Le bulletin indique que des aînés absents du repas ont reçu un colis gourmand."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Gérand-Croixanvec",
+    "code": "56213",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "Commission sociale de Saint-Gérand-Croixanvec",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 43,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus absents du repas annuel",
+    "note": "La commission a rendu visite aux aînés le 13 décembre 2025. L’article indique que 43 personnes, dont neuf résidents en EHPAD, ont chacune reçu un colis garni de denrées salées et sucrées.",
+    "sources": [
+      {
+        "url": "https://fr.scribd.com/document/967520686/Le-Telegramme-16-12-2025",
+        "title": "Des colis de Noël pour 43 aînés de la commune, édition de Pontivy, p. 5",
+        "publisher": "Le Télégramme",
+        "date": "2025-12-16",
+        "locator": "Le texte et la légende de la page attestent le même total de 43 colis, dont neuf destinés à des résidents en EHPAD."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Épeugney",
+    "code": "25220",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune d’Épeugney",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 101,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 70 ans et plus au 31 décembre 2021",
+    "note": "Les 101 bénéficiaires ont chacun reçu le 11 décembre 2021 un colis composé de produits franc-comtois.",
+    "sources": [
+      {
+        "url": "https://epeugney.fr/wp-content/uploads/2022/02/BM-n%C2%B03-01-2022_merged.pdf#page=4",
+        "title": "Bulletin municipal n°3, janvier 2022, p. 4",
+        "publisher": "Commune d’Épeugney",
+        "date": "2022-01",
+        "locator": "La page dit que les 101 bénéficiaires ont reçu leur colis ; la composition en produits franc-comtois est précisée."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Gainneville",
+    "code": "76296",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune de Gainneville",
+    "title": "Colis de fin d’année des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Gainneville",
+    "note": "Le 19 décembre 2024, les élus ont remis des coffrets alimentaires aux seniors. Le magazine décrit les plats salés et les gourmandises, sans décompte.",
+    "sources": [
+      {
+        "url": "https://gainneville.fr/wp-content/uploads/2025/03/Le-maG-100-web.pdf#page=5",
+        "title": "Gainneville Le maG n°100, janvier 2025, p. 5",
+        "publisher": "Commune de Gainneville",
+        "date": "2025-01",
+        "locator": "Récit et photos de la remise, composition du colis détaillée. Les chocolats distribués aux écoliers relèvent d’une opération distincte."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Loubès",
+    "code": "33433",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Saint-Loubès",
+    "title": "Colis gourmands des aînés remis en janvier",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de plus de 67 ans",
+    "note": "Plus de 700 colis de produits locaux ont été distribués. Le bilan décrit la remise du 14 janvier 2022 et plus d’une soixantaine de livraisons à domicile, non ajoutées au total faute de ventilation explicite. Le repas avait été reporté.",
+    "sources": [
+      {
+        "url": "https://data-saint-loubes.girondenumerique.fr/OpenData/5_Autres_domaines_de_competences/2022/stloubmag_47_final_20220301134314336831.pdf#page=4",
+        "title": "Le Loub’Mag n°47, février 2022, p. 4",
+        "publisher": "Commune de Saint-Loubès",
+        "date": "2022-02",
+        "locator": "Le bulletin confirme plus de 700 colis distribués, composés de produits locaux et remis en janvier 2022. Le chiffre est une borne, non un total exact."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

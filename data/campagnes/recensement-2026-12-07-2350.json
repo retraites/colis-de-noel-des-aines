@@ -1,0 +1,289 @@
+[
+  {
+    "city": "Pelleport",
+    "code": "31413",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Pelleport",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Première édition en décembre 2023 ; nombre de colis non établi.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2025/01/07/des-colis-gourmands-de-noel-pour-les-aines-12432123.php",
+        "title": "Des colis gourmands de Noël pour les aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2025-01-07",
+        "locator": "Le reportage situe le début des distributions en 2023 et qualifie 2024 de deuxième édition consécutive."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Pelleport",
+    "code": "31413",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Pelleport",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 33,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Deuxième édition, réalisée en décembre 2024.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2025/01/07/des-colis-gourmands-de-noel-pour-les-aines-12432123.php",
+        "title": "Des colis gourmands de Noël pour les aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2025-01-07",
+        "locator": "Le reportage indique 33 colis de produits locaux distribués en personne par les élus en décembre 2024."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Lherm",
+    "code": "31299",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Lherm",
+    "title": "Colis gourmands de Noël des aînés remis en janvier",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Remises début janvier 2025 à la mairie, puis à domicile. Le bilan municipal indique environ 300 bénéficiaires de plus de 75 ans ; pas de décompte indépendant des colis. Le bulletin de février précise le contenu gourmand : miel, gâteaux et jus de fruit.",
+    "sources": [
+      {
+        "url": "https://www.mairie-lherm.fr/media/data/journal/documents/fichier-35.pdf#page=10",
+        "title": "Bulletin municipal n°77, février 2025",
+        "publisher": "Commune de Lherm",
+        "date": null,
+        "locator": "Page 10 PDF : trois permanences, tournée à domicile, miel, gâteaux et jus de fruit."
+      },
+      {
+        "url": "https://www.mairie-lherm.fr/media/data/journal/documents/fichier-36.pdf#page=10",
+        "title": "Bilan municipal de Lherm, Action sociale",
+        "publisher": "Commune de Lherm",
+        "date": null,
+        "locator": "PDF page 10 (p.7 imprimée), bilan du CCAS : environ 300 personnes bénéficiaires d’un colis de Noël en janvier 2025."
+      }
+    ],
+    "canalRecherche": "bulletin municipal",
+    "id": "31299-2025-colis-gourmands-de-debut-dannee-aux-aines"
+  },
+  {
+    "city": "Franconville",
+    "code": "95252",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "CCAS de Franconville",
+    "title": "Paniers gourmands de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1857,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors",
+    "note": "1 315 colis individuels et 542 colis couples, les 22 et 23 novembre 2024 ; décompte distinct du repas de Noël.",
+    "sources": [
+      {
+        "url": "https://www.ville-franconville.fr/wp-content/uploads/2025/06/11pj2-FIN-Rapport-2024-FSRIF-.pdf#page=11",
+        "title": "Rapport 2024 du FSRIF, actions du CCAS",
+        "publisher": "Commune de Franconville",
+        "date": null,
+        "locator": "Le bilan communal établit que 1 857 colis ont été remis aux seniors."
+      }
+    ],
+    "canalRecherche": "rapport municipal"
+  },
+  {
+    "city": "Saint-Mayme-de-Péreyrol",
+    "code": "24459",
+    "dept": "24",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Saint-Mayme-de-Péreyrol",
+    "title": "Colis gourmands de Noël",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés et nouveaux arrivants",
+    "note": "Tournée à partir de la mi-décembre 2025 ; nombre non précisé. Le site communal situe le billet entre les actualités de novembre 2025 et du début janvier 2026.",
+    "sources": [
+      {
+        "url": "https://www.saint-mayme-de-pereyrol.fr/",
+        "title": "Colis aux aînés",
+        "publisher": "Commune de Saint-Mayme-de-Péreyrol",
+        "date": null,
+        "locator": "La mairie rapporte les remises par les conseillers et décrit le contenu alimentaire local."
+      }
+    ],
+    "canalRecherche": "publication municipale"
+  },
+  {
+    "city": "Conliège",
+    "code": "39164",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS et commune de Conliège",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus n’ayant pas participé au repas et personnes en difficulté",
+    "note": "Distribution mi-décembre 2024, nombre de colis non publié dans l’extrait public.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2024/12/17/des-colis-gourmands-ont-ete-distribues-aux-seniors",
+        "title": "Des colis gourmands ont été distribués aux seniors",
+        "publisher": "Le Progrès",
+        "date": "2024-12-17",
+        "locator": "Le titre atteste les remises ; le texte public précise la nature des colis et les publics."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Le Perray-en-Yvelines",
+    "code": "78486",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune du Perray-en-Yvelines",
+    "title": "Colis gourmands et ballotins de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Colis gourmands pour les plus de 80 ans, ballotins entre 65 et 79 ans",
+    "note": "Le bilan mentionne notamment une tournée à la résidence Saint-Jacques ; aucun décompte publié.",
+    "sources": [
+      {
+        "url": "https://leperray.fr/wp-content/uploads/2026/01/Perray-Infos-janvier-fevrier-2026.pdf#page=26",
+        "title": "Le Perray infos, janvier-février 2026",
+        "publisher": "Commune du Perray-en-Yvelines",
+        "date": null,
+        "locator": "Le bulletin revient sur les remises de colis gourmands et de ballotins de chocolats."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Soisy-sur-Seine",
+    "code": "91600",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "CCAS de Soisy-sur-Seine",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de 65 ans et plus inscrits sur la liste Loisirs Seniors",
+    "note": "Remise le 16 décembre 2025 à l’espace associatif.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/ad1a8af7642d13c98b7b59fbe9353120",
+        "title": "Soisy Mag n°78, janvier-février 2026",
+        "publisher": "Commune de Soisy-sur-Seine",
+        "date": null,
+        "locator": "Le journal municipal confirme la distribution effectuée par le CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bondigoux",
+    "code": "31073",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Bondigoux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 80 ans et plus",
+    "note": "La mairie indique 29 personnes concernées, sans chiffrage distinct des colis. L’adresse de la page contient un ancien libellé, mais son contenu porte sur les colis.",
+    "sources": [
+      {
+        "url": "https://bondigoux.fr/influenza-aviaire-2020-renforcement-des-mesures-de-prevention/",
+        "title": "Colis gourmand de Noël pour les aînés de 80 ans et plus",
+        "publisher": "Commune de Bondigoux",
+        "date": "2020-12-15",
+        "locator": "Le texte de la mairie atteste des remises par l’employé municipal et de la composition locale du colis."
+      }
+    ],
+    "canalRecherche": "publication municipale"
+  }
+]

@@ -1,0 +1,43 @@
+.proposer { max-width: 1080px; }
+.proposer-nav { display: flex; align-items: center; justify-content: space-between; gap: .75rem; flex-wrap: wrap; }
+.proposer .sub-title { padding-block: 1rem 1.4rem; }
+.proposer .sub-title h1 { font-size: clamp(2.4rem, 5vw, 3.65rem); }
+.proposer-colonnes { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(19rem, 1fr); align-items: start; gap: 1.25rem; }
+.proposer-colonnes > *, .proposer .form-grid > * { min-width: 0; overflow-wrap: anywhere; }
+.proposer fieldset { display: grid; min-width: 0; border: 0; margin: 0; padding: 0; gap: 1rem; }
+.proposer .field { font-size: 1rem; }
+.proposer .field[readonly] { background: var(--paper); }
+.proposer small, .proposer label span { font-size: .875rem; font-weight: 400; color: var(--muted); }
+.proposer small { display: block; margin-top: .3rem; }
+.proposer .formnotice:has(a) { flex-wrap: wrap; justify-content: space-between; }
+.proposer .btn { min-height: 44px; white-space: normal; }
+.proposer .choix-commune { position: relative; }
+.choix-commune ul { position: absolute; z-index: 4; width: 100%; max-height: 17rem; overflow: auto; margin: .25rem 0 0; padding: .25rem; background: var(--white); list-style: none; border: 1px solid var(--line); border-radius: .5rem; box-shadow: 0 6px 20px #204a3b18; }
+.choix-commune li { padding: .55rem; cursor: pointer; font-size: .9rem; }
+.choix-commune li:hover, .choix-commune li[aria-selected="true"] { background: #e2eee5; }
+.proposer .aide-ia { display: grid; grid-template-columns: minmax(0,1fr); gap: .8rem; background: #eff4eb; border-color: #d7e2d4; }
+.proposer .aide-ia h2 { display: flex; gap: .6rem; align-items: center; font-size: 1.65rem; margin: 0; }
+.proposer .aide-ia label { font-size: .9rem; font-weight: 650; }
+.proposer .aide-ia .field { margin-top: -.5rem; }
+.proposer .aide-ia details { margin-top: 0; border-top: 1px solid #d5dfd1; padding-top: .75rem; }
+.proposer .aide-ia .btn { justify-self: start; }
+.proposer aside p, .suivi-personnel p { font-size: .94rem; }
+.proposer-aide { padding: .55rem 1rem 1.25rem; display: grid; gap: .6rem; }
+.proposer-aide h2 { font-size: 1.35rem; }
+.proposer-aide a { font-size: .9rem; font-weight: 600; }
+.proposer .suivi-personnel h3 { font: 650 1rem var(--sans); letter-spacing: normal; margin-bottom: .5rem; }
+.proposer .suivi-personnel p + h3 { margin-top: 1rem; }
+.proposer .mine li { flex-wrap: wrap; }
+@media (max-width: 800px) {
+  .proposer-colonnes { grid-template-columns: minmax(0,1fr); gap: 0; }
+}
+@media (max-width: 540px) {
+  .proposer .form-grid { grid-template-columns: minmax(0,1fr); }
+  .proposer .btn { padding-inline: .75rem; }
+}
+.contrib-form .btn + .btn { margin-top: .75rem; }
+.contrib-form .btn { white-space: normal; }
+
+.notice-depot { margin-top: 1.4rem; border-top: 1px solid currentColor; padding-top: 1rem; }
+.notice-depot summary { cursor: pointer; font-weight: 650; }
+.notice-depot p { margin: .75rem 0 0; font-size: .9rem; }

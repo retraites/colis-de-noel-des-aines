@@ -1,0 +1,71 @@
+[
+  {
+    "city": "Grambois",
+    "code": "84052",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Centre communal d’action sociale de Grambois",
+    "title": "Colis gourmands de Noël remis aux aînés à domicile",
+    "year": 2012,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 44,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui n’avaient pas pu se déplacer pour le repas destiné aux 80 ans et plus.",
+    "note": "Le bulletin confirme la livraison à domicile de 44 colis de Noël qu’il qualifie de délicieux, sans en détailler les produits. Le 10 décembre 2012 est la date du repas distinct, pas nécessairement celle de la remise des colis.",
+    "sources": [
+      {
+        "url": "https://www.grambois.fr/img/bulletin_municipaux/b18.pdf#page=12",
+        "title": "Bulletin municipal d’octobre 2013, bilan du CCAS",
+        "publisher": "Commune de Grambois",
+        "date": null,
+        "locator": "Octobre 2013, p. 12, rubrique CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Mâcot-la-Plagne",
+    "code": "73150",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Centre communal d’action sociale de Mâcot-la-Plagne",
+    "title": "Colis de Noël du CCAS de Mâcot-la-Plagne remis à domicile",
+    "year": 2011,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 65 ans de la commune de Mâcot-la-Plagne à la date de l’opération.",
+    "note": "Le CCAS a livré à domicile des colis de Noël le lundi 19 décembre 2011. Le bulletin mentionne des papillotes, des mandarines et de la galette. Cette opération est attestée sur l’ancienne commune de Mâcot-la-Plagne uniquement, avant la création de La Plagne Tarentaise en 2016 ; elle n’est pas attribuée aux autres communes fusionnées.",
+    "sources": [
+      {
+        "url": "https://www.laplagne-tarentaise.fr/wp-content/uploads/2017/07/cm-11-12-05.pdf#page=7",
+        "title": "Bulletin de Mâcot-la-Plagne, Les colis de Noël",
+        "publisher": "Commune de Mâcot-la-Plagne, archives de La Plagne Tarentaise",
+        "date": null,
+        "locator": "Rétrospective de décembre 2011, p. 7 du PDF. Article distinct du compte rendu du 5 décembre."
+      },
+      {
+        "url": "https://www.insee.fr/fr/statistiques/8643952?geo=COM-73150",
+        "title": "Populations de référence, historique de La Plagne Tarentaise",
+        "publisher": "Insee",
+        "date": null,
+        "locator": "Historique du code 73150 et fusion au 1er janvier 2016."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

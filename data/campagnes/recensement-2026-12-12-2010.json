@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Courtenay",
+    "code": "38135",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Courtenay",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant assister au repas",
+    "note": "Le CCAS est allé remettre des colis gourmands aux aînés qui n’avaient pas pu venir au repas. Des colis personnalisés aux personnes hospitalisées sont mentionnés séparément, sans détail ni total.",
+    "sources": [
+      {
+        "url": "https://www.courtenay38.fr/medias/files/hvier-2015.pdf#page=12",
+        "title": "Bulletin municipal de décembre 2015, p. 13",
+        "publisher": "Commune de Courtenay",
+        "date": null,
+        "locator": "Le bilan du CCAS décrit les visites et les remises de colis gourmands."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Le Bouscat",
+    "code": "33069",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Ville et CCAS du Bouscat",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif-solidaire",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés bénéficiaires du service d’aide à domicile et seniors isolés",
+    "note": "Le bulletin municipal de décembre 2020 confirme les remises de paniers gourmands, auxquels ont été joints des dessins des enfants. Le nombre de paniers de cette action n’est pas établi séparément.",
+    "sources": [
+      {
+        "url": "https://www.bouscat.fr/fileadmin/user_upload/fichiers/PUBLICATION/BouscatMAG/LeBouscat-MAG_Hiver2020.pdf#page=4",
+        "title": "Le Bouscat Mag, décembre 2020, Noël solidaire",
+        "publisher": "Ville du Bouscat",
+        "date": null,
+        "locator": "Le bulletin municipal décrit la distribution de paniers pour les fêtes et les dessins joints."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Maringues",
+    "code": "63210",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Maringues",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 90,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas du 16 décembre",
+    "note": "Le bilan décompte 90 colis gourmands remis aux absents du repas. Les 142 colis de friandises pour les résidents de l’Ombelle sont une opération distincte, non additionnée.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/compte-rendu-du-conseil-municipal-en-date-du-24-janvier-2019-8800162",
+        "title": "Compte rendu du conseil municipal du 24 janvier 2019, Solidarité",
+        "publisher": "Commune de Maringues",
+        "date": "2019-01-24",
+        "locator": "Le bilan municipal sépare les 90 colis distribués aux aînés absents, les 110 repas et les 142 colis de friandises."
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Villemotier",
+    "code": "01445",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Villemotier",
+    "title": "Colis de douceurs de Noël des aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus",
+    "note": "Le bulletin confirme les visites et remises de colis de douceurs. Il indique 26 colis préparés pour 30 personnes, sans décompte final séparé de la tournée.",
+    "sources": [
+      {
+        "url": "https://manualzilla.com/doc/6447203/t%C3%A9l%C3%A9charger---mairie-de-villemotier",
+        "title": "Bulletin municipal, bilan 2014, Social / Aînés, p. 19",
+        "publisher": "Commune de Villemotier",
+        "date": null,
+        "locator": "La rubrique du CCAS décrit les remises individuelles et les colis de douceurs."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Commenailles",
+    "code": "39160",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Commenailles",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Le bulletin confirme la tournée de colis de produits locaux aux 87 personnes concernées. Le chiffre désigne les aînés, pas un décompte séparé des colis.",
+    "sources": [
+      {
+        "url": "https://def773hwqc19t.cloudfront.net/website/uploads/1132/2022/bulletin-commenailles-2022_d671cd8b398b2453116cf2674ba73d3b.pdf#page=14",
+        "title": "Bulletin municipal 2022, Vie sociale, p. 14",
+        "publisher": "Commune de Commenailles",
+        "date": null,
+        "locator": "Le CCAS indique le portage des colis de Noël et décrit leur contenu de produits locaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

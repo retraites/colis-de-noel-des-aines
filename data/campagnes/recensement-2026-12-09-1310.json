@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Corbreuse",
+    "code": "91175",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Corbreuse",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Corbreuse",
+    "note": "Le bulletin municipal de février 2021 confirme la distribution le 12 décembre 2020 de coffrets garnis, principalement de denrées locales. Deux équipes se sont relayées ; 105 colis sont mentionnés pour le matin seulement, pas comme total.",
+    "sources": [
+      {
+        "url": "https://mairie-corbreuse.com/pdf/bulletin/B205-Fevrier-2021.pdf#page=5",
+        "title": "Bulletin municipal de Corbreuse n° 205, février 2021",
+        "publisher": "Commune de Corbreuse",
+        "date": null,
+        "locator": "Page 5, « Retour sur la distribution des colis de Noël », date, composition et remise confirmées."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Villiers-Saint-Frédéric",
+    "code": "78683",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Villiers-Saint-Frédéric",
+    "title": "Colis de Noël de produits du terroir",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 202,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 66 ans",
+    "note": "Le bulletin municipal de janvier 2021 indique que 202 colis de produits du terroir ont été distribués lors de la journée du 17 décembre 2020. Il signale aussi des livraisons à domicile sans chiffre distinct, non ajoutées.",
+    "sources": [
+      {
+        "url": "https://www.mairie-villiers-saint-frederic.fr/wp-content/uploads/2021/10/Villiers-Infos_janvier_2021-1.pdf#page=4",
+        "title": "Villiers Infos, janvier 2021",
+        "publisher": "Commune de Villiers-Saint-Frédéric",
+        "date": null,
+        "locator": "Page 4, « Remise des colis CCAS », 202 colis distribués dans la journée."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Villiers-Saint-Frédéric",
+    "code": "78683",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Villiers-Saint-Frédéric",
+    "title": "Colis de Noël de produits du terroir",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 273,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin municipal de février 2022 atteste la distribution de 273 colis de produits du terroir le vendredi 3 décembre 2021. Les retraits ultérieurs des absents ne sont pas inclus. Ne pas confondre avec l’opération Cadeaux solidaires.",
+    "sources": [
+      {
+        "url": "https://www.mairie-villiers-saint-frederic.fr/wp-content/uploads/2022/02/Villiers-Infos-fe%CC%81vrier-2022-site_compressed-1.pdf#page=4",
+        "title": "Villiers Infos, février 2022",
+        "publisher": "Commune de Villiers-Saint-Frédéric",
+        "date": null,
+        "locator": "Page 4, « Remise des colis CCAS », total distribué pendant la journée."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Louis",
+    "code": "97414",
+    "dept": "974",
+    "region": "La Réunion",
+    "org": "UNIR OI en partenariat avec le CCAS et la mairie de Saint-Louis",
+    "title": "Colis alimentaires de l’opération hiver aux Makes",
+    "year": 2026,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 100,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes et foyers en situation de précarité",
+    "note": "Le bilan de l’association confirme 100 colis alimentaires remis aux Makes en août 2026. La coorganisation locale est précisée dans la couverture de Linfo.re et de Free Dom. Les couettes et les pulls sont distincts. Le jour exact n’est pas repris, les sources divergent.",
+    "sources": [
+      {
+        "url": "https://unir-oi.re/une-matinee-de-solidarite-a-lecole-iris-hoareau/",
+        "title": "De Saint-Denis aux Makes, une semaine de solidarité",
+        "publisher": "UNIR OI",
+        "date": "2026-08-11",
+        "locator": "Bilan des Makes : 100 colis alimentaires distribués ; partenariat au CCAS signalé par Linfo.re le 6 août."
+      }
+    ],
+    "canalRecherche": "Bilan de l’organisateur et presse locale"
+  },
+  {
+    "city": "Le Tampon",
+    "code": "97422",
+    "dept": "974",
+    "region": "La Réunion",
+    "org": "CCAS et mairie du Tampon avec UNIR OI",
+    "title": "Colis alimentaires de l’opération hiver à Trois-Mares",
+    "year": 2026,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 100,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes et foyers en situation de précarité",
+    "note": "Le CCAS et UNIR OI ont mené la distribution de Trois-Mares le 7 août 2026. Le compte rendu quantifie 100 colis alimentaires ; les pulls, couettes et le nombre total de familles accompagnées ne sont pas comptés comme colis.",
+    "sources": [
+      {
+        "url": "https://imazpress.com/zoom/ok",
+        "title": "Le Tampon : l’association Unir OI organise l’opération hiver",
+        "publisher": "Imaz Press Réunion",
+        "date": "2026-08-11",
+        "locator": "Compte rendu avec bilan de 100 colis ; date et participation active du CCAS recoupées par le reportage de Free Dom sur Trois-Mares."
+      }
+    ],
+    "canalRecherche": "Presse locale, comptes rendus directs"
+  }
+]

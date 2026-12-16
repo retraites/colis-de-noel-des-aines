@@ -1,0 +1,281 @@
+[
+  {
+    "city": "Saint-André-de-Corcy",
+    "code": "01333",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-André-de-Corcy",
+    "title": "Colis de Noël de produits locaux",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 310,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "310 colis distribués la semaine précédant Noël, dont une trentaine apportés à domicile. Le colis a remplacé le repas de Noël.",
+    "sources": [
+      {
+        "url": "https://mairie-saint-andre-de-corcy.fr/WordPress3/wp-content/uploads/2021/01/BM-ST-ANDRE-2021.pdf#page=5",
+        "title": "Bulletin municipal de Saint-André-de-Corcy, janvier 2021, p. 5",
+        "publisher": "Commune de Saint-André-de-Corcy",
+        "date": null,
+        "locator": "Le bulletin précise le nombre de colis effectivement distribués et la composition locale."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Marignier",
+    "code": "74164",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Marignier",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 460,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 75 ans",
+    "note": "Les 460 colis gourmands remis ne sont pas les bons d’achat également offerts en remplacement du repas.",
+    "sources": [
+      {
+        "url": "https://www.marignier.fr/wp-content/uploads/2022/05/2-Mai-2021_WEB.pdf#page=10",
+        "title": "Marignier Cœur de vies nº 2, mai 2021, p. 10",
+        "publisher": "Commune de Marignier",
+        "date": null,
+        "locator": "Le bulletin de mai 2021 confirme 460 colis de Noël distribués et remplis de gourmandises."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Marignier",
+    "code": "74164",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Marignier",
+    "title": "Colis de Noël de producteurs locaux",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La distribution était assurée par les élus et les bénévoles du CCAS. Pas de quantité distinguée ; l’opération de boîtes solidaires est distincte.",
+    "sources": [
+      {
+        "url": "https://www.marignier.fr/wp-content/uploads/2022/05/4-Fe%CC%81vrier-2022-WEB.pdf#page=15",
+        "title": "Marignier Cœur de vies nº 4, février 2022, p. 15",
+        "publisher": "Commune de Marignier",
+        "date": null,
+        "locator": "Le magazine municipal confirme la distribution de colis garnis de produits gourmands locaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Paul-en-Chablais",
+    "code": "74249",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Paul-en-Chablais",
+    "title": "Colis gourmands des anciens",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 107,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les colis de remplacement du goûter ont été livrés à domicile en janvier 2021, avec notamment fromage, saucisson et pains d’épices.",
+    "sources": [
+      {
+        "url": "https://www.saintpaulenchablais.fr/cms_viewFile.php?idtf=116005&path=BAT-03.pdf#page=20",
+        "title": "SaintPaulzé-vous nº 21, hiver-printemps 2021, p. 18 et 20",
+        "publisher": "Commune de Saint-Paul-en-Chablais",
+        "date": null,
+        "locator": "Le bilan relie 107 colis à leur livraison effective ; p. 18 date la distribution du mois de janvier."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Pers-Jussy",
+    "code": "74211",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Pers-Jussy",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans et personnes en EHPAD",
+    "note": "Distribution entamée le 18 décembre. 90 colis étaient destinés aux aînés, sans décompte final de paniers remis.",
+    "sources": [
+      {
+        "url": "https://www.mairie-pers-jussy.fr/wp-content/uploads/2025/09/revue-Pers-jussy-2024-BD.pdf#page=12",
+        "title": "Revue communale 2024, commission sociale, p. 12",
+        "publisher": "Commune de Pers-Jussy",
+        "date": null,
+        "locator": "Le bilan confirme le début de la remise et illustre la composition alimentaire du colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Brégnier-Cordon",
+    "code": "01058",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Brégnier-Cordon",
+    "title": "Paniers gourmands de fin d’année",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 75 ans",
+    "note": "Paniers gourmands, chocolat et vin. Le bulletin reprend des remerciements à réception, sans donner de quantité.",
+    "sources": [
+      {
+        "url": "https://www.bregnier-cordon.fr/wp-content/uploads/2022/02/breve-informations-n%C2%B0301-janvier-2022.pdf#page=8",
+        "title": "Brève Informations nº 301, janvier 2022, p. 8",
+        "publisher": "Commune de Brégnier-Cordon",
+        "date": null,
+        "locator": "Bilan municipal de fin 2021 : composition et remises attestées."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Dompierre-sur-Veyle",
+    "code": "01145",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Dompierre-sur-Veyle",
+    "title": "Colis de Noël de produits locaux",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Remises du 5 décembre 2020 et retrait possible en salle. Aucun décompte total n’est donné.",
+    "sources": [
+      {
+        "url": "https://www.dompierre-sur-veyle.fr/2020/12/07/10297/",
+        "title": "Colis distribués par le CCAS",
+        "publisher": "Commune de Dompierre-sur-Veyle",
+        "date": "2020-12-07",
+        "locator": "La mairie confirme la remise et la présence de produits locaux."
+      }
+    ],
+    "canalRecherche": "publication municipale"
+  },
+  {
+    "city": "Morzine",
+    "code": "74191",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Morzine",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune et résidents d’établissements",
+    "note": "Distribution de fin 2023 à domicile et en établissement. Le bilan ne décompte pas spécifiquement les paniers gourmands par rapport aux produits de bien-être.",
+    "sources": [
+      {
+        "url": "https://www.mairie-morzine-avoriaz.com/actualites/noel-a-la-mairie/",
+        "title": "Noël à la mairie",
+        "publisher": "Commune de Morzine",
+        "date": "2024-01-15",
+        "locator": "Bilan municipal : remises de paniers gourmands et autres cadeaux précisément distingués."
+      }
+    ],
+    "canalRecherche": "publication municipale"
+  },
+  {
+    "city": "Morzine",
+    "code": "74191",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Morzine",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 150,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Morzinois de plus de 80 ans, dont résidents de deux établissements",
+    "note": "Plus de 150 colis effectivement remis, dont 10 aux Floralies et 11 à l’EHPAD de Saint-Jean-d’Aulps. Contenu gourmand avec en plus un bol de poterie.",
+    "sources": [
+      {
+        "url": "https://www.mairie-morzine-avoriaz.com/wp-content/uploads/2025/12/Bulletin-decembre-2025.pdf#page=20",
+        "title": "Bulletin municipal de Morzine, décembre 2025, p. 20",
+        "publisher": "Commune de Morzine",
+        "date": null,
+        "locator": "Compte rendu municipal des remises et du contenu festif."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

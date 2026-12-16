@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Pluvigner",
+    "code": "56177",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "Commune et CCAS de Pluvigner",
+    "title": "Colis de Noël des aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 600,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas",
+    "note": "Le bulletin indique 600 colis remis avec des produits des artisans de Pluvigner et du pays d’Auray.",
+    "sources": [
+      {
+        "url": "https://www.pluvigner.fr/medias/2016/10/bm-janvier-2015.pdf#page=14",
+        "title": "Pluvigner Infos, janvier 2015",
+        "publisher": "Commune de Pluvigner",
+        "date": "2015-01",
+        "locator": "Rubrique « Colis de Noël » confirmant les remises et le contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel"
+  },
+  {
+    "city": "Mottier",
+    "code": "38267",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et commission communale d’action sociale du Mottier",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 67,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus",
+    "note": "Remis en permanence le 15 décembre ou à domicile le 16 décembre.",
+    "sources": [
+      {
+        "url": "https://static.reseaudespetitescommunes.fr/cities/668/documents/2um5jzhbxprlt.pdf#page=8",
+        "title": "Le Mottierois n° 39",
+        "publisher": "Commune de Mottier",
+        "date": null,
+        "locator": "Page 8, rubrique CCAS : 67 colis préparés par les commerces alimentaires et effectivement remis les 15 et 16 décembre 2023."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel, Réseau des petites communes"
+  },
+  {
+    "city": "Tourgéville",
+    "code": "14701",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune de Tourgéville",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 126,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "Le bulletin indique 126 colis simples et doubles distribués par les élus.",
+    "sources": [
+      {
+        "url": "https://static.reseaudespetitescommunes.fr/cities/868/documents/zjsl934gbkrda5x.pdf#page=13",
+        "title": "Le Courrier de Tourgéville n° 51",
+        "publisher": "Commune de Tourgéville",
+        "date": "2021-04",
+        "locator": "Rubrique « Colis de Noël pour nos aînés » du bulletin d’avril 2021 ; le courrier de janvier 2022 corrobore la distribution de l’année précédente."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel, Réseau des petites communes"
+  },
+  {
+    "city": "Tourgéville",
+    "code": "14701",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune de Tourgéville",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 180,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "Les élus ont remis 124 colis simples et 56 colis doubles.",
+    "sources": [
+      {
+        "url": "https://static.reseaudespetitescommunes.fr/cities/868/documents/9kaqpc4h9oengd.pdf#page=16",
+        "title": "Le Courrier de Tourgéville n° 52",
+        "publisher": "Commune de Tourgéville",
+        "date": "2022-01",
+        "locator": "Rubrique « Colis de Noël pour nos aînés » et éditorial de janvier 2022 confirmant l’édition de fin 2021."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel, Réseau des petites communes"
+  },
+  {
+    "city": "Tourgéville",
+    "code": "14701",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune de Tourgéville",
+    "title": "Coffrets garnis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 150,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remis à domicile : environ 100 colis simples et 50 doubles.",
+    "sources": [
+      {
+        "url": "https://static.reseaudespetitescommunes.fr/cities/868/documents/533ielsrpwdxfx.pdf#page=5",
+        "title": "Le Courrier de Tourgéville n° 58",
+        "publisher": "Commune de Tourgéville",
+        "date": "2025-01",
+        "locator": "Page 4 imprimée, rubrique « Colis de Noël pour nos aînés » : remise à domicile, détail des coffrets."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel, Réseau des petites communes"
+  }
+]

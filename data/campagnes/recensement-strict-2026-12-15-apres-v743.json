@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Saint-Vallier",
+    "code": "26333",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Vallier",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 380,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 70 ans.",
+    "note": "Le CCAS et les agents communaux ont distribué 380 colis, avec du vin, de la terrine, de la compote, des confits et de la crème de marrons, des mignardises et des chocolats.",
+    "sources": [
+      {
+        "url": "https://www.saintvallier.fr/upload/elfinder/publications/2018/BM-fevrier.pdf#page=2",
+        "title": "Bulletin municipal de Saint-Vallier, février 2018",
+        "publisher": "Commune de Saint-Vallier",
+        "date": null,
+        "locator": "PDF p. 2, distribution du 18 décembre 2017."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Jard-sur-Mer",
+    "code": "85114",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Jard-sur-Mer",
+    "title": "Colis gourmands de décembre remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 42,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans n’ayant pas pu assister au goûter-spectacle.",
+    "note": "Dans le cadre de l’opération de décembre, le CCAS a livré à domicile 42 colis gourmands, distincts du goûter-spectacle du 10 décembre. La composition n’est pas détaillée.",
+    "sources": [
+      {
+        "url": "https://www.ville-jardsurmer.fr/wp-content/uploads/2025/01/MAIRIE_JARDSURMER_BULL_2025-VF.pdf#page=17",
+        "title": "Bulletin municipal de Jard-sur-Mer, janvier 2025",
+        "publisher": "Commune de Jard-sur-Mer",
+        "date": null,
+        "locator": "PDF p. 17, « Goûter et distribution de colis pour nos aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "La Terrasse",
+    "code": "38503",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de La Terrasse",
+    "title": "Colis bretons de Noël remis aux aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 280,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; âge minimal non indiqué.",
+    "note": "Le 12 décembre, la commune et le CCAS ont remis 280 colis, contenant notamment soupe de poissons, galettes, sardines, caramels au beurre salé et cidre. Le repas annoncé est distinct.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2026/12/14/les-seniors-de-la-commune-ont-recu-leur-colis-de-noel",
+        "title": "La Terrasse. Les seniors de la commune ont reçu leur colis de Noël",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2026-12-14",
+        "locator": "Article du 14 décembre 2026, compte rendu de la distribution du 12 décembre."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Miserey-Salines",
+    "code": "25381",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Miserey-Salines",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; âge minimal non indiqué pour 2022.",
+    "note": "Le bilan des actions municipales décrit la distribution de colis gourmands de Noël en remplacement du repas des aînés. Le contenu précis, la date et la quantité ne sont pas indiqués.",
+    "sources": [
+      {
+        "url": "https://miserey-salines.fr/wp-content/uploads/2025/02/Bulletin_municipal_2022.pdf#page=9",
+        "title": "Bulletin municipal de Miserey-Salines 2022",
+        "publisher": "Commune de Miserey-Salines",
+        "date": null,
+        "locator": "PDF p. 9, bilan de la commission municipale Action sociale / Scolarité."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Tréminis",
+    "code": "38514",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Tréminis",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents du repas communal de novembre",
+    "note": "Le mot de la maire indique que les élues ont remis un colis gourmand aux absents du repas tenu à la Margelière. La vingtaine de convives est distincte ; pas de décompte des colis.",
+    "sources": [
+      {
+        "url": "https://treminis.fr/wp-content/uploads/sites/413/2022/01/echo56-janvier-2022-site-1.pdf#page=1",
+        "title": "L’Écho de Tréminis n°56, mot de la maire",
+        "publisher": "Commune de Tréminis",
+        "date": "2022-01",
+        "locator": "Le bulletin affirme que les élues ont remis les colis aux absents."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Tréminis",
+    "code": "38514",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Tréminis",
+    "title": "Colis de dégustation de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants permanents de 70 ans et plus",
+    "note": "Le dimanche 13 décembre 2020, deux élues ont rendu visite aux 42 aînés résidents et leur ont offert un colis de dégustation et une carte des écoliers. Le bulletin chiffre les personnes visitées, sans décompte distinct des colis.",
+    "sources": [
+      {
+        "url": "https://treminis.fr/wp-content/uploads/sites/413/2021/01/echo51-janvier-2021site.pdf#page=10",
+        "title": "L’Écho de Tréminis n°51, p. 10",
+        "publisher": "Commune de Tréminis",
+        "date": "2021",
+        "locator": "Le récit rétrospectif atteste les remises de colis gourmands lors de la tournée à domicile."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Sottevast",
+    "code": "50579",
+    "dept": "50",
+    "region": "Normandie",
+    "org": "Commune de Sottevast",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 46,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis",
+    "note": "46 colis ont été remis, dont 2 en EHPAD, en compagnie du conseil municipal des jeunes. Les 41 carnets de bons d’achat et les 92 convives ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://ville-sottevast.fr/wp-content/uploads/2024/03/Newsletter-nov-2023-janv-2024.pdf#page=3",
+        "title": "Quoi de neuf à Sottevast ? Novembre 2023–janvier 2024, p. 3",
+        "publisher": "Commune de Sottevast",
+        "date": "2024-01",
+        "locator": "Le bulletin donne un bilan distinct des colis remis et montre un colis alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Sottevast",
+    "code": "50579",
+    "dept": "50",
+    "region": "Normandie",
+    "org": "Commune de Sottevast",
+    "title": "Colis de dégustation de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis",
+    "note": "Les aînés ayant choisi le colis l’ont reçu. Le bulletin indique des produits issus des commerçants locaux et distingue le repas prévu en janvier 2022. Nombre de colis non indiqué.",
+    "sources": [
+      {
+        "url": "https://ville-sottevast.fr/wp-content/uploads/2022/04/Newsletter-novembre-janvier-2022.pdf#page=3",
+        "title": "Quoi de neuf à Sottevast ? Novembre 2021–janvier 2022, p. 3",
+        "publisher": "Commune de Sottevast",
+        "date": "2022-01",
+        "locator": "Le bilan municipal atteste les remises et le caractère alimentaire des produits locaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Yzans-de-Médoc",
+    "code": "33493",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Saint-Yzans-de-Médoc",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le site municipal confirme la distribution au presbytère de colis gourmands de produits du terroir, en remplacement du repas des aînés. Cadeaux et bonbons des enfants distincts ; aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://www.saintyzans.fr/municipalit%C3%A9/manifestation-comm%C3%A9moration/",
+        "title": "Colis de Noël des enfants et des aînés",
+        "publisher": "Commune de Saint-Yzans-de-Médoc",
+        "date": null,
+        "locator": "Le récit municipal situe les remises au Noël 2020 et précise la nature des colis des aînés."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

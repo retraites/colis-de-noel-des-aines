@@ -1,0 +1,188 @@
+[
+  {
+    "city": "Pleslin-Trigavou",
+    "code": "22190",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "CCAS et commune de Pleslin-Trigavou",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 400,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Produits locaux, distribution individuelle par les élus et le CCAS.",
+    "sources": [
+      {
+        "url": "https://www.pleslin-trigavou.fr/medias/sites/2/2021/02/151_compressed.pdf#page=6",
+        "title": "Bulletin municipal n°151",
+        "publisher": "Commune de Pleslin-Trigavou",
+        "date": null,
+        "locator": "Le bulletin de janvier 2021 fait le bilan de 400 colis remis à la fin de 2020."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Desnes",
+    "code": "39194",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Desnes",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes empêchées de participer au repas des aînés.",
+    "note": "Les 50 personnes citées sont les participants au repas, pas le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/culture-loisirs/2025/12/15/cinquante-participants-reunis-par-la-municipalite-au-repas-des-aines",
+        "title": "Cinquante participants réunis par la municipalité au repas des aînés",
+        "publisher": "Le Progrès",
+        "date": "2025-12-15",
+        "locator": "Le reportage distingue le repas du 14 décembre 2025 et les colis remis aux absents."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Choisy-en-Brie",
+    "code": "77116",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Choisy-en-Brie",
+    "title": "Colis gourmands de fin d’année",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 143,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 69 ans révolus inscrits sur les listes électorales.",
+    "note": "Le bulletin dit « quelques 143 », nombre conservé comme approximatif.",
+    "sources": [
+      {
+        "url": "https://choisy-en-brie.fr/sites/choisy-en-brie.fr/files/media/downloads/en-direct-de-choisy-ndeg-94.pdf#page=10",
+        "title": "En direct de Choisy n°94",
+        "publisher": "Commune de Choisy-en-Brie",
+        "date": null,
+        "locator": "Le bulletin de janvier 2025 confirme les remises des 19 et 20 décembre précédents."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Élancourt",
+    "code": "78208",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS et ville d’Élancourt",
+    "title": "Colis gourmands des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1550,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "La commune donne un nombre approximatif (« près de 1 550 »).",
+    "sources": [
+      {
+        "url": "https://elancourt.fr/actualites/joyeuses-fetes-de-fin-dannee",
+        "title": "Joyeuses fêtes de fin d’année !",
+        "publisher": "Ville d’Élancourt",
+        "date": "2025-12-18",
+        "locator": "La ville confirme les remises dans plusieurs quartiers entre le 8 et le 12 décembre 2025."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Monteux",
+    "code": "84080",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Monteux",
+    "title": "Colis gourmands de Noël",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1214,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Retraités ayant choisi le colis plutôt que le repas.",
+    "note": "Les 332 participants au repas sont décomptés séparément.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2025/12/25/noel-de-la-ville-1214-colis-auront-ete-distribues-par-la-ville",
+        "title": "Noël de la ville : 1214 colis auront été distribués par la Ville",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-25",
+        "locator": "Le reportage donne 1 214 colis et confirme la remise du 20 décembre 2025."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Ondres",
+    "code": "40209",
+    "dept": "40",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS et commune d’Ondres",
+    "title": "Colis de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune.",
+    "note": "Salle Capranie ; aucun total dans le retour municipal.",
+    "sources": [
+      {
+        "url": "https://www.ondres.fr/solidarites-les-colis-de-noel-2025/",
+        "title": "Solidarités, les colis de Noël 2025",
+        "publisher": "Commune d’Ondres",
+        "date": "2025-12-18",
+        "locator": "Le retour communal relate les remises effectives du 18 décembre 2025."
+      }
+    ],
+    "canalRecherche": "mairie"
+  }
+]

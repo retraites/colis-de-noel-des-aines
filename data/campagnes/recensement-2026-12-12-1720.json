@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Seysses",
+    "code": "31547",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Seysses",
+    "title": "Colis gourmands de Noël des aînés de Seysses",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 407,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 75 ans",
+    "note": "Le bulletin de mai 2022 atteste que 407 seniors ont reçu chacun le colis du CCAS à Noël 2021. La nature gourmande est mentionnée dans le bulletin n°102 p. 12 de la même campagne.",
+    "sources": [
+      {
+        "url": "https://www.mairie-seysses.fr/wp-content/uploads/2022/04/EchoDuBinos104_WEB.pdf#page=4",
+        "title": "L’Écho du Binos n°104, mai 2022, p. 4",
+        "publisher": "Ville de Seysses",
+        "date": "2022-05",
+        "locator": "Remises attestées dans le bilan ; nature gourmande dans https://www.mairie-seysses.fr/wp-content/uploads/2021/08/EchoDuBinos102_WEB.pdf#page=12"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Seysses",
+    "code": "31547",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Seysses",
+    "title": "Colis gourmands de Noël des aînés de Seysses",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 75 ans",
+    "note": "Bilan de la remise en main propre mi-décembre 2022 : assortiment de produits de fête, 371 seniors bénéficiaires ; pas de total distinct des colis.",
+    "sources": [
+      {
+        "url": "https://www.mairie-seysses.fr/wp-content/uploads/2023/04/BD_EchoDuBinos_107.pdf#page=4",
+        "title": "L’Écho du Binos n°107, avril 2023, p. 4",
+        "publisher": "Ville de Seysses",
+        "date": "2023-04",
+        "locator": "La mairie rapporte la remise effective et distingue les 371 bénéficiaires."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Montgaillard-Lauragais",
+    "code": "31377",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Montgaillard-Lauragais",
+    "title": "Colis gourmands de Noël des aînés de Montgaillard-Lauragais",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus",
+    "note": "Tous les colis ont été livrés pendant la semaine précédant Noël 2020. Les 56 sont les aînés bénéficiaires ; composition de produits maison, préparée par la Conserverie du Lauragais.",
+    "sources": [
+      {
+        "url": "https://www.montgaillard-lauragais.fr/_files/montgaillard-lauragais-journal-3-web.pdf#page=5",
+        "title": "L’Essentiel n°3, p. 5",
+        "publisher": "Commune de Montgaillard-Lauragais",
+        "date": "2021",
+        "locator": "Bilan en janvier 2021 sur les fêtes de décembre précédent."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Garidech",
+    "code": "31212",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Garidech",
+    "title": "Colis de Noël avec confiseries pour les aînés de Garidech",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors destinataires des colis de Noël",
+    "note": "Le bulletin relate la distribution de mendiants fabriqués par le conseil municipal des jeunes dans les colis des seniors à Noël 2023. Les 695 mendiants et 139 sachets regroupent tous les publics, pas le total des colis.",
+    "sources": [
+      {
+        "url": "https://www.mairie-garidech.com/wp-content/uploads/2024/04/Journal-Municipal-Garidech_2024-BAT4_Def.pdf#page=12",
+        "title": "Journal municipal de Garidech, printemps 2024, p. 12",
+        "publisher": "Commune de Garidech",
+        "date": "2024-04",
+        "locator": "Bilan de la première année du conseil municipal des jeunes élu en mai 2023, incluant la distribution de fin d’année."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Haillicourt",
+    "code": "62400",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Haillicourt",
+    "title": "Colis gourmands de Noël des aînés de Haillicourt",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes inscrites âgées de 64 ans et plus",
+    "note": "Le bulletin atteste des remises, dont des livraisons à domicile pour les personnes empêchées, et montre le coffret rempli de produits alimentaires. Le nombre de 512 correspond aux inscrits.",
+    "sources": [
+      {
+        "url": "https://ville-haillicourt.fr/wp-content/uploads/2023/12/HCV49-web-1.pdf#page=8",
+        "title": "Haillicourt c’est vous n°49, p. 8",
+        "publisher": "Ville de Haillicourt",
+        "date": "2023-12",
+        "locator": "Texte des remises et photographie des produits du colis, distincte du banquet."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

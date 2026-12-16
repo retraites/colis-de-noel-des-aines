@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Mahina",
+    "code": "98725",
+    "dept": "987",
+    "region": "Polynésie française",
+    "org": "Commune de Mahina",
+    "title": "Paniers d’aide alimentaire d’urgence",
+    "year": 2020,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles en difficulté de quartiers prioritaires",
+    "note": "Le 5 mai 2020, des agents municipaux et des bénévoles ont participé à la remise de paniers alimentaires à Mahina. Le reportage associe paniers et bons sous un même chiffre, sans décompte séparé des paniers. Les kits d’hygiène et les distributions futures ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.tntvnews.pf/polynesie/societe/100-familles-de-quartiers-prioritaires-recoivent-des-kits-sanitaires-et-des-produits-alimentaires/",
+        "title": "TNTV, reportage du 6 mai 2020",
+        "publisher": "TNTV",
+        "date": "2020-05-06",
+        "locator": "Le reportage atteste des remises et précise que l’aide comprenait des produits de première nécessité, des fruits et des légumes."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Guéret",
+    "code": "23096",
+    "dept": "23",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Ville de Guéret",
+    "title": "Valisettes gourmandes de Noël",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1400,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus",
+    "note": "Remises des 7 et 14 décembre 2024 à l’hôtel de ville et à l’Espace André Lejeune. Le bilan compte 1 400 valisettes offertes ; le chiffre préparatoire ne fait pas foi.",
+    "sources": [
+      {
+        "url": "https://www.ville-gueret.fr/wp-content/uploads/2025/01/MAG-142-WEB.pdf#page=4",
+        "title": "Guéret le Mag n°142, hiver 2025, p. 4",
+        "publisher": "Ville de Guéret",
+        "date": "2025-01",
+        "locator": "Le bulletin précise le nombre de valisettes remises et leur contenu sucré et salé."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Guéret",
+    "code": "23096",
+    "dept": "23",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Guéret",
+    "title": "Valisettes gourmandes de Noël",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1400,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus",
+    "note": "Remises des 6 et 13 décembre 2025 par les élus, dans le cadre de l’opération portée par le CCAS.",
+    "sources": [
+      {
+        "url": "https://www.ville-gueret.fr/wp-content/uploads/2026/01/GUERET-LE-MAG-N%C2%B0146.pdf#page=12",
+        "title": "Guéret le Mag n°146, hiver 2026, p. 12",
+        "publisher": "Ville de Guéret",
+        "date": "2026-01",
+        "locator": "Le bilan municipal atteste 1 400 valisettes de gourmandises sucrées et salées effectivement offertes."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Erquy",
+    "code": "22054",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "CCAS d’Erquy",
+    "title": "Chocolats de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés et personnes vulnérables recensés par le CCAS",
+    "note": "Chocolats d’un artisan local remis en remplacement des rencontres de Noël annulées. Ni le nombre des plus de 85 ans ni les colis du Secours catholique ne décomptent cette opération.",
+    "sources": [
+      {
+        "url": "https://www.ville-erquy.com/wp-content/uploads/2021/01/reginea-1-fevrier-2021-web.pdf#page=5",
+        "title": "RéginéA n°1, février 2021, p. 5",
+        "publisher": "Ville d’Erquy",
+        "date": "2021-02",
+        "locator": "La rubrique des aînés explique l’opération et atteste que les bénéficiaires ont reçu les chocolats."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Trémeur",
+    "code": "22369",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "CCAS de Trémeur",
+    "title": "Paniers de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 88,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de plus de 70 ans",
+    "note": "Le bulletin dénombre 88 paniers préparés et remis, garnis principalement de produits du café local. La presse locale du 22 décembre 2020 situe l’opération cette année-là.",
+    "sources": [
+      {
+        "url": "https://www.tremeur.fr/medias/doc/other/126/ardouzette-fevrier-2021.pdf#page=10",
+        "title": "Ardouzette n°51, février 2021, p. 10",
+        "publisher": "Commune de Trémeur",
+        "date": "2021-02",
+        "locator": "La rubrique CCAS atteste les remises par des élus et bénévoles, sans détailler tous les produits."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

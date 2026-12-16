@@ -1,0 +1,312 @@
+[
+  {
+    "city": "Aubigny-Les Clouzeaux",
+    "code": "85008",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "Commune et CCAS d’Aubigny-Les Clouzeaux",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 405,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans.",
+    "note": "265 colis individuels et 140 pour couples, remis à domicile.",
+    "sources": [
+      {
+        "url": "https://www.aubigny-les-clouzeaux.fr/medias/2024/03/DEL2024_02_001-CCAS-ANNEXE-DOB.pdf#page=5",
+        "title": "Rapport d’orientation budgétaire 2024 du CCAS",
+        "publisher": "CCAS d’Aubigny-Les Clouzeaux",
+        "date": "2024-02-29",
+        "locator": "Le bilan distingue et chiffre les deux formats de colis de Noël réellement distribués."
+      }
+    ],
+    "canalRecherche": "rapport"
+  },
+  {
+    "city": "Aubigny-Les Clouzeaux",
+    "code": "85008",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "Commune et CCAS d’Aubigny-Les Clouzeaux",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 421,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans.",
+    "note": "268 colis individuels et 153 pour couples, remis à domicile.",
+    "sources": [
+      {
+        "url": "https://www.aubigny-les-clouzeaux.fr/medias/2025/04/DEL20250301-annexe-tamponne-1.pdf#page=7",
+        "title": "Annexe aux orientations budgétaires 2025 du CCAS",
+        "publisher": "CCAS d’Aubigny-Les Clouzeaux",
+        "date": "2025-03-21",
+        "locator": "Le bilan rétrospectif 2024 atteste 421 colis remis."
+      }
+    ],
+    "canalRecherche": "rapport"
+  },
+  {
+    "city": "Laudun-l'Ardoise",
+    "code": "30141",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune de Laudun-l’Ardoise",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 476,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 67 ans et plus.",
+    "note": "Produits locaux ; remises à Laudun et à L’Ardoise sous la même commune.",
+    "sources": [
+      {
+        "url": "https://www.objectifsud.fr/actualites/laudun-lardoise-la-municipalite-distribue-476-colis-de-noel-a-ses-aines-6309.php",
+        "title": "La municipalité distribue 476 colis de Noël à ses aînés",
+        "publisher": "Objectif Gard",
+        "date": "2021-12-23",
+        "locator": "Le reportage relate les deux jours de distribution et le total remis."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Les Angles",
+    "code": "30011",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune et CCAS des Angles (Gard)",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 30,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Anciens habitants des Angles résidant dans deux établissements.",
+    "note": "9 remises à la Maison Bleue de Villeneuve, 21 à l’EHPAD Paul-Gache. Les deux opérations relèvent des Angles.",
+    "sources": [
+      {
+        "url": "https://www.objectifsud.fr/actualites/limage-du-jour-des-colis-de-noel-pour-les-anglois-residant-en-ehpad-120163.php",
+        "title": "Des colis de Noël pour les Anglois résidant en Ehpad",
+        "publisher": "Objectif Gard",
+        "date": "2023-12-12",
+        "locator": "Le reportage confirme 30 colis contenant des douceurs et d’autres cadeaux, dans les deux établissements."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Bagnols-sur-Cèze",
+    "code": "30028",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune de Bagnols-sur-Cèze",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans inscrits et empêchés d’aller au repas.",
+    "note": "Le reportage constate des remises en cours ; les 200 sont annoncés au futur dans le texte.",
+    "sources": [
+      {
+        "url": "https://www.objectifsud.fr/actualites/bagnolsceze-la-mairie-distribue-200-colis-aux-seniors-pour-les-fetes-138216.php",
+        "title": "La mairie distribue des colis aux séniors pour les fêtes",
+        "publisher": "Objectif Gard",
+        "date": "2024-11-26",
+        "locator": "Le reportage constate la remise du mardi matin à l’Espace seniors, sans bilan final."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Mialet",
+    "code": "30168",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune de Mialet (Gard)",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 50,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés empêchés de se rendre au repas communal.",
+    "note": "Un peu plus de 50 selon le bulletin ; le chiffre est arrondi.",
+    "sources": [
+      {
+        "url": "https://www.mialet.fr/wp-content/uploads/2021/04/Mialet_n7_210X297-cs5_v1-2.pdf#page=4",
+        "title": "Mialet et ses hameaux n°7, janvier 2023",
+        "publisher": "Mairie de Mialet (Gard)",
+        "date": "2023-01",
+        "locator": "Le bulletin atteste la distribution à domicile avant Noël."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Venansault",
+    "code": "85300",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "Commune de Venansault",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le PV signale quinze colis non retirés par les destinataires initiaux ; aucun total des remises initiales.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/9abc25db694da64f53680a4ec6ee37ff",
+        "title": "Procès-verbal du conseil municipal du 20 janvier 2025",
+        "publisher": "Mairie de Venansault",
+        "date": "2025-01-20",
+        "locator": "Le conseil fait le bilan des retours positifs des bénéficiaires et distingue les colis restants."
+      }
+    ],
+    "canalRecherche": "proces-verbal"
+  },
+  {
+    "city": "Illifaut",
+    "code": "22083",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune et CCAS d’Illifaut",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 90 ans et personnes en EHPAD ou maison de retraite.",
+    "note": "La photo n’établit pas le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://panneau-pocket.s3.gra.perf.cloud.ovh.net/source/sign_pdf/186531098269464ed88d0201.93747493-1766215384.pdf#page=2",
+        "title": "Flash Infos n°53",
+        "publisher": "Mairie d’Illifaut",
+        "date": "2025-12",
+        "locator": "La légende du bulletin atteste la distribution des paniers garnis par les membres du CCAS en 2025."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Lézan",
+    "code": "30147",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Lézan",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 150,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus qui n’ont pas participé au repas.",
+    "note": "150 à la mairie ou à domicile. Les colis supplémentaires en maison de retraite ne sont pas chiffrés. Le jour exact de remise n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://lemag.ales.fr/wp-content/uploads/2025/01/journal-ales-agglo-n129-fevrier-2025.pdf#page=15",
+        "title": "Journal Alès Agglo n°129, février 2025",
+        "publisher": "Alès Agglomération",
+        "date": "2025-02",
+        "locator": "Le dossier municipal de Lézan documente les remises de Noël à la mairie et en porte-à-porte."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Archamps",
+    "code": "74016",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS d’Archamps",
+    "title": "Paniers de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 84,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans.",
+    "note": "Le bulletin daté précise Noël 2024. Un texte Web du même bilan reproduit le même chiffre et le même contenu sous 2025 ; pas de second comptage.",
+    "sources": [
+      {
+        "url": "https://www.mairie-archamps.fr/wp-content/uploads/2025/05/Jan-Fev-25.pdf#page=2",
+        "title": "Feuille d’infos de janvier-février 2025",
+        "publisher": "Mairie d’Archamps",
+        "date": "2025-02",
+        "locator": "Le bulletin rétrospectif indique 84 paniers remis en porte-à-porte pour Noël 2024."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

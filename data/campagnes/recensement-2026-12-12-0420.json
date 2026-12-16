@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Pluzunet",
+    "code": "22245",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune de Pluzunet",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 80 ans et plus, et aînés empêchés pour raisons médicales",
+    "note": "Les élus ont remis des colis garnis confectionnés par la boulangerie locale. Le bulletin décompte 45 foyers bénéficiaires, dont 10 couples, sans décompter séparément les colis.",
+    "sources": [
+      {
+        "url": "https://www.pluzunet.bzh/wp-content/uploads/2024/02/PLUZUNET-BULLETIN-06-Hiver-2024-V3.pdf#page=6",
+        "title": "Bulletin municipal de Pluzunet n°6",
+        "publisher": "Commune de Pluzunet",
+        "date": "2024-02",
+        "locator": "Page 6, compte rendu de la distribution des colis de fin d’année."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Lormel",
+    "code": "22311",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "CCAS de Saint-Lormel",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas pu participer au repas champêtre de juillet",
+    "note": "Le bulletin de janvier 2026 décrit la distribution de coffrets gourmands pour les fêtes de fin d’année 2025 aux aînés empêchés au repas de juillet. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://www.saint-lormel.fr/wa_files/reveil%2001-2026-n537.pdf#page=3",
+        "title": "Le Réveil de Saint-Lormel n°537",
+        "publisher": "Commune de Saint-Lormel",
+        "date": "2026-01",
+        "locator": "Page 3, bilan du Centre communal d’action sociale."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Yrieix-sur-Charente",
+    "code": "16358",
+    "dept": "16",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Saint-Yrieix-sur-Charente",
+    "title": "Paniers gourmands des aînés en janvier",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 525,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 70 ans",
+    "note": "Le 11 janvier, 525 paniers de produits charentais ont été remis, dont 51 à domicile. Les livraisons à domicile sont incluses et ne s’ajoutent pas au total.",
+    "sources": [
+      {
+        "url": "https://saintyrieixsurcharente.fr/distribution-des-paniers-gourmands-aux-seniors-3/",
+        "title": "Distribution des paniers gourmands aux seniors",
+        "publisher": "Commune de Saint-Yrieix-sur-Charente",
+        "date": "2025-01-14",
+        "locator": "Compte rendu municipal après les remises de janvier."
+      }
+    ],
+    "canalRecherche": "article municipal"
+  },
+  {
+    "city": "Saint-Yrieix-sur-Charente",
+    "code": "16358",
+    "dept": "16",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Saint-Yrieix-sur-Charente",
+    "title": "Paniers gourmands des aînés en janvier",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 590,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "Environ 590 paniers remis le 10 janvier, à la salle des fêtes ou livrés à domicile. Les quelque 800 personnes bénéficiaires correspondent aux membres de ces foyers et ne sont pas un nombre de paniers.",
+    "sources": [
+      {
+        "url": "https://saintyrieixsurcharente.fr/wp-content/uploads/2026/03/Saint-Yrieix-infos-120-Mars-2026.pdf#page=13",
+        "title": "Saint-Yrieix Infos n°120",
+        "publisher": "Commune de Saint-Yrieix-sur-Charente",
+        "date": "2026-03",
+        "locator": "Page 11 du bulletin (page 13 du PDF), « Distribution des paniers gourmands »."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lesterps",
+    "code": "16182",
+    "dept": "16",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Lesterps",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de plus de 82 ans",
+    "note": "Le bulletin municipal de l’année 2024 confirme la distribution de colis avec du miel, des biscuits et des chocolats notamment. Il ne chiffre pas les remises.",
+    "sources": [
+      {
+        "url": "https://www.lesterps.fr/medias/2026/05/BM-n27-Annee-2024-partie-1.pdf#page=10",
+        "title": "Bulletin municipal n°27, année 2024",
+        "publisher": "Commune de Lesterps",
+        "date": "2024",
+        "locator": "Page 10, bilan « La vie communale »."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

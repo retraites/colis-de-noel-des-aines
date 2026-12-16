@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Varaville",
+    "code": "14724",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune et CCAS de Varaville",
+    "title": "Colis de Noël de produits locaux des aînés",
+    "year": 2012,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Varaville absents du repas du 7 décembre",
+    "note": "Les membres du conseil municipal ont remis des colis garnis de produits locaux aux personnes invitées qui n’ont pas pu assister au repas des seniors le 7 décembre 2012. Aucun total de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.varaville.fr/wp-content/uploads/2021/06/bulletin_municipal_48_ete_2013_1.pdf#page=9",
+        "title": "Bulletin municipal de Varaville n°48, été 2013, p. 9",
+        "publisher": "Commune de Varaville",
+        "date": "2013",
+        "locator": "Rétrospective du CCAS : remise effective et produits locaux, année du repas explicitement précisée."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Varaville",
+    "code": "14724",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune et CCAS de Varaville",
+    "title": "Colis de Noël de produits locaux des aînés",
+    "year": 2013,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Varaville absents du repas du 13 décembre",
+    "note": "Les membres du conseil municipal ont remis un colis de produits locaux aux personnes qui n’ont pas pu assister au déjeuner du 13 décembre 2013. Le CCAS avait préparé les colis ; 80 convives ont participé au repas, ce n’est pas le nombre de paniers.",
+    "sources": [
+      {
+        "url": "https://www.varaville.fr/wp-content/uploads/2021/06/bulletin_municipal_50_ete_2014_1.pdf#page=8",
+        "title": "Bulletin municipal de Varaville n°50, été 2014, p. 8",
+        "publisher": "Commune de Varaville",
+        "date": "2014",
+        "locator": "Rétrospective datée des remises et indication du contenu local."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Onnaing",
+    "code": "59447",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Ville et CCAS d’Onnaing",
+    "title": "Colis de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 850,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "Près de 850 sacs remis fin novembre à la salle des fêtes sur deux jours ; visites en établissement sans nombre isolé. Le total générique de 900 n’est pas rapproché du compte rendu daté.",
+    "sources": [
+      {
+        "url": "https://onnaing.fr/wp-content/uploads/2025/03/ONNAING-MAG-JANV-2025_compressed.pdf#page=10",
+        "title": "Onnaing le Mag n°56, p. 10",
+        "publisher": "Ville d’Onnaing",
+        "date": "2025-01",
+        "locator": "Les sacs remplis de friandises ont été distribués lors des deux journées."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Fressin",
+    "code": "62359",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Fressin",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 60 ans",
+    "note": "Produits d’artisans et producteurs locaux effectivement remis à domicile le week-end du 19 décembre en remplacement du repas. Le nombre de 170 porte sur les aînés, sans décompte distinct des paniers.",
+    "sources": [
+      {
+        "url": "https://www.fressin.fr/images/03_votre_mairie/communication/fressinfo/Fressinfo_18_2021.pdf#page=2",
+        "title": "Fressinfo n°18, p. 2",
+        "publisher": "Commune de Fressin",
+        "date": "2021",
+        "locator": "Le bulletin rend compte du porte-à-porte des élus et du panier garni reçu par les aînés."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Fressin",
+    "code": "62359",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Fressin",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis",
+    "note": "Plus d’une centaine de colis remis selon le compte rendu du 19 décembre ; pas de total exact. Victuailles et douceurs locales et régionales ; ne pas inclure les repas à emporter du 5 décembre.",
+    "sources": [
+      {
+        "url": "https://www.fressin.fr/index.php/votre-mairie/communication/toutes-les-publications/49-journal-de-la-semaine/6494-preparation-des-colis",
+        "title": "Distribution des colis (préparation des colis)",
+        "publisher": "Commune de Fressin",
+        "date": "2021-12-19",
+        "locator": "La commune confirme le bilan de la tournée et décrit le contenu des colis choisis."
+      }
+    ],
+    "canalRecherche": "Site municipal"
+  }
+]

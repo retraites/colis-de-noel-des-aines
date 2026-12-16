@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Cormery",
+    "code": "37083",
+    "dept": "37",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Cormery",
+    "title": "Paniers-cadeaux de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Dans son bulletin de décembre 2021, la mairie rappelle qu’en 2020 le repas de fin d’année annulé a été remplacé par la distribution de paniers-cadeaux de produits gourmands. Le total n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.cormery.fr/pdfs/BIM%20d%C3%A9c%202021-f%C3%A9vr%202022.pdf#page=1",
+        "title": "La Lettre de Cormery n°234, décembre 2021–février 2022",
+        "publisher": "Commune de Cormery",
+        "date": null,
+        "locator": "Page 1, éditorial revenant sur la fin d’année 2020"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Cormery",
+    "code": "37083",
+    "dept": "37",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Cormery",
+    "title": "Ballotins de chocolats de Noël des aînés",
+    "year": 2009,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "La rétrospective du bulletin de janvier 2010 situe la distribution en décembre 2009. Le bulletin confirme que les élus ont remis des ballotins de chocolats offerts par la mairie, sans donner de total.",
+    "sources": [
+      {
+        "url": "https://fr.doczz.net/doc/5539023/la-lettre-n%C2%B0153--janvier-2010",
+        "title": "La Lettre de Cormery n°153, janvier 2010",
+        "publisher": "Commune de Cormery",
+        "date": null,
+        "locator": "Rétrospective de décembre et rubrique Distribution de chocolats"
+      }
+    ],
+    "canalRecherche": "bulletin municipal archivé"
+  },
+  {
+    "city": "Basse-Goulaine",
+    "code": "44009",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Ville de Basse-Goulaine",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 72 ans.",
+    "note": "Le bilan de janvier 2024 inclut les colis gourmands dans les prestations offertes aux aînés en fin d’année 2023. Les quelque 1 000 participants se rapportent à l’ensemble des festivités, pas au nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.basse-goulaine.fr/medias/2016/06/Basse-Goulaine_Le-Mag_60_Web_compressed.pdf#page=6",
+        "title": "Le Mag de Basse-Goulaine n°60, janvier 2024",
+        "publisher": "Ville de Basse-Goulaine",
+        "date": null,
+        "locator": "Page 6, Les aînés gâtés pour les fêtes de fin d’année"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lirac",
+    "code": "30149",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commission d’action sociale de Lirac",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus.",
+    "note": "Le compte rendu attribue à la commission d’action sociale la remise de colis gourmands du mardi 21 décembre 2021. Le chiffre de 132 se rapporte aux aînés de la tranche d’âge, pas à un décompte séparé des colis.",
+    "sources": [
+      {
+        "url": "https://www.annuaire-mairie.fr/actualite-lirac.html",
+        "title": "Les élus ont distribué des colis de Noël aux aînés",
+        "publisher": "Annuaire-Mairie, revue de presse locale",
+        "date": null,
+        "locator": "Compte rendu placé entre les actualités de la fin 2021 et du début 2022"
+      }
+    ],
+    "canalRecherche": "presse locale archivée"
+  },
+  {
+    "city": "Ailly-sur-Somme",
+    "code": "80011",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "Commune d’Ailly-sur-Somme",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus.",
+    "note": "Le bulletin municipal du début de 2022 rend compte de la distribution des colis de fin d’année 2021 effectuée par les élus, principalement composée de produits des Hauts-de-France. Pas de total dans la rubrique.",
+    "sources": [
+      {
+        "url": "https://www.mairie-ailly-sur-somme.net/wp-content/uploads/sites/33/koba-documents/numero-30-Janvier-a-avril-2022.pdf#page=14",
+        "title": "Bulletin municipal n°30, janvier–avril 2022",
+        "publisher": "Commune d’Ailly-sur-Somme",
+        "date": null,
+        "locator": "Page 14, Distribution des colis des aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

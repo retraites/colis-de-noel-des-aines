@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Champis",
+    "code": "07052",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Champis",
+    "title": "Colis de produits locaux en janvier pour les aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 49,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Champis ne participant pas au repas",
+    "note": "Le bilan du 5 février 2024 comptabilise 49 colis distribués par les élus, distincts des 54 convives du repas du 17 janvier. Les procès-verbaux de décembre 2023 et du 5 janvier 2024 décrivent cette formule de produits locaux. L’opération est rattachée à janvier 2024, pas à Noël 2024.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/988f5972c19f03abdc0b102a4f5f39ca",
+        "title": "Procès-verbal du conseil municipal du 5 février 2024, p. 8",
+        "publisher": "Commune de Champis",
+        "date": "2024-02-05",
+        "locator": "Bilan Repas des Aînés + colis. Composition annoncée dans le PV du 4 décembre 2023 : https://politique.pappers.fr/commune/document/dd9444716bf6494e5ba5f61dc207f963?tab=ia"
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Champis",
+    "code": "07052",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Champis",
+    "title": "Colis de Noël de produits locaux pour les aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés bénéficiaires à Champis",
+    "note": "Le compte rendu du 12 décembre 2022 confirme la remise de colis de produits locaux le samedi 10 décembre aux aînés. Aucun total de colis n’est précisé ; la fête des enfants est distincte.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/6711aaacb05ad478fdf35f20123b1a5b",
+        "title": "Procès-verbal du conseil municipal du 12 décembre 2022, p. 7–8",
+        "publisher": "Commune de Champis",
+        "date": "2022-12-12",
+        "locator": "Bilan du Noël des aînés du 10 décembre : produits locaux et remise constatée."
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Serbonnes",
+    "code": "89390",
+    "dept": "89",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Serbonnes et commune",
+    "title": "Colis de Noël de produits régionaux des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 73,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus",
+    "note": "Le 18 décembre 2021, élus et bénévoles ont apporté 73 colis à domicile. Ils contenaient notamment du jus de pomme, du pain d’épices, des chocolats et des produits salés. Les neuf bons repas sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.mairie-serbonnes.com/medias/files/au-fil-de-l-yonne-n-50-ete-2022.pdf#page=6",
+        "title": "Au fil de l’Yonne n°50, été 2022, p. 6",
+        "publisher": "Commune de Serbonnes",
+        "date": "2022",
+        "locator": "Le bulletin indique les 73 portages effectivement réalisés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Serbonnes",
+    "code": "89390",
+    "dept": "89",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Serbonnes",
+    "title": "Colis de fin d’année de produits locaux des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le CCAS et les bénévoles ont distribué les colis le 19 décembre 2020. L’assortiment privilégiait les produits locaux, dont du jus de pommes, de la confiture et du chocolat. Aucun total de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.mairie-serbonnes.com/medias/files/au-fil-de-l-yonne-n-48-ete-2021.pdf#page=5",
+        "title": "Au fil de l’Yonne n°48, été 2021, p. 5",
+        "publisher": "Commune de Serbonnes",
+        "date": "2021",
+        "locator": "Le bulletin municipal décrit la tournée et la composition des colis remis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Vittel",
+    "code": "88516",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "CCAS de Vittel",
+    "title": "Colis gastronomiques de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Vittel",
+    "note": "Le bilan du CCAS confirme la remise de colis de produits régionaux à la place du repas des aînés. Il fait état de 700 personnes inscrites ayant reçu un colis. Ce chiffre de personnes n’est pas assimilé à un décompte global des coffrets ; une autre rétrospective donne un chiffre au périmètre non réconcilié.",
+    "sources": [
+      {
+        "url": "https://www.ville-vittel.fr/UserFiles/File/site-2020/vivre/d.action-sociale-et-solidarite/a.ccas-maison-ressources/6-compte-rendus-2022/compte-rendu-du-conseil-d-administration-ccas-du-8-fevrier-2022.pdf#page=9",
+        "title": "Compte rendu du conseil d’administration du CCAS du 8 février 2022, p. 9",
+        "publisher": "CCAS de Vittel",
+        "date": "2022-02-08",
+        "locator": "Bilan 2021 du CCAS : remise de colis de produits régionaux confirmée. Tournée Saint-Nicolas et bons d’achat distincts."
+      }
+    ],
+    "canalRecherche": "procès-verbal du CCAS"
+  }
+]

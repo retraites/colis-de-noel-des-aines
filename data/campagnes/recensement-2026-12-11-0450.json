@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Villeneuve-d'Ascq",
+    "code": "59009",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Ville de Villeneuve-d’Ascq",
+    "title": "Coffrets gourmands des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 2224,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés accompagnés par la Ville",
+    "note": "Le rapport annuel indique que 2 224 coffrets gourmands ont été distribués en mars 2020. Les livraisons de Noël sont décrites séparément et incluent à la fois des coffrets et des chocolats ; elles ne sont pas ajoutées au chiffre de mars.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/efc1b619055f56588675a294b112ebd1",
+        "title": "Rapport d’activité 2020 de Villeneuve-d’Ascq",
+        "publisher": "Ville de Villeneuve-d’Ascq",
+        "date": null,
+        "locator": "Page 48, chapitre dédiée aux aînés, chiffre de mars et opération de décembre distincte."
+      }
+    ],
+    "canalRecherche": "rapport d’activité municipal"
+  },
+  {
+    "city": "Colombe-lès-Vesoul",
+    "code": "70162",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Colombe-lès-Vesoul",
+    "title": "Colis gastronomiques en remplacement du repas des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin de janvier 2021 indique qu’un colis gastronomique périgourdin a été offert aux aînés en remplacement du repas habituellement prévu le dernier dimanche de janvier. Le nombre remis et le jour exact ne sont pas indiqués.",
+    "sources": [
+      {
+        "url": "https://colombelesvesoul.fr/wp-content/uploads/sites/678/2021/01/Janvier-2021.pdf#page=3",
+        "title": "Bulletin municipal de Colombe-lès-Vesoul, janvier 2021",
+        "publisher": "Commune de Colombe-lès-Vesoul",
+        "date": "2021-01",
+        "locator": "Page 3, retour sur le colis offert en remplacement du repas 2021."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Montillot",
+    "code": "89266",
+    "dept": "89",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS et commune de Montillot",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 70,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le bulletin indique que 70 colis du Tour des Terroirs ont été commandés, complétés par des clémentines et des papillotes, puis distribués le 6 décembre 2020 par le CCAS et les élus en remplacement du repas de fin d’année.",
+    "sources": [
+      {
+        "url": "https://www.montillot.fr/wp-content/uploads/2016/11/montillotois-19.pdf#page=4",
+        "title": "Le Montillotois n°19, hiver 2021",
+        "publisher": "Commune de Montillot",
+        "date": null,
+        "locator": "Page 4 du PDF, rubrique CCAS : lot de 70 puis distribution effective."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Cesson",
+    "code": "77067",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Ville de Cesson",
+    "title": "Colis de friandises au Parc aux Chênes",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de la maison de retraite du Parc aux Chênes",
+    "note": "Le journal municipal confirme que tous les résidents ont reçu un colis de friandises le 15 janvier 2016, lors d’une rencontre avec la municipalité. Aucun total n’est indiqué pour cette remise en résidence.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/budget-2016-mieux-gerer-pour-mieux-investir-infos-ville-6100357",
+        "title": "Cesson Infos n°227, printemps 2016",
+        "publisher": "Ville de Cesson",
+        "date": null,
+        "locator": "Rubrique En images, légende du 15 janvier, distincte des remises de décembre 2015."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Cesson",
+    "code": "77067",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Ville de Cesson",
+    "title": "Boîtes de friandises au Parc aux Chênes",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents et personnel de la maison de retraite du Parc aux Chênes",
+    "note": "Le bulletin municipal de printemps présente dans sa rubrique du 28 janvier les boîtes de friandises remises par l’adjointe aux résidents et au personnel. Le total n’est pas indiqué et les colis à domicile sont décrits séparément.",
+    "sources": [
+      {
+        "url": "https://www.ville-cesson.fr/fileadmin/www.ville-cesson.fr/MEDIA/_Publications/Kiosque/CI_250_PRINTEMPS_2022.pdf#page=5",
+        "title": "Cesson Infos n°250, printemps 2022",
+        "publisher": "Ville de Cesson",
+        "date": null,
+        "locator": "Page 5, reportage sur les remises et détail des boîtes de friandises en résidence."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

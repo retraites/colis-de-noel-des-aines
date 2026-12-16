@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Sainte-Suzanne",
+    "code": "97420",
+    "dept": "974",
+    "region": "La Réunion",
+    "org": "CCAS de Sainte-Suzanne avec la Banque alimentaire des Mascareignes et le Département",
+    "title": "Colis alimentaires à domicile pendant le confinement",
+    "year": 2020,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers fragiles de Sainte-Suzanne",
+    "note": "Le reportage de mars 2020 décrit les tournées de livraison du CCAS et le partenariat pour confectionner les colis. Les 50 par jour mentionnés correspondent au rythme et aux demandes de cette période, pas au total effectivement livré.",
+    "sources": [
+      {
+        "url": "https://www.temoignages.re/politique/sante/ccas-de-sainte-suzanne-maintenir-le-lien-social-malgre-le-confinement,97520",
+        "title": "CCAS de Sainte-Suzanne : maintenir le lien social malgré le confinement",
+        "publisher": "Témoignages",
+        "date": "2020-03-26",
+        "locator": "Le reportage décrit les livraisons à domicile par le CCAS et les denrées composant un colis."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Allemagne-en-Provence",
+    "code": "04004",
+    "dept": "04",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS d’Allemagne-en-Provence",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 70 ans et plus",
+    "note": "Le CCAS indique une remise le 12 décembre 2020 de produits de fête principalement acquis dans les commerces locaux. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://allemagne-en-provence.dlva.fr/wp-content/uploads/sites/5/2021/01/Bulletin-Municipal-d%C3%A9cembre-2020.pdf#page=6",
+        "title": "Distribution des colis de fin d’année par le CCAS",
+        "publisher": "Commune d’Allemagne-en-Provence",
+        "date": null,
+        "locator": "Le bulletin municipal de décembre 2020 relate la remise du 12 décembre et précise la nature du contenu."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Chézy",
+    "code": "03076",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Chézy",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 70 ans",
+    "note": "Le 16 décembre 2023, 31 personnes ont reçu la visite du CCAS pour la remise d’un colis confectionné par la boulangerie de Lusigny. Le bulletin compte les personnes visitées, pas un total distinct de colis.",
+    "sources": [
+      {
+        "url": "https://www.chezy-allier.fr/docs/Bulletin_Municipal_Chezy_01_01_2024.pdf#page=10",
+        "title": "Bulletin municipal 2023, vie du CCAS",
+        "publisher": "Commune de Chézy",
+        "date": null,
+        "locator": "Le bulletin 2023 décrit les remises du samedi 16 décembre par deux membres du CCAS et identifie la boulangerie qui a confectionné les colis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Florentin-la-Capelle",
+    "code": "12103",
+    "dept": "12",
+    "region": "Occitanie",
+    "org": "Commune de Florentin-la-Capelle",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de l’EHPAD et aînés de plus de 80 ans",
+    "note": "Le bulletin de l’hiver 2021 fait le bilan de Noël 2020 : tournée avec friandises et calendrier. Pas de total indiqué.",
+    "sources": [
+      {
+        "url": "https://www.monsitecommunal.fr/uploads/sites/116/2023/04/Bulletin-municipal-N%C2%B0-26-hiver-2021.pdf#page=5",
+        "title": "Bulletin municipal n° 26, Colis de Noël",
+        "publisher": "Commune de Florentin-la-Capelle",
+        "date": null,
+        "locator": "Le bulletin d’ouverture de 2021 relate les colis et calendriers 2021 apportés lors de la tournée de fin d’année 2020."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Florentin-la-Capelle",
+    "code": "12103",
+    "dept": "12",
+    "region": "Occitanie",
+    "org": "Commune de Florentin-la-Capelle",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans, à domicile ou en EHPAD",
+    "note": "Friandises, savon et calendrier offerts lors de la tournée de fin 2021. Aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://www.centrepresseaveyron.fr/2022/01/18/la-municipalite-a-offert-de-jolis-colis-aux-anciens-10053999.php",
+        "title": "La municipalité a offert de jolis colis aux anciens",
+        "publisher": "Centre Presse Aveyron",
+        "date": "2022-01-18",
+        "locator": "Le reportage de janvier 2022 situe explicitement les remises et les visites municipales en fin d’année 2021."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

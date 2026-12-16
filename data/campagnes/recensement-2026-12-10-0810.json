@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Pimprez",
+    "code": "60492",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS de Pimprez",
+    "title": "Colis gourmands de Noël remis à domicile",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 95,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Pimprez",
+    "note": "La rétrospective communale confirme 52 colis individuels et 43 pour deux personnes, remis à domicile. Les photos de la même édition montrent les aliments et les vœux pour 2024. Les trois colis des maisons de retraite restent distincts.",
+    "sources": [
+      {
+        "url": "https://mairiepimprez.fr/fr/rb/1233741/retrospective-des-festivites-communales",
+        "title": "Rétrospective des festivités communales, Noël 2023",
+        "publisher": "Commune de Pimprez",
+        "date": null,
+        "locator": "Rubrique « Distribution du colis des aînés » : 95 remises à domicile et photos du colis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Villejust",
+    "code": "91666",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Villejust",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin de janvier–février 2024 confirme que les colis de produits locaux ont été remis du 4 au 15 décembre 2023. Près de 200 désigne des personnes, pas des colis.",
+    "sources": [
+      {
+        "url": "https://www.villejust.fr/wp-content/uploads/2024/01/JustMa-Ville-_-Janvier-_-Fevrier-_.pdf#page=6",
+        "title": "Just’Ma Ville n°13, janvier–février 2024, p. 6",
+        "publisher": "Commune de Villejust",
+        "date": "2024-01",
+        "locator": "Retour en images : remise effective de colis de produits locaux à des aînés."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Rosières-près-Troyes",
+    "code": "10325",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "CCAS et commune de Rosières-près-Troyes",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 522,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus inscrits",
+    "note": "Le magazine municipal confirme 522 colis de produits locaux et artisanaux remis avant Noël 2024. Les ballotins remis en EHPAD sont mentionnés séparément.",
+    "sources": [
+      {
+        "url": "https://www.commune-rosieres10.fr/wp-content/uploads/2025/01/CAILLOTIN120_324p-210x287-BD150.pdf#page=14",
+        "title": "Le Caillotin n°120, janvier 2025, p. 14",
+        "publisher": "Commune de Rosières-près-Troyes",
+        "date": "2025-01",
+        "locator": "Rubrique « Colis des aînés » : 522 colis remis, détail des trois modalités."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Val-et-Châtillon",
+    "code": "54540",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Val-et-Châtillon",
+    "title": "Colis garnis de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 90,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus",
+    "note": "La commune confirme le 31 décembre 2024 que les élus et bénévoles ont distribué individuellement 90 colis garnis aux aînés du village.",
+    "sources": [
+      {
+        "url": "https://val-et-chatillon.com/actualite/b2215",
+        "title": "Nouvelles communales, « Colis garnis pour les ainés »",
+        "publisher": "Commune de Val-et-Châtillon",
+        "date": "2024-12-31",
+        "locator": "Bilan de fin d’année : 90 colis garnis distribués."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Générargues",
+    "code": "30129",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune de Générargues",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Le bulletin de janvier 2025 confirme que les élus ont distribué les colis gourmands de Noël offerts par la mairie et confectionnés par un commerce du village ; le total n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.mairie-generargues.fr/wp-content/uploads/gazette-generargues_91.pdf#page=3",
+        "title": "La Gazette de Générargues, n°91, janvier 2025, p. 3",
+        "publisher": "Commune de Générargues",
+        "date": "2025-01",
+        "locator": "Retour municipal sur les colis gourmands distribués aux aînés à Noël 2024."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

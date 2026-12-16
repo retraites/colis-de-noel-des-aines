@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Yzeure",
+    "code": "03321",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS d’Yzeure avec la Banque alimentaire",
+    "title": "Colis de la Banque alimentaire",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 255,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers accompagnés par le CCAS",
+    "note": "Le rapport annuel 2024 du CCAS indique que 255 colis ont été distribués à 22 familles via la Banque alimentaire. Le chiffre de 41 colis de Noël figurant dans le même rapport concerne une autre action.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/80e55a473de6b6faa50b2ed131095065",
+        "title": "Rapport d’activités 2024",
+        "publisher": "Ville d’Yzeure",
+        "date": null,
+        "locator": "Bilan CCAS, rubrique aides alimentaires : nombre de colis distinct du nombre de foyers."
+      }
+    ],
+    "canalRecherche": "rapport municipal"
+  },
+  {
+    "city": "Moulins",
+    "code": "03190",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Moulins et Ville de Moulins",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 760,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Moulins",
+    "note": "Le journal municipal confirme la distribution de 760 colis de produits locaux pour Noël 2021 par le CCAS, financée par la Ville. Les retraits se sont faits sur cinq sites.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/le-centre-hospitalier-moulins-yzeure-dossier-7210594",
+        "title": "Dans la Rue des Allier, retour sur Noël 2021",
+        "publisher": "Ville de Moulins",
+        "date": null,
+        "locator": "Encadré Distribution de colis de Noël : quantité remise et attribution à Moulins, pas à Yzeure."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Moulins",
+    "code": "03190",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville de Moulins",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 660,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans",
+    "note": "Le bulletin municipal de janvier 2023 confirme 660 colis remis pour Noël 2022. Ils associaient notamment terrine, biscuits, pâtes de fruits et ratafia. Les personnes empêchées pouvaient être livrées à domicile.",
+    "sources": [
+      {
+        "url": "https://www.ville-moulins.fr/fileadmin/user_upload/mediatheque/DRAL/2023/DRAL_289_Final.pdf#page=2",
+        "title": "Dans la Rue des Allier n° 289, janvier 2023",
+        "publisher": "Ville de Moulins",
+        "date": null,
+        "locator": "Rubrique Retour en images : nombre de colis remis et composition."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Rémy-de-Provence",
+    "code": "13100",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Ville et CCAS de Saint-Rémy-de-Provence",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans inscrits",
+    "note": "Les premières remises de colis comprenant un repas complet et une bouteille de vin ont commencé le 9 décembre 2020, en retrait ou en livraison. La Ville mentionne 1 500 réponses favorables, sans confirmer le bilan final des remises.",
+    "sources": [
+      {
+        "url": "https://www.mairie-saintremydeprovence.com/la-distribution-des-colis-de-noel-a-commence/",
+        "title": "La distribution des colis de Noël a commencé",
+        "publisher": "Ville de Saint-Rémy-de-Provence",
+        "date": "2020-12-10",
+        "locator": "Retour en cours de campagne : premières remises effectives et contenu."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Le Gua",
+    "code": "38187",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune du Gua (Isère)",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La presse locale confirme une remise de colis gourmands aux aînés par le maire, les conseillers et des bénévoles, le samedi précédant Noël 2014. Aucun total n’est accessible dans le passage public.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/isere-sud/2014/12/23/quelques-gourmandises-pour-les-anciens",
+        "title": "Quelques gourmandises pour les anciens",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2014-12-23",
+        "locator": "Titre, date et légende identifiant la remise des colis par les élus et bénévoles."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

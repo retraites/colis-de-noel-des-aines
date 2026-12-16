@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Antoine-du-Rocher",
+    "code": "37206",
+    "dept": "37",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Saint-Antoine-du-Rocher",
+    "title": "Colis de Noël de produits du terroir",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "En remplacement du repas empêché par les conditions sanitaires, le CCAS a remis à ses aînés un colis de produits du terroir fourni par des artisans locaux. Aucun total précisé.",
+    "sources": [
+      {
+        "url": "https://www.saint-antoine-du-rocher.fr/wp-content/uploads/2023/08/flash-225-janvier-fevrier-2021.pdf#page=2",
+        "title": "Flash municipal no 225, janvier–février 2021",
+        "publisher": "Commune de Saint-Antoine-du-Rocher",
+        "date": "2021-01",
+        "locator": "Page 2, bilan municipal de Noël 2020 et description du colis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Aigues-Mortes",
+    "code": "30003",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune et CCAS d’Aigues-Mortes",
+    "title": "Colis de Noël gourmands aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1000,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers inscrits comprenant une personne de plus de 65 ans",
+    "note": "Le bulletin confirme la distribution de mille colis gourmands pour l’édition 2020. Les vingt-deux colis bien-être de l’EHPAD sont distincts et exclus.",
+    "sources": [
+      {
+        "url": "https://ville-aigues-mortes.fr/app/uploads/sites/67/2024/06/BM-Janvier-2021.pdf#page=9",
+        "title": "Bulletin municipal de janvier 2021, CCAS",
+        "publisher": "Commune d’Aigues-Mortes",
+        "date": "2021-01",
+        "locator": "Rubrique CCAS, quantité distribuée en 2020 et distinction des colis bien-être."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Bouloc",
+    "code": "31079",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Bouloc",
+    "title": "Colis gourmands des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus inscrits pour un colis",
+    "note": "Le reportage de décembre 2021 confirme la première distribution. Les colis annoncés pour janvier aux personnes inscrites au repas annulé ne sont pas inclus ; la première remise n’est pas chiffrée.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2021/12/28/distribution-des-colis-gourmands-et-voeux-a-la-population-10016128.php",
+        "title": "Distribution des colis gourmands et vœux à la population",
+        "publisher": "La Dépêche du Midi",
+        "date": "2021-12-28",
+        "locator": "Compte rendu d’une remise déjà faite et annonce distincte pour janvier."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Saint-Sulpice-la-Pointe",
+    "code": "81271",
+    "dept": "81",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Saint-Sulpice-la-Pointe",
+    "title": "Colis de produits locaux remis en janvier",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans résidant dans la commune",
+    "note": "Le bulletin de novembre 2021 indique que 415 aînés ont reçu à domicile en janvier un colis composé essentiellement de produits tarnais. Il s’agit du nombre de personnes et non d’un décompte séparé de colis ; l’opération annoncée pour fin 2021 est distincte.",
+    "sources": [
+      {
+        "url": "https://www.saintsulpicelapointe.fr/sites/saintsulpicelapointe.fr/files/fichiers-downloaded/21T0954_StSulpice_BULLETIN_nov2021_BR_OK.pdf#page=9",
+        "title": "Bulletin municipal de novembre 2021, Noël et colis gourmands",
+        "publisher": "Commune de Saint-Sulpice-la-Pointe",
+        "date": "2021-11",
+        "locator": "Page 9, bilan de la remise de janvier précédente et composition alimentaire."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Viviers",
+    "code": "07346",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Viviers (Ardèche)",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 466,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers des aînés de Viviers",
+    "note": "Le bulletin indique 466 colis gourmands distribués le 14 décembre 2021, un par foyer. Les 25 colis de produits de toilette remis en EHPAD sont exclus.",
+    "sources": [
+      {
+        "url": "https://static.mairie-viviers.fr/media/documents/l-ecritoire-n-6-page-a-page.pdf#page=7",
+        "title": "L’Écritoire no 6, rubrique Proximité",
+        "publisher": "Commune de Viviers",
+        "date": "2022-01",
+        "locator": "Bilan octobre–décembre 2021, effectif des colis gourmands et opération bien-être distincte."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

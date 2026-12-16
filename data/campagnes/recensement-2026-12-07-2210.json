@@ -1,0 +1,219 @@
+[
+  {
+    "city": "Metzervisse",
+    "code": "57465",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune de Metzervisse",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 80 ans et plus, absents du repas",
+    "note": "Le compte rendu confirme au moins une livraison à domicile par le maire et ses adjoints. Le chiffre de 30 correspond aux livraisons prévues, pas à un bilan final.",
+    "sources": [
+      {
+        "url": "https://www.metzervisse.fr/repas_aines2023.htm",
+        "title": "Repas des aînés 2023",
+        "publisher": "Commune de Metzervisse",
+        "date": null,
+        "locator": "Le reportage municipal distingue la tournée annoncée et une remise de colis de douceurs réalisée au domicile du doyen."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Oberhaslach",
+    "code": "67342",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "CCAS et commune d’Oberhaslach",
+    "title": "Plateaux-repas gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Le repas de Noël a été remplacé par une remise de plateaux-repas gourmands à domicile le 12 décembre 2021. Pas de total dans le passage accessible.",
+    "sources": [
+      {
+        "url": "https://www.dna.fr/social/2021/12/18/un-menu-copieux-dans-le-colis-de-noel",
+        "title": "Un menu copieux dans le colis de Noël",
+        "publisher": "Dernières Nouvelles d’Alsace",
+        "date": "2021-12-18",
+        "locator": "L’article attribue la remise effective aux membres du CCAS, aux élus et aux jeunes de la commune."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Chappes",
+    "code": "63089",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Chappes",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents du repas",
+    "note": "Le bulletin fait état d’une distribution le 13 décembre 2025, sans quantité.",
+    "sources": [
+      {
+        "url": "https://mairiechappes63.com/wp-content/uploads/2026/03/version-definitive-BULLETIN-2026.pdf#page=11",
+        "title": "Bulletin municipal 2026",
+        "publisher": "Commune de Chappes",
+        "date": null,
+        "locator": "Page 11, rubrique repas des aînés et colis gourmands : bilan de la remise."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Liverdun",
+    "code": "54318",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Liverdun",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 176,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "70 ans et plus",
+    "note": "Distribués à la mi-décembre 2025.",
+    "sources": [
+      {
+        "url": "https://www.liverdun.fr/data/doc-358/20251223/1677_1.pdf#page=13",
+        "title": "Magazine municipal de janvier 2026",
+        "publisher": "Commune de Liverdun",
+        "date": null,
+        "locator": "Le bulletin confirme précisément la remise de 176 colis gourmands aux 70 ans et plus."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Yutz",
+    "code": "57757",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune de Yutz",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 878,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "70 ans et plus, inscrits et absents du banquet",
+    "note": "Le bilan distingue 626 colis individuels et 252 pour les couples, remis les 29 et 30 novembre 2023.",
+    "sources": [
+      {
+        "url": "https://www.ville-yutz.fr/2023/12/01/distribution-de-colis-de-noel-aux-seniors/",
+        "title": "Distribution de colis de Noël aux séniors",
+        "publisher": "Commune de Yutz",
+        "date": "2023-12-01",
+        "locator": "La municipalité confirme les deux volumes réellement remis et précise le contenu alimentaire local."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Yutz",
+    "code": "57757",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune de Yutz",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 970,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "70 ans et plus, absents des banquets",
+    "note": "650 colis individuels et 320 pour les couples ont été remis du 12 au 16 décembre 2022.",
+    "sources": [
+      {
+        "url": "https://www.ville-yutz.fr/wp-content/uploads/2023/01/TUN-238-final-bd.pdf#page=8",
+        "title": "Yutz Info n°238",
+        "publisher": "Commune de Yutz",
+        "date": null,
+        "locator": "Page 8 : bilan municipal de la distribution, avec le total de 970 colis régionaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Yutz",
+    "code": "57757",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune de Yutz",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "70 ans et plus sur inscription et résidents des établissements cités",
+    "note": "Remises commencées avant le 20 décembre 2021 ; le reliquat devait être disponible au CCAS le lendemain. Contenu alimentaire attesté, dont une compotée de poires aux épices.",
+    "sources": [
+      {
+        "url": "https://www.ville-yutz.fr/2021/12/20/colis-au-seniors/",
+        "title": "Colis au séniors",
+        "publisher": "Commune de Yutz",
+        "date": "2021-12-20",
+        "locator": "La mairie indique que la distribution est en cours et décrit le produit confectionné."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

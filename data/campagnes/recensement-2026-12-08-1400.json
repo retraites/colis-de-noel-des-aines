@@ -1,0 +1,219 @@
+[
+  {
+    "city": "Niederstinzel",
+    "code": "57506",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune de Niederstinzel",
+    "title": "Paniers garnis des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 63,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remis le samedi 18 décembre.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/2f5fd16cafa802d8eef44bab6cf77322",
+        "title": "Conseil municipal, compte rendu du 14 janvier 2022",
+        "publisher": "Commune de Niederstinzel",
+        "date": "2022-01-14",
+        "locator": "Le compte rendu municipal atteste la distribution de 63 paniers garnis le 18 décembre."
+      }
+    ],
+    "canalRecherche": "Compte rendu municipal (copie indexée)"
+  },
+  {
+    "city": "Paradou",
+    "code": "13068",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS du Paradou",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "Le repas a été remplacé par une remise de colis. Le reliquat donné aux Restos du Cœur de Saint-Rémy-de-Provence est distinct des remises aux aînés.",
+    "sources": [
+      {
+        "url": "https://www.mairie-du-paradou.fr/actualites/le-bulletin-municipal.html?download=319%3Abulletin-n-18-hiver-printemps-2021#page=4",
+        "title": "Bulletin municipal n°18, hiver–printemps 2021",
+        "publisher": "Commune du Paradou",
+        "date": null,
+        "locator": "Le bulletin publié après les fêtes confirme que le CCAS a distribué les colis en décembre 2020."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Hermanville-sur-Mer",
+    "code": "14325",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "CCAS et commune d’Hermanville-sur-Mer",
+    "title": "Colis de Noël de produits locaux aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remis à domicile par les élus le samedi 17 décembre. Les colis contenaient des produits locaux et du chocolat artisanal.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/eaac8256141cb2fd0086eadbe1e444af",
+        "title": "Bulletin municipal, bilan de la distribution de Noël",
+        "publisher": "Commune d’Hermanville-sur-Mer",
+        "date": null,
+        "locator": "Le bulletin municipal de l’année suivante confirme que les élus ont remis les colis le samedi 17 décembre 2022."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal (copie indexée)"
+  },
+  {
+    "city": "Gisy-les-Nobles",
+    "code": "89189",
+    "dept": "89",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Gisy-les-Nobles",
+    "title": "Colis gourmands des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas du CCAS",
+    "note": "Les membres de la commission ont distribué les colis le samedi 20 décembre, après le repas du 10 décembre.",
+    "sources": [
+      {
+        "url": "https://www.gisylesnobles.fr/fichiersPDF/Pj.pdf#page=31",
+        "title": "Bulletin municipal, rubrique Les manifestations",
+        "publisher": "Commune de Gisy-les-Nobles",
+        "date": null,
+        "locator": "Le bilan du repas du CCAS distingue les convives des personnes ayant reçu un colis gourmand."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Vouzon",
+    "code": "41296",
+    "dept": "41",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Vouzon",
+    "title": "Colis de Noël de produits locaux pour les aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remis les 10, 11 et 12 décembre lors d’un retrait adapté aux restrictions sanitaires.",
+    "sources": [
+      {
+        "url": "https://www.vouzon.fr/actualites/article/vouzinfo2020/file/vouzinfo-mai-decembre-2020_compressed%281%29.pdf#page=12",
+        "title": "Vouz’Info, mai–décembre 2020",
+        "publisher": "Commune de Vouzon",
+        "date": null,
+        "locator": "Le bulletin municipal confirme les trois jours de remise et la composition des colis en produits locaux."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "La Môle",
+    "code": "83079",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune et CCAS de La Môle",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin indique plus de 75 coffrets remis, sans total exact.",
+    "sources": [
+      {
+        "url": "https://www.lamole.fr/wp-content/uploads/2021/03/PM_54.pdf#page=3",
+        "title": "Bulletin municipal n°54, Municipalité",
+        "publisher": "Commune de La Môle",
+        "date": null,
+        "locator": "Le bulletin restitue les animations de fin 2020 et confirme que les élus et le CCAS ont distribué plus de 75 colis gourmands."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Ardentes",
+    "code": "36005",
+    "dept": "36",
+    "region": "Centre-Val de Loire",
+    "org": "Commune et CCAS d’Ardentes",
+    "title": "Colis gourmands des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remise le 12 décembre. Le bulletin ne précise pas le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.mairie-ardentes.com/images/journal_municipal/passerelle_janv2021.pdf#page=3",
+        "title": "La Passerelle, janvier 2021",
+        "publisher": "Commune d’Ardentes",
+        "date": "2021-01",
+        "locator": "Le bulletin municipal atteste que les colis gourmands ont été distribués le 12 décembre 2020."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

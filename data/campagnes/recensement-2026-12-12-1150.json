@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Genevrey",
+    "code": "70263",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Genevrey",
+    "title": "Colis de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La presse locale rend compte d’un colis de spécialités gourmandes offert par la commune aux aînés à Noël 2019. Aucun total précisé dans l’extrait public de la presse.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/culture-loisirs/2019/12/21/un-colis-de-noel-pour-les-aines",
+        "title": "Un colis de Noël pour les aînés",
+        "publisher": "L’Est Républicain",
+        "date": "2019-12-21",
+        "locator": "Le titre, la commune et le fait que le colis de spécialités gourmandes a été offert figurent dans les archives publiques de la même édition."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Quincieux",
+    "code": "69163",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Quincieux",
+    "title": "Colis de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 90,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus",
+    "note": "90 colis préparés le 11 décembre puis remis ; le 11 est le jour de préparation et non une date de distribution. Produits dont terrine, confits et papillotes.",
+    "sources": [
+      {
+        "url": "https://www.quincieux.fr/wp-content/uploads/2020/01/info-mairie-janvier-2020.pdf#page=8",
+        "title": "Info Mairie, janvier 2020, p. 8",
+        "publisher": "Commune de Quincieux",
+        "date": "2020-01",
+        "locator": "Le bulletin confirme la distribution des 90 colis préparés par le CCAS et les jeunes élus et décrit les aliments."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Quincieux",
+    "code": "69163",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Quincieux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Distribution du 15 décembre 2018 par les élus, avec chocolats, bonbons et papillotes. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://www.quincieux.fr/wp-content/uploads/2020/07/BD-INFO-MAIRIE-06-19.pdf#page=22",
+        "title": "Info Mairie, juin 2019, p. 22",
+        "publisher": "Commune de Quincieux",
+        "date": "2019-06",
+        "locator": "La rétrospective des jeunes élus confirme leur participation à la remise des colis du CCAS et précise le contenu."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Quincieux",
+    "code": "69163",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Quincieux",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis",
+    "note": "Le bulletin décrit les produits festifs locaux et 140 personnes ayant choisi le colis ; le rapport du CCAS confirme le maintien et la remise malgré le report du repas (voir https://www.quincieux.fr/wp-content/uploads/2022/04/ROB_2022CCAS.pdf#page=8). Pas de nombre effectivement remis ni d’addition des friandises en établissement.",
+    "sources": [
+      {
+        "url": "https://www.quincieux.fr/wp-content/uploads/2022/01/BD-INFO-MAIRIE-QUICIEUX-22-1.pdf#page=8",
+        "title": "Info Mairie, janvier 2022, p. 8 et ROB 2022 du CCAS",
+        "publisher": "Commune et CCAS de Quincieux",
+        "date": "2022-01",
+        "locator": "Le bulletin décrit le contenu et le rapport 2022 du CCAS confirme la distribution des colis de fin 2021."
+      }
+    ],
+    "canalRecherche": "Bulletin et rapport du CCAS"
+  },
+  {
+    "city": "Lapalud",
+    "code": "84064",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Lapalud",
+    "title": "Colis apéritif de Noël des seniors",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 433,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune inscrits auprès du CCAS",
+    "note": "Le CCAS et le CME ont distribué 433 colis, dont 75 pour des hommes seuls, 171 pour des femmes seules et 187 pour des couples. Ne pas mélanger ces colis avec le repas de janvier 2023.",
+    "sources": [
+      {
+        "url": "https://mairie-lapalud.fr/images/pdf/lapalutien/lapalutien-5.pdf#page=5",
+        "title": "Le Lapalutien n°5, p. 5",
+        "publisher": "Commune de Lapalud",
+        "date": "2023",
+        "locator": "Le magazine de printemps chiffre les colis apéritif dînatoire effectivement remis au Noël précédent."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

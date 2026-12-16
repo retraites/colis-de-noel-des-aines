@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Mitre-les-Remparts",
+    "code": "13098",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Ville de Saint-Mitre-les-Remparts",
+    "title": "Colis de Noël salés et sucrés des seniors",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 973,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 68 ans.",
+    "note": "809 colis salés et 164 colis sucrés ont été distribués selon le bilan municipal. Le protocole sanitaire organisait les retraits séparément.",
+    "sources": [
+      {
+        "url": "https://www.saintmitrelesremparts.fr/wp-content/uploads/2021/03/Magazine_lestmitreen_01_web.pdf#page=7",
+        "title": "Le Saint-Mitréen, mars 2021, p. 7",
+        "publisher": "Ville de Saint-Mitre-les-Remparts",
+        "date": "2021-03",
+        "locator": "Le bulletin de mars 2021 dénombre les deux formats de colis effectivement distribués à Noël 2020."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Mitre-les-Remparts",
+    "code": "13098",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Ville de Saint-Mitre-les-Remparts",
+    "title": "Colis de Noël des seniors",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1000,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 68 ans.",
+    "note": "Près de 1 000 remis en décembre, en version classique ou sucrée. Le bulletin distingue les présents en EHPAD et en foyer logement sans préciser leurs quantités alimentaires.",
+    "sources": [
+      {
+        "url": "https://www.saintmitrelesremparts.fr/wp-content/uploads/2022/01/MAG_06_v4-VALIDE-SITE-MAIRIE.pdf#page=8",
+        "title": "Le Saint-Mitréen n° 6, janvier 2022, p. 8",
+        "publisher": "Ville de Saint-Mitre-les-Remparts",
+        "date": "2022-01",
+        "locator": "Le bulletin municipal confirme près de 1 000 remises en décembre 2021 et illustre la composition alimentaire des colis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Vallenay",
+    "code": "18270",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "org": "Ville de Vallenay",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Vallenay qui n’ont pas assisté au repas de fin d’année.",
+    "note": "Colis préparés par l’Huilerie d’Auron, entreprise alimentaire de Dun-sur-Auron, et remis par les conseillers de Vallenay. Aucun total n’est indiqué. Les habitants de Saint-Loup-des-Chaumes sont mentionnés pour le repas et ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.mairie-vallenay.fr/userfile/fichier-telechargement/1730821539-INTERIEUR-N1-janvier-a-mars--2024.pdf#page=5",
+        "title": "Bulletin municipal de Vallenay, janvier–mars 2024, p. 5",
+        "publisher": "Ville de Vallenay",
+        "date": "2024-01",
+        "locator": "La mairie confirme la remise des colis confectionnés par un artisan alimentaire en marge du repas de fin d’année 2023."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Is-sur-Tille",
+    "code": "21317",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Ville d’Is-sur-Tille et CCAS",
+    "title": "Colis avec gourmandises pour les résidents d’EHPAD",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de l’EHPAD d’Is-sur-Tille.",
+    "note": "Le 2 février, les 23 résidents ont reçu chacun un colis associant produits de toilette et gourmandises. Le nombre de résidents est indiqué par la mairie ; les plateaux-repas à domicile du lendemain sont distincts.",
+    "sources": [
+      {
+        "url": "https://is-sur-tille.fr/sortir/evenements/retour-sur-lactualite/retour-sur-le-week-end-des-aines-2024.html",
+        "title": "Retour sur le week-end des aînés 2024",
+        "publisher": "Ville d’Is-sur-Tille",
+        "date": "2024-02-06",
+        "locator": "Le site de la commune confirme la remise des colis mixtes contenant des gourmandises aux résidents de l’EHPAD."
+      }
+    ],
+    "canalRecherche": "Site communal"
+  },
+  {
+    "city": "Saint-Jory",
+    "code": "31490",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Ville et CCAS de Saint-Jory",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 65 ans et plus de la commune.",
+    "note": "Le reportage présente la distribution et cite 410 colis pour l’opération, sans établir le nombre remis à la clôture.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2024/12/25/410-colis-gourmands-pour-les-aines-12412311.php",
+        "title": "410 colis gourmands pour les aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2024-12-25",
+        "locator": "L’article et sa photo rendent compte de la distribution des colis de produits festifs menée par la Ville et le CCAS."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

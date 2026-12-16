@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Génis-des-Fontaines",
+    "code": "66175",
+    "dept": "66",
+    "region": "Occitanie",
+    "org": "CCAS de Saint-Génis-des-Fontaines et association Entraide et Partage Albera",
+    "title": "Colis alimentaires distribués avec Entraide et Partage Albera",
+    "year": 2025,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes en difficulté",
+    "note": "Le magazine municipal d’été 2025 mentionne la distribution de colis alimentaires parmi les actions du CCAS, avec Entraide et Partage Albera. Ni total ni jour de remise ne sont précisés. Il s’agit d’aide alimentaire, sans assimilation aux colis de Noël.",
+    "sources": [
+      {
+        "url": "https://www.saint-genis-des-fontaines.fr/wp-content/uploads/2025/07/magazine_ete_2025.pdf#page=6",
+        "title": "Magazine municipal, été 2025, p. 11",
+        "publisher": "Commune de Saint-Génis-des-Fontaines",
+        "date": "2025",
+        "locator": "Le magazine présente une distribution en cours parmi les services du CCAS et identifie l’association partenaire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Savin",
+    "code": "38455",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Savin (Isère)",
+    "title": "Colis de Noël de produits locaux pour les aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Saint-Savin",
+    "note": "Le rapport d’orientations budgétaires 2026 cite dans le bilan 2025 les colis de Noël de produits locaux des aînés. Il ne chiffre pas les colis effectivement remis.",
+    "sources": [
+      {
+        "url": "https://www.mairie-st-savin.fr/medias/doc/annexe-delca2026-001-rapport-orientations-budg-taires.pdf#page=2",
+        "title": "Rapport d’orientations budgétaires du CCAS 2026, bilan 2025, p. 2",
+        "publisher": "CCAS de Saint-Savin",
+        "date": "2026-02-11",
+        "locator": "Rubrique « Bilan de l’année 2025 », actions effectivement menées pour les anciens."
+      }
+    ],
+    "canalRecherche": "rapport CCAS"
+  },
+  {
+    "city": "Barbazan-Debat",
+    "code": "65062",
+    "dept": "65",
+    "region": "Occitanie",
+    "org": "CCAS et commune de Barbazan-Debat",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Barbazan-Debat",
+    "note": "Le compte rendu municipal atteste les retraits en mairie fin décembre 2023 et les livraisons à domicile pour les personnes empêchées. Il mentionne spécialités fines, confiseries et vin blanc, sans total de colis.",
+    "sources": [
+      {
+        "url": "https://barbazan-debat.fr/index.php?AN=2023&id=431&page=AFFICHE_ARTICLE",
+        "title": "Distribution des colis de NOEL pour les SENIORS, archive décembre 2023",
+        "publisher": "Commune de Barbazan-Debat",
+        "date": "2023-12",
+        "locator": "L’archive municipale de décembre 2023 décrit des retraits et livraisons réalisés, ainsi que la composition."
+      }
+    ],
+    "canalRecherche": "bilan municipal"
+  },
+  {
+    "city": "Saulxures-sur-Moselotte",
+    "code": "88447",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "CCAS et commune de Saulxures-sur-Moselotte",
+    "title": "Paniers garnis des aînés remis à domicile",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 350,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin 2021 rend compte de plus de 350 colis confectionnés et effectivement distribués à domicile pour remplacer le repas traditionnel annulé en 2020. Le chiffre de 350 est un seuil, pas le total exact.",
+    "sources": [
+      {
+        "url": "https://www.saulxures-sur-moselotte.fr/wp-content/uploads/2021/03/BULLETIN-MUNICIPAL-N55.pdf#page=8",
+        "title": "Bulletin municipal n°55, 2021, p. 8",
+        "publisher": "Commune de Saulxures-sur-Moselotte",
+        "date": "2021",
+        "locator": "Le bilan distingue l’annulation du repas et les paniers effectivement distribués, plus de 350."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Soignolles-en-Brie",
+    "code": "77455",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Soignolles-en-Brie",
+    "title": "Colis de Noël du CCAS",
+    "year": 2020,
+    "family": "festif-solidaire",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans et bénéficiaires du CCAS",
+    "note": "Le bulletin de janvier 2021 confirme les remises de décembre 2020. Le bilan communal 2020–2023 illustre les colis de Noël de ce même CCAS par un panier alimentaire ; la composition détaillée de l’édition 2020 et le nombre de colis ne sont pas donnés.",
+    "sources": [
+      {
+        "url": "https://www.ville-soignollesenbrie.fr/wp-content/uploads/sites/9/2021/11/Bulletin-Municipal-79.pdf#page=4",
+        "title": "Bulletin municipal n°79, janvier 2021, rubrique CCAS",
+        "publisher": "Commune de Soignolles-en-Brie",
+        "date": "2021-01",
+        "locator": "Bilan des remises en décembre 2020 ; présentation du dispositif et photo sur le bilan de mi-mandat 2020–2023 p. 16."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

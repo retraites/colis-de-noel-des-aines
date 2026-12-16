@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Romain-en-Gier",
+    "code": "69236",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commission d’action sociale de Saint-Romain-en-Gier",
+    "title": "Colis de fin d’année remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin de février 2024 confirme que la commission a accueilli les aînés le 14 décembre 2023 pour leur remettre leur colis. Nombre et contenu non précisés. Les participants aux vœux de 2024 sont un public distinct.",
+    "sources": [
+      {
+        "url": "https://saintromainengier.fr/wp-content/uploads/2024/12/Journal-12_0_Fev2024.pdf#page=6",
+        "title": "Bulletin municipal n°12, février 2024",
+        "publisher": "Commune de Saint-Romain-en-Gier",
+        "date": "2023-12-14",
+        "locator": "Page 6, rubrique Colis des aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "La Vieille-Loye",
+    "code": "39559",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de La Vieille-Loye",
+    "title": "Corbeilles de Noël remises aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 38,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le Progrès confirme la remise effective de 38 corbeilles de Noël par le maire et ses adjoints. Le bulletin 2025 p.26 annonçait la tournée du 20 décembre ; le titre du reportage donne le total effectif. La composition n’est pas précisée.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/politique/2025/12/24/les-38-corbeilles-de-noel-ont-ete-distribuees-aux-personnes-de-plus-de-70-ans",
+        "title": "Les 38 corbeilles de Noël ont été distribuées aux personnes de plus de 70 ans",
+        "publisher": "Le Progrès",
+        "date": "2025-12-24",
+        "locator": "Titre, chapeau et légende du reportage du 24 décembre"
+      }
+    ],
+    "canalRecherche": "presse locale recoupée avec le bulletin communal"
+  },
+  {
+    "city": "Dampierre-sur-le-Doubs",
+    "code": "25191",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Dampierre-sur-le-Doubs, conseillers municipaux",
+    "title": "Paniers gourmands remis à domicile aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 38,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin rétrospectif de juin 2026 confirme 38 paniers gourmands effectivement distribués à domicile par les conseillers municipaux le 13 décembre 2025.",
+    "sources": [
+      {
+        "url": "https://www.dampierre-sur-le-doubs.fr/userfiles/Comptes_rendus_du_conseil_municipal/Vivre_a_Dampierre_6.pdf#page=5",
+        "title": "Vivre à Dampierre n°6, juin 2026",
+        "publisher": "Commune de Dampierre-sur-le-Doubs",
+        "date": "2026-06",
+        "locator": "PDF p.5 (p.8 imprimée) : retour sur les 38 colis remis à domicile le 13 décembre 2025."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Camphin-en-Carembault",
+    "code": "59123",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Camphin-en-Carembault, avec le CMEJ et Scrapbidules",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "Le bulletin n°458 confirme la distribution le 17 décembre 2025. Les 350 cartes de vœux fabriquées (p.19) n’établissent pas le total de colis remis. Leur composition n’est pas indiquée.",
+    "sources": [
+      {
+        "url": "https://camphincarembault.fr/images/INFOS%20CAMPHIN%20FINAL%20%20JANVIER%202026%203_compressed.pdf#page=4",
+        "title": "Infos Camphin n°458, février 2026",
+        "publisher": "Commune de Camphin-en-Carembault",
+        "date": "2025-12-17",
+        "locator": "Page 4, Noël à Camphin : mercredi 17 décembre"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Rouvres-les-Bois",
+    "code": "36175",
+    "dept": "36",
+    "region": "Centre-Val de Loire",
+    "org": "Commune et CCAS de Rouvres-les-Bois",
+    "title": "Colis de Noël distribués aux aînés",
+    "year": 2012,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 45,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de 70 ans et plus",
+    "note": "La mairie a publié le 21 janvier 2013 le bilan qui confirme que 45 colis ont été remis un peu avant Noël 2012. Le contenu n’est pas décrit. Ne pas confondre avec l’annonce de 45 préparés en décembre 2015.",
+    "sources": [
+      {
+        "url": "https://mairiederouvreslesbois.blogspot.com/2013/01/distribution-des-colis-aux-personnes.html",
+        "title": "Distribution des colis aux personnes âgées, billet municipal du 21 janvier 2013",
+        "publisher": "Commune de Rouvres-les-Bois",
+        "date": "2013-01-21",
+        "locator": "Bilan rétrospectif des remises peu avant Noël"
+      }
+    ],
+    "canalRecherche": "site municipal (blog)"
+  }
+]

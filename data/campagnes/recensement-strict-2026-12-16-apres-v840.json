@@ -1,0 +1,33 @@
+[
+  {
+    "city": "Fontenoy-sur-Moselle",
+    "code": "54202",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Centre communal d’action sociale de Fontenoy-sur-Moselle",
+    "title": "Colis de Noël de gourmandises lorraines remis aux aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; seuil non indiqué.",
+    "note": "Le bulletin de début 2020 indique que les membres du CCAS ont distribué les colis aux aînés juste avant Noël 2019. Le texte mentionne 26 colis préparés avec des gourmandises lorraines, sans décompte distinct remis ni détail des denrées.",
+    "sources": [
+      {
+        "url": "https://www.fontenoy-sur-moselle.mairie54.fr/UserFiles/282/File/bulletin-municipal/2020/coup-d-oeil-2020.pdf#page=18",
+        "title": "Coup d’œil 2020, Les autres activités du CCAS",
+        "publisher": "Commune de Fontenoy-sur-Moselle",
+        "date": null,
+        "locator": "Page PDF 18, lue visuellement ; bulletin de début 2020 sur les activités de 2019."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

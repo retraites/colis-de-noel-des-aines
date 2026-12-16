@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Montigny-en-Ostrevent",
+    "code": "59414",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Montigny-en-Ostrevent",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 123,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées à domicile",
+    "note": "Le 19 décembre, la commune a remis 123 colis alimentaires à domicile. Les photographies de préparation montrent notamment des paquets de boissons. Les 628 bons d’achat et les 140 colis remis en EHPAD sont distincts et ne sont pas additionnés.",
+    "sources": [
+      {
+        "url": "https://montigny-en-ostrevent.fr/manifestations-2025",
+        "title": "Manifestations 2025",
+        "publisher": "Commune de Montigny-en-Ostrevent",
+        "date": "2025",
+        "locator": "Rubrique « Colis de Noël des Aînés », 19 décembre et deux photos de préparation"
+      }
+    ],
+    "canalRecherche": "reportage municipal"
+  },
+  {
+    "city": "Montigny-en-Ostrevent",
+    "code": "59414",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Montigny-en-Ostrevent",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées à domicile",
+    "note": "Les élus et des bénévoles ont confectionné et distribué les colis le 20 décembre. Les photos de la préparation montrent notamment des boissons et d’autres denrées. Total non indiqué ; distribution en résidence traitée séparément.",
+    "sources": [
+      {
+        "url": "https://montigny-en-ostrevent.fr/manifestations-2024",
+        "title": "Manifestations 2024",
+        "publisher": "Commune de Montigny-en-Ostrevent",
+        "date": "2024",
+        "locator": "Rubrique « Colis de Noël des Aînés », 20 décembre et photos de préparation"
+      }
+    ],
+    "canalRecherche": "reportage municipal"
+  },
+  {
+    "city": "Marennes-Hiers-Brouage",
+    "code": "17219",
+    "dept": "17",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Marennes-Hiers-Brouage",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers éligibles de 75 ans et plus",
+    "note": "Après l’annulation du repas, la commune a remis un panier garni ou une boîte de chocolats à chaque foyer éligible. Aucun total des foyers n’est publié. Les 202 résidents de la maison de retraite ont reçu séparément des chocolats.",
+    "sources": [
+      {
+        "url": "https://www.marenneshiersbrouage.fr/wp-content/uploads/2022/02/Marennes20Janvier2021002.pdf#page=5",
+        "title": "Magazine de Marennes-Hiers-Brouage n°20",
+        "publisher": "Commune de Marennes-Hiers-Brouage",
+        "date": "2021-01",
+        "locator": "Page 5, « Quelques douceurs pour nos aînés »."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Blonville-sur-Mer",
+    "code": "14079",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune et CCAS de Blonville-sur-Mer",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les élus ont remis des colis garnis de produits de l’épicerie fine et de la crèmerie, en remplacement du banquet annulé à Noël 2021. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://api.neopse.com/rest/site/files/download/822521#page=13",
+        "title": "Bulletin municipal n°78",
+        "publisher": "Commune de Blonville-sur-Mer",
+        "date": "2022",
+        "locator": "Page 13, « Distribution des colis des ainés par les élus »."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Ruffec",
+    "code": "16292",
+    "dept": "16",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Ruffec",
+    "title": "Coffrets gourmands des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 253,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 70 ans invitées",
+    "note": "253 coffrets gourmands ont été effectivement remis à la permanence municipale. Ce chiffre est le minimum attesté, non le total final : les retraits tardifs et 85 livraisons demandées ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.mairie-ruffec.fr/wp-content/uploads/2023/05/proces-verbal-19-12-22.pdf#page=16",
+        "title": "Conseil municipal du 19 décembre 2022",
+        "publisher": "Commune de Ruffec",
+        "date": "2022-12-19",
+        "locator": "Page 16, retour sur l’après-midi festif et le retrait des coffrets."
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  }
+]

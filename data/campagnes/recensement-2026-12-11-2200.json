@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Montaud",
+    "code": "34164",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "CCAS de Montaud, en convention avec la Banque alimentaire de l’Hérault",
+    "title": "Colis de l’aide alimentaire du CCAS",
+    "year": 2021,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles de la commune en difficulté, après examen du dossier.",
+    "note": "Le CCAS organise des remises tous les quinze jours à partir de septembre 2021. La mairie le confirme en août 2022 et décrit le retrait des denrées de la Banque alimentaire. Aucun total par année n’est publié.",
+    "sources": [
+      {
+        "url": "https://www.montaud34.fr/2022/08/22/ccas-banque-alimentaire-2/",
+        "title": "CCAS – Banque alimentaire",
+        "publisher": "Commune de Montaud",
+        "date": "2022-08-22",
+        "locator": "Texte municipal rétrospectif : convention et remises bimensuelles à partir de septembre 2021."
+      }
+    ],
+    "canalRecherche": "Site municipal"
+  },
+  {
+    "city": "Sauvian",
+    "code": "34298",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "Bénévoles de la Banque alimentaire, avec le CCAS de Sauvian pour l’accès au dispositif",
+    "title": "Colis de l’aide alimentaire à Sauvian",
+    "year": 2026,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes en difficulté dont le dossier est accepté.",
+    "note": "La Ville confirme la reprise des distributions le 7 septembre 2026. Les bénévoles assurent les remises ; le CCAS accompagne les demandes et participe à leur instruction. Aucun nombre de colis indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ville-sauvian.fr/la-solidarite-reprend-du-service-a-sauvian/",
+        "title": "La solidarité reprend du service à Sauvian",
+        "publisher": "Ville de Sauvian",
+        "date": "2026-09-07",
+        "locator": "Reprise effective le 7 septembre. Le pôle social précise les rôles : https://www.ville-sauvian.fr/pole-social-ccas/"
+      }
+    ],
+    "canalRecherche": "Site municipal"
+  },
+  {
+    "city": "Vénissieux",
+    "code": "69259",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville de Vénissieux",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "La presse locale a observé la distribution de colis garnis par les élus et agents, également proposés aux personnes inscrites aux repas dansants annulés. Le chiffre de 5 000 couvre l’opération alors en cours ; aucun total final n’est présumé.",
+    "sources": [
+      {
+        "url": "https://www.sports-venissians.com/2020/12/les-colis-de-noel-sont-distribues-aux-aines/",
+        "title": "Les colis de Noël sont distribués aux aînés",
+        "publisher": "Actu-Vénissieux / Sports Vénissians",
+        "date": "2020-12-10",
+        "locator": "Compte rendu en cours de distribution et qualification des colis comme garnis."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Peuplingues",
+    "code": "62654",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS de Peuplingues",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2012,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 83,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de la commune",
+    "note": "83 colis remis selon le compte rendu. Des produits gastronomiques et une volaille fermière composent le présent ; les sacs ne sont pas un second décompte de bénéficiaires.",
+    "sources": [
+      {
+        "url": "https://www.fichier-pdf.fr/2012/12/27/nord-littoral-du-27-d-cembre-2012/",
+        "title": "Nord Littoral, 27 décembre 2012, p. 19",
+        "publisher": "Nord Littoral",
+        "date": "2012-12-27",
+        "locator": "Rubrique Peuplingues, Des douceurs pour les fêtes : 83 colis remis, composition détaillée."
+      }
+    ],
+    "canalRecherche": "Archive de presse locale"
+  },
+  {
+    "city": "Guînes",
+    "code": "62397",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "CCAS et ville de Guînes",
+    "title": "Colis alimentaires et festifs de Noël",
+    "year": 2012,
+    "family": "festif-solidaire",
+    "stage": "distribue",
+    "q": 95,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires du RSA et personnes handicapées",
+    "note": "Le bulletin du CCAS rapporte 95 colis effectivement distribués le samedi 22 décembre 2012. Le journal Nord Littoral confirme le total, dans un article différent de celui de Peuplingues.",
+    "sources": [
+      {
+        "url": "https://cities.reseaudescommunes.fr/cities/370/documents/44o52x6s51k4hr.pdf#page=17",
+        "title": "Bulletin municipal de Guînes, rubrique CCAS, p. 17",
+        "publisher": "Ville de Guînes",
+        "date": null,
+        "locator": "Bilan de la distribution du 22 décembre : titre indiquant 95 colis, texte qualifiant le colis d’alimentaire et festif."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal et presse locale"
+  }
+]

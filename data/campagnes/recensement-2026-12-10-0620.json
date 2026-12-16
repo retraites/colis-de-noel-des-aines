@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Barsac",
+    "code": "33030",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Barsac (Gironde)",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 80,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans n’assistant pas au repas",
+    "note": "Le journal municipal de début 2026 relate qu’environ 80 paniers gourmands ont été remis en porte-à-porte à Noël 2025 par les membres du CCAS, distinctement du repas.",
+    "sources": [
+      {
+        "url": "https://www.barsac.fr/wp-content/uploads/2026/01/barsac_jan_fev_mars_2026_WEB.pdf#page=5",
+        "title": "La Vie ensemble, janvier-février-mars 2026",
+        "publisher": "Commune de Barsac",
+        "date": "2026",
+        "locator": "Rubrique « Gâtés pour Noël » : réception effective des paniers, total approximatif et remise à domicile."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Crêts en Belledonne",
+    "code": "38439",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Crêts en Belledonne et CCAS",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune, y compris les personnes en EHPAD",
+    "note": "Le bilan de février 2024 précise que les aînés ont reçu un colis de produits locaux en salle, à domicile ou en établissement. Le nombre remis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.cretsenbelledonne.fr/sites/default/files/journal/EDC24%20web.pdf#page=21",
+        "title": "L’Écho des Crêts n°24, février 2024",
+        "publisher": "Commune de Crêts en Belledonne",
+        "date": "2024",
+        "locator": "Remises décrites au passé ; le dossier de l’édition montre les denrées et bouteilles préparées pour les colis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Denis-d'Anjou",
+    "code": "53210",
+    "dept": "53",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Saint-Denis-d’Anjou",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 177,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "En remplacement du repas annulé durant la crise sanitaire, le CCAS a distribué 177 colis de produits locaux en décembre 2020, dont chocolats, biscuits, jus de pomme, pâtes et rillettes.",
+    "sources": [
+      {
+        "url": "https://www.saintdenisdanjou.com/wp-content/uploads/2021/06/2021_BULLETIN_DIONYSIEN.pdf#page=16",
+        "title": "Bulletin dionysien 2021",
+        "publisher": "Commune de Saint-Denis-d’Anjou",
+        "date": "2021",
+        "locator": "Rubrique « Des colis surprises pour nos aînés » : total remis et liste des produits."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Denis-d'Anjou",
+    "code": "53210",
+    "dept": "53",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Saint-Denis-d’Anjou",
+    "title": "Colis gourmands des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui n’ont pu assister au repas pour raison de santé",
+    "note": "Le bulletin de 2024 confirme que les absents pour raison de santé ont reçu un colis de produits locaux lors de l’édition de 2023. Les 130 convives du repas du 11 novembre ne sont pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/82d595929188734e3ffeb0ec168d1ffa",
+        "title": "Bulletin municipal de Saint-Denis-d’Anjou, 2024",
+        "publisher": "Commune de Saint-Denis-d’Anjou",
+        "date": "2024",
+        "locator": "Dossier municipal CCAS, p. 13 du bilan de l’année 2023 : remise et contenu gourmand."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Trith-Saint-Léger",
+    "code": "59603",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Trith-Saint-Léger",
+    "title": "Colis de Noël des septuagénaires et plus",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Le magazine municipal confirme une distribution en drive de colis de produits salés et sucrés préparés par un ESAT. Il mentionne 706 habitants concernés, sans isoler le nombre de colis. La visite en EHPAD est distincte.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/2021-triscope-trith-saint-leger-2970055",
+        "title": "Triscope n°52, décembre 2020-janvier 2021",
+        "publisher": "Ville de Trith-Saint-Léger",
+        "date": "2021",
+        "locator": "Page 9 du bulletin : distribution effective en plusieurs points, composition des colis et mention des personnes concernées."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

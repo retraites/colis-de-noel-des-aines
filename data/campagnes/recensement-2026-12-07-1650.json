@@ -1,0 +1,188 @@
+[
+  {
+    "city": "Replonges",
+    "code": "01320",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Replonges",
+    "title": "Colis de Noël en EHPAD",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 31,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Replonges résidant en EHPAD.",
+    "note": "L’opération est rattachée à Replonges, même si les établissements sont à Feillens et Saint-Laurent-sur-Saône.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2025/12/14/le-ccas-apporte-des-colis-aux-habitants-en-ehpad",
+        "title": "Le CCAS de Replonges apporte des colis aux habitants en Ehpad",
+        "publisher": "Le Progrès",
+        "date": "2025-12-14",
+        "locator": "Le reportage confirme un colis gourmand reçu par chacune des 31 personnes."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Pouilly-les-Nonains",
+    "code": "42176",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Municipalité de Pouilly-les-Nonains",
+    "title": "Colis de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 75,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2025/12/08/75-colis-de-noel-ont-ete-distribues-aux-seniors-a-l-approche-des-fetes",
+        "title": "75 colis de Noël distribués aux seniors",
+        "publisher": "Le Progrès",
+        "date": "2025-12-08",
+        "locator": "La municipalité a procédé à la distribution de 75 colis le 6 décembre 2025."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Civens",
+    "code": "42065",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Civens",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 160,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "78 colis couples + 82 individuels. Neuf colis encore prévus en maison de retraite non inclus ; 155 convives ne sont pas un compte de colis.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/culture-loisirs/2025/12/10/le-noel-du-ccas-a-rassemble-155-personnes",
+        "title": "Le Noël du CCAS a rassemblé 155 personnes",
+        "publisher": "Le Progrès",
+        "date": "2025-12-10",
+        "locator": "Le compte rendu confirme que 78 colis pour couples et 82 individuels ont été remis."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Monistrol-sur-Loire",
+    "code": "43137",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville de Monistrol-sur-Loire",
+    "title": "Colis de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 570,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus n’ayant pas participé au repas.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2025/12/07/570-colis-remis-aux-aines-de-la-commune",
+        "title": "570 colis remis aux aînés de la commune",
+        "publisher": "Le Progrès",
+        "date": "2025-12-07",
+        "locator": "Le titre donne 570 colis remis ; le texte confirme la remise aux personnes n’ayant pas participé au repas."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Château-Gaillard",
+    "code": "01089",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Château-Gaillard",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 45,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans n’ayant pas participé au repas.",
+    "note": "Les 50 chèques-cadeaux sont distincts et les huit visites en EHPAD ne sont pas ajoutées.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2025/12/14/le-centre-communal-d-action-sociale-a-distribue-45-colis-et-50-cheques-cadeaux-aux-aines",
+        "title": "Le CCAS a distribué 45 colis et 50 chèques-cadeaux",
+        "publisher": "Le Progrès",
+        "date": "2025-12-14",
+        "locator": "Le compte rendu confirme 45 colis gourmands remis le 13 décembre 2025."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Civrieux",
+    "code": "01105",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Civrieux",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 96,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans.",
+    "note": "Les cinq remises en EHPAD font partie du total.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2025/12/23/96-colis-distribues-aux-anciens-de-la-commune",
+        "title": "96 colis distribués aux anciens de la commune",
+        "publisher": "Le Progrès",
+        "date": "2025-12-23",
+        "locator": "Le reportage confirme 96 colis de produits locaux distribués le 20 décembre 2025."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  }
+]

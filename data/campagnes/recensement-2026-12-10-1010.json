@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Baume-les-Dames",
+    "code": "25047",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Baume-les-Dames",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 924,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan municipal du Noël des seniors donne le nombre de colis effectivement distribués, séparément des repas et des coffrets bien-être de l’hôpital. Le magazine municipal n°9 décrit l’opération régulière comme une remise de mets festifs sucrés et salés.",
+    "sources": [
+      {
+        "url": "https://www.baumelesdames.org/assets/files/bld-8-v12-compressed.pdf#page=16",
+        "title": "Baume-les-Dames, le mag n°8 – Bilan 2020–2023 : Noël des seniors",
+        "publisher": "Commune de Baume-les-Dames",
+        "date": null,
+        "locator": "Page 16 : 924 colis distribués en 2020 dans le cadre du Noël des seniors."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Baume-les-Dames",
+    "code": "25047",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Baume-les-Dames",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 612,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan municipal du Noël des seniors donne le nombre de colis effectivement distribués, séparément des repas et des coffrets bien-être de l’hôpital. Le magazine municipal n°9 décrit l’opération régulière comme une remise de mets festifs sucrés et salés.",
+    "sources": [
+      {
+        "url": "https://www.baumelesdames.org/assets/files/bld-8-v12-compressed.pdf#page=16",
+        "title": "Baume-les-Dames, le mag n°8 – Bilan 2020–2023 : Noël des seniors",
+        "publisher": "Commune de Baume-les-Dames",
+        "date": null,
+        "locator": "Page 16 : 612 colis distribués en 2021 dans le cadre du Noël des seniors."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Baume-les-Dames",
+    "code": "25047",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Baume-les-Dames",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 663,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan municipal du Noël des seniors donne le nombre de colis effectivement distribués, séparément des repas et des coffrets bien-être de l’hôpital. Le magazine municipal n°9 décrit l’opération régulière comme une remise de mets festifs sucrés et salés.",
+    "sources": [
+      {
+        "url": "https://www.baumelesdames.org/assets/files/bld-8-v12-compressed.pdf#page=16",
+        "title": "Baume-les-Dames, le mag n°8 – Bilan 2020–2023 : Noël des seniors",
+        "publisher": "Commune de Baume-les-Dames",
+        "date": null,
+        "locator": "Page 16 : 663 colis distribués en 2022 dans le cadre du Noël des seniors."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Baume-les-Dames",
+    "code": "25047",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Baume-les-Dames",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 616,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan municipal du Noël des seniors donne le nombre de colis effectivement distribués, séparément des repas et des coffrets bien-être de l’hôpital. Le magazine municipal n°9 décrit l’opération régulière comme une remise de mets festifs sucrés et salés.",
+    "sources": [
+      {
+        "url": "https://www.baumelesdames.org/assets/files/bld-8-v12-compressed.pdf#page=16",
+        "title": "Baume-les-Dames, le mag n°8 – Bilan 2020–2023 : Noël des seniors",
+        "publisher": "Commune de Baume-les-Dames",
+        "date": null,
+        "locator": "Page 16 : 616 colis distribués en 2023 dans le cadre du Noël des seniors."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Bizonnes",
+    "code": "38046",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Bizonnes",
+    "title": "Colis garnis de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas pu participer au repas communal",
+    "note": "Le bulletin confirme des remises de fin d’année et présente le colis de produits alimentaires. Il ne chiffre pas les colis distribués.",
+    "sources": [
+      {
+        "url": "https://www.bizonnes.fr/wp-content/uploads/sites/13/2025/01/Bulletin-municipal-Bizonnes_2024_compressed.pdf#page=10",
+        "title": "Bulletin municipal de Bizonnes 2024 – Vie municipale, repas des aînés",
+        "publisher": "Commune de Bizonnes",
+        "date": null,
+        "locator": "Page 10 : retour sur les remises et illustration des produits alimentaires du colis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

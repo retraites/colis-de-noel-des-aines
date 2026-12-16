@@ -1,0 +1,102 @@
+[
+  {
+    "city": "Marlieux",
+    "code": "01235",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Marlieux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui ne pouvaient pas se déplacer.",
+    "note": "Le compte rendu du 23 décembre 2018 sur le site municipal atteste que les bénévoles du CCAS ont livré aux aînés empêchés de se déplacer un colis pour agrémenter le repas de Noël. Le contenu exact et le nombre de livraisons ne sont pas donnés.",
+    "sources": [
+      {
+        "url": "https://marlieux.com/recherche/colis",
+        "title": "Archives officielles de Marlieux : Opération « Colis de Noël » par les membres du CCAS",
+        "publisher": "Commune de Marlieux",
+        "date": "2018-12-23",
+        "locator": "Texte municipal sous l’entrée du 23 décembre 2018 : livraison et usage alimentaire explicite."
+      },
+      {
+        "url": "https://marlieux.com/articles/1026",
+        "title": "Opération « Colis de Noël » par les membres du CCAS",
+        "publisher": "Commune de Marlieux",
+        "date": "2018-12-23",
+        "locator": "Fiche datée du compte rendu ; le texte est publié dans l’index municipal."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Jumeauville",
+    "code": "78325",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Jumeauville",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2013,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "Le 21 décembre 2013, la mairie et le CCAS ont remis aux Jumeauvillois de plus de 70 ans des coffrets alimentaires contenant notamment foie gras, canard, préparation au saumon, terrine, dessert et chocolats. Des colis adaptés ont également été portés aux personnes hospitalisées ou résidant en maison de retraite. Le bulletin ne chiffre pas les colis remis.",
+    "sources": [
+      {
+        "url": "https://www.mairie-jumeauville.fr/uploads/pdfs/B.M-N-1-2014.pdf#page=11",
+        "title": "Bulletin municipal de Jumeauville n° 1, 2014 : Le CCAS",
+        "publisher": "Commune de Jumeauville",
+        "date": null,
+        "locator": "PDF et page imprimée 11, rubrique Le CCAS ; original vérifié visuellement."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Morvillars",
+    "code": "90072",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Morvillars",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2013,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "Le reportage du 17 décembre 2013, conservé par la commune, atteste que les habitants de plus de 70 ans ont reçu des colis contenant notamment du foie gras. Le goûter était ouvert aux plus de 65 ans : son public ne permet pas de déduire le nombre de colis. Le reportage ne précise ni le nombre remis ni la date exacte de la distribution.",
+    "sources": [
+      {
+        "url": "https://www.morvillars.fr/illicomag/pages/revue-de-presse--vie-municipale.pdf#page=43",
+        "title": "Déjà Noël pour les anciens, revue de presse municipale de Morvillars",
+        "publisher": "Commune de Morvillars",
+        "date": "2013-12-17",
+        "locator": "Revue de presse, p. 43, article du 17 décembre ; photographies et texte vérifiés visuellement."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  }
+]

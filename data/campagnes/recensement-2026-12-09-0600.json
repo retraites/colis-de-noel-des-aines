@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Châteaurenard",
+    "code": "13027",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Ville de Châteaurenard et CCAS",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Châteaurenard.",
+    "note": "Remises début décembre avec l’appui du conseil des anciens et du conseil municipal des jeunes. Le bulletin ne chiffre pas les colis remis.",
+    "sources": [
+      {
+        "url": "https://www.chateaurenard.com/app/uploads/2022/10/Numero-103.pdf#page=8",
+        "title": "L’Écho des tours n° 103, mars 2022, p. 8",
+        "publisher": "Ville de Châteaurenard",
+        "date": "2022-03",
+        "locator": "Le bulletin confirme la distribution de coffrets gourmands composés de produits régionaux début décembre 2021."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Châteaurenard",
+    "code": "13027",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Ville de Châteaurenard",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1400,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Châteaurenard.",
+    "note": "Le nombre donné par le bulletin ne comprend pas les participants au goûter dansant, présenté séparément.",
+    "sources": [
+      {
+        "url": "https://www.chateaurenard.com/app/uploads/2024/12/EDT-114-BD_compressed.pdf#page=8",
+        "title": "L’Écho des tours n° 114, janvier–mars 2025, p. 8",
+        "publisher": "Ville de Châteaurenard",
+        "date": "2025-01",
+        "locator": "Le bulletin fait état de 1 400 colis avec friandises salées et sucrées distribués par des élus et les conseils de jeunes et de sages."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Champagnac-la-Noaille",
+    "code": "19039",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Ville de Champagnac-la-Noaille",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Champagnac-la-Noaille.",
+    "note": "Le colis contenait des douceurs sucrées et salées régionales et du vin paillé. Il remplaçait le repas de Noël.",
+    "sources": [
+      {
+        "url": "https://champagnac-la-noaille.fr/wp-content/uploads/sites/154/2021/02/bulletin-janvier2021_N14.pdf#page=2",
+        "title": "Bulletin municipal n° 14, janvier 2021, p. 2",
+        "publisher": "Ville de Champagnac-la-Noaille",
+        "date": "2021-01",
+        "locator": "Le bulletin atteste que les aînés ont reçu leur colis en fin d’année 2020, sans total chiffré."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Orgeval",
+    "code": "78466",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Ville et CCAS d’Orgeval (Yvelines)",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Orgeval (Yvelines).",
+    "note": "Les remises des 17 et 18 décembre sont relatées dans les pages consacrées aux fêtes, sans décompte.",
+    "sources": [
+      {
+        "url": "https://www.ville-orgeval.fr/wp-content/uploads/2025/01/MAG_18-JANVIER-2025.pdf#page=12",
+        "title": "Orgeval le Mag’ n° 18, janvier 2025, p. 12",
+        "publisher": "Ville d’Orgeval",
+        "date": "2025-01",
+        "locator": "Le magazine municipal confirme la remise effective des colis gourmands les 17 et 18 décembre 2024."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "La Gaude",
+    "code": "06065",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de La Gaude",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 485,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de La Gaude.",
+    "note": "Le repas de fin d’année du 9 décembre a réuni 72 convives ; le magazine distingue cette participation des 485 colis de mets remis.",
+    "sources": [
+      {
+        "url": "https://www.lagaude.fr/app/uploads/2022/04/Alagauda-mai-2022.pdf#page=8",
+        "title": "Alagauda, mai 2022, p. 8",
+        "publisher": "Ville de La Gaude",
+        "date": "2022-05",
+        "locator": "Le bilan municipal des fêtes confirme 485 colis gourmands offerts, distincts du repas de fin d’année."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

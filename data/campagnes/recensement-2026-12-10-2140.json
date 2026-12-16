@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Quay-Portrieux",
+    "code": "22325",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "CCAS de Saint-Quay-Portrieux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 409,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus",
+    "note": "Le CCAS a remis 102 coffrets pour les couples et 307 pour les personnes seules, soit 409 colis physiques, majoritairement en main propre lors de l’opération de décembre 2024.",
+    "sources": [
+      {
+        "url": "https://www.saintquayportrieux.fr/wp-content/uploads/2025/02/SQPx-fevrier-2025-HD-web.pdf#page=3",
+        "title": "SQPx Mag, février 2025, p. 3",
+        "publisher": "Commune de Saint-Quay-Portrieux",
+        "date": "2025-02",
+        "locator": "Le bilan du goûter du 3 décembre donne les deux chiffres de remises ; nature gourmande corroborée sur la page du CCAS : https://www.saintquayportrieux.fr/centre-communal-daction-sociale-ccas/."
+      }
+    ],
+    "canalRecherche": "Recherche ciblée sur le domaine municipal"
+  },
+  {
+    "city": "Vignoux-sur-Barangeon",
+    "code": "18281",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Vignoux-sur-Barangeon",
+    "title": "Colis alimentaires des aînés",
+    "year": 2008,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne participant pas au repas",
+    "note": "Le 11 décembre 2008, distribution de colis alimentaires pour 144 personnes. Ce chiffre est celui des personnes et non un total distinct de colis. Treize colis de friandises en établissement sont évoqués au futur et non comptés.",
+    "sources": [
+      {
+        "url": "https://www.vignoux.fr/phocadownload/canard/canard19.pdf#page=32",
+        "title": "Le Canard de Vignoux n° 19, décembre 2008, p. 32",
+        "publisher": "Commune de Vignoux-sur-Barangeon",
+        "date": "2008-12",
+        "locator": "Le bulletin indique la date de remise au passé et détaille les produits alimentaires."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Vignoux-sur-Barangeon",
+    "code": "18281",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Vignoux-sur-Barangeon",
+    "title": "Colis alimentaires des aînés",
+    "year": 2009,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans ne participant pas au repas",
+    "note": "Le CCAS a distribué les colis alimentaires le 17 décembre 2009 à la place du repas pour les absents. Nombre non indiqué.",
+    "sources": [
+      {
+        "url": "https://www.vignoux.fr/phocadownload/canard/canard20.pdf#page=35",
+        "title": "Le Canard de Vignoux n° 20, décembre 2009, p. 35",
+        "publisher": "Commune de Vignoux-sur-Barangeon",
+        "date": "2009-12",
+        "locator": "Le bulletin du même mois décrit la distribution et liste les produits, dont du saumon, de la dinde et des chocolats."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Vignoux-sur-Barangeon",
+    "code": "18281",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Vignoux-sur-Barangeon",
+    "title": "Colis alimentaires des aînés",
+    "year": 2005,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans ne participant pas au repas",
+    "note": "Les colis alimentaires ont été remis le 15 décembre 2005 aux personnes absentes au repas des aînés. Les 86 convives du repas ne donnent pas le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.vignoux.fr/phocadownload/canard/canard15.pdf#page=21",
+        "title": "Le Canard de Vignoux n° 15, p. 21",
+        "publisher": "Commune de Vignoux-sur-Barangeon",
+        "date": null,
+        "locator": "La rubrique du CCAS date explicitement la remise à ces personnes et précise la nature alimentaire du colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Salagnon",
+    "code": "38467",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Salagnon",
+    "title": "Colis gourmands des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’au moins 70 ans",
+    "note": "Le 14 décembre 2024, les membres du CCAS ont apporté aux aînés un cadeau gourmand à domicile. Aucun total confirmé.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2024/12/15/les-anciens-de-la-commune-ont-ete-gates",
+        "title": "Les anciens de la commune ont été gâtés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2024-12-15",
+        "locator": "Le compte rendu et sa légende identifient les membres du CCAS et attestent les remises à domicile de cadeaux gourmands le 14 décembre."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

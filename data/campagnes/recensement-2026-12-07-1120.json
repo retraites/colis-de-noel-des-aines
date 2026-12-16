@@ -1,0 +1,219 @@
+[
+  {
+    "city": "Castéra-Verduzan",
+    "code": "32083",
+    "dept": "32",
+    "region": "Occitanie",
+    "org": "Commune de Castéra-Verduzan",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes seules de plus de 75 ans résidant dans la commune.",
+    "note": "Le journal signale un peu plus de 50 personnes visitées, sans décompte distinct des colis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2025/12/31/les-colis-de-noel-ont-ete-distribues-aux-aines-13137867.php",
+        "title": "Les colis de Noël ont été distribués aux aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2025-12-31",
+        "locator": "Le récit identifie l’organisateur, les bénéficiaires et les visites de l’édition 2025."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Biol",
+    "code": "38044",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Biol",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 110,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2025/12/22/110-colis-ont-ete-distribues-aux-aines-de-la-commune-le-samedi-20-decembre",
+        "title": "110 colis distribués aux aînés de Biol",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-22",
+        "locator": "Le titre et la légende établissent la remise du 20 décembre 2025."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Colombe",
+    "code": "38118",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Colombe",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 196,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2025/12/22/196-colis-ont-ete-prepares-et-distribues-aux-aines-de-la-commune",
+        "title": "196 colis préparés et distribués aux aînés de Colombe",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-22",
+        "locator": "Le reportage situe les remises au 20 décembre 2025 et nomme le CCAS."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Tullins",
+    "code": "38517",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et Ville de Tullins",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 70 ans et plus de la commune.",
+    "note": "Le titre annonce 500 paniers et le texte distingue 362 personnes seules et 157 couples ; aucun total exact homogène n’est retenu.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2025/12/14/pour-noel-500-paniers-gourmands-offerts-aux-aines",
+        "title": "Pour Noël, des paniers gourmands offerts aux aînés de Tullins",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-14",
+        "locator": "Distribution décrite en salle des fêtes le 12 décembre 2025."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Charnod",
+    "code": "39111",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Charnod",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Paniers composés de produits locaux.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2025/12/16/les-colis-de-fin-d-annee-ont-ete-distribues-aux-aines-du-village",
+        "title": "Les colis de fin d’année ont été distribués aux aînés du village",
+        "publisher": "Le Progrès",
+        "date": "2025-12-16",
+        "locator": "L’article décrit les remises du 14 décembre 2025 par la municipalité."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Messimy",
+    "code": "69131",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Messimy",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 150,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans.",
+    "note": "Le reportage donne « près de 150 », non un nombre exact.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2025/12/17/150-colis-de-noel-pour-recreer-du-lien-avec-les-aines",
+        "title": "Colis de Noël pour recréer du lien avec les aînés",
+        "publisher": "Le Progrès",
+        "date": "2025-12-17",
+        "locator": "Le reportage confirme la remise effective de colis financés par le CCAS."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Sonnaz",
+    "code": "73288",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Sonnaz",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 80,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2025/12/21/le-centre-communal-d-action-sociale-a-distribue-80-colis-de-noel",
+        "title": "Le Centre communal d’action sociale a distribué 80 colis de Noël",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-21",
+        "locator": "Le titre et le début du reportage attribuent les 80 remises au CCAS de Sonnaz."
+      }
+    ],
+    "canalRecherche": "presse"
+  }
+]

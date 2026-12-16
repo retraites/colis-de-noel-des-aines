@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Miniac-Morvan",
+    "code": "35179",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "CCAS de Miniac-Morvan et élus municipaux",
+    "title": "Coffrets de douceurs de Noël",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Début décembre 2020, le CCAS et les élus ont apporté des coffrets de douceurs. Le bulletin mentionne 317 bénéficiaires, sans décompte séparé des coffrets.",
+    "sources": [
+      {
+        "url": "https://www.miniac-morvan.fr/wp-content/uploads/2025/03/2021-05-bulletin_municipal-miniac-morvan-n84.pdf#page=15",
+        "title": "Bulletin municipal de Miniac-Morvan n° 84, mai 2021",
+        "publisher": "Commune de Miniac-Morvan",
+        "date": "2021-05",
+        "locator": "Retour sur l’édition de décembre 2020 : coffrets de douceurs portés par le CCAS et les élus."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Miniac-Morvan",
+    "code": "35179",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "CCAS de Miniac-Morvan et élus municipaux",
+    "title": "Boîtes de chocolats de Noël",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 25,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes en situation de handicap et personnes en EHPAD",
+    "note": "Le bilan de Noël 2021 confirme 25 boîtes de chocolats offertes. Les 196 personnes qui ont préféré un colis à domicile sont mentionnées séparément ; le contenu de ces colis n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://www.miniac-morvan.fr/wp-content/uploads/2025/03/2022-02-bulletin_municipal-miniac-morvan-n85.pdf#page=17",
+        "title": "Bulletin municipal de Miniac-Morvan n° 85, février 2022",
+        "publisher": "Commune de Miniac-Morvan",
+        "date": "2022-02",
+        "locator": "Le bulletin distingue les 25 boîtes de chocolats offertes des colis livrés à domicile."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Quistinic",
+    "code": "56188",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS de Quistinic et élus municipaux",
+    "title": "Colis de Noël gourmands des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans de la commune",
+    "note": "Après la préparation du vendredi 13 décembre 2024, le CCAS et les élus ont commencé la distribution le week-end suivant. Le panier contenait notamment café, biscuits, miel et chocolats. Le total remis n’est pas indiqué. Les colis préparés pour les maisons de retraite sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.quistinic.fr/wp-content/uploads/2025/01/quistinic-bulletin-decembre2024-bd_compressed.pdf#page=4",
+        "title": "Bulletin municipal de Quistinic, janvier 2025, p. 3",
+        "publisher": "Commune de Quistinic",
+        "date": "2025-01",
+        "locator": "Le bilan communal atteste le début des remises et précise les spécialités contenues dans le colis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Quistinic",
+    "code": "56188",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS de Quistinic et élus municipaux",
+    "title": "Colis gourmands de fin d’année remis à domicile",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans de la commune",
+    "note": "Le CCAS et les élus ont remis des colis gourmands à domicile en décembre 2020. Le bulletin indique 169 colis alloués après inscription, sans bilan distinct du nombre remis. Les produits d’hygiène offerts en établissement ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.quistinic.fr/wp-content/uploads/2023/08/QUISTINIC-BULLETIN-MUNICIPAL-JUILLET-2021.pdf#page=23",
+        "title": "Bulletin municipal de Quistinic, juillet 2021",
+        "publisher": "Commune de Quistinic",
+        "date": "2021-07",
+        "locator": "Le bulletin confirme la distribution effectuée à domicile et décrit les produits alimentaires achetés auprès de commerces locaux."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Solesmes",
+    "code": "72336",
+    "dept": "72",
+    "region": "Pays de la Loire",
+    "org": "Commune de Solesmes (Sarthe) et CCAS",
+    "title": "Paniers gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Des paniers composés de produits locaux ont été remis le mercredi 16 décembre 2020. Aucun nombre de paniers remis n’est isolé dans ce compte rendu.",
+    "sources": [
+      {
+        "url": "https://www.solesmes72.fr/mod_turbolead/upload/file/LDMjanvier2021Lettre%20du%20Maire%20N1%20site.pdf#page=2",
+        "title": "Lettre du maire de Solesmes n° 1, janvier 2021",
+        "publisher": "Commune de Solesmes (Sarthe)",
+        "date": "2021-01",
+        "locator": "Le bulletin communal décrit les paniers de produits locaux effectivement offerts le 16 décembre."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

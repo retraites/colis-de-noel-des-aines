@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Barthélemy-de-Vals",
+    "code": "26295",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Saint-Barthélemy-de-Vals",
+    "title": "Paniers garnis des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 194,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers des personnes de plus de 70 ans",
+    "note": "Le bulletin indique un panier remis à chacun des 194 foyers concernés.",
+    "sources": [
+      {
+        "url": "https://www.saint-barthelemy-de-vals.fr/IMG/pdf/st_barth_no15.pdf#page=8",
+        "title": "St-Barth’Infos n°15, Repas des seniors",
+        "publisher": "Commune de Saint-Barthélemy-de-Vals",
+        "date": "2022-01",
+        "locator": "Le bulletin municipal de janvier 2022 atteste la remise des paniers en remplacement du repas."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Barthélemy-de-Vals",
+    "code": "26295",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Saint-Barthélemy-de-Vals",
+    "title": "Colis de Noël des aînés inscrits",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 87,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans ayant choisi le colis",
+    "note": "87 colis remis en décembre aux inscrits. Le bulletin mentionne séparément 13 colis en EHPAD, non ajoutés à ce décompte.",
+    "sources": [
+      {
+        "url": "https://www.saint-barthelemy-de-vals.fr/IMG/pdf/st_barth_16-2023-1.pdf#page=11",
+        "title": "St-Barth’Infos n°16, Colis de Noël",
+        "publisher": "Commune de Saint-Barthélemy-de-Vals",
+        "date": "2023-01",
+        "locator": "Le bilan municipal indique la distribution des 87 colis et montre leur composition alimentaire."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Champigny-sur-Marne",
+    "code": "94017",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "CCAS de Champigny-sur-Marne",
+    "title": "Distribution de colis gourmands aux retraités",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Retraités bénéficiaires de la distribution du CCAS",
+    "note": "Le bilan indique 1823 bénéficiaires en 2020, sans total distinct de colis remis.",
+    "sources": [
+      {
+        "url": "https://www.champignysurmarne.fr/sites/default/files/media/documents/Bilan%20d%27activit%C3%A9%202023%20-%20CCAS%20de%20la%20Ville%20de%20Champigny-sur-Marne.pdf",
+        "title": "Bilan d’activité 2023 du CCAS, Colis gourmands et banquet",
+        "publisher": "CCAS de Champigny-sur-Marne",
+        "date": null,
+        "locator": "Le bilan rétrospectif des distributions distingue les bénéficiaires des colis gourmands de ceux des ballotins de chocolats."
+      }
+    ],
+    "canalRecherche": "Rapport d’activité du CCAS"
+  },
+  {
+    "city": "Champigny-sur-Marne",
+    "code": "94017",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "CCAS de Champigny-sur-Marne",
+    "title": "Distribution de colis gourmands aux retraités",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Retraités bénéficiaires de la distribution du CCAS",
+    "note": "Le bilan indique 3320 bénéficiaires en 2022, sans total distinct de colis remis.",
+    "sources": [
+      {
+        "url": "https://www.champignysurmarne.fr/sites/default/files/media/documents/Bilan%20d%27activit%C3%A9%202023%20-%20CCAS%20de%20la%20Ville%20de%20Champigny-sur-Marne.pdf",
+        "title": "Bilan d’activité 2023 du CCAS, Colis gourmands et banquet",
+        "publisher": "CCAS de Champigny-sur-Marne",
+        "date": null,
+        "locator": "Le bilan rétrospectif des distributions distingue les bénéficiaires des colis gourmands de ceux des ballotins de chocolats."
+      }
+    ],
+    "canalRecherche": "Rapport d’activité du CCAS"
+  },
+  {
+    "city": "Champigny-sur-Marne",
+    "code": "94017",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "CCAS de Champigny-sur-Marne",
+    "title": "Distribution de colis gourmands aux retraités",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Retraités bénéficiaires de la distribution du CCAS",
+    "note": "Le bilan indique 3388 bénéficiaires en 2023, sans total distinct de colis remis. Il précise que 177 colis ont été livrés à domicile, un sous-total distinct.",
+    "sources": [
+      {
+        "url": "https://www.champignysurmarne.fr/sites/default/files/media/documents/Bilan%20d%27activit%C3%A9%202023%20-%20CCAS%20de%20la%20Ville%20de%20Champigny-sur-Marne.pdf",
+        "title": "Bilan d’activité 2023 du CCAS, Colis gourmands et banquet",
+        "publisher": "CCAS de Champigny-sur-Marne",
+        "date": null,
+        "locator": "Le bilan rétrospectif des distributions distingue les bénéficiaires des colis gourmands de ceux des ballotins de chocolats."
+      }
+    ],
+    "canalRecherche": "Rapport d’activité du CCAS"
+  }
+]

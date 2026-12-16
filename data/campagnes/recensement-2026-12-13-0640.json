@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Vitry-aux-Loges",
+    "code": "45346",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Vitry-aux-Loges",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 75 ans et plus",
+    "note": "Le bulletin rétrospectif indique que les élus et le CCAS ont effectué la distribution de cabas de produits locaux. 163 colis ont été préparés, dont 45 pour les couples et 118 individuels ; aucun pointage final des remises n’est donné. Goûter de 2023 et aide alimentaire courante distincts.",
+    "sources": [
+      {
+        "url": "https://www.vitry-aux-loges.fr/wp-content/uploads/2023/07/bulletin-2023-VITRY_WEB.pdf#page=9",
+        "title": "Bulletin municipal de Vitry-aux-Loges, 2023, p. 16–17",
+        "publisher": "Commune de Vitry-aux-Loges",
+        "date": null,
+        "locator": "Le bulletin rétrospectif décrit une distribution effectuée et distingue les volumes préparés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Coulanges-lès-Nevers",
+    "code": "58088",
+    "dept": "58",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Coulanges-lès-Nevers",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 500,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Lors du bilan financier du 23 février 2021, l’adjointe chiffre à 500 les colis gourmands distribués à la place du repas annulé à cause du Covid pour la saison précédente. Les 187 colis cités en comparaison et les coffrets des résidents d’EHPAD ne sont pas ajoutés.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/67e037a5b2bf5caeb7afb0f2658113d6",
+        "title": "Compte rendu du conseil municipal du 23 février 2021, p. 7–8",
+        "publisher": "Commune de Coulanges-lès-Nevers",
+        "date": null,
+        "locator": "Le compte rendu du conseil donne le total effectif des colis gourmands distribués en remplacement du repas."
+      }
+    ],
+    "canalRecherche": "PV municipal"
+  },
+  {
+    "city": "Lézan",
+    "code": "30147",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "CCAS de Lézan et élus de la commune",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits au repas annulé",
+    "note": "Le CCAS et les élus ont remis des paniers gourmands à Lézan après annulation du repas des aînés prévu en janvier. La remise a lieu le mercredi 5 janvier 2022 d’après le récit contemporain, recoupé avec le bulletin communal de janvier. Pas de total dans les sources.",
+    "sources": [
+      {
+        "url": "https://www.ales.fr/wp-content/uploads/2022/01/journal-ales-agglo-n96-fevrier-2022.pdf#page=17",
+        "title": "Alès Agglo, n° 96, février 2022",
+        "publisher": "Alès Agglomération",
+        "date": null,
+        "locator": "p. 17, Le CCAS a distribué ses colis de Noël"
+      }
+    ],
+    "canalRecherche": "bilan intercommunal"
+  },
+  {
+    "city": "Pradons",
+    "code": "07183",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commission communale des actions sociales de Pradons",
+    "title": "Colis de Noël de produits locaux aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pu participer au repas annuel",
+    "note": "Le compte rendu du 19 janvier 2026 précise que les personnes absentes du repas annuel ont reçu avant Noël 2025 des colis de produits locaux. La quarantaine de convives au repas de Chandolas n’est pas un décompte de colis. Pas de total de remises indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2026/01/19/un-bon-moment-pour-les-aines",
+        "title": "Un bon moment pour les aînés",
+        "publisher": "Le Dauphiné libéré",
+        "date": "2026-01-19",
+        "locator": "Dernier paragraphe : remises avant Noël et produits locaux"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Saint-Pathus",
+    "code": "77430",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Saint-Pathus et association La Passerelle",
+    "title": "Colis de Noël de produits du terroir aux aînés",
+    "year": 2008,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 160,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés réunis lors de la fête du 7 décembre 2008",
+    "note": "Le bulletin compte 160 personnes réunies et précise que chacune a reçu un colis de produits du terroir. La distribution a été assurée par les jeunes de La Passerelle. Le nombre ne porte que sur cette remise.",
+    "sources": [
+      {
+        "url": "https://www.saint-pathus.fr/wp-content/uploads/2021/08/janvier_2009.pdf#page=6",
+        "title": "Le Grand Saint-P@thique, janvier 2009",
+        "publisher": "Commune de Saint-Pathus",
+        "date": null,
+        "locator": "p. 6, Fort rassemblement pour les colis des Anciens"
+      }
+    ],
+    "canalRecherche": "archives municipales"
+  }
+]

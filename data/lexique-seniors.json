@@ -1,0 +1,18 @@
+{
+  "public": "\\b(?:ainee?s?|seniors?|retraitee?s?|anciens(?! combattants?\\b| eleves?\\b| agents?\\b| salaries?\\b| habitants?\\b| employes?\\b| beneficiaires?\\b| elus?\\b)|personnes? (?:[a-z]+ (?:ou|et) )?agees?|bel age|troisieme age|3e(?:me)? age|grand age|doyen(?:ne)?s?|gramoune?s?|matahiapos?|ehpad|maisons? de retraite|residences? autonomie|marpa|octogenaires?|nonagenaires?|centenaires?)\\b",
+  "age": "\\b(?:[6-9][0-9]|10[0-9]) ans\\b",
+  "panier": "\\b(?:colis|paniers?|coffrets?|cabas|corbeilles?|ballotins?|panniyes?|pannies?|(?:sacs?|sachets?|boites?|paquets?|pochettes?) (?:garnis?|garnies?|gourmand[es]*|de (?:chocolats?|friandises|douceurs|confiseries)))\\b",
+  "termesMairies": [
+    "colis",
+    "panier",
+    "coffret",
+    "cabas",
+    "ballotin",
+    "gourmand"
+  ],
+  "horsSujet": "\\b(?:tombolas?|tirage au sort|paniers? (?:a |de )gagner|concours pour gagner|ventes? de (?:colis|paniers|coffrets)|colis (?:suspects?|pieges?|postaux)|coffrets? (?:electriques?|de branchement)|frais de port|chronopost|colissimo|mondial relay|vols? de colis|colis (?:vole[s]?|perdu[s]?|disparait|disparu[s]?)|arnaque[s]? (?:au|aux) colis|paniers? anti inflation|reforme des retraites|basket(?: ball)?|haut du panier|panier de folie|seniors? (?:masculins?|feminins?))\\b",
+  "horsSujetSenior": "\\b(?:anciens combattants|retraites (?:de la gendarmerie|de la police)|(?:equipe|team) (?:creative?|creatif|sportive?)|monegasques?|monaco)\\b",
+  "contexteMairies": "\\b(?:noel|fetes|fin d annee|ccas|cias|alimentaires?|garnis?|gourmands?|gastronomiques?)\\b",
+  "ageExclu": "\\b(?:moins de|moins d|jusqu a|avant) [0-9]+ ans\\b",
+  "nombreAvantColis": "^(?:quarante|trente|cent|mille|sept|dix|six|neuf|vingt) (?:colis|paniers|coffrets|cabas|corbeilles|ballotins)\\b"
+}

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Houdemont",
+    "code": "54265",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "CCAS de Houdemont",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 72 ans et plus n’ayant pas participé au repas",
+    "note": "Le bulletin municipal confirme la distribution de colis aux absents des repas de novembre 2024. Le numéro suivant détaille leur contenu en produits locaux. Le nombre remis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.houdemont.fr/assets/uploads/2025/01/houdemont-actu-27-1.pdf#page=7",
+        "title": "Houdemont Actu n°27, novembre–décembre 2024",
+        "publisher": "Commune de Houdemont",
+        "date": "2024-12",
+        "locator": "Page 7, bilan du CCAS distinct des repas ; composition détaillée au n°28, p.8."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Houdemont",
+    "code": "54265",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "CCAS de Houdemont",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 240,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents du repas ayant retourné le coupon",
+    "note": "Le magazine municipal confirme qu’un colis gourmand a été remis à chaque personne venue le retirer le 13 décembre 2025, soit 240 retraits. Le bulletin décrit notamment des terrines, des biscuits et du chocolat.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/8745214866f4c68aefbe482466a6316e",
+        "title": "Houdemont Actu n°33, novembre–décembre 2025",
+        "publisher": "Commune de Houdemont",
+        "date": "2025-12",
+        "locator": "Page 9, retour sur les 240 retraits et contenu."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Clermont-en-Argonne",
+    "code": "55117",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "CCAS de Clermont-en-Argonne",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du bourg et des communes associées",
+    "note": "L’Est Républicain confirme la distribution organisée par le CCAS et des bénévoles le 19 décembre 2020. Les 120 aînés cités décrivent le public concerné ; aucun décompte séparé des colis remis n’est donné.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/politique/2020/12/25/120",
+        "title": "Le chiffre : 120",
+        "publisher": "L’Est Républicain",
+        "date": "2020-12-25",
+        "locator": "Retour sur la distribution effective et distinction entre public et colis."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Penchard",
+    "code": "77358",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Penchard",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits, nés avant le 31 décembre 1952",
+    "note": "Le bulletin communal confirme la remise du 13 décembre 2025. Les sacs isothermes contenaient des produits pour un repas festif et un bon de 4 euros chez le boulanger-pâtissier ; le nombre de colis remis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.penchard.fr/sites/default/files/2026-01/Le%20Petit%20Penchardais%20-%20D%C3%A9cembre%202025%20-%20%23123-1.pdf#page=7",
+        "title": "Le Petit Penchardais n°123",
+        "publisher": "Commune de Penchard",
+        "date": "2025-12",
+        "locator": "Page 7 : retour de la remise et description du contenu, distinct du concours d’illuminations."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Gérardmer",
+    "code": "88196",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "Ville et CCAS de Gérardmer",
+    "title": "Colis de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus",
+    "note": "Gérardmer Info a constaté les premières remises à la mairie en décembre 2026. Les sacs contenaient des douceurs salées et sucrées. Les 998 colis cités étaient prévus pour la campagne et ne constituent pas un total effectivement remis.",
+    "sources": [
+      {
+        "url": "https://vosgesinfo.fr/gerardmerinfo/2026/12/des-colis-par-millier-pour-les-seniors/",
+        "title": "Des colis par millier pour les seniors !",
+        "publisher": "Gérardmer Info",
+        "date": "2026-12-10",
+        "locator": "Début effectif de la distribution le 9 décembre et contenu ; total remis non communiqué."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

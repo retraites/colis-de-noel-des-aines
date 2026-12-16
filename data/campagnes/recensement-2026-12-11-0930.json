@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Fouesnant",
+    "code": "29058",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Fouesnant et bénévoles",
+    "title": "Distribution régulière de colis alimentaires",
+    "year": 2020,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers bénéficiant de l’aide alimentaire du CCAS",
+    "note": "Le magazine municipal présente la remise du 19 novembre 2020 à Park Ar C’Hastel, où les foyers peuvent retirer des denrées un jeudi sur deux. Les colis sont adaptés aux familles et le total n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://ville-fouesnant.fr/wp-content/uploads/2021/01/Fouesnant-mag-2021-planche.pdf#page=5",
+        "title": "Fouesnant Mag, janvier 2021, p. 5 du PDF",
+        "publisher": "Commune de Fouesnant",
+        "date": "2021-01",
+        "locator": "Le reportage municipal distingue la préparation du matin, la remise et la collecte à d’autres dates."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Soultz-Haut-Rhin",
+    "code": "68315",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "CCAS de Soultz-Haut-Rhin avec le soutien de la commune",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans n’ayant pas participé à la fête de Noël",
+    "note": "Le rapport annuel confirme des livraisons à domicile par le CCAS sur plusieurs jours. Les colis étaient composés de produits alimentaires festifs et locaux ; aucun total n’est indiqué dans la rubrique.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/09b7c223428759acaad1e5892cabb51e",
+        "title": "Rapport d’activité du CCAS 2022, annexe au conseil municipal du 7 juin 2023",
+        "publisher": "CCAS de Soultz-Haut-Rhin",
+        "date": "2023-06-07",
+        "locator": "Le rapport décrit les livraisons et identifie le contenu et l’organisateur."
+      }
+    ],
+    "canalRecherche": "rapport du CCAS"
+  },
+  {
+    "city": "Panazol",
+    "code": "87114",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Panazol",
+    "title": "Colis d’aide alimentaire du CCAS",
+    "year": 2025,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 122,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers accompagnés par l’aide alimentaire du CCAS",
+    "note": "Le conseil municipal du 15 décembre 2025 fait état de 122 colis alimentaires effectivement distribués au cours de l’année. Cette aide sur demande est distincte du colis de Noël des aînés.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/8906ffdceb5489ebf73ac92daa8c8ee0",
+        "title": "Procès-verbal du conseil municipal du 15 décembre 2025, pp. 171–172",
+        "publisher": "Commune de Panazol",
+        "date": "2025-12-15",
+        "locator": "Le procès-verbal distingue explicitement le bilan d’aide alimentaire et les colis festifs."
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Grézieu-la-Varenne",
+    "code": "69094",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Grézieu-la-Varenne",
+    "title": "Colis hebdomadaires d’aide alimentaire",
+    "year": 2025,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers bénéficiant de l’aide alimentaire du CCAS",
+    "note": "En 2025, 15 foyers ont reçu des colis alimentaires hebdomadaires avec l’appui de la Banque alimentaire. Le bulletin ne donne pas le total de colis. Cette aide est distincte des colis gourmands des seniors.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/768190fd528e8c65ca98987e008a1d2a",
+        "title": "Vivre Grézieu, hiver 2025–2026, p. 16",
+        "publisher": "Commune de Grézieu-la-Varenne",
+        "date": "2026",
+        "locator": "La rubrique d’aide alimentaire confirme la remise et distingue les foyers des colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

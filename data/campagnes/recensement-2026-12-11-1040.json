@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Mercuès",
+    "code": "46191",
+    "dept": "46",
+    "region": "Occitanie",
+    "org": "Commune de Mercuès",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 80 ans et plus",
+    "note": "Le bulletin municipal de janvier 2025 rapporte que le maire et deux conseillères municipales ont distribué les colis gourmands avant Noël 2024 aux habitants de 80 ans et plus. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.mercues.fr/fileadmin/documents/Bulletin_65.pdf#page=8",
+        "title": "Bulletin municipal de Mercuès n° 65, p. 8",
+        "publisher": "Commune de Mercuès",
+        "date": "2025-01",
+        "locator": "Le bulletin décrit une distribution effective de colis gourmands avant Noël."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Marsillargues",
+    "code": "34151",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "CCAS de Marsillargues",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 350,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Marsillargues",
+    "note": "La mairie rapporte que plus de 350 seniors ont retiré leur colis gourmand à la salle Jean Moulin le 4 décembre 2026. C’est un seuil dépassé pour ce retrait, pas le total de campagne ; près de 500 personnes étaient inscrites.",
+    "sources": [
+      {
+        "url": "https://communeactu.fr/actus/occitanie/herault/marsillargues/mairie-de-marsillargues/N7M9zTC",
+        "title": "Retour en images : le CCAS fête Noël avec nos seniors",
+        "publisher": "Commune de Marsillargues",
+        "date": "2026-12-04",
+        "locator": "L’annonce et le retour de la mairie authentifient le CCAS organisateur et les remises effectives."
+      }
+    ],
+    "canalRecherche": "publication municipale sur Comm’une Actu"
+  },
+  {
+    "city": "Fleury-la-Forêt",
+    "code": "27245",
+    "dept": "27",
+    "region": "Normandie",
+    "org": "Commune de Fleury-la-Forêt et Les Amis de Fleury",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 65 ans",
+    "note": "La gazette municipale relate la remise du 20 décembre 2025 de colis de produits artisanaux financés par la commune et confectionnés par l’épicerie Les Talents de nos Terroirs, qui prépare des paniers garnis. Environ 70 personnes étaient visées par l’action, pas nécessairement 70 colis remis.",
+    "sources": [
+      {
+        "url": "https://communes.cdcla.fr/app/uploads/sites/8/2026/01/Gazette6-V16-site-internet.pdf#page=18",
+        "title": "Gazette de Fleury-la-Forêt n° 6, p. 16 (p. 18 du PDF)",
+        "publisher": "Commune de Fleury-la-Forêt",
+        "date": "2026-01",
+        "locator": "Le bulletin acte les remises et le nom du préparateur ; sa fiche Au rendez-vous des Normands confirme son activité de paniers garnis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Cannes",
+    "code": "06029",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Ville et CCAS de Cannes",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés cannois de condition modeste et bénéficiaires du maintien à domicile",
+    "note": "Le magazine municipal relate les colis gourmands remis lors du repas du 15 décembre 2022 et distribués aussi aux bénéficiaires du maintien à domicile qui n’ont pu venir. Les résidents absents des établissements ont reçu des coffrets de friandises, mentionnés à part. Aucun total consolidé de colis n’est publié.",
+    "sources": [
+      {
+        "url": "https://www.cannes.com/_resource/Documents/Mairie/Espace%20com/Cannesoleil/Archives%20Cannesoleil/Cannesoleil%20-%20Ann%C3%A9e%202023/N%C2%B0233%20-%20Janvier%202023.pdf?download=true#page=39",
+        "title": "Cannes Soleil n° 233, janvier 2023, p. 39",
+        "publisher": "Ville de Cannes",
+        "date": "2023-01",
+        "locator": "Le bulletin précise l’année, l’organisateur et la remise effective sur plusieurs canaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bavay",
+    "code": "59053",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS de Bavay, avec le Département du Nord et les producteurs locaux",
+    "title": "Paniers solidaires de produits locaux",
+    "year": 2021,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires de l’action solidaire à Bavay",
+    "note": "Le magazine municipal rend compte d’une deuxième distribution de paniers solidaires tenue à Bavay le 21 avril 2021 en partenariat avec le Département du Nord et des producteurs locaux, après une première distribution non datée dans le passage. Pas de total dans la source.",
+    "sources": [
+      {
+        "url": "https://www.bavay-la-romaine.fr/ad_attachment/bulletin_municipal/Mag_64.pdf#page=15",
+        "title": "Bavay Mag n° 64, rubrique CCAS, p. 15",
+        "publisher": "Commune de Bavay",
+        "date": "2021",
+        "locator": "Le bilan du CCAS rapporte une distribution effectivement organisée et identifie les partenaires locaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

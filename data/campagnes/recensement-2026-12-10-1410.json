@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Nogent-l'Artaud",
+    "code": "02555",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS de Nogent-l’Artaud",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus, seuls ou en couple.",
+    "note": "Le bulletin fait état de la remise de colis individuels ou pour couples, notamment garnis de produits de la ferme de Trélou-sur-Marne, de miel, de chocolats et de biscuits. Il ne chiffre pas les colis remis.",
+    "sources": [
+      {
+        "url": "https://www.nogent-lartaud.fr/IMG/pdf/bm0_2022.pdf",
+        "title": "Bulletin municipal de Nogent-l’Artaud, rétrospective 2022",
+        "publisher": "Commune de Nogent-l’Artaud",
+        "date": null,
+        "locator": "Rubrique CCAS, Le colis de nos aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Millery",
+    "code": "21413",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Millery (Côte-d’Or)",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis plutôt que le repas.",
+    "note": "Le procès-verbal municipal confirme la remise à domicile de colis gourmands en décembre 2022, avec le concours de deux sociétés de chasse. Le repas avait lieu à Pont-et-Massène mais c’est une opération de Millery.",
+    "sources": [
+      {
+        "url": "https://www.millery21.fr/wp-content/uploads/2023/01/07-CR-CM-22.12.2022.pdf#page=4",
+        "title": "Compte rendu du conseil municipal du 22 décembre 2022",
+        "publisher": "Commune de Millery (Côte-d’Or)",
+        "date": "2022-12-22",
+        "locator": "Fêtes de fin d’année"
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Millery",
+    "code": "21413",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Millery (Côte-d’Or)",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis plutôt que le repas.",
+    "note": "Le bulletin confirme la remise d’un colis gourmand aux habitants qui l’avaient préféré au repas du 11 décembre 2019. La société de chasse de Millery a contribué. Le nombre de colis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.millery21.fr/wp-content/uploads/2020/01/Maquette-Gazette-n%C2%B0-12-12-PAGES-basse-definition.pdf#page=4",
+        "title": "La Gazette de Millery, n° 12, décembre 2019",
+        "publisher": "Commune de Millery (Côte-d’Or)",
+        "date": null,
+        "locator": "Fêtes et manifestations 2019"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Estillac",
+    "code": "47091",
+    "dept": "47",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS et commune d’Estillac",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus.",
+    "note": "Le reportage présente des colis alimentaires remis en mairie et décrit les produits, dont du foie gras, des terrines, des gâteaux et du chocolat. Les 190 colis sont annoncés pour l’ensemble de la campagne, pas attestés comme tous remis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2020/12/24/estillac-190-colis-a-destination-des-aines-9275972.php",
+        "title": "Estillac : 190 colis à destination des aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2020-12-24",
+        "locator": "Légende de la remise en mairie et composition des colis"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Saint-Jacques-des-Blats",
+    "code": "15192",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Jacques-des-Blats",
+    "title": "Corbeilles gourmandes des vœux aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bulletin de mai 2022 relate la remise à domicile de corbeilles de produits locaux lors des vœux, en remplacement du repas annuel. Les corbeilles mises de côté en mairie pour les absents ne sont pas assimilées à des remises confirmées.",
+    "sources": [
+      {
+        "url": "https://www.saint-jacques-des-blats.fr/images/Bulletin%20Municipal/Miroir%20des%20Blats%20-%20Mai%202022.pdf#page=2",
+        "title": "Miroir des Blats, n° 005, mai 2022",
+        "publisher": "Commune de Saint-Jacques-des-Blats",
+        "date": null,
+        "locator": "Mot de la commune, corbeilles remises à domicile"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

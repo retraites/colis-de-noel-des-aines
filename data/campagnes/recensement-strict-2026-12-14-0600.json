@@ -1,0 +1,133 @@
+[
+  {
+    "city": "Caro",
+    "code": "56035",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "Commune et CCAS de Caro",
+    "title": "Colis alimentaires de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune, personnes seules ou en couple.",
+    "note": "À Noël 2020, la commune a remplacé le repas traditionnel par une distribution à domicile de colis préparés avec les produits de la pâtisserie locale Amandélice et de Super U. Le compte rendu rétrospectif distingue 41 couples et 101 personnes seules ; il ne donne pas explicitement un nombre de colis remis. Les propositions chiffrées pour 2021 ne sont pas un bilan.",
+    "sources": [
+      {
+        "url": "https://data.megalis.bretagne.bzh/OpenData/215600354/Deliberation/2021/125336/3a126fc2b1658010260820049e2932b10b1e89c6fc7f67cd7192c5bdaa5bf1d8.pdf#page=1",
+        "title": "Caro, délibération 2021/09/12 du 29 septembre 2021 — Colis de Noël des aînés",
+        "publisher": "Commune de Caro",
+        "date": "2021-09-29",
+        "locator": "P. 1 : bilan de la confection et de la distribution à domicile en 2020, avant la décision distincte de reconduire en 2021."
+      },
+      {
+        "url": "https://caro.bzh/wp-content/uploads/sites/404/2025/02/Lettre-2023-2.pdf#page=1",
+        "title": "Caro, feuille n° 4, octobre 2023 — « Merci Amandelice »",
+        "publisher": "Commune de Caro",
+        "date": null,
+        "locator": "P. 1 : activité locale de fabrication de gâteaux, sans détail des produits de Noël 2020."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Fresnes-sur-Marne",
+    "code": "77196",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Fresnes-sur-Marne",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 70,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 67 ans.",
+    "note": "La commune atteste la remise de 70 colis gourmands aux seniors le 16 décembre 2023, accompagnés d’un pot de miel issu des ruches communales.",
+    "sources": [
+      {
+        "url": "https://www.fresnes-sur-marne.fr/actualites/415/remise-des-jolis-paniers-gourmands-pour-agrementer-les-fetes-des-seniors.html",
+        "title": "Remise des jolis paniers gourmands pour agrémenter les fêtes des seniors",
+        "publisher": "Commune de Fresnes-sur-Marne",
+        "date": null,
+        "locator": "Article municipal de décembre 2023, remise du samedi 16, décompte et composition."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Courtenay",
+    "code": "38135",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Courtenay et municipalité",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune qui ne pouvaient pas venir au repas de fin d’année.",
+    "note": "Le CCAS indique dans son bilan 2016 que les aînés absents du repas des fêtes ont reçu des colis gourmands. Les colis personnalisés aux personnes hospitalisées, dont la composition n’est pas donnée, sont distincts et ne sont pas inclus ; aucun total alimentaire n’est publié.",
+    "sources": [
+      {
+        "url": "https://www.courtenay38.fr/medias/files/bulletin-municipal-courtenay-2017-bdef-ilovepdf-compressed.pdf#page=8",
+        "title": "Bulletin municipal de Courtenay n° 32, décembre 2016 — Bilan du CCAS",
+        "publisher": "Commune de Courtenay",
+        "date": null,
+        "locator": "P. 9 imprimée, p. 8 du fichier, « Bilan 2016 », rubrique fêtes de fin d’année."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Morigny-Champigny",
+    "code": "91433",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Morigny-Champigny",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 68 ans et résidents morignacois en maison de retraite.",
+    "note": "Le bulletin de janvier 2015 revient sur les fêtes de décembre 2014. Les résidents morignacois en maison de retraite ont reçu un colis de friandises. Le bulletin mentionne aussi 416 habitants ayant choisi le colis gourmand plutôt que le repas, sans préciser un total de colis effectivement remis ni si les colis de friandises font partie de ce nombre.",
+    "sources": [
+      {
+        "url": "https://www.morignychampigny.fr/images/stories/decouvrirlaville/bulletinmunicipal/JournalMORIGNY_Janvier2015.pdf#page=8",
+        "title": "Magazine d’informations municipales n° 1, janvier 2015 — Repas de Noël et colis gourmands",
+        "publisher": "Commune de Morigny-Champigny",
+        "date": null,
+        "locator": "P. imprimée 15, p. 8 du PDF : article « Repas de Noël et colis gourmands », document et page contrôlés."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

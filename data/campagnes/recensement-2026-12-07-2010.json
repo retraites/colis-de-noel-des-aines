@@ -1,0 +1,343 @@
+[
+  {
+    "city": "Pierrefeu",
+    "code": "06097",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Pierrefeu",
+    "title": "Colis de Noël à Pierrefeu",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires communaux",
+    "note": "Le bulletin des Alpes-Maritimes confirme la distribution de colis accompagnés de cartes des enfants. Quantité non indiquée.",
+    "sources": [
+      {
+        "url": "https://www.pierrefeu-06.fr/wp-content/uploads/2026/02/BM-69-01-2026.pdf#page=13",
+        "title": "Peirafuec no 69, janvier 2026, p. 13",
+        "publisher": "Commune de Pierrefeu",
+        "date": "2026-01",
+        "locator": "Le bulletin revient sur les colis distribués pendant les fêtes et les cartes du périscolaire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Pierrefeu-du-Var",
+    "code": "83091",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Pierrefeu-du-Var",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 486,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés bénéficiaires",
+    "note": "224 colis individuels et 262 colis pour couples remis, soit 486 colis et non le nombre de bénéficiaires.",
+    "sources": [
+      {
+        "url": "https://www.pierrefeu-du-var.fr/colis-de-noel-diplomes-de-mariage/",
+        "title": "Colis de Noël et diplômes de mariage",
+        "publisher": "Ville de Pierrefeu-du-Var",
+        "date": "2025-11-25",
+        "locator": "La ville distingue deux catégories de colis effectivement distribués à la salle des Tonneaux."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Drap",
+    "code": "06054",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Drap",
+    "title": "Colis de Noël des aînés de Drap",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits",
+    "note": "Remise à l’Espace Jean Ferrat ou livraison à domicile ; le repas a été annulé. Quantité non renseignée.",
+    "sources": [
+      {
+        "url": "https://www.ville-drap.fr/wp-content/uploads/2016/01/jddn51-janvier-mars-2021-site.pdf#page=2",
+        "title": "Journal de Drap no 51, janvier–mars 2021",
+        "publisher": "Commune de Drap",
+        "date": "2021-01",
+        "locator": "Le bulletin revient sur la remise de Noël et confirme que tous les inscrits ont reçu leur colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Marzy",
+    "code": "58160",
+    "dept": "58",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Marzy",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Marzy",
+    "note": "La photo et sa légende concernent les colis 2022 et non l’annonce de 2023. Quantité inconnue.",
+    "sources": [
+      {
+        "url": "https://www.marzy.fr/wp-content/uploads/2023/12/5056_2023100323-BD-1.pdf#page=12",
+        "title": "Magazine municipal de Marzy 2023, p. 12",
+        "publisher": "Commune de Marzy",
+        "date": "2023",
+        "locator": "Le bulletin documente la distribution des colis de fin d’année 2022."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Marly",
+    "code": "59383",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS et ville de Marly",
+    "title": "Colis de Noël des aînés de Marly",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1700,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits",
+    "note": "Distribution début décembre 2025 à la mairie, dans deux quartiers et en EHPAD. La une et le titre indiquent des colis distribués, pas uniquement préparés.",
+    "sources": [
+      {
+        "url": "https://www.marly.fr/images/PP_89_hiver_2026_-_au_06_02_2026_-_EN_PLANCHES_DONT_TOUCH_-_Copie.pdf#page=5",
+        "title": "Le Petit Plus no 89, hiver 2026, p. 8–9",
+        "publisher": "Ville de Marly (Nord)",
+        "date": "2026-02",
+        "locator": "Le bilan municipal annonce 1 700 colis remis, composés de onze produits locaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Coulanges-lès-Nevers",
+    "code": "58088",
+    "dept": "58",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Coulanges-lès-Nevers",
+    "title": "Colis de Noël à Coulanges-lès-Nevers",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 490,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires du CCAS",
+    "note": "Effectif du bilan rétrospectif du CCAS ; distinct des programmes et secours évoqués dans la même séance.",
+    "sources": [
+      {
+        "url": "https://www.coulanges-les-nevers.fr/wp-content/uploads/2023/06/CR-communicable-13_02_2023.pdf#page=2",
+        "title": "Point sur le bilan financier des colis de Noël, 13 février 2023",
+        "publisher": "CCAS de Coulanges-lès-Nevers",
+        "date": "2023-02-13",
+        "locator": "Le compte rendu dresse le bilan de trois distributions et dénombre 490 colis en 2020."
+      }
+    ],
+    "canalRecherche": "procès-verbal du CCAS"
+  },
+  {
+    "city": "Coulanges-lès-Nevers",
+    "code": "58088",
+    "dept": "58",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Coulanges-lès-Nevers",
+    "title": "Colis de Noël à Coulanges-lès-Nevers",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 530,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires du CCAS",
+    "note": "Effectif du bilan rétrospectif du CCAS ; distinct des programmes et secours évoqués dans la même séance.",
+    "sources": [
+      {
+        "url": "https://www.coulanges-les-nevers.fr/wp-content/uploads/2023/06/CR-communicable-13_02_2023.pdf#page=2",
+        "title": "Point sur le bilan financier des colis de Noël, 13 février 2023",
+        "publisher": "CCAS de Coulanges-lès-Nevers",
+        "date": "2023-02-13",
+        "locator": "Le compte rendu dresse le bilan de trois distributions et dénombre 530 colis en 2021."
+      }
+    ],
+    "canalRecherche": "procès-verbal du CCAS"
+  },
+  {
+    "city": "Coulanges-lès-Nevers",
+    "code": "58088",
+    "dept": "58",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Coulanges-lès-Nevers",
+    "title": "Colis de Noël à Coulanges-lès-Nevers",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 561,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires du CCAS",
+    "note": "Effectif du bilan rétrospectif du CCAS ; distinct des programmes et secours évoqués dans la même séance.",
+    "sources": [
+      {
+        "url": "https://www.coulanges-les-nevers.fr/wp-content/uploads/2023/06/CR-communicable-13_02_2023.pdf#page=2",
+        "title": "Point sur le bilan financier des colis de Noël, 13 février 2023",
+        "publisher": "CCAS de Coulanges-lès-Nevers",
+        "date": "2023-02-13",
+        "locator": "Le compte rendu dresse le bilan de trois distributions et dénombre 561 colis en 2022."
+      }
+    ],
+    "canalRecherche": "procès-verbal du CCAS"
+  },
+  {
+    "city": "Tourrette-Levens",
+    "code": "06147",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Tourrette-Levens",
+    "title": "Colis de Noël des séniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans",
+    "note": "Remises les 11 et 14 décembre en salle des mariages. Les 480 colis correspondent à la préparation ; le total final remis n’est pas établi.",
+    "sources": [
+      {
+        "url": "https://www.tourrette-levens.fr/480-colis-de-noel-pour-les-seniors/",
+        "title": "480 colis de Noël pour les séniors",
+        "publisher": "Commune de Tourrette-Levens",
+        "date": "2024-12-27",
+        "locator": "Le bilan communal décrit les remises et le contenu local des colis."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Tourrette-Levens",
+    "code": "06147",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS et commune de Tourrette-Levens",
+    "title": "Colis de Noël des séniors",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 450,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 71 ans",
+    "note": "Tournées à domicile par quartiers ; environ 450 paniers préparés et distribués.",
+    "sources": [
+      {
+        "url": "https://www.tourrette-levens.fr/des-colis-de-noel-pour-les-seniors/",
+        "title": "Des colis de Noël, pour les séniors",
+        "publisher": "Commune de Tourrette-Levens",
+        "date": "2020-12-08",
+        "locator": "La commune confirme environ 450 paniers distribués."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Saint-Martin-du-Var",
+    "code": "06126",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS et commune de Saint-Martin-du-Var",
+    "title": "Paniers de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 260,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans",
+    "note": "Tournée à domicile le week-end précédant Noël 2022, attestée par un article publié en janvier 2023.",
+    "sources": [
+      {
+        "url": "https://www.saintmartinduvar.fr/distribution-des-paniers-de-noel-a-nos-aines/",
+        "title": "Distribution des paniers de Noël à nos aînés",
+        "publisher": "Commune de Saint-Martin-du-Var",
+        "date": "2023-01-06",
+        "locator": "Le bilan communal confirme que 260 colis garnis ont été distribués au domicile."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

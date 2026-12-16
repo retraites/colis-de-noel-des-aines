@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Cany-Barville",
+    "code": "76159",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune et CCAS de Cany-Barville",
+    "title": "Colis de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "Le bulletin de janvier 2019 atteste la remise des colis de Noël et décrit la sélection de produits alimentaires chez les commerçants locaux : vin, biscuits et chocolat notamment. Aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://www.cany-barville.fr/images/gazette/2019-01-GAZETTE-DE-CANY-BARVILLE-HS-SPECIAL-NOEL.pdf#page=6",
+        "title": "La Gazette de Cany-Barville, hors-série janvier 2019",
+        "publisher": "Ville de Cany-Barville",
+        "date": "2019-01",
+        "locator": "p. 6 — Un colis bien garni"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Cany-Barville",
+    "code": "76159",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune de Cany-Barville",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 70 ans et plus",
+    "note": "Plus de 300 colis de produits du commerce local ont été offerts. Le bulletin décrit notamment les visites des élus aux personnes isolées. Le total exact n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.cany-barville.fr/images/gazette/2021-01_La-Gazette-de-Cany-Barville-HS-special-voeux-2021.pdf#page=7",
+        "title": "La Gazette de Cany-Barville, hors-série Vœux 2021",
+        "publisher": "Ville de Cany-Barville",
+        "date": "2021-01",
+        "locator": "p. 7 — Des colis pour réchauffer les cœurs"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "La Genétouze",
+    "code": "85098",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "CCAS de La Genétouze",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 107,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus, à domicile ou en EHPAD",
+    "note": "Le CCAS a distribué 107 colis la première quinzaine de décembre. Ils contenaient notamment des sablés, du jus de pomme et du miel.",
+    "sources": [
+      {
+        "url": "https://www.lagenetouze.fr/ad_attachment/Lettre_infos/LETTRE_INFOS_0419.pdf#page=2",
+        "title": "Informations municipales, avril 2019",
+        "publisher": "Commune de La Genétouze",
+        "date": "2019-04",
+        "locator": "p. 2 — Des colis de Noël pour les aînés très appréciés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "La Genétouze",
+    "code": "85098",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "CCAS de La Genétouze",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus, à domicile ou en établissement",
+    "note": "Le bulletin confirme la distribution de coffrets de Noël garnis, notamment de gâteaux de la pâtisserie locale et de miel. Pas de total isolé.",
+    "sources": [
+      {
+        "url": "https://www.lagenetouze.fr/ad_attachment/BM/BULL_0620.pdf#page=10",
+        "title": "Bulletin municipal de juin 2020",
+        "publisher": "Commune de La Genétouze",
+        "date": "2020-06",
+        "locator": "p. 10 — Un colis de Noël toujours bien apprécié"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Couleuvre",
+    "code": "03087",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Couleuvre",
+    "title": "Colis de douceurs de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas",
+    "note": "Le bulletin municipal confirme que les aînés absents du repas du 21 novembre 2024 ont reçu un colis de douceurs avant Noël. Le total de colis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.couleuvre-troncais.fr/wp-content/uploads/2025/02/Bulletin_Couleuvre_2025_WEB_compressed-1.pdf#page=57",
+        "title": "Bulletin municipal de Couleuvre, janvier 2025",
+        "publisher": "Commune de Couleuvre",
+        "date": "2025-01",
+        "locator": "p. 57 — CCAS : La solidarité plus que jamais"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

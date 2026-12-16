@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Mottier",
+    "code": "38267",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS du Mottier",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus",
+    "note": "Le reportage confirme les remises du 13 décembre. Le conseil municipal avait relevé 70 colis préparés par la boucherie du village, pas un nombre effectivement remis.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2024/12/18/des-colis-remis-aux-seniors",
+        "title": "Des colis remis aux seniors",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2024-12-18",
+        "locator": "L’archive de l’éditeur confirme les remises ; le PV du 12 décembre 2024 précise l’origine alimentaire : https://politique.pappers.fr/commune/document/3177f492be1fdb43350e74f4d671f227"
+      }
+    ],
+    "canalRecherche": "presse locale et PV municipal"
+  },
+  {
+    "city": "Vandoncourt",
+    "code": "25586",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Vandoncourt",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Des élus, le CCAS et le foyer de jeunes ont effectué des remises de paniers garnis à domicile. Le chiffre de 146 apparaît dans un intertitre mais le passage permettant de fixer le total après la tournée n’est pas lisible. Le repas de 112 convives est distinct.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2022/12/19/les-aines-du-village-ont-ete-gates-pour-noel",
+        "title": "Les aînés du village ont été gâtés pour Noël",
+        "publisher": "L’Est Républicain",
+        "date": "2022-12-19",
+        "locator": "Légende de la livraison à domicile par l’équipe et rubrique des paniers garnis ; ne pas compter les convives."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Longuyon",
+    "code": "54322",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Longuyon",
+    "title": "Colis de Noël garnis pour les aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1040,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants nés avant le 31 décembre 1953 et personnes titulaires d’une carte MDPH à plus de 80 %",
+    "note": "La chronique municipale du 8 janvier 2016 fait le bilan de 1 040 colis garnis de produits festifs remis quelques jours avant les fêtes de fin 2015. Le goûter des anciens en janvier est une autre opération.",
+    "sources": [
+      {
+        "url": "https://www.paperzz.com/doc/5420685/chronique-longuyonnaise",
+        "title": "Chronique longuyonnaise n° 91, p. 1",
+        "publisher": "Commune de Longuyon",
+        "date": "2016-01-08",
+        "locator": "Première page du bulletin communal, rubrique Quoi de neuf à Longuyon : quantité effectivement distribuée."
+      }
+    ],
+    "canalRecherche": "bulletin municipal (copie publique)"
+  },
+  {
+    "city": "Oigney",
+    "code": "70392",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune d’Oigney",
+    "title": "Colis de Noël au miel pour les aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le reportage de décembre atteste la remise de colis de Noël qui contenaient du miel. Les neuf habitants cités décrivent le public concerné ; pas de total distinct des colis.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/politique/2020/12/30/les-aines-chouchoutes",
+        "title": "Les aînés chouchoutés",
+        "publisher": "L’Est Républicain",
+        "date": "2020-12-30",
+        "locator": "Récit de la remise par les conseillers et le maire, avec mention du miel."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Oigney",
+    "code": "70392",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune d’Oigney",
+    "title": "Colis de fin d’année de l’épicerie pour les aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 6,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Les élus ont remis un colis confectionné par une épicerie à chacune des six personnes visitées pour les fêtes 2021. L’article est publié début janvier 2022.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2022/01/06/distribution-des-colis-de-fin-d-annee",
+        "title": "Distribution des colis de fin d’année",
+        "publisher": "L’Est Républicain",
+        "date": "2022-01-06",
+        "locator": "Le reportage indique que six personnes ont reçu, chacune, un colis de l’épicerie de Jussey."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

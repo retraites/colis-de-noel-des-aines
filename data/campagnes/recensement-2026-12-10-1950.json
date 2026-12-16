@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Étienne-du-Bois",
+    "code": "01350",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Saint-Étienne-du-Bois",
+    "title": "Colis de Noël de produits locaux pour les aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune de l’Ain",
+    "note": "La remise a eu lieu le 14 décembre en mairie. La presse fait état de 157 colis offerts et de 160 repas, deux opérations distinctes. Le total de retraits effectifs n’est pas détaillé dans le passage accessible.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2024/12/14/cette-annee-157-colis-et-160-repas-ont-ete-offerts-aux-aines-pour-les-fetes",
+        "title": "Cette année, 157 colis et 160 repas ont été offerts aux aînés pour les fêtes",
+        "publisher": "Le Progrès",
+        "date": "2024-12-14",
+        "locator": "L’article distingue colis, repas et produits locaux, à la remise du 14 décembre."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Feurs",
+    "code": "42094",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Feurs",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 941,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de plus de 70 ans résidant à Feurs depuis plus d’un an et inscrites au CCAS",
+    "note": "Le bulletin municipal confirme 941 colis distribués, dont 275 pour des couples et 666 pour des personnes seules. Il décrit notamment le café, le foie gras, les tartinables et les chocolats. Les 177 résidents d’EHPAD mentionnés pour un autre assortiment ne sont pas ajoutés.",
+    "sources": [
+      {
+        "url": "https://www.feurs.org/images/Petit-Forezien/PF_2023/Petit%20Forezien_361.pdf#page=9",
+        "title": "Le Petit Forézien n°361",
+        "publisher": "Commune de Feurs",
+        "date": "2023-03",
+        "locator": "CCAS, 941 colis de Noël distribués ; l’article distingue les envois aux résidents d’EHPAD."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Laurent-la-Conche",
+    "code": "42251",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Saint-Laurent-la-Conche",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 51,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés d’au moins 70 ans",
+    "note": "Les conseillers municipaux et les membres du CCAS ont distribué 51 paniers garnis de produits locaux aux aînés. Le repas d’octobre, partagé avec des aînés de Marclopt, est une opération distincte.",
+    "sources": [
+      {
+        "url": "https://www.terredauphinoise.fr/media/pdl/pages%20statiques/le_fil_des_com/2023/Le_fil_des_communes-2023_12_22.pdf#page=5",
+        "title": "Paysans de la Loire, Le fil des communes, 22 décembre 2023",
+        "publisher": "Paysans de la Loire",
+        "date": "2023-12-22",
+        "locator": "Pays de Feurs, p. 20 : 51 colis de Noël distribués aux aînés."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Verrières-en-Forez",
+    "code": "42328",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Verrières-en-Forez",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 121,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 70 ans",
+    "note": "Le CCAS a livré à domicile 121 colis de Noël composés de produits sucrés locaux. Les onze boîtes de chocolats mentionnées pour les résidents de maisons de retraite ne sont pas ajoutées.",
+    "sources": [
+      {
+        "url": "https://www.terredauphinoise.fr/media/pdl/pages%20statiques/le_fil_des_com/2023/Le_fil_des_communes-2023_12_22.pdf",
+        "title": "Paysans de la Loire, Le fil des communes, 22 décembre 2023",
+        "publisher": "Paysans de la Loire",
+        "date": "2023-12-22",
+        "locator": "Pays de Montbrison, p. 23 : Le CCAS a distribué 121 colis de Noël."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "La Courneuve",
+    "code": "93027",
+    "dept": "93",
+    "region": "Île-de-France",
+    "org": "Ville de La Courneuve",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Retraités courneuviens de plus de 62 ans concernés par le dispositif",
+    "note": "Des retraits et remises sont confirmés en décembre. Le panier contient notamment un plat de pintade, de la confiture et du jus de fruits. Le chiffre d’environ 1 300 est également présenté comme celui des bénéficiaires concernés ; le nombre final de colis remis n’est pas isolé.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2026/12/10/les-colis-de-noel-pour-les-seniors-de-la-courneuve-ne-contiennent-plus-de-bouteilles-dalcool-le-maire-lfi-aly-diouara-les-a-supprimees-13695560.php",
+        "title": "Les colis de Noël des seniors de La Courneuve, décembre 2026",
+        "publisher": "La Dépêche du Midi",
+        "date": "2026-12-10",
+        "locator": "L’article atteste que des habitants ont déjà reçu le panier ; Le Parisien du 8 décembre documente le contenu et l’ordre de grandeur des bénéficiaires."
+      }
+    ],
+    "canalRecherche": "presse"
+  }
+]

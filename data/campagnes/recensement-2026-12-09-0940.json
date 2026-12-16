@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Filain",
+    "code": "70234",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Filain",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 7,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus qui ne participent pas au repas",
+    "note": "Le bilan confirme sept colis de produits locaux remis à douze personnes avant Noël. Le repas de janvier est distinct.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/5446/2025/petit_filanois_2025.pdf#page=6",
+        "title": "Le Petit Filanois 2025, Les actions de fin d’année",
+        "publisher": "Commune de Filain",
+        "date": "2025-01",
+        "locator": "Page 6, Le colis des aînés : quantité distribuée et nombre distinct de bénéficiaires."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Sainte-Hélène",
+    "code": "56220",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "Commune et CCAS de Sainte-Hélène (Morbihan)",
+    "title": "Colis gourmands pour les aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 20,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés empêchés d’assister au repas",
+    "note": "Le bulletin indique une vingtaine de colis gourmands distribués aux absents du repas du 17 octobre 2021. Les six colis bien-être livrés en EHPAD sont exclus.",
+    "sources": [
+      {
+        "url": "https://saintehelenesurmer.bzh/wp-content/uploads/2022/01/BAT_Ste_Helene_BullMuni_janvier2022_OK-1-compresse%CC%81.pdf#page=8",
+        "title": "Bulletin municipal hiver 2021–2022, Repas des aînés",
+        "publisher": "Commune de Sainte-Hélène",
+        "date": "2022-01",
+        "locator": "Rubrique santé-solidarité, repas et deux types de colis distingués."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Presles-en-Brie",
+    "code": "77377",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS et conseil municipal de Presles-en-Brie",
+    "title": "Colis gastronomiques de Noël",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin relate la distribution lors des festivités du 7 décembre 2024. Il ne chiffre pas les colis remis.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/2013814e2f8b4a4d2fa16b1fb64d6146",
+        "title": "Presles Infos no 34, Le marché de Noël",
+        "publisher": "Commune de Presles-en-Brie",
+        "date": "2025-01",
+        "locator": "Récit du 7 décembre, remise de colis par les élus et le CCAS."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal (copie indexée)"
+  },
+  {
+    "city": "Vallet",
+    "code": "44212",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Commune de Vallet",
+    "title": "Colis gourmands aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés empêchés d’assister au repas et résidents de l’EHPAD",
+    "note": "Le bulletin revient sur les remises du 15 décembre 2023 ; le conseil municipal des enfants a participé à celle en établissement. Aucun total annoncé.",
+    "sources": [
+      {
+        "url": "https://www.vallet.fr/wp-content/uploads/2018/08/Vallet_info_fevrier_mars_2024_bq.pdf#page=3",
+        "title": "Vallet Info, février–mars 2024, Remise des colis",
+        "publisher": "Commune de Vallet",
+        "date": "2024-02",
+        "locator": "Retour en images, article du 15 décembre."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Le Vernet",
+    "code": "03306",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS du Vernet (Allier)",
+    "title": "Colis gourmands des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas",
+    "note": "Le bulletin de janvier 2022 confirme les remises de fin 2021 aux aînés absents du repas. Quantité non indiquée.",
+    "sources": [
+      {
+        "url": "https://www.levernet.fr/uploads/document_page/levernet_62cc18ce9ad0everneriaud_janvier_2022-97.pdf#page=1",
+        "title": "Le Vernériaud, janvier 2022",
+        "publisher": "Commune du Vernet",
+        "date": "2022-01",
+        "locator": "Page 1, bilan de fin d’année et distribution par le CCAS."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

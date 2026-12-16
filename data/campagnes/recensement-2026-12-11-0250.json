@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Chéreng",
+    "code": "59146",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Mairie de Chéreng",
+    "title": "Colis de Noël des aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin indique 200 colis remis lors du goûter des aînés du 8 décembre 2015. Les absents ont reçu leur colis à domicile le 12 décembre, sans chiffre séparé. Le total de l’opération n’est donc pas connu.",
+    "sources": [
+      {
+        "url": "https://www.mairie-chereng.fr/media/bulletin-municipal-janvier-2016.pdf#page=4",
+        "title": "Vivre à Chéreng, janvier 2016",
+        "publisher": "Commune de Chéreng",
+        "date": null,
+        "locator": "Page imprimée 6, rubrique « Goûter des Aînés », 200 remises et deuxième tournée"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Gallardon",
+    "code": "28168",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Gallardon",
+    "title": "Colis de l’aide alimentaire du CCAS",
+    "year": 2016,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 36,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes accompagnées par le CCAS",
+    "note": "Le comparatif du bilan communal atteste 36 colis de produits secs distribués en 2016. Les 16 bons alimentaires et les commandes de colis de Noël sont des décomptes distincts.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/19597d7d0cca35fa2f5ada2f3c38ef57",
+        "title": "Bulletin municipal 2018, bilan du CCAS",
+        "publisher": "Commune de Gallardon",
+        "date": null,
+        "locator": "Page 16, rubrique « Les aides alimentaires », chiffre 2016 entre parenthèses"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Sainte-Marie-des-Champs",
+    "code": "76610",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS de Sainte-Marie-des-Champs",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 330,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne participant pas au repas",
+    "note": "Le bulletin du CCAS rapporte 330 colis distribués aux personnes n’ayant pas participé au repas du 7 décembre 2024. Une photo du coffret ouvert montre des produits alimentaires. Le discours des vœux de janvier 2025 confirme indépendamment le décompte et l’année.",
+    "sources": [
+      {
+        "url": "https://www.saintemariedeschamps.fr/wp-content/uploads/2025/07/BULLETIN-N%C2%B09-de-2025-.pdf#page=32",
+        "title": "Le Lien samaritain n°9, bulletin municipal 2025",
+        "publisher": "Commune de Sainte-Marie-des-Champs",
+        "date": null,
+        "locator": "Page 32, bilan des 330 remises et photo du colis ; vœux municipaux 2025 en recoupement"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Florent-sur-Cher",
+    "code": "18207",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Saint-Florent-sur-Cher",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 217,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 78 ans et habitants de plus de 68 ans en situation de handicap, sur demande",
+    "note": "Deux bulletins communaux attestent 217 colis gourmands remis en 2024. Le magazine de janvier donne le chiffre des colis ; les 240 convives du repas sont comptés séparément.",
+    "sources": [
+      {
+        "url": "https://www.ville-saint-florent-sur-cher.fr/images/Leflorentais/2025/Florentais_janvier_2025.pdf#page=6",
+        "title": "Le Florentais, janvier 2025",
+        "publisher": "Commune de Saint-Florent-sur-Cher",
+        "date": null,
+        "locator": "Page 6, compte rendu des remises ; année confirmée dans le numéro de février 2025"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Boissise-le-Roi",
+    "code": "77040",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Boissise-le-Roi",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 300,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin indique plus de 300 colis gourmands effectivement distribués par le CCAS en mairie et à la salle de la Sellerie les 10 et 11 décembre 2021. Le nombre exact n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.mairie-boissise-le-roi.fr/wp-content/uploads/2021/12/Bulletin-N%C2%B07-janvier-2022.pdf#page=25",
+        "title": "Bulletin municipal n°7, janvier 2022",
+        "publisher": "Commune de Boissise-le-Roi",
+        "date": null,
+        "locator": "Page 25, rubrique « Les colis de Noël »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

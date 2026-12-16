@@ -1,0 +1,164 @@
+[
+  {
+    "city": "Corlay",
+    "code": "22047",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune de Corlay",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans",
+    "note": "La mairie confirme que la distribution avait commencé le 24 décembre. 110 colis avaient été préparés, sans total final des remises.",
+    "sources": [
+      {
+        "url": "https://station.illiwap.com/en/public/22047/actu/les-colis-de-noel-sont-en-cours-de-distribution-par-les-elus",
+        "title": "Les colis de Noël sont en cours de distribution par les élus",
+        "publisher": "Mairie de Corlay",
+        "date": "2025-12-24",
+        "locator": "La publication officielle rend compte de la distribution en cours et décrit les douceurs."
+      }
+    ],
+    "canalRecherche": "Publication municipale"
+  },
+  {
+    "city": "Sarrians",
+    "code": "84122",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Sarrians",
+    "title": "Colis gourmand de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Quantité non publiée.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/edition-vaucluse/2019/12/08/un-colis-gourmand-de-noel-pour-les-seniors",
+        "title": "Un colis gourmand de Noël pour les seniors",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2019-12-08",
+        "locator": "Le titre et la légende publique confirment le colis gourmand offert par le CCAS."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Saint-Égrève",
+    "code": "38382",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Saint-Égrève",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans inscrits",
+    "note": "Le bilan confirme les remises à domicile. Aucun total final n’est indiqué dans le bulletin.",
+    "sources": [
+      {
+        "url": "https://www.saint-egreve.fr/fileadmin/Journaux/2022/ST-EGREVE-LE_JOURNAL-285-Janvier2022.pdf#page=5",
+        "title": "Saint-Égrève Le Journal n° 285",
+        "publisher": "Ville de Saint-Égrève",
+        "date": "2022-01",
+        "locator": "Page 5, « Distribution » : le bulletin de janvier 2022 confirme les remises de mets effectuées en décembre 2021."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel"
+  },
+  {
+    "city": "Saint-Égrève",
+    "code": "38382",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Saint-Égrève",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant demandé le colis de Noël",
+    "note": "Les livraisons à domicile par les élus ont eu lieu du 12 au 22 décembre ; quantité non publiée.",
+    "sources": [
+      {
+        "url": "https://www.saint-egreve.fr/fileadmin/Journaux/2025/st-egreve%E2%80%A2318_01.pdf",
+        "title": "Saint-Égrève Le Journal n° 318",
+        "publisher": "Ville de Saint-Égrève",
+        "date": "2025-01",
+        "locator": "Rubriques « À table ! » et « Un autre regard sur les colis de Noël » : distribution et nature alimentaire."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel"
+  },
+  {
+    "city": "Le Cheylas",
+    "code": "38100",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS du Cheylas",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 66 ans et plus selon le CCAS",
+    "note": "La presse indique plus de 400 colis remis le 20 décembre, sans total exact.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2025/12/22/remise-des-colis-de-noel-aux-aines-plus-de-400-colis-distribues",
+        "title": "Remise des colis de Noël aux aînés : plus de 400 colis distribués",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-22",
+        "locator": "Le compte rendu confirme le retrait en mairie ; la page du CCAS décrit les produits à déguster pendant les fêtes."
+      },
+      {
+        "url": "https://ville-le-cheylas.fr/ccasrepas.php",
+        "title": "Repas des seniors et colis de Noël",
+        "publisher": "Commune du Cheylas",
+        "date": null,
+        "locator": "La page du CCAS décrit le colis de produits à déguster pendant les fêtes."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

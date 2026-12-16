@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Fargues-Saint-Hilaire",
+    "code": "33165",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Fargues-Saint-Hilaire",
+    "title": "Colis de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans",
+    "note": "Le bulletin indique que les colis alimentaires ont été distribués à compter du 22 décembre 2019 par le CCAS. Le volume total n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.fargues-saint-hilaire.fr/images/publications/VDEF_1er_sem_2020.pdf#page=13",
+        "title": "Bulletin municipal du premier semestre 2020",
+        "publisher": "Commune de Fargues-Saint-Hilaire",
+        "date": null,
+        "locator": "p. 13, « Les colis de fin d’année »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Pluneret",
+    "code": "56176",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS de Pluneret",
+    "title": "Colis alimentaires de secours",
+    "year": 2025,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 12,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Ménages en situation d’urgence",
+    "note": "Le rapport d’orientations budgétaires atteste 12 colis de secours distribués en 2025. Les 18 foyers suivis par l’aide alimentaire régulière ne sont pas un nombre de colis et ne s’ajoutent pas à ce total.",
+    "sources": [
+      {
+        "url": "https://data.megalis.bretagne.bzh/OpenData/265601559/Deliberation/2026/1028328/8f2cb69fb00d9f0a63f1ad99bcf68a75c54bcac35254aeae8470f4f8720be783.pdf#page=2",
+        "title": "Orientations budgétaires du CCAS, 19 février 2026",
+        "publisher": "CCAS de Pluneret",
+        "date": "2026-02-19",
+        "locator": "p. 2, « Aides alimentaires »"
+      }
+    ],
+    "canalRecherche": "rapport CCAS via Mégalis Bretagne"
+  },
+  {
+    "city": "Saint-Jean-des-Vignes",
+    "code": "69212",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Jean-des-Vignes",
+    "title": "Colis de Noël aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin situe la préparation à la conserverie Nos Cousins le 15 décembre et la distribution le 21 décembre 2024. Les élus municipaux et les jeunes élus ont assuré les remises ; le total n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.saintjeandesvignes.fr/wp-content/uploads/2026/03/4COM2026-PDF-BASSE-DEF-01122025.pdf#page=20",
+        "title": "Bulletin municipal 2026",
+        "publisher": "Commune de Saint-Jean-des-Vignes",
+        "date": null,
+        "locator": "p. 20, « Préparation et distribution des colis de Noël »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Beaumont-lès-Valence",
+    "code": "26037",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Beaumont-lès-Valence",
+    "title": "Colis d’aide alimentaire",
+    "year": 2022,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Ménages bénéficiaires de l’aide alimentaire",
+    "note": "Le CCAS indique une remise par quinzaine aux ménages éligibles, avec l’appui de la Banque alimentaire d’Ardèche-Drôme. Le nombre annuel de colis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.beaumontlesvalence.fr/files/Documents/Bulletin%20Municipaux/L%27%C3%A9cho%20Beaumontois%204.pdf#page=13",
+        "title": "L’Écho beaumontois n°4 (juin 2022)",
+        "publisher": "Commune de Beaumont-lès-Valence",
+        "date": null,
+        "locator": "p. 13, rubrique Banque alimentaire"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Beaumont-lès-Valence",
+    "code": "26037",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Beaumont-lès-Valence",
+    "title": "Colis d’aide alimentaire",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles bénéficiaires de l’aide alimentaire",
+    "note": "Le bilan du semestre rapporte une distribution tous les quinze jours ; les bénévoles récupèrent les denrées puis préparent les colis pour les familles. Pas de total annuel.",
+    "sources": [
+      {
+        "url": "https://www.beaumontlesvalence.fr/files/Documents/Bulletin%20Municipaux/L%27%C3%A9cho%20Beaumontois%208.pdf#page=12",
+        "title": "L’Écho beaumontois n°8 (juin 2024)",
+        "publisher": "Commune de Beaumont-lès-Valence",
+        "date": null,
+        "locator": "p. 12, rubrique « La Banque alimentaire »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

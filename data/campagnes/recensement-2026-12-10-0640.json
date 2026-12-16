@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Les Allues",
+    "code": "73015",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS des Allues",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune, à domicile ou en établissement",
+    "note": "En décembre 2022, plus de 160 paniers garnis ont été livrés par le CCAS. Le bilan ne donne pas le total exact.",
+    "sources": [
+      {
+        "url": "https://www.mairiedesallues.fr/wp-content/uploads/2023/06/lesallues-magazine-printemps2023.pdf#page=3",
+        "title": "À cœur ouvert, été 2023, rétrospective",
+        "publisher": "Commune des Allues",
+        "date": "2023",
+        "locator": "Le bilan de Noël 2022 rapporte les livraisons réalisées et donne une borne basse."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Denis",
+    "code": "97411",
+    "dept": "974",
+    "region": "La Réunion",
+    "org": "Ville et CCAS de Saint-Denis (La Réunion)",
+    "title": "Colis alimentaires remis à la Colline après le cyclone Garance",
+    "year": 2025,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 90,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants sinistrés du quartier de la Colline, Bas de la Rivière",
+    "note": "Les équipes municipales ont distribué 90 colis alimentaires après la levée de l’alerte, avec de l’eau en plus. Le bilan concerne cette opération d’urgence dans le quartier, distincte du programme de 2024.",
+    "sources": [
+      {
+        "url": "https://imazpress.com/zoom/saint-denis-mobilisation-pour-assurer-la-securite-des-habitants-es-de-la-colline",
+        "title": "Saint-Denis : mobilisation pour les habitants de la Colline",
+        "publisher": "Imaz Press Réunion",
+        "date": "2025-03-19",
+        "locator": "Le compte rendu attribue explicitement les 90 remises d’urgence aux équipes municipales avec le CCAS sur place."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Moigny-sur-École",
+    "code": "91408",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "CCAS de Moigny-sur-École",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2012,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus, y compris les personnes en maison de retraite",
+    "note": "Le bulletin de janvier 2013 rapporte au moins 100 colis gourmands distribués en décembre 2012. Il ne précise pas le total exact.",
+    "sources": [
+      {
+        "url": "https://www.moigny-sur-ecole.com/wp-content/uploads/2021/03/Bulletin-municipal-35.pdf#page=27",
+        "title": "Bulletin municipal n°35, janvier 2013",
+        "publisher": "Commune de Moigny-sur-École",
+        "date": "2013",
+        "locator": "Bilan de décembre : remise des boîtes gastronomiques par le CCAS, avec borne de quantité."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Moigny-sur-École",
+    "code": "91408",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "CCAS et élus de Moigny-sur-École",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus inscrits",
+    "note": "La page municipale présente les remises par les élus et le CCAS et identifie spécifiquement la distribution de Noël 2020. Le total n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.moigny-sur-ecole.com/vivre-a-moigny-2/seniors/profiter-de-la-vie/",
+        "title": "Profiter de la vie, rubrique Colis de Noël",
+        "publisher": "Commune de Moigny-sur-École",
+        "date": null,
+        "locator": "La page municipale documente l’opération et identifie deux illustrations comme distribution de Noël 2020."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Péronnas",
+    "code": "01289",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Péronnas",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ayant choisi le colis gourmand",
+    "note": "Le bulletin municipal de mars 2025 confirme des remises en fin d’année 2024. Le taux de participation annoncé pour le banquet, les colis gourmands et les coffrets bien-être en EHPAD est combiné : aucun nombre de colis gourmands ne peut en être déduit.",
+    "sources": [
+      {
+        "url": "https://www.peronnas.fr/cms_viewFile.php?idtf=42727&path=FLASH-n-160-mars-2025.pdf#page=20",
+        "title": "Péronnas Flash n°160, mars 2025",
+        "publisher": "Ville de Péronnas",
+        "date": "2025",
+        "locator": "Le bilan du CCAS distingue les personnes qui ont reçu un colis gourmand des convives et des coffrets bien-être."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

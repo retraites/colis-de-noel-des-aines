@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Rouvroy",
+    "code": "62724",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Rouvroy",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 900,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Près de 900 colis de fin d’année ont été offerts par la municipalité au cours de tournées de trois semaines, par les élus et des bénévoles.",
+    "sources": [
+      {
+        "url": "https://ville-rouvroy62.fr/download/file/14256?key=stoIibRm%2FxbCOxAQqwXaKw%3D%3D#page=4",
+        "title": "Rouvroy Mag n° 59, décembre 2025, p. 4–5",
+        "publisher": "Commune de Rouvroy",
+        "date": "2025-12",
+        "locator": "Le bilan indique le nombre approximatif de remises et la photo légendée de la page suivante montre notamment boisson, chocolats et conserves."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Plouay",
+    "code": "56166",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS de Plouay et Banque alimentaire du Morbihan",
+    "title": "Colis alimentaires du CCAS",
+    "year": 2018,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 285,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes dans le besoin",
+    "note": "Le CCAS indique avoir distribué 285 colis alimentaires en 2018, en partenariat avec la Banque alimentaire du Morbihan.",
+    "sources": [
+      {
+        "url": "https://www.plouay.fr/wp-content/uploads/2024/10/1563865377bim58.pdf#page=12",
+        "title": "Bulletin municipal de Plouay n° 58, rubrique Aides matérielles",
+        "publisher": "Commune de Plouay",
+        "date": "2019",
+        "locator": "Le bilan du CCAS précise l’année, le nombre de colis remis et le partenaire."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Beauvais",
+    "code": "60057",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Beauvais",
+    "title": "Colis alimentaires de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 7414,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors beauvaisiens",
+    "note": "7 414 colis alimentaires remis, dont 597 livrés à domicile par le CCAS. Le retrait principal se faisait à l’Elispace.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/31195501addb6e5124cfae1b32b7fc4e",
+        "title": "Rapport municipal, bilan 2021, rubrique Lutte contre l’isolement des personnes âgées",
+        "publisher": "Commune de Beauvais",
+        "date": "2023-04",
+        "locator": "Le document distingue les colis de fin d’année effectivement remis à l’Elispace et à domicile."
+      }
+    ],
+    "canalRecherche": "Rapport municipal"
+  },
+  {
+    "city": "Coignières",
+    "code": "78168",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS de Coignières",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 80 ans ne pouvant pas assister au banquet",
+    "note": "Des paniers garnis ont été distribués le 10 décembre. La source ne précise pas le nombre de paniers.",
+    "sources": [
+      {
+        "url": "https://www.coignieres.fr/app/uploads/2025/07/Rapport-dactivite-CCAS-2024-.pdf#page=33",
+        "title": "Rapport d’activités 2024 du CCAS, p. 33",
+        "publisher": "CCAS de Coignières",
+        "date": "2025",
+        "locator": "Le rapport annuel confirme la date de remise, le caractère gourmand des paniers et le public visé."
+      }
+    ],
+    "canalRecherche": "Rapport municipal"
+  },
+  {
+    "city": "Corbie",
+    "code": "80212",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS de Corbie",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 590,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le 14 décembre 2022, les élus et agents ont remis 590 paniers dans les quartiers de La Neuville, d’Étampes et du Centre-Ville.",
+    "sources": [
+      {
+        "url": "https://www.mairie-corbie.fr/wp-content/uploads/2023/02/CORBIE-Mag_126_-WEB-.pdf#page=4",
+        "title": "Corbie Mag n° 126, février 2023, p. 4",
+        "publisher": "Commune de Corbie",
+        "date": "2023-02",
+        "locator": "Le bilan municipal donne la date de remise ainsi que le total des 590 colis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

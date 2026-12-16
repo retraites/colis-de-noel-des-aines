@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Mèze",
+    "code": "34157",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "Commune de Mèze",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Mézois de plus de 65 ans",
+    "note": "La Ville confirme la distribution de coffrets de produits du terroir à la salle de la République. Près de 1 000 bénéficiaires étaient attendus ; ce n’est pas un décompte de coffrets effectivement retirés.",
+    "sources": [
+      {
+        "url": "https://www.ville-meze.fr/fetes-de-fin-dannee-les-colis-de-noel-en-cours-de-distribution/",
+        "title": "Fêtes de fin d’année : les colis de Noël en cours de distribution",
+        "publisher": "Ville de Mèze",
+        "date": "2026-12-07",
+        "locator": "Retour municipal sur la première journée de remises et le contenu du coffret."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Roquefort-la-Bédoule",
+    "code": "13085",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Roquefort-la-Bédoule",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "Le bulletin municipal de février 2024 revient sur les remises de Noël 2023 au Foyer des Anciens. Il ne chiffre pas les colis remis.",
+    "sources": [
+      {
+        "url": "https://www.roquefort-labedoule.fr/_9/upload/journal-municipal/Bulletin-N-12-Roquefort-La-Bedoule.pdf#page=7",
+        "title": "Le Trait d’Union n°12 – Distribution des colis au Foyer des Anciens",
+        "publisher": "Commune de Roquefort-la-Bédoule",
+        "date": null,
+        "locator": "Page 7 : le bulletin confirme les remises de colis gourmands organisées par le CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Biozat",
+    "code": "03030",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commission communale d’action sociale de Biozat",
+    "title": "Colis de friandises de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 14,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Quatorze personnes ont reçu chacune un colis de friandises. Les 49 foyers qui ont bénéficié d’un bon d’achat sont comptés séparément dans le bulletin.",
+    "sources": [
+      {
+        "url": "https://commune-biozat.fr/wp-content/uploads/sites/64/2018/01/BULLETIN-N%C2%B036-JANVIER-2021.pdf#page=9",
+        "title": "Bulletin municipal n°36 – Action sociale : pas de repas des aînés en 2020",
+        "publisher": "Commune de Biozat",
+        "date": null,
+        "locator": "Le bulletin de janvier 2021 dresse le bilan de 2020 et distingue les colis des bons d’achat."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Biozat",
+    "code": "03030",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commission communale d’action sociale de Biozat",
+    "title": "Colis de friandises de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 15,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Une quinzaine de personnes ont reçu un colis de friandises. Les 57 bons de Noël sont une aide distincte, non comptée ici.",
+    "sources": [
+      {
+        "url": "https://commune-biozat.fr/wp-content/uploads/sites/64/2018/01/BM-N%C2%B038-1-JANVIER-2022.pdf#page=10",
+        "title": "Bulletin municipal n°38 – Bons et Colis de Noël pour nos aînés",
+        "publisher": "Commune de Biozat",
+        "date": null,
+        "locator": "Page 10 : le bulletin de janvier 2022 confirme la remise d’un colis par personne pour une quinzaine de bénéficiaires."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Biozat",
+    "code": "03030",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commission communale d’action sociale de Biozat",
+    "title": "Colis de friandises de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan cite environ 60 bénéficiaires au total, bons d’achat et colis de friandises confondus. Le nombre de colis remis n’est pas isolé.",
+    "sources": [
+      {
+        "url": "https://commune-biozat.fr/wp-content/uploads/sites/64/2018/01/BM-N%C2%B042-1-JANVIER-2024.pdf#page=7",
+        "title": "Bulletin municipal n°42 – La Commission d’action sociale n’oublie pas les aînés de la commune",
+        "publisher": "Commune de Biozat",
+        "date": null,
+        "locator": "Page 7 : bilan publié en janvier 2024 des bons de Noël et colis de friandises."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

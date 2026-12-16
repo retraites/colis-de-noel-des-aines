@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Romain-de-Colbosc",
+    "code": "76647",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune de Saint-Romain-de-Colbosc",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 720,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le magazine municipal de mai 2021 fait état de 720 colis confectionnés et distribués pour Noël 2020, avec des produits majoritairement normands achetés auprès de commerces locaux. Les remises par les agents hospitaliers ne donnent pas de sous-total distinct.",
+    "sources": [
+      {
+        "url": "https://www.stromain76.fr/sites/default/files/media/downloads/st-romain-mag-23-mel.pdf#page=23",
+        "title": "Saint Rô mag n°23, mai 2021, p. 23",
+        "publisher": "Commune de Saint-Romain-de-Colbosc",
+        "date": "2021-05",
+        "locator": "Rubrique « Noël de nos aînés » : 720 colis confectionnés et distribués."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Romain-de-Colbosc",
+    "code": "76647",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune de Saint-Romain-de-Colbosc",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 750,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Dans son bilan de l’année 2023, le bulletin indique 750 colis gourmands effectivement distribués, composés avec les commerçants locaux.",
+    "sources": [
+      {
+        "url": "https://www.stromain76.fr/sites/default/files/media/downloads/st_romain_de_colbosc_bm_2024.pdf#page=11",
+        "title": "Bulletin municipal 2024, rubrique Noël des aînés, p. 11",
+        "publisher": "Commune de Saint-Romain-de-Colbosc",
+        "date": "2024",
+        "locator": "« Noël des aînés » : 750 colis distribués, produits des commerçants saint-romanais."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-André-les-Vergers",
+    "code": "10333",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "Commune de Saint-André-les-Vergers",
+    "title": "Colis de Noël des aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1000,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Un peu plus de 1 000 colis gourmands remis au complexe sportif le 10 décembre 2015. Le bulletin mentionne 180 colis destinés aux résidents en maison de retraite ; on ne les additionne pas au total sur place sans confirmation de leur décompte.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/saint-andre-du-festival-guitares-du-monde-8074663",
+        "title": "Saint-André Magazine n°57, janvier 2016, rubrique Solidarité",
+        "publisher": "Ville de Saint-André-les-Vergers",
+        "date": "2016-01",
+        "locator": "Bilan municipal : remises et produits festifs explicitement décrits."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal archivé"
+  },
+  {
+    "city": "Saint-André-les-Vergers",
+    "code": "10333",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "Commune de Saint-André-les-Vergers",
+    "title": "Colis de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1000,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus, et personnes handicapées",
+    "note": "Un peu plus de 1 000 colis gourmands remis en salle des fêtes le 13 décembre 2017. Le bulletin mentionne séparément 185 habitants en maison de retraite ; ce sont des résidents, pas un nombre de colis à ajouter.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/saint-andre-ville-de-saint-andre-les-vergers-1567457",
+        "title": "Saint-André Magazine n°65, janvier 2018, p. 16",
+        "publisher": "Ville de Saint-André-les-Vergers",
+        "date": "2018-01",
+        "locator": "Rubrique « Colis de Noël » : un peu plus de 1 000 remises et composition festive."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal archivé"
+  },
+  {
+    "city": "Froges",
+    "code": "38175",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville et CCAS de Froges",
+    "title": "Colis festifs de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le magazine municipal revient sur les remises effectuées fin novembre 2024. Les colis contenaient un assortiment de produits festifs. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.villedefroges.fr/cms_viewFile.php?dl=1&idtf=11806&path=Le-Fagot-18-janvier-2025.pdf#page=29",
+        "title": "Le Fagot n°18, janvier 2025, p. 29",
+        "publisher": "Commune de Froges",
+        "date": "2025-01",
+        "locator": "Rubrique « Distribution des colis de Noël aux aînés » : bilan de la remise et description des produits."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

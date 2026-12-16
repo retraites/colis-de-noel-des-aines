@@ -1,0 +1,171 @@
+[
+  {
+    "city": "Hanvec",
+    "code": "29078",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "Commune et CCAS de Hanvec",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Les élus ont livré les colis village par village ; ceux-ci contenaient des produits des commerçants locaux, dont du pain d’épices et du pâté.",
+    "sources": [
+      {
+        "url": "https://www.mairie-hanvec.fr/scripts/files/66996c03da3543.75498641/chemin-de-fer-keleier-n327-version-finale--1.pdf#page=5",
+        "title": "Keleier Hanvec, n° 327, distribution des colis de Noël",
+        "publisher": "Commune de Hanvec",
+        "date": "2021-01",
+        "locator": "Le bulletin de janvier-février 2021 confirme les remises commencées le 10 décembre 2020 au domicile des aînés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Le Pont-de-Claix",
+    "code": "38317",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville du Pont-de-Claix",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2012,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1300,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le bulletin de janvier-février 2013 fait état d’environ 1 300 colis remis lors des fêtes de fin d’année 2012, en versions sucrée ou salée.",
+    "sources": [
+      {
+        "url": "https://www.pontdeclaix.fr/sites/default/files/publications/documents/Sur%20le%20Pont%20n%C2%B027.pdf#page=7",
+        "title": "Sur le Pont, n° 27, Distribution des colis de Noël",
+        "publisher": "Ville du Pont-de-Claix",
+        "date": "2013-01",
+        "locator": "Le bulletin municipal atteste la distribution d’environ 1 300 colis contenant notamment des chocolats et du foie gras."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Le Pont-de-Claix",
+    "code": "38317",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville et CCAS du Pont-de-Claix",
+    "title": "Colis de Noël douceur ou tradition",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Deux journées de remise de paniers sucrés ou salés. Près de 1 300 personnes ont été accueillies ; pas de comptage distinct des colis dans ce bilan.",
+    "sources": [
+      {
+        "url": "https://www.pontdeclaix.fr/sites/default/files/publications/documents/Sur%20le%20pont%20n%C2%B057.pdf#page=8",
+        "title": "Sur le Pont, n° 57, Colis douceur ou tradition",
+        "publisher": "Ville du Pont-de-Claix",
+        "date": "2018-01",
+        "locator": "Le bulletin municipal atteste deux journées de remise des colis sucrés ou salés au titre des fêtes de fin d’année 2017."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Le Pont-de-Claix",
+    "code": "38317",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville du Pont-de-Claix",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1200,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Deux jours de distribution dans plusieurs équipements municipaux. Le numéro 62 décrit au préalable le choix sucré ou salé.",
+    "sources": [
+      {
+        "url": "https://www.pontdeclaix.fr/sites/default/files/publications/documents/Sur%20le%20pont.pdf#page=8",
+        "title": "Sur le Pont, n° 63, Distribution des colis de Noël",
+        "publisher": "Ville du Pont-de-Claix",
+        "date": "2019-01",
+        "locator": "Le bilan municipal de janvier-février 2019 confirme 1 200 colis remis lors des fêtes de fin d’année 2018."
+      },
+      {
+        "url": "https://www.pontdeclaix.fr/sites/default/files/publications/documents/Sur%20le%20pont%20n%C2%B062.pdf#page=5",
+        "publisher": "Ville du Pont-de-Claix",
+        "title": "Sur le Pont n° 62, inscription pour le colis de Noël",
+        "date": "2018-11",
+        "locator": "Choix d’un colis sucré ou salé pour le même millésime."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Le Pont-de-Claix",
+    "code": "38317",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville et CCAS du Pont-de-Claix",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1250,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Le reportage atteste trois jours de distribution. Le bulletin municipal n° 77 confirme qu’il s’agissait d’un panier sucré ou salé.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2021/12/10/isere-le-pont-de-claix-la-ville-a-distribue-1-250-colis-de-noel-aux-aines",
+        "title": "La Ville a distribué 1 250 colis de Noël aux aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2021-12-10",
+        "locator": "La presse locale confirme la remise effective de 1 250 colis en décembre 2021 ; le bulletin d’inscription de la même année en confirme le contenu."
+      },
+      {
+        "url": "https://www.pontdeclaix.fr/sites/default/files/2021-07/slp77_web.pdf#page=9",
+        "publisher": "Ville du Pont-de-Claix",
+        "title": "Sur le Pont n° 77, inscription pour le colis des aînés",
+        "date": "2021-07",
+        "locator": "Le bulletin présente le colis de fin d’année 2021 comme un panier salé ou sucré."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Jonage",
+    "code": "69279",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Jonage",
+    "title": "Colis gourmands des fêtes de fin d’année",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 545,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Jonageois de plus de 70 ans",
+    "note": "Le repas et les festivités collectives avaient été annulés. Les agents municipaux ont distribué les colis garnis de produits alimentaires.",
+    "sources": [
+      {
+        "url": "https://www.mairiedejonage.com/app/uploads/2021/10/14_jonage_fevrierBD.pdf#page=6",
+        "title": "Vivre Jonage, n° 14, Le CCAS à la rencontre des seniors",
+        "publisher": "Commune de Jonage",
+        "date": "2021-02",
+        "locator": "Le bulletin de février 2021 confirme la remise de 545 colis gourmands lors de la campagne des fêtes de fin 2020."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Jonage",
+    "code": "69279",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Jonage",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Jonageois de 70 ans et plus",
+    "note": "Le titre du bulletin annonce 419 colis ; le corps détaille une tournée de 233 colis individuels et 157 colis pour les couples. Le total n’est pas saisi faute de rapprochement certain.",
+    "sources": [
+      {
+        "url": "https://www.mairiedejonage.com/app/uploads/2022/01/20_jonage_janvier_fevrier_IMP.pdf#page=11",
+        "title": "Vivre Jonage, n° 20, Colis gourmands aux aînés pour Noël",
+        "publisher": "Commune de Jonage",
+        "date": "2022-01",
+        "locator": "Le bulletin municipal confirme la distribution de coffrets de Noël par les élus, le CCAS et les bénévoles le 11 décembre 2021."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Vals-près-le-Puy",
+    "code": "43251",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Vals-près-le-Puy",
+    "title": "Colis de Noël du CCAS",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 155,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés et personnes suivies par le CCAS",
+    "note": "Le compte rendu distingue les 155 colis distribués en 2021 des quelque 130 prévus pour 2022 et décrit la composition gourmande habituelle.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/1193274130e0155a2d3eaf8faa290a92",
+        "title": "Comptes rendus du conseil municipal 2022, bilan des activités du CCAS",
+        "publisher": "Commune de Vals-près-le-Puy",
+        "date": "2022-11",
+        "locator": "Le compte rendu établit explicitement 155 colis de Noël distribués en 2021, dans la section consacrée aux colis de Noël du CCAS."
+      }
+    ],
+    "canalRecherche": "compte rendu municipal"
+  },
+  {
+    "city": "Marssac-sur-Tarn",
+    "code": "81156",
+    "dept": "81",
+    "region": "Occitanie",
+    "org": "CCAS de Marssac-sur-Tarn",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 400,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Produits achetés auprès de commerces locaux et cartes confectionnées par les enfants. Le repas prévu début 2021 et annulé est une autre action.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2020/12/31/des-colis-gourmands-pour-les-aines-de-marssac-sur-tarn-9286169.php",
+        "title": "Des colis gourmands pour les aînés de Marssac-sur-Tarn",
+        "publisher": "La Dépêche du Midi",
+        "date": "2020-12-31",
+        "locator": "Le reportage atteste la distribution des 400 colis préparés par les élus du CCAS, à domicile avant Noël 2020."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Gourdan-Polignan",
+    "code": "31224",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Gourdan-Polignan",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 185,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remise à domicile, avec 135 colis individuels et 50 doubles. Les coffrets contenaient notamment du foie gras et du vin.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2022/12/15/les-colis-gourmands-pour-la-fin-dannee-distribues-10869546.php",
+        "title": "Les colis gourmands pour la fin d’année distribués",
+        "publisher": "La Dépêche du Midi",
+        "date": "2022-12-15",
+        "locator": "Le reportage atteste les remises par les élues et donne 185 colis pour la distribution de fin 2022."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

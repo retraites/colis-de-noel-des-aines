@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Baisieux",
+    "code": "59044",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS et commune de Baisieux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 590,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le magazine municipal indique 590 colis fermiers commandés et offerts lors du goûter du 19 décembre 2025 ou à domicile le lendemain. Les 675 coquilles sont dénombrées séparément.",
+    "sources": [
+      {
+        "url": "https://www.mairie-baisieux.fr/sites/default/files/2026-03/BASIL%20ECHOS%20FEV%2060%20NUM.pdf#page=7",
+        "title": "Basil’Échos n°60, mars 2026, p. 7",
+        "publisher": "Commune de Baisieux",
+        "date": "2026-03",
+        "locator": "Rubrique Goûter de Noël : quantité offerte et dates de remise. Le fournisseur est un magasin fermier : https://produits-fermiers.e-monsite.com/pages/nos-produits-fermiers.html"
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Roullet-Saint-Estèphe",
+    "code": "16287",
+    "dept": "16",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Roullet-Saint-Estèphe",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés empêchés de se rendre au repas",
+    "note": "Le bulletin indique que 186 personnes ont reçu un colis à domicile. Les photos montrent des denrées en coffrets pour une ou deux personnes : le total de colis physiques n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.roullet-saint-estephe.fr/wp-content/uploads/2024/02/ROULLET-110-JANVIER-2024-15-01-20242.pdf#page=24",
+        "title": "Journal municipal n°110, janvier 2024, p. 24",
+        "publisher": "Commune de Roullet-Saint-Estèphe",
+        "date": "2024-01",
+        "locator": "Rubrique du repas des aînés et photos des coffrets."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Roullet-Saint-Estèphe",
+    "code": "16287",
+    "dept": "16",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Roullet-Saint-Estèphe",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 80 ans et plus empêchés de se rendre au repas",
+    "note": "Environ 140 personnes ont reçu un colis de Noël ; le bulletin montre les coffrets garnis mais n’isole pas le nombre de colis physiques. Les participants au repas ne font pas partie de ce chiffre.",
+    "sources": [
+      {
+        "url": "https://www.roullet-saint-estephe.fr/wp-content/uploads/2025/01/ROULLET-113-JANVIER-2025-16-01-2025-1_C.pdf#page=36",
+        "title": "Journal municipal n°113, janvier 2025, p. 36",
+        "publisher": "Commune de Roullet-Saint-Estèphe",
+        "date": "2025-01",
+        "locator": "Rubrique du repas des aînés et photo des colis alimentaires."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Pleudihen-sur-Rance",
+    "code": "22197",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune de Pleudihen-sur-Rance",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus ayant répondu à l’invitation",
+    "note": "Le bulletin du 24 décembre confirme la remise de colis de spécialités pleudihennaises le week-end précédent. Les 350 colis évoqués dans la préparation et la rétrospective ne sont pas un bilan isolé des remises aux seuls aînés.",
+    "sources": [
+      {
+        "url": "https://pleudihen.fr/wp-content/uploads/2020/12/Pleudihen-Village-n%C2%B02070-du-24-DECEMBRE-2020.pdf#page=2",
+        "title": "Pleudihen Village n°2070 du 24 décembre 2020, p. 2",
+        "publisher": "Commune de Pleudihen-sur-Rance",
+        "date": "2020-12-24",
+        "locator": "Texte et photo du colis de spécialités locales."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Loup-des-Vignes",
+    "code": "45288",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Saint-Loup-des-Vignes",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 93,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents principaux de plus de 65 ans, dont certains en maison de retraite ou famille d’accueil",
+    "note": "Le bulletin indique 41 colis hommes, 42 colis femmes et 10 en maison de retraite ou famille d’accueil, soit 93 distribués le week-end du 18 et 19 décembre. Les colis provenaient du Pressoir du Gâtinais. Le bulletin ne chiffre pas les retraits ultérieurs en mairie.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/le-petit-luperien-janvier-2022-saint-loup-des-vignes-5669852",
+        "title": "Le Petit Lupérien, janvier 2022, p. 43",
+        "publisher": "Commune de Saint-Loup-des-Vignes",
+        "date": "2022-01",
+        "locator": "Rubrique Les colis de Noël, bilan et fournisseur."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

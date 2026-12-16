@@ -1,0 +1,157 @@
+[
+  {
+    "city": "La Saulce",
+    "code": "05162",
+    "dept": "05",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de La Saulce",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune âgés de plus de 70 ans",
+    "note": "Le bulletin confirme une tournée du 18 au 21 décembre 2023 avec remise de colis de produits régionaux et cartes des écoliers. La cérémonie des vœux du 12 janvier 2024 est un article séparé. Aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://www.lasaulce.fr/fileadmin/user_upload/Accueil/Bulletin_municipaux/La_Saulce_8_pages_2-2024.pdf#page=2",
+        "title": "Bulletin municipal de mars 2024, CCAS : distribution des colis",
+        "publisher": "Commune de La Saulce",
+        "date": "2024-03",
+        "locator": "Page 2, colonne droite « CCAS : distribution des colis de Noël aux ainés », tournée du 18 au 21 décembre 2023."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Lherm",
+    "code": "31299",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Lherm (Haute-Garonne)",
+    "title": "Colis gourmands des aînés remis en janvier",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 75 ans concernés par la tournée",
+    "note": "Le bulletin de juillet 2023 confirme la distribution à domicile en janvier, avec des produits de biscuiterie et de miel locaux. Plus de 250 aînés ont été rencontrés : ce nombre ne constitue pas un total séparé de colis remis. Le passage à l’EHPAD n’est pas chiffré.",
+    "sources": [
+      {
+        "url": "https://www.mairie-lherm.fr/media/data/journal/documents/fichier-31.pdf#page=11",
+        "title": "L’Écho de Lherm no 73, CCAS L’Herm",
+        "publisher": "Commune de Lherm",
+        "date": "2023-07",
+        "locator": "Couverture de juillet 2023 et rubrique CCAS, tournée de janvier et contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Offemont",
+    "code": "90075",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS d’Offemont et élus municipaux",
+    "title": "Ballotins de chocolats de Noël des aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 20,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "20 ballotins de chocolats remis avant Noël. Le bilan distingue aussi 145 colis traditionnels préparés par Colruyt, dont il ne détaille pas le contenu, et 100 bons cadeaux non alimentaires ; ils ne sont pas inclus dans les 20 ballotins.",
+    "sources": [
+      {
+        "url": "https://station.illiwap.com/uploads/images/services/T4FCe9tMpw7X0jY_ZNfNJG8KA5XRhq5U4a4tDGg_g0c.pdf#page=38",
+        "title": "Offemont Réalités, février 2017, Distribution des colis de Noël",
+        "publisher": "Commune d’Offemont",
+        "date": "2017-02",
+        "locator": "Page 38, rubrique CCAS : distribution effective avant Noël et 20 ballotins de chocolats, séparés des autres catégories."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal sur illiwap"
+  },
+  {
+    "city": "Offemont",
+    "code": "90075",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune d’Offemont",
+    "title": "Ballotins de chocolats de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 24,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "24 ballotins de chocolats remis avant Noël. Le bilan distingue aussi 155 colis traditionnels dont il ne détaille pas le contenu et 109 bons cadeaux non alimentaires ; ils ne sont pas inclus dans les 24 ballotins.",
+    "sources": [
+      {
+        "url": "https://station.illiwap.com/uploads/images/services/kBS7S_SJQlteT86x8UiR7kYTHq_f7Gc6NJl5LnXRAAg.pdf#page=45",
+        "title": "Offemont Réalités, février 2020, Distribution des colis de Noël",
+        "publisher": "Commune d’Offemont",
+        "date": "2020-02",
+        "locator": "Page 45, rubrique Les Aînés : distribution effective avant Noël et 24 ballotins de chocolats, séparés des autres catégories."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal sur illiwap"
+  },
+  {
+    "city": "Barraux",
+    "code": "38027",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Barraux",
+    "title": "Colis alimentaires de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 229,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Préparés le vendredi 12 et distribués le samedi 13 décembre 2025, avec des produits des fermes de Belledonne, brioches et papillotes. Le bulletin annonce 229 remis et donne 129 femmes et 100 hommes dans le récit de la tournée.",
+    "sources": [
+      {
+        "url": "https://mairie-barraux.fr/site/wp-content/uploads/2026/02/BULLETIN-JANVIER-2026.pdf#page=5",
+        "title": "Bulletin municipal de janvier 2026, 229 colis de Noël distribués",
+        "publisher": "Commune de Barraux",
+        "date": "2026-01",
+        "locator": "Page 5, rubrique CCAS : titre chiffré et récit de la tournée du samedi matin."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

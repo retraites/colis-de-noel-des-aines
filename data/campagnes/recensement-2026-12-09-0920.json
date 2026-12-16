@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Meymac",
+    "code": "19136",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Meymac",
+    "title": "Colis de Noël de produits du terroir",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Meymac",
+    "note": "Le bulletin municipal de décembre 2020 fait état d’un colis de produits du terroir fourni par les commerçants locaux et offert aux aînés. Quantité non indiquée.",
+    "sources": [
+      {
+        "url": "https://www.meymac.fr/userfile/fichier-telechargement/1632811252-bulletin-2020-02.pdf#page=7",
+        "title": "Meymac, bulletin municipal de fin d’année 2020",
+        "publisher": "Commune de Meymac",
+        "date": "2020-12",
+        "locator": "Page 7, rubrique Le CCAS : produits locaux et colis offerts aux aînés."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Meymac",
+    "code": "19136",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Meymac",
+    "title": "Colis avec chocolats aux résidents d’EHPAD",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de l’établissement visité",
+    "note": "La remise du 20 décembre 2023 associait chocolats, linge et produits d’hygiène. Les colis provenaient de commerçants meymacois ; nombre non indiqué.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/153c05019498cd21b8c8fec3be96973f",
+        "title": "Compte rendu du Conseil municipal des jeunes, 20 décembre 2023",
+        "publisher": "Commune de Meymac",
+        "date": "2023-12-20",
+        "locator": "Compte rendu de la visite en EHPAD : remise effective, composition mixte et attribution au CCAS."
+      }
+    ],
+    "canalRecherche": "Compte rendu municipal"
+  },
+  {
+    "city": "Pompignac",
+    "code": "33330",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Pompignac",
+    "title": "Coffrets gourmands de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 408,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Pompignac",
+    "note": "408 coffrets gourmands remis le 18 décembre 2024 par l’équipe municipale et le CCAS.",
+    "sources": [
+      {
+        "url": "https://www.pompignac.fr/images/Pompignac_janvier_2025_web.pdf#page=2",
+        "title": "Bulletin municipal de Pompignac, janvier 2025",
+        "publisher": "Commune de Pompignac",
+        "date": "2025-01",
+        "locator": "Page 2, bilan en images du 18 décembre : 408 colis offerts."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Vit",
+    "code": "25527",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Saint-Vit",
+    "title": "Colis de Noël à domicile des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 90 ans inscrits à l’opération",
+    "note": "Le bulletin atteste des remises à domicile de colis mixtes contenant des produits gourmands et des livres. Les 54 inscrits ne sont pas un nombre final de colis. Les remises en établissement ne sont pas incluses.",
+    "sources": [
+      {
+        "url": "https://www.saintvit.fr/wp-content/uploads/2025/02/BULLETIN-384-07.pdf#page=8",
+        "title": "Bulletin municipal de Saint-Vit n° 384",
+        "publisher": "Commune de Saint-Vit",
+        "date": "2025-02",
+        "locator": "Page 8, rubrique Colis de Noël ; recoupé avec L’Est Républicain, 21 décembre 2024."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal et presse locale"
+  },
+  {
+    "city": "La Flachère",
+    "code": "38166",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de La Flachère",
+    "title": "Paniers garnis des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le Dauphiné Libéré confirme que les aînés ont reçu leur panier garni en remplacement du repas qui n’a pas pu être organisé. Pas de total dans l’extrait public.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2021/12/27/les-aines-de-la-flachere-ont-recu-leur-panier-garni",
+        "title": "Les aînés de La Flachère ont reçu leur panier garni",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2021-12-27",
+        "locator": "Titre et extrait public : remise attestée, contexte du repas annulé et attribution au CCAS."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

@@ -1,0 +1,250 @@
+[
+  {
+    "city": "Pleslin-Trigavou",
+    "code": "22190",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "CCAS et commune de Pleslin-Trigavou",
+    "title": "Colis des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans absents du repas, résidents de l’EHPAD et personnes accompagnées par le CCAS.",
+    "note": "180 convives au repas ; le nombre de colis n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://www.pleslin-trigavou.fr/medias/sites/2/2026/01/BULLETIN-PLESLIN-janvier-2026-WEB.pdf#page=13",
+        "title": "Magazine d’informations municipales n°166",
+        "publisher": "Commune de Pleslin-Trigavou",
+        "date": null,
+        "locator": "La page 13 du bilan de janvier 2026 relate les remises qui ont suivi le repas de l’automne 2025."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Pleslin-Trigavou",
+    "code": "22190",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "CCAS et commune de Pleslin-Trigavou",
+    "title": "Colis des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans absents du repas, résidents de l’EHPAD et personnes accompagnées par le CCAS.",
+    "note": "Les 180 convives au repas constituent un autre décompte.",
+    "sources": [
+      {
+        "url": "https://www.pleslin-trigavou.fr/medias/sites/2/2025/01/BULLETIN-PLESLIN-JANVIER-2025-WEB1.pdf#page=15",
+        "title": "Bulletin municipal de janvier 2025",
+        "publisher": "Commune de Pleslin-Trigavou",
+        "date": null,
+        "locator": "Le bulletin revient sur les remises de fin 2024 et les distingue du repas."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Plouguiel",
+    "code": "22221",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "CCAS de Plouguiel",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 79,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Public du CCAS.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/e07d3badf6a0d5f4523bbbdda0fefca3",
+        "title": "Procès-verbal du conseil municipal du 13 décembre 2021",
+        "publisher": "Commune de Plouguiel",
+        "date": "2021-12-13",
+        "locator": "Le compte rendu du conseil indique 79 colis de Noël déjà distribués par le CCAS."
+      }
+    ],
+    "canalRecherche": "PV"
+  },
+  {
+    "city": "Trédarzec",
+    "code": "22347",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "CCAS et commune de Trédarzec",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 143,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus, y compris les résidents hébergés en établissement.",
+    "note": "128 colis destinés aux domiciles et 15 en établissement ; remise confirmée entre Noël et le Nouvel An.",
+    "sources": [
+      {
+        "url": "https://www.tredarzec.fr/images/documents/Bulletin_communal/MAIRIE_TREDARZEC_BULLETIN_42.pdf#page=13",
+        "title": "Trédarz’Échos n°42",
+        "publisher": "Commune de Trédarzec",
+        "date": null,
+        "locator": "Le bulletin de mars 2024 relate le déroulement de la remise de décembre 2023 ; total annoncé dans le même bilan."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Pleslin-Trigavou",
+    "code": "22190",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "CCAS et commune de Pleslin-Trigavou",
+    "title": "Colis des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes nées avant 1947.",
+    "note": "Presque 400 colis confectionnés ; nombre remis non détaillé séparément.",
+    "sources": [
+      {
+        "url": "https://www.pleslin-trigavou.fr/medias/sites/2/2022/01/BULLETIN-PLESLIN-Janvier-2022-WEB.pdf#page=9",
+        "title": "Bulletin municipal n°154",
+        "publisher": "Commune de Pleslin-Trigavou",
+        "date": null,
+        "locator": "Le bulletin de janvier 2022 atteste la distribution par les élus en remplacement du repas de fin 2021."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Pleslin-Trigavou",
+    "code": "22190",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "CCAS et commune de Pleslin-Trigavou",
+    "title": "Colis des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 270,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans qui n’ont pu assister au repas.",
+    "note": "Nombre arrondi annoncé par la commune.",
+    "sources": [
+      {
+        "url": "https://www.pleslin-trigavou.fr/medias/sites/2/2023/02/BULLETIN-PLESLIN-JANVIER-2023-WEB.pdf#page=10",
+        "title": "Bulletin municipal de janvier 2023",
+        "publisher": "Commune de Pleslin-Trigavou",
+        "date": null,
+        "locator": "La légende du bilan fait état d’environ 270 colis distribués."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Pleslin-Trigavou",
+    "code": "22190",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "CCAS et commune de Pleslin-Trigavou",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui n’ont pu assister au repas.",
+    "note": "Pas de quantité totale annoncée sur cette page.",
+    "sources": [
+      {
+        "url": "https://www.pleslin-trigavou.fr/medias/sites/2/2024/01/BULLETIN-PLESLIN-JANVIER-2024-WEB-1.pdf#page=27",
+        "title": "Bulletin municipal de janvier 2024",
+        "publisher": "Commune de Pleslin-Trigavou",
+        "date": null,
+        "locator": "Le bulletin de janvier rend compte des remises réalisées par des élus."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Cavan",
+    "code": "22034",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "CCAS de Cavan",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui n’ont pas pu assister au repas du 11 novembre.",
+    "note": "26 colis préparés ; le bilan confirme la distribution le même jour sans total remis distinct.",
+    "sources": [
+      {
+        "url": "https://www.cavan.bzh/distribution-des-colis-de-noel/",
+        "title": "Distribution des colis de Noël",
+        "publisher": "Commune de Cavan",
+        "date": "2023-12-08",
+        "locator": "Le bilan municipal indique que la distribution a eu lieu le mercredi 29 novembre 2023."
+      }
+    ],
+    "canalRecherche": "mairie"
+  }
+]

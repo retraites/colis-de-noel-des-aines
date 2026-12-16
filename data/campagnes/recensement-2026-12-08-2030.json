@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Pavant",
+    "code": "02596",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "CCAS et commune de Pavant",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le 19 décembre 2020, environ 96 personnes ont reçu un colis de produits fins en remplacement du repas des anciens. Le chiffre de bénéficiaires n’est pas saisi comme un décompte exact de colis.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/05a6a8b18578375b54bdfd2882a9d4a5",
+        "title": "Bulletin municipal de Pavant 2021, évènements 2020",
+        "publisher": "Commune de Pavant",
+        "date": "2021",
+        "locator": "La rétrospective communale confirme la remise du 19 décembre et la nature gourmande."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal archivé"
+  },
+  {
+    "city": "Pavant",
+    "code": "02596",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "CCAS et commune de Pavant",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 100,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Près d’une centaine de colis gourmands ont été remis le samedi 18 décembre 2021 par le CCAS et les élus.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/ad9f22af8c62f07d111319e0105bba64",
+        "title": "Bulletin municipal de Pavant 2022, évènements 2021",
+        "publisher": "Commune de Pavant",
+        "date": "2022",
+        "locator": "Le bulletin indique que près d’une centaine de colis ont été distribués."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal archivé"
+  },
+  {
+    "city": "Pavant",
+    "code": "02596",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "CCAS et commune de Pavant",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 92,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Près de 92 colis gourmands ont été distribués par le CCAS et les élus ; retrait organisé lors du spectacle pour les personnes pouvant se déplacer.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/f082bcafd5fb60bb04a2842f654c2095",
+        "title": "Bulletin municipal de Pavant 2023, bilan 2022",
+        "publisher": "Commune de Pavant",
+        "date": "2023",
+        "locator": "Le bulletin municipal de début 2023 témoigne de la distribution des colis de fin d’année."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal archivé"
+  },
+  {
+    "city": "Castelmaurou",
+    "code": "31117",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Castelmaurou",
+    "title": "Colis gourmands remis aux absents du repas des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas du 15 mars",
+    "note": "Le conseil municipal confirme les remises. Les 158 convives sont le nombre de participants au repas, pas le total des colis ; le décompte initial de colis n’est pas repris comme réalisé.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/12b0f0e7e5039d9e3f1c4f2f0bd0f9ac",
+        "title": "Procès-verbal du conseil municipal du 10 avril 2025",
+        "publisher": "Commune de Castelmaurou",
+        "date": "2025-04-10",
+        "locator": "Le procès-verbal revient sur le repas du 15 mars et confirme les colis gourmands distribués aux absents."
+      }
+    ],
+    "canalRecherche": "Procès-verbal municipal archivé"
+  },
+  {
+    "city": "Messey-sur-Grosne",
+    "code": "71296",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Messey-sur-Grosne et Commission d’Entraide Communale",
+    "title": "Colis gourmands remis à l’occasion du banquet des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 11,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans n’ayant pu assister au repas",
+    "note": "Le bulletin automne-hiver 2023–2024 sépare les 11 colis gourmands du banquet des anciens du 19 novembre 2023.",
+    "sources": [
+      {
+        "url": "https://www.messey-sur-grosne.fr/static/b53a78b550749359b358249e5c3c4077/impression-champ-du-lievre-hiver--24.pdf",
+        "title": "Le Champ du Lièvre, automne–hiver 2023–2024",
+        "publisher": "Commune de Messey-sur-Grosne",
+        "date": "2024",
+        "locator": "Le bulletin confirme le jour et le nombre distribué ; le traiteur à Marnay a préparé le repas et n’est pas la commune organisatrice."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

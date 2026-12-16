@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Pithiviers",
+    "code": "45252",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Pithiviers",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 650,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Pithiviers",
+    "note": "Le CCAS a offert 650 paniers de produits du terroir les 10 et 11 décembre 2020, dont chocolat, biscuits, confiture, chips de Beauce et rillettes. Les fleurs et livres remis en octobre relèvent d’une opération distincte.",
+    "sources": [
+      {
+        "url": "https://www.pithiviers.fr/wp-content/uploads/2022/02/Pithiviers-magazine-janvier-2021.pdf#page=10",
+        "title": "Pithiviers Magazine n°87, janvier 2021, p. 10",
+        "publisher": "Ville de Pithiviers",
+        "date": "2021-01",
+        "locator": "Le bilan municipal donne les deux jours de distribution et le total des paniers offerts."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "L'Isle-sur-le-Doubs",
+    "code": "25315",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de L’Isle-sur-le-Doubs",
+    "title": "Colis de douceurs de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 330,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de L’Isle-sur-le-Doubs",
+    "note": "L’Est républicain a confirmé le 21 décembre 2021 la distribution de 330 colis de douceurs aux aînés. La légende de la photographie confirme une remise ; l’âge seuil de 2020 n’a pas été repris pour cette édition.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2021/12/21/330-colis-de-douceurs-distribues-aux-aines",
+        "title": "330 colis de douceurs distribués aux aînés",
+        "publisher": "L’Est républicain",
+        "date": "2021-12-21",
+        "locator": "Le titre et la légende de l’article attribuent les remises alimentaires à la commune pour Noël 2021."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Acoua",
+    "code": "97601",
+    "dept": "976",
+    "region": "Mayotte",
+    "org": "Secours Islamique France et CCAS d’Acoua",
+    "title": "Colis alimentaires post-Chido",
+    "year": 2025,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Ménages vulnérables, dont des aînés et des personnes handicapées",
+    "note": "Remise le 19 mars 2025 à Acoua. Le SIF a fourni les denrées ; le CCAS a identifié les personnes et coordonné le retrait. Le reportage dénombre 500 ménages bénéficiaires, non un total distinct de colis remis. Riz, farine, légumineuses, conserves, lait et huile notamment. Opération à distinguer de : Les tournées départementales et les distributions de l’association dans d’autres communes.",
+    "sources": [
+      {
+        "url": "https://lejournaldemayotte.yt/articles/a-acoua-une-distribution-de-colis-alimentaires-pour-soulager-les-plus-vulnerables",
+        "title": "À Acoua, une distribution de colis alimentaires pour soulager les plus vulnérables",
+        "publisher": "Le Journal de Mayotte",
+        "date": "2025-03-21",
+        "locator": "Le reportage sur place atteste les remises et le rôle du CCAS. Le chiffre de plus de 500 publié le 19 mars concerne le chargement, pas un décompte de remises."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Crossac",
+    "code": "44050",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Commune de Crossac avec l’Amicale laïque et le Comité d’entraide",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 80 ans et plus",
+    "note": "Le bulletin de janvier 2021 confirme que des élus, l’Amicale laïque et le Comité d’entraide ont distribué les colis de Noël aux aînés. Il ne chiffre pas le total des colis effectivement remis.",
+    "sources": [
+      {
+        "url": "https://www.crossac.fr/wp-content/uploads/2021/01/N-78-Janvier-2021.pdf#page=7",
+        "title": "Bulletin municipal n°78, janvier 2021, p. 7",
+        "publisher": "Commune de Crossac",
+        "date": "2021-01",
+        "locator": "Bilan municipal de la distribution de coffrets gourmands, avec photographies de remises."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Laurent-d'Aigouze",
+    "code": "30276",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "CCAS de Saint-Laurent-d’Aigouze",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 250,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Près de 250 coffrets gourmands ont été remis les 9 et 13 décembre 2025 à la salle des Arches. Les coffrets bien-être remis en EHPAD et les quelque 130 convives du repas-spectacle sont distincts.",
+    "sources": [
+      {
+        "url": "https://ville-saint-laurent-daigouze.fr/wp-content/uploads/2026/01/PERPECTIV-JANV26-BAT-webPAP.pdf#page=17",
+        "title": "Perspectiv, janvier 2026, p. 17",
+        "publisher": "Commune de Saint-Laurent-d’Aigouze",
+        "date": "2026-01",
+        "locator": "Le bulletin communal donne les deux jours et le nombre approximatif de coffrets gourmands effectivement distribués."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

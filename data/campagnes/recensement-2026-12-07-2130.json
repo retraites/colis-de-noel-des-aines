@@ -1,0 +1,312 @@
+[
+  {
+    "city": "Tarnos",
+    "code": "40312",
+    "dept": "40",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Tarnos",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "Plus de 2 000 coffrets gourmands distribués. Le magazine ne donne pas un décompte exact.",
+    "sources": [
+      {
+        "url": "https://www.ville-tarnos.fr/wp-content/uploads/2025/07/tc_223_dec_2024_web_compressed.pdf#page=5",
+        "title": "Tarnos Contact, décembre 2024",
+        "publisher": "Commune de Tarnos",
+        "date": null,
+        "locator": "Rubrique « Distribution des colis de Noël pour les séniors » : bilan de la remise municipale."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Morlaàs",
+    "code": "64405",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Morlaàs",
+    "title": "Colis gourmands des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne participant pas au repas",
+    "note": "Retraits réalisés le 11 février 2023, en alternative au repas de Noël. Environ 200 personnes se sont présentées ; le nombre de colis n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.mairie-morlaas.fr/wp-content/uploads/2023/05/7398-Morlaas-Magazine-VAM-21x27-1.pdf#page=9",
+        "title": "Vivre à Morlaàs, mai 2023",
+        "publisher": "Commune de Morlaàs",
+        "date": null,
+        "locator": "Rubrique « Les colis gourmands » : retrait de paniers de produits locaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Aubertin",
+    "code": "64072",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune d’Aubertin",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "80 ans et plus, y compris les habitants en établissement",
+    "note": "Le bulletin de janvier 2024 revient sur les remises avant Noël, sans total.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/6fcb08592b3ab434cbe30a568baaf3b0",
+        "title": "Bulletin municipal, janvier 2024",
+        "publisher": "Commune d’Aubertin",
+        "date": null,
+        "locator": "Rubrique « Un cadeau symbole de partage pour les aînés »."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Cadenet",
+    "code": "84026",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune et CCAS de Cadenet",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 290,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 80 ans",
+    "note": "290 colis festifs remis avant Noël. Le rapport mentionne à part 90 résidents d’EHPAD ayant reçu un colis de douceurs, sans établir un total commun.",
+    "sources": [
+      {
+        "url": "https://mairie-cadenet.fr/pdf/rapport-d-activite-2024-annexe-delib25-18.pdf#page=23",
+        "title": "Rapport d’activité 2024 du CCAS",
+        "publisher": "CCAS de Cadenet",
+        "date": null,
+        "locator": "Page 23 : les 290 colis ont été à la fois préparés et remis."
+      }
+    ],
+    "canalRecherche": "bilan du CCAS"
+  },
+  {
+    "city": "Saint-André-de-Seignanx",
+    "code": "40248",
+    "dept": "40",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Saint-André-de-Seignanx",
+    "title": "Colis de Noël",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le conseil de janvier 2019 confirme que tous les colis de Noël ont été remis, sans en préciser le nombre.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/0e6decad65ec39cf243b5ef594990363",
+        "title": "Compte rendu du conseil municipal du 24 janvier 2019",
+        "publisher": "Commune de Saint-André-de-Seignanx",
+        "date": "2019-01-24",
+        "locator": "Rubrique « Action sociale » : bilan de la remise de Noël."
+      }
+    ],
+    "canalRecherche": "procès-verbal"
+  },
+  {
+    "city": "Saint-André-de-Seignanx",
+    "code": "40248",
+    "dept": "40",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Saint-André-de-Seignanx",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 75 ans",
+    "note": "La distribution avait déjà commencé au 13 décembre 2021. Les 103 personnes concernées ne donnent pas un total remis.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/46c666d5bf11614029f3ba6bf036c6a7",
+        "title": "Compte rendu du conseil municipal du 13 décembre 2021",
+        "publisher": "Commune de Saint-André-de-Seignanx",
+        "date": "2021-12-13",
+        "locator": "Rubrique « Action sociale, CCAS » : la distribution a déjà débuté."
+      }
+    ],
+    "canalRecherche": "procès-verbal"
+  },
+  {
+    "city": "Itxassou",
+    "code": "64279",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS d’Itxassou",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 110,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 80 ans",
+    "note": "110 colis gourmands à domicile. Les 24 colis « bien-être » en établissements sont distincts et ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/a55fb41b96c60f635537f936cc59d848",
+        "title": "Bulletin municipal d’Itxassou",
+        "publisher": "Commune d’Itxassou",
+        "date": null,
+        "locator": "Bilan de Noël : le bulletin distingue les colis alimentaires et bien-être."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Soultz-Haut-Rhin",
+    "code": "68315",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "CCAS de Soultz-Haut-Rhin",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 384,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant assister à la fête de Noël",
+    "note": "En 2024, 384 colis gourmands ont été remis à domicile par le CCAS et les agents municipaux. Les ballotins en EHPAD sont distincts.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/59f33bcffa7733170843bc275a09b442",
+        "title": "Rapport du CCAS annexé au conseil municipal",
+        "publisher": "Commune de Soultz-Haut-Rhin",
+        "date": null,
+        "locator": "Rubrique « Les personnes âgées » : bilan des distributions 2025 et 2024."
+      }
+    ],
+    "canalRecherche": "bilan du CCAS"
+  },
+  {
+    "city": "Soultz-Haut-Rhin",
+    "code": "68315",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "CCAS de Soultz-Haut-Rhin",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 417,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant assister à la fête de Noël",
+    "note": "En 2025, 417 colis gourmands ont été remis à domicile par le CCAS et les agents municipaux. Les ballotins en EHPAD sont distincts.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/59f33bcffa7733170843bc275a09b442",
+        "title": "Rapport du CCAS annexé au conseil municipal",
+        "publisher": "Commune de Soultz-Haut-Rhin",
+        "date": null,
+        "locator": "Rubrique « Les personnes âgées » : bilan des distributions 2025 et 2024."
+      }
+    ],
+    "canalRecherche": "bilan du CCAS"
+  },
+  {
+    "city": "Briscous",
+    "code": "64147",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Briscous",
+    "title": "Colis gourmands d’automne des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors inscrits",
+    "note": "Remise à domicile le 8 octobre 2022 à la place du repas des aînés annulé. Ce n’est pas une opération de Noël.",
+    "sources": [
+      {
+        "url": "https://www.briscous.fr/wp-content/uploads/2022/12/eleak81_web-compresse.pdf#page=5",
+        "title": "Eleak n°81, décembre 2022",
+        "publisher": "Commune de Briscous",
+        "date": null,
+        "locator": "Rubrique « Distribution colis seniors » : remise de coffrets de produits locaux par les élus."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

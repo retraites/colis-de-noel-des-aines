@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Escautpont",
+    "code": "59207",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune d’Escautpont",
+    "title": "Colis de Noël des aînés",
+    "year": 2009,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 630,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Escautpont",
+    "note": "Le bulletin municipal d’avril 2010 revient sur les fêtes de fin d’année 2009 et confirme que les élus ont distribué 630 colis décrits comme des douceurs.",
+    "sources": [
+      {
+        "url": "https://www.escautpont.fr/fichs/13617.pdf#page=15",
+        "title": "Bulletin municipal n°119, avril 2010 – On a fêté Noël aux aînés",
+        "publisher": "Commune d’Escautpont",
+        "date": null,
+        "locator": "Article du bulletin sur la distribution aux seniors : 630 colis remis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Vaulx-en-Velin",
+    "code": "69256",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Vaulx-en-Velin",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 65 ans inscrites au service des retraités",
+    "note": "Le journal municipal confirme que plus de 3 000 colis contenant des gourmandises et un cadeau ont été remis dans huit lieux. Pas de total exact.",
+    "sources": [
+      {
+        "url": "https://vaulx-en-velin.net/wp-content/uploads/2018/09/VMag-2017-167-20-decembre_BD.pdf#page=2",
+        "title": "Vaulx-en-Velin Journal n°167 – Colis des seniors",
+        "publisher": "Commune de Vaulx-en-Velin",
+        "date": "2017-12-20",
+        "locator": "Page 2 : retour sur les remises, présence de gourmandises et huit lieux de distribution."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Villeneuve-lès-Maguelone",
+    "code": "34337",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "CCAS de Villeneuve-lès-Maguelone",
+    "title": "Colis alimentaires d’urgence",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 17,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants en situation de précarité nécessitant une aide immédiate",
+    "note": "Le CCAS indique avoir distribué 17 colis en 2024, indépendamment des bons d’achat et de l’aide apportée par les Restos du Cœur.",
+    "sources": [
+      {
+        "url": "https://www.villeneuvelesmaguelone.fr/wp-content/uploads/2025/03/Deliberations-du-CA1-du-06-03-2025.pdf#page=19",
+        "title": "Rapport du CCAS joint aux délibérations du 6 mars 2025 – Les aides en nature",
+        "publisher": "CCAS de Villeneuve-lès-Maguelone",
+        "date": "2025-03-06",
+        "locator": "Page 19 : bilan des colis d’urgence distribués par le CCAS en 2024."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Villeneuve-lès-Maguelone",
+    "code": "34337",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "CCAS de Villeneuve-lès-Maguelone",
+    "title": "Colis alimentaires d’urgence",
+    "year": 2023,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 24,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants en situation de précarité nécessitant une aide immédiate",
+    "note": "Le rapport donne 24 colis distribués en 2023 en comparaison avec les 17 remis en 2024.",
+    "sources": [
+      {
+        "url": "https://www.villeneuvelesmaguelone.fr/wp-content/uploads/2025/03/Deliberations-du-CA1-du-06-03-2025.pdf#page=19",
+        "title": "Rapport du CCAS joint aux délibérations du 6 mars 2025 – Les aides en nature",
+        "publisher": "CCAS de Villeneuve-lès-Maguelone",
+        "date": "2025-03-06",
+        "locator": "Page 19 : le bilan indique le chiffre de l’exercice 2023 entre parenthèses."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Sorgues",
+    "code": "84129",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Sorgues",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1650,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Sorguais âgés de plus de 70 ans",
+    "note": "La Ville confirme 1 650 colis distribués en trois jours. Ils comprenaient notamment terrine, confit d’oignon, compote et confiseries.",
+    "sources": [
+      {
+        "url": "https://www.sorgues.fr/decouvrir/la-municipalite/actualites/1650-colis-de-noel-pour-les-seniors.htm",
+        "title": "1 650 colis de Noël pour les séniors !",
+        "publisher": "Commune de Sorgues",
+        "date": "2015-12-16",
+        "locator": "La Ville confirme le nombre effectivement remis et le contenu du colis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

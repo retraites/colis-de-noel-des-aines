@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Paray-Vieille-Poste",
+    "code": "91479",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "CCAS de Paray-Vieille-Poste",
+    "title": "Coffrets gourmands de Noël remis aux seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 900,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Paray-Vieille-Poste",
+    "note": "Plus de 900 colis gourmands remis les 11 et 12 décembre 2025. Le chiffre de 900 est une borne basse, pas le total exact.",
+    "sources": [
+      {
+        "url": "https://www.paray-vieille-poste.fr/Statics/_Publications/Kiosque/Infos_Village/2026/20262201_COMM_INFOSVILLAGE_128.pdf#page=6",
+        "title": "Infos Village n°128, février 2026",
+        "publisher": "Commune de Paray-Vieille-Poste",
+        "date": "2026-02",
+        "locator": "Retour en images, p. 6 : plus de 900 colis distribués"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Étréchy",
+    "code": "91226",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Ville d’Étréchy",
+    "title": "Colis de fin d’année remis aux aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de la commune",
+    "note": "Vivre à Étréchy n°100, janvier-février 2018, p. 3 : remises à domicile par les élus en décembre 2017, sans quantité ni composition. Éditions 2023 et 2025 déjà publiées.",
+    "sources": [
+      {
+        "url": "https://www.ville-etrechy.fr/ad_attachment/bulletin%20municipal/VAE100.pdf#page=3",
+        "title": "Vivre à Étréchy n°100, janvier-février 2018",
+        "publisher": "Ville d’Étréchy",
+        "date": "2018-01",
+        "locator": "p. 3, rubrique Arrêt sur images"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Rothonay",
+    "code": "39468",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Rothonay",
+    "title": "Colis des aînés remis aux absents du repas",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 65 ans et plus qui n’ont pas pu se déplacer",
+    "note": "Le Progrès du 22 janvier 2018 rapporte qu’une quinzaine de personnes empêchées ont reçu un colis, distinct des 32 convives. Pas de total de colis ni de composition.",
+    "sources": [
+      {
+        "url": "https://cdn-s-www.leprogres.fr/pdf/6eb566ab-2791-4248-96cc-dda70c132a93/pour-telecharger-votre-supplement-cliquez-ici.pdf#page=32",
+        "title": "Le Progrès, édition Actu Lons et région",
+        "publisher": "Le Progrès",
+        "date": "2018-01-22",
+        "locator": "p. 32 du PDF, sujet Rothonay"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "L'Haÿ-les-Roses",
+    "code": "94038",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "Ville de L’Haÿ-les-Roses",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors bénéficiaires de la ville",
+    "note": "Le club municipal loisirs seniors a assuré les remises du 5 au 23 décembre 2022. Aucun décompte dans le récit.",
+    "sources": [
+      {
+        "url": "https://www.lhaylesroses.fr/images/LEMAG/WEBl_hay_le_mag_289_double_page-avec_compression.pdf#page=3",
+        "title": "L’Haÿ le Mag n°289",
+        "publisher": "Ville de L’Haÿ-les-Roses",
+        "date": "2023-01",
+        "locator": "Double page 4–5, p. 3 du PDF, Un joli Noël pour nos seniors"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Châteauneuf-sur-Loire",
+    "code": "45082",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "Ville de Châteauneuf-sur-Loire",
+    "title": "Colis de Noël des seniors remis ou livrés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 720,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "Plus de 720 colis effectivement remis ou livrés, distincts des 300 participants à l’après-midi récréative du 15 décembre 2024. 720 est une borne basse, pas le total exact. La composition n’est pas détaillée.",
+    "sources": [
+      {
+        "url": "https://www.chateauneuf-sur-loire.com/wp-content/uploads/2025/01/Chateauneuf01-2025-WEB.pdf#page=3",
+        "title": "Bulletin municipal de janvier 2025",
+        "publisher": "Ville de Châteauneuf-sur-Loire",
+        "date": "2025-01",
+        "locator": "p. 5 imprimée / p. 3 PDF, éditorial"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

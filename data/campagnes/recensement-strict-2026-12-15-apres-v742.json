@@ -1,0 +1,64 @@
+[
+  {
+    "city": "Saint-Constant-Fournoulès",
+    "code": "15181",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Constant-Fournoulès",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune, le bulletin évoque les plus de 75 ans.",
+    "note": "Le bilan municipal revient sur la remise et détaille chocolats, croquants, jambon, friton, rillettes aux foies de canard et vin. Les produits d’hygiène en Ehpad sont distincts. Les 107 habitants de plus de 75 ans ne sont pas un décompte des colis remis.",
+    "sources": [
+      {
+        "url": "https://www.saintconstant-fournoules.fr/userfile/fichier-telechargement/1701697818-st_constant_fournoules_BM3.pdf#page=11",
+        "title": "Bulletin municipal de Saint-Constant-Fournoulès n° 3",
+        "publisher": "Commune de Saint-Constant-Fournoulès",
+        "date": null,
+        "locator": "PDF p. 11, rétrospective des colis de Noël."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Ambleny",
+    "code": "02011",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS d’Ambleny",
+    "title": "Paniers gourmands des fêtes remis aux aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus, option panier plutôt que repas.",
+    "note": "Les conseillers municipaux ont distribué les paniers gourmands du CCAS avant Noël à 53 aînés. C’est le nombre de bénéficiaires mentionné, sans décompte séparé de paniers ni composition détaillée.",
+    "sources": [
+      {
+        "url": "https://www.ambleny.fr/wp-content/uploads/2015/05/LEcho-n%C2%B010.pdf#page=4",
+        "title": "L’Écho de la tour n° 10, octobre–décembre 2016",
+        "publisher": "Commune d’Ambleny",
+        "date": null,
+        "locator": "PDF p. 4, « Colis de fêtes »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

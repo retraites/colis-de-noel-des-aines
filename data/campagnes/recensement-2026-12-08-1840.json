@@ -1,0 +1,219 @@
+[
+  {
+    "city": "Lauret",
+    "code": "34131",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "Commune de Lauret",
+    "title": "Paniers garnis des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 35,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les élus municipaux ont distribué les colis ; le magazine illustre un coffret de produits salés et sucrés.",
+    "sources": [
+      {
+        "url": "https://static1.squarespace.com/static/5edd24af0cd4933b1b5268a9/t/693ac76f5a23ed42a4445f8f/1765459823795/LE%2BMAG11%2B11-12-25.pdf#page=9",
+        "title": "Le Mag n° 11, décembre 2025, p. 9",
+        "publisher": "Commune de Lauret",
+        "date": "2025-12",
+        "locator": "La rubrique Paniers garnis rapporte la distribution effective de 35 colis par les élus."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Nogent-sur-Marne",
+    "code": "94052",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "CCAS de Nogent-sur-Marne",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 505,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les équipes du CCAS et les élus ont remis les coffrets sur l’esplanade de la mairie.",
+    "sources": [
+      {
+        "url": "https://ville-nogentsurmarne.com/wp-content/uploads/2026/01/b4389fc86fe4e2c6c6d9fffeef5d312e.pdf#page=28",
+        "title": "Nogent MAG n° 162, janvier–février 2026, rubrique Bien vieillir",
+        "publisher": "Ville de Nogent-sur-Marne",
+        "date": "2026-01",
+        "locator": "Le retour sur Noël dans le magazine de début 2026 confirme 505 coffrets effectivement distribués."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Denis-de-Pile",
+    "code": "33393",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Saint-Denis-de-Pile",
+    "title": "Coffrets gourmands des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remis lors du goûter-concert du 5 janvier 2025, puis à domicile aux absents. Le total n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://mairie-saintdenisdepile.fr/wp-content/uploads/2025/03/CP-94-page-BAT.pdf#page=4",
+        "title": "Côté Pile n° 94, printemps 2025, p. 4",
+        "publisher": "Commune de Saint-Denis-de-Pile",
+        "date": "2025",
+        "locator": "Le magazine municipal date la remise des coffrets gourmands du 5 janvier 2025."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Pontcharra",
+    "code": "38314",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Pontcharra",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le coffret",
+    "note": "Plus de 530 coffrets remis du 3 au 5 décembre 2025. L’ADMR en a apporté aux bénéficiaires du portage de repas. Total exact non précisé.",
+    "sources": [
+      {
+        "url": "https://pontcharra.fr/cms_viewFile.php?idtf=16595&path=Le-Mag-40-janvier-2026.pdf#page=3",
+        "title": "Le Mag n° 40, janvier 2026, p. 3",
+        "publisher": "Commune de Pontcharra",
+        "date": "2026-01",
+        "locator": "Le bilan municipal situe la distribution effective de plus de 530 coffrets du 3 au 5 décembre."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Villeneuve-le-Roi",
+    "code": "94077",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "Ville de Villeneuve-le-Roi",
+    "title": "Colis gastronomiques de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1550,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Villeneuvois âgés de plus de 64 ans",
+    "note": "Les coffrets offerts par la Ville ont été remis le vendredi 20 décembre 2024.",
+    "sources": [
+      {
+        "url": "https://www.villeneuve-le-roi.fr/app/uploads/2025/02/Mag199_fevrier2025_BAT_web.pdf#page=5",
+        "title": "Magazine municipal n° 199, février 2025, p. 5",
+        "publisher": "Ville de Villeneuve-le-Roi",
+        "date": "2025-02",
+        "locator": "La rétrospective de décembre confirme la remise effective de 1 550 colis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Ver-sur-Launette",
+    "code": "60666",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Ver-sur-Launette",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 80,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 65 ans et plus",
+    "note": "Le journal municipal indique que les coffrets de victuailles ont été distribués à la mi-décembre.",
+    "sources": [
+      {
+        "url": "https://www.versurlaunette.fr/app/download/27078534/JANVIER%2B2025.pdf#page=7",
+        "title": "Journal municipal de janvier 2025, p. 7",
+        "publisher": "Commune de Ver-sur-Launette",
+        "date": "2025-01",
+        "locator": "Le bilan Solidarité / CCAS rapporte la distribution effective de 80 coffrets gourmands."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Laurent-d'Aigouze",
+    "code": "30276",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "CCAS de Saint-Laurent-d’Aigouze",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant opté pour le coffret plutôt que le repas-spectacle",
+    "note": "Plus de 200 coffrets ont été distribués les 14 et 17 décembre 2022 dans la salle du conseil municipal. Total exact non publié.",
+    "sources": [
+      {
+        "url": "https://ville-saint-laurent-daigouze.fr/wp-content/uploads/2025/08/PERPECTIV-JANV23-web.pdf#page=10",
+        "title": "Perspective, janvier 2023, p. 10",
+        "publisher": "Commune de Saint-Laurent-d’Aigouze",
+        "date": "2023-01",
+        "locator": "Le retour du CCAS sur Noël confirme les deux jours de distribution et plus de 200 coffrets remis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

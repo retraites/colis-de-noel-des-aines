@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Richardménil",
+    "code": "54459",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "CCAS de Richardménil",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 420,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 68 ans",
+    "note": "Remis à la Maison du Temps Libre. Le bulletin distingue 220 simples et 200 doubles.",
+    "sources": [
+      {
+        "url": "https://www.richardmenil.fr/fr/actualites/distribution-des-colis-de-fin-d-annee-aux-seniors_-n.html",
+        "title": "Distribution des colis de fin d’année aux seniors",
+        "publisher": "Commune de Richardménil",
+        "date": "2025-12-17",
+        "locator": "Bilan municipal : 420 colis gourmands remis au total sur deux jours ; bulletin municipal 2026 pour la ventilation."
+      }
+    ],
+    "canalRecherche": "Actualité municipale"
+  },
+  {
+    "city": "Saint-Rémy",
+    "code": "71475",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Saint-Rémy (Saône-et-Loire)",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 495,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "315 colis simples et 180 doubles, remis à l’espace Georges-Brassens. Les coffrets contenaient des produits gourmands.",
+    "sources": [
+      {
+        "url": "https://cronosetgaia.ensfea.fr/wp-content/uploads/sites/14/2026/05/RVP-genocide-des-juifs-et-tsiganes.pdf#page=69",
+        "title": "Saint-Rémy : le CCAS a distribué les colis de Noël aux plus de 70 ans",
+        "publisher": "Info Chalon",
+        "date": "2025-12-18",
+        "locator": "La revue de presse reproduit l’article d’Info Chalon, qui atteste la remise des 315 colis simples et 180 doubles."
+      }
+    ],
+    "canalRecherche": "Presse locale, copie archivée"
+  },
+  {
+    "city": "Lescheroux",
+    "code": "01212",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Lescheroux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 75 ans n’ayant pas participé au repas des aînés",
+    "note": "Des cartes de vœux accompagnaient les paniers garnis. Nombre de colis non précisé.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2025/12/25/cartes-de-voeux-et-paniers-garnis-les-aines-de-la-commune-ont-recu-leurs-colis",
+        "title": "Cartes de vœux et paniers garnis : les aînés de la commune ont reçu leurs colis",
+        "publisher": "Le Progrès",
+        "date": "2025-12-25",
+        "locator": "Le titre du compte rendu paru à Noël confirme la remise ; le texte identifie le CCAS et le public visé."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Perpezac-le-Noir",
+    "code": "19162",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Perpezac-le-Noir",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 115,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le conseil municipal a remis 81 colis gourmands individuels et 34 pour les couples les 16 et 17 décembre. Les 18 colis de soins de confort ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.perpezaclenoir.fr/-u/bulletin-retro-23.pdf#page=14",
+        "title": "Bulletin municipal, bilan de la commission sociale",
+        "publisher": "Commune de Perpezac-le-Noir",
+        "date": null,
+        "locator": "Le bulletin distingue les colis de produits locaux remis des colis non alimentaires de soins de confort."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Perpezac-le-Noir",
+    "code": "19162",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Perpezac-le-Noir",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 124,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le conseil municipal a remis 85 colis gourmands individuels et 39 pour les couples début décembre. Les 16 colis de soins de confort ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.perpezaclenoir.fr/-u/bulletin-fin-2024.pdf#page=14",
+        "title": "Bulletin municipal, bilan de la commission sociale",
+        "publisher": "Commune de Perpezac-le-Noir",
+        "date": null,
+        "locator": "Le bulletin distingue les colis de produits locaux remis des colis non alimentaires de soins de confort."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

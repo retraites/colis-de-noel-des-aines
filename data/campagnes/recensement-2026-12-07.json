@@ -1,0 +1,381 @@
+[
+  {
+    "city": "Nieurlet",
+    "code": "59433",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Nieurlet",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 102,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes seules dès 65 ans et couples à partir de 70 ans",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.nieurletmairieinfo.fr/PHOTOS_principaux_evenements_.F.htm",
+        "title": "Mairie de Nieurlet, Distribution des colis aux aînés 2025",
+        "publisher": "Mairie de Nieurlet",
+        "date": null,
+        "locator": "Rubrique « Distribution des colis aux aînés 2025 »."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Gleizé",
+    "code": "69092",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Gleizé",
+    "title": "Colis solidaires de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 65 ans sous conditions de ressources. Les 8 autres colis ne sont pas inclus, leur retrait final n’étant pas établi.",
+    "note": "Tournée du 19 décembre seulement",
+    "sources": [
+      {
+        "url": "https://www.mairie-gleize.fr/content/kiosque_pr/docs/19012026-proces-verbal.pdf#page=2",
+        "title": "CCAS de Gleizé, procès-verbal du 19 janvier 2026",
+        "publisher": "CCAS de Gleizé",
+        "date": "2026-01-19",
+        "locator": "Point 2, bilan de la tournée du 19 décembre 2025."
+      }
+    ],
+    "canalRecherche": "mairie",
+    "observations": [
+      {
+        "label": "Colis remis pendant la tournée",
+        "value": "60",
+        "sourceIndex": 0
+      }
+    ]
+  },
+  {
+    "city": "Marpent",
+    "code": "59385",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Marpent",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 495,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 65 ans et plus, distribution le 19 décembre",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://marpent.fr/wp-content/uploads/sites/872/2018/02/Le-marpiniot-Janvier-2025.pdf#page=9",
+        "title": "Le Marpiniot, janvier 2025",
+        "publisher": "Ville de Marpent",
+        "date": null,
+        "locator": "Page 9 du bulletin de janvier 2025 : distribution du 19 décembre 2024."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Commenailles",
+    "code": "39160",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Commenailles",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans, paniers de produits locaux",
+    "note": "Quantité non publiée",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/1132/2026/bulletin_commenailles_2026.pdf#page=29",
+        "title": "Bulletin communal 2026, Les colis de Noël",
+        "publisher": "Commune de Commenailles",
+        "date": null,
+        "locator": "Bulletin communal 2026, bilan de la fin de l’année 2025."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Maintenon",
+    "code": "28227",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "Ville et CCAS de Maintenon",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés, distribution à partir du 16 décembre",
+    "note": "La source donne 110 bénéficiaires, pas un décompte distinct de colis",
+    "sources": [
+      {
+        "url": "https://www.maintenon.fr/maintenon_images/articles/mvv-23-basse-def.pdf#page=20",
+        "title": "Votre Maintenon, janvier–mars 2026",
+        "publisher": "Ville de Maintenon",
+        "date": null,
+        "locator": "Bulletin janvier–mars 2026, rubrique « Colis des aînés »."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Quédillac",
+    "code": "35234",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "CCAS de Quédillac",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 22,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Colis de Noël du CCAS, distincts du repas des aînés",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.quedillac.fr/wp-content/uploads/2016/09/Bulletin-Quedillac-Janvier-2026-V1.pdf#page=28",
+        "title": "Bulletin municipal de janvier 2026",
+        "publisher": "Commune de Quédillac",
+        "date": null,
+        "locator": "Page 28, rubrique CCAS : bilan 2025."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Aix-en-Pévèle",
+    "code": "59004",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS d’Aix-en-Pévèle",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 147,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Colis des aînés du CCAS",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.aixenpevele.fr/wp-content/uploads/2026/02/PROCES-VERBAL-11122025.pdf#page=12",
+        "title": "Conseil municipal, procès-verbal du 11 décembre 2025",
+        "publisher": "Commune d’Aix-en-Pévèle",
+        "date": "2025-12-11",
+        "locator": "Commission n° 2, « Colis des aînés du CCAS »."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Saint-Apollinaire",
+    "code": "21540",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Ville de Saint-Apollinaire",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 700,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 71 ans et plus qui n’ont pas participé au repas",
+    "note": "Environ",
+    "sources": [
+      {
+        "url": "https://www.ville-st-apollinaire.fr/wp-content/uploads/sites/5/2024/12/RC-176.-VF-compresse.pdf#page=11",
+        "title": "Regards croisés n° 176, janvier–février 2025",
+        "publisher": "Ville de Saint-Apollinaire",
+        "date": null,
+        "locator": "Regards croisés n° 176, p. 11, bilan des fêtes de décembre 2024."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Varces-Allières-et-Risset",
+    "code": "38524",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Varces-Allières-et-Risset",
+    "title": "Colis de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 300,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Colis de Noël du CCAS remis le 3 décembre",
+    "note": "Chiffre donné par la presse locale",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2026/12/05/300-colis-de-noel-du-ccas-ont-ete-distribues-aux-seniors",
+        "title": "Le Dauphiné Libéré, 5 décembre 2026",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2026-12-05",
+        "locator": "Le titre donne le nombre et le début de l’article situe la remise le 3 décembre."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Creys-Mépieu",
+    "code": "38139",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Creys-Mépieu",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 126,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus, distribution le 20 décembre",
+    "note": "119 à domicile et 7 à l’hôpital",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/politique/2025/12/21/les-colis-de-noel-ont-ete-distribues",
+        "title": "Le Dauphiné Libéré, 21 décembre 2025",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-21",
+        "locator": "L’article indique 119 remises à domicile et 7 à l’hôpital."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Annoire",
+    "code": "39011",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS d’Annoire",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 69,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de plus de 74 ans, distribution le 24 décembre",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/politique/2025/12/24/les-aines-du-village-ont-recu-un-tres-colis-de-noel-bien-garni",
+        "title": "Le Progrès, 24 décembre 2025",
+        "publisher": "Le Progrès",
+        "date": "2025-12-24",
+        "locator": "L’article indique la remise de 69 colis le 24 décembre."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Saint-Alban-Leysse",
+    "code": "73222",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Alban-Leysse",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 438,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Paniers offerts par la commune aux seniors en trois séances",
+    "note": "Exact selon le corps de l’article",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/politique/2025/12/17/plus-de-400-paniers-gourmands-offerts-aux-aines",
+        "title": "Le Dauphiné Libéré, 17 décembre 2025",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-17",
+        "locator": "L’article indique 438 paniers et trois séances de distribution."
+      }
+    ],
+    "canalRecherche": "presse"
+  }
+]

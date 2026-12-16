@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Recquignies",
+    "code": "59495",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Recquignies",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 610,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 60 ans",
+    "note": "Le 12 novembre 2022, les élus ont remis 610 paniers gourmands. Les bons d’achat et les coquilles de décembre relèvent d’opérations distinctes.",
+    "sources": [
+      {
+        "url": "https://www.mairie-recquignies.fr/public/pdf/documents/1670070275.pdf#page=3",
+        "title": "Le Petit Réchignien, décembre 2022, p. 3",
+        "publisher": "Commune de Recquignies",
+        "date": "2022-12",
+        "locator": "Le bulletin rétrospectif indique 610 colis et illustre la nature alimentaire du panier."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Recquignies",
+    "code": "59495",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Recquignies",
+    "title": "Colis de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 570,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 60 ans",
+    "note": "Le 10 novembre 2018, les élus sont allés remettre 570 colis garnis. Le bulletin illustre les produits alimentaires du panier.",
+    "sources": [
+      {
+        "url": "https://www.mairie-recquignies.fr/public/pdf/documents/1542741888.pdf#page=4",
+        "title": "Le Petit Réchignien, novembre 2018, p. 4",
+        "publisher": "Commune de Recquignies",
+        "date": "2018-11",
+        "locator": "Le bulletin date et chiffre les remises et présente une photo du colis gourmand."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Trappes",
+    "code": "78621",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune de Trappes",
+    "title": "Colis de Noël des seniors",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Trappes",
+    "note": "La mairie a offert des colis contenant des douceurs aux seniors en décembre 2022. Les cadeaux du CCAS dans l’opération Noël pour tous sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.trappes.fr/sites/trappes/files/document/2023-01/mag-janvier-2023-def.pdf#page=4",
+        "title": "Trappesmag n° 174, janvier 2023, p. 4",
+        "publisher": "Commune de Trappes",
+        "date": "2023-01",
+        "locator": "Le retour en images sur les fêtes de décembre confirme la remise et la nature alimentaire, sans chiffrage."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Le Vésinet",
+    "code": "78650",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune du Vésinet",
+    "title": "Colis gourmands des seniors",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors du Vésinet",
+    "note": "La Ville a remis des colis garnis de gâteaux et autres douceurs les 14 et 15 décembre 2021. Ils ont remplacé le repas traditionnel annulé.",
+    "sources": [
+      {
+        "url": "https://www.levesinet.fr/wp-content/uploads/2022/02/LE-VESINET-MAG-78-200X260-FINAL-WEB.pdf#page=23",
+        "title": "Le Vésinet Mag’ n° 78, février-mars 2022, p. 23",
+        "publisher": "Commune du Vésinet",
+        "date": "2022-02",
+        "locator": "Le bulletin rétrospectif donne les dates, précise que les paniers ont été retirés et décrit le contenu de la pâtisserie locale."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Couilly-Pont-aux-Dames",
+    "code": "77128",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Couilly-Pont-aux-Dames",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus inscrits",
+    "note": "Le 11 décembre 2021, distribution de colis du CCAS garnis de produits locaux. Le nombre remis n’est pas indiqué. Les sachets de macarons remis aux résidents des deux maisons de retraite ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.couillypontauxdames.fr/images/bulletin/echo47.pdf#page=12",
+        "title": "L’Écho du village n° 47, hiver 2022, p. 12",
+        "publisher": "Commune de Couilly-Pont-aux-Dames",
+        "date": "2022",
+        "locator": "La rétrospective du CCAS date la journée et décrit les paniers gourmands et leurs fournisseurs 2021."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

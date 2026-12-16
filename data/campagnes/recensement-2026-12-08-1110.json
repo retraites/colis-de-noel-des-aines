@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Levens",
+    "code": "06075",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Levens",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 415,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Levensois âgés de 70 ans et plus",
+    "note": "Le bulletin d’hiver 2023 confirme une distribution qui s’est tenue le 12 décembre 2022.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/ef82a92f11feecec9b347973654c5e6e",
+        "title": "Infos Levens, hiver 2023, retour sur les colis de Noël",
+        "publisher": "Commune de Levens",
+        "date": "2023-01",
+        "locator": "Le bulletin municipal confirme la distribution de 415 colis de produits festifs par le CCAS en décembre 2022."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Le Beausset",
+    "code": "83016",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune et CCAS du Beausset",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le procès-verbal mentionne 389 colis simples et 311 doubles pour détailler les coûts d’achat ; ce décompte n’est pas repris comme total de remise.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/565a75dd9c01ee035e84dff1d2edda81",
+        "title": "Procès-verbal du conseil municipal du 12 janvier 2023",
+        "publisher": "Commune du Beausset",
+        "date": "2023-01-12",
+        "locator": "Les échanges du conseil confirment que les colis gourmands ont bien été offerts aux aînés en fin d’année 2022."
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Chanverrie",
+    "code": "85302",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "Commune de Chanverrie",
+    "title": "Colis gourmands des vœux aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 108,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés résidents des établissements",
+    "note": "Les élus ont apporté les colis dans les structures et les personnels les ont remis aux résidents, selon les règles sanitaires.",
+    "sources": [
+      {
+        "url": "https://www.chanverrie.fr/wp-content/uploads/2021/07/Lessentiel-Chanverrie-juin-2021.pdf#page=4",
+        "title": "L’Essentiel de Chanverrie, juin 2021, Succès pour les vœux 2021",
+        "publisher": "Commune de Chanverrie",
+        "date": "2021-06",
+        "locator": "Le bulletin communal confirme la remise effective de 108 colis gourmands aux aînés dans le cadre des vœux 2021."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Montgaillard-Lauragais",
+    "code": "31377",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Montgaillard-Lauragais",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "78 aînés de 70 ans et plus",
+    "note": "Le journal cite 78 personnes et un assortiment préparé par la conserverie locale ; il ne donne pas un décompte séparé de colis distribués.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/226558d20261b6021a09b5c3788c0104",
+        "title": "Journal de Montgaillard-Lauragais, n° 8, distribution des colis de Noël",
+        "publisher": "Commune de Montgaillard-Lauragais",
+        "date": "2023-02",
+        "locator": "Le journal communal confirme la remise des colis la semaine précédant Noël 2022."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Monteux",
+    "code": "84080",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Monteux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1175,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés concernés par le banquet des Têtes blanches",
+    "note": "La mairie a remplacé le banquet annulé pour raisons sanitaires par la remise de colis gourmands.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2020/12/23/la-commune-a-distribue-1-175-colis-gourmands-aux-montiliens",
+        "title": "La commune a distribué 1 175 colis gourmands aux Montiliens",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-23",
+        "locator": "Le reportage de décembre 2020 atteste la distribution municipale de 1 175 colis gourmands en remplacement du banquet."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

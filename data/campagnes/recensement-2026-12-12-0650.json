@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Bartenheim",
+    "code": "68021",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Bartenheim",
+    "title": "Colis de chocolats de Noël pour les aînés en établissement",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes originaires de Bartenheim résidant en maison de retraite, en EHPAD ou en IME",
+    "note": "Le bulletin communal du début de 2021 confirme que des personnes originaires du village résidant en maison de retraite, en EHPAD ou en IME ont reçu un colis de chocolats pour Noël 2020. Les habitants de 70 ans et plus hors de cette opération ont bénéficié d’un bon d’achat de 25 €, distinct des colis. Aucun effectif de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.bartenheim.fr/wp-inside/uploads/2021/11/bartenheim-magazine-municipal-s-blattle-2021-1.pdf#page=9",
+        "title": "S’Blättle, actions pour tous, p. 9",
+        "publisher": "Commune de Bartenheim",
+        "date": "2021",
+        "locator": "Le bulletin distingue les résidents ayant reçu des chocolats des bénéficiaires de bons."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lieu-Saint-Amand",
+    "code": "59348",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Lieu-Saint-Amand",
+    "title": "Colis au miel remis aux aînés lors du banquet",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin décrit des colis contenant du miel des ruches du parc lors du banquet du 18 octobre 2025 et des visites aux doyens absents. Les 163 convives ne sont pas un décompte de colis. Le colis de fin d’année est une opération distincte.",
+    "sources": [
+      {
+        "url": "https://www.mairie-lieu-saint-amand.fr/media/bulletin-nov-dec-2025-compressed.pdf#page=23",
+        "title": "Bulletin municipal novembre-décembre 2025, p. 23",
+        "publisher": "Commune de Lieu-Saint-Amand",
+        "date": "2025-12",
+        "locator": "Article Repas des Séniors : remise d’un colis et mention d’un pot de miel."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Wambrechies",
+    "code": "59636",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS de Wambrechies",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 510,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits auprès du CCAS",
+    "note": "Le bulletin confirme au moins 510 colis gourmands retirés depuis le 7 décembre 2022. Sur 856 personnes inscrites, les autres ont opté pour une livraison à domicile ; le total final remis par les deux canaux n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.wambrechies.fr/sites/default/files/atoms/files/le_lien_ndeg7.pdf#page=5",
+        "title": "Le Lien n° 7, p. 5",
+        "publisher": "Commune de Wambrechies",
+        "date": "2022",
+        "locator": "Rubrique Des colis et des sourires : 510 retraits effectifs, produits à boire et à manger."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Sennecey-lès-Dijon",
+    "code": "21605",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Sennecey-lès-Dijon",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 146,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui ne pouvaient pas participer au repas",
+    "note": "Le bulletin de février 2026 confirme la remise du 16 décembre 2025 de 78 colis pour personnes seules et 68 colis pour couples, soit 146 colis, avec terrines, miel et douceurs. Ne pas dénombrer les deux personnes de chaque couple comme deux colis.",
+    "sources": [
+      {
+        "url": "https://www.commune-sennecey-les-dijon.fr/wp-content/uploads/sites/29/2026/02/MAIRIE-SENNECEY-bulletin-47-01-2026-24-pages-BAT3_compressed.pdf#page=9",
+        "title": "Bulletin municipal n° 47, p. 9",
+        "publisher": "Commune de Sennecey-lès-Dijon",
+        "date": "2026-02",
+        "locator": "Rubrique Le colis de fin d’année : 78+68 colis effectivement remis le 16 décembre."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Marchiennes",
+    "code": "59375",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Marchiennes",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan du journal municipal confirme les remises du 14 décembre 2022 et la composition des coffrets de produits artisanaux. Environ 600 seniors ont reçu un coffret ; une visite à l’EHPAD est mentionnée séparément sans ventilation. Aucun total exact des colis n’est publié.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/je-suis-d-humeur-festive-5246030",
+        "title": "Journal d’information de Marchiennes n° 37, p. 4",
+        "publisher": "Commune de Marchiennes",
+        "date": "2023-03",
+        "locator": "Rétrospective des 13 et 14 décembre : remises constatées, produits artisanaux et visite distincte en établissement."
+      }
+    ],
+    "canalRecherche": "bulletin municipal (copie publique)"
+  }
+]

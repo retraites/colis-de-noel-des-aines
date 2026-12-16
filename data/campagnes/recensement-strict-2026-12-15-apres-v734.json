@@ -1,0 +1,133 @@
+[
+  {
+    "city": "Brevans",
+    "code": "39078",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Brevans",
+    "title": "Valisettes gourmandes de Noël remises aux aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus.",
+    "note": "Le 20 décembre 2017, les élus ont remis des valisettes de produits gourmands à la salle Jean Ferrat et en ont porté à domicile aux aînés absents. Le bulletin indique 61 bénéficiaires, sans total séparé de colis.",
+    "sources": [
+      {
+        "url": "https://www.brevans.fr/mairie/2018-01-brevannais.pdf#page=6",
+        "title": "Le Brevannais, janvier 2018",
+        "publisher": "Commune de Brevans",
+        "date": null,
+        "locator": "PDF p. 6, retour sur les colis des aînés."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Échenoz-la-Méline",
+    "code": "70207",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune d’Échenoz-la-Méline",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Les élus ont remis des colis de Noël remplis de gourmandises, préparés par la Sommellerie de France. Nombre, seuil d’âge et date précise non indiqués.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/culture-loisirs/2022/12/27/la-ville-distribue-les-colis-aux-aines",
+        "title": "La Ville distribue les colis aux aînés",
+        "publisher": "L’Est Républicain",
+        "date": "2022-12-27",
+        "locator": "Bilan de presse publié le 27 décembre 2022."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Bénesse-Maremne",
+    "code": "40036",
+    "dept": "40",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Bénesse-Maremne",
+    "title": "Colis de Noël avec ballotins de chocolats remis aux aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ayant franchi 80 ans, notamment les personnes empêchées de participer.",
+    "note": "Le bulletin rapporte que des conseillers municipaux ont porté leur colis aux aînés absents, à domicile ou en établissement. Le même numéro indique que les colis contenaient des ballotins de chocolats. Nombre et date exacte non indiqués.",
+    "sources": [
+      {
+        "url": "https://benesse-maremne.fr/images/Publications/Magazine-municipal-7.pdf#page=10",
+        "title": "Bénesse-Maremne le mag n° 7, janvier–mars 2016",
+        "publisher": "Commune de Bénesse-Maremne",
+        "date": null,
+        "locator": "PDF p. 10, bilan du Noël des aînés."
+      },
+      {
+        "url": "https://benesse-maremne.fr/images/Publications/Magazine-municipal-7.pdf#page=7",
+        "title": "Bénesse-Maremne le mag n° 7, janvier–mars 2016",
+        "publisher": "Commune de Bénesse-Maremne",
+        "date": null,
+        "locator": "PDF p. 7, ballotins de chocolats dans les colis de Noël des anciens."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saillant",
+    "code": "63309",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saillant",
+    "title": "Colis alimentaires de fin d’année remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune, y compris des résidents en maison de retraite.",
+    "note": "Le bilan indique que les aînés ont reçu des colis de fin d’année garnis de produits de deux auberges locales, Le Relais des Orgues et Le Droublieï. Le bulletin dénombre les bénéficiaires par catégories, sans total distinct de colis.",
+    "sources": [
+      {
+        "url": "https://www.saillant63.fr/userfile/fichier-telechargement/1754294811-BM-25-V4.pdf#page=29",
+        "title": "Bulletin municipal de Saillant, 2025",
+        "publisher": "Commune de Saillant",
+        "date": null,
+        "locator": "PDF p. 29, rubrique Vie municipale."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

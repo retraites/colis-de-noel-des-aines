@@ -1,0 +1,188 @@
+[
+  {
+    "city": "Biot",
+    "code": "06018",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Biot",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 250,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 75 ans et plus inscrites auprès du CCAS.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.biot.fr/250-colis-de-noel-distribues-aux-aines-du-ccas",
+        "title": "250 colis de Noël distribués aux aînés du CCAS",
+        "publisher": "Ville de Biot",
+        "date": null,
+        "locator": "Le bilan indique 250 colis et situe le début de la remise au 8 décembre 2025."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Laurenan",
+    "code": "22122",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "CCAS de Laurenan",
+    "title": "Colis du repas des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 20,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 70 ans et plus qui ne pouvaient venir au repas.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.laurenan.fr/wp-content/uploads/2026/02/bulletin-n-24-janvier-26-1-1.pdf#page=13",
+        "title": "Bulletin municipal de janvier 2026",
+        "publisher": "Commune de Laurenan",
+        "date": null,
+        "locator": "Rubrique « Repas du CCAS », bilan du 19 octobre 2025."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Fabrègues",
+    "code": "34095",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "CCAS de Fabrègues",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 455,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés empêchés pour raisons de santé ou de mobilité.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.fabregues.fr/wp-content/uploads/2026-02-Fabregues-Infos-N%C2%B054_WEB.pdf#page=10",
+        "title": "Fabrègues Infos n° 54, février 2026",
+        "publisher": "Ville de Fabrègues",
+        "date": null,
+        "locator": "Le bilan distingue 254 participants au repas du 12 décembre 2025 et 455 colis remis aux personnes empêchées."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "La Tourette",
+    "code": "42312",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de La Tourette",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 41,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui ne pouvaient se déplacer pour assister au repas de Noël.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2025/12/23/41-colis-de-noel-ont-ete-distribues-aux-anciens-de-la-commune",
+        "title": "41 colis de Noël ont été distribués aux anciens de la commune",
+        "publisher": "Le Progrès",
+        "date": "2025-12-23",
+        "locator": "L’article situe les 41 remises au 20 décembre 2025."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Saint-Victor-Malescours",
+    "code": "43227",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Victor-Malescours",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2025/12/14/les-colis-de-noel-ont-ete-distribues-aux-aines-du-village",
+        "title": "Les colis de Noël ont été distribués aux aînés du village",
+        "publisher": "Le Progrès",
+        "date": "2025-12-14",
+        "locator": "Le reportage relate la remise de colis de produits locaux en mairie. Aucun nombre n’est donné."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "La Ravoire",
+    "code": "73213",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de La Ravoire",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 550,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus qui en ont fait la demande.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.laravoire.fr/wp-content/uploads/2026/01/Agir-51.pdf#page=8",
+        "title": "Agir n° 51, janvier 2026",
+        "publisher": "Ville de La Ravoire",
+        "date": null,
+        "locator": "Rubrique Seniors : bilan des animations municipales de fin 2025."
+      }
+    ],
+    "canalRecherche": "mairie"
+  }
+]

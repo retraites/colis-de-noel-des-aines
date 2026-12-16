@@ -1,0 +1,157 @@
+[
+  {
+    "city": "La Châtre-Langlin",
+    "code": "36047",
+    "dept": "36",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de La Châtre-Langlin",
+    "title": "Colis gourmands des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés empêchés et résidents d’EHPAD",
+    "note": "Le bulletin indique que les personnes empêchées de participer au repas des aînés du 18 novembre 2023 et les résidents d’EHPAD ont reçu un colis gourmand. Aucun total de colis n’est publié.",
+    "sources": [
+      {
+        "url": "https://cdnc.heyzine.com/files/uploaded/v2/5d4022c334e96b5dc5aeecf7aea8b4a797f297d5.pdf#page=15",
+        "title": "Bulletin municipal Le Castelvicontois, p. 15 du PDF",
+        "publisher": "Commune de La Châtre-Langlin",
+        "date": "2024",
+        "locator": "Le bilan du CCAS date le repas de novembre 2023 et décrit les remises qui l’ont accompagné."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Marcolès",
+    "code": "15117",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Marcolès",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2009,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans",
+    "note": "Le bulletin de décembre 2009 relate la visite des bénévoles du CCAS aux plus de 80 ans pour leur remettre un colis gourmand avant les fêtes. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://marcoles.fr/wp-content/uploads/2015/04/bulletin_municipal_dec2009.pdf#page=16",
+        "title": "Bulletin municipal de décembre 2009, p. 16",
+        "publisher": "Commune de Marcolès",
+        "date": "2009-12",
+        "locator": "L’archive municipale rapporte les remises effectuées lors des visites du CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Épron",
+    "code": "14242",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "CCAS d’Épron",
+    "title": "Colis de pâtisseries et de chocolats des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes seules de plus de 75 ans",
+    "note": "Le bulletin de janvier à mars 2022 rapporte que des colis de pâtisseries et de chocolats ont été distribués en fin d’année aux personnes seules de plus de 75 ans, après l’annulation du thé musical. Les douceurs étaient fabriquées à Bretteville-sur-Odon ; l’organisateur était le CCAS d’Épron.",
+    "sources": [
+      {
+        "url": "https://www.mairie-epron.fr/files2/fck/files/Bulletin-455-BASSE-DEF.pdf#page=9",
+        "title": "Bulletin municipal d’Épron n° 455, p. 9",
+        "publisher": "Commune d’Épron",
+        "date": "2022-01",
+        "locator": "Le bilan municipal atteste la distribution et précise le contenu et l’organisateur."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Montgaillard-Lauragais",
+    "code": "31377",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Montgaillard-Lauragais",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Montgaillard-Lauragais",
+    "note": "Le journal municipal de mars 2024 rapporte le retrait des colis confectionnés par la Conserverie du Lauragais avant Noël 2023 et la livraison à domicile pour les absents. La quarantaine de participants au rassemblement n’est pas le total des colis.",
+    "sources": [
+      {
+        "url": "https://www.montgaillard-lauragais.fr/_files/montgaillard-lauragais-journal-11-web.pdf#page=3",
+        "title": "L’Essentiel n° 11, mars 2024, p. 3",
+        "publisher": "Commune de Montgaillard-Lauragais",
+        "date": "2024-03",
+        "locator": "Le bulletin atteste deux modes de remise effective et identifie le préparateur des colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Montgaillard-Lauragais",
+    "code": "31377",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Montgaillard-Lauragais",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Montgaillard-Lauragais",
+    "note": "Dans le bilan de la distribution de Noël 2022, la commune précise que le CCAS avait déjà organisé une distribution de colis gourmands en 2021. Le nombre de destinataires indiqué dans ce bilan se rapporte à 2022, pas à 2021.",
+    "sources": [
+      {
+        "url": "https://www.montgaillard-lauragais.fr/_files/montgaillard-lauragais-journal-8-web2.pdf#page=5",
+        "title": "L’Essentiel n° 8, février 2023, p. 5 du PDF",
+        "publisher": "Commune de Montgaillard-Lauragais",
+        "date": "2023-02",
+        "locator": "Le bulletin municipal cite expressément le précédent de 2021 ; aucun chiffre n’est repris pour cette édition."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

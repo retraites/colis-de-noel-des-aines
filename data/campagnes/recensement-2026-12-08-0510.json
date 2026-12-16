@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Beutal",
+    "code": "25059",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Beutal",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 25,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin municipal 2025 atteste 25 colis alimentaires distribués aux aînés avant Noël 2024. La photographie de la rubrique montre les denrées ; les cadeaux aux enfants sont distincts.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/files/news/attachments/4860/2025210105333836630_bulletin-2025.pdf#page=24",
+        "title": "Bulletin municipal de Beutal 2025, p. 24",
+        "publisher": "Commune de Beutal",
+        "date": null,
+        "locator": "Le bulletin municipal 2025 atteste 25 colis alimentaires distribués aux aînés avant Noël 2024. La photographie de la rubrique montre les denrées ; les cadeaux aux enfants sont distincts."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Mirepoix-sur-Tarn",
+    "code": "31346",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Mirepoix-sur-Tarn",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin de décembre 2021 confirme la tournée des élus et la remise de colis avec conserves, miel, thé et clémentines. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://mirepoixsurtarn.fr/wp-content/uploads/2021/11/BULLETIN-MUNICIPAL-sept-2021-VDEF.pdf#page=8",
+        "title": "Bulletin municipal de décembre 2021, p. 8",
+        "publisher": "Commune de Mirepoix-sur-Tarn",
+        "date": null,
+        "locator": "Le bulletin de décembre 2021 confirme la tournée des élus et la remise de colis avec conserves, miel, thé et clémentines. Aucun total publié."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lommerange",
+    "code": "57411",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "CCAS de Lommerange",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 58,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le site communal atteste la livraison aux aînés par le CCAS de 29 colis individuels et 29 colis pour couples, soit 58, confectionnés par un fournisseur de colis gastronomiques.",
+    "sources": [
+      {
+        "url": "https://www.lommerange.fr/culture-patrimoine/historique/armoiries-historique-du-nom.html?catid=102&id=1907%3Ades-colis-et-un-repas-pour-les-anciens&view=article",
+        "title": "Des colis et un repas pour les anciens",
+        "publisher": "Commune de Lommerange",
+        "date": "2022-12-31",
+        "locator": "Le site communal atteste la livraison aux aînés par le CCAS de 29 colis individuels et 29 colis pour couples, soit 58, confectionnés par un fournisseur de colis gastronomiques."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Notre-Dame-du-Pré",
+    "code": "73190",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Notre-Dame-du-Pré",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le procès-verbal de janvier 2024 confirme que les colis gourmands habituels ont été distribués aux aînés en fin d’année 2023, sans total publié.",
+    "sources": [
+      {
+        "url": "https://api.neopse.com/rest/site/files/download/1912638#page=6",
+        "title": "Procès-verbal du conseil municipal du 15 janvier 2024, p. 6",
+        "publisher": "Commune de Notre-Dame-du-Pré",
+        "date": "2024-01-15",
+        "locator": "Le procès-verbal de janvier 2024 confirme que les colis gourmands habituels ont été distribués aux aînés en fin d’année 2023, sans total publié."
+      }
+    ],
+    "canalRecherche": "procès-verbal"
+  },
+  {
+    "city": "Saint-Jean-de-Luz",
+    "code": "64483",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS et commune de Saint-Jean-de-Luz",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 80 ans bénéficiaires de l’APA",
+    "note": "Le compte rendu du 13 décembre 2022 atteste le début des remises à domicile de colis de produits locaux aux aînés bénéficiaires de l’APA. Les 135 personnes correspondent au public visé, pas à un décompte final.",
+    "sources": [
+      {
+        "url": "https://www.saintjeandeluz.fr/fr/distribution-des-colis-de-noel-aux-seniors/",
+        "title": "Distribution des colis de Noël aux seniors",
+        "publisher": "Commune de Saint-Jean-de-Luz",
+        "date": "2022-12-13",
+        "locator": "Le compte rendu du 13 décembre 2022 atteste le début des remises à domicile de colis de produits locaux aux aînés bénéficiaires de l’APA. Les 135 personnes correspondent au public visé, pas à un décompte final."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

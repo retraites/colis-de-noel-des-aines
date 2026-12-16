@@ -1,0 +1,536 @@
+[
+  {
+    "city": "Asnières-sur-Seine",
+    "code": "92004",
+    "dept": "92",
+    "region": "Île-de-France",
+    "year": 2017,
+    "org": "Ville d’Asnières-sur-Seine",
+    "title": "Colis de Noël des seniors",
+    "q": 4000,
+    "stage": "distribue",
+    "approx": false,
+    "amount": 47800,
+    "amountKind": "budget",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors d’Asnières-sur-Seine.",
+    "note": "L’enquête chiffre l’enveloppe des colis à 47 800 €.",
+    "sources": [
+      {
+        "url": "https://www.leparisien.fr/hauts-de-seine-92/hauts-de-seine-comment-votre-ville-gate-ses-seniors-a-noel-13-12-2017-7450749.php",
+        "title": "Enquête sur les cadeaux de Noël aux seniors des Hauts-de-Seine",
+        "publisher": "Le Parisien",
+        "date": "2017-12-13",
+        "locator": "rubriques sur les paniers gourmands et les cadeaux alternatifs"
+      }
+    ]
+  },
+  {
+    "city": "Clichy",
+    "code": "92024",
+    "dept": "92",
+    "region": "Île-de-France",
+    "year": 2017,
+    "org": "Ville de Clichy",
+    "title": "Colis de Noël des seniors",
+    "q": 4100,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Détenteurs de la carte seniors.",
+    "note": "Volume annoncé avant l’achèvement de la campagne.",
+    "sources": [
+      {
+        "url": "https://www.leparisien.fr/hauts-de-seine-92/hauts-de-seine-comment-votre-ville-gate-ses-seniors-a-noel-13-12-2017-7450749.php",
+        "title": "Enquête sur les cadeaux de Noël aux seniors des Hauts-de-Seine",
+        "publisher": "Le Parisien",
+        "date": "2017-12-13",
+        "locator": "Passage sur Clichy dans l’enquête municipale du 13 décembre 2017."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Colombes",
+    "code": "92025",
+    "dept": "92",
+    "region": "Île-de-France",
+    "year": 2017,
+    "org": "Ville de Colombes",
+    "title": "Paniers de Noël des seniors",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": 75000,
+    "amountKind": "budget",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "4 900 personnes ont choisi le panier. L’article indique un budget de 75 000 €.",
+    "sources": [
+      {
+        "url": "https://www.leparisien.fr/hauts-de-seine-92/hauts-de-seine-comment-votre-ville-gate-ses-seniors-a-noel-13-12-2017-7450749.php",
+        "title": "Enquête sur les cadeaux de Noël aux seniors des Hauts-de-Seine",
+        "publisher": "Le Parisien",
+        "date": "2017-12-13",
+        "locator": "Passage sur Colombes dans l’enquête municipale du 13 décembre 2017."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Clamart",
+    "code": "92023",
+    "dept": "92",
+    "region": "Île-de-France",
+    "year": 2017,
+    "org": "Ville de Clamart",
+    "title": "Paniers de Noël des seniors",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Clamart.",
+    "note": "2 750 personnes ont choisi le panier. Les inscriptions au repas sont distinctes.",
+    "sources": [
+      {
+        "url": "https://www.leparisien.fr/hauts-de-seine-92/hauts-de-seine-comment-votre-ville-gate-ses-seniors-a-noel-13-12-2017-7450749.php",
+        "title": "Enquête sur les cadeaux de Noël aux seniors des Hauts-de-Seine",
+        "publisher": "Le Parisien",
+        "date": "2017-12-13",
+        "locator": "Passage sur Clamart dans l’enquête municipale du 13 décembre 2017."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Châtillon",
+    "code": "92020",
+    "dept": "92",
+    "region": "Île-de-France",
+    "year": 2017,
+    "org": "Ville de Châtillon",
+    "title": "Colis de Noël des seniors",
+    "q": 1200,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Châtillon.",
+    "note": "Budget annoncé de 18 € par personne. L’article ne donne aucun prix d’achat par colis.",
+    "sources": [
+      {
+        "url": "https://www.leparisien.fr/hauts-de-seine-92/hauts-de-seine-comment-votre-ville-gate-ses-seniors-a-noel-13-12-2017-7450749.php",
+        "title": "Enquête sur les cadeaux de Noël aux seniors des Hauts-de-Seine",
+        "publisher": "Le Parisien",
+        "date": "2017-12-13",
+        "locator": "Passage sur Châtillon dans l’enquête municipale du 13 décembre 2017."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Meudon",
+    "code": "92048",
+    "dept": "92",
+    "region": "Île-de-France",
+    "year": 2017,
+    "org": "Ville de Meudon",
+    "title": "Colis gourmands de Noël",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": 93000,
+    "amountKind": "budget",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Meudon.",
+    "note": "Le journal attribue 93 000 € à cette campagne.",
+    "sources": [
+      {
+        "url": "https://www.leparisien.fr/hauts-de-seine-92/hauts-de-seine-comment-votre-ville-gate-ses-seniors-a-noel-13-12-2017-7450749.php",
+        "title": "Enquête sur les cadeaux de Noël aux seniors des Hauts-de-Seine",
+        "publisher": "Le Parisien",
+        "date": "2017-12-13",
+        "locator": "Passage sur Meudon dans l’enquête municipale du 13 décembre 2017."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Courbevoie",
+    "code": "92026",
+    "dept": "92",
+    "region": "Île-de-France",
+    "year": 2017,
+    "org": "Ville de Courbevoie",
+    "title": "Colis gourmands de Noël",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Courbevoie.",
+    "note": "2 500 seniors sont mentionnés. Le volume de colis n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://www.leparisien.fr/hauts-de-seine-92/hauts-de-seine-comment-votre-ville-gate-ses-seniors-a-noel-13-12-2017-7450749.php",
+        "title": "Enquête sur les cadeaux de Noël aux seniors des Hauts-de-Seine",
+        "publisher": "Le Parisien",
+        "date": "2017-12-13",
+        "locator": "Passage sur Courbevoie dans l’enquête municipale du 13 décembre 2017."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Gennevilliers",
+    "code": "92036",
+    "dept": "92",
+    "region": "Île-de-France",
+    "year": 2017,
+    "org": "Ville de Gennevilliers",
+    "title": "Paniers de Noël des seniors",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Gennevilliers.",
+    "note": "La majorité des seniors a choisi le panier gourmand. L’enveloppe de 41 700 € annoncée pour Noël couvre aussi les pochettes d’accessoires. Le coût des paniers reste à établir.",
+    "sources": [
+      {
+        "url": "https://www.leparisien.fr/hauts-de-seine-92/hauts-de-seine-comment-votre-ville-gate-ses-seniors-a-noel-13-12-2017-7450749.php",
+        "title": "Enquête sur les cadeaux de Noël aux seniors des Hauts-de-Seine",
+        "publisher": "Le Parisien",
+        "date": "2017-12-13",
+        "locator": "Passage sur Gennevilliers dans l’enquête municipale du 13 décembre 2017."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Levallois-Perret",
+    "code": "92044",
+    "dept": "92",
+    "region": "Île-de-France",
+    "year": 2017,
+    "org": "Ville de Levallois-Perret",
+    "title": "Colis de Noël des seniors",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 60 ans.",
+    "note": "Le journal décrit des envois de colis de fête contenant notamment du vin. Le programme vise 12 000 habitants de plus de 60 ans. Le nombre de colis effectivement reçus reste à établir.",
+    "sources": [
+      {
+        "url": "https://www.leparisien.fr/hauts-de-seine-92/hauts-de-seine-comment-votre-ville-gate-ses-seniors-a-noel-13-12-2017-7450749.php",
+        "title": "Enquête sur les cadeaux de Noël aux seniors des Hauts-de-Seine",
+        "publisher": "Le Parisien",
+        "date": "2017-12-13",
+        "locator": "Passage sur Levallois-Perret dans l’enquête municipale du 13 décembre 2017."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Sèvres",
+    "code": "92072",
+    "dept": "92",
+    "region": "Île-de-France",
+    "year": 2017,
+    "org": "Ville de Sèvres",
+    "title": "Paniers gourmands de Noël",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 65 ans disposant de faibles revenus.",
+    "note": "Le journal décrit un panier gourmand proposé aux plus de 65 ans disposant de faibles revenus. L’aide au chauffage est une prestation distincte.",
+    "sources": [
+      {
+        "url": "https://www.leparisien.fr/hauts-de-seine-92/hauts-de-seine-comment-votre-ville-gate-ses-seniors-a-noel-13-12-2017-7450749.php",
+        "title": "Enquête sur les cadeaux de Noël aux seniors des Hauts-de-Seine",
+        "publisher": "Le Parisien",
+        "date": "2017-12-13",
+        "locator": "Passage sur Sèvres dans l’enquête municipale du 13 décembre 2017."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Colombes",
+    "code": "92025",
+    "dept": "92",
+    "region": "Île-de-France",
+    "year": 2023,
+    "org": "Ville de Colombes",
+    "title": "Colis de Noël des seniors",
+    "q": 4870,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans.",
+    "note": "Le journal municipal indique le nombre de colis effectivement distribués.",
+    "sources": [
+      {
+        "url": "https://www.colombes.fr/app/uploads/2024/03/VAC_De__c-Janv__29_BAT_BD_planches-1.pdf#page=9",
+        "title": "Vivre à Colombes, décembre 2023–janvier 2024",
+        "publisher": "Ville de Colombes",
+        "date": null,
+        "locator": "dossier seniors, chiffres clés de Noël 2023"
+      }
+    ]
+  },
+  {
+    "city": "Asnières-sur-Seine",
+    "code": "92004",
+    "dept": "92",
+    "region": "Île-de-France",
+    "year": 2022,
+    "org": "CCAS d’Asnières-sur-Seine et association Linkee",
+    "title": "Colis alimentaires trimestriels",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes et familles précaires orientées par le réseau associatif.",
+    "note": "Le CCAS finance les denrées et Linkee contribue à l’approvisionnement. Pour la seule mission Handicap, 31 ménages ont bénéficié du service. Le nombre de colis pour tous les publics reste inconnu.",
+    "sources": [
+      {
+        "url": "https://asnieres-sur-seine.fr/fileadmin/Medias_et_documents/Publications/Rapports/Rapport_CCPA_accessibilite-Asnieres-sur-Seine_2022.pdf#page=33",
+        "title": "Rapport 2022 de la commission communale pour l’accessibilité",
+        "publisher": "Ville d’Asnières-sur-Seine",
+        "date": null,
+        "locator": "p. 33–34, distributions trimestrielles"
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Gonesse",
+    "code": "95277",
+    "dept": "95",
+    "region": "Île-de-France",
+    "year": 2020,
+    "org": "Ville de Gonesse et partenaires locaux",
+    "title": "Paniers solidaires de décembre",
+    "q": 742,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants touchés par les conséquences économiques et sanitaires de la pandémie.",
+    "note": "La Ville chiffre 742 paniers pour 2 572 personnes sur trois journées. Associations et commerces ont donné des denrées alimentaires et des produits d’hygiène. Cette aide est distincte du Noël des seniors.",
+    "sources": [
+      {
+        "url": "https://www.ville-gonesse.fr/sites/default/files/g272v3_bd.pdf#page=5",
+        "title": "Le Gonessien nº 272, février 2021",
+        "publisher": "Ville de Gonesse",
+        "date": null,
+        "locator": "p. 4–5, bilan des paniers solidaires de décembre 2020"
+      }
+    ],
+    "family": "festif-solidaire"
+  },
+  {
+    "city": "Clichy",
+    "code": "92024",
+    "dept": "92",
+    "region": "Île-de-France",
+    "year": 2020,
+    "org": "CCAS de Clichy",
+    "title": "Colis alimentaires aux jeunes en résidence",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Étudiants et jeunes travailleurs en difficulté dans des résidences clichoises.",
+    "note": "Le CCAS a livré des denrées non périssables. La Ville dénombre environ 100 personnes aidées, sans préciser le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.ville-clichy.fr/actualite/5169/17-de-l-aide-alimentaire-pour-100-jeunes-clichois.htm",
+        "title": "De l’aide alimentaire pour 100 jeunes Clichois",
+        "publisher": "Ville de Clichy",
+        "date": "2020-06-12",
+        "locator": "rôle du CCAS et livraisons en résidence"
+      }
+    ],
+    "family": "solidarite"
+  },
+  {
+    "city": "Clichy",
+    "code": "92024",
+    "dept": "92",
+    "region": "Île-de-France",
+    "year": 2024,
+    "org": "Ville de Clichy",
+    "title": "Colis de Noël des seniors",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors clichois.",
+    "note": "Le magazine confirme une distribution au foyer Maurice-Vergnes. La remise de chocolats à la Fondation Roguet relève d’une autre action.",
+    "sources": [
+      {
+        "url": "https://www.ville-clichy.fr/cms_viewFile.php?idtf=70752&path=Cactus-103-Janvier-2025.pdf#page=18",
+        "title": "Clichy Actus nº 103, janvier 2025",
+        "publisher": "Ville de Clichy",
+        "date": null,
+        "locator": "p. 18–19, fêtes de décembre"
+      }
+    ]
+  },
+  {
+    "city": "Meudon",
+    "code": "92048",
+    "dept": "92",
+    "region": "Île-de-France",
+    "year": 2024,
+    "org": "Ville de Meudon",
+    "title": "Colis gourmands de Noël",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Meudon.",
+    "note": "Le magazine communal confirme que les seniors pouvaient choisir entre colis, repas et spectacle.",
+    "sources": [
+      {
+        "url": "https://www.meudon.fr/app/uploads/2025/01/Chloroville_218_fev2025.pdf#page=30",
+        "title": "Chloroville nº 218, février 2025",
+        "publisher": "Ville de Meudon",
+        "date": null,
+        "locator": "p. 30, retour sur Noël 2024"
+      }
+    ]
+  },
+  {
+    "city": "Meudon",
+    "code": "92048",
+    "dept": "92",
+    "region": "Île-de-France",
+    "year": 2025,
+    "org": "Ville de Meudon",
+    "title": "Colis gourmands de Noël",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans.",
+    "note": "L’offre inclut un coffret gourmand au choix avec un déjeuner dansant ou un goûter-spectacle.",
+    "sources": [
+      {
+        "url": "https://www.meudon.fr/app/uploads/2025/12/Chloroville_227_dec2025-janv2026.pdf#page=25",
+        "title": "Chloroville nº 227, décembre 2025–janvier 2026",
+        "publisher": "Ville de Meudon",
+        "date": null,
+        "locator": "p. 25, choix des seniors"
+      }
+    ]
+  },
+  {
+    "city": "Thorigny-sur-Marne",
+    "code": "77464",
+    "dept": "77",
+    "region": "Île-de-France",
+    "year": 2023,
+    "org": "Ville de Thorigny-sur-Marne et CCAS",
+    "title": "Colis gourmands de Noël",
+    "q": null,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus ayant choisi le colis.",
+    "note": "La publication municipale annonce plus de 800 personnes ayant choisi le panier, sans chiffrer les colis retirés entre le 18 et le 22 décembre.",
+    "sources": [
+      {
+        "url": "https://www.thorigny.fr/sites/default/files/web._vat_n52_fevrier_2024.pdf#page=5",
+        "title": "Vivre à Thorigny nº 52, février 2024",
+        "publisher": "Ville de Thorigny-sur-Marne",
+        "date": null,
+        "locator": "p. 5, remise des colis du 18 au 22 décembre"
+      }
+    ]
+  }
+]

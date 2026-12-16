@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Anor",
+    "code": "59012",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS d’Anor",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 425,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Anor",
+    "note": "Près de 600 bénéficiaires ; les bons d’achat sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.anor.fr/fichiers/journaux/40.pdf#page=25",
+        "title": "Bulletin municipal d’Anor, janvier 2026",
+        "publisher": "Ville d’Anor",
+        "date": null,
+        "locator": "p. 25 : 425 colis gourmands préparés et distribués."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Peyraud",
+    "code": "07174",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Peyraud",
+    "title": "Colis gourmands pour les seniors",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Remise le 17 décembre 2021. Aucun total confirmé.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2021/12/20/les-colis-gourmands-ont-ete-distribues-aux-seniors",
+        "title": "Les colis gourmands ont été distribués aux seniors",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2021-12-20",
+        "locator": "L’article et son extrait public confirment la remise par le CCAS."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Sept-Sorts",
+    "code": "77448",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Sept-Sorts",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Sept-Sorts",
+    "note": "La sortie habituelle ayant été annulée, les colis ont été remis à domicile le 17 décembre. Les bons d’achat des enfants sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.sept-sorts.fr/wp-content/uploads/2020/12/sept-sortais-n%C2%B0-38-decembre-2020-.pdf#page=5",
+        "title": "Le Sept-Sortais n° 38, décembre 2020",
+        "publisher": "Commune de Sept-Sorts",
+        "date": null,
+        "locator": "p. 5 : compte rendu de la remise à domicile du 17 décembre."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Germain-sur-Morin",
+    "code": "77413",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Saint-Germain-sur-Morin",
+    "title": "Colis gastronomiques pour les seniors",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Saint-Germain-sur-Morin",
+    "note": "Remise du 13 décembre 2018 ; total non chiffré.",
+    "sources": [
+      {
+        "url": "https://www.saint-germain-sur-morin.org/images/bulletins/LE-LIEN---mars-2019-min.pdf#page=4",
+        "title": "Le Lien, mars 2019",
+        "publisher": "Commune de Saint-Germain-sur-Morin",
+        "date": null,
+        "locator": "p. 4 : retour sur la distribution du 13 décembre par le CCAS."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

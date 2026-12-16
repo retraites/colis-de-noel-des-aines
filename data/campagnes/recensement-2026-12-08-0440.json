@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Ville-sur-Jarnioux",
+    "code": "69265",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Ville-sur-Jarnioux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 53,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin municipal de 2024 confirme 53 colis gourmands distribués pour les fêtes 2023.",
+    "sources": [
+      {
+        "url": "https://www.ville-sur-jarnioux.fr/wp-content/uploads/2024/02/BULLETIN-VILLE-SUR-JARNIOUX-2024.pdf#page=15",
+        "title": "Bulletin municipal 2024, p. 15",
+        "publisher": "Commune de Ville-sur-Jarnioux",
+        "date": null,
+        "locator": "Le bulletin municipal de 2024 confirme 53 colis gourmands distribués pour les fêtes 2023."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Ville-sur-Jarnioux",
+    "code": "69265",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Ville-sur-Jarnioux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas",
+    "note": "Le bulletin municipal 2026 relate la remise de colis gourmands par les jeunes élus et les élus municipaux à la fin de décembre 2025. Aucun décompte publié.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/b0424c3fd1e003bdde88362ed28f60aa",
+        "title": "Bulletin municipal 2026, rubrique Les colis gourmands, p. 19",
+        "publisher": "Commune de Ville-sur-Jarnioux",
+        "date": null,
+        "locator": "Le bulletin municipal 2026 relate la remise de colis gourmands par les jeunes élus et les élus municipaux à la fin de décembre 2025. Aucun décompte publié."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "La Chapelle-sur-Oreuse",
+    "code": "89080",
+    "dept": "89",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de La Chapelle-sur-Oreuse",
+    "title": "Colis gourmands du repas des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin municipal d’hiver relate la livraison à domicile de colis gourmands par les élus et des bénévoles, le matin du repas des aînés le 27 septembre 2025. Aucun décompte publié.",
+    "sources": [
+      {
+        "url": "https://lachapellesuroreuse.fr/wp-content/uploads/2025/11/Chapelin140_VPRINT_web.pdf#page=2",
+        "title": "Le Chapelin n°140, hiver 2025, p. 2",
+        "publisher": "Commune de La Chapelle-sur-Oreuse",
+        "date": null,
+        "locator": "Le bulletin municipal d’hiver relate la livraison à domicile de colis gourmands par les élus et des bénévoles, le matin du repas des aînés le 27 septembre 2025. Aucun décompte publié."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Sépeaux-Saint Romain",
+    "code": "89388",
+    "dept": "89",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Sépeaux-Saint-Romain",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 76,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "La mairie décompte 55 colis simples et 21 colis pour couples (76 colis dans ces deux formats), avec des douceurs salées et sucrées. Elle mentionne aussi une remise en EHPAD sans quantité précisée ; ce volet n’est pas compté dans les 76.",
+    "sources": [
+      {
+        "url": "https://sepeauxsaintromain.fr/colis-aines/",
+        "title": "Un colis pour nos aînés",
+        "publisher": "Commune de Sépeaux-Saint-Romain",
+        "date": "2020-12-19",
+        "locator": "La mairie décompte 55 colis simples et 21 colis pour couples (76 colis dans ces deux formats), avec des douceurs salées et sucrées. Elle mentionne aussi une remise en EHPAD sans quantité précisée ; ce volet n’est pas compté dans les 76."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Sépeaux-Saint Romain",
+    "code": "89388",
+    "dept": "89",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Sépeaux-Saint-Romain",
+    "title": "Corbeilles de Noël aux aînés en maison de retraite",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 6,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés en maison de retraite",
+    "note": "Le bulletin de décembre 2017 décompte six corbeilles de friandises remises aux aînés en maison de retraite. Il mentionne aussi 51 colis pour personnes seules et 24 pour des couples, dont le contenu n’est pas précisé ; ils ne sont pas inclus dans les six.",
+    "sources": [
+      {
+        "url": "https://sepeauxsaintromain.fr/wp-content/uploads/2020/12/8-Petit-journal-dec-2017-compresse.pdf#page=16",
+        "title": "Le Petit Journal de décembre 2017, p. 16",
+        "publisher": "Commune de Sépeaux-Saint-Romain",
+        "date": null,
+        "locator": "Le bulletin de décembre 2017 décompte six corbeilles de friandises remises aux aînés en maison de retraite. Il mentionne aussi 51 colis pour personnes seules et 24 pour des couples, dont le contenu n’est pas précisé ; ils ne sont pas inclus dans les six."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

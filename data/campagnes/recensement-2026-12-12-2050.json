@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Richardménil",
+    "code": "54459",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Richardménil",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "L’édition du 12 décembre rapporte la remise de colis par la municipalité via le CCAS, à la Maison des Associations. L’extrait de l’archive précise vins et foie gras. Aucun total confirmé.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/social/2022/12/12/colis-des-aines",
+        "title": "Colis des Aînés",
+        "publisher": "L’Est Républicain",
+        "date": "2022-12-12",
+        "locator": "Article local et extrait de l’archive du 12 décembre identifient la remise et son caractère alimentaire."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Dannemarie",
+    "code": "68068",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune de Dannemarie",
+    "title": "Colis de douceurs de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus",
+    "note": "Le récit municipal confirme que les aînés présents au spectacle du 14 décembre 2025 sont repartis avec un colis de douceurs. Aucun chiffre n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.dannemarie.fr/wp-content/uploads/2026/03/le-lien-2025-210x230-36p-bat.pdf?x99744=#page=12",
+        "title": "Le Lien 2025, p. 22–23",
+        "publisher": "Commune de Dannemarie",
+        "date": "2026-03",
+        "locator": "Le bilan municipal rend compte de la remise de colis de douceurs."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Dannemarie",
+    "code": "68068",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune de Dannemarie",
+    "title": "Colis de douceurs de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus",
+    "note": "Le 15 décembre 2024, les aînés présents au Viaduc ont reçu un colis de douceurs. Ceux des absents ont été distribués à domicile. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.dannemarie.fr/wp-content/uploads/2025/04/le-lien-2024-210x230-36p-bat.pdf?x59651=#page=4",
+        "title": "Le Lien 2024, p. 6–7",
+        "publisher": "Commune de Dannemarie",
+        "date": "2025-04",
+        "locator": "Le bilan municipal rend compte de la remise de colis de douceurs."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Dannemarie",
+    "code": "68068",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune de Dannemarie",
+    "title": "Colis de douceurs de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 300,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; tournée mentionnée pour les 73 ans et plus",
+    "note": "Le bulletin indique 300 colis de douceurs remis dans le récit de la fête. Il signale aussi des livraisons à domicile sans en préciser le nombre ni indiquer si elles sont comprises dans les 300. Donc au moins 300 remises, pas de total consolidé.",
+    "sources": [
+      {
+        "url": "https://www.dannemarie.fr/wp-content/uploads/2023/04/le-lien-2022-210x230-32p.pdf?x99744=#page=7",
+        "title": "Le Lien 2022, p. 12",
+        "publisher": "Commune de Dannemarie",
+        "date": "2023-04",
+        "locator": "Le bilan municipal rend compte de la remise de colis de douceurs."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Dannemarie",
+    "code": "68068",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune de Dannemarie",
+    "title": "Colis de douceurs de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le 19 décembre 2021, les participants au concert ont reçu un colis de douceurs. Les délégués de quartier ont remis les autres à domicile. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.dannemarie.fr/wp-content/uploads/2022/04/dannemarie-lien-2021.pdf?x99744=#page=6",
+        "title": "Le Lien 2021, rubrique Santé et social",
+        "publisher": "Commune de Dannemarie",
+        "date": "2022-04",
+        "locator": "Le bilan municipal rend compte de la remise de colis de douceurs."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

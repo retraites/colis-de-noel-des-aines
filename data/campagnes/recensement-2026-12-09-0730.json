@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Moras-en-Valloire",
+    "code": "26213",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Moras-en-Valloire",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La presse rapporte une distribution par les élus en décembre 2024. Le total n’est pas indiqué dans l’extrait public.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2024/12/23/du-bonheur-et-des-sourires-dans-les-colis-de-noel",
+        "title": "Du bonheur et des sourires dans les colis de Noël",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2024-12-23",
+        "locator": "Compte rendu et résumé d’archive : distribution par les élus aux aînés."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Arthun",
+    "code": "42009",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS d’Arthun",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La distribution a remplacé le repas de fin d’année annulé. La présence du maire et des membres du CCAS lors de la remise est attestée.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2020/12/25/les-colis-de-noel-distribues",
+        "title": "Les colis de Noël distribués",
+        "publisher": "Le Progrès",
+        "date": "2020-12-25",
+        "locator": "Compte rendu d’Arthun : colis gourmand et remise par le maire et le CCAS."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Fenouillet",
+    "code": "31182",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Fenouillet",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "La presse rapporte plus de 550 colis remis pendant deux jours à la Maison des Associations. Le chiffre exact n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2020/12/16/seniors-remise-de-colis-en-musique-9260374.php",
+        "title": "Seniors : remise de colis en musique",
+        "publisher": "La Dépêche du Midi",
+        "date": "2020-12-16",
+        "locator": "Le compte rendu confirme la remise effective et décrit les produits alimentaires dans les colis."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Conand",
+    "code": "01111",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Conand",
+    "title": "Paniers de Noël de spécialités régionales",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus, dont des résidents en EHPAD",
+    "note": "L’article compte 21 bénéficiaires, dont trois en EHPAD. Les deux personnes qui ont livré les paniers étaient élues en 2020.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/culture-loisirs/2020/12/25/21-habitants-ont-recu-un-colis-de-noel",
+        "title": "21 habitants ont reçu un colis de Noël",
+        "publisher": "Le Progrès",
+        "date": "2020-12-25",
+        "locator": "Compte rendu de la remise sur deux jours ; l’extrait indexé décrit les spécialités régionales."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Denonville",
+    "code": "28129",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Denonville",
+    "title": "Colis gourmands au rendez-vous de Noël des seniors",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remis le 2 décembre à la suite d’un moment festif ; le bulletin ne publie pas de quantité.",
+    "sources": [
+      {
+        "url": "https://denonville.fr/wp-content/uploads/sites/232/2020/05/Echo-88-de-Decembre-2023-A4.pdf#page=3",
+        "title": "L’Écho de Denonville n° 88",
+        "publisher": "Commune de Denonville",
+        "date": "2023-12",
+        "locator": "Le bulletin indique la remise des colis gourmands lors de l’événement du 2 décembre."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

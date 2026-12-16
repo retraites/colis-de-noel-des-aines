@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Servon",
+    "code": "77450",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Servon",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de 65 ans et plus",
+    "note": "Le CCAS a remis les colis du 9 au 11 décembre 2025. Le bulletin comptabilise 350 personnes bénéficiaires, non un total distinct de colis. Les 150 participants au repas-spectacle du 14 décembre ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.servon.fr/wp-content/uploads/2026/02/magazine-n120.pdf#page=14",
+        "title": "Servon Mag’ n°120, p. 14",
+        "publisher": "Ville de Servon",
+        "date": "2026-02",
+        "locator": "Le bulletin décrit les remises et montre un coffret ouvert contenant des denrées."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Étienne-de-Chomeil",
+    "code": "15185",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Saint-Étienne-de-Chomeil",
+    "title": "Colis garnis de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 10,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus, absents du repas et inscrits",
+    "note": "Le bulletin communal fait état de 10 colis garnis livrés aux personnes qui n’assistaient pas au repas de fin d’année. Les deux compositions de produits de toilette remises en maison de retraite sont distinctes.",
+    "sources": [
+      {
+        "url": "https://www.saint-etienne-de-chomeil.fr/userfile/documents/2024%20Les%20Nouvelles%20de%20Saint%20Etienne.pdf#page=1",
+        "title": "Les Nouvelles de Saint-Étienne-de-Chomeil, année 2024, p. 1",
+        "publisher": "Commune de Saint-Étienne-de-Chomeil",
+        "date": "2025",
+        "locator": "Bilan municipal : dix livraisons de colis garnis, distinctes du repas et des compositions non alimentaires."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Étienne-de-Chomeil",
+    "code": "15185",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Étienne-de-Chomeil",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus empêchés pour raisons de santé",
+    "note": "Le CCAS a remis un colis gourmand aux personnes n’ayant pas pu se déplacer au repas de fin d’année pour raisons de santé. Aucun décompte de colis n’est indiqué. Les 28 participants cités sont ceux du repas, accompagnants et membres du CCAS compris.",
+    "sources": [
+      {
+        "url": "https://www.saint-etienne-de-chomeil.fr/userfile/fichier-telechargement/1674466681-2022-Les-Nouvelles-de-Saint-Etienne.pdf#page=1",
+        "title": "Les Nouvelles de Saint-Étienne-de-Chomeil, année 2022, p. 1",
+        "publisher": "Commune de Saint-Étienne-de-Chomeil",
+        "date": "2023",
+        "locator": "Le bilan du CCAS distingue les remises de colis gourmands des participants au repas."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Étienne-de-Chomeil",
+    "code": "15185",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Étienne-de-Chomeil",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans n’ayant pas assisté au repas",
+    "note": "Le bulletin municipal indique que les membres du CCAS ont distribué un colis gourmand aux bénéficiaires qui n’ont pas participé au repas de fin d’année. Aucun total de colis n’est publié.",
+    "sources": [
+      {
+        "url": "https://www.saint-etienne-de-chomeil.fr/userfile/fichier-telechargement/1643651138-2021-Les-nouvelles-de-St-Etienne.pdf#page=1",
+        "title": "Les Nouvelles de Saint-Étienne-de-Chomeil, année 2021, p. 1",
+        "publisher": "Commune de Saint-Étienne-de-Chomeil",
+        "date": "2022",
+        "locator": "Le compte rendu du CCAS présente les remises comme réalisées et les distingue du repas."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Pierre-lès-Elbeuf",
+    "code": "76640",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Ville et CCAS de Saint-Pierre-lès-Elbeuf",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Saint-Pierrais de plus de 65 ans ayant choisi le colis",
+    "note": "La mairie indique que 862 seniors ayant choisi un colis gourmand en ont reçu le 17 décembre 2024. Elle cite 630 colis individuels ou couple commandés, sans formuler un bilan distinct du nombre de colis remis. Le banquet des 4, 5 et 6 décembre relève de l’autre choix.",
+    "sources": [
+      {
+        "url": "https://www.ville-de-saint-pierre-les-elbeuf.fr/actualites/banquet-des-aines-2/",
+        "title": "Banquet des aînés et colis festifs",
+        "publisher": "Ville de Saint-Pierre-lès-Elbeuf",
+        "date": "2024-12",
+        "locator": "Le compte rendu municipal confirme la remise et distingue personnes bénéficiaires et colis commandés."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

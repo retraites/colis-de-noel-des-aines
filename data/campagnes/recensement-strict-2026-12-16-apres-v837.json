@@ -1,0 +1,40 @@
+[
+  {
+    "city": "Pierres",
+    "code": "28298",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "Centre communal d’action sociale de Pierres",
+    "title": "Colis de Noël alimentaires remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de 70 ans et plus au 1er janvier, inscrits sur les listes électorales, selon le règlement 2021.",
+    "note": "Le bilan du CCAS fait état d’avis positifs des aînés sur les colis de Noël 2021 et de remerciements après l’opération. Le règlement en vigueur décrit des coffrets festifs et duo contenant de quoi composer un repas complet et leur portage par le CCAS et les élus. Le nombre remis et le menu de 2021 ne sont pas publiés. Les bons d’achat et les colis douceur destinés aux résidents en établissement sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.mairie-pierres.fr/wp-content/uploads/2022/09/PV-CCAS-du-17.03.22.pdf#page=3",
+        "title": "Commission administrative du CCAS de Pierres, procès-verbal du 17 mars 2022",
+        "publisher": "CCAS de Pierres",
+        "date": "2022-03-17",
+        "locator": "Page 3, bilan des colis de Noël 2021."
+      },
+      {
+        "url": "https://www.mairie-pierres.fr/wp-content/uploads/2022/09/Reglement-interieur-du-CCAS.pdf#page=13",
+        "title": "Règlement intérieur du CCAS, édition du 7 septembre 2021",
+        "publisher": "CCAS de Pierres",
+        "date": "2021-09-07",
+        "locator": "Pages 12–13, section Colis de Noël."
+      }
+    ],
+    "canalRecherche": "procès-verbal et règlement du CCAS"
+  }
+]

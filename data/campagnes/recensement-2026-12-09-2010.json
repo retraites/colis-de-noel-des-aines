@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Sainte-Colombe-en-Bruilhois",
+    "code": "47238",
+    "dept": "47",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Sainte-Colombe-en-Bruilhois",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Les élus ont remis des paniers en porte-à-porte en remplacement du repas. Les 242 administrés de plus de 70 ans sont les destinataires potentiels, pas un nombre effectivement remis. Le panier mêlait pâté, miel, crème de châtaigne, pruneaux et vin de la commune.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2020/12/22/le-noel-des-aines-revisite-par-la-mairie-de-sainte-colombe-en-bruilhois-9271817.php",
+        "title": "Le Noël des aînés revisité par la mairie de Sainte-Colombe-en-Bruilhois",
+        "publisher": "La Dépêche du Midi",
+        "date": "2020-12-22",
+        "locator": "Le compte rendu décrit la tournée des élus et les produits effectivement distribués."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Saint-Just",
+    "code": "34272",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "Mairie et commission d’action sociale de Saint-Just (Hérault)",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes isolées de 80 ans et plus",
+    "note": "Le magazine rétrospectif décrit les visites à domicile des élus la semaine avant Noël et les douceurs sucrées et salées du colis. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://saintjust34.com/wp-content/uploads/2026/01/Mag-2026-FInAL.pdf#page=11",
+        "title": "Magazine municipal Saint-Just notre ville, bilan 2025",
+        "publisher": "Commune de Saint-Just (Hérault)",
+        "date": null,
+        "locator": "La rubrique d’action sociale décrit la tournée et indique la composition gourmande de l’édition."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Pellafol",
+    "code": "38299",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Pellafol",
+    "title": "Cabas gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La presse locale a constaté la distribution en salle des fêtes de Pellafol et décrit des cabas remplis de douceurs. Aucun total vérifié.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2022/12/20/les-colis-de-noel-ont-ete-distribues",
+        "title": "Les colis de Noël ont été distribués",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2022-12-20",
+        "locator": "L’article de Pellafol titre sur la distribution accomplie et sa légende précise le contenu gourmand des cabas."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "La Roche-Blanche",
+    "code": "63302",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de La Roche-Blanche (Puy-de-Dôme)",
+    "title": "Colis gourmands des aînés – Les petits plaisirs",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant demandé le colis",
+    "note": "En janvier 2023, le CCAS a distribué des colis de produits locaux aux points de retrait ou à domicile. Plus de 180 foyers avaient répondu favorablement, ce n’est pas le nombre final de colis.",
+    "sources": [
+      {
+        "url": "https://www.mairie-larocheblanche.fr/app/uploads/2025/07/BM-Annee-2023.pdf#page=10",
+        "title": "Bulletin municipal de La Roche-Blanche, bilan 2023",
+        "publisher": "Commune de La Roche-Blanche (Puy-de-Dôme)",
+        "date": null,
+        "locator": "Le bulletin décrit des remises effectuées par les élus du CCAS et le contenu local des colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "La Roche-Blanche",
+    "code": "63302",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de La Roche-Blanche (Puy-de-Dôme)",
+    "title": "Colis gourmands des aînés – Les petits plaisirs",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Début janvier 2024, le CCAS a préparé puis remis plus de 170 colis de produits locaux et régionaux, sans total exact publié.",
+    "sources": [
+      {
+        "url": "https://www.mairie-larocheblanche.fr/app/uploads/2025/07/BM-Annee-2024.pdf#page=9",
+        "title": "Bulletin municipal de La Roche-Blanche, bilan 2024",
+        "publisher": "Commune de La Roche-Blanche (Puy-de-Dôme)",
+        "date": null,
+        "locator": "Le bilan confirme plus de 170 colis effectivement distribués début janvier."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

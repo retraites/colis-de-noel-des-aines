@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Pluvigner",
+    "code": "56177",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS et commune de Pluvigner",
+    "title": "Colis de Noël livrés aux aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne participant pas au repas",
+    "note": "Le bilan annuel du CCAS décrit la livraison à domicile par les élus et détaille les produits (caramel, chocolat, vin, rillettes, terrine et gâteaux). Le nombre de 618 est celui des colis commandés, pas un décompte de livraisons.",
+    "sources": [
+      {
+        "url": "https://www.pluvigner.fr/medias/2020/10/Rapport-dactivite-2019.pdf#page=19",
+        "title": "Rapport d’activité 2019 du CCAS, p. 19",
+        "publisher": "CCAS de Pluvigner",
+        "date": null,
+        "locator": "Le bilan d’activité confirme le dispositif de livraison de colis gourmands et les produits de l’édition 2019."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Moirans",
+    "code": "38239",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Moirans",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Moirans",
+    "note": "Le magazine municipal confirme que les seniors ont reçu le colis gourmand offert par la Ville le vendredi 28 novembre 2025 à la salle Émile Fontanet. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ville-moirans.fr/wp-content/uploads/2025/12/MMAG-DECEMBRE-2025BD.pdf#page=6",
+        "title": "Moirans Magazine, décembre 2025, p. 6",
+        "publisher": "Commune de Moirans",
+        "date": "2025-12",
+        "locator": "Retour sur la remise effective des colis gourmands le 28 novembre."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Mauves-sur-Loire",
+    "code": "44094",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Commune et commission Solidarités de Mauves-sur-Loire",
+    "title": "Colis gastronomiques pour les aînés absents du repas",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant participer au repas",
+    "note": "Le bulletin de juillet-août 2023 confirme la remise de colis de produits gastronomiques en juin aux aînés qui n’avaient pas pu assister au repas. Effectif et nombre de colis non indiqués.",
+    "sources": [
+      {
+        "url": "https://www.mauvessurloire.fr/medias/2016/10/LDDM152web.pdf#page=8",
+        "title": "Les Dits de Mauves n°152, juillet–août 2023, p. 8",
+        "publisher": "Commune de Mauves-sur-Loire",
+        "date": "2023-07",
+        "locator": "Le bulletin relate et montre la distribution réalisée par les jeunes et les membres de la commission Solidarités."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Ouen-l'Aumône",
+    "code": "95572",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Commune de Saint-Ouen-l’Aumône",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1040,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors inscrits auprès du pôle Animation seniors",
+    "note": "Le bulletin de janvier 2018 compte 1 040 coffrets de Noël effectivement distribués en décembre 2017.",
+    "sources": [
+      {
+        "url": "https://www.ville-soa.fr/sites/default/files/soainfo368_bdef.pdf#page=15",
+        "title": "Saint-Ouen-l’Aumône Infos n°368, janvier 2018, p. 15",
+        "publisher": "Commune de Saint-Ouen-l’Aumône",
+        "date": "2018-01",
+        "locator": "Retour municipal « Des colis de Noël par millier » : 1 040 coffrets remis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Ouen-l'Aumône",
+    "code": "95572",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Commune de Saint-Ouen-l’Aumône",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1000,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors inscrits auprès du pôle Animation seniors",
+    "note": "Le magazine municipal de janvier 2020 rapporte près de 1 000 colis festifs distribués le mercredi 11 décembre 2019. Volume approché ; ne pas confondre avec la collecte de denrées évoquée à côté.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/restauration-ville-de-saint-ouen-l-aumone-7027322",
+        "title": "Saint-Ouen-l’Aumône Infos, janvier 2020, retour en images",
+        "publisher": "Commune de Saint-Ouen-l’Aumône",
+        "date": "2020-01",
+        "locator": "Légende n°7 du retour en images : près de 1 000 colis festifs remis aux inscrits."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

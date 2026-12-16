@@ -1,0 +1,250 @@
+[
+  {
+    "city": "Offemont",
+    "code": "90075",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS d’Offemont",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 70 ans et plus.",
+    "note": "Le CCAS a distribué les colis pendant la première quinzaine de décembre 2014. Les aînés pouvaient choisir entre colis traditionnel, ballotin de chocolats ou bon non alimentaire ; la fiche ne compte pas les bons. L’illustration montre des denrées ; le nombre de colis alimentaires n’est pas ventilé.",
+    "sources": [
+      {
+        "url": "https://www.mairie-offemont.fr/uploads/images/services/bZ_D8HHcU-9zVf1ccVbCZVbCBcMAZ1IlSVhK-70AmYE.pdf#page=33",
+        "title": "Offemont Réalités n° 62, février 2015",
+        "publisher": "Commune de Offemont",
+        "date": null,
+        "locator": "PDF p. 33, « Distribution des colis de Noël », texte et illustration contrôlés."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Offemont",
+    "code": "90075",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS d’Offemont",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 70 ans et plus.",
+    "note": "Le bulletin confirme la distribution pendant la première quinzaine de décembre 2015. Colis traditionnel ou chocolats fins figuraient parmi les choix, à côté de bons non alimentaires. Aucun décompte des remises alimentaires n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.mairie-offemont.fr/uploads/images/services/Nkj_GiryJVAGR853MKxGD7C_-6aEdfPgk2uKCqseE8M.pdf#page=34",
+        "title": "Offemont Réalités, février 2016",
+        "publisher": "Commune de Offemont",
+        "date": null,
+        "locator": "PDF p. 34, « Colis de Noël », fac-similé contrôlé."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Lempire",
+    "code": "02417",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Lempire",
+    "title": "31 colis alimentaires de Noël remis aux aînés",
+    "year": 2013,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 31,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 60 ans et plus.",
+    "note": "Le bilan municipal indique que 31 bénéficiaires ont reçu à domicile leur colis de Noël, offert par le CCAS et financé par la commune. Le colis contenait notamment bûche, brioche, confiture, chocolats et terrines.",
+    "sources": [
+      {
+        "url": "https://www.lempire.fr/wp-content/uploads/2017/09/Gazette-27.pdf#page=44",
+        "title": "La Gazette de Lempire n° 27, premier semestre 2014",
+        "publisher": "Commune de Lempire",
+        "date": null,
+        "locator": "PDF p. 44, « Vie au village »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Lempire",
+    "code": "02417",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Lempire",
+    "title": "30 colis alimentaires de Noël remis aux aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 30,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 60 ans et plus.",
+    "note": "Trente bénéficiaires ont reçu chacun leur colis de Noël à domicile. Le colis offert par le CCAS contenait notamment une bûche, une brioche, des chocolats et des terrines.",
+    "sources": [
+      {
+        "url": "https://www.lempire.fr/wp-content/uploads/2017/05/Gazette-31.pdf#page=24",
+        "title": "La Gazette de Lempire n° 31, premier semestre 2016",
+        "publisher": "Commune de Lempire",
+        "date": null,
+        "locator": "PDF p. 24, « Vie au village »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Crissey",
+    "code": "71154",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Crissey",
+    "title": "282 colis alimentaires de Noël remis aux aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 282,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "Le CCAS et les élus ont distribué le 12 décembre 141 colis individuels et 141 colis pour deux personnes, garnis de produits locaux. Le chiffre de 423 désigne les bénéficiaires, pas le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.info-chalon.com/articles/2026/12/14/116510/282-colis-de-noel-distribues-par-le-ccas-de-crissey-aux-423-aines-de-plus-de-70-ans/",
+        "title": "282 colis de Noël distribués par le CCAS de Crissey aux 423 aînés de plus de 70 ans",
+        "publisher": "Info Chalon",
+        "date": "2026-12-14",
+        "locator": "Article du 14 décembre 2026, paragraphes sur la tournée et la composition."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Génat",
+    "code": "09133",
+    "dept": "09",
+    "region": "Occitanie",
+    "org": "Commune de Génat",
+    "title": "Colis de Noël de produits du terroir remis aux aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Anciens résidant au village.",
+    "note": "L’équipe municipale a confectionné et distribué les colis de Noël aux anciens de Génat. Ils contenaient des produits du terroir. La source ne précise ni seuil d’âge ni nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2016/12/24/2484875-les-aines-du-village-ont-recu-leur-colis-de-noel.html",
+        "title": "Les aînés du village ont reçu leur colis de Noël",
+        "publisher": "La Dépêche du Midi",
+        "date": "2016-12-24",
+        "locator": "Article intégral du 24 décembre 2016, paragraphes sur la remise et le contenu."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Saint-Laurent-Nouan",
+    "code": "41220",
+    "dept": "41",
+    "region": "Centre-Val de Loire",
+    "org": "Commune et CCAS de Saint-Laurent-Nouan",
+    "title": "204 colis alimentaires de Noël remis aux aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 204,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées, dont des résidents de la maison de retraite et des Jardins de l’Ardoux.",
+    "note": "Le bilan indique 119 colis aux particuliers et 85 en structures, soit 204. Les colis des particuliers incluaient mets sucrés et salés et chocolats ; en structure, le colis contenait des chocolats et des présents. Les 301 bons sont distincts et ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.stlaurentnouan.fr/wp-content/uploads/sites/33/2001/01/bulletin_municipal_121_janv_compressed-1.pdf#page=12",
+        "title": "Bulletin municipal n° 121, janvier 2018",
+        "publisher": "Commune de Saint-Laurent-Nouan",
+        "date": null,
+        "locator": "PDF p. 12, « Nos actions pour les personnes âgées », bilan 2017."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Beausoleil",
+    "code": "06012",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "S.I.C.A.S. de Beausoleil",
+    "title": "298 boîtes de chocolats de fin d’année remises aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 298,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors visés par la remise de fin d’année.",
+    "note": "Le service rapporte 298 boîtes de chocolats remises aux seniors à la place des fêtes de fin d’année. Elles figurent dans le total de 380 boîtes mentionné par le rapport ; les deux valeurs ne s’additionnent pas. Le mandat de Noël n’est pas compté ici.",
+    "sources": [
+      {
+        "url": "https://api-politique.pappers.fr/territoire/document/96a7ed0c1eafe910b46451f0f90b376a/pdf#page=166",
+        "title": "Rapport d’activité 2020 du S.I.C.A.S. de Beausoleil, recueil municipal des actes administratifs n° 1-2021",
+        "publisher": "Ville de Beausoleil",
+        "date": "2021-03-25",
+        "locator": "PDF p. 166 (p. 26 du rapport), Club Animation Sénior ; fac-similé contrôlé."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  }
+]

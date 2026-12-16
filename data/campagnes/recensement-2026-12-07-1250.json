@@ -1,0 +1,250 @@
+[
+  {
+    "city": "Saint-Germain-du-Puch",
+    "code": "33413",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Saint-Germain-du-Puch",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 115,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 80 ans.",
+    "note": "Distinguer des colis alimentaires distribués en collaboration avec le Secours populaire.",
+    "sources": [
+      {
+        "url": "https://www.mairie-stgermaindupuch.fr/nos-actions/",
+        "title": "Nos actions 2022, protection des plus fragiles",
+        "publisher": "Commune de Saint-Germain-du-Puch",
+        "date": null,
+        "locator": "Le bilan annuel municipal indique 115 colis de Noël distribués aux aînés."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Oberschaeffolsheim",
+    "code": "67350",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "CCAS et commune d’Oberschaeffolsheim",
+    "title": "Colis gourmands des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Remise en janvier 2022, en remplacement du repas de Noël annulé ; ne pas coder en 2021.",
+    "sources": [
+      {
+        "url": "https://www.oberschaeffolsheim.fr/colis-des-aines/",
+        "title": "Colis des aînés",
+        "publisher": "Commune d’Oberschaeffolsheim",
+        "date": "2022-01-30",
+        "locator": "La mairie relate la tournée de distribution du samedi 29 janvier."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Crottet",
+    "code": "01134",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Crottet",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 77,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 80 ans et plus, à domicile ou en EHPAD.",
+    "note": "Le bulletin indique aussi 77 convives au repas ; c’est un décompte distinct.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/2087f80a937bf17dea0b33c0357c8228",
+        "title": "Bulletin municipal de Crottet, janvier 2026",
+        "publisher": "Commune de Crottet",
+        "date": null,
+        "locator": "Le récit des visites de décembre 2025 indique que 77 colis ont été remis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Fulgent",
+    "code": "85215",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "Commune de Saint-Fulgent",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bulletin indique plus de 380 colis, sans total exact.",
+    "sources": [
+      {
+        "url": "https://www.saint-fulgent.fr/wp-content/uploads/2026/01/Saint-Fulgent-le-mag-n187.pdf#page=14",
+        "title": "Saint-Fulgent le mag n° 187, janvier 2026",
+        "publisher": "Commune de Saint-Fulgent",
+        "date": null,
+        "locator": "Le retour municipal confirme la distribution de plus de 380 colis pour les fêtes 2025."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Loisin",
+    "code": "74150",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Loisin",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 116,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 75 ans et plus.",
+    "note": "Confection le 14 décembre 2024, parfois remise le jour même.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/06a776e0c873ad70c2f3b3d75fb560cd",
+        "title": "Procès-verbal du conseil municipal du 20 janvier 2025",
+        "publisher": "Commune de Loisin",
+        "date": "2025-01-20",
+        "locator": "Le bilan du CCAS confirme que les 116 colis préparés pour Noël 2024 ont été distribués."
+      }
+    ],
+    "canalRecherche": "proces-verbal"
+  },
+  {
+    "city": "Fontoy",
+    "code": "57226",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Ville de Fontoy",
+    "title": "Colis gourmands de Noël",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 220,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans.",
+    "note": "Remises à domicile.",
+    "sources": [
+      {
+        "url": "https://www.ville-fontoy.fr/2025/12/10/distribution-des-colis-de-noel-pour-nos-aines-de-plus-de-80-ans/",
+        "title": "Distribution des colis de Noël pour nos aînés de plus de 80 ans",
+        "publisher": "Ville de Fontoy",
+        "date": "2025-12-10",
+        "locator": "La mairie rapporte les tournées et confirme 220 colis distribués."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Ogy-Montoy-Flanville",
+    "code": "57482",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune d’Ogy-Montoy-Flanville",
+    "title": "Colis de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 225,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de 70 ans et plus.",
+    "note": "Le nombre de participants au repas des aînés n’est pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.ogy-montoy-flanville.fr/userfile/fichier-telechargement/1767856238-BulletinOMF2025.pdf#page=17",
+        "title": "Bulletin municipal 2025, rétrospective seniors",
+        "publisher": "Commune d’Ogy-Montoy-Flanville",
+        "date": null,
+        "locator": "Le bulletin indique que 225 colis de Noël ont été remis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Jezainville",
+    "code": "54279",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Jezainville",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 200,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/culture-loisirs/2025/12/21/des-colis-de-noel-pour-les-aines-de-la-commune",
+        "title": "Des colis de Noël pour les aînés de la commune",
+        "publisher": "L’Est Républicain",
+        "date": "2025-12-21",
+        "locator": "Le reportage et sa légende confirment 200 colis remis par la municipalité."
+      }
+    ],
+    "canalRecherche": "presse"
+  }
+]

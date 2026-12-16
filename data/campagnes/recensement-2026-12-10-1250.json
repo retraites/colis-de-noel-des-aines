@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Billio",
+    "code": "56019",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS de Billio",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Billio n’ayant pu assister au repas pour raisons de santé.",
+    "note": "Le bulletin 2021 confirme que le CCAS a remis un panier garni aux personnes qui n’avaient pas pu assister aux festivités d’octobre pour raisons de santé. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://billio.fr/wp-content/uploads/2022/07/Bulletin-BILLIO-2021_compressed.pdf#page=32",
+        "title": "Bulletin municipal de Billio 2021",
+        "publisher": "Commune de Billio",
+        "date": null,
+        "locator": "Page PDF 32, Vie communale, repas du CCAS"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bessens",
+    "code": "82017",
+    "dept": "82",
+    "region": "Occitanie",
+    "org": "Commune de Bessens",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 80 ans n’ayant pas pu se déplacer pour le repas des aînés.",
+    "note": "Le bulletin revient sur le repas municipal de l’année 2022 et confirme la remise d’un colis gourmand aux personnes de plus de 80 ans n’ayant pu se déplacer. Le total n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.bessens.fr/fileadmin/Accueil/Vie_Municipale/Vie_communale/Magazine_municipal/Magazine_Bessens_le_Mag_3_2023.pdf#page=4",
+        "title": "Bessens Le Mag n°3, 2023",
+        "publisher": "Commune de Bessens",
+        "date": null,
+        "locator": "Rubrique Premier repas des aînés, page PDF 4"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Aucamville",
+    "code": "82005",
+    "dept": "82",
+    "region": "Occitanie",
+    "org": "Commune d’Aucamville (Tarn-et-Garonne)",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Aucamville âgés de 75 ans ou plus.",
+    "note": "Le bulletin municipal 2024–2025 confirme que les élus ont apporté des coffrets gourmands aux aînés. Il ne chiffre pas les remises.",
+    "sources": [
+      {
+        "url": "https://www.aucamville.fr/fileadmin/Collectivites/Aucamville/01_Vie_Municipale/Bulletin_municipal/BM_N__4_Aucamville_janv_2025_ok.pdf#page=28",
+        "title": "Bulletin municipal d’Aucamville 2024–2025, n°4",
+        "publisher": "Commune d’Aucamville (Tarn-et-Garonne)",
+        "date": null,
+        "locator": "Page 28, Colis de Noël aux aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Burgnac",
+    "code": "87025",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Burgnac",
+    "title": "Colis gourmands des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 35,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans n’ayant pu participer au repas.",
+    "note": "Le bulletin rapporte 35 colis de gourmandises remis à domicile par les élus en lien avec le repas du 27 janvier 2024, dont 18 pour des couples et 17 individuels.",
+    "sources": [
+      {
+        "url": "https://bulletin.burgnac.fr/pdf/BM2025_Web.pdf#page=11",
+        "title": "Bulletin municipal de Burgnac, janvier 2025",
+        "publisher": "Commune de Burgnac",
+        "date": null,
+        "locator": "Page 11, Repas et colis des aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Hauterive",
+    "code": "03126",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Hauterive (Allier)",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans ayant choisi le colis plutôt que le repas.",
+    "note": "Le bulletin confirme que le CCAS a distribué les colis gourmands la semaine précédant Noël 2023. Le repas alternatif s’est tenu en janvier 2024 ; son taux d’inscription ne chiffre pas les colis.",
+    "sources": [
+      {
+        "url": "https://mairie-hauterive.fr/wp-content/uploads/sites/242/2025/02/Bulletin-Hauterive-2023-comp_compressed-1.pdf#page=11",
+        "title": "Bulletin municipal Hauterive 2023",
+        "publisher": "Commune de Hauterive (Allier)",
+        "date": null,
+        "locator": "Page 11, Le CCAS"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

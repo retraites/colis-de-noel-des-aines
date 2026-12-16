@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Garidech",
+    "code": "31212",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Garidech",
+    "title": "Colis gourmands du repas des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant se déplacer au repas",
+    "note": "En janvier 2024, le CCAS a distribué des colis gourmands aux aînés ne pouvant venir au repas. Des ballotins de mendiants préparés à la fin de 2023 ont été ajoutés aux colis. La distribution est bien de janvier 2024 ; quantité non indiquée.",
+    "sources": [
+      {
+        "url": "https://www.mairie-garidech.com/wp-content/uploads/2024/04/Journal-Municipal-Garidech_2024-BAT4_Def.pdf#page=8",
+        "title": "Journal municipal de Garidech 2024, p. 8 et 12",
+        "publisher": "Commune de Garidech",
+        "date": "2024",
+        "locator": "La p. 8 établit que le CCAS a distribué les colis avant le repas de janvier 2024 et décrit leur composition ; la p. 12 date la fabrication des confiseries de fin 2023."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Rambucourt",
+    "code": "55412",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune de Rambucourt",
+    "title": "Colis de fêtes des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 65 ans",
+    "note": "Deux élues ont remis aux habitants de plus de 65 ans une boîte de chocolats et une photographie du village offertes par la commune. Le nombre de boîtes n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2023/12/21/photo-et-chocolats-pour-les-anciens",
+        "title": "Photo et chocolats pour les anciens",
+        "publisher": "L’Est Républicain",
+        "date": "2023-12-21",
+        "locator": "Le reportage décrit la tournée et la composition des cadeaux de fin d’année."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Vernois-sur-Mance",
+    "code": "70548",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Vernois-sur-Mance",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 48,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "Les conseillers municipaux et les bénévoles ont remis 48 colis garnis de friandises locales.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2024/12/25/remise-de-colis-de-noel-aux-aines",
+        "title": "Remise de colis de Noël aux aînés",
+        "publisher": "L’Est Républicain",
+        "date": "2024-12-25",
+        "locator": "L’article donne le nombre de colis distribués, le public et la composition."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Blussans",
+    "code": "25067",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Blussans",
+    "title": "Paniers garnis des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 60 ans et plus",
+    "note": "Le 19 décembre 2020, la municipalité a remis des paniers garnis aux aînés. Aucun total n’est précisé dans l’extrait public.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2020/12/22/distribution-de-paniers-garnis-aux-anciens-pour-les-fetes",
+        "title": "Distribution de paniers garnis aux anciens pour les fêtes",
+        "publisher": "L’Est Républicain",
+        "date": "2020-12-22",
+        "locator": "Le reportage daté et sa photographie attestent une remise par la municipalité ; le titre précise la nature des paniers."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Vernois-sur-Mance",
+    "code": "70548",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Vernois-sur-Mance",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "Le 23 décembre 2021, les élus ont remis des colis comprenant des friandises locales, dont chocolats et pain d’épices. L’article indique 47 bénéficiaires sans donner séparément un total de colis.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2021/12/27/remise-de-colis-aux-aines",
+        "title": "Remise de colis aux aînés",
+        "publisher": "L’Est Républicain",
+        "date": "2021-12-27",
+        "locator": "Le reportage confirme la remise effective, la date et la composition."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

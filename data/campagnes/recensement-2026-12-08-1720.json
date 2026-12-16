@@ -1,0 +1,188 @@
+[
+  {
+    "city": "Gréoux-les-Bains",
+    "code": "04094",
+    "dept": "04",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune et centre social de Gréoux-les-Bains",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 350,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Près de 350 coffrets remis à l’occasion de la fête des seniors. Le bulletin mentionne aussi des remises ou livraisons aux absents, sans décompte distinct.",
+    "sources": [
+      {
+        "url": "https://www.mairie-greouxlesbains.fr/medias/2019/03/Mag-Greoux-N37-mars-version-definitive.pdf#page=7",
+        "title": "Magazine municipal n° 37, mars 2019, p. 7",
+        "publisher": "Commune de Gréoux-les-Bains",
+        "date": "2019-03",
+        "locator": "Le bulletin de mars 2019 revient sur les fêtes de fin d’année 2018 et confirme la remise de coffrets gourmands aux seniors."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Gréoux-les-Bains",
+    "code": "04094",
+    "dept": "04",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune et centre social de Gréoux-les-Bains",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Plus de 630 colis gourmands livrés à domicile par les élus, le centre social et les agents municipaux. Le total exact n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.mairie-greouxlesbains.fr/medias/2021/01/Version-internet.pdf#page=34",
+        "title": "Magazine municipal, hiver 2020–2021, p. 34",
+        "publisher": "Commune de Gréoux-les-Bains",
+        "date": "2021-01",
+        "locator": "Bilan municipal de la livraison au domicile des aînés, avec la composition sucrée et salée du colis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Gréoux-les-Bains",
+    "code": "04094",
+    "dept": "04",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune et centre social de Gréoux-les-Bains",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Plus de 640 colis distribués après le spectacle du 27 novembre ou livrés au domicile des bénéficiaires. Le total exact n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.mairie-greouxlesbains.fr/medias/2021/12/GL-N5-site.pdf#page=30",
+        "title": "Magazine municipal Les Gryséliens n° 5, p. 30",
+        "publisher": "Commune de Gréoux-les-Bains",
+        "date": "2021-12",
+        "locator": "Le bulletin municipal décrit la remise effective et précise le contenu alimentaire du colis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Gréoux-les-Bains",
+    "code": "04094",
+    "dept": "04",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune et centre social de Gréoux-les-Bains",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Plus de 650 colis distribués ou livrés à domicile, dont une partie à l’occasion de l’après-midi festive du 23 novembre. Le total exact n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.mairie-greouxlesbains.fr/medias/2024/12/GL15-Hiver-2024-2025.pdf#page=21",
+        "title": "Magazine Les Gryséliens n° 15, hiver 2024–2025, p. 21",
+        "publisher": "Commune de Gréoux-les-Bains",
+        "date": "2024-12",
+        "locator": "Le bulletin municipal confirme les remises et détaille les produits alimentaires des colis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Collonges",
+    "code": "01109",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Collonges",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Les colis ont été livrés en décembre. Le bulletin ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://www.collonges.fr/IMG/pdf/collonges_bull_epreuve.pdf#page=3",
+        "title": "Bulletin municipal de Collonges, début 2021, p. 3",
+        "publisher": "Commune de Collonges",
+        "date": "2021",
+        "locator": "Le bulletin décrit des livraisons effectuées et nomme les produits alimentaires, dont les papillotes et les confitures."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Crolles",
+    "code": "38140",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Crolles",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus ayant choisi le colis",
+    "note": "Les élus ont remis des colis le 4 décembre en mairie. Le chèque local proposé en alternative n’est pas compté et le total des colis n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2025/12/05/les-colis-de-noel-distribues-aux-aines",
+        "title": "Les colis de Noël distribués aux aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-05",
+        "locator": "La presse locale a constaté les remises. La mairie distingue bien, dans ses informations aux seniors mises à jour le 10 novembre 2025, le colis gourmand du chèque local."
+      }
+    ],
+    "canalRecherche": "Presse locale, recoupée avec le site municipal"
+  }
+]

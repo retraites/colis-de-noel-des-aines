@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Barie",
+    "code": "33027",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Barie",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les membres du CCAS ont distribué les colis à partir du 17 décembre 2022. Le bulletin montre les paniers de produits alimentaires et de boissons. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.barievillage.fr/data/rawdata/barie-village-n---20---f--vrier-2023-e21a.pdf#page=4",
+        "title": "Barie Village n°20, février 2023, p. 6",
+        "publisher": "Commune de Barie",
+        "date": "2023-02",
+        "locator": "Rétroviseur Noël 2022, compte rendu de la distribution et photo des paniers."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Déville-lès-Rouen",
+    "code": "76216",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS et commune de Déville-lès-Rouen",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1291,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le magazine municipal indique 1 291 colis effectivement remis en décembre par les agents du CCAS et les bénévoles. Les colis contenaient notamment rillettes, beurre de saumon et chocolats.",
+    "sources": [
+      {
+        "url": "https://deville-les-rouen.fr/wp-content/uploads/2023/11/DevilleInfos-janvier2023.pdf#page=2",
+        "title": "Déville Infos, janvier 2023, p. 2",
+        "publisher": "Commune de Déville-lès-Rouen",
+        "date": "2023-01",
+        "locator": "Rubrique sur la remise de colis, nombre et nature alimentaire."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Sens",
+    "code": "89387",
+    "dept": "89",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Sens",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 215,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Sens inscrits",
+    "note": "Le magazine municipal atteste 215 colis déposés aux domiciles pour les fêtes. Le panier contenait des gourmandises sucrées et salées, une boisson et des terrines.",
+    "sources": [
+      {
+        "url": "https://www.ville-sens.fr/sens_medias/2025/02/a_sens_janvier_2023.pdf#page=10",
+        "title": "À Sens, janvier 2023, p. 10",
+        "publisher": "Commune de Sens",
+        "date": "2023-01",
+        "locator": "Rubrique « Des seniors ravis de leurs colis de Noël », total et composition."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Moncel-sur-Seille",
+    "code": "54374",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Moncel-sur-Seille",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "La gazette municipale décrit la distribution de produits locaux (chocolats, madeleines et bouteille) aux aînés. La rétrospective signale la participation du conseil municipal des jeunes à la remise. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://mairiedemoncelsurseille.com/wp-content/uploads/2022/07/Gdm-26.pdf#page=1",
+        "title": "Gazette de Moncel-sur-Seille n°26, quatrième trimestre 2021, p. 1–2",
+        "publisher": "Commune de Moncel-sur-Seille",
+        "date": "2021",
+        "locator": "Rubrique Colis Noël et bilan de participation du conseil municipal des jeunes p. 2."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Moncel-sur-Seille",
+    "code": "54374",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Moncel-sur-Seille, avec anciens membres du CCAS et conseil municipal des jeunes",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "La gazette confirme le portage des colis à des aînés dans 61 maisons. Le chiffre recense les maisons visitées, sans décompte distinct de colis. Les lots contenaient du pétillant de Toul et des chocolats. Le CCAS avait été dissous et ses anciens membres ont participé.",
+    "sources": [
+      {
+        "url": "https://mairiedemoncelsurseille.com/wp-content/uploads/2023/02/Gdm-30.pdf#page=2",
+        "title": "Gazette de Moncel-sur-Seille n°30, quatrième trimestre 2022, p. 2",
+        "publisher": "Commune de Moncel-sur-Seille",
+        "date": "2022",
+        "locator": "Rubrique sur l’action sociale après la dissolution du CCAS : distribution, contenu et unité de compte."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

@@ -1,0 +1,250 @@
+[
+  {
+    "city": "Burnhaupt-le-Bas",
+    "code": "68059",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune de Burnhaupt-le-Bas",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remise le 19 décembre 2020. Les 143 colis annoncés dans le bilan mélangent colis gourmands et lots de linge ; le total purement alimentaire n’est pas détaillé.",
+    "sources": [
+      {
+        "url": "https://burnhaupt-le-bas.fr/wp-content/uploads/2016/04/bulletin_blb_2021_web.pdf#page=23",
+        "title": "Bulletin municipal 2021, p. 23",
+        "publisher": "Commune de Burnhaupt-le-Bas",
+        "date": null,
+        "locator": "Bilan rétrospectif de la distribution, avec description du colis alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Burnhaupt-le-Bas",
+    "code": "68059",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune de Burnhaupt-le-Bas",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remise le 11 décembre 2021 ; plus de cent colis au total en incluant les lots de linge, sans détail pour le volet alimentaire.",
+    "sources": [
+      {
+        "url": "https://burnhaupt-le-bas.fr/wp-content/uploads/2016/04/bulletin_blb_2022_v2finale_web.pdf#page=50",
+        "title": "Bulletin municipal 2022, p. 50",
+        "publisher": "Commune de Burnhaupt-le-Bas",
+        "date": null,
+        "locator": "Répartition entre colis gourmands et linge non chiffrée ; le bulletin confirme des remises et le contenu du colis gourmand."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Burnhaupt-le-Bas",
+    "code": "68059",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune de Burnhaupt-le-Bas",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remise le 17 décembre 2022 après annulation du repas. Les 132 colis mélangent produits sucrés-salés et lots de linge ; volet alimentaire non chiffré.",
+    "sources": [
+      {
+        "url": "https://burnhaupt-le-bas.fr/wp-content/uploads/2016/04/bulletin_blb_2023-6.pdf#page=51",
+        "title": "Bulletin municipal 2023, p. 51",
+        "publisher": "Commune de Burnhaupt-le-Bas",
+        "date": null,
+        "locator": "Bilan de l’équipe municipale distinguant les deux options."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Oissel-sur-Seine",
+    "code": "76484",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Ville d’Oissel-sur-Seine",
+    "title": "Colis alimentaires de Noël des seniors",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1400,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants inscrits au service Seniors",
+    "note": "Environ 1 400 colis remis selon le bilan, qui mentionne près de 900 colis simples et 500 doubles. L’édition du 9 novembre 2023 confirme le caractère alimentaire.",
+    "sources": [
+      {
+        "url": "https://www.ville-oissel.fr/wp-content/uploads/2023/12/PTIT-JO-183-web.pdf#page=5",
+        "title": "Le P’tit JO nº 183, p. 5",
+        "publisher": "Ville d’Oissel-sur-Seine",
+        "date": "2023-12-14",
+        "locator": "Bilan de deux journées de remise. Nature alimentaire : Le P’tit JO nº 178, p. 6, https://www.ville-oissel.fr/wp-content/uploads/2023/11/PTIT-JO-178-web.pdf#page=6"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Oissel-sur-Seine",
+    "code": "76484",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS Éliane-Teumbeuf d’Oissel-sur-Seine",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1300,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits",
+    "note": "Plus de 1 300 colis festifs remis ; le bulletin distingue ce seuil du nombre de retraités inscrits.",
+    "sources": [
+      {
+        "url": "https://www.ville-oissel.fr/wp-content/uploads/2024/12/PTIT-JO-218-web.pdf#page=3",
+        "title": "Le P’tit JO nº 218, p. 3",
+        "publisher": "Ville d’Oissel-sur-Seine",
+        "date": "2024-12-12",
+        "locator": "Le bulletin décrit des distributions réalisées et des assortiments alimentaires."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Tourville-la-Rivière",
+    "code": "76705",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune de Tourville-la-Rivière",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "La mairie rapporte les remises de fin 2021, distinctes de l’option chéquier cadeau. Pas de quantité publiée.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/bonne-ann-e-2022-le-cls-recrute-les-marionnettes-4550162",
+        "title": "Tourville magazine nº 100, p. 9",
+        "publisher": "Commune de Tourville-la-Rivière",
+        "date": null,
+        "locator": "Bulletin municipal de janvier-février 2022 décrivant au passé les colis gourmands offerts lors des fêtes."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Oissel-sur-Seine",
+    "code": "76484",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Ville et CCAS d’Oissel-sur-Seine",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 900,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors inscrits",
+    "note": "Plus de 900 colis retirés le premier jour et seconde remise le lendemain. Près de 1 400 colis évoqués pour l’ensemble de la campagne ; le seuil saisi porte sur les retraits déjà confirmés le premier jour.",
+    "sources": [
+      {
+        "url": "https://www.ville-oissel.fr/wp-content/uploads/2022/12/PTIT-JO-148-web.pdf#page=3",
+        "title": "Le P’tit JO nº 148, p. 3",
+        "publisher": "Ville d’Oissel-sur-Seine",
+        "date": "2022-12-08",
+        "locator": "Le bilan indique le retrait effectif des colis de mets et de friandises."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Oissel-sur-Seine",
+    "code": "76484",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS Éliane-Teumbeuf d’Oissel-sur-Seine",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Retraités de 60 ans et plus inscrits au CCAS",
+    "note": "Remises les 3 et 4 décembre, d’abord en drive puis au complexe Germinal. Près de 2 000 retraités inscrits, sans décompte de colis remis.",
+    "sources": [
+      {
+        "url": "https://www.ville-oissel.fr/wp-content/uploads/2025/12/PTIT-JO-252-web.pdf#page=4",
+        "title": "Le P’tit JO nº 252, p. 4",
+        "publisher": "Ville d’Oissel-sur-Seine",
+        "date": "2025-12-11",
+        "locator": "Compte rendu municipal lu par accès HTTP public : dates de remise et assortiments festifs confirmés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

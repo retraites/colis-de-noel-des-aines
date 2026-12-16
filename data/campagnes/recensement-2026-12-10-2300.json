@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Val-de-Reuil",
+    "code": "27701",
+    "dept": "27",
+    "region": "Normandie",
+    "org": "Commune de Val-de-Reuil",
+    "title": "Colis gourmand de Noël aux aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 650,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 65 ans",
+    "note": "Le magazine municipal indique un colis gourmand offert à 650 aînés, avec notamment foie gras, terrine et douceurs.",
+    "sources": [
+      {
+        "url": "https://www.valdereuil.fr/wp-content/uploads/2017/07/vdrmag001.pdf#page=11",
+        "title": "Val-de-Reuil Infos, février–mars 2017",
+        "publisher": "Commune de Val-de-Reuil",
+        "date": "2017-02",
+        "locator": "p. 11 : remise attestée pour Noël 2016, contenu et 650 destinataires d’un colis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal – recherche complémentaire"
+  },
+  {
+    "city": "Val-de-Reuil",
+    "code": "27701",
+    "dept": "27",
+    "region": "Normandie",
+    "org": "Commune de Val-de-Reuil",
+    "title": "Colis gourmand de Noël aux aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 800,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Val-de-Reuil",
+    "note": "Le bulletin indique qu’un colis contenant un repas complet de fête a été remis à chacun des 800 aînés les 13 et 14 décembre.",
+    "sources": [
+      {
+        "url": "https://www.valdereuil.fr/wp-content/uploads/2019/01/VDR-INFOS-11_18.pdf#page=14",
+        "title": "Val-de-Reuil Infos, bilan des fêtes 2018",
+        "publisher": "Commune de Val-de-Reuil",
+        "date": null,
+        "locator": "Rubrique « Colis gourmand » et ouverture du bulletin : 800 personnes ont reçu chacune leur colis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal – recherche complémentaire"
+  },
+  {
+    "city": "Saint-Christophe-de-Double",
+    "code": "33385",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Saint-Christophe-de-Double",
+    "title": "Boîtes de chocolats de Noël aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans",
+    "note": "Les élus ont remis des boîtes de chocolats, avec un autre cadeau selon le public. Le nombre remis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/438d226167481b6e8a977628bf7176b1",
+        "title": "Conseil municipal du 21 janvier 2021 et actualité municipale du 23 décembre",
+        "publisher": "Commune de Saint-Christophe-de-Double",
+        "date": "2021-01-21",
+        "locator": "Communications de la maire : cadeaux de Noël distribués par les élus, dont chocolats, en recoupement avec l’actualité du 23 décembre."
+      }
+    ],
+    "canalRecherche": "Actualités municipales – recherche complémentaire"
+  },
+  {
+    "city": "Recquignies",
+    "code": "59495",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Recquignies",
+    "title": "Colis festifs de fin d’année aux aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 585,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 60 ans",
+    "note": "Le bulletin confirme 585 colis remis par les élus le 9 novembre. La photographie de l’article montre un assortiment de produits alimentaires en bocaux, conserves et bouteilles. Ne pas confondre avec les cadeaux ultérieurs.",
+    "sources": [
+      {
+        "url": "https://www.mairie-recquignies.fr/public/pdf/documents/1573900613.pdf#page=1",
+        "title": "Bulletin municipal de Recquignies, fin 2019",
+        "publisher": "Commune de Recquignies",
+        "date": null,
+        "locator": "p. 1 : texte de la remise et photographie du panier garni."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal – contre-vérification d’une annonce"
+  },
+  {
+    "city": "Poisy",
+    "code": "74213",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Poisy",
+    "title": "Paniers garnis de Noël aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La presse confirme la remise de paniers garnis de Noël aux aînés. Aucun total ni détail du contenu n’est donné dans la partie accessible.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2021/12/08/les-aines-de-la-commune-ont-recu-un-panier-de-noel-garni",
+        "title": "Les aînés de la commune ont reçu un panier de Noël garni",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2021-12-08",
+        "locator": "Titre, date, photo des valisettes et début de l’article attribuant l’opération au CCAS."
+      }
+    ],
+    "canalRecherche": "Presse locale – recherche complémentaire"
+  }
+]

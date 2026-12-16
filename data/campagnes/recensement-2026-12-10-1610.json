@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Gouvernes",
+    "code": "77209",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Gouvernes",
+    "title": "Colis de Noël du CCAS",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Le bilan de juillet 2022 revient sur le Noël précédent et décrit les denrées festives, une carte jointe et les remerciements reçus. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://www.gouvernes.fr/media/gouverniaud__n52_v3___082511000_0948_10022023.pdf#page=11",
+        "title": "Le Gouverniaud n°52",
+        "publisher": "Commune de Gouvernes",
+        "date": "2022-07",
+        "locator": "p. 11 — Distribution des colis de noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Gouvernes",
+    "code": "77209",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Gouvernes",
+    "title": "Colis de Noël du CCAS",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Le bulletin de décembre 2024 confirme la participation du conseil municipal des jeunes à la remise. Le bulletin n°52 décrit les denrées de cette opération récurrente ; le détail et le nombre des colis de 2024 ne sont pas publiés.",
+    "sources": [
+      {
+        "url": "https://www.gouvernes.fr/media/gouverniaud__n57__015036700_1355_15072025.pdf#page=11",
+        "title": "Le Gouverniaud n°57",
+        "publisher": "Commune de Gouvernes",
+        "date": "2024-12",
+        "locator": "p. 11 — Le CCAS en fête"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Marines",
+    "code": "95370",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "CCAS de Marines",
+    "title": "Colis gourmands des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le bulletin de janvier 2025 revient sur les colis gourmands remis par les élus en décembre et invite les personnes éligibles non servies à contacter la mairie. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://www.marines.fr/wp-content/uploads/2024/12/SAM-0125-numerique.pdf#page=3",
+        "title": "SAM – S’informer à Marines, janvier 2025",
+        "publisher": "Commune de Marines",
+        "date": "2025-01",
+        "locator": "Des colis pour les aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bonneuil-en-France",
+    "code": "95088",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Commune de Bonneuil-en-France",
+    "title": "Colis gourmands des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Couples et personnes seules de plus de 60 ans",
+    "note": "Distribution du 12 décembre 2024 à la salle des associations. Le journal indique environ 150 bénéficiaires, sans décompter les colis.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/81b8dd4264c1d0a69ec98ad54e7419d2",
+        "title": "Journal municipal, février 2025",
+        "publisher": "Commune de Bonneuil-en-France",
+        "date": "2025-02",
+        "locator": "p. 9 — Entre nous, 12 décembre"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Couchey",
+    "code": "21200",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Couchey",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 126,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants à partir de 78 ans",
+    "note": "Le 21 décembre, 126 colis ont été distribués, dont douze aux résidents en EHPAD.",
+    "sources": [
+      {
+        "url": "https://www.mairie-de-couchey.fr/wp-content/uploads/2024/07/COUCHEY-bulletin-Municipale-N%C2%B0-169-BAT-ok.pdf#page=8",
+        "title": "Bulletin municipal de Couchey n°169",
+        "publisher": "Commune de Couchey",
+        "date": "2023-12",
+        "locator": "p. 8 — distribution des colis de Noël"
+      }
+    ],
+    "canalRecherche": "archives municipales"
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "city": "Saint-Médard",
+    "code": "64491",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Saint-Médard",
+    "title": "Coffrets gourmands de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le CCAS a remis des coffrets gourmands aux aînés à Noël 2020, après l’annulation du repas du 11 novembre. Le récit paru en janvier 2021 ne précise ni la quantité ni le jour de distribution.",
+    "sources": [
+      {
+        "url": "https://arthezmonvillage.fr/2021/01/saint-medard-lesprit-de-noel-a-souffle-sur-la-commune/",
+        "title": "Saint-Médard – L’esprit de Noël a soufflé sur la commune",
+        "publisher": "Arthez mon village",
+        "date": "2021-01-06",
+        "locator": "Premier paragraphe, distribution du CCAS aux aînés."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  }
+]

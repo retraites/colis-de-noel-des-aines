@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Le Palais-sur-Vienne",
+    "code": "87113",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS du Palais-sur-Vienne",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 620,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans ne participant pas au repas",
+    "note": "Le bilan dénombre 250 colis pour les couples et 370 pour les personnes seules. Le total ne comprend pas les 140 colis distincts offerts aux résidents de l’EHPAD. Le règlement du CCAS décrit la prestation comme un colis de produits festifs.",
+    "sources": [
+      {
+        "url": "https://lepalaissurvienne.fr/wp-content/uploads/2025/02/2025_02_DOB-document.pdf#page=5",
+        "title": "Rapport d’orientations budgétaires 2025, p. 5",
+        "publisher": "Commune du Palais-sur-Vienne",
+        "date": null,
+        "locator": "Le bilan social 2024 dénombre explicitement 620 colis remis. Le règlement du CCAS confirme la nature alimentaire de la prestation."
+      }
+    ],
+    "canalRecherche": "rapport municipal"
+  },
+  {
+    "city": "Margency",
+    "code": "95369",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Margency",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 382,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Margency",
+    "note": "Le bulletin rétrospectif chiffre à 382 les coffrets offerts en mairie ou livrés au domicile pendant la semaine du 4 au 9 décembre. Dîner-spectacle du 15 décembre distinct.",
+    "sources": [
+      {
+        "url": "https://www.mairie-margency.fr/userfile/fichier-telechargement/1717405378-MAG_MARGENCY_JUIN24.pdf#page=45",
+        "title": "À l’écoute de Margency, juin 2024, p. 45",
+        "publisher": "Commune de Margency",
+        "date": null,
+        "locator": "Le bilan municipal publie le total remis et identifie le coffret Esprit Gourmand."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Margency",
+    "code": "95369",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Margency",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Margencéens de plus de 65 ans",
+    "note": "Le bilan mentionne 313 coffrets en mairie, 66 livraisons et six dons, soit 385 au total également commandés, et indique 13 personnes qui ne sont pas venues retirer leur colis. Faute de rapprochement explicite, le total des coffrets effectivement remis n’est pas renseigné. Le dîner-spectacle est distinct.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/2bf5393c2f0aeb3f8d43a85415010914",
+        "title": "Conseil d’administration du CCAS, compte rendu du 14 janvier 2025",
+        "publisher": "CCAS de Margency",
+        "date": null,
+        "locator": "Le CCAS donne le bilan des retraits, livraisons et dons ; le magazine municipal de décembre 2024 décrit le dispositif de coffrets de Noël."
+      }
+    ],
+    "canalRecherche": "PV du CCAS"
+  },
+  {
+    "city": "Saint-Dézéry",
+    "code": "30248",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune de Saint-Dézéry",
+    "title": "Ballotins de chocolats de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de la commune",
+    "note": "Le bilan d’activité municipal de 2025 signale une remise de ballotins de chocolats en décembre. Pas de décompte ni de jour précis. La galette des aînés de janvier est distincte.",
+    "sources": [
+      {
+        "url": "https://saint-dezery.fr/wp-content/uploads/2026/06/BAT_BM_St-Dezery_n%C2%B029-6.pdf#page=4",
+        "title": "Journal de Saint-Dézéry n°29, janvier 2026, p. 4",
+        "publisher": "Commune de Saint-Dézéry",
+        "date": null,
+        "locator": "Le bilan municipal rétrospectif indique la distribution et sa composition."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "La Tranche-sur-Mer",
+    "code": "85294",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "CCAS de La Tranche-sur-Mer",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 230,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés présents au goûter du CCAS",
+    "note": "L’organisateur a réuni 230 participants le 10 décembre et le magazine précise qu’un colis gourmand a été remis à chacun. Le chiffre ne porte que sur ce goûter, sans extrapolation à d’autres remises.",
+    "sources": [
+      {
+        "url": "https://www.latranchesurmer.fr/medias/2026/01/LATRANCHEMAG_janvier2026modif.pdf#page=11",
+        "title": "Magazine municipal, 1er semestre 2026, p. 11",
+        "publisher": "Commune de La Tranche-sur-Mer",
+        "date": null,
+        "locator": "Le témoignage municipal rétrospectif indique 230 présents et une remise par personne."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

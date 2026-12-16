@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Marcellin-en-Forez",
+    "code": "42256",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Marcellin-en-Forez",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 285,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas",
+    "note": "Le CCAS a distribué ou livré 194 colis individuels et 91 pour couples, soit 285. Les 61 colis spéciaux, également livrés en maisons de retraite, ne sont pas inclus : leur composition n’est pas précisée. Les 190 convives du repas sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.saintmarcellinenforez.com/Data/downloads/Media/412_webstmarcellin-14-janvier19.pdf#page=5",
+        "title": "Bulletin municipal n°14, janvier 2019",
+        "publisher": "Commune de Saint-Marcellin-en-Forez",
+        "date": null,
+        "locator": "p. 5, Festivités de Noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Marcellin-en-Forez",
+    "code": "42256",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Marcellin-en-Forez",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis",
+    "note": "Le bulletin atteste notamment 84 livraisons par les bénévoles et les jeunes du conseil municipal. Il indique aussi 16 remises en maisons de retraite extérieures et 40 à l’EHPAD Les Bleuets, sans permettre un total consolidé. Les 323 colis correspondent à la confection, pas à l’ensemble des remises vérifiées.",
+    "sources": [
+      {
+        "url": "https://www.saintmarcellinenforez.com/Data/downloads/Media/464_bat-stmarcellin-n-17-janvier-2020.pdf#page=5",
+        "title": "Bulletin municipal n°17, janvier 2020",
+        "publisher": "Commune de Saint-Marcellin-en-Forez",
+        "date": null,
+        "locator": "p. 5, Festivités de Noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bordes-de-Rivière",
+    "code": "31076",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Bordes-de-Rivière",
+    "title": "Colis gourmands remis aux aînés à la place du repas",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Dans le bilan de 2020, le maire confirme que la commune a offert des colis gourmands pour compenser le repas habituel. Environ 75 habitants de 70 ans et plus sont évoqués, sans total exact des colis ni date de remise précisée.",
+    "sources": [
+      {
+        "url": "https://www.petiterepublique.com/2021/01/08/bordes-de-riviere-2021-des-projets-mais-de-la-prudence/",
+        "title": "Petite République, entretien de bilan du maire",
+        "publisher": "Petite République",
+        "date": "2021-01-08",
+        "locator": "Le rétro 2020 : colis effectivement offerts aux aînés"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Bretoncelles",
+    "code": "61061",
+    "dept": "61",
+    "region": "Normandie",
+    "org": "Commune de Bretoncelles",
+    "title": "Colis gourmands de printemps remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le procès-verbal du 23 avril revient sur les colis remis aux anciens et confirme qu’ils contenaient notamment du saucisson. Le conseil de mars avait évoqué l’organisation de la distribution de Pâques. Aucun total de colis remis n’est établi.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/ef70a8a4a10b3e010c75e00f727deddf",
+        "title": "Compte rendu du conseil municipal du 23 avril 2021",
+        "publisher": "Commune de Bretoncelles",
+        "date": "2021-04-23",
+        "locator": "Questions diverses, colis remis aux anciens"
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Massieux",
+    "code": "01238",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Massieux",
+    "title": "Colis de douceurs de Noël remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 200,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans ayant choisi le colis",
+    "note": "Le conseil municipal du 17 décembre recense 130 colis individuels et 70 pour deux personnes, soit 200 pour le circuit principal. Le bulletin de janvier 2026 (p. 34) confirme la livraison des colis de douceurs. Les 7 colis pour maisons de retraite, de composition non précisée, et les 150 convives du repas ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/0e4345e817afffb889cafab227a9a5e0",
+        "title": "Procès-verbal du 17 décembre 2025, distribution des colis et repas des aînés",
+        "publisher": "Commune de Massieux",
+        "date": "2025-12-17",
+        "locator": "Bilan du CCAS, recoupé avec Massieux Mag janvier 2026, p. 34"
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal et bulletin municipal"
+  }
+]

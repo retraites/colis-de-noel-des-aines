@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Falicon",
+    "code": "06060",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune et CCAS de Falicon",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 65 ans n’ayant pas participé au repas",
+    "note": "Le magazine municipal rapporte les retraits effectifs du 19 décembre 2024. La photographie des colis ouverts montre des produits alimentaires et des boissons. Le total n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://www.falicon.fr/wp-content/uploads/2024/12/web-Falicon-0925-1.pdf#page=27",
+        "title": "Magazine municipal de Falicon, décembre 2024 à juin 2025",
+        "publisher": "Commune de Falicon",
+        "date": null,
+        "locator": "Page 27 : date et retraits confirmés ; nature visible sur la photo."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Julien-de-Briola",
+    "code": "11348",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune de Saint-Julien-de-Briola et comité des fêtes",
+    "title": "Paniers de produits du terroir en fin d’année",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles de la commune",
+    "note": "Le conseil municipal et le comité des fêtes ont remplacé la cérémonie des vœux par des paniers de produits du terroir. Les conseillers les ont effectivement distribués en porte-à-porte à la fin de 2020. Aucun total n’est donné.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2021/01/02/distribution-des-colis-de-noel-9288966.php",
+        "title": "Distribution des colis de Noël",
+        "publisher": "La Dépêche du Midi",
+        "date": "2021-01-02",
+        "locator": "Article détaillant l’assemblage, les produits du terroir et les remises en porte-à-porte."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Saint-Gondran",
+    "code": "35276",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "CCAS de Saint-Gondran",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Saint-Gondran n’ayant pu assister au repas",
+    "note": "Le magazine municipal rapporte que le CCAS a livré à domicile les colis préparés par la ferme avicole de l’Aulne à Langoüet. Le repas avait eu lieu le 25 novembre à Irodouër, qui n’est pas l’organisateur. Aucun total de colis n’est publié.",
+    "sources": [
+      {
+        "url": "https://www.saint-gondran.fr/upload/documentBulletins/evhdow-gondran-mag-decembre-2023_.pdf#page=7",
+        "title": "Saint-Gondran Mag, décembre 2023",
+        "publisher": "Commune de Saint-Gondran",
+        "date": null,
+        "locator": "Page 7 : bilan du repas et livraison distincte des colis par le CCAS."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Pusey",
+    "code": "70428",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Pusey",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 190,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le bulletin Pusey Info confirme 190 colis remis avant les fêtes de décembre 2025 : 75 doubles et 115 simples. La photographie montre des produits alimentaires. Les 265 seniors sont un décompte de personnes, pas de colis.",
+    "sources": [
+      {
+        "url": "https://pusey.fr/c/medias/j-yRMWQr60Ug3T8WrS3gZ2mZ/Pusey%20Info%20103VD.pdf#page=2",
+        "title": "Pusey Info n° 103, mars 2026",
+        "publisher": "Commune de Pusey",
+        "date": null,
+        "locator": "Page 2 : total distribué, distinction des formats et photographie."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Pusey",
+    "code": "70428",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Pusey",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 166,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants à partir de 70 ans",
+    "note": "La revue de presse du site municipal rapporte 70 colis pour couples et 96 pour personnes seules effectivement remis en décembre 2021 par les conseillers, à domicile. Les colis contenaient notamment du foie gras, une terrine et de la pintade.",
+    "sources": [
+      {
+        "url": "https://pusey.fr/revue-de-presse-des-colis-de-noel-pour-les-aines--1641421030.html",
+        "title": "Revue de presse : Des colis de Noël pour les aînés",
+        "publisher": "Commune de Pusey",
+        "date": null,
+        "locator": "Article de décembre 2021 relayé par la commune : remises, nombres et denrées."
+      }
+    ],
+    "canalRecherche": "Revue de presse municipale"
+  }
+]

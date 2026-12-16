@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Eybens",
+    "code": "38158",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville et CCAS d’Eybens",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1151,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants d’Eybens de plus de 70 ans",
+    "note": "Le reportage indique 1 151 colis distribués. Les remises ont eu lieu les 16 et 17 décembre 2021 dans les Maisons des habitants Coulmes et Iliade. Les coffrets gourmands étaient accompagnés de dessins d’écoliers.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2021/12/18/eybens-des-dessins-d-ecoliers-dans-les-colis-pour-les-aines",
+        "title": "Des dessins d’écoliers dans les colis pour les aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2021-12-18",
+        "locator": "Paragraphe accessible et légende de la photo : remises, caractère gourmand, total."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Lavardac",
+    "code": "47143",
+    "dept": "47",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Lavardac",
+    "title": "Colis de Noël des aînés avec biscuits et chocolats",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 300,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Le bulletin de l’été 2024 indique près de 300 colis distribués entre le 15 et le 25 décembre précédent. Des biscuits et chocolats accompagnaient le sac en tissu personnalisé.",
+    "sources": [
+      {
+        "url": "https://def773hwqc19t.cloudfront.net/website/uploads/1252/2024/bulletin_municipal_n8.pdf#page=14",
+        "title": "Lavardac vous informe n°8, été 2024, p. 13",
+        "publisher": "Commune de Lavardac",
+        "date": "2024",
+        "locator": "Bilan municipal : nombre approché, dates et composition."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Lavardac",
+    "code": "47143",
+    "dept": "47",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Lavardac",
+    "title": "Colis de Noël des aînés avec gourmandises",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 300,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus",
+    "note": "Le bulletin rétrospectif indique 300 colis distribués à Noël. Chaque colis comprenait un mug garni de gourmandises du Musée de la Noisette. Les 120 personnes au spectacle sont un autre chiffre.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/1252/2026/bulletin_municipal_n10.pdf#page=15",
+        "title": "Lavardac vous informe n°10, p. 15",
+        "publisher": "Commune de Lavardac",
+        "date": "2025",
+        "locator": "Bilan du CCAS dans le numéro qui fait le point sur le début de l’année 2025."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Marcellaz",
+    "code": "74162",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Marcellaz",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 80 ans et plus",
+    "note": "Remise le 28 décembre 2021 à 24 personnes. La photo montre notamment chocolats, biscuits et produits en bocaux. Le bulletin dénombre les bénéficiaires, pas les colis physiques.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/34598/2025/mag_marcellaz_hiver_2022_bd.pdf#page=4",
+        "title": "Marcellaz Le Mag, hiver 2021–2022, p. 4",
+        "publisher": "Commune de Marcellaz",
+        "date": "2022",
+        "locator": "Rubrique Colis de Noël et photos du contenu."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Vouneuil-sur-Vienne",
+    "code": "86298",
+    "dept": "86",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Vouneuil-sur-Vienne",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 160,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus inscrits sur les listes électorales",
+    "note": "Le bulletin indique 63 colis pour couples et 97 pour personnes seules effectivement distribués, soit 160 colis. Les paniers contenaient des produits locaux, notamment des conserves de canard, du miel et des sablés.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/22309/2025/bulletin_municipal_fevrier_2025ok_bat.pdf#page=16",
+        "title": "Bulletin municipal de Vouneuil-sur-Vienne, février 2025, p. 16",
+        "publisher": "Commune de Vouneuil-sur-Vienne",
+        "date": "2025-02",
+        "locator": "Rubrique Colis des aînés : nombre de colis distribués et contenu."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

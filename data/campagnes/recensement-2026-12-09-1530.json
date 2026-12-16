@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Agnin-sur-Bion",
+    "code": "38351",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Agnin-sur-Bion",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 47,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Saint-Agnin-sur-Bion",
+    "note": "En décembre 2025, la municipalité a distribué 47 colis gourmands préparés par l’épicerie locale. Une carte de vœux réalisée par les écoliers accompagnait le colis.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2025/12/13/une-quarantaine-de-colis-livres-aux-aines-du-village",
+        "title": "Une quarantaine de colis livrés aux aînés du village",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-13",
+        "locator": "Corps de l’article : 47 colis gourmands remis, plus précis que le titre."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "La Grigonnais",
+    "code": "44224",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS de La Grigonnais",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas",
+    "note": "Le CCAS a livré à domicile des colis alimentaires aux aînés n’ayant pas participé au repas du 18 novembre 2023. Le bulletin détaille les produits, notamment des bonbons au miel et des chocolats, sans indiquer le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.lagrigonnais.fr/medias/sites/3/2024/01/Grigonnais_bul-80_.pdf#page=11",
+        "title": "Bulletin municipal de La Grigonnais n° 80",
+        "publisher": "Commune de La Grigonnais",
+        "date": "2024-01",
+        "locator": "Page 11 : livraisons à domicile et produits alimentaires locaux."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Veules-les-Roses",
+    "code": "76735",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune et CCAS de Veules-les-Roses",
+    "title": "Colis gourmands des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 70 ans",
+    "note": "Le conseil municipal rappelle que des colis gourmands ont été distribués en 2020 à la place du repas annuel annulé pendant la crise sanitaire. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://veules-les-roses.fr/wp-content/uploads/2017/03/Compte-rendu-CM-seance-du-2021-10-22.pdf#page=5",
+        "title": "Conseil municipal du 22 octobre 2021",
+        "publisher": "Commune de Veules-les-Roses",
+        "date": "2021-10-22",
+        "locator": "Délibération 2021-55 : remise de colis gourmands en 2020 à la place du repas."
+      }
+    ],
+    "canalRecherche": "Compte rendu municipal"
+  },
+  {
+    "city": "Vaulx-Milieu",
+    "code": "38530",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Vaulx-Milieu",
+    "title": "Colis gourmands des aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Vaulx-Milieu",
+    "note": "Le reportage de décembre 2016 confirme la remise de colis gourmands par les élus et des bénévoles, aidés par des enfants du conseil municipal des enfants. Aucun total vérifié.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/isere-nord/2016/12/20/les-anciens-ne-sont-pas-oublies",
+        "title": "Les anciens ne sont pas oubliés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2016-12-20",
+        "locator": "Légende publique : remises effectuées, nature gourmande et équipe municipale."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Bois-d'Arcy",
+    "code": "78073",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS de Bois-d’Arcy",
+    "title": "Colis gourmands des vœux aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents du repas des vœux",
+    "note": "Le 21 janvier 2023, le CCAS a remis des colis gourmands aux aînés qui n’avaient pas pu assister au repas des vœux. Aucun nombre n’est donné.",
+    "sources": [
+      {
+        "url": "https://www.boisdarcy.fr/iso_album/bda-le-mag-3-mars-2023-web.pdf#page=4",
+        "title": "Bois-d’Arcy Le Mag n° 3, mars 2023",
+        "publisher": "Ville de Bois-d’Arcy",
+        "date": "2023-03",
+        "locator": "Page 4 : date de la remise et bilan de distribution du CCAS."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

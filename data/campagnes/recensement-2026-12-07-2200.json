@@ -1,0 +1,250 @@
+[
+  {
+    "city": "Esbly",
+    "code": "77171",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS d’Esbly",
+    "title": "Colis festifs de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 395,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 65 ans, sur inscription",
+    "note": "La distribution de décembre 2023 a compté 210 colis individuels et 185 colis pour deux personnes.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/b05e4e1b262305a4087f894b25cff424",
+        "title": "Débat d’orientation budgétaire 2024 du CCAS",
+        "publisher": "CCAS d’Esbly",
+        "date": null,
+        "locator": "La rubrique Actions auprès des seniors confirme la remise et donne le détail du total."
+      }
+    ],
+    "canalRecherche": "délibération du CCAS"
+  },
+  {
+    "city": "Esbly",
+    "code": "77171",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS d’Esbly",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "Le magazine évoque environ 650 aînés bénéficiaires ; ce sont des personnes, pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.esbly.fr/wp-content/uploads/2025/02/mag-ESBLY-53_24pages-bdef.pdf#page=9",
+        "title": "Vivre Esbly n°53, février 2025",
+        "publisher": "Commune d’Esbly",
+        "date": null,
+        "locator": "Page 9 : bilan du traditionnel colis gourmand et du repas festif de décembre 2024."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bannalec",
+    "code": "29004",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "Commune de Bannalec",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 80 ans, à domicile ou en établissement",
+    "note": "La remise a commencé le 7 décembre. 445 colis préparés (350 à domicile et 95 en établissement) ; nombre remis à cette date non précisé.",
+    "sources": [
+      {
+        "url": "https://www.bannalec.fr/actualites/colis-de-noel-distribues-aux-aines/",
+        "title": "Distribution de colis de Noël aux aînés",
+        "publisher": "Commune de Bannalec",
+        "date": "2026-12-07",
+        "locator": "La municipalité indique que la distribution a débuté et détaille les produits alimentaires."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Léguevin",
+    "code": "31291",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Léguevin",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 580,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le magazine municipal annonce un total approché : près de 580 colis remis.",
+    "sources": [
+      {
+        "url": "https://www.ville-leguevin.fr/wp-content/uploads/2026/01/LegMag_Janvier_2026.pdf#page=5",
+        "title": "LegMag, janvier 2026",
+        "publisher": "Commune de Léguevin",
+        "date": null,
+        "locator": "Page 5 : compte rendu festif et bilan des colis gourmands remis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Meyreuil",
+    "code": "13060",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Meyreuil",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 750,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Distribués pendant décembre 2020 par la commune. La remise départementale mentionnée à part n’est pas comprise dans le chiffre municipal.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/bonne-annee-2021-l-a-meyreui-yles-nouvelles-de-mairie-6514209",
+        "title": "Les Nouvelles de Meyreuil, janvier 2021",
+        "publisher": "Commune de Meyreuil",
+        "date": null,
+        "locator": "Le bulletin municipal confirme près de 750 colis gourmands distribués par la mairie."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Champigny-sur-Marne",
+    "code": "94017",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "Commune de Champigny-sur-Marne",
+    "title": "Colis gourmands en remplacement du banquet des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "Le conseil municipal du 26 mai 2021 rend compte d’une remise en remplacement des banquets. Les 2 950 personnes sont un décompte de bénéficiaires, pas un inventaire de colis.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/f2498f4d70ae4327a2f88a477207f186",
+        "title": "Procès-verbal du conseil municipal du 26 mai 2021",
+        "publisher": "Commune de Champigny-sur-Marne",
+        "date": "2021-05-26",
+        "locator": "Le PV atteste que les aînés ont reçu un colis gourmand à la place du banquet."
+      }
+    ],
+    "canalRecherche": "procès-verbal"
+  },
+  {
+    "city": "Orry-la-Ville",
+    "code": "60482",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Commune d’Orry-la-Ville",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Des colis avec douceurs, dont des bonbons au miel local, ont été remis le 15 décembre après le goûter. Retrait ultérieur possible pour les absents.",
+    "sources": [
+      {
+        "url": "https://www.orrylaville.fr/2024/12/16/gouter-et-colis-de-noel-pour-nos-aines/",
+        "title": "Goûter et colis de Noël pour nos aînés",
+        "publisher": "Commune d’Orry-la-Ville",
+        "date": "2024-12-16",
+        "locator": "La mairie atteste la remise au goûter et indique le contenu gourmand."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Orry-la-Ville",
+    "code": "60482",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Commune d’Orry-la-Ville",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 70 ans",
+    "note": "Remis le 13 décembre ; portage par la commission solidarité pour les aînés ne pouvant se déplacer.",
+    "sources": [
+      {
+        "url": "https://www.orrylaville.fr/2020/12/13/remise-du-colis-des-aines/",
+        "title": "Remise du Colis des aînés",
+        "publisher": "Commune d’Orry-la-Ville",
+        "date": "2020-12-13",
+        "locator": "La page communale rapporte la remise de colis contenant des denrées festives."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

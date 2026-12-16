@@ -1,0 +1,33 @@
+[
+  {
+    "city": "Senlisse",
+    "code": "78590",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS de Senlisse",
+    "title": "Colis de Noël avec chocolats remis aux aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Le contenu alimentaire est attesté pour les résidents de Senlisse de 85 ans et plus. Le dispositif général de colis visait les plus de 65 ans non imposables.",
+    "note": "Le bulletin de janvier 2017 revient sur la livraison à domicile des colis de Noël. Il indique l’ajout de chocolats pour les aînés de 85 ans et plus. Le nombre remis à ce public et le contenu des autres colis ne sont pas précisés.",
+    "sources": [
+      {
+        "url": "https://sd37e2c5f8015c0fe.jimcontent.com/download/version/1515774186/module/10135879671/name/feuille_126.pdf#page=3",
+        "title": "Bulletin communal de Senlisse n° 126, janvier 2017, p. 3",
+        "publisher": "Commune de Senlisse",
+        "date": null,
+        "locator": "Page 3, rubrique Centre communal d’action sociale."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

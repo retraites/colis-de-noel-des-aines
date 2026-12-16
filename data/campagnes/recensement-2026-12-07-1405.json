@@ -1,0 +1,257 @@
+[
+  {
+    "city": "Plonévez-du-Faou",
+    "code": "29175",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Plonévez-du-Faou",
+    "title": "Colis garnis des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 90 ans et résidents des EHPAD.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.plonevezdufaou.bzh/2024/12/27/des-colis-garnis-et-des-moments-de-partage-pour-nos-aines/",
+        "title": "Des colis garnis et des moments de partage pour nos aînés",
+        "publisher": "Commune de Plonévez-du-Faou",
+        "date": "2024-12-27",
+        "locator": "La municipalité rend compte de la remise de colis par les membres du CCAS."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Guiclan",
+    "code": "29068",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Guiclan",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 80 ans.",
+    "note": "Début de remise confirmé ; pas de bilan final ni de nombre total à la date de publication.",
+    "sources": [
+      {
+        "url": "https://www.guiclan.fr/2024/12/15/actus-de-la-semaine-du-9-au-15-decembre-2024/",
+        "title": "Actus de la semaine du 9 au 15 décembre 2024",
+        "publisher": "Commune de Guiclan",
+        "date": "2024-12-15",
+        "locator": "La commune dit que la tournée a commencé et qu’elle se poursuivra les 27 et 28 décembre."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Hennebont",
+    "code": "56083",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS d’Hennebont",
+    "title": "Colis de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 821,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors accompagnés par le CCAS et résidents d’EHPAD.",
+    "note": "700 en salle ou à domicile et 121 en établissement.",
+    "sources": [
+      {
+        "url": "https://www.hennebont.bzh/wp-content/uploads/PJDS20260603-PRESENTATION-DU-RAPPORT-DACTIVITES-2025.pdf#page=26",
+        "title": "Rapport d’activité 2025 du CCAS d’Hennebont",
+        "publisher": "CCAS d’Hennebont",
+        "date": "2026-06-25",
+        "locator": "Le rapport détaillé atteste la distribution du 10 décembre 2025 et récapitule 821 colis."
+      }
+    ],
+    "canalRecherche": "rapport"
+  },
+  {
+    "city": "Rieux",
+    "code": "56194",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS de Rieux",
+    "title": "Colis de Noël des seniors",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 90,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 85 ans et habitants empêchés pour raisons de santé d’assister au repas des aînés.",
+    "note": "Le goûter pour les résidents d’EHPAD est présenté séparément.",
+    "sources": [
+      {
+        "url": "https://www.rieux-morbihan.fr/wp-content/uploads/sites/19/2024/01/Bulletin-municipal-Mars-2020_compressed.pdf#page=5",
+        "title": "Bulletin municipal, mars 2020",
+        "publisher": "Commune de Rieux (Morbihan)",
+        "date": null,
+        "locator": "Le bilan de fin 2019 publié en mars 2020 dénombre 90 colis distribués."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Avé",
+    "code": "56206",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS de Saint-Avé",
+    "title": "Colis de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 660,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors du dispositif des 80 ans et plus.",
+    "note": "527 colis pour personnes seules et 133 pour les couples.",
+    "sources": [
+      {
+        "url": "https://data.megalis.bretagne.bzh/OpenData/265601633/Deliberation/2026/1025417/bf3f995486e32e13d57eac3bf125744394a4a73140ecc3fb14ac7ee802773516.pdf#page=4",
+        "title": "Rapport d’orientations budgétaires 2026",
+        "publisher": "CCAS de Saint-Avé",
+        "date": null,
+        "locator": "La page 4 récapitule la distribution réalisée en 2025, distincte du repas des aînés."
+      }
+    ],
+    "canalRecherche": "rapport"
+  },
+  {
+    "city": "Châteauneuf-du-Rhône",
+    "code": "26085",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Châteauneuf-du-Rhône",
+    "title": "Colis de Noël des seniors",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune.",
+    "note": "Nombre non confirmé dans le passage accessible de l’article.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2026/12/06/la-ville-a-gate-les-seniors-avec-ses-colis-de-noel",
+        "title": "La Ville a gâté les seniors avec ses colis de Noël",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2026-12-06",
+        "locator": "Le reportage confirme la distribution le 5 décembre 2026 en mairie."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Saint-Martin-Belle-Roche",
+    "code": "71448",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Saint-Martin-Belle-Roche",
+    "title": "Colis de Noël du CCAS",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 194,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Public du CCAS.",
+    "note": "Le compte rendu précise que 275 personnes étaient destinataires ; il ne donne pas le nombre de colis. Le bulletin de février confirme, pour décembre 2024, 194 colis distribués par le CCAS.",
+    "sources": [
+      {
+        "url": "https://www.saintmartinbelleroche.fr/iso_album/compte_rendu_cm_du_20.01.25.pdf#page=6",
+        "title": "Compte rendu du conseil municipal du 20 janvier 2025",
+        "publisher": "Commune de Saint-Martin-Belle-Roche",
+        "date": "2025-01-20",
+        "locator": "À la rubrique CCAS, la commune rend compte de la distribution des colis de Noël qui vient de se terminer."
+      },
+      {
+        "url": "https://www.saintmartinbelleroche.fr/download00010002.aspx?f=.%2Fiso_album%2Finformations_municipales_fevrier_2025.pdf#page=2",
+        "title": "Informations municipales, février 2025",
+        "publisher": "Commune de Saint-Martin-Belle-Roche",
+        "date": null,
+        "locator": "Page 2 : 194 colis de Noël distribués courant décembre par le CCAS."
+      }
+    ],
+    "canalRecherche": "PV"
+  },
+  {
+    "city": "Damprichard",
+    "code": "25193",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Damprichard",
+    "title": "Colis de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 76,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 80 ans et plus qui n’ont pas assisté au repas des seniors.",
+    "note": "Les deux paniers garnis tirés au sort au repas d’octobre constituent une opération distincte.",
+    "sources": [
+      {
+        "url": "https://s22a103411d57b86b.jimcontent.com/download/version/1762521499/module/14739620235/name/DI-100_03-2025.pdf#page=5",
+        "title": "Damprichard Info, n° 100, mars 2025",
+        "publisher": "Commune de Damprichard",
+        "date": null,
+        "locator": "Le bulletin fait le bilan du repas d’octobre 2024 et de la remise de 76 colis en décembre suivant."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

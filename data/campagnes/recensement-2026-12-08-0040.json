@@ -1,0 +1,219 @@
+[
+  {
+    "city": "Belpech",
+    "code": "11033",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune de Belpech",
+    "title": "Colis de Noël de produits régionaux",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans",
+    "note": "Premières remises attestées en décembre. Le nombre de personnes concernées n’est pas un décompte de colis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2019/12/23/colis-de-noel-une-tradition-pour-les-aines-8622046.php",
+        "title": "Colis de Noël : une tradition pour les aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2019-12-23",
+        "locator": "Reportage : premières remises et produits régionaux confirmés."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Caudebronde",
+    "code": "11079",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune de Caudebronde",
+    "title": "Paniers de Noël du terroir",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remis à domicile par la municipalité ; produits sucrés, salés et vin de la région. Les présents du personnel sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2020/12/28/caudebronde-des-cadeaux-au-personnel-communal-et-aux-aines-9280704.php",
+        "title": "Des cadeaux au personnel communal et aux aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2020-12-28",
+        "locator": "Remises à domicile et contenu alimentaire attestés."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Caudebronde",
+    "code": "11079",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune de Caudebronde",
+    "title": "Paniers de Noël du terroir",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Distribution à domicile par la municipalité, produits des commerçants et producteurs locaux. Les présents du personnel sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2022/12/31/causebronde-coffrets-de-noel-pour-les-aines-et-les-agents-communaux-10897454.php",
+        "title": "Coffrets de Noël pour les aînés et les agents communaux",
+        "publisher": "La Dépêche du Midi",
+        "date": "2022-12-31",
+        "locator": "L’article confirme que les paniers ont été remis à domicile ; la commune indiquée est Caudebronde."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Palaja",
+    "code": "11272",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "CCAS de Palaja",
+    "title": "Paniers gourmands de Noël",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Les élus ont remis les paniers en décembre. La presse évoque 280 foyers et 400 personnes concernés, sans décompte des unités.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2021/12/19/le-panier-de-noel-distribue-a-palaja-10001113.php",
+        "title": "Le panier de Noël distribué à Palaja",
+        "publisher": "La Dépêche du Midi",
+        "date": "2021-12-19",
+        "locator": "L’article indique que l’équipe municipale a distribué le colis gourmand."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Palaja",
+    "code": "11272",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "CCAS de Palaja",
+    "title": "Paniers gourmands de Noël",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Premières remises vues en décembre ; le bulletin de janvier 2024 confirme la livraison et indique 310 colis préparés, sans total distinct des colis remis.",
+    "sources": [
+      {
+        "url": "https://www.mairie-palaja.fr/img/fichiers/9223-palaja-en-bref-janvier-2024.pdf#page=6",
+        "title": "Palaja en bref, janvier 2024, p. 6",
+        "publisher": "Commune de Palaja",
+        "date": null,
+        "locator": "Bilan municipal : colis livrés. Presse du 15 décembre : https://www.ladepeche.fr/2023/12/15/la-distribution-des-colis-aux-seniors-est-lancee-a-palaja-11646008.php"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Riom",
+    "code": "63300",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Riom",
+    "title": "Colis gourmands du Nouvel An",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 167,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "Le rapport annuel distingue 167 colis distribués des bénéficiaires et du repas du Nouvel An.",
+    "sources": [
+      {
+        "url": "https://www.ville-riom.fr/fileadmin/user_upload/Riom_CM/2023/Deliberations_3_avril_2023/DELIB230433A.PDF#page=34",
+        "title": "Action sociale de Riom, rapport d’activité 2022, p. 34",
+        "publisher": "Commune de Riom",
+        "date": null,
+        "locator": "Bilan 2022 : 167 colis gourmands distribués pour la nouvelle année."
+      }
+    ],
+    "canalRecherche": "rapport CCAS"
+  },
+  {
+    "city": "Riom",
+    "code": "63300",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Riom",
+    "title": "Colis gourmands du Nouvel An",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 202,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "Le rapport annuel distingue les 202 colis effectivement distribués du décompte des personnes bénéficiaires.",
+    "sources": [
+      {
+        "url": "https://www.ville-riom.fr/fileadmin/user_upload/Riom_CM/2024/Deliberations_24_juin_2024/DELIB240603A.PDF#page=39",
+        "title": "Action sociale de Riom, rapport d’activité 2023, p. 39",
+        "publisher": "Commune de Riom",
+        "date": null,
+        "locator": "Bilan 2023 : 202 colis gourmands distribués pour la nouvelle année."
+      }
+    ],
+    "canalRecherche": "rapport CCAS"
+  }
+]

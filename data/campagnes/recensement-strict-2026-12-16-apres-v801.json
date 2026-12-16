@@ -1,0 +1,64 @@
+[
+  {
+    "city": "Barrême",
+    "code": "04022",
+    "dept": "04",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Barrême",
+    "title": "Colis de Noël de produits locaux remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Barrême ; seuil non précisé dans le bulletin communal.",
+    "note": "Le bulletin municipal de début 2024 rapporte que 35 aînés ont reçu un colis de Noël. Les produits essentiellement locaux étaient présentés dans un cabas réutilisable en jute. Le bulletin mentionne aussi la remise aux personnes en établissement, par l’intermédiaire de leur famille ou en main propre, sans chiffrage séparé.",
+    "sources": [
+      {
+        "url": "https://www.barreme.fr/wp-content/uploads/2024/02/Bulletin-24_compressed-4.pdf#page=9",
+        "title": "Bulletin municipal de Barrême n° 24, début 2024",
+        "publisher": "Commune de Barrême",
+        "date": null,
+        "locator": "Page PDF et imprimée 9, rubrique « Panier de Noël » ; éditorial de 2024 page 3."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Urcize",
+    "code": "15216",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Urcize",
+    "title": "Colis de Noël de produits locaux remis aux aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 70 ans et plus.",
+    "note": "Les conseillers municipaux ont distribué les colis de Noël le 20 décembre 2014. Les filets contenaient des produits des commerces locaux, dont saucisson, pâté, vin, chocolats, tome de brebis et fougasse. Le nombre de colis n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://www.saint-urcize.fr/su01_15.php",
+        "title": "Échos du village, décembre 2014 – janvier 2015",
+        "publisher": "Commune de Saint-Urcize",
+        "date": null,
+        "locator": "Rubrique Décembre 2014, entrée du 20 décembre."
+      }
+    ],
+    "canalRecherche": "archive municipale"
+  }
+]

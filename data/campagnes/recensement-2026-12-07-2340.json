@@ -1,0 +1,219 @@
+[
+  {
+    "city": "Ifs",
+    "code": "14341",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "CCAS d’Ifs",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 822,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le rapport d’activité du CCAS porte explicitement sur l’exercice 2024.",
+    "sources": [
+      {
+        "url": "https://www.ville-ifs.fr/wp-content/uploads/2025/07/2025-060-DSU-Rapport-sur-actions-menees-en-2024.pdf#page=3",
+        "title": "Rapport sur les actions menées en 2024, DSU",
+        "publisher": "Commune d’Ifs",
+        "date": null,
+        "locator": "Le bilan municipal indique 822 colis gourmands remis, distincts des repas."
+      }
+    ],
+    "canalRecherche": "rapport municipal"
+  },
+  {
+    "city": "Chasse-sur-Rhône",
+    "code": "38087",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Chasse-sur-Rhône",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Remise le 3 décembre 2025, quantité non précisée.",
+    "sources": [
+      {
+        "url": "https://www.chasse-sur-rhone.fr/wp-content/uploads/2026/01/le-petit-chassere-23-janv-2026.pdf#page=5",
+        "title": "Le Petit Chassère n°23, janvier 2026",
+        "publisher": "Commune de Chasse-sur-Rhône",
+        "date": null,
+        "locator": "Le bulletin revient en images sur la remise effective des colis gourmands."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Ramonchamp",
+    "code": "88369",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "Commune de Ramonchamp",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 35,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés empêchés de participer au repas",
+    "note": "Les 35 colis recouvrent des visites en EHPAD et à l’hôpital, ainsi que des remises à domicile aux plus de 90 ans empêchés.",
+    "sources": [
+      {
+        "url": "https://www.ramonchamp.fr/wp-content/uploads/2025/02/BD-RAMONCHAMP-BM2025-BIS-1.pdf#page=23",
+        "title": "Bulletin municipal n°34, janvier 2025",
+        "publisher": "Commune de Ramonchamp",
+        "date": null,
+        "locator": "Le bulletin indique expressément 35 colis gourmands offerts et livrés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Vourles",
+    "code": "69268",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Vourles",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés bénéficiaires du dispositif du CCAS",
+    "note": "67 colis remis le 11 décembre en mairie ; autres remises à domicile et en EHPAD sans total général chiffré.",
+    "sources": [
+      {
+        "url": "https://www.vourles.fr/wp-content/uploads/2025/02/VOURLES_bulletin_178.pdf#page=13",
+        "title": "Vourles Mag n°178, janvier 2025",
+        "publisher": "Commune de Vourles",
+        "date": null,
+        "locator": "Le compte rendu confirme les remises en mairie, à domicile et en EHPAD."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Le Pont-de-Beauvoisin",
+    "code": "38315",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS du Pont-de-Beauvoisin (Isère)",
+    "title": "Colis gourmands de Noël aux aînés hors repas",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 155,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas de Noël",
+    "note": "Derniers retraits le 5 décembre à la salle du Parc. Cette opération est distincte du repas de 155 convives et de la remise de janvier à l’EHPAD Le Thomassin.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2026/12/07/les-derniers-colis-de-noel-distribues",
+        "title": "Les derniers colis de Noël distribués",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2026-12-07",
+        "locator": "Le reportage atteste 155 colis gourmands remis par le CCAS en décembre ; une partie a été remise avant le dernier retrait."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Saizerais",
+    "code": "54490",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Saizerais",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Remises de fin d’année relatées dans le bulletin de juillet 2025 ; quantité non précisée.",
+    "sources": [
+      {
+        "url": "https://saizerais.fr/wp-content/uploads/2025/07/EDQ-n26-A4-002.pdf#page=3",
+        "title": "L’Écho des Quartiers n°26, juillet 2025",
+        "publisher": "Commune de Saizerais",
+        "date": null,
+        "locator": "Le bulletin atteste la distribution et décrit les produits alimentaires locaux du panier de fin d’année."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Fontoy",
+    "code": "57226",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Fontoy",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans",
+    "note": "Tournée à domicile en décembre. Le volume annoncé d’environ 200 n’est pas un bilan final.",
+    "sources": [
+      {
+        "url": "https://www.ville-fontoy.fr/2023/12/15/la-municipalite-noublie-pas-les-aines/",
+        "title": "La municipalité n’oublie pas les aînés !",
+        "publisher": "Commune de Fontoy",
+        "date": "2023-12-15",
+        "locator": "Le compte rendu relate les dépôts de colis gourmands au domicile des aînés."
+      }
+    ],
+    "canalRecherche": "publication municipale"
+  }
+]

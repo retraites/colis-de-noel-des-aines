@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Fameck",
+    "code": "57206",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Ville et CCAS de Fameck",
+    "title": "Colis de Noël salés et sucrés des seniors de Fameck",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Fameck de 67 ans et plus",
+    "note": "Le bilan du CCAS confirme 1 768 colis remis aux seniors en 2022, sans distinguer les types. La délibération du 5 juillet 2022 identifie des colis salés et sucrés, et une catégorie maison de retraite distincte à la commande. Le total strict des colis alimentaires effectivement remis n’est pas isolé.",
+    "sources": [
+      {
+        "url": "https://www.villedefameck.fr/fs/Root/gbjvx-2-18-03-POUR-INTERNET.pdf#page=11",
+        "title": "Compte rendu municipal, bilan 2024 du CCAS de Fameck (comparatif 2020–2024)",
+        "publisher": "Ville de Fameck",
+        "date": "2025-03-18",
+        "locator": "Tableau Nombre de colis remis aux seniors, colonne 2022. Composition : délibération du CCAS du 5 juillet 2022, page 2."
+      }
+    ],
+    "canalRecherche": "bilan et délibération de la même campagne"
+  },
+  {
+    "city": "Brouqueyran",
+    "code": "33074",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Brouqueyran",
+    "title": "Colis gourmands des aînés de Brouqueyran",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Brouqueyran ne pouvant plus se déplacer",
+    "note": "Le bulletin de septembre 2024 rappelle explicitement que la même distribution de colis gourmands avait déjà eu lieu l’année précédente. Pas de jour exact ni de total.",
+    "sources": [
+      {
+        "url": "https://brouqueyran.fr/data/rawdata/bulletin-septembre-2024-2.pdf#page=6",
+        "title": "L’Écho de Brouqueyran : Bulletin de septembre 2024, rappel de l’édition précédente",
+        "publisher": "Commune de Brouqueyran",
+        "date": null,
+        "locator": "Page 6, rubrique Le repas des aînés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Brouqueyran",
+    "code": "33074",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Brouqueyran",
+    "title": "Colis gourmands des aînés de Brouqueyran",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Brouqueyran ne pouvant plus se déplacer",
+    "note": "Le compte rendu du repas des aînés de février 2024 confirme le volet distinct de colis gourmands aux aînés empêchés. Pas de total.",
+    "sources": [
+      {
+        "url": "https://brouqueyran.fr/data/rawdata/bulletin-septembre-2024-2.pdf#page=6",
+        "title": "L’Écho de Brouqueyran : Bulletin de septembre 2024",
+        "publisher": "Commune de Brouqueyran",
+        "date": null,
+        "locator": "Page 6, rubrique Le repas des aînés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Brouqueyran",
+    "code": "33074",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Brouqueyran",
+    "title": "Colis gourmands des aînés de Brouqueyran",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Brouqueyran ne pouvant plus se déplacer",
+    "note": "Le compte rendu du repas des aînés du 1er février 2025 confirme le volet de colis gourmands aux aînés empêchés. Pas de total.",
+    "sources": [
+      {
+        "url": "https://brouqueyran.fr/data/rawdata/bulletin-juin-2025-1.pdf#page=6",
+        "title": "L’Écho de Brouqueyran : Bulletin de juillet 2025",
+        "publisher": "Commune de Brouqueyran",
+        "date": null,
+        "locator": "Page 6, rubrique Le repas des aînés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Boussières",
+    "code": "25084",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Boussières",
+    "title": "Colis gourmands de fin d’année des aînés de Boussières",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Boussières",
+    "note": "Le bulletin rétrospectif décrit les colis de produits locaux distribués par des élus à la place du repas des anciens annulé. Le nombre de colis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://boussieres.fr/wp-content/uploads/2026/01/2021-01-29-grand-loup-hiver-2020-21.pdf#page=5",
+        "title": "Le Grand Loup, hiver 2020–2021",
+        "publisher": "Commune de Boussières",
+        "date": null,
+        "locator": "Le paragraphe sur le repas des anciens annulé décrit les visites et les colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

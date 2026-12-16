@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Bainville-sur-Madon",
+    "code": "54043",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Bainville-sur-Madon",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés concernés par le repas de fin d’année.",
+    "note": "Le procès-verbal du 19 septembre 2022 confirme rétrospectivement que le repas des aînés de fin d’année 2020 a été remplacé par une distribution de colis gourmands. Le total n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/bdd47cab935d3095158928129348fc6c",
+        "title": "Procès-verbal du conseil municipal du 19 septembre 2022",
+        "publisher": "Commune de Bainville-sur-Madon",
+        "date": "2022-09-19",
+        "locator": "Le procès-verbal du 19 septembre 2022 confirme rétrospectivement que le repas des aînés de fin d’année 2020 a été remplacé par une distribution de colis gourmands. Le total n’est pas indiqué."
+      }
+    ],
+    "canalRecherche": "Procès-verbal municipal relu"
+  },
+  {
+    "city": "Bainville-sur-Madon",
+    "code": "54043",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Bainville-sur-Madon",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés concernés par le repas de fin d’année.",
+    "note": "Le procès-verbal du 19 septembre 2022 confirme rétrospectivement que le repas des aînés de fin d’année 2021 a été remplacé par une distribution de colis gourmands. Le total n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/bdd47cab935d3095158928129348fc6c",
+        "title": "Procès-verbal du conseil municipal du 19 septembre 2022",
+        "publisher": "Commune de Bainville-sur-Madon",
+        "date": "2022-09-19",
+        "locator": "Le procès-verbal du 19 septembre 2022 confirme rétrospectivement que le repas des aînés de fin d’année 2021 a été remplacé par une distribution de colis gourmands. Le total n’est pas indiqué."
+      }
+    ],
+    "canalRecherche": "Procès-verbal municipal relu"
+  },
+  {
+    "city": "Mothern",
+    "code": "67305",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Mothern",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés habituellement conviés au repas de Noël.",
+    "note": "Le bulletin municipal de décembre 2021 confirme la livraison à domicile, les 4 et 5 décembre, de colis en remplacement du repas des aînés. Les coffrets contenaient notamment des gourmandises sucrées. Aucun total n’est indiqué. La collecte caritative pour une association est distincte.",
+    "sources": [
+      {
+        "url": "https://www.commune-mothern.eu/wp-content/uploads/2021/12/BM24-web.pdf#page=19",
+        "title": "Bulletin municipal n°24, décembre 2021",
+        "publisher": "Commune de Mothern",
+        "date": null,
+        "locator": "Le bilan du CCAS décrit les remises et le bulletin illustre le colis alimentaire."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Saint-Nabord",
+    "code": "88429",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Saint-Nabord",
+    "title": "Ballotins de Noël remis aux aînés en EHPAD",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Saint-Nabord résidant en EHPAD.",
+    "note": "La gazette municipale relate la visite en EHPAD du lundi 10 janvier 2022 et la remise de ballotins de chocolats. Le total de cette opération n’est pas indiqué. Les colis de la tournée à domicile et les surplus remis à une association sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.saint-nabord.fr/UserFiles/File/gazette-pdf/2022/gazetten7.pdf#page=9",
+        "title": "Les P’tites infos Saint-Nab, n°7, 2022",
+        "publisher": "Commune de Saint-Nabord",
+        "date": null,
+        "locator": "La gazette rapporte la visite et la remise de chocolats du 10 janvier 2022."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  }
+]

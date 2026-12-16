@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Meynes",
+    "code": "30166",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "CCAS et Commune de Meynes",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin municipal de janvier 2021 confirme que le CCAS et des volontaires ont distribué, en remplacement du repas de Noël 2020, des colis garnis de produits locaux. Total non indiqué.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/27048/2025/bulletin_n_2_janvier_2021.pdf#page=11",
+        "title": "Meynes le mag, n°2, janvier 2021",
+        "publisher": "Commune de Meynes",
+        "date": null,
+        "locator": "Page 11, Solidarité"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Meynes",
+    "code": "30166",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "CCAS et Commune de Meynes",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 67 ans et plus",
+    "note": "Le bulletin municipal de janvier 2022 confirme plus de 330 colis préparés et distribués les 18 et 19 décembre 2021, après l’annulation du repas. La commune mentionne des productions locales et ne précise pas le total exact.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/27048/2025/bulletin_n6_janvier_2022.pdf#page=17",
+        "title": "Meynes le mag, n°6, janvier 2022",
+        "publisher": "Commune de Meynes",
+        "date": null,
+        "locator": "Page 17, Colis de Noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Calmont",
+    "code": "31100",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Calmont (Haute-Garonne)",
+    "title": "Coffrets contenant un repas de fête complet remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus ayant choisi le coffret",
+    "note": "Les élus ont remis à domicile le samedi 27 décembre 2025 des coffrets contenant un menu de fête complet, à 86 personnes seules et 88 couples, soit 262 bénéficiaires de 70 ans et plus. Le total de coffrets ne figure pas séparément dans l’article. Ne pas ajouter les cadeaux aux 13 résidents de la maison de retraite ni les 101 personnes ayant préféré le repas.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2025/12/30/fetes-de-fin-dannee-la-commune-aux-cotes-de-ses-aines-13136211.php",
+        "title": "Fêtes de fin d’année : la commune aux côtés de ses aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2025-12-30",
+        "locator": "Compte rendu de la tournée à domicile du 27 décembre"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Vourey",
+    "code": "38566",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Vourey",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 203,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le bulletin de février 2021 confirme 203 colis remis fin 2020 aux habitants de plus de 70 ans. Ils comprenaient notamment du miel, du panettone, une terrine de foie gras, des confiseries et une clairette. Les 48 cadeaux non alimentaires des résidents de Val Marie ne sont pas comptés.",
+    "sources": [
+      {
+        "url": "https://commune-vourey.fr/wp-content/uploads/2023/02/VAV-103.pdf#page=12",
+        "title": "Vivre à Vourey n°103, février 2021",
+        "publisher": "Commune de Vourey",
+        "date": null,
+        "locator": "Page 12, Colis de Noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Verrières-en-Forez",
+    "code": "42328",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Verrières-en-Forez",
+    "title": "Colis de fin d’année remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 92,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Verrières-en-Forez",
+    "note": "Le bulletin du premier trimestre 2021 confirme 92 colis remis à la fin de 2020 à domicile ou en maison de retraite, sans ventilation. Le texte en évoque la dégustation, sans préciser les produits. Le repas de mars est distinct.",
+    "sources": [
+      {
+        "url": "https://www.verrieresenforez.fr/wp-content/uploads/2021/04/Lecho-de-verrieres-en-forez-1er-trimestre-2021VFINALE.PDF.pdf#page=4",
+        "title": "L’Écho de Verrières-en-Forez n°26, premier trimestre 2021",
+        "publisher": "Commune de Verrières-en-Forez",
+        "date": null,
+        "locator": "p. 4, Informations économiques et sociales, CCAS"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

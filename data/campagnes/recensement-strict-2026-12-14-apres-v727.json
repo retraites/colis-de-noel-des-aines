@@ -1,0 +1,233 @@
+[
+  {
+    "city": "Aunay-sous-Crécy",
+    "code": "28014",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS d’Aunay-sous-Crécy",
+    "title": "Colis gastronomiques de fin d’année remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 101,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "Le bulletin relate la remise de 101 colis de douceurs lors d’un apéritif festif en décembre 2024. L’équipe municipale, le CCAS et les bénévoles ont aussi assuré des remises à domicile pour les absents ; le bulletin ne donne pas de nombre séparé pour ces livraisons.",
+    "sources": [
+      {
+        "url": "https://aunay-sous-crecy.fr/wp-content/uploads/sites/269/2025/04/Bulletin-municipal-2025.pdf#page=28",
+        "title": "Bulletin municipal d’Aunay-sous-Crécy, 2025",
+        "publisher": "Commune d’Aunay-sous-Crécy",
+        "date": null,
+        "locator": "PDF p. 28, rubrique CCAS ; p. 3, éditorial."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-Cirq-Souillaguet",
+    "code": "46258",
+    "dept": "46",
+    "region": "Occitanie",
+    "org": "Commune de Saint-Cirq-Souillaguet",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans de la commune.",
+    "note": "Dans le cadre des fêtes de Noël, les élus municipaux ont remis à domicile le traditionnel colis gourmand. Le nombre et la composition détaillée ne sont pas publiés.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2023/01/10/les-aines-et-les-enfants-gates-par-le-pere-noel-10915499.php",
+        "title": "Les aînés et les enfants gâtés par le père Noël",
+        "publisher": "La Dépêche du Midi",
+        "date": "2023-01-10",
+        "locator": "Dernier paragraphe de l’article."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Corbeil-Essonnes",
+    "code": "91174",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune de Corbeil-Essonnes (Pôle seniors)",
+    "title": "Coffrets gourmands de Noël remis aux seniors",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune, inscrits au dispositif.",
+    "note": "Le bilan municipal confirme la distribution de coffrets de Noël de la campagne 2022 par les services municipaux et les bénévoles, ainsi que des retraits dans les maisons de quartier. Les versions avec ou sans alcool comprenaient notamment foie gras, terrine et produits sucrés ; une version sucrée était proposée. Les 3 473 inscriptions et les 187 retraits de proximité n’indiquent pas un total exact de remises.",
+    "sources": [
+      {
+        "url": "https://www.corbeil-essonnes.fr/wp-content/uploads/MAGAZINE-IMAGINE-FEVRIER-2023-V3.pdf#page=18",
+        "title": "Imagine n° 23, février 2023 : Une intense distribution",
+        "publisher": "Commune de Corbeil-Essonnes",
+        "date": null,
+        "locator": "PDF p. 18 (p. 34 imprimée), bilan du pôle seniors."
+      },
+      {
+        "url": "https://www.corbeil-essonnes.fr/wp-content/uploads/IMAGINE-CORBEIL-ESSONNES-NOVEMBRE-2022-pdf-1.pdf#page=19",
+        "title": "Imagine n° 20, novembre 2022 : Du nouveau sous le sapin",
+        "publisher": "Commune de Corbeil-Essonnes",
+        "date": null,
+        "locator": "PDF p. 19 (p. 36–37 imprimées), composition des trois coffrets de la même campagne."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Lapoutroie",
+    "code": "68175",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune de Lapoutroie",
+    "title": "Paniers de Noël remis aux aînés en janvier 2021",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans.",
+    "note": "Le bulletin communal confirme la remise en janvier 2021 des paniers du Noël des aînés, garnis de douceurs locales et accompagnés de cartes réalisées par les enfants. Le nombre de paniers n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://def773hwqc19t.cloudfront.net/website/uploads/15485/2023/le-lien-corrige.pdf#page=11",
+        "title": "Le Lien, janvier 2021, n° 1",
+        "publisher": "Commune de Lapoutroie",
+        "date": null,
+        "locator": "PDF p. 11, « Le Noël des aînés », texte et photo du panier."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Bussière-Galant",
+    "code": "87027",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Bussière-Galant",
+    "title": "Colis alimentaires de fin d’année remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de plus de 70 ans inscrits sur la liste électorale de la commune.",
+    "note": "Le bulletin confirme la distribution à partir de la mi-décembre 2020 de colis de fin d’année à la place du repas des aînés annulé. Ils ont été élaborés par la conserverie Larédy de Saint-Yrieix-la-Perche, spécialisée dans les coffrets gastronomiques ; la composition et le nombre exacts ne sont pas publiés.",
+    "sources": [
+      {
+        "url": "https://bussiere-galant.fr/wp-content/uploads/2021/03/BM-n%C2%B0-26-janvier-2021.pdf#page=4",
+        "title": "Bussière-Galant & St Nicolas Courbefy, n° 26, janvier 2021",
+        "publisher": "Commune de Bussière-Galant",
+        "date": null,
+        "locator": "PDF p. 4, « Colis et Repas des aînés de la commune »."
+      },
+      {
+        "url": "https://paul-laredy.fr/la-marque/",
+        "title": "Paul Larédy : spécialiste du coffret gastronomique",
+        "publisher": "Conserverie Paul Larédy",
+        "date": null,
+        "locator": "Activité et localisation du fabricant cité dans le bulletin, pas la composition de la campagne."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Raedersheim",
+    "code": "68260",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune de Raedersheim",
+    "title": "Coffrets gourmands de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bulletin communal relate la remise à domicile de coffrets gourmands par les élus, en remplacement du repas de fin d’année annulé. Le nombre de coffrets et les denrées précises ne sont pas publiés.",
+    "sources": [
+      {
+        "url": "https://www.raedersheim.fr/fichier_files/63a723f5720d6_bulletin%20122020.pdf#page=5",
+        "title": "Bulletin municipal de Raedersheim, décembre 2020",
+        "publisher": "Commune de Raedersheim",
+        "date": null,
+        "locator": "PDF p. 5, « Pas de Noël des séniors, mais… » ; texte et photographies."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Le Boullay-Mivoye",
+    "code": "28054",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "Commune du Boullay-Mivoye",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans ayant choisi le colis plutôt que le banquet.",
+    "note": "Le bulletin rapporte qu’avant Noël les élus ont distribué une quarantaine de colis de denrées et de chocolats, proposés en formats pour une personne seule ou pour un couple. Le banquet était une option distincte.",
+    "sources": [
+      {
+        "url": "https://leboullaymivoye.fr/wp-content/uploads/sites/563/2022/02/Copie-de-Betu-lien-dHiver-2.pdf#page=8",
+        "title": "Bétu-lien d’hiver, bulletin municipal",
+        "publisher": "Commune du Boullay-Mivoye",
+        "date": null,
+        "locator": "PDF p. 8, rubrique « Noël des aînés », dans le bilan des événements de fin 2021."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

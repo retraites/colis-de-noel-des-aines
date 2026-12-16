@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Linthes",
+    "code": "51324",
+    "dept": "51",
+    "region": "Grand Est",
+    "org": "Commune de Linthes",
+    "title": "Paniers garnis de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "22 administrés bénéficiaires",
+    "note": "Le procès-verbal compte 22 administrés servis, sans compter séparément les paniers. Les conseillers ont réalisé les remises.",
+    "sources": [
+      {
+        "url": "https://panneau-pocket.s3.gra.perf.cloud.ovh.net/source/sign_pdf/1149781936807c9cfb039a2.58258256-1745340879.pdf#page=1",
+        "title": "Procès-verbal du conseil municipal du 25 février 2025",
+        "publisher": "Commune de Linthes",
+        "date": "2025-02-25",
+        "locator": "Le compte rendu confirme la distribution de paniers garnis à 22 administrés à la fin de 2024."
+      }
+    ],
+    "canalRecherche": "compte rendu municipal"
+  },
+  {
+    "city": "Mézériat",
+    "code": "01246",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Mézériat",
+    "title": "Colis gourmands des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 109,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La distribution de printemps accompagne le repas des aînés ; il ne s’agit pas d’un colis de Noël.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2023/05/31/109-colis-gourmands-ont-ete-distribues-aux-aines-de-la-commune",
+        "title": "109 colis gourmands ont été distribués aux aînés de la commune",
+        "publisher": "Le Progrès",
+        "date": "2023-05-31",
+        "locator": "Le reportage de mai 2023 confirme la distribution de 109 colis gourmands aux aînés par le CCAS."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Boucq",
+    "code": "54086",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Boucq",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les colis ont remplacé le repas des aînés pendant la crise sanitaire. Aucun total dans l’extrait public.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/social/2020/12/27/distribution-de-colis-aux-anciens",
+        "title": "Distribution de colis aux anciens",
+        "publisher": "L’Est Républicain",
+        "date": "2020-12-27",
+        "locator": "Le reportage et la légende attestent la remise de colis gourmands à la place du repas des aînés en décembre 2020."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Beaumont-sur-Oise",
+    "code": "95052",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "CCAS de Beaumont-sur-Oise",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "Le magazine municipal confirme une remise distincte du banquet. Les quelque 300 personnes mentionnées ont assisté au banquet et ne constituent pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.beaumontsuroise.fr/wp-content/uploads/2026/01/Beaumont-mag-97-Hiver-2026-WEB.pdf#page=5",
+        "title": "Beaumont Mag, n° 97, Un Noël convivial pour nos seniors",
+        "publisher": "Ville de Beaumont-sur-Oise",
+        "date": "2026-01",
+        "locator": "Le magazine d’hiver 2026 rend compte de la remise de colis gourmands organisée par le CCAS à l’occasion de Noël 2025."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Jean-de-la-Ruelle",
+    "code": "45285",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "Commune et CCAS de Saint-Jean-de-la-Ruelle",
+    "title": "Colis gourmands de fin d’année des seniors",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune et résidents de l’Ehpad Raymond-Poulin",
+    "note": "Le bulletin distingue les colis de décembre du repas de janvier ayant accueilli 600 personnes. Pas de total pour les colis.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/bd0a273a527e26dfd7193bf544614312",
+        "title": "Les Nouvelles, n° 161, Des colis gourmands pour les seniors de la commune",
+        "publisher": "Commune de Saint-Jean-de-la-Ruelle",
+        "date": "2024-01",
+        "locator": "Le bulletin municipal confirme que les seniors et résidents ont reçu des colis gourmands en décembre 2023."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

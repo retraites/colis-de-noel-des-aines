@@ -1,0 +1,78 @@
+[
+  {
+    "city": "Osthouse",
+    "code": "67364",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune d’Osthouse",
+    "title": "Colis de Noël de spécialités locales remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 128,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de 68 ans et plus, à domicile ou en établissement.",
+    "note": "Le bulletin municipal rapporte que les élus et l’agent communal ont remis 128 colis de Noël à domicile et en EHPAD pour remplacer le repas des aînés annulé. Ils contenaient des douceurs et spécialités d’artisans et producteurs locaux. La répartition entre domicile et EHPAD et la date précise de remise ne sont pas indiquées.",
+    "sources": [
+      {
+        "url": "https://www.osthouse.fr/images/accueil/2021-04-bulletin-communal-50.pdf#page=4",
+        "title": "Bulletin communal n° 50, Les colis de Noël",
+        "publisher": "Commune d’Osthouse",
+        "date": null,
+        "locator": "Avril 2021, pages 4–5."
+      },
+      {
+        "url": "https://www.osthouse.fr/images/accueil/2021-04-bulletin-communal-50.pdf#page=5",
+        "title": "Bulletin communal n° 50, suite du retour sur Noël",
+        "publisher": "Commune d’Osthouse",
+        "date": null,
+        "locator": "Avril 2021, page 5, précision sur l’âge des destinataires."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Osthouse",
+    "code": "67364",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune d’Osthouse",
+    "title": "Colis de Noël de douceurs locales distribués aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 128,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de 68 ans et plus.",
+    "note": "Le bulletin rapporte que quatre équipes de conseillers, accompagnés de jeunes élus et d’un agent communal, ont remis 128 colis de spécialités et de douceurs locales le dernier week-end de l’Avent 2021, après l’annulation du repas de Noël des aînés. Les friandises offertes en retour aux jeunes ne sont pas présentées comme le contenu des colis.",
+    "sources": [
+      {
+        "url": "https://www.osthouse.fr/images/8-OSTHOUSE/B-Notre-mairie/Bulletin_communal_/2022-04-bulletin-communal-avril-52-ic.pdf#page=5",
+        "title": "Bulletin communal n° 52, Les jeunes ont rendu visite aux aînés",
+        "publisher": "Commune d’Osthouse",
+        "date": null,
+        "locator": "Avril 2022, pages 5–6."
+      },
+      {
+        "url": "https://www.osthouse.fr/images/8-OSTHOUSE/B-Notre-mairie/Bulletin_communal_/2022-04-bulletin-communal-avril-52-ic.pdf#page=6",
+        "title": "Bulletin communal n° 52, suite du retour sur Noël",
+        "publisher": "Commune d’Osthouse",
+        "date": null,
+        "locator": "Avril 2022, page 6, précision sur l’âge des destinataires."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

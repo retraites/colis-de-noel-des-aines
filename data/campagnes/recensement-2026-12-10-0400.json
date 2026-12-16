@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Étréchy",
+    "code": "91226",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Ville d’Étréchy",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 530,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus inscrits",
+    "note": "Le bulletin de janvier 2026 fait état de 530 colis de Noël distribués en décembre 2025, illustrés par un coffret de produits alimentaires.",
+    "sources": [
+      {
+        "url": "https://www.ville-etrechy.fr/ad_attachment/bulletin%20municipal/VAE179.pdf#page=13",
+        "title": "Vivre à Étréchy n° 179",
+        "publisher": "Ville d’Étréchy",
+        "date": null,
+        "locator": "Page 13 : bilan de la remise et coffret alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Étréchy",
+    "code": "91226",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Ville d’Étréchy",
+    "title": "Paniers garnis des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 638,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans",
+    "note": "Les élus municipaux ont distribué 638 paniers garnis en décembre 2023 ; les aînés pouvaient choisir le panier plutôt que le repas.",
+    "sources": [
+      {
+        "url": "https://www.ville-etrechy.fr/ad_attachment/bulletin%20municipal/VAE157.pdf#page=2",
+        "title": "Vivre à Étréchy n° 157",
+        "publisher": "Ville d’Étréchy",
+        "date": null,
+        "locator": "Page 2 : nombre de paniers effectivement distribués."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Dunière-sur-Eyrieux",
+    "code": "07083",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Dunière-sur-Eyrieux et commune",
+    "title": "Colis gourmands des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 75,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "Le bulletin communal indique que 75 colis de produits ardéchois ont été distribués avant Noël 2020, en remplacement du repas des aînés. Le site de la commune confirme le début de la tournée.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/sur-eyrieux-duniere-4968950",
+        "title": "Bulletin municipal de Dunière-sur-Eyrieux",
+        "publisher": "Commune de Dunière-sur-Eyrieux",
+        "date": null,
+        "locator": "Rubrique CCAS : nombre remis et tournée des élus achevée avant Noël."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Misérieux",
+    "code": "01250",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Misérieux",
+    "title": "Colis gourmands des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant assister au repas",
+    "note": "Le bulletin municipal confirme une distribution de colis gourmands à la mairie le 20 décembre 2023. Le repas prévu le 27 janvier 2024 est distinct et le nombre de colis n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://miserieux.fr/wp-content/uploads/sites/4/2024/05/MAIRIE-DE-MISERIEUX-BULLETIN-MUNICIPAL-2024.pdf#page=24",
+        "title": "Bulletin municipal 2024",
+        "publisher": "Commune de Misérieux",
+        "date": null,
+        "locator": "Page 24 : distribution à la mairie et date."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Bonifacio",
+    "code": "2A041",
+    "dept": "2A",
+    "region": "Corse",
+    "org": "Ville de Bonifacio",
+    "title": "Colis d’aide alimentaire pendant la crise sanitaire",
+    "year": 2020,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers locaux ayant signalé un besoin",
+    "note": "Au printemps 2020, l’équipe municipale a distribué des colis comprenant des denrées et des produits d’hygiène. Le bulletin indique une moyenne d’au moins 25 colis par semaine, remis au centre aéré ou livrés, sans total global.",
+    "sources": [
+      {
+        "url": "https://www.bonifacio-mairie.fr/wp-content/uploads/2020/08/bulletin-33-web.pdf#page=20",
+        "title": "Bulletin municipal n° 33",
+        "publisher": "Ville de Bonifacio",
+        "date": null,
+        "locator": "Page 20, rubrique sociale : organisateur, composition, remise et moyenne hebdomadaire."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

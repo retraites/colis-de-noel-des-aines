@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Lasserre-de-Prouille",
+    "code": "11193",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune de Lasserre-de-Prouille",
+    "title": "Colis de Noël des aînés",
+    "year": 2013,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 36,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le conseil municipal a préparé et remis 36 colis le samedi 21 décembre 2013. L’article indique que le contenu était prévu pour le réveillon ; des agrumes sont visibles dans les paniers sur la photo d’origine. Autres produits non détaillés.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2014/01/08/1789763-lasserre-prouille-colis-noel-distribues-aines-village.html",
+        "title": "Lasserre-de-Prouille. Les colis de Noël distribués aux aînés du village",
+        "publisher": "La Dépêche du Midi",
+        "date": "2014-01-08",
+        "locator": "Le conseil municipal a préparé et remis 36 colis le samedi 21 décembre 2013. L’article indique que le contenu était prévu pour le réveillon ; des agrumes sont visibles dans les paniers sur la photo d’origine. Autres produits non détaillés."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Basly",
+    "code": "14044",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "CCAS de Basly",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 50,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans n’ayant pas participé au repas des aînés.",
+    "note": "Le CCAS a distribué 50 colis gourmands le samedi 20 décembre 2014, distincts du repas du 16 novembre. Composition non détaillée. Page 15 vérifiée visuellement.",
+    "sources": [
+      {
+        "url": "https://basly.fr/wp-content/uploads/2015/03/Bulletin_2015_Basly.pdf#page=15",
+        "title": "Bulletin municipal de Basly 2015, p. 15",
+        "publisher": "Commune de Basly",
+        "date": null,
+        "locator": "Le CCAS a distribué 50 colis gourmands le samedi 20 décembre 2014, distincts du repas du 16 novembre. Composition non détaillée. Page 15 vérifiée visuellement."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Dieppe-sous-Douaumont",
+    "code": "55153",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune de Dieppe-sous-Douaumont",
+    "title": "Corbeilles garnies de Noël des aînés",
+    "year": 2001,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 37,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "Le journal rapporte que la commune a offert des corbeilles de produits fins accompagnés d’une bouteille à 37 aînés pour les fêtes. Coupure du 28 décembre 2001 lue visuellement.",
+    "sources": [
+      {
+        "url": "https://www.dieppe-sous-douaumont.fr/presse/ER2001-12-28.jpg",
+        "title": "Le colis de Noël des anciens",
+        "publisher": "L’Est Républicain, coupure conservée par la commune",
+        "date": "2001-12-28",
+        "locator": "Le journal rapporte que la commune a offert des corbeilles de produits fins accompagnés d’une bouteille à 37 aînés pour les fêtes. Coupure du 28 décembre 2001 lue visuellement."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Dieppe-sous-Douaumont",
+    "code": "55153",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune de Dieppe-sous-Douaumont",
+    "title": "Corbeilles garnies de Noël des aînés",
+    "year": 2003,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 42,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "La commune a remis 42 corbeilles de produits du Périgord avec du vin et du chocolat pour les fêtes. Coupure du 18 décembre 2003 lue visuellement.",
+    "sources": [
+      {
+        "url": "https://www.dieppe-sous-douaumont.fr/presse/ER2003-12-18.jpg",
+        "title": "Quarante-deux colis de Noël",
+        "publisher": "L’Est Républicain, coupure conservée par la commune",
+        "date": "2003-12-18",
+        "locator": "La commune a remis 42 corbeilles de produits du Périgord avec du vin et du chocolat pour les fêtes. Coupure du 18 décembre 2003 lue visuellement."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Mantenay-Montlin",
+    "code": "01230",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Mantenay-Montlin (commission des affaires sociales)",
+    "title": "Coffrets gourmands de fin d’année des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 22,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 80 ans et plus.",
+    "note": "Le reportage du 12 décembre 2026 confirme que 22 habitants de la commune ont reçu chacun un coffret de fin d’année avec friandises, gâteaux, chocolats et boissons. La remise est organisée par la commission municipale des affaires sociales.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2026/12/12/des-coffrets-gourmands-remis-aux-aines-de-la-commune",
+        "title": "Mantenay-Montlin. Des coffrets gourmands remis aux aînés de la commune",
+        "publisher": "Le Progrès",
+        "date": "2026-12-12",
+        "locator": "Le reportage du 12 décembre 2026 confirme que 22 habitants de la commune ont reçu chacun un coffret de fin d’année avec friandises, gâteaux, chocolats et boissons. La remise est organisée par la commission municipale des affaires sociales."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  }
+]

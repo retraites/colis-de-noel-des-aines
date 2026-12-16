@@ -1,0 +1,636 @@
+[
+  {
+    "city": "Tournon-sur-Rhône",
+    "code": "07324",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Tournon-sur-Rhône",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 600,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bilan municipal indique plus de 600 colis remis sans total exact. Le reportage ICI du 5 décembre 2025 confirme des retraits les 4 et 5 décembre à l’espace Georges-Brassens et indique 620 réservations, non 620 remises finales. Les paniers contenaient notamment miel, saucisson, chocolat, crème de châtaignes et pogne. L’édition de 2026 est distincte.",
+    "sources": [
+      {
+        "url": "https://www.ici.fr/emissions/l-info-d-ici-ici-drome-ardeche/620-paniers-cadeaux-de-noel-distribues-au-plus-de-75-ans-a-tournon-sur-rhone-un-moment-attendu-par-tout-le-monde-9565964",
+        "title": "620 paniers cadeaux de Noël distribués à Tournon-sur-Rhône",
+        "publisher": "ICI Drôme Ardèche (Radio France)",
+        "date": "2025-12-05",
+        "locator": "Reportage original du 5 décembre 2025 : retraits à l’espace Georges-Brassens, 620 réservés et composition détaillée."
+      },
+      {
+        "url": "https://www.tournon-sur-rhone.fr/app/uploads/1/2026/01/14_TOURNON_JANVIER_2026_WEB.pdf#page=7",
+        "title": "Mag Tournon, janvier 2026",
+        "publisher": "Ville de Tournon-sur-Rhône",
+        "date": null,
+        "locator": "Bilan communal : plus de 600 colis préparés et distribués pour Noël 2025 par le CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Tournon-sur-Rhône",
+    "code": "07324",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville de Tournon-sur-Rhône et CCAS",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le reportage sur place confirme la remise et la composition : vin rouge, pain d’épices, pâté et saucisson. Le corps de l’article parle de 620 colis réservés, contradictoire avec l’arrondi du titre si lu en total remis. Conserver le total remis inconnu et ajouter cette nouvelle preuve de composition; année de la source = 2024 et non 2026 comme proposé par le collecteur.",
+    "sources": [
+      {
+        "url": "https://www.ici.fr/infos/societe/ca-permet-de-faire-un-brin-de-causette-600-colis-de-noel-distribues-aux-anciens-par-la-mairie-de-tournon-sur-rhone-9482554",
+        "title": "600 colis de Noël distribués aux anciens par la mairie de Tournon-sur-Rhône",
+        "publisher": "ICI Drôme Ardèche",
+        "date": "2024-12-05",
+        "locator": "Le reportage sur place confirme la remise et la composition : vin rouge, pain d’épices, pâté et saucisson. Le corps de l’article parle de 620 colis réservés, contradictoire avec l’arrondi du titre si lu en total remis. Conserver le total remis inconnu et ajouter cette nouvelle preuve de composition; année de la source = 2024 et non 2026 comme proposé par le collecteur."
+      },
+      {
+        "url": "https://www.tournon-sur-rhone.fr/app/uploads/2025/01/10_TOURNON_JANVIER_2025_WEB.pdf#page=4",
+        "title": "Mag Tournon, janvier 2025, p. 4",
+        "publisher": "Ville de Tournon-sur-Rhône",
+        "date": null,
+        "locator": "Le retour en images décrit deux jours de remises effectuées en salle Georges Brassens."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Livron-sur-Drôme",
+    "code": "26165",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Livron-sur-Drôme",
+    "title": "Colis de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le total de 1 000 offerts est donné alors qu’une remise en maison de retraite restait à faire. Nombre effectivement remis non précisé pour la séquence terminée.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2025/12/12/un-millier-de-colis-de-noel-distribues",
+        "title": "Un millier de colis de Noël distribués",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-12",
+        "locator": "Le reportage indique que la distribution en mairie s’est achevée le jeudi 11 décembre."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Montélimar",
+    "code": "26198",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville de Montélimar et CCAS",
+    "title": "Mallettes gourmandes de Noël",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 65 ans ayant choisi le colis plutôt que le repas.",
+    "note": "Près de 6 000 colis pour les deux jours selon l’article rédigé le premier jour ; pas de bilan final du nombre remis.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/economie/2025/12/09/a-montelimar-les-seniors-fetent-noel-avant-l-heure-ca-leur-met-du-baume-au-coeur",
+        "title": "À Montélimar, les seniors fêtent Noël avant l’heure",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-09",
+        "locator": "Le reportage relate des remises effectives le 9 décembre au Palais des congrès."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Montélimar",
+    "code": "26198",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville de Montélimar, service de la Retraite Active",
+    "title": "Colis de Noël des seniors",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 6900,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors montiliens.",
+    "note": "Plus de 6 900 colis remis selon le bilan municipal, sans total exact.",
+    "sources": [
+      {
+        "url": "https://www.montelimar.fr/wp-content/uploads/2023/03/108_montelimar_mag_fev_mars_v12_planche_hd-2.pdf",
+        "title": "Le Mag, Carrément montilien, n°108",
+        "publisher": "Ville de Montélimar",
+        "date": null,
+        "locator": "Le retour en images 2023 confirme la distribution de Noël 2022 sur deux jours au Palais des Congrès."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Champagne",
+    "code": "07051",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Champagne",
+    "title": "Colis de Noël des seniors",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 38,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://champagne-ardeche.fr/wp-content/uploads/sites/242/2023/02/Bulletin-municipal-Champagne-VF.pdf#page=24",
+        "title": "Bulletin municipal n°34, page 24",
+        "publisher": "Commune de Champagne (Ardèche)",
+        "date": null,
+        "locator": "Le bilan du CCAS dans la rétrospective 2022 compte précisément 38 colis distribués."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Tain-l'Hermitage",
+    "code": "26347",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Tain-l’Hermitage",
+    "title": "Colis de Noël des seniors",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 450,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors.",
+    "note": "Plus de 450 colis selon le bilan. Les 360 convives du repas correspondent à une autre action.",
+    "sources": [
+      {
+        "url": "https://media.ville-tain.fr/filer_public/59/36/59363c8e-1b65-4638-a5e5-da74ac671361/taininfos_44_2023_ok.pdf#page=11",
+        "title": "Tain Infos n°44, CCAS : retour sur un début d’année bien rempli",
+        "publisher": "Ville de Tain-l’Hermitage",
+        "date": null,
+        "locator": "Le numéro 2023 indique plus de 450 remises à l’approche des fêtes précédentes."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Montélier",
+    "code": "26197",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Montélier",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 400,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2025/12/10/400-colis-de-noel-distribues",
+        "title": "400 colis de Noël distribués",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-10",
+        "locator": "Le titre chiffre la remise et l’article confirme la distribution des colis aux anciens de la commune par le maire."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Saint-Montan",
+    "code": "07279",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Montan",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 200,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus, en alternative à un repas.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2025/12/14/200-colis-de-noel-distribues-aux-aines",
+        "title": "200 colis de Noël distribués aux aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-14",
+        "locator": "Le reportage annonce 200 colis effectivement distribués, et son introduction identifie le CCAS."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Saint-Georges-les-Bains",
+    "code": "07240",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Saint-Georges-les-Bains",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 242,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2025/12/14/242-colis-de-noel-ont-ete-distribues-aux-aines",
+        "title": "242 colis de Noël ont été distribués aux aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-14",
+        "locator": "Le titre chiffre 242 colis distribués et le reportage situe la remise le samedi 13 décembre à la maison communale."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Sainte-Blandine",
+    "code": "38369",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Sainte-Blandine",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 73 ans.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2025/12/20/distribution-des-colis-de-noel-aux-aines",
+        "title": "Distribution des colis de Noël aux aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-20",
+        "locator": "Le texte indique que le CCAS a procédé à la distribution pour les habitants concernés."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Vallon-Pont-d'Arc",
+    "code": "07330",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Vallon-Pont-d’Arc",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus.",
+    "note": "420 personnes en ont bénéficié, sans décompte distinct des colis. Le plaid des aînés hospitalisés est une opération distincte.",
+    "sources": [
+      {
+        "url": "https://www.mairie-vallon.com/uploads/documents/bim-n-2-avril-2021-FR-413.pdf?1759613060=#page=8",
+        "title": "Bulletin d’information n°2, avril 2021, p. 8",
+        "publisher": "Commune de Vallon-Pont-d’Arc",
+        "date": null,
+        "locator": "Le bilan communal atteste la distribution organisée dans un chalet sur le parvis de la mairie fin 2020."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Vallon-Pont-d'Arc",
+    "code": "07330",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Vallon-Pont-d’Arc et CCAS",
+    "title": "Coffrets et colis gourmands des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant assister au repas et résidents vallonnais de l’hôpital.",
+    "note": "Le bilan communal distingue environ 150 personnes et une trentaine de colis à l’hôpital ; la presse évoque 200 colis. Ne pas additionner ces chiffres ni retenir un total exact.",
+    "sources": [
+      {
+        "url": "https://www.mairie-vallon.com/uploads/documents/bim-n-1-aout-2020-FR-353.pdf?1765548567=#page=9",
+        "title": "Bulletin d’information n°1, août 2020, p. 9",
+        "publisher": "Commune de Vallon-Pont-d’Arc",
+        "date": null,
+        "locator": "Le bulletin atteste des coffrets remplaçant le repas 2019 et des colis distribués par le CCAS à l’hôpital."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Beauvallon",
+    "code": "26042",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Beauvallon (Drôme)",
+    "title": "Colis de Noël des seniors",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 150,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "150 déjà distribués à la date du reportage ; les 126 participants au repas constituent un autre chiffre.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/drome/2018/12/13/126-seniors-au-repas-de-noel",
+        "title": "126 seniors au repas de Noël",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2018-12-13",
+        "locator": "L’article indique 150 colis de Noël déjà distribués, en marge du repas du 8 décembre."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Lapalud",
+    "code": "84064",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Lapalud et conseil municipal des enfants",
+    "title": "Colis de Noël des seniors",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de 65 ans et plus.",
+    "note": "La première journée uniquement est documentée.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2026/12/05/distributions-des-colis-de-noel-par-les-enfants-du-conseil-municipal",
+        "title": "Distributions des colis de Noël par les enfants du conseil municipal",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2026-12-05",
+        "locator": "Les jeunes élus ont remis les premiers colis le 2 décembre."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Léaz",
+    "code": "01209",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Léaz, commission actions sociales et solidarité",
+    "title": "Colis de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2026/12/06/le-gouter-et-les-colis-de-noel-ont-ravi-les-aines-de-la-commune",
+        "title": "Le goûter et les colis de Noël ont ravi les aînés de la commune",
+        "publisher": "Le Progrès",
+        "date": "2026-12-06",
+        "locator": "Le reportage relate le goûter et les colis de Noël offerts aux aînés."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Saint-Bardoux",
+    "code": "26294",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Bardoux et CCAS",
+    "title": "Colis de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas du 24 novembre.",
+    "note": "35 bénéficiaires selon le reportage, sans décompte distinct des colis.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2026/11/30/35-aines-ont-beneficie-de-colis-de-noel-offerts-par-la-commune",
+        "title": "35 aînés ont bénéficié de colis de Noël offerts par la commune",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2026-11-30",
+        "locator": "Le reportage atteste des remises en matinée le 27 novembre."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Pouilly-les-Nonains",
+    "code": "42176",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Pouilly-les-Nonains et CCAS",
+    "title": "Colis de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 36,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2026/12/06/les-elus-ont-livre-36-colis-de-noel",
+        "title": "Les élus ont livré 36 colis de Noël",
+        "publisher": "Le Progrès",
+        "date": "2026-12-06",
+        "locator": "Les élus et le CCAS ont remis 36 colis le 5 décembre lors d’une tournée."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Veauche",
+    "code": "42323",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Veauche et CCAS",
+    "title": "Colis de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "700 préparés selon le texte ; quantité remise non chiffrée distinctement dans le corps du reportage.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2026/12/06/700-colis-de-noel-distribues-aux-aines",
+        "title": "700 colis de Noël distribués aux aînés",
+        "publisher": "Le Progrès",
+        "date": "2026-12-06",
+        "locator": "Le reportage atteste des remises en mairie les 4 et 5 décembre."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Saint-Denis-lès-Bourg",
+    "code": "01344",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Denis-lès-Bourg",
+    "title": "Colis de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 219,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le titre indique un colis par personne pour 219 aînés.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2026/12/06/un-colis-de-noel-distribue-a-219-aines",
+        "title": "Un colis de Noël distribué à 219 aînés",
+        "publisher": "Le Progrès",
+        "date": "2026-12-06",
+        "locator": "Le texte atteste des remises du 5 décembre en matinée et identifie le CCAS."
+      }
+    ],
+    "canalRecherche": "presse"
+  }
+]

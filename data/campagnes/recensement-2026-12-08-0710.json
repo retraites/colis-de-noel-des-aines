@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Divion",
+    "code": "62270",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Divion",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 292,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 80 ans et plus",
+    "note": "Le magazine municipal d’avril 2025 atteste qu’à Noël 2024, les élus ont remis aux aînés 292 paniers garnis, dont 216 individuels et 76 destinés aux couples.",
+    "sources": [
+      {
+        "url": "https://divion.fr/wp-content/uploads/2025/03/VTV-39-avril-2025-numerique.pdf#page=2",
+        "title": "Vis ta Ville n°39, avril 2025, p. 2",
+        "publisher": "Commune de Divion",
+        "date": null,
+        "locator": "Le bulletin confirme la remise de 292 paniers garnis aux aînés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Le Bar-sur-Loup",
+    "code": "06010",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS du Bar-sur-Loup",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 150,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant assister au repas de Noël",
+    "note": "Le bulletin publié en janvier 2026 fait état d’environ 150 colis de spécialités alimentaires remis à l’occasion de Noël 2025.",
+    "sources": [
+      {
+        "url": "https://www.lebarsurloup.fr/wp-content/uploads/2019/02/Bulletin-Municipal-2025-2026.pdf#page=23",
+        "title": "Bulletin municipal 2025–2026, p. 23",
+        "publisher": "Commune du Bar-sur-Loup",
+        "date": null,
+        "locator": "Le bulletin publié en janvier 2026 fait état d’environ 150 colis de spécialités alimentaires remis à l’occasion de Noël 2025."
+      }
+    ],
+    "canalRecherche": "source municipale"
+  },
+  {
+    "city": "Marcols-les-Eaux",
+    "code": "07149",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Marcols-les-Eaux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 66,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Le site municipal décrit la livraison de 66 colis gourmands en décembre 2020, composée de denrées salées et sucrées.",
+    "sources": [
+      {
+        "url": "https://marcols-les-eaux.fr/category/agenda/page/5/",
+        "title": "Distribution du colis gourmand 2020 par le CCAS",
+        "publisher": "Commune de Marcols-les-Eaux",
+        "date": null,
+        "locator": "Le site municipal décrit la livraison de 66 colis gourmands en décembre 2020, composée de denrées salées et sucrées."
+      }
+    ],
+    "canalRecherche": "source municipale"
+  },
+  {
+    "city": "La Ménitré",
+    "code": "49201",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "Commune et CCAS de La Ménitré, avec le comité local",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin de janvier 2026 rend compte des colis gourmands offerts par la mairie et remis par le comité avec l’aide du CCAS en fin d’année 2025. Aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://www.lamenitre.fr/wp-content/uploads/2026/02/Bulletin-municipal-Janvier-2026_web.pdf#page=25",
+        "title": "Méni’Bulletin n°178, janvier 2026, p. 25",
+        "publisher": "Commune de La Ménitré",
+        "date": null,
+        "locator": "Le bulletin de janvier 2026 rend compte des colis gourmands offerts par la mairie et remis par le comité avec l’aide du CCAS en fin d’année 2025. Aucun total indiqué."
+      }
+    ],
+    "canalRecherche": "source municipale"
+  },
+  {
+    "city": "Menton",
+    "code": "06083",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune et CCAS de Menton, avec Menton Plus",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 140,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La mairie rapporte la distribution effective de 140 colis gourmands le 14 décembre 2020, avec le CCAS et Menton Plus.",
+    "sources": [
+      {
+        "url": "https://www.menton.fr/Colis-de-Noel.html",
+        "title": "Colis de Noël, 14 décembre 2020",
+        "publisher": "Commune de Menton",
+        "date": null,
+        "locator": "La mairie rapporte la distribution effective de 140 colis gourmands le 14 décembre 2020, avec le CCAS et Menton Plus."
+      }
+    ],
+    "canalRecherche": "source municipale"
+  }
+]

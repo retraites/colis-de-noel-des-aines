@@ -1,0 +1,250 @@
+[
+  {
+    "city": "Rochefort-sur-Loire",
+    "code": "49259",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "Centre communal d’action sociale de Rochefort-sur-Loire et commune",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2012,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bulletin municipal confirme que les aînés sont repartis du goûter de Noël du 21 décembre 2012 avec un coffret contenant du Layon, des chocolats et des produits du terroir. Plus de 110 personnes étaient présentes au goûter ; le nombre total de colis remis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.racnatation.com/document-download/5127297d37d16_rochefort-bulletin-64.pdf#page=9",
+        "title": "Au fait, bulletin municipal de Rochefort-sur-Loire n° 64, février 2013",
+        "publisher": "Commune de Rochefort-sur-Loire",
+        "date": null,
+        "locator": "P. 9, rubrique C.C.A.S., « Le Goûter de Noël », page originale contrôlée visuellement."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Évry-Grégy-sur-Yerre",
+    "code": "77175",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune d’Évry-Grégy-sur-Yerre",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 195,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans.",
+    "note": "Le bulletin municipal indique que 195 personnes ont reçu chacune un colis gourmand les 12 et 13 décembre 2025. Les 80 participants au repas du 18 janvier ne sont pas inclus dans ce chiffre. Les cinq colis de friandises en maison de retraite sont évoqués séparément, sans être comptés ici.",
+    "sources": [
+      {
+        "url": "https://www.mairie-evry-gregy.fr/wp-content/uploads/sites/25/2026/02/EvryGregy_Journal_67_W-1.pdf#page=4",
+        "title": "Journal municipal d’Évry-Grégy-sur-Yerre n° 67",
+        "publisher": "Commune d’Évry-Grégy-sur-Yerre",
+        "date": null,
+        "locator": "P. 4, « Noël pour nos séniors de plus de 70 ans », vérifiée visuellement."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-Éman",
+    "code": "28336",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Saint-Éman",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 21,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans.",
+    "note": "Le récit associatif de l’événement atteste la remise en mairie de 21 colis gourmands le 10 décembre 2022. Les jouets distribués aux enfants lors de la même rencontre sont distincts.",
+    "sources": [
+      {
+        "url": "https://ahpsainteman.wixsite.com/hlpa/evenements2022",
+        "title": "Noël 2022 à Saint-Éman",
+        "publisher": "Association Histoire et Patrimoine de Saint-Éman",
+        "date": null,
+        "locator": "Rubrique « Noël 2022 à Saint-Éman », samedi 10 décembre."
+      }
+    ],
+    "canalRecherche": "archive-locale"
+  },
+  {
+    "city": "Pélussin",
+    "code": "42168",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Pélussin",
+    "title": "Ballotins de Noël remis aux aînés en résidence",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés en résidence, aux Bleuets, au Grillon et au Centre hospitalier du Pilat rhodanien.",
+    "note": "Les élus et le CCAS ont remis des ballotins de chocolats lors de leurs visites de Noël dans les trois établissements. Le compte rendu ne chiffre pas les ballotins ; le goûter n’est pas compté.",
+    "sources": [
+      {
+        "url": "https://www.pelussin.fr/aux-bleuets-au-grillon-et-a-lhopital-rencontres-du-ccas-avec-les-residents/",
+        "title": "Aux Bleuets, au Grillon et à l’hôpital, rencontres du CCAS avec les résidents",
+        "publisher": "Commune de Pélussin",
+        "date": null,
+        "locator": "Trois comptes rendus de visites de fin d’année ; visite à l’hôpital le 13 décembre 2023."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Lécousse",
+    "code": "35150",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "CCAS de Lécousse",
+    "title": "Coffrets de chocolats de fin d’année",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés et personnes en situation de handicap.",
+    "note": "Le bulletin confirme la remise de boîtes de chocolats en décembre 2020. Les 74 boîtes couvrent les deux publics confondus ; aucun nombre réservé aux aînés n’est publié. Les autres aides et cadeaux sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.lecousse.fr/media/202103_bm.pdf#page=14",
+        "title": "Journal municipal de Lécousse, n° 141",
+        "publisher": "Commune de Lécousse",
+        "date": null,
+        "locator": "P. 14, « Au cœur du Centre Communal d’Action Sociale »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Trèbes",
+    "code": "11397",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune de Trèbes",
+    "title": "Ballotins de chocolats de Noël des aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus.",
+    "note": "La presse locale atteste que les participants au rendez-vous de Noël sont repartis avec un ballotin offert par la mairie. Près de 900 est le nombre d’habitants éligibles, pas celui des colis remis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2015/12/26/2244982-du-chocolat-pour-les-seniors.html",
+        "title": "Du chocolat pour les seniors",
+        "publisher": "La Dépêche du Midi",
+        "date": "2015-12-26",
+        "locator": "Compte rendu du 26 décembre 2015."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Orléans",
+    "code": "45234",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "Commune d’Orléans",
+    "title": "Ballotins de Noël offerts aux aînés",
+    "year": 2011,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 9800,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés nés avant le 1er janvier 1939.",
+    "note": "Le rapport annuel atteste 9 800 ballotins de chocolat offerts aux aînés pour Noël 2011. La mairie a confié une partie de la distribution à une association d’aide à l’emploi.",
+    "sources": [
+      {
+        "url": "https://www.orleans.fr/fileadmin/orleans/MEDIA/kiosque/divers/RA_2011_Orleans_WEB.pdf#page=34",
+        "title": "Rapport d’activité 2011 de la mairie d’Orléans",
+        "publisher": "Commune d’Orléans",
+        "date": null,
+        "locator": "PDF p. 34, « … et favoriser la solidarité », encadré « En faveur de l’insertion »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-Pathus",
+    "code": "77430",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Saint-Pathus",
+    "title": "Colis garnis de Noël remis aux aînés",
+    "year": 2013,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 252,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits au CCAS.",
+    "note": "Le bulletin municipal confirme la remise du 8 décembre 2013 et distingue 115 colis pour les couples et 137 colis pour les personnes seules, soit 252 colis. Ce total compte des colis et non des bénéficiaires.",
+    "sources": [
+      {
+        "url": "https://www.saint-pathus.fr/wp-content/uploads/2021/08/saint_pathus__fevrier_2014_34.pdf#page=15",
+        "title": "Le Grand Saint, magazine municipal n° 34, février 2014",
+        "publisher": "Commune de Saint-Pathus",
+        "date": null,
+        "locator": "PDF p. 15, « Les colis de Noël »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

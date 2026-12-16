@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Ozoir-la-Ferrière",
+    "code": "77350",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Ville et CCAS d’Ozoir-la-Ferrière",
+    "title": "Colis de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 752,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Ozoir-la-Ferrière",
+    "note": "Le magazine municipal confirme 752 colis comprenant un repas de fête remis du 11 au 13 décembre 2017 au CCAS. Les 778 convives du repas collectif de janvier sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.mairie-ozoir-la-ferriere.fr/wp-content/uploads/2020/07/Ozoir_Mag_N111.pdf#page=10",
+        "title": "Ozoir Mag n° 111, mars–avril 2018, p. 10",
+        "publisher": "Ville d’Ozoir-la-Ferrière",
+        "date": "2018-03",
+        "locator": "Retour municipal et décompte des colis remis pour Noël 2017."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Rosières-près-Troyes",
+    "code": "10325",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Rosières-près-Troyes",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 485,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus inscrits en mairie",
+    "note": "485 colis ont été remis les 16, 17 et 18 décembre, avec des produits locaux dont champagne, miel et confiture. Le bulletin mentionne séparément une livraison en résidence et des ballotins en EHPAD, sans les ajouter au total.",
+    "sources": [
+      {
+        "url": "https://www.commune-rosieres10.fr/wp-content/uploads/2021/01/le-caillotin-113.pdf#page=17",
+        "title": "Le Caillotin n° 113, décembre 2020, p. 17",
+        "publisher": "Commune de Rosières-près-Troyes",
+        "date": "2020-12",
+        "locator": "Bilan municipal des 485 remises, avec composition et dates."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Le Pouliguen",
+    "code": "44135",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Commune du Pouliguen",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant assister au déjeuner de fin d’année",
+    "note": "Les élus ont remis à domicile des colis composés de douceurs et de produits locaux aux aînés empêchés. Le magazine ne donne pas de nombre.",
+    "sources": [
+      {
+        "url": "https://www.lepouliguen.fr/wp-content/uploads/2025/12/LE-POULIGUEN-MAG-N%C2%B043-STDC.pdf#page=6",
+        "title": "Le Pouliguen Mag n° 43, retour en images, p. 6",
+        "publisher": "Commune du Pouliguen",
+        "date": "2025-12",
+        "locator": "La rétrospective municipale confirme la remise effective, distincte du déjeuner des aînés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Les Brulais",
+    "code": "35046",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "Commune des Brulais",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 75 ans et plus",
+    "note": "Les élus et des bénévoles ont remis les paniers garnis le vendredi 13 décembre. Le bulletin ne précise ni le nombre ni les produits.",
+    "sources": [
+      {
+        "url": "https://www.lesbrulais.fr/medias/sites/12/2025/02/BULLETIN-MUNICIPAL-Decembre-2024.pdf#page=10",
+        "title": "Bulletin municipal de décembre 2024, PDF p. 10",
+        "publisher": "Commune des Brulais",
+        "date": "2024-12",
+        "locator": "Le bulletin confirme la distribution de paniers garnis, et non une simple annonce."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lambersart",
+    "code": "59328",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Lambersart",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Lambersart",
+    "note": "La ville confirme les remises. Les aînés pouvaient choisir entre un colis de produits locaux et un chèque-cadeau. Le bilan ne sépare pas les deux dans le total d’environ 2 000. Les 115 colis remis aux associations ne sont pas un total des remises aux aînés.",
+    "sources": [
+      {
+        "url": "https://lambersart.fr/download/file/20839?key=2efkWmeJDxGPYAGLZPrdvw%3D%3D#page=5",
+        "title": "Bulletin municipal de janvier 2026, p. 5",
+        "publisher": "Commune de Lambersart",
+        "date": "2026-01",
+        "locator": "Bilan municipal de Noël 2025 : remises effectuées, sans total pour les seuls colis aux aînés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

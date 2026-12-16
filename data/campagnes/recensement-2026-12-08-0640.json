@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Bazeilles",
+    "code": "08053",
+    "dept": "08",
+    "region": "Grand Est",
+    "org": "CCAS de Bazeilles",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Bazeilles et de ses communes déléguées",
+    "note": "Le CCAS décrit la remise de colis comportant un repas de fête en 2024, en salle et à domicile. Les 290 colis mentionnés sont ceux préparés, pas un décompte explicite des remises. La Moncelle fait partie de la commune nouvelle depuis le 1er janvier 2024.",
+    "sources": [
+      {
+        "url": "https://www.bazeilles.com/bazeilles-rubecourt-villers-cernay/p-37-ccas-et-solidarite.html",
+        "title": "CCAS et solidarité : Des colis de Noël pour nos aînés",
+        "publisher": "Commune de Bazeilles",
+        "date": null,
+        "locator": "La page du CCAS décrit le repas contenu dans chaque colis et les remises en salle ou à domicile en 2024."
+      }
+    ],
+    "canalRecherche": "site du CCAS"
+  },
+  {
+    "city": "Caderousse",
+    "code": "84027",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune et CCAS de Caderousse",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 270,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans et couples de plus de 75 ans selon le bulletin",
+    "note": "Le bulletin communal indique 270 colis de produits locaux distribués le 1er décembre 2025 par les élus et le CCAS, avec livraison à domicile pour les personnes empêchées.",
+    "sources": [
+      {
+        "url": "https://www.caderousse.fr/wp-content/uploads/2026/01/202601Cadinfo.pdf#page=5",
+        "title": "Caderousse Infos n°13, janvier 2026, p. 5",
+        "publisher": "Commune de Caderousse",
+        "date": null,
+        "locator": "Le bulletin communal indique 270 colis de produits locaux distribués le 1er décembre 2025 par les élus et le CCAS, avec livraison à domicile pour les personnes empêchées."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Caderousse",
+    "code": "84027",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune et CCAS de Caderousse",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 238,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin de janvier 2022 atteste que les élus et les membres du CCAS ont distribué 238 colis gourmands le 10 décembre 2021.",
+    "sources": [
+      {
+        "url": "https://www.caderousse.fr/wp-content/uploads/2024/02/caderousse-infos-mairie-de-caderousse-janvier-22.pdf#page=5",
+        "title": "Caderousse Infos n°2, janvier 2022, p. 5",
+        "publisher": "Commune de Caderousse",
+        "date": null,
+        "locator": "Le bulletin de janvier 2022 atteste que les élus et les membres du CCAS ont distribué 238 colis gourmands le 10 décembre 2021."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Chambon",
+    "code": "17080",
+    "dept": "17",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Chambon",
+    "title": "Paniers garnis des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant assister au repas",
+    "note": "Le magazine municipal revient sur les événements de 2024 et confirme que les conseillers municipaux ont livré des paniers garnis aux aînés empêchés d’assister au repas. Pas de quantité publiée.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/legal_documents/2332/e21c5241710b1826cff7036a5ee0eb8d.pdf#page=10",
+        "title": "Magazine municipal n°61, mai 2025",
+        "publisher": "Commune de Chambon (Charente-Maritime)",
+        "date": null,
+        "locator": "Le magazine municipal revient sur les événements de 2024 et confirme que les conseillers municipaux ont livré des paniers garnis aux aînés empêchés d’assister au repas. Pas de quantité publiée."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Lager-Bressac",
+    "code": "07260",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Lager-Bressac",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le journal indique que le CCAS avait achevé la distribution de colis de gourmandises pour les aînés en décembre 2022. Aucun décompte repris.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2022/12/21/gourmandises-de-noel-dans-le-colis",
+        "title": "Gourmandises de Noël dans le colis",
+        "publisher": "Le Dauphiné Libéré",
+        "date": null,
+        "locator": "Le journal indique que le CCAS avait achevé la distribution de colis de gourmandises pour les aînés en décembre 2022. Aucun décompte repris."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

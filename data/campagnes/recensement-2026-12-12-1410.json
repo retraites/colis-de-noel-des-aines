@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Cepoy",
+    "code": "45061",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "Commune et CCAS de Cepoy",
+    "title": "Colis gastronomiques de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus n’ayant pas participé au repas",
+    "note": "Le bulletin confirme des retraits le 21 décembre et des livraisons à domicile. Les 220 désignent des habitants ; aucun total de colis n’est publié.",
+    "sources": [
+      {
+        "url": "https://www.ville-cepoy.fr/wp-content/uploads/2025/01/CepoyCom-115-1.pdf#page=7",
+        "title": "Cepoy Communication, janvier 2025, n° 115, p. 7",
+        "publisher": "Commune de Cepoy",
+        "date": "2025-01",
+        "locator": "Bilan municipal : distribution effective, distinguée du repas annuel."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Jean-de-Luz",
+    "code": "64483",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Saint-Jean-de-Luz",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de plus de 80 ans bénéficiaires de l’APA",
+    "note": "En décembre la Ville indique que les premières remises de colis de spécialités du Pays basque ont eu lieu. Les 130 sont les personnes prévues et non le total final remis. Les chèques aux familles et le soutien aux commerces sont des actions distinctes.",
+    "sources": [
+      {
+        "url": "https://www.saintjeandeluz.fr/fr/noel-le-ccas-a-lecoute-et-en-action/",
+        "title": "Noël : le CCAS à l’écoute et en action",
+        "publisher": "Ville de Saint-Jean-de-Luz",
+        "date": "2020-12-17",
+        "locator": "Le bilan intermédiaire distingue les colis déjà remis de ceux restant à remettre."
+      }
+    ],
+    "canalRecherche": "Site communal"
+  },
+  {
+    "city": "Don",
+    "code": "59670",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Don",
+    "title": "Colis locaux de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les élus ont remis des colis de producteurs locaux à domicile le 5 décembre 2020. Le bulletin mentionne notamment une bière d’un artisan local. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.villededon.fr/wp-content/uploads/dis-moi-don/Dis%20Moi%20Don%20N%C2%B078%20Mars%202021.pdf#page=6",
+        "title": "Dis-moi Don, n° 78, mars 2021",
+        "publisher": "Commune de Don",
+        "date": "2021-03",
+        "locator": "Bilan municipal : remises à domicile datées et composition alimentaire."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Taintrux",
+    "code": "88463",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Taintrux",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis plutôt que le repas",
+    "note": "Le bulletin confirme la remise de colis de produits régionaux, pour la plupart à la cantine. Les 210 sont les aînés ayant choisi le colis et non un total distinct publié de remises. Les cadeaux adaptés à huit résidents d’EHPAD ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://taintrux.fr/wp-content/uploads/Taintrusien-8-15-fev.pdf#page=5",
+        "title": "Le Taintrusien n° 8, p. 5",
+        "publisher": "Commune de Taintrux",
+        "date": "2023-02",
+        "locator": "Bilan de Noël 2022 avec choix entre produits régionaux et repas."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Taintrux",
+    "code": "88463",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "Commune de Taintrux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents du repas communal",
+    "note": "Le bulletin rend compte de la remise de colis gourmands le 7 décembre, en alternative au repas des aînés du 15 décembre 2024. Aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://taintrux.fr/wp-content/uploads/taintrusien-13.pdf#page=7",
+        "title": "Le Taintrusien n° 13, p. 7",
+        "publisher": "Commune de Taintrux",
+        "date": "2025",
+        "locator": "Bilan municipal de décembre : remise des colis, distincte du repas et des friandises des écoles."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

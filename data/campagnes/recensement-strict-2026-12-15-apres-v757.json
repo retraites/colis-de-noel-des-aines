@@ -1,0 +1,33 @@
+[
+  {
+    "city": "Bouhans-lès-Lure",
+    "code": "70081",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Bouhans-lès-Lure",
+    "title": "Colis gourmands de fin d’année remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 29,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; âge minimal non indiqué.",
+    "note": "Les conseillers municipaux ont distribué, dans la dernière quinzaine de décembre 2021, 29 colis gourmands en remplacement du repas : 17 simples et 12 pour des couples. Aucun jour précis ni détail des produits n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://bouhans-les-lure.fr/wp-content/uploads/sites/672/2022/01/BULLETIN-N-62._compressed1.pdf#page=5",
+        "title": "Bulletin municipal de Bouhans-lès-Lure n° 62",
+        "publisher": "Commune de Bouhans-lès-Lure",
+        "date": "2022-01-13",
+        "locator": "PDF p. 5 (p. imprimée 8), bilan et ventilation ; PDF p. 2, éditorial."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

@@ -1,0 +1,133 @@
+[
+  {
+    "city": "Blénod-lès-Pont-à-Mousson",
+    "code": "54079",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Blénod-lès-Pont-à-Mousson",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 602,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Retraités de la commune",
+    "note": "602 colis gourmands remis au foyer Ambroise-Croizat le 1er décembre. Le banquet du 3 décembre a réuni 290 personnes ; ces convives ne sont pas inclus dans le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.blenod.fr/UserFiles/File/magazine-blenod/mag10jan-fev2018.pdf#page=5",
+        "title": "Magazine municipal de Blénod nº 10, janvier-février 2018, p. 5",
+        "publisher": "Commune de Blénod-lès-Pont-à-Mousson",
+        "date": "2018-01",
+        "locator": "Le bulletin indique les colis distribués l’avant-veille du banquet du 3 décembre 2017."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Esbly",
+    "code": "77171",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS et commune d’Esbly",
+    "title": "Colis gourmands de fin d’année des seniors",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 466,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 65 ans",
+    "note": "248 colis individuels et 218 colis couples ont été remis les 7, 8 et 9 décembre 2021, soit 466 colis et 684 personnes bénéficiaires.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/6dff5b6e43d8ad4e58589390eedba25a",
+        "title": "Procès-verbal du conseil municipal du 13 décembre 2021, p. 3",
+        "publisher": "Commune d’Esbly",
+        "date": "2021-12-13",
+        "locator": "Le PV municipal donne les deux volumes effectivement distribués et distingue les personnes."
+      }
+    ],
+    "canalRecherche": "Procès-verbal municipal archivé"
+  },
+  {
+    "city": "La Boissière",
+    "code": "27078",
+    "dept": "27",
+    "region": "Normandie",
+    "org": "Commune de La Boissière (Eure)",
+    "title": "Colis gourmands des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants aînés de La Boissière",
+    "note": "Le conseil du 22 janvier 2022 fait le bilan de l’opération de fin d’année et indique que des colis non retirés ont été redistribués. Pas de total dans le document.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/fc7059042fdcd098d5b3c2a13aca89a8",
+        "title": "Compte rendu du conseil municipal du 22 janvier 2022",
+        "publisher": "Commune de La Boissière (Eure)",
+        "date": "2022-01-22",
+        "locator": "Le conseil confirme que les colis gourmands non retirés ou refusés ont été redistribués à d’autres habitants."
+      },
+      {
+        "url": "https://politique.pappers.fr/commune/document/0c4881985fa7054226c72aa91c4cb794",
+        "title": "Compte rendu du conseil municipal du 4 décembre 2021",
+        "publisher": "Commune de La Boissière (Eure)",
+        "date": "2021-12-04",
+        "locator": "Décision de remplacer le déjeuner des aînés par un colis gourmand ; ancre le millésime de la remise confirmée au conseil suivant."
+      }
+    ],
+    "canalRecherche": "Compte rendu municipal archivé"
+  },
+  {
+    "city": "Juvisy-sur-Orge",
+    "code": "91326",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Ville de Juvisy-sur-Orge",
+    "title": "Paniers gourmands de fin d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le conseil municipal du 15 décembre 2022 revient sur la distribution de paniers gourmands de la journée sans annoncer un total.",
+    "sources": [
+      {
+        "url": "https://juvisy.fr/images/publications/2023/PV_CM_151222_corrig_Vdef.pdf#page=7",
+        "title": "Procès-verbal du conseil municipal du 15 décembre 2022, p. 7",
+        "publisher": "Ville de Juvisy-sur-Orge",
+        "date": "2022-12-15",
+        "locator": "Les remerciements prononcés en séance le jour même attestent la remise."
+      }
+    ],
+    "canalRecherche": "Procès-verbal municipal"
+  }
+]

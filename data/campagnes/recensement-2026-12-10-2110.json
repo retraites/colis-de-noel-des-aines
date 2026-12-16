@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Recquignies",
+    "code": "59495",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Recquignies",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 650,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 60 ans",
+    "note": "Le 8 novembre 2025, les élus ont remis 650 colis. La photo du bulletin montre des produits alimentaires assortis. Les coquilles de décembre, destinées à l’ensemble de la population ou aux écoliers, sont une autre opération.",
+    "sources": [
+      {
+        "url": "https://www.mairie-recquignies.fr/public/pdf/documents/1765105496.pdf#page=2",
+        "title": "Le Petit Réchignien n° 4, décembre 2025, p. 2",
+        "publisher": "Commune de Recquignies",
+        "date": "2025-12",
+        "locator": "Rubrique Distribution des colis aux Anciens, résultat chiffré et photo du colis garni."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Recquignies",
+    "code": "59495",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Recquignies",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 600,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 60 ans",
+    "note": "Le 9 novembre 2024, 600 colis ont été remis par les élus. Le bulletin illustre le colis garni de produits alimentaires et distingue les coquilles de Noël distribuées en décembre.",
+    "sources": [
+      {
+        "url": "https://www.mairie-recquignies.fr/public/pdf/documents/1733652663.pdf#page=2",
+        "title": "Le Petit Réchignien, décembre 2024, p. 2",
+        "publisher": "Commune de Recquignies",
+        "date": "2024-12",
+        "locator": "Le bilan municipal donne la date, le nombre de remises et l’aspect du colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Vaast-en-Cambrésis",
+    "code": "59547",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Saint-Vaast-en-Cambrésis",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 126,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés d’au moins 65 ans",
+    "note": "Le bulletin indique 126 colis festifs distribués par le CCAS en fin d’année et présente le panier de denrées. Le repas de novembre et ses paniers sucrés sont décrits à part et ne sont pas ajoutés au total.",
+    "sources": [
+      {
+        "url": "https://saintvaastencambresis.fr/wp-content/uploads/2023/01/Bulletin-Janv-2023.pdf#page=6",
+        "title": "Bulletin municipal de janvier 2023, p. 6",
+        "publisher": "Commune de Saint-Vaast-en-Cambrésis",
+        "date": "2023-01",
+        "locator": "La rubrique Colis de Noël confirme 126 remises et illustre la composition alimentaire."
+      }
+    ],
+    "canalRecherche": "archives municipales officielles"
+  },
+  {
+    "city": "Bourg-des-Comptes",
+    "code": "35033",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "CCAS de Bourg-des-Comptes",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 181,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Bourg-des-Comptes",
+    "note": "Sur les 181 colis composés auprès des commerçants locaux, plus de 100 sont remis aux permanences de la salle Anne de Bretagne. Le CCAS distribue le reste. L’offre distincte en EHPAD, alors à remettre et mêlant hygiène et chocolats, n’est pas incluse.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/4f693c6d6b439eed8e817cd22c157eb2",
+        "title": "Procès-verbal du conseil municipal du 12 décembre 2023, questions diverses",
+        "publisher": "Commune de Bourg-des-Comptes",
+        "date": "2023-12-12",
+        "locator": "Le compte rendu distingue les 181 colis gourmands remis en permanence ou par le CCAS du coffret EHPAD."
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Chigny-les-Roses",
+    "code": "51152",
+    "dept": "51",
+    "region": "Grand Est",
+    "org": "CCAS de Chigny-les-Roses",
+    "title": "Colis de fin d’année de la biscuiterie Fossier pour les aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Chigny-les-Roses",
+    "note": "Le compte rendu de décembre 2021 confirme que le CCAS a remis des colis Fossier en remplacement du goûter des anciens. Aucun total ni composition précise n’est indiqué. Le Noël des enfants est distinct.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/df7f3afab9fe7c0b986e82268ed31ab7",
+        "title": "Conseil municipal du 15 décembre 2021, informations du CCAS",
+        "publisher": "Commune de Chigny-les-Roses",
+        "date": "2021-12-15",
+        "locator": "La délibération atteste une distribution effectuée et des remerciements des aînés."
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  }
+]

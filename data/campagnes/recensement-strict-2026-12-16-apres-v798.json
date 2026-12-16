@@ -1,0 +1,33 @@
+[
+  {
+    "city": "Boissy-sous-Saint-Yon",
+    "code": "91085",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune de Boissy-sous-Saint-Yon",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ayant choisi le colis plutôt que le repas ; âge minimum non indiqué.",
+    "note": "Le bulletin municipal indique que les aînés ayant choisi le colis de Noël l’ont retiré à la Grange aux Anneaux. Des élus ont distribué les colis gourmands à domicile aux personnes ne pouvant se déplacer. Le chiffre de 130 concerne uniquement les inscrits au repas ; le nombre de colis et leur composition détaillée ne sont pas indiqués.",
+    "sources": [
+      {
+        "url": "https://se392ba0ba5e5b88b.jimcontent.com/download/version/1767361090/module/14621374023/name/BI%20janvier%202022%20VF2.pdf#page=5",
+        "title": "Le Bulletin d’informations de Boissy-sous-Saint-Yon, janvier 2022",
+        "publisher": "Commune de Boissy-sous-Saint-Yon",
+        "date": null,
+        "locator": "Page PDF 5, rubrique « Retour sur le repas et les colis de Noël des seniors »."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

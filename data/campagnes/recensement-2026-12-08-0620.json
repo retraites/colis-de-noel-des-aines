@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Fresne-Saint-Mamès",
+    "code": "70255",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Fresne-Saint-Mamès",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "L’article de décembre 2024 et sa légende publique établissent que les élus ont remis des paniers garnis aux aînés. Aucun total repris.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2024/12/18/paniers-garnis-pour-les-aines",
+        "title": "Paniers garnis pour les aînés",
+        "publisher": "L’Est Républicain",
+        "date": null,
+        "locator": "L’article de décembre 2024 et sa légende publique établissent que les élus ont remis des paniers garnis aux aînés. Aucun total repris."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Franqueville-Saint-Pierre",
+    "code": "76475",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS de Franqueville-Saint-Pierre",
+    "title": "Colis de Noël des aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés sur critères de ressources",
+    "note": "Le 14 décembre 2016, les membres du CCAS et du conseil municipal des enfants ont remis des plateaux de produits alimentaires pour une ou deux personnes. Le nombre de personnes ou couples n’est pas repris comme décompte de plateaux.",
+    "sources": [
+      {
+        "url": "https://www.franquevillesaintpierre.com/sites/default/files/upload/magazines/journal_fsp.com_ndeg7_janvier_2017web.pdf#page=8",
+        "title": "Magazine municipal n°7, janvier 2017, p. 8",
+        "publisher": "Commune de Franqueville-Saint-Pierre",
+        "date": null,
+        "locator": "Le 14 décembre 2016, les membres du CCAS et du conseil municipal des enfants ont remis des plateaux de produits alimentaires pour une ou deux personnes. Le nombre de personnes ou couples n’est pas repris comme décompte de plateaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Franqueville-Saint-Pierre",
+    "code": "76475",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune et CCAS de Franqueville-Saint-Pierre",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans bénéficiaires",
+    "note": "Le bulletin indique que les élus ont remis à domicile, dès le 16 décembre 2020, des coffrets alimentaires de produits régionaux. Aucun total publié dans cet article.",
+    "sources": [
+      {
+        "url": "https://www.franquevillesaintpierre.com/sites/default/files/upload/magazines/journal_fsp.com_ndeg18_web.pdf#page=17",
+        "title": "Magazine municipal n°18, décembre 2020, p. 17",
+        "publisher": "Commune de Franqueville-Saint-Pierre",
+        "date": null,
+        "locator": "Le bulletin indique que les élus ont remis à domicile, dès le 16 décembre 2020, des coffrets alimentaires de produits régionaux. Aucun total publié dans cet article."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Les Clayes-sous-Bois",
+    "code": "78165",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS des Clayes-sous-Bois",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 220,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors ayant déposé une demande",
+    "note": "Le bulletin publié début 2025 atteste 60 colis duo et 160 colis solo, garnis de produits sucrés et salés, remis pour Noël 2024. Les 130 livraisons à domicile font partie du dispositif et ne sont pas ajoutées au total.",
+    "sources": [
+      {
+        "url": "https://www.lesclayessousbois.fr/filesmanager/files/Bulletin-Janvier-2025-NET.pdf#page=18",
+        "title": "Magazine municipal n°20, janvier–mars 2025, p. 18",
+        "publisher": "Commune des Clayes-sous-Bois",
+        "date": null,
+        "locator": "Le bulletin publié début 2025 atteste 60 colis duo et 160 colis solo, garnis de produits sucrés et salés, remis pour Noël 2024. Les 130 livraisons à domicile font partie du dispositif et ne sont pas ajoutées au total."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Les Gets",
+    "code": "74134",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune des Gets, commission Vie sociale",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans ne pouvant assister au repas, dont des résidents en EHPAD",
+    "note": "Le bulletin municipal confirme la remise en main propre de paniers gourmands dans le cadre du Noël des aînés 2025. Les 117 participants au repas ne sont pas un nombre de paniers.",
+    "sources": [
+      {
+        "url": "https://www.lesgets-mairie.fr/img/os_document/1062-la-vie-getoise-n56-annee-2025-pdf-88-pages.pdf#page=27",
+        "title": "La Vie Gétoise n°56, année 2025, p. 27",
+        "publisher": "Commune des Gets",
+        "date": null,
+        "locator": "Le bulletin municipal confirme la remise en main propre de paniers gourmands dans le cadre du Noël des aînés 2025. Le nombre remis n’est pas indiqué."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Fargeau-Ponthierry",
+    "code": "77407",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Saint-Fargeau-Ponthierry",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans",
+    "note": "Plus de 650 colis ont été remis, selon l’éditorial. Les premières remises ont eu lieu le 23 novembre à la résidence Les Heures Claires. Le dossier décrit notamment quenelles de brochet, foie de canard, truffes et autres douceurs. La borne n’est pas saisie comme total exact.",
+    "sources": [
+      {
+        "url": "https://www.saint-fargeau-ponthierry.fr/fileadmin/Publications_municipales/VIVRE_SFP__12_NOV-DEC_final.pdf#page=14",
+        "title": "Vivre Saint-Fargeau-Ponthierry n°12, novembre-décembre 2022",
+        "publisher": "Commune de Saint-Fargeau-Ponthierry",
+        "date": null,
+        "locator": "L’éditorial donne la borne des remises et le dossier p.14 décrit les premiers colis et leur contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Villate",
+    "code": "31580",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Villate",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 65 ans et plus",
+    "note": "Le bulletin indique les visites à 105 femmes et 92 hommes, soit 197 personnes. La photographie montre un coffret de denrées. Le nombre de colis physiques n’est pas donné.",
+    "sources": [
+      {
+        "url": "https://mairie-villate.fr/_attachment/villate-infos-article-2/MAQUETTE%20VILLATE%20INFOS%20NO%2058%20-original.pdf?download=true#page=9",
+        "title": "Villate Infos n°58, janvier 2026, p. 9",
+        "publisher": "Commune de Villate",
+        "date": null,
+        "locator": "Le récit du CCAS relate les remises de Noël et la photo montre le contenu alimentaire du coffret."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lambruisse",
+    "code": "04099",
+    "dept": "04",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Lambruisse",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans",
+    "note": "Le maire et son adjoint ont remis les colis le 21 décembre 2021. Ils contenaient des douceurs, du vin moelleux et des terrines. Les bons-cadeaux aux enfants sont distincts. Pas de nombre de colis publié.",
+    "sources": [
+      {
+        "url": "https://fr.scribd.com/document/550559706/journal-pdf-de-Decembre-2021",
+        "title": "Verdon-info, journal de décembre 2021, p. 21",
+        "publisher": "Verdon-info",
+        "date": null,
+        "locator": "L’article signé décrit les remises en date du 21 décembre par les élus et la composition des colis."
+      }
+    ],
+    "canalRecherche": "presse associative locale"
+  },
+  {
+    "city": "Bressols",
+    "code": "82025",
+    "dept": "82",
+    "region": "Occitanie",
+    "org": "CCAS et commune de Bressols",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 85 ans",
+    "note": "Les premières remises sont attestées lors du goûter intergénérationnel en salle Couturier. La visite aux absents est annoncée, sans cumul final publié.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2026/12/11/les-chocolats-entre-les-generations-13697706.php",
+        "title": "Les chocolats entre les générations",
+        "publisher": "La Dépêche du Midi",
+        "date": "2026-12-11",
+        "locator": "L’article relate la remise de colis gourmands de Noël aux plus de 85 ans lors du goûter."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Le Palais-sur-Vienne",
+    "code": "87113",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS du Palais-sur-Vienne",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 617,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans ne participant pas au repas",
+    "note": "Le bilan dénombre 247 colis pour les couples et 370 pour les personnes seules. Repas et présents pour les résidents de l’EHPAD sont distincts. Le règlement du CCAS décrit cette prestation comme un colis de produits festifs.",
+    "sources": [
+      {
+        "url": "https://lepalaissurvienne.fr/wp-content/uploads/2024/02/2024_02_documents_DOB.pdf#page=5",
+        "title": "Rapport d’orientations budgétaires 2024, p. 5",
+        "publisher": "Commune du Palais-sur-Vienne",
+        "date": null,
+        "locator": "Le bilan social 2023 dénombre explicitement 617 colis remis. Le règlement du CCAS confirme la nature alimentaire de la prestation."
+      }
+    ],
+    "canalRecherche": "rapport municipal"
+  }
+]

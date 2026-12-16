@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Eycheil",
+    "code": "09119",
+    "dept": "09",
+    "region": "Occitanie",
+    "org": "Ville d’Eycheil",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 137,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 70 ans et plus inscrits sur les listes électorales communales au 31 décembre de l’année précédente.",
+    "note": "137 colis remis à la mairie les 3 et 4 décembre. Les 14 colis adaptés aux résidents en maison de retraite ne sont pas inclus : leur remise n’est pas détaillée.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2026/12/09/un-colis-de-noel-gourmand-pour-les-seniors-13693213.php",
+        "title": "Un colis de Noël gourmand pour les seniors",
+        "publisher": "La Dépêche du Midi",
+        "date": "2026-12-09",
+        "locator": "Le reportage confirme 137 colis alimentaires distribués à la mairie et en détaille la composition."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Cambes-en-Plaine",
+    "code": "14125",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Ville de Cambes-en-Plaine et CCAS",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 75 ans.",
+    "note": "La remise a débuté le 15 décembre à la salle des fêtes, avec des livraisons à domicile pour les personnes empêchées. Le bilan communal indique que le CCAS et la mairie ont financé les paniers gourmands.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/c8901503cd6da748ac2ec6b65df6b8f3",
+        "title": "Bulletin municipal de Cambes-en-Plaine, bilan des fêtes 2023",
+        "publisher": "Ville de Cambes-en-Plaine (copie du bulletin)",
+        "date": "2024",
+        "locator": "Le bulletin confirme la remise effective de Noël 2023 et qualifie les paniers de gourmands dans son bilan du CCAS."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Villejuif",
+    "code": "94076",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "Ville de Villejuif",
+    "title": "Colis festifs de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Villejuif ayant choisi le colis plutôt que le banquet.",
+    "note": "Le magazine relate la remise du 18 décembre. Les colis contenaient foie gras, tartinade, vin et chocolat ; le banquet est distinct.",
+    "sources": [
+      {
+        "url": "https://www.villejuif.fr/Statics/Kiosque/Villejuif_Notre_Ville/vnv301_2025-01.pdf#page=21",
+        "title": "Villejuif Notre Ville n° 301, janvier 2025, p. 21",
+        "publisher": "Ville de Villejuif",
+        "date": "2025-01",
+        "locator": "Le magazine municipal confirme que les colis alimentaires ont été remis aux aînés en décembre 2024."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Benoît",
+    "code": "97410",
+    "dept": "974",
+    "region": "La Réunion",
+    "org": "CCAS et Ville de Saint-Benoît, avec Solidarité Insaniyat",
+    "title": "Colis alimentaires de la Journée de la solidarité",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 300,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles bénéficiaires de l’aide sociale et personnes en difficulté.",
+    "note": "Près de 300 colis alimentaires ont été remis lors de la Journée de la solidarité le 23 octobre. Les repas chauds et vêtements proposés pendant la journée ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.memento.fr/article_27-10-2024-solidarite-et-engagement-pour-les-plus-demunis-a-saint-benoit",
+        "title": "Solidarité et engagement pour les plus démunis à Saint-Benoît",
+        "publisher": "Mémento",
+        "date": "2024-10-27",
+        "locator": "Le reportage relate les remises. Le magazine municipal de décembre confirme l’organisation par le CCAS et le retrait sur tickets, aux côtés des partenaires."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Caluire-et-Cuire",
+    "code": "69034",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville de Caluire-et-Cuire",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 80 ans.",
+    "note": "Le bulletin de janvier 2026 revient sur la distribution de décembre 2025 et indique des retraits complémentaires possibles en janvier. Il ne chiffre pas les colis remis.",
+    "sources": [
+      {
+        "url": "https://www.ville-caluire.fr/sites/caluireetcuire.inexine.net/files/documents/kiosque/PDF/428_rythmes_janvier_2026_web.pdf#page=7",
+        "title": "Rythmes n° 428, janvier 2026, p. 7",
+        "publisher": "Ville de Caluire-et-Cuire",
+        "date": "2026-01",
+        "locator": "Le bulletin municipal confirme la distribution de colis gourmands en décembre 2025."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

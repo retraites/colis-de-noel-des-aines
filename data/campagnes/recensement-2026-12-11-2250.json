@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Nesle",
+    "code": "80585",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "Ville et CCAS de Nesle",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 70 ans inscrites",
+    "note": "Le bilan indique que les aînés inscrits ont reçu leur colis gourmand les 10 et 11 décembre. Le total n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ville-nesle.fr/wp-content/uploads/2024/03/NA8.pdf#page=11",
+        "title": "Nesle Actu n°8, janvier 2023, p. 11",
+        "publisher": "Ville de Nesle",
+        "date": "2023-01",
+        "locator": "Rubrique des remises de fin d’année ; numéro daté de janvier 2023."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Baisieux",
+    "code": "59044",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS et commune de Baisieux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 545,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans pour le colis",
+    "note": "Le bulletin indique 545 colis de l’épicerie de Marguerite remis lors du goûter du 15 décembre ou livrés à domicile le lendemain. Les 650 coquilles sont dénombrées séparément.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/bae0f15d6924fa9b9fb06cbc98219328",
+        "title": "Basil’Échos n°52, février 2024",
+        "publisher": "Commune de Baisieux",
+        "date": "2024-02",
+        "locator": "Rubrique « Goûter des aînés offert par le CCAS » : remises, épicerie et décompte distinct."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Baisieux",
+    "code": "59044",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS et commune de Baisieux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 570,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "570 colis de Com’ à la ferme ont été remis au goûter du 20 décembre ou à domicile le 21. Les 670 coquilles sont un décompte distinct.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/d974186f8f9dc0312cdbee845449656d",
+        "title": "Basil’Échos n°56, février 2025",
+        "publisher": "Commune de Baisieux",
+        "date": "2025-02",
+        "locator": "Rubrique Goûter de Noël ; composition alimentaire corroborée par le magasin fermier : https://produits-fermiers.e-monsite.com/pages/nos-produits-fermiers.html"
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Cagny",
+    "code": "14119",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune de Cagny",
+    "title": "Paniers garnis des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 65 ans et plus",
+    "note": "Au printemps 2021 les élus ont remis des paniers garnis en remplacement du repas des seniors. La commune mentionne 330 aînés, sans décompte distinct des paniers. La photo municipale montre les denrées.",
+    "sources": [
+      {
+        "url": "https://cagny.fr/decouvrir-cagny/archives/archives-travaux-et-realisations",
+        "title": "Archives municipales, avril à juin 2021",
+        "publisher": "Commune de Cagny (Calvados)",
+        "date": "2021",
+        "locator": "Rubrique Distribution des colis pour les seniors et photo : https://www.cagny.fr/sites/default/files/default_images/Mairie/2021/colis_coeur_des_pre.jpg"
+      }
+    ],
+    "canalRecherche": "Site municipal"
+  },
+  {
+    "city": "Cayeux-sur-Mer",
+    "code": "80182",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Cayeux-sur-Mer",
+    "title": "Colis de la Banque alimentaire",
+    "year": 2019,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires inscrits sous conditions de ressources",
+    "note": "En 2019 le CCAS reprend les distributions de denrées de la Banque alimentaire de la Somme. L’article indique des remises deux fois par mois et plus de 80 personnes accompagnées, sans total de colis. Opération distincte des colis festifs.",
+    "sources": [
+      {
+        "url": "https://www.cayeux-sur-mer.fr/banque-alimentaire-a-cayeux-un-coup-de-main-pour-ceux-qui-en-ont-besoin/",
+        "title": "Banque alimentaire à Cayeux : un coup de main à ceux qui en ont besoin",
+        "publisher": "Commune de Cayeux-sur-Mer",
+        "date": "2019",
+        "locator": "Le site municipal présente les remises et les classe avec son reportage 2019 : https://www.cayeux-sur-mer.fr/les-films-courts-et-longs/videos-2019/"
+      }
+    ],
+    "canalRecherche": "Site municipal"
+  }
+]

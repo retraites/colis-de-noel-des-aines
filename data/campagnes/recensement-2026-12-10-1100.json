@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Les Souhesmes-Rampont",
+    "code": "55497",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune des Souhesmes-Rampont",
+    "title": "Paniers de douceurs du 14 juillet",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 65 ans et plus",
+    "note": "Les élus ont remis des paniers garnis de spécialités lorraines à base de mirabelles à l’occasion de la fête nationale de 2014. Aucun nombre de paniers n’est indiqué. Édition distincte de celle de 2015.",
+    "sources": [
+      {
+        "url": "https://souhesmes-rampont.e-monsite.com/pages/manifestations.html",
+        "title": "Manifestations – Journée du 14 juillet 2014",
+        "publisher": "Commune des Souhesmes-Rampont",
+        "date": null,
+        "locator": "Le compte rendu municipal du 14 juillet 2014 indique le contenu des paniers et décrit une remise effective."
+      }
+    ],
+    "canalRecherche": "site-mairie"
+  },
+  {
+    "city": "Paillencourt",
+    "code": "59455",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Paillencourt",
+    "title": "Colis de Noël aux foyers de Paillencourt",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitations de la commune",
+    "note": "La commune a offert aux foyers un colis contenant une boîte de chocolats ainsi que des masques. Un colis distinct a été remis aux aînés, sans détail de composition dans ce passage. Le nombre de colis aux foyers n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.paillencourt.fr/wp-content/uploads/2021/01/Paillen-news20211.pdf#page=2",
+        "title": "Paillen’News – Commission des fêtes, bilan 2020",
+        "publisher": "Commune de Paillencourt",
+        "date": null,
+        "locator": "Page 2 du bulletin de janvier 2021 : bilan des cadeaux effectivement remis en décembre 2020."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Civens",
+    "code": "42065",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Civens",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La remise a eu lieu le 5 décembre 2026 à l’occasion d’un après-midi festif. Le CCAS a composé les colis avec des produits locaux. Le reportage distingue 167 colis préparés et 161 participants, sans donner le total effectivement remis.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2026/12/08/une-apres-midi-festive-autour-des-colis-de-noel-pour-161-participants",
+        "title": "Une après-midi festive autour des colis de Noël pour 161 participants",
+        "publisher": "Le Progrès",
+        "date": "2026-12-08",
+        "locator": "Le reportage décrit la remise effective et distingue la préparation du nombre de participants."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Ciry-le-Noble",
+    "code": "71132",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Ciry-le-Noble",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 80 ans et plus inscrits sur les listes électorales et ne pouvant se rendre au repas",
+    "note": "En décembre 2021, l’équipe municipale et le CCAS ont distribué les colis aux aînés concernés, notamment à domicile. Le bulletin illustre le coffret de denrées ; le nombre distribué n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://www.cirylenoble.fr/static/f949b183cd513c4086b055b6f14df53b/le-cirysien-ndeg-1--22.pdf#page=2",
+        "title": "Le Cirysien – Colis des aînés",
+        "publisher": "Commune de Ciry-le-Noble",
+        "date": null,
+        "locator": "Page 2 : compte rendu municipal des remises et photo du colis alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Ciry-le-Noble",
+    "code": "71132",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Ciry-le-Noble",
+    "title": "Colis alimentaires d’urgence du CCAS",
+    "year": 2025,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes en situation d’urgence",
+    "note": "Le bilan 2025 rapporte la distribution de colis et de bons alimentaires. Les 12 personnes aidées concernent ces deux formes d’aide : aucun nombre de colis seul n’est donné. Ne pas confondre avec l’annonce distincte de colis de Noël aux aînés.",
+    "sources": [
+      {
+        "url": "https://www.cirylenoble.fr/static/111b80ae2ea73854b9616bed6f720bb8/bulletin-municipal--25.pdf#page=10",
+        "title": "Revue municipale d’information 2025 – Centre communal d’action sociale",
+        "publisher": "Commune de Ciry-le-Noble",
+        "date": null,
+        "locator": "Page 10 : bilan du CCAS et rubrique consacrée aux colis et bons alimentaires d’urgence."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

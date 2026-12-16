@@ -1,0 +1,332 @@
+[
+  {
+    "city": "Pontfaverger-Moronvilliers",
+    "code": "51440",
+    "dept": "51",
+    "region": "Grand Est",
+    "year": 2014,
+    "org": "CCAS de Pontfaverger-Moronvilliers",
+    "title": "Colis gourmands des aînés",
+    "q": 135,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Les bénévoles et le CCAS ont préparé les colis puis les ont remis à domicile le 13 décembre.",
+    "sources": [
+      {
+        "url": "https://mairiepontfavergerm.fr/wp-content/uploads/2017/08/2015-1.pdf#page=4",
+        "title": "Bulletin municipal de janvier 2015",
+        "publisher": "Commune de Pontfaverger-Moronvilliers",
+        "date": null,
+        "locator": "Page 4, Noël intergénérationnel"
+      }
+    ]
+  },
+  {
+    "city": "Pontfaverger-Moronvilliers",
+    "code": "51440",
+    "dept": "51",
+    "region": "Grand Est",
+    "year": 2017,
+    "org": "CCAS de Pontfaverger-Moronvilliers",
+    "title": "Colis gourmands des aînés",
+    "q": 137,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Les bénévoles et le CCAS ont préparé les colis puis les ont remis à domicile le 16 décembre.",
+    "sources": [
+      {
+        "url": "https://mairiepontfavergerm.fr/wp-content/uploads/2017/08/2018-01-janvier.pdf#page=4",
+        "title": "Bulletin municipal de janvier 2018",
+        "publisher": "Commune de Pontfaverger-Moronvilliers",
+        "date": null,
+        "locator": "Page 4, Noël intergénérationnel"
+      }
+    ]
+  },
+  {
+    "city": "Massieu",
+    "code": "38222",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "year": 2018,
+    "org": "Commune et CCAS de Massieu",
+    "title": "Colis gourmands des aînés",
+    "q": 46,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés, y compris les personnes en établissement.",
+    "note": "Les colis contiennent des produits locaux. Le bulletin distingue 9 colis pour des couples, 9 pour des résidents en établissement et 28 pour des personnes seules.",
+    "sources": [
+      {
+        "url": "https://www.massieu38.fr/medias/files/pm-49-decembre-2018.pdf#page=7",
+        "title": "Le Petit Massiotin n° 49, décembre 2018",
+        "publisher": "Commune de Massieu",
+        "date": null,
+        "locator": "Page 7, colis des aînés"
+      }
+    ]
+  },
+  {
+    "city": "Ferrières-Haut-Clocher",
+    "code": "27238",
+    "dept": "27",
+    "region": "Normandie",
+    "year": 2020,
+    "org": "Commune de Ferrières-Haut-Clocher",
+    "title": "Paniers gourmands des seniors",
+    "q": 70,
+    "stage": "distribue",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune.",
+    "note": "Le bulletin fait état de la remise de 70 paniers le 19 décembre en remplacement du repas des aînés.",
+    "sources": [
+      {
+        "url": "https://ferrieres-haut-clocher.org/wp-content/uploads/2021/04/bulletin-Ferriees-Haut-Clocher-avril-2021.pdf#page=6",
+        "title": "Le p’tit Ferrières, avril 2021",
+        "publisher": "Commune de Ferrières-Haut-Clocher",
+        "date": null,
+        "locator": "Page 6, paniers gourmands"
+      }
+    ]
+  },
+  {
+    "city": "Watten",
+    "code": "59647",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "year": 2025,
+    "org": "CCAS de Watten",
+    "title": "Colis de Noël aux aînés",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": 20.46,
+    "unitKind": "prix",
+    "unitTax": null,
+    "eligibility": "Personnes de 65 ans et plus.",
+    "note": "Le conseil autorise l’achat d’un panier à 20,46 € auprès des Traiteurs du Westhoek. La délibération ne donne ni volume ni assiette fiscale.",
+    "sources": [
+      {
+        "url": "https://www.watten.fr/wp-content/uploads/2025/10/2025-008-CCAS-colis-noel-aux-aines.pdf",
+        "title": "Délibération 2025-008 du CCAS",
+        "publisher": "CCAS de Watten",
+        "date": "2025-09-29",
+        "locator": "Page 1, décision du conseil d’administration"
+      }
+    ]
+  },
+  {
+    "city": "Larringes",
+    "code": "74146",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "year": 2025,
+    "org": "CCAS de Larringes",
+    "title": "Colis de Noël des aînés",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus inscrits en mairie, hors personnes en établissement.",
+    "note": "Le CCAS retient Esprit Gourmet et Gavot Solidarité pour les ingrédients et la terrine. La délibération dénombre 133 inscrits. La quantité commandée ou remise reste inconnue.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/legal_documents/6010/e1d176b70e32624c88c6378bc6b0c1b5.pdf",
+        "title": "Délibération 2025-009 du CCAS",
+        "publisher": "CCAS de Larringes",
+        "date": "2025-10-10",
+        "locator": "Page 1, composition et bénéficiaires"
+      }
+    ]
+  },
+  {
+    "city": "Larringes",
+    "code": "74146",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "year": 2026,
+    "org": "CCAS de Larringes",
+    "title": "Colis de Noël des aînés",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": 3087,
+    "amountKind": "budget",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus et personnes isolées signalées par les membres.",
+    "note": "Le CCAS prévoit environ 3 087 € pour deux fournisseurs. La remise publique est prévue le 11 décembre, avec livraison à domicile pour les autres bénéficiaires.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/legal_documents/6010/2f362191869a71b1e251256c469b4b5d.pdf",
+        "title": "Délibération 2026-004 du CCAS",
+        "publisher": "CCAS de Larringes",
+        "date": "2026-10-09",
+        "locator": "Page 1, dépenses prévues et remise"
+      }
+    ]
+  },
+  {
+    "city": "Le Luc",
+    "code": "83073",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "year": 2022,
+    "org": "CCAS du Luc",
+    "title": "Colis de Noël des aînés",
+    "stage": "distribue",
+    "family": "festif",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "La Ville rapporte la remise de colis de produits locaux par les agents du CCAS le 23 décembre. Le volume et le prix restent inconnus.",
+    "sources": [
+      {
+        "url": "https://mairie-leluc.com/la-distribution-de-colis-de-noel-23-decembre/",
+        "title": "LA DISTRIBUTION DE COLIS DE NOEL (23 DÉCEMBRE)",
+        "publisher": "Commune de Le Luc",
+        "date": "2022-12-30",
+        "locator": "Actualité municipale publiée le 2022-12-30"
+      }
+    ]
+  },
+  {
+    "city": "Claira",
+    "code": "66050",
+    "dept": "66",
+    "region": "Occitanie",
+    "year": 2023,
+    "org": "Commune de Claira",
+    "title": "Colis gourmands de la Saint-Vincent",
+    "stage": "distribue",
+    "family": "festif",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Clairanencs de 65 ans et plus, au choix avec le banquet.",
+    "note": "La mairie atteste des remises du 17 au 19 janvier. Le chiffre de plus de 900 personnes concerne l’ensemble des présents de la fête, sans ventilation des colis.",
+    "sources": [
+      {
+        "url": "https://claira.fr/divers/colis-des-aines/",
+        "title": "Colis des aînés",
+        "publisher": "Commune de Claira",
+        "date": "2023-01-24",
+        "locator": "Actualité municipale publiée le 2023-01-24"
+      }
+    ]
+  },
+  {
+    "city": "Saint-Marcel-lès-Valence",
+    "code": "26313",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "year": 2025,
+    "org": "CCAS de Saint-Marcel-lès-Valence",
+    "title": "Colis gourmands des aînés",
+    "stage": "distribue",
+    "family": "festif",
+    "q": 594,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune, au choix avec le repas.",
+    "note": "Le CCAS ouvre ses permanences de retrait du 2 au 4 décembre. Le communiqué ne chiffre pas les colis remis. Le bilan municipal indique que le CCAS a distribué 594 colis gourmands début décembre 2025, indépendamment des 277 participants au repas.",
+    "sources": [
+      {
+        "url": "https://saint-marcel-les-valence.fr/distribution-des-colis-gourmands-des-aines/",
+        "title": "Distribution des colis gourmands des aînés",
+        "publisher": "Commune de Saint-Marcel-lès-Valence",
+        "date": "2025-12-02",
+        "locator": "Actualité municipale publiée le 2025-12-02"
+      },
+      {
+        "url": "https://mairiesmlv.org/wp-content/uploads/2026/02/point-commun-decembre-2025.pdf#page=4",
+        "title": "Point Commun, janvier-avril 2026",
+        "publisher": "Commune de Saint-Marcel-lès-Valence",
+        "date": null,
+        "locator": "Page 4, retour sur les colis gourmands et le repas des aînés."
+      }
+    ]
+  },
+  {
+    "city": "Kourou",
+    "code": "97304",
+    "dept": "973",
+    "region": "Guyane",
+    "year": 2020,
+    "org": "Réserve communale de sécurité civile de Kourou",
+    "title": "Colis alimentaires aux familles isolées",
+    "stage": "distribue",
+    "family": "solidarite",
+    "q": 80,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles isolées avec enfants, en difficulté financière durant la crise sanitaire.",
+    "note": "La Ville décrit environ 80 colis alimentaires confectionnés et distribués le 21 juillet au pôle culturel.",
+    "sources": [
+      {
+        "url": "https://www.ville-kourou.fr/retour-en-photos-de-la-campagne-de-confection-et-de-distribution-de-80-colis-alimentaires/",
+        "title": "RETOUR EN PHOTOS DE LA CAMPAGNE DE CONFECTION ET DE DISTRIBUTION DE 80 COLIS ALIMENTAIRES",
+        "publisher": "Commune de Kourou",
+        "date": "2020-08-05",
+        "locator": "Actualité municipale publiée le 2020-08-05"
+      }
+    ]
+  }
+]

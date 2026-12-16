@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Salles",
+    "code": "33498",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Salles (Gironde)",
+    "title": "Colis hebdomadaires d’aide alimentaire du CCAS",
+    "year": 2023,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants du secteur en situation de précarité, sous conditions",
+    "note": "Le rapport annuel décrit la remise hebdomadaire de colis gratuits et indique 120 bénéficiaires et 2 347 passages en 2023. Aucun total de colis n’est isolé ; le nombre de passages ne vaut pas nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.villedesalles.fr/wp-content/uploads/2025/04/Rapport-dactivit%C3%A9s-CCAS-2024-tampon-2.pdf#page=17",
+        "title": "Rapport d’activité du CCAS 2024 – Les colis alimentaires",
+        "publisher": "CCAS de Salles",
+        "date": null,
+        "locator": "Page imprimée 16 : bilan de la distribution gratuite, avec données comparatives de 2023."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Plouguiel",
+    "code": "22221",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune et CCAS de Plouguiel",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus",
+    "note": "Le bulletin indique que la distribution a eu lieu entre Noël et le Nouvel An, par neuf équipes d’élus et membres du CCAS. Il fait état de 148 personnes bénéficiaires, sans total distinct de colis, achetés auprès d’une biscuiterie.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/83c1c27316929532b5c47459b29b9864",
+        "title": "Bulletin municipal de Plouguiel n°36 – Colis de Noël",
+        "publisher": "Commune de Plouguiel",
+        "date": null,
+        "locator": "Le bilan de février 2021 confirme les remises de fin 2020 et précise le fournisseur alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Gluiras",
+    "code": "07096",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Gluiras",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Gluiras ne pouvant pas participer au repas annulé",
+    "note": "Le bulletin municipal confirme que les bénévoles ont commencé à remettre les colis gourmands le 15 décembre, en remplacement du repas. Il évoque 81 colis pour l’ensemble de l’opération sans donner un bilan final distinct.",
+    "sources": [
+      {
+        "url": "https://mairie-gluiras.fr/wp-content/uploads/sites/907/2021/01/BM-20-2020.12.pdf#page=8",
+        "title": "Bulletin municipal n°20 – Distribution des colis de Noël aux seniors",
+        "publisher": "Commune de Gluiras",
+        "date": null,
+        "locator": "Page 8 : le bulletin indique que les remises de colis gourmands ont commencé."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Gluiras",
+    "code": "07096",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Gluiras",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant pas participer au repas intergénérationnel",
+    "note": "Le bulletin relate la journée de Noël du samedi 22 décembre 2018 et la remise par les bénévoles du CCAS d’un colis garni aux personnes qui n’ont pas pu se déplacer. Le nombre remis n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://mairie-gluiras.fr/wp-content/uploads/sites/907/2018/02/Bulletin-N-16-avril-2019-version-WEB.pdf#page=8",
+        "title": "Bulletin municipal n°16 – Noël intergénérationnel",
+        "publisher": "Commune de Gluiras",
+        "date": null,
+        "locator": "Le retour municipal d’avril 2019 distingue le repas et les colis garnis remis aux aînés absents."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Gluiras",
+    "code": "07096",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Gluiras",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant pas se déplacer au repas",
+    "note": "Le compte rendu du Noël intergénérationnel du 16 décembre 2017 indique que le CCAS a réservé des colis garnis aux aînés absents, dont certains ont demandé de transmettre le colis à des personnes en difficulté. Le total n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://mairie-gluiras.fr/wp-content/uploads/sites/907/2018/05/BM-13-2018.05.compressed.pdf#page=7",
+        "title": "Bulletin municipal n°13 – Noël intergénérationnel",
+        "publisher": "Commune de Gluiras",
+        "date": null,
+        "locator": "Page 7 : retour sur les colis garnis des aînés et les remises à d’autres foyers à leur demande."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

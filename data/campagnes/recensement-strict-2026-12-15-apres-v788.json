@@ -1,0 +1,64 @@
+[
+  {
+    "city": "Orsan",
+    "code": "30191",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "CCAS d’Orsan",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 90,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans ne souhaitant pas ou ne pouvant pas participer au repas du 13 janvier 2024.",
+    "note": "Les bénévoles du CCAS ont distribué environ 90 colis gourmands les 4 et 5 décembre 2023, à la salle des mariages. Le bulletin mentionne notamment des biscuits préparés par la boulangerie-pâtisserie d’Orsan. Les cartes des écoliers accompagnaient les colis.",
+    "sources": [
+      {
+        "url": "https://www.orsan.fr/wp-content/uploads/2024/02/Bulletin-70-2.pdf#page=12",
+        "title": "Bulletin d’information d’Orsan n° 70, décembre 2023",
+        "publisher": "Commune d’Orsan",
+        "date": null,
+        "locator": "Page 12 imprimée et du PDF, rubrique sur la distribution aux aînés."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Rocbaron",
+    "code": "83106",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Rocbaron",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Séniors rocbaronnais qui ont choisi le colis ; le bulletin indique que les bénéficiaires avaient entre 65 et 96 ans.",
+    "note": "Le CCAS a distribué des colis de gourmandises festives le 17 décembre 2023, lors du marché de Noël. Le bulletin compte 375 bénéficiaires, sans décompte distinct des colis. Le repas du 7 décembre, auquel ont participé 120 séniors, est une opération distincte.",
+    "sources": [
+      {
+        "url": "https://mairie-rocbaron.fr/fileadmin/user_upload/Rocbaron/Bulletin_municipal/BM-2024-01-HIVER_2023-2024.pdf#page=5",
+        "title": "Vivre @ Rocbaron, hiver 2023-2024",
+        "publisher": "Commune de Rocbaron",
+        "date": null,
+        "locator": "Page 5 du PDF, « Noël pour tous »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

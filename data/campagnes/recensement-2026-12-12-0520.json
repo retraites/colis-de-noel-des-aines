@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Villemagne",
+    "code": "11428",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune de Villemagne",
+    "title": "Colis de Noël des seniors",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 74,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "Au moins 74 colis garnis ont été distribués lors de la tournée de Noël 2017 ; l’article de janvier 2018 ne donne pas de total plus précis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2018/01/05/2716032-les-seniors-ne-sont-pas-oublies.html",
+        "title": "Les seniors ne sont pas oubliés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2018-01-05",
+        "locator": "Reportage du 5 janvier 2018 sur la tournée de Noël et les aliments distribués."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Sainte-Sigolène",
+    "code": "43224",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Sainte-Sigolène",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus",
+    "note": "Le 2 décembre 2025, les aînés présents ont reçu un colis de mets festifs et un bon d’achat distinct. Le reportage donne plus de 200 participants, pas le total final des colis de la campagne.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/culture-loisirs/2025/12/05/plus-de-2oo-personnes-au-noel-des-aines",
+        "title": "Plus de 200 personnes au Noël des aînés",
+        "publisher": "Le Progrès",
+        "date": "2025-12-05",
+        "locator": "Compte rendu du 2 décembre : chaque participant a reçu un colis de mets festifs ; le bon n’est pas compté comme colis."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Béville-le-Comte",
+    "code": "28039",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Béville-le-Comte",
+    "title": "Colis gourmands des aînés absents de la sortie annuelle",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 70,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 70 ans n’ayant pas participé à la sortie du CCAS",
+    "note": "En 2015, 49 colis pour personnes seules et 21 colis pour couples ont été distribués. L’année est celle de l’action, non celle du bulletin de janvier 2016.",
+    "sources": [
+      {
+        "url": "https://bevillelecomte.com/upload/feuille/fichier/Bulletin%20JANVIER%202016_2.pdf#page=4",
+        "title": "Bulletin municipal de janvier 2016",
+        "publisher": "Commune de Béville-le-Comte",
+        "date": null,
+        "locator": "p. 4 : 49 colis individuels et 21 pour couples effectivement distribués."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Roncourt",
+    "code": "57593",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune de Roncourt",
+    "title": "Paniers gourmands des aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans ne participant pas au repas communal",
+    "note": "Le Conseil d’État atteste que la distribution annuelle de paniers gourmands a commencé en 2014. Le total de la première édition n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-10-09/517835",
+        "title": "Conseil d’État, décision n° 517835",
+        "publisher": "Conseil d’État",
+        "date": "2026-10-09",
+        "locator": "§ 3 : remises annuelles établies depuis 2014, public et organisateur identifiés."
+      }
+    ],
+    "canalRecherche": "décision publique"
+  },
+  {
+    "city": "Bonnencontre",
+    "code": "21089",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Bonnencontre",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "La rétrospective communale confirme la distribution de paniers gourmands dans les fêtes de fin d’année 2024 et mentionne des produits du terroir. Aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://www.bonnencontre.fr/static/df3fe6498c69133697bb5dd15780ef71/journal-fevrier--25-optimized.pdf#page=7",
+        "title": "Bulletin municipal de Bonnencontre, édition de mars 2025",
+        "publisher": "Commune de Bonnencontre",
+        "date": null,
+        "locator": "p. 7 : bilan de la distribution aux habitants de plus de 65 ans ; distinct de l’arbre de Noël des enfants."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

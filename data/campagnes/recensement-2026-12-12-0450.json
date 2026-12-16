@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Parbayse",
+    "code": "64442",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Parbayse",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 46,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 60 ans",
+    "note": "En décembre 2021, le CCAS a distribué 46 paniers gourmands, en remplacement du repas des aînés.",
+    "sources": [
+      {
+        "url": "https://parbayse.fr/wp-content/uploads/2022/01/Document_BULLETIN-MUNICIPAL_2022.pdf#page=22",
+        "title": "Bulletin municipal 2022, p. 21",
+        "publisher": "Commune de Parbayse",
+        "date": null,
+        "locator": "p. 21, bilan du CCAS : 46 paniers de fin d’année effectivement distribués, dont des produits alimentaires."
+      }
+    ],
+    "canalRecherche": "archives municipales"
+  },
+  {
+    "city": "Parbayse",
+    "code": "64442",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Parbayse",
+    "title": "Colis de Noël des aînés livrés à domicile",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin qui présente les vœux pour 2020 documente la livraison à domicile ; la photo montre des colis de produits alimentaires. Total non publié.",
+    "sources": [
+      {
+        "url": "https://parbayse.fr/wp-content/uploads/2021/03/BULLETIN_2019.pdf#page=14",
+        "title": "Bulletin municipal, bilan 2019, p. 13",
+        "publisher": "Commune de Parbayse",
+        "date": null,
+        "locator": "p. 13, rubrique CCAS, mention de la livraison à domicile et photo de colis contenant bocaux et bouteilles."
+      }
+    ],
+    "canalRecherche": "archives municipales"
+  },
+  {
+    "city": "Borest",
+    "code": "60087",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Borest",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 50,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan de Noël 2024 recense environ 50 colis de champagne, pâtés et sucreries préparés et distribués.",
+    "sources": [
+      {
+        "url": "https://www.borest.fr/wp-content/uploads/2025/06/GAZETTE-MARS-2025-vf.pdf#page=16",
+        "title": "La Gazette de Borest, mars 2025, p. 16",
+        "publisher": "Commune de Borest",
+        "date": null,
+        "locator": "p. 16, rubrique CCAS : une cinquantaine de colis préparés et distribués à l’occasion des fêtes 2024."
+      }
+    ],
+    "canalRecherche": "archives municipales"
+  },
+  {
+    "city": "Borest",
+    "code": "60087",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Borest",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le CCAS a livré des coffrets alimentaires en décembre 2022. Le bulletin estime à une cinquantaine les bénéficiaires, sans décompte séparé des coffrets physiques.",
+    "sources": [
+      {
+        "url": "https://www.borest.fr/wp-content/uploads/2023/05/GAZETTE-MARS-2023.pdf#page=20",
+        "title": "La Gazette de Borest, mars 2023, p. 20",
+        "publisher": "Commune de Borest",
+        "date": null,
+        "locator": "p. 20, récit rétrospectif de la livraison de coffrets de Noël comprenant notamment terrines et volaille."
+      }
+    ],
+    "canalRecherche": "archives municipales"
+  },
+  {
+    "city": "Montillot",
+    "code": "89266",
+    "dept": "89",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Montillot",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas pu participer au repas communal",
+    "note": "La commune a offert des colis gourmands confectionnés par une biscuiterie aux aînés empêchés en décembre 2022. Le bulletin mentionne 39 aînés, sans décompte séparé des colis physiques. Les cinq résidents visités en maison de retraite sont signalés séparément et ne sont pas ajoutés.",
+    "sources": [
+      {
+        "url": "https://www.montillot.fr/wp-content/uploads/2024/09/montillotois-23.pdf#page=1",
+        "title": "Le Montillotois n°23, avril 2023",
+        "publisher": "Commune de Montillot",
+        "date": null,
+        "locator": "p. 1 : paragraphe sur les colis gourmands offerts aux aînés empêchés, distinct du repas du 4 décembre."
+      }
+    ],
+    "canalRecherche": "archives municipales"
+  }
+]

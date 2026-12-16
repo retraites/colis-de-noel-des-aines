@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Pierre-les-Bois",
+    "code": "18230",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Saint-Pierre-les-Bois",
+    "title": "Colis gourmands des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 70 ans",
+    "note": "Le bulletin 2021 décrit les colis de fin d’année 2020 remis aux plus de 70 ans à la place du repas annulé. Ils comportaient des produits locaux, dont du chocolat, du vin et des gâteaux. Aucun total de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/6a34f2a3dab6eed0eec174efb75f65c7",
+        "title": "Bulletin municipal 2021, rubrique action sociale",
+        "publisher": "Commune de Saint-Pierre-les-Bois",
+        "date": "2021",
+        "locator": "Le compte rendu revient sur le repas annulé et la remise de colis de produits locaux."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Tourrettes",
+    "code": "83138",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Tourrettes",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 80 ans et plus",
+    "note": "Le bulletin municipal de 2021 atteste plus de 190 colis livrés à domicile par les élus du CCAS et la police municipale pour Noël 2020. Les photographies montrent les produits alimentaires. Les cadeaux des 75 ans et plus et les boîtes de chocolats de l’EHPAD restent distincts.",
+    "sources": [
+      {
+        "url": "https://www.mairie-tourrettes-83.fr/wp-content/uploads/2021/06/LAVOIR-46.pdf#page=8",
+        "title": "Le Lavoir n°46, p. 8",
+        "publisher": "Commune de Tourrettes",
+        "date": "2021",
+        "locator": "Le bulletin municipal de 2021 atteste plus de 190 colis livrés à domicile par les élus du CCAS et la police municipale pour Noël 2020. Les photographies montrent les produits alimentaires. Les cadeaux des 75 ans et plus et les boîtes de chocolats de l’EHPAD restent distincts."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Herbignac",
+    "code": "44072",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS d’Herbignac",
+    "title": "Colis gourmands des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 107,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés bénéficiaires du CCAS",
+    "note": "Le bilan 2024 indique 107 colis de produits locaux distribués par les élus, dont biscuits et produits des vergers. Le rapport d’activité 2025 confirme le chiffre de 2024 : 61 colis individuels et 46 pour deux personnes, distincts des bons d’achat.",
+    "sources": [
+      {
+        "url": "https://www.herbignac.com/fileadmin/Herbignac/Magazine/NUM06-web.pdf#page=14",
+        "title": "Magazine municipal n°6, p. 14 : bilan 2024 du CCAS",
+        "publisher": "Commune de Herbignac",
+        "date": "2025",
+        "locator": "Le bilan 2024 indique 107 colis de produits locaux distribués par les élus, dont biscuits et produits des vergers. Le rapport d’activité 2025 confirme le chiffre de 2024 : 61 colis individuels et 46 pour deux personnes, distincts des bons d’achat."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Pimprez",
+    "code": "60492",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "CCAS et commune de Pimprez",
+    "title": "Colis gourmands de Noël remis à domicile",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 100,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Pimprez",
+    "note": "Le 14 décembre 2024, la commune et le CCAS ont remis à domicile 52 colis individuels et 48 pour couples. La photo du colis individuel confirme la présence de pain d’épices, de chocolats et de produits salés. Les deux colis remis en maison de retraite sont distingués.",
+    "sources": [
+      {
+        "url": "https://mairiepimprez.fr/fr/rb/1233741/retrospective-des-festivites-communales",
+        "title": "Rétrospective des festivités communales, rubrique « Le colis de nos Aînés »",
+        "publisher": "Commune de Pimprez",
+        "date": null,
+        "locator": "Texte daté du samedi 14 décembre, avec détail des 100 remises à domicile et photos des colis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Esquay-Notre-Dame",
+    "code": "14249",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune d’Esquay-Notre-Dame",
+    "title": "Paniers garnis des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 68,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin 2020 atteste que 68 paniers garnis ont été distribués par des élus et des jeunes de la commune en remplacement du repas annuel.",
+    "sources": [
+      {
+        "url": "https://www.esquaynotredame.net/ad_attachment/bulletin_municipal/Bulletin-2020.pdf#page=13",
+        "title": "Bulletin municipal 2020, p. 13, rubrique Action sociale",
+        "publisher": "Commune d’Esquay-Notre-Dame",
+        "date": "2020",
+        "locator": "Bilan des actions sociales 2020 : remplacement du repas annuel par la remise de 68 paniers garnis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

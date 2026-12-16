@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Plailly",
+    "code": "60494",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS de Plailly",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plelléens de plus de 65 ans",
+    "note": "La distribution municipale a eu lieu le mercredi 4 décembre 2024 à la salle des aînés, avec des produits de La Quercynoise. Le nombre de plus de 250 se rapporte aux colis confectionnés : pas de total remis publié.",
+    "sources": [
+      {
+        "url": "https://www.plailly.fr/wp-content/uploads/2025/01/Bulletin-90-web.pdf#page=5",
+        "title": "Bulletin municipal n°90, janvier 2025, p. 5",
+        "publisher": "Commune de Plailly",
+        "date": "2025-01",
+        "locator": "Le compte rendu du CCAS décrit la distribution passée et identifie les produits."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Cénac-et-Saint-Julien",
+    "code": "24091",
+    "dept": "24",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Cénac-et-Saint-Julien",
+    "title": "Paniers gourmands des aînés en janvier 2021",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Cénac-et-Saint-Julien",
+    "note": "Les élus ont remis des paniers garnis de produits locaux aux aînés le deuxième week-end de janvier 2021, à la place du repas annuel. Le coffret offert au personnel communal en décembre 2020 constitue une autre opération ; aucun décompte des paniers destinés aux aînés.",
+    "sources": [
+      {
+        "url": "https://cenacsaintjulien.fr/wp-content/uploads/2025/11/Bulletin-2021-02.pdf#page=5",
+        "title": "Bulletin municipal février 2021, p. 5",
+        "publisher": "Commune de Cénac-et-Saint-Julien",
+        "date": "2021-02",
+        "locator": "La page relue visuellement atteste la distribution et l’origine alimentaire locale."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Dombasle-sur-Meurthe",
+    "code": "54159",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Dombasle-sur-Meurthe",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de 70 ans et plus inscrits au CCAS",
+    "note": "L’Est républicain a confirmé le 16 décembre 2024 la remise de coffrets garnis de produits locaux aux aînés inscrits. Aucun total publié dans cet article. La tournée 2026 relève d’une autre édition.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2024/12/16/un-coffret-gourmand-pour-les-seniors",
+        "title": "Un coffret gourmand pour les seniors",
+        "publisher": "L’Est républicain",
+        "date": "2024-12-16",
+        "locator": "Le récit local confirme les remises et le caractère alimentaire des produits."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Pithiviers",
+    "code": "45252",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Pithiviers",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 600,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Pithiviers âgés de 70 ans et plus",
+    "note": "Le magazine municipal de janvier–février 2025 indique que le CCAS a offert 600 paniers gourmands aux aînés de la ville à l’occasion de Noël 2024. Le bilan et la photographie documentent la distribution.",
+    "sources": [
+      {
+        "url": "https://www.pithiviers.fr/wp-content/uploads/2024/12/PITHIVIERS-MAGAZINE-107.pdf#page=4",
+        "title": "Pithiviers Magazine n°107, janvier–février 2025, p. 4",
+        "publisher": "Ville de Pithiviers",
+        "date": "2025-01",
+        "locator": "Le bilan distingue explicitement le total des paniers offerts."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Pithiviers",
+    "code": "45252",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Pithiviers",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 670,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus",
+    "note": "Le magazine municipal de janvier–février 2022 fait état de 670 paniers gourmands offerts aux aînés à Noël 2021. Ne pas confondre avec les cadeaux des bacheliers présentés à côté.",
+    "sources": [
+      {
+        "url": "https://www.pithiviers.fr/wp-content/uploads/2022/02/Pithiviers-magazine-janvier-fevrier-2022.pdf#page=8",
+        "title": "Pithiviers Magazine, janvier–février 2022, p. 8",
+        "publisher": "Ville de Pithiviers",
+        "date": "2022-01",
+        "locator": "Le bilan municipal et la photo attestent les remises et le nombre de paniers offerts."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

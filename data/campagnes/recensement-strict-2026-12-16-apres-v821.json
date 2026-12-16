@@ -1,0 +1,102 @@
+[
+  {
+    "city": "Saint-Pierre-du-Mont",
+    "code": "40281",
+    "dept": "40",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Saint-Pierre-du-Mont",
+    "title": "Coffrets gourmands de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 70 ans et plus.",
+    "note": "Le magazine municipal confirme plus de 1 000 coffrets gourmands distribués entre le 5 et le 14 janvier 2022 pour la campagne de Noël 2021. Les élus les ont aussi portés aux personnes isolées ou empêchées. Le total exact et la composition détaillée ne sont pas publiés.",
+    "sources": [
+      {
+        "url": "https://saintpierredumont.fr/magazine-municipal?file=files%2Fcto_layout%2Fpdf%2Fma-ville%2Fmagazine-municipal%2Fau-coeur-de-saint-pierre-25.pdf#page=9",
+        "title": "Au cœur de Saint-Pierre n° 25, Noël se cache aussi dans les coffrets",
+        "publisher": "Commune de Saint-Pierre-du-Mont",
+        "date": null,
+        "locator": "Janvier 2022, pages 5 et 9."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Darnétal",
+    "code": "76212",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune de Darnétal",
+    "title": "Coffrets alimentaires de Noël remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Darnétal.",
+    "note": "Le reportage photographique de la ville, classé en décembre 2024, montre la remise des coffrets de Noël aux aînés. La photo du coffret ouvert montre des produits alimentaires, dont une bouteille et une boîte de confiseries ; les images de remise montrent les mêmes coffrets. Jour exact, âge minimal et quantité non publiés.",
+    "sources": [
+      {
+        "url": "https://www.mairie-darnetal.fr/galerie-photos-2/distribution-colis-seniors/",
+        "title": "Distribution colis seniors",
+        "publisher": "Ville de Darnétal",
+        "date": null,
+        "locator": "Galerie municipale classée en décembre 2024, photos de la distribution des colis de Noël."
+      },
+      {
+        "url": "https://www.mairie-darnetal.fr/wp-content/uploads/2024/12/COLIS-DE-NOEL-SENIORS-min-1024x683.jpg",
+        "title": "Colis de Noël des seniors, coffret ouvert",
+        "publisher": "Ville de Darnétal",
+        "date": null,
+        "locator": "Photographie d’origine dans la galerie de décembre 2024, uniquement le coffret."
+      }
+    ],
+    "canalRecherche": "photographies municipales"
+  },
+  {
+    "city": "Saillant",
+    "code": "63309",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saillant",
+    "title": "Colis de Noël chocolatés remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Saillant, y compris des résidents en maison de retraite.",
+    "note": "Le bulletin municipal 2024 confirme que les aînés ont reçu des colis à Noël 2023, avec des chocolats, des pâtes de fruits et d’autres gourmandises achetées au commerce local. Les catégories de bénéficiaires sont décrites, mais le nombre exact de colis remis et le jour de remise ne sont pas donnés.",
+    "sources": [
+      {
+        "url": "https://www.saillant63.fr/userfile/fichier-telechargement/1722840504-bm-24---version-05.08.24.pdf#page=30",
+        "title": "Bulletin municipal de Saillant 2024, Colis de Noël",
+        "publisher": "Commune de Saillant",
+        "date": null,
+        "locator": "Page 30, Vie municipale."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

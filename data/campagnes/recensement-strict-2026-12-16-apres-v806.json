@@ -1,0 +1,95 @@
+[
+  {
+    "city": "Le Quesnoy",
+    "code": "59481",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune du Quesnoy, avec la commission des aînés et les conseillers de quartier",
+    "title": "Colis de Noël de la municipalité remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du Quesnoy de 70 ans et plus.",
+    "note": "Le 16 décembre 2023, des élus et conseillers de quartier ont porté des colis de Noël à domicile. Les colis étaient confectionnés à partir de produits des commerces locaux, dont du boudin blanc et des coquilles. Le bulletin annonce 650 colis confectionnés, sans donner le nombre remis. Les visites en EHPAD sont décrites à part.",
+    "sources": [
+      {
+        "url": "https://lequesnoy.fr/wp-content/uploads/2025/04/BM17-2023-12-27-bd.pdf#page=39",
+        "title": "Le Quesnoy Notre Ville n°17, décembre 2023",
+        "publisher": "Commune du Quesnoy",
+        "date": null,
+        "locator": "Page imprimée et PDF 39, « Distribution des colis de Noël », texte et photographies."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Moigny-sur-École",
+    "code": "91408",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Centre communal d’action sociale de Moigny-sur-École",
+    "title": "Colis gourmands de Noël du CCAS remis aux aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Moigny-sur-École ; âge minimum non indiqué.",
+    "note": "Le bulletin de janvier 2016 illustre la tournée du Père Noël du CCAS de fin décembre auprès des aînés. Le texte décrit des produits à déguster, et les photographies de la remise montrent des colis ouverts avec des produits alimentaires. Les marque-pages réalisés par les écoliers accompagnaient les colis. Aucun nombre ni date précise n’est donné.",
+    "sources": [
+      {
+        "url": "https://www.moigny-sur-ecole.com/wp-content/uploads/2021/03/Bulletin-municipal-41.pdf#page=24",
+        "title": "Bulletin d’informations municipales n°41, janvier 2016",
+        "publisher": "Commune de Moigny-sur-École",
+        "date": null,
+        "locator": "Page imprimée et PDF 24, rubrique CCAS, tournée du Père Noël."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Larmor-Plage",
+    "code": "56107",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "Commune et Centre communal d’action sociale de Larmor-Plage",
+    "title": "Colis de Noël de spécialités bretonnes remis aux aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Larmor-Plage âgés de plus de 70 ans.",
+    "note": "À Noël 2016, la municipalité a offert aux aînés un assortiment de spécialités bretonnes composé par le CCAS. Le bulletin du début de 2017 parle de près de 1 000 bénéficiaires, sans préciser le nombre de colis. Le repas des aînés, la galette et l’aide alimentaire aux familles sont des actions distinctes.",
+    "sources": [
+      {
+        "url": "https://www.larmor-plage.bzh/medias/2019/04/MAG_28.pdf#page=18",
+        "title": "Magazine de Larmor-Plage n°28, février à mai 2017",
+        "publisher": "Commune de Larmor-Plage",
+        "date": null,
+        "locator": "Page imprimée et PDF 18, « Solidarité municipale et chaîne d’entraide », premier paragraphe."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Flaviac",
+    "code": "07090",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Flaviac",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La mairie revient sur les colis garnis de mets gourmands remis pour Noël à la place du repas de l’âge d’or. Aucun nombre de colis indiqué.",
+    "sources": [
+      {
+        "url": "https://www.flaviac.fr/wp-content/uploads/2024/07/flaviac-bulletin-2023.pdf#page=24",
+        "title": "Bulletin municipal de Flaviac 2023, Noël des seniors, p. 24",
+        "publisher": "Commune de Flaviac",
+        "date": null,
+        "locator": "Le bulletin rétrospectif distingue le repas et la remise de colis garnis ; une photographie accompagne le bilan."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Oullins-Pierre-Bénite",
+    "code": "69149",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de l’ancienne commune d’Oullins",
+    "title": "Colis gourmands de Noël des aînés d’Oullins",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1130,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Oullinois de plus de 80 ans",
+    "note": "Le CCAS de l’ancienne commune d’Oullins a distribué 1 130 colis en décembre 2021. Les ballotins remis dans deux maisons de retraite sont cités à part. Cette opération historique ne couvre pas Pierre-Bénite.",
+    "sources": [
+      {
+        "url": "https://www.oullins.fr/fileadmin/documents/Publications/Publications_municipales/profil_mag/Profilmag-244-web.pdf#page=5",
+        "title": "Profil Magazine d’Oullins n°244, janvier 2022, p. 5",
+        "publisher": "Ancienne commune d’Oullins",
+        "date": null,
+        "locator": "Le bulletin confirme le nombre de colis distribués par le CCAS et détaille terrine, cassolette, truffes et papillotes."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Avermes",
+    "code": "03013",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS d’Avermes",
+    "title": "Colis gourmands des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 100,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Avermois de 80 ans et plus qui ne pouvaient assister au repas",
+    "note": "Le CCAS a livré à domicile environ 100 colis de produits locaux. Le repas constitue une opération séparée.",
+    "sources": [
+      {
+        "url": "https://www.avermes.fr/media/attachments/2025/01/03/bat-11---avermes-ensemble_-janvier-2024-final_compressed.pdf#page=6",
+        "title": "Avermes Ensemble, janvier 2025, p. 6",
+        "publisher": "Commune d’Avermes",
+        "date": null,
+        "locator": "Le bulletin indique les colis de l’entreprise Esprit Gourmet livrés par les administrateurs du CCAS dans son retour sur les événements de 2024."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Châteaumeillant",
+    "code": "18057",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Châteaumeillant",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 100,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 85 ans inscrites sur la liste électorale",
+    "note": "Une centaine de colis avec du vin et les éléments d’un repas de fête ont été remis fin 2024. Les cadeaux en EHPAD sont distincts.",
+    "sources": [
+      {
+        "url": "https://chateaumeillant.fr/wp-content/uploads/2025/03/Bulletin-ChateaumeillantWEB_-de-2024_BD-CORRIGE.pdf#page=11",
+        "title": "Bulletin municipal de Châteaumeillant, bilan 2024, p. 11",
+        "publisher": "Commune de Châteaumeillant",
+        "date": null,
+        "locator": "Le bilan du CCAS date explicitement la distribution de fin 2024 et donne un total approximatif de colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Châteaumeillant",
+    "code": "18057",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Châteaumeillant",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 100,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés bénéficiaires de la tournée à domicile",
+    "note": "Le CCAS a distribué à domicile une centaine de colis contenant des victuailles et une bouteille de vin. Un livre accompagnait les colis. Les cadeaux en EHPAD sont distincts.",
+    "sources": [
+      {
+        "url": "https://chateaumeillant.fr/wp-content/uploads/2026/03/Bulletin-Chateaumeillant_-de-2025.pdf#page=14",
+        "title": "Bulletin de Châteaumeillant n°39, bilan 2025, p. 14",
+        "publisher": "Commune de Châteaumeillant",
+        "date": null,
+        "locator": "Le bilan annuel du CCAS raconte la distribution à domicile et décrit le contenu. Le repas annuel n’est pas compté dans les colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

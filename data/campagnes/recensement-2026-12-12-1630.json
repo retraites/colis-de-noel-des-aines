@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Montesquieu-Volvestre",
+    "code": "31375",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Montesquieu-Volvestre",
+    "title": "Colis de friandises de Noël des aînés",
+    "year": 2010,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Montesquieu-Volvestre empêchés pour raisons de santé",
+    "note": "Les agents municipaux ont livré des colis de friandises le matin du goûter aux aînés ne pouvant venir. L’article indique environ 200 personnes, pas un décompte distinct de colis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2010/12/22/975498-montesquieu-volvestre-gouters-de-noel-servis-a-nos-aines.html",
+        "title": "Goûters de Noël servis à nos aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2010-12-22",
+        "locator": "Le reportage relate les livraisons à domicile, distinctes du goûter collectif."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Boulogne-sur-Gesse",
+    "code": "31080",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Boulogne-sur-Gesse",
+    "title": "Colis de Noël des aînés de Boulogne-sur-Gesse",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Boulogne-sur-Gesse de plus de 80 ans",
+    "note": "Le reportage confirme les livraisons à domicile de colis composés de produits des commerces locaux. Le titre mentionne 65 tandis que le texte en indique 165. Quantité non renseignée jusqu’à recoupement.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2020/12/25/65-colis-pour-le-noel-des-aines-9277535.php",
+        "title": "65 colis pour le Noël des aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2020-12-25",
+        "locator": "Le corps du reportage atteste la distribution et l’origine des produits ; nombres contradictoires."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Fontaines",
+    "code": "71202",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS de Fontaines (Saône-et-Loire)",
+    "title": "Colis de Noël des aînés de Fontaines",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 169,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Fontaines",
+    "note": "Le bulletin municipal de janvier 2025 indique que le CCAS, les bénévoles et les élus ont distribué 169 colis de produits locaux le 15 décembre 2024.",
+    "sources": [
+      {
+        "url": "https://www.fontainesenbourgogne.fr/static/c6eb7038e919816c3070920e4e019057/fontaines-en-com121-250122.pdf#page=2",
+        "title": "Fontaines en com’ n°121, janvier 2025",
+        "publisher": "Commune de Fontaines",
+        "date": null,
+        "locator": "Page 2 : retour sur la distribution du 15 décembre."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Fragnes-La Loyère",
+    "code": "71204",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Fragnes-La Loyère",
+    "title": "Colis-repas de Noël des aînés de Fragnes-La Loyère",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 58,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans n’ayant pas participé au repas",
+    "note": "Le bulletin confirme la distribution de 58 colis le 10 décembre 2022. Ces colis permettent de préparer un petit repas de Noël. Les huit colis solidaires distribués séparément ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.fragneslaloyere.fr/static/29bb61085fe98c2f71d988bc9634863c/fragnes-la-loyere-tu-23.pdf#page=6",
+        "title": "Trait d’union n°23, rubrique CCAS",
+        "publisher": "Commune de Fragnes-La Loyère",
+        "date": null,
+        "locator": "Page 6 du PDF (p.10 imprimée) : le dossier distingue les actions."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Fragnes-La Loyère",
+    "code": "71204",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Fragnes-La Loyère",
+    "title": "Colis de Noël des aînés de Fragnes-La Loyère",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans n’ayant pas participé au repas",
+    "note": "Remises du 11 décembre 2021 par les élus, le CCAS et les jeunes. Le bulletin identifie le spécialiste des coffrets alimentaires Larédy et 39 coffrets solo et 32 duo confectionnés. Le total de remises n’est pas précisé séparément.",
+    "sources": [
+      {
+        "url": "https://www.fragneslaloyere.fr/static/f681fa6370db336b1ee61de835b9ba41/trait-dunion--22-web-leger.pdf#page=5",
+        "title": "Trait d’union n°22, rubrique CCAS",
+        "publisher": "Commune de Fragnes-La Loyère",
+        "date": null,
+        "locator": "Page 5 du PDF, remise des colis, distincte du Noël solidaire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

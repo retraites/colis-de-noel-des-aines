@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Villerville",
+    "code": "14755",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "CCAS et commune de Villerville",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Villerville",
+    "note": "Les conseillers municipaux ont remis un colis gourmand pendant la tournée du CCAS de Noël 2015. Le bulletin ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://www.villerville.info/medias/files/2016-01-news.pdf#page=10",
+        "title": "Villerville News n°3, hiver 2015–2016, p. 10",
+        "publisher": "Commune de Villerville",
+        "date": "2016-01",
+        "locator": "Bilan municipal : tournée terminée et nature gourmande explicite."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Villerville",
+    "code": "14755",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune de Villerville",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 185,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Villerville",
+    "note": "185 paniers gourmands ont été remis en décembre 2020 pendant la tournée des élus. Le bulletin montre les conserves et les gourmandises du panier.",
+    "sources": [
+      {
+        "url": "https://www.villerville.info/medias/files/bulletin-3-janvier-mars.pdf#page=5",
+        "title": "14113.com, bulletin municipal janvier–mars 2021, p. 5",
+        "publisher": "Commune de Villerville",
+        "date": "2021",
+        "locator": "Compte rendu municipal chiffré et photographie du panier contenant des denrées."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Soustons",
+    "code": "40310",
+    "dept": "40",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Soustons",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans de Soustons",
+    "note": "Le CCAS a livré à domicile des colis gourmands en remplacement du repas collectif. Le bulletin indique 325 seniors déjà servis, pas un nombre distinct de colis ni un bilan final. Les invitations au restaurant sont une autre formule.",
+    "sources": [
+      {
+        "url": "https://www.mairie-soustons.fr/fileadmin/mediatheque/MA_VILLE/ANNEXES_ELEMENTS_PHOTOS_ET_PDF_MA_VILLE/BULLETIN_1_JANVIER_2021.pdf#page=13",
+        "title": "Soustons Infos, janvier 2021, p. 13",
+        "publisher": "Ville de Soustons",
+        "date": "2021-01",
+        "locator": "Bilan communal : les seniors avaient déjà reçu le colis gourmand."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lherm",
+    "code": "31299",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS et commune de Lherm",
+    "title": "Colis gourmands d’hiver des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans de Lherm",
+    "note": "Le CCAS et les élus ont remis des gâteaux et des chocolats au début de 2022, à la place du goûter annulé. Le bulletin cite 240 personnes rencontrées, et non un total distinct de colis.",
+    "sources": [
+      {
+        "url": "https://www.mairie-lherm.fr/media/data/journal/documents/fichier-29.pdf#page=8",
+        "title": "Bulletin municipal de Lherm, début 2022, p. 8",
+        "publisher": "Commune de Lherm",
+        "date": "2022",
+        "locator": "L’éditorial date les remises ; le compte rendu du CCAS décrit le contenu et la distribution."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lherm",
+    "code": "31299",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS et commune de Lherm",
+    "title": "Colis gourmands de janvier aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus de Lherm",
+    "note": "Le CCAS et les élus ont fait une distribution à domicile en janvier : confitures, miel, biscuits et galettes du territoire. Le bulletin indique 280 colis prévus ; le site mentionne plus de 300 personnes rencontrées, ni l’un ni l’autre n’est un total vérifié de colis remis.",
+    "sources": [
+      {
+        "url": "https://www.mairie-lherm.fr/vivre-a-lherm/detail-actualite/1520/",
+        "title": "Distribution d’un colis gourmand aux aînés, 19 janvier 2024",
+        "publisher": "Commune de Lherm",
+        "date": "2024-01-19",
+        "locator": "Compte rendu municipal postérieur à la tournée et détail des produits."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

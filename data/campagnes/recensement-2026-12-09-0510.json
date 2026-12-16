@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Saint-Paul",
+    "code": "97415",
+    "dept": "974",
+    "region": "La Réunion",
+    "org": "CCAS de Saint-Paul (La Réunion)",
+    "title": "Colis alimentaires remis à l’îlet Les Lataniers",
+    "year": 2025,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 30,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles de l’îlet Les Lataniers, à Mafate.",
+    "note": "Le CCAS a distribué 30 colis le 16 avril 2025, lors d’une permanence sociale. Les distributions de Noël 2024 dans d’autres îlets sont distinctes.",
+    "sources": [
+      {
+        "url": "https://www.mairie-saintpaul.re/permanence-sociale-decentralisee-a-lilet-des-lataniers-la-solidarite-en-action-au-coeur-de-mafate/",
+        "title": "Permanence sociale décentralisée à l’îlet des Lataniers",
+        "publisher": "Ville de Saint-Paul",
+        "date": "2025-05-27",
+        "locator": "Le site municipal indique que 30 colis alimentaires ont été distribués lors de la permanence du 16 avril."
+      }
+    ],
+    "canalRecherche": "Site communal"
+  },
+  {
+    "city": "Saint-Paul",
+    "code": "97415",
+    "dept": "974",
+    "region": "La Réunion",
+    "org": "CCAS de Saint-Paul (La Réunion)",
+    "title": "Colis alimentaires livrés à l’îlet Les Lataniers",
+    "year": 2026,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 26,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de l’îlet Les Lataniers, à Mafate.",
+    "note": "L’opération du 2 mars 2026 est distincte de celle d’avril 2025.",
+    "sources": [
+      {
+        "url": "https://www.mairie-saintpaul.re/solidarite-le-ccas-poursuit-ses-actions-daide-alimentaire-a-mafate/",
+        "title": "Solidarité : le CCAS poursuit ses actions d’aide alimentaire à Mafate",
+        "publisher": "Ville de Saint-Paul",
+        "date": "2026-03-05",
+        "locator": "La ville confirme que le CCAS a livré 26 colis alimentaires le 2 mars 2026."
+      }
+    ],
+    "canalRecherche": "Site communal"
+  },
+  {
+    "city": "Lacroix-Saint-Ouen",
+    "code": "60338",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Ville de Lacroix-Saint-Ouen et CCAS",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 600,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus, seuls ou en couple.",
+    "note": "Le bulletin de janvier 2025 indique près de 600 colis remis à Noël 2024. Les remises ont eu lieu sur trois jours, avec des visites pour les personnes empêchées.",
+    "sources": [
+      {
+        "url": "https://www.ville-lacroixsaintouen.fr/iso_album/lcso_lemag_janv25_def_0701_web.pdf#page=6",
+        "title": "La Croix Saint Ouen Le Mag’, janvier 2025, p. 6",
+        "publisher": "Ville de Lacroix-Saint-Ouen",
+        "date": "2025-01",
+        "locator": "Le bulletin communal relate les remises de colis gourmands et estime le total à près de 600."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Paul-de-Varces",
+    "code": "38436",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Paul-de-Varces",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 304,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans.",
+    "note": "Le bulletin compte les remises lors du rendez-vous du 1er décembre au Ruban, lors des permanences et à domicile.",
+    "sources": [
+      {
+        "url": "https://www.saintpauldevarces.fr/uploads/5432/spv24-web.pdf#page=8",
+        "title": "Au cœur de Saint-Paul n° 24, p. 8",
+        "publisher": "Ville de Saint-Paul-de-Varces",
+        "date": "2025-01",
+        "locator": "Le bulletin municipal confirme 304 colis gourmands remis pour les fêtes 2024."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

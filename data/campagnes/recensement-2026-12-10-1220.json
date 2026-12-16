@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Gruissan",
+    "code": "11170",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "CCAS de Gruissan",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 800,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Gruissan ne participant pas au repas du CCAS.",
+    "note": "Le bilan de Noël 2025 dénombre 800 colis gourmands offerts aux seniors n’ayant pas participé au repas.",
+    "sources": [
+      {
+        "url": "https://ville-gruissan.fr/wp-content/uploads/2026/01/Grussanot_236_web.pdf#page=6",
+        "title": "Grussanòt n°236, janvier 2026",
+        "publisher": "Ville de Gruissan",
+        "date": null,
+        "locator": "Page 6, Gruissan en fête, Les seniors avec le CCAS"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Roumégoux",
+    "code": "15166",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Roumégoux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 25,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 75 ans de la commune, y compris les résidents en EHPAD.",
+    "note": "Le CCAS indique 25 colis distribués lors de la tournée qui a commencé le 14 décembre 2024. Le bulletin cite notamment cassoulet, confit de canard, bonbons au miel et gâteaux, sans ventilation par lieu de remise.",
+    "sources": [
+      {
+        "url": "https://www.roumegoux.fr/userfile/fichier-telechargement/1742826246-ROUMECHO2025.pdf#page=6",
+        "title": "Roumécho 2025",
+        "publisher": "Commune de Roumégoux",
+        "date": null,
+        "locator": "Page 6, Le CCAS de Roumégoux"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Buzançais",
+    "code": "36031",
+    "dept": "36",
+    "region": "Centre-Val de Loire",
+    "org": "Ville et CCAS de Buzançais",
+    "title": "Colis gourmands des fêtes de fin d’année",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 800,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de plus de 72 ans.",
+    "note": "Le magazine d’avril 2025 revient sur les fêtes de fin d’année 2024 et fait état de près de 800 colis gourmands et festifs remis par les élus et le CCAS.",
+    "sources": [
+      {
+        "url": "https://www.buzancais.fr/wp-content/uploads/2025/04/LE-MAGAZINE-DE-BUZANCAIS-04-2025-web.pdf#page=4",
+        "title": "Le Magazine de Buzançais, avril 2025",
+        "publisher": "Ville de Buzançais",
+        "date": null,
+        "locator": "Page 4, Retour en images, Colis de Noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Fronton",
+    "code": "31202",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Ville et CCAS de Fronton",
+    "title": "Colis de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Frontonnais de plus de 70 ans qui ne participent pas au repas des seniors.",
+    "note": "Le 5 décembre, les élus ont remis des colis comprenant miel et pain d’épices. L’article indique près de 230 personnes présentes, sans décompte distinct des colis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2026/12/08/les-seniors-a-lhonneur-au-preau-13691714.php",
+        "title": "Les seniors à l’honneur au préau",
+        "publisher": "La Dépêche du Midi",
+        "date": "2026-12-08",
+        "locator": "Compte rendu de la matinée du 5 décembre et détail du colis"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Saint-Denis-sur-Loire",
+    "code": "41206",
+    "dept": "41",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Saint-Denis-sur-Loire",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans de la commune.",
+    "note": "Le bulletin 2023 revient sur les fêtes de fin d’année 2022 et présente le colis de produits locaux distribué à la place du repas. Il ne précise pas le nombre remis.",
+    "sources": [
+      {
+        "url": "https://www.saintdenissurloire.fr/mod_turbolead/upload/file/BULLETIN%20MUNICIPAL/Saint%20DENIS%20bulletin%202023.pdf#page=11",
+        "title": "Bulletin municipal de Saint-Denis-sur-Loire 2023",
+        "publisher": "Commune de Saint-Denis-sur-Loire",
+        "date": null,
+        "locator": "Page 11, Les commissions communales"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

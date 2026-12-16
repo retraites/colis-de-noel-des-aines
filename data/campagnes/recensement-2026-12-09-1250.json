@@ -1,0 +1,157 @@
+[
+  {
+    "city": "La Turbie",
+    "code": "06150",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de La Turbie, avec la Croix-Rouge monégasque",
+    "title": "Colis gourmands de la Fête nationale monégasque",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 50,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés et personnes en difficulté de La Turbie",
+    "note": "Le bulletin municipal de l’hiver 2014–2015 rapporte que la Croix-Rouge monégasque a fourni 50 colis gourmands et que le CCAS en a assuré la distribution à La Turbie pour la Fête nationale de novembre 2014. Campagne distincte du Noël communal.",
+    "sources": [
+      {
+        "url": "https://ville-la-turbie.fr/wp-content/uploads/2022/06/LaTurbieinfos-68.pdf#page=21",
+        "title": "La Turbie Infos n° 68, hiver 2014–2015",
+        "publisher": "Commune de La Turbie",
+        "date": null,
+        "locator": "Page 21, « 50 colis gourmands offerts », remise par les membres du CCAS."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Domagné",
+    "code": "35096",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "CCAS de Domagné",
+    "title": "Colis gourmands de Noël en maison de retraite",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 21,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Domagné et Chaumeré résidant en maison de retraite",
+    "note": "Le bulletin municipal de décembre 2015 confirme la remise de 21 colis de chocolats et petits gâteaux aux résidents visités par les membres du CCAS.",
+    "sources": [
+      {
+        "url": "https://fr.slideshare.net/slideshow/bulletin-municipal-domagne-dcembre-2015/56520537",
+        "title": "Bulletin municipal de Domagné, décembre 2015",
+        "publisher": "Commune de Domagné",
+        "date": null,
+        "locator": "Page 24, rubrique « 21 colis de Noël distribués », détail de la remise et des denrées."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "La Turbie",
+    "code": "06150",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de La Turbie, avec la Croix-Rouge monégasque",
+    "title": "Colis-repas de la Fête nationale monégasque",
+    "year": 2013,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 50,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées et personnes en difficulté de La Turbie",
+    "note": "Le bulletin municipal de l’hiver 2013–2014 relate la distribution par le CCAS, dans la salle du conseil, des cinquante colis-repas offerts à l’occasion de la Fête nationale monégasque de novembre 2013.",
+    "sources": [
+      {
+        "url": "https://ville-la-turbie.fr/wp-content/uploads/2022/06/LaTurbieinfos-66.pdf#page=20",
+        "title": "La Turbie Infos n° 66, hiver 2013–2014",
+        "publisher": "Commune de La Turbie",
+        "date": null,
+        "locator": "Page 20, rubrique sur les 50 colis-repas, qui indique la distribution par le CCAS."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Le Mas-de-Tence",
+    "code": "43129",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS du Mas-de-Tence",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin de janvier 2021 relate les remises de colis gourmands des fêtes 2020 et montre séparément les produits des paniers. Les chèques T’CAP cités dans la même rubrique ne sont pas comptés. Pas de total dans le bulletin.",
+    "sources": [
+      {
+        "url": "https://www.cc-hautlignon.fr/wp-content/uploads/2021/01/Journal-du-Mas-Janv-2021.pdf#page=1",
+        "title": "Journal du Mas n° 2, janvier 2021",
+        "publisher": "Commune du Mas-de-Tence",
+        "date": null,
+        "locator": "Rubrique « Colis de Noël et chèques T’CAP », colis de Noël remis aux aînés."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "La Limouzinière",
+    "code": "44083",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Commune et CCAS de La Limouzinière",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 127,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "Le bulletin municipal de janvier 2021 indique que 127 coffrets de produits du territoire de Grand Lieu ont été remis par les agents communaux du 21 au 23 décembre 2020. Une remise à la résidence de Ker Maria a suivi sans total distinct ; elle n’est pas ajoutée au chiffre.",
+    "sources": [
+      {
+        "url": "https://www.mairie-la-limouziniere.com/wp-content/uploads/2021/01/JANVIER-2021.pdf#page=7",
+        "title": "Bulletin municipal de La Limouzinière, janvier 2021",
+        "publisher": "Commune de La Limouzinière",
+        "date": null,
+        "locator": "Page 7, rubrique « Colis de Noël », 127 coffrets distribués du 21 au 23 décembre."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

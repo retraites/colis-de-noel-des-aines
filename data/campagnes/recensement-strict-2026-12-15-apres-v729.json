@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Valdampierre",
+    "code": "60652",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Commune de Valdampierre",
+    "title": "Paniers garnis de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Pour Noël 2021, les élus ont distribué aux aînés des paniers garnis de produits locaux et une bouteille de champagne. Nombre et date exacte non indiqués.",
+    "sources": [
+      {
+        "url": "https://www.valdampierre.fr/wp-content/uploads/2022/03/le-ptit-val-2022-01.pdf#page=3",
+        "title": "Le p’tit Val n° 2022/01, mars 2022",
+        "publisher": "Commune de Valdampierre",
+        "date": null,
+        "locator": "PDF p. 3, « Fête de Noël à Valdampierre »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Fontenay-Saint-Père",
+    "code": "78246",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune de Fontenay-Saint-Père",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Remise de colis alimentaires aux aînés le 17 décembre 2021. Le bulletin indique 87 bénéficiaires sans préciser le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.fontenay-saint-pere.fr/wp-content/uploads/2024/11/Fontenay-Saint-Pere-BMO-51-Pour-site-modifie.pdf#page=10",
+        "title": "Au fil des jours n° 51, janvier 2022",
+        "publisher": "Commune de Fontenay-Saint-Père",
+        "date": null,
+        "locator": "PDF p. 10–11."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Callas",
+    "code": "83028",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Callas",
+    "title": "Coffrets gourmands de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bulletin municipal de l’hiver 2022 atteste la remise des coffrets alimentaires de Noël 2021. Nombre non indiqué.",
+    "sources": [
+      {
+        "url": "https://callas.fr/wp-content/uploads/2022/02/Maquette-LPC16-vf-web-version.pdf#page=25",
+        "title": "Le Petit Callassien n° 16, hiver 2022",
+        "publisher": "Commune de Callas",
+        "date": null,
+        "locator": "PDF p. 25, bilan de la remise et photo du coffret gourmand."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Bucey-en-Othe",
+    "code": "10066",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "Commune de Bucey-en-Othe",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bulletin de janvier 2017 rend compte de la remise de Noël 2016, avec foie gras et produits du terroir.",
+    "sources": [
+      {
+        "url": "https://www.buceyenothe.fr/wa_files/EDITO_20JANVIER_202017.pdf#page=12",
+        "title": "Le petit journal de Bucey-en-Othe, janvier 2017",
+        "publisher": "Commune de Bucey-en-Othe",
+        "date": null,
+        "locator": "PDF p. 12, « Distribution des colis aux aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Bucey-en-Othe",
+    "code": "10066",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "Commune de Bucey-en-Othe",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bilan de mars 2023 rend compte de la remise de la fin de l’année 2022. Le colis contenait des mets.",
+    "sources": [
+      {
+        "url": "https://buceyenothe.fr/wa_files/edito-mars-2023.pdf#page=4",
+        "title": "Édito municipal n° 19, mars 2023",
+        "publisher": "Commune de Bucey-en-Othe",
+        "date": null,
+        "locator": "PDF p. 4, « Le colis de Noël »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

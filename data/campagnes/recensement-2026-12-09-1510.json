@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Bailly-Romainvilliers",
+    "code": "77018",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Bailly-Romainvilliers",
+    "title": "Paniers garnis de fin d’année",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Bailly-Romainvilliers",
+    "note": "Le magazine municipal de janvier 2026 relate la remise de paniers garnis à la Maison du Père Noël à la fin de 2025. Aucun décompte publié.",
+    "sources": [
+      {
+        "url": "https://www.bailly-romainvilliers.fr/wp-content/uploads/2026/01/WEB-BAILLY-MAG-54-Janv.-2025.pdf#page=18",
+        "title": "Bailly Mag n° 54, janvier 2026",
+        "publisher": "Commune de Bailly-Romainvilliers",
+        "date": "2026-01",
+        "locator": "Page 18 : distribution et remise de paniers garnis aux seniors."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Bailly-Romainvilliers",
+    "code": "77018",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Bailly-Romainvilliers",
+    "title": "Paniers gourmands de fin d’année",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Bailly-Romainvilliers",
+    "note": "Lors de la séance du 31 mars 2025, le conseil municipal a indiqué que les chèques seniors avaient été remplacés depuis les fêtes de fin d’année par des paniers gourmands ou, selon la saison, des chocolats artisanaux. Le compte rendu mentionne l’accueil positif des aînés, sans décompte.",
+    "sources": [
+      {
+        "url": "https://www.bailly-romainvilliers.fr/wp-content/uploads/2025/10/CR-31-03-2025.pdf#page=26",
+        "title": "Conseil municipal du 31 mars 2025",
+        "publisher": "Commune de Bailly-Romainvilliers",
+        "date": "2025-03-31",
+        "locator": "Page 26 : bilan du remplacement effectif des chèques par des présents alimentaires à compter de fin 2024."
+      }
+    ],
+    "canalRecherche": "Compte rendu municipal"
+  },
+  {
+    "city": "Saint-Colomban-des-Villards",
+    "code": "73230",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Colomban-des-Villards",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 73,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le maire a comptabilisé 73 colis distribués en 2025 lors du bilan de l’année. Le programme communal de décembre décrit les coffrets de produits du terroir, choisis par le CCAS et assemblés à l’Épicerie des Villards.",
+    "sources": [
+      {
+        "url": "https://lepetitvillarin.fr/voeux-municipaux-a-saint-colomban-des-villards-pierre-yves-bonnivard-le-retablissement-de-la-liaison-sybelles-nest-plus-possible/",
+        "title": "Vœux municipaux à Saint-Colomban-des-Villards",
+        "publisher": "Le Petit Villarin",
+        "date": "2026-01",
+        "locator": "Bilan 2025 : 73 colis distribués. Composition précisée par la commune : https://www.st-colomban-des-villards.fr/actualites/757102"
+      }
+    ],
+    "canalRecherche": "Presse locale et site municipal"
+  },
+  {
+    "city": "Sault",
+    "code": "84123",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Sault",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du bourg et résidents de l’hôpital, notamment",
+    "note": "Au 18 décembre 2024, les aînés du centre-bourg et les résidents de l’hôpital avaient déjà reçu leur colis. La distribution se poursuivait ; aucun total final n’est indiqué. Les colis contenaient notamment de la crème de marron locale et des chocolats.",
+    "sources": [
+      {
+        "url": "https://mairie-sault-84.fr/wp-content/uploads/2025/04/PV-CM-27032025.pdf#page=8",
+        "title": "Conseil municipal de Sault du 18 décembre 2024",
+        "publisher": "Commune de Sault",
+        "date": "2024-12-18",
+        "locator": "Page 8 du fichier : remises déjà effectuées et composition des colis."
+      }
+    ],
+    "canalRecherche": "Compte rendu municipal"
+  },
+  {
+    "city": "Koungou",
+    "code": "97610",
+    "dept": "976",
+    "region": "Mayotte",
+    "org": "Commune et CCAS de Koungou",
+    "title": "Distribution solidaire de colis alimentaires pendant le ramadan",
+    "year": 2023,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 700,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes en difficulté",
+    "note": "Le 25 mars 2023, le CCAS, les élus et des bénévoles ont remis 700 colis alimentaires. Le nombre ne comprend pas une seconde opération alors annoncée.",
+    "sources": [
+      {
+        "url": "https://lejournaldemayotte.yt/articles/ramadan-action-de-solidarite-a-koungou-avec-la-distribution-de-700-colis-alimentaires",
+        "title": "Ramadan : action de solidarité à Koungou avec la distribution de 700 colis alimentaires",
+        "publisher": "Le Journal de Mayotte",
+        "date": "2023-03-26",
+        "locator": "Reportage de terrain : nombre de remises effectuées, rôle du CCAS et denrées listées."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

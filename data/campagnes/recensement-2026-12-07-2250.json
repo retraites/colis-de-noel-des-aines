@@ -1,0 +1,343 @@
+[
+  {
+    "city": "Bussac-sur-Charente",
+    "code": "17073",
+    "dept": "17",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Bussac-sur-Charente",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 176,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers des plus de 70 ans",
+    "note": "Le bulletin donne un ordre de grandeur de 176 foyers servis, un colis par foyer.",
+    "sources": [
+      {
+        "url": "https://bussac-sur-charente.fr/wp-content/uploads/2022/02/Bussac-N%C2%B0137-WEB.pdf#page=14",
+        "title": "Bussac Info n°137, janvier 2022",
+        "publisher": "Commune de Bussac-sur-Charente",
+        "date": null,
+        "locator": "Le bilan décrit le dépôt effectif d’un colis comprenant un repas de fête à la porte de chaque foyer servi."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Fleury-la-Forêt",
+    "code": "27245",
+    "dept": "27",
+    "region": "Normandie",
+    "org": "Commune de Fleury-la-Forêt",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Une trentaine de participants au goûter ; pas de total de colis.",
+    "sources": [
+      {
+        "url": "https://communes.cdcla.fr/app/uploads/sites/8/2025/01/Gazette5-V29-compress.-site-internet.pdf#page=18",
+        "title": "La Gazette de Fleury-la-Forêt n°5",
+        "publisher": "Commune de Fleury-la-Forêt",
+        "date": null,
+        "locator": "Le bulletin revient sur la remise du 14 décembre 2024 et décrit les douceurs et produits festifs."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bouafles",
+    "code": "27097",
+    "dept": "27",
+    "region": "Normandie",
+    "org": "CCAS de Bouafles",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 112,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 65 ans et plus optant pour le colis",
+    "note": "Distribution à domicile le 17 décembre 2022 par les membres du CCAS et du conseil municipal.",
+    "sources": [
+      {
+        "url": "https://v-assets.cdnsw.com/fs/Bulletins/fe51v-2023-L-Echo-de-Bouafles-fevrier-Copie.pdf#page=7",
+        "title": "L’Écho de Bouafles, février 2023",
+        "publisher": "Commune de Bouafles",
+        "date": null,
+        "locator": "Le bulletin confirme 112 paniers apportés au domicile et donne la composition alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Agnant",
+    "code": "17308",
+    "dept": "17",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Saint-Agnant",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas communal",
+    "note": "Remises les 13 et 14 décembre 2023 ; les 128 convives du repas ne donnent pas le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/435efce44940c172438e3dc1523ba1df",
+        "title": "Le Mag n°9, janvier 2024, page 11",
+        "publisher": "Commune de Saint-Agnant",
+        "date": null,
+        "locator": "Le bulletin communal relate les distributions déjà effectuées par les membres du CCAS en décembre."
+      }
+    ],
+    "canalRecherche": "bulletin municipal reproduit"
+  },
+  {
+    "city": "Héric",
+    "code": "44073",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Commune et CCAS d’Héric",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 234,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune et résidents du foyer de La Perrière",
+    "note": "Le bilan distingue 144 colis remis en mairie et 90 au foyer, sans doublon.",
+    "sources": [
+      {
+        "url": "https://heric.fr/fileadmin/documents/Heric/Magazines/H%C3%A9ric_infos_N_29_-_Janvier_2026_WEB.pdf#page=9",
+        "title": "Héric infos n°29, janvier 2026",
+        "publisher": "Commune d’Héric",
+        "date": null,
+        "locator": "Le bulletin décrit deux remises distinctes le 15 décembre 2025 et indique en toutes lettres les deux quantités."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Brignais",
+    "code": "69027",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Brignais",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 290,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Brignaiots âgés de 80 ans et plus",
+    "note": "Colis de Noël préparés avec des commerçants et producteurs locaux.",
+    "sources": [
+      {
+        "url": "https://brignais.com/wp-content/uploads/bm131_web.pdf#page=3",
+        "title": "Brignais mag n°131, janvier 2023",
+        "publisher": "Ville de Brignais",
+        "date": null,
+        "locator": "Le magazine municipal confirme 290 colis alimentaires déjà distribués et les illustre."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Harskirchen",
+    "code": "67183",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Harskirchen",
+    "title": "Colis gourmands des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Distribution du 22 janvier 2022 en remplacement du repas de Noël.",
+    "sources": [
+      {
+        "url": "https://www.dna.fr/societe/2022/01/29/des-colis-gourmands-pour-les-aines",
+        "title": "Des colis gourmands pour les aînés",
+        "publisher": "Dernières Nouvelles d’Alsace",
+        "date": "2022-01-29",
+        "locator": "La légende et le début du reportage attestent le remplacement du repas par une distribution effective le samedi 22 janvier."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Argonay",
+    "code": "74019",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS d’Argonay",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 65 ans et plus",
+    "note": "Le reportage indique au moins 290 colis ; pas de total exact retenu.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2020/12/17/le-ccas-et-les-elus-ont-distribue-les-colis-de-noel-aux-aines",
+        "title": "Le CCAS et les élus ont distribué les colis de Noël aux aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-17",
+        "locator": "Le début du reportage atteste que les élus et le CCAS ont apporté des colis gourmands aux aînés."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Izeaux",
+    "code": "38194",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS d’Izeaux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le reportage indique plus de 200 colis remis ; pas de chiffre exact retenu.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2023/12/19/un-repas-des-aines-festif-et-plus-de-200-colis-gourmands-distribues",
+        "title": "Un repas des aînés festif et plus de 200 colis gourmands distribués",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2023-12-19",
+        "locator": "Le titre atteste la distribution et l’introduction identifie la municipalité, le CCAS et le 16 décembre 2023."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Saint-Maurice-de-Beynost",
+    "code": "01376",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Saint-Maurice-de-Beynost",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 65 ans inscrits pour le colis",
+    "note": "Le bulletin indique 404 destinataires potentiels ; il ne sépare pas le total retiré des remises en résidence.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/1b674206f08a414d4643cc122af0ab81",
+        "title": "Les Échos n°225, janvier-février 2025, p. 8",
+        "publisher": "Commune de Saint-Maurice-de-Beynost",
+        "date": null,
+        "locator": "Le bilan confirme les remises aux résidences Roseraie et Mimosas dans la campagne de décembre 2024."
+      }
+    ],
+    "canalRecherche": "bulletin municipal reproduit"
+  },
+  {
+    "city": "Saint-Maurice-de-Beynost",
+    "code": "01376",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Saint-Maurice-de-Beynost",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 65 ans inscrits pour le colis",
+    "note": "435 personnes pouvaient retirer un colis ; pas de bilan exact de retraits. Retraits organisés les 17 et 18 décembre.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/36a7b3c41142afa87eda340912dfa596",
+        "title": "Les Échos n°230, janvier-février 2026, p. 7",
+        "publisher": "Commune de Saint-Maurice-de-Beynost",
+        "date": null,
+        "locator": "Le bilan municipal confirme la distribution en décembre 2025 dans les deux résidences, par le centre de loisirs et les élus."
+      }
+    ],
+    "canalRecherche": "bulletin municipal reproduit"
+  }
+]

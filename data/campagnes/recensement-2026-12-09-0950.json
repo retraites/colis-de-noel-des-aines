@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Maule",
+    "code": "78380",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS de Maule",
+    "title": "Colis de Noël salés ou sucrés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Maulois de plus de 70 ans remplissant les critères du CCAS",
+    "note": "Le bulletin confirme la remise du 11 décembre 2025 de colis de produits locaux. Le moment festif organisé en établissement est distinct et le nombre distribué n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.maule.fr/images/publications/Publications_2026/MC_janvier-f%C3%A9vrier-2026-Vsite.pdf#page=6",
+        "title": "Maulé’Actu, janvier-février 2026",
+        "publisher": "Commune de Maule",
+        "date": "2026-01",
+        "locator": "Retour sur la distribution du 11 décembre, composition et remise confirmées."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Maule",
+    "code": "78380",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS de Maule",
+    "title": "Colis de Noël salés ou sucrés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inclus dans le dispositif du CCAS",
+    "note": "Le numéro 406 revient sur la distribution de décembre 2024 de colis salés ou sucrés composés de produits locaux. Pas de total communiqué.",
+    "sources": [
+      {
+        "url": "https://www.maule.fr/images/publications/Publications_2025/MC_JANVIER_FEVRIER_-_VSITE.pdf#page=5",
+        "title": "Maulé’Actu no 406, janvier-février 2025",
+        "publisher": "Commune de Maule",
+        "date": "2025-01",
+        "locator": "Rubrique distribution des colis de Noël ; composition et remise."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Guesnain",
+    "code": "59276",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Guesnain",
+    "title": "Colis de Noël gourmands aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin confirme la tournée des élus les 6 et 7 décembre, avec des colis de douceurs et produits festifs. Quantité non indiquée.",
+    "sources": [
+      {
+        "url": "https://www.ville-guesnain.fr/medias/bulletin/1740147270-bulletin-29.pdf#page=10",
+        "title": "Bulletin municipal no 29, Un banquet et des colis pour nos aînés",
+        "publisher": "Commune de Guesnain",
+        "date": "2025-02",
+        "locator": "Page 10, retour sur la tournée de décembre 2024."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Cavaillon",
+    "code": "84035",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Cavaillon",
+    "title": "Coffrets gourmands de Noël",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés bénéficiaires du dispositif du CCAS",
+    "note": "Le reportage du 5 décembre confirme une remise effectuée le vendredi à l’espace Frédéric Mistral. Les 1 070 coffrets sont confectionnés ; aucun total effectivement remis n’est établi.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2020/12/05/1070-coffrets-gourmands-confectionnes",
+        "title": "1 070 coffrets gourmands confectionnés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-05",
+        "locator": "Chapô et début de reportage, remise constatée et titre limité à la préparation."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

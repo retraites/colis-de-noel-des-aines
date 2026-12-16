@@ -1,0 +1,219 @@
+[
+  {
+    "city": "Vaulnaveys-le-Haut",
+    "code": "38529",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Vaulnaveys-le-Haut",
+    "title": "Colis-repas gourmands de fin d’année",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 325,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "325 colis distribués dans les différents lieux de remise ; le bulletin les distingue du repas collectif.",
+    "sources": [
+      {
+        "url": "https://vaulnaveys-le-haut.fr/uploads/1890/bm98.pdf#page=5",
+        "title": "Bulletin de Vaulnaveys-le-Haut nº 98, janvier 2024, p. 8–9",
+        "publisher": "Commune de Vaulnaveys-le-Haut",
+        "date": null,
+        "locator": "Le bulletin indique les colis-repas distribués et les identifie comme colis gourmands."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Michel-sur-Orge",
+    "code": "91570",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune de Saint-Michel-sur-Orge",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1227,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "Total du bilan municipal : 827 colis individuels, 355 colis couples et 45 en EHPAD. Retrait ou livraison à domicile.",
+    "sources": [
+      {
+        "url": "https://www.saintmichelsurorge.fr/wp-content/uploads/2021/12/SMMV-202201-web.pdf#page=8",
+        "title": "Saint-Michel, ma ville, janvier 2022, p. 8",
+        "publisher": "Ville de Saint-Michel-sur-Orge",
+        "date": null,
+        "locator": "Le bulletin comptabilise explicitement 1 227 colis gourmands distribués à Noël 2021."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Michel-sur-Orge",
+    "code": "91570",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Ville et CCAS de Saint-Michel-sur-Orge",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 738,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors ayant choisi le colis",
+    "note": "Distribution à la Maison des Seniors et livraison à domicile pour les personnes ne pouvant se déplacer.",
+    "sources": [
+      {
+        "url": "https://d2kcdqtizn4ncp.cloudfront.net/wp-content/uploads/2022/12/SMMV_janvier_2023.pdf#page=26",
+        "title": "Saint-Michel, ma ville, janvier 2023, p. 26",
+        "publisher": "Ville de Saint-Michel-sur-Orge",
+        "date": null,
+        "locator": "Le bilan distingue 738 colis gourmands distribués des deux banquets."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Vizille",
+    "code": "38562",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Vizille",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Colis sucrés et salés remis en décembre. Le bulletin mentionne 575 inscrits, pas un nombre d’unités distribuées.",
+    "sources": [
+      {
+        "url": "https://www.ville-vizille.fr/epublication/6235/12590-accueil.htm?TELECHARGER=1",
+        "title": "Vivre à Vizille, janvier 2026, rubrique rétrospective",
+        "publisher": "Ville de Vizille",
+        "date": null,
+        "locator": "Bilan municipal : remises de colis alimentaires aux aînés et public inscrit distinct."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Didier-en-Velay",
+    "code": "43177",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Didier-en-Velay",
+    "title": "Colis gourmands des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 120,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La presse locale a constaté la distribution de cent vingt colis gourmands.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/edition-haute-loire/2019/12/01/120-colis-gourmands-ont-ete-distribues-aux-aines",
+        "title": "120 colis gourmands ont été distribués aux aînés",
+        "publisher": "Le Progrès",
+        "date": null,
+        "locator": "Bilan de la remise festive, intitulé et datation du compte rendu explicites."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Saint-Germain-la-Montagne",
+    "code": "42229",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Germain-la-Montagne",
+    "title": "Colis de douceurs de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le conseil municipal a porté des colis de douceurs avant Noël à la place du repas annulé. Nombre non précisé.",
+    "sources": [
+      {
+        "url": "https://mairiesaintgermainlamontagne.fr/images/sampledata/documents/2021/Bulletin_Municipal2021.pdf#page=14",
+        "title": "Bulletin municipal de Saint-Germain-la-Montagne 2021, p. 14",
+        "publisher": "Commune de Saint-Germain-la-Montagne",
+        "date": null,
+        "locator": "Bilan municipal : remises réalisées quelques jours avant Noël 2020."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Brangues",
+    "code": "38055",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Brangues",
+    "title": "Colis de Noël de produits locaux",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 77 ans et plus",
+    "note": "Remis le 17 décembre 2022, préparés par le CCAS. Pas de quantité précisée.",
+    "sources": [
+      {
+        "url": "https://commune-brangues.fr/2022/12/19/distribution-des-colis-de-noel-du-ccas/",
+        "title": "Distribution des colis de Noël du CCAS",
+        "publisher": "Commune de Brangues",
+        "date": "2022-12-19",
+        "locator": "La mairie confirme la remise effective aux aînés."
+      }
+    ],
+    "canalRecherche": "publication municipale"
+  }
+]

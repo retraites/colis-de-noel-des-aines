@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Aiglemont",
+    "code": "08003",
+    "dept": "08",
+    "region": "Grand Est",
+    "org": "Commune et CCAS d’Aiglemont",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 400,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 67 ans et plus",
+    "note": "Le bulletin municipal de janvier 2022 indique que 400 colis individuels ou pour couples ont été acheminés à domicile. Ils mettaient en valeur des produits locaux, notamment du cidre ou du jus de pomme ardennais.",
+    "sources": [
+      {
+        "url": "https://www.aiglemont.fr/wp-content/uploads/2022/05/Aiglemont-Flash-Infos-77-janvier-2022-1.pdf#page=3",
+        "title": "Aiglemont Flash Infos n°77, janvier 2022",
+        "publisher": "Commune d’Aiglemont",
+        "date": "2022-01",
+        "locator": "p. 3 — Des paniers gourmands pour nos aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Anjoutey",
+    "code": "90003",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS d’Anjoutey",
+    "title": "Paniers de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 70,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 70 ans et plus",
+    "note": "Les membres du CCAS ont apporté 70 colis à domicile, garnis de produits régionaux par un traiteur de Rougemont-le-Château.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/politique/2021/12/13/distribution-de-soixante-dix-colis-de-noel-aux-aines",
+        "title": "Distribution de soixante-dix colis de Noël aux aînés",
+        "publisher": "L’Est Républicain",
+        "date": "2021-12-13",
+        "locator": "L’article confirme le nombre de paniers effectivement livrés à domicile et leur contenu régional."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Châtelus",
+    "code": "42055",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Châtelus",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le reportage de décembre 2020 documente une distribution de colis gourmands par les membres du CCAS de Châtelus, dans la Loire, en remplacement du repas des aînés.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2020/12/26/les-colis-gourmands-remplacent-le-repas-des-aines",
+        "title": "Les colis gourmands remplacent le repas des aînés",
+        "publisher": "Le Progrès",
+        "date": "2020-12-26",
+        "locator": "Le titre et la légende publique du reportage identifient les colis gourmands et le CCAS lors de la distribution."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Abbévillers",
+    "code": "25004",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commission action sociale d’Abbévillers",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La commission a effectué une remise de colis gourmands en mairie le samedi 9 décembre. 138 colis étaient à retirer ; le nombre effectivement retiré n’est pas précisé. Les chocolats destinés à un autre public ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2023/12/13/138-colis-offerts-aux-aines",
+        "title": "138 colis offerts aux aînés",
+        "publisher": "L’Est Républicain",
+        "date": "2023-12-13",
+        "locator": "L’article confirme la tenue de la remise et distingue les 138 colis disponibles."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Jouy-en-Argonne",
+    "code": "55257",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune de Jouy-en-Argonne",
+    "title": "Colis gourmands de la Saint-Nicolas pour les aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées du village",
+    "note": "La maire et une équipe ont parcouru Jouy-en-Argonne à l’occasion de la Saint-Nicolas pour distribuer des colis de gourmandises aux personnes âgées. Le nombre de colis n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/culture-loisirs/2024/12/09/saint-nicolas-poursuit-sa-tournee-dans-le-nord-meusien",
+        "title": "Saint Nicolas poursuit sa tournée dans le Nord meusien",
+        "publisher": "L’Est Républicain",
+        "date": "2024-12-09",
+        "locator": "Légende 6 sur 27, dédiée à Jouy-en-Argonne : colis de gourmandises effectivement distribués aux aînés."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

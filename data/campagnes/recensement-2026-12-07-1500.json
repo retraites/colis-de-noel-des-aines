@@ -1,0 +1,374 @@
+[
+  {
+    "city": "Punaauia",
+    "code": "98738",
+    "dept": "987",
+    "region": "Polynésie française",
+    "org": "Association Heretini, avec le soutien de la Ville de Punaauia",
+    "title": "Distribution alimentaire solidaire de Noël",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles de Punaauia en difficulté.",
+    "note": "334 familles aidées ; le nombre d’unités distribuées n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.punaauia.pf/actualites/334-familles-aidees-pour-noel/",
+        "title": "334 familles aidées pour Noël",
+        "publisher": "Ville de Punaauia",
+        "date": "2025-12-24",
+        "locator": "Le bilan municipal atteste que les familles ont bénéficié de denrées pour Noël avec l’appui logistique des agents."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Punaauia",
+    "code": "98738",
+    "dept": "987",
+    "region": "Polynésie française",
+    "org": "Association Heretini, Ville de Punaauia et partenaires locaux",
+    "title": "Cartons alimentaires solidaires de Noël",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles de Punaauia en difficulté.",
+    "note": "407 familles ont reçu des denrées ; le total de cartons n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://www.punaauia.pf/actualites/plus-de-400-familles-de-punaauia-aidees-pour-noel/",
+        "title": "Plus de 400 familles de Punaauia aidées pour Noël",
+        "publisher": "Ville de Punaauia",
+        "date": "2024-12-16",
+        "locator": "Le bilan municipal indique que 407 familles ont reçu des cartons de denrées le week-end précédant le 16 décembre."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Paunat",
+    "code": "24318",
+    "dept": "24",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Paunat",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le compte rendu cite les remerciements, sans nombre ni détail du contenu.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/cf90b2ad37689ce05dcda9d7e4b664af",
+        "title": "Compte rendu municipal du 6 février 2025",
+        "publisher": "Commune de Paunat",
+        "date": "2025-02-06",
+        "locator": "Le conseil fait le bilan de la fin d’année 2024 et évoque l’accueil des colis par les aînés."
+      }
+    ],
+    "canalRecherche": "PV"
+  },
+  {
+    "city": "Saint-Astier",
+    "code": "24372",
+    "dept": "24",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS et commune de Saint-Astier",
+    "title": "Colis gourmands de Noël",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 900,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 70 ans.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://mairie-saint-astier.fr/wp-content/uploads/2025/03/Gazette-Asterienne-N%C2%B021-mars-2025-_WEB.pdf#page=7",
+        "title": "Gazette astérienne n°21",
+        "publisher": "Commune de Saint-Astier",
+        "date": null,
+        "locator": "Le bulletin de mars 2025 rend compte de 900 colis offerts au Noël précédent."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Astier",
+    "code": "24372",
+    "dept": "24",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Saint-Astier",
+    "title": "Colis gourmands des Pavillons des Forêts",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de la résidence autonomie des Pavillons des Forêts.",
+    "note": "Une trentaine de résidents au repas ; pas de décompte de colis séparé.",
+    "sources": [
+      {
+        "url": "https://mairie-saint-astier.fr/wp-content/uploads/2024/01/Gazette-Asterienne-N%C2%B018-decembre-2023-WEB-.pdf#page=3",
+        "title": "Gazette astérienne n°18",
+        "publisher": "Commune de Saint-Astier",
+        "date": null,
+        "locator": "Le bulletin atteste qu’un colis de gourmandises a été offert à chaque résident lors du repas du 13 décembre 2023."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Didier-d'Aussiat",
+    "code": "01346",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Didier-d’Aussiat",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui n’ont pas pu se déplacer au repas communal.",
+    "note": "Quantité non établie dans l’article.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2025/12/23/des-colis-de-noel-distribues-aux-aines-qui-n-ont-pas-pu-se-deplacer",
+        "title": "Des colis de Noël distribués aux aînés qui n’ont pas pu se déplacer",
+        "publisher": "Le Progrès",
+        "date": "2025-12-23",
+        "locator": "Le reportage rend compte de visites du CCAS et de remises de coffrets sucrés et salés."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Punaauia",
+    "code": "98738",
+    "dept": "987",
+    "region": "Polynésie française",
+    "org": "Association Heretini, avec le soutien de la Ville de Punaauia",
+    "title": "Cartons alimentaires solidaires de Noël",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles de Punaauia en difficulté.",
+    "note": "459 familles aidées ; le nombre de cartons n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.punaauia.pf/actualites/pour-noel-les-elans-de-solidarites-se-multiplient-a-punaauia/",
+        "title": "Pour Noël, les élans de solidarité se multiplient à Punaauia",
+        "publisher": "Ville de Punaauia",
+        "date": "2023-12-20",
+        "locator": "Le bilan de Noël 2023 indique que 459 familles ont reçu des cartons grâce à l’association et au soutien logistique de la ville."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Charancieu",
+    "code": "38080",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Charancieu",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 56,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans et résidents hébergés en EHPAD.",
+    "note": "34 colis individuels, 17 pour des couples et 5 en EHPAD.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2025/12/21/les-aines-ont-recu-leur-colis-de-noel",
+        "title": "Les aînés ont reçu leur colis de Noël",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-21",
+        "locator": "Le reportage confirme la remise du 20 décembre 2025 et détaille les trois sous-totaux."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Vals-les-Bains",
+    "code": "07331",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Vals-les-Bains",
+    "title": "Colis de Noël des aînés en maison de retraite",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 150,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Valsois résidant en maison de retraite.",
+    "note": "Les 98 colis du Bosc sont compris dans les 150.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2025/12/12/le-colis-de-noel-distribue",
+        "title": "Le colis de Noël distribué",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-12",
+        "locator": "Le reportage de décembre 2025 atteste 150 colis remis, dont 98 au Bosc."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Pont-du-Casse",
+    "code": "47209",
+    "dept": "47",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Pont-du-Casse",
+    "title": "Colis de Noël des personnes âgées isolées",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées et isolées de la commune.",
+    "note": "36 foyers bénéficiaires ; pas de décompte séparé des colis.",
+    "sources": [
+      {
+        "url": "https://www.ville-pontducasse.fr/wp-content/uploads/2025/02/2025-01-27-SITE-PROCES-VERBAL-CM.pdf#page=6",
+        "title": "Procès-verbal du conseil municipal du 27 janvier 2025",
+        "publisher": "Commune de Pont-du-Casse",
+        "date": "2025-01-27",
+        "locator": "Le compte rendu confirme les remises à domicile par le CCAS avant les fêtes de 2024."
+      }
+    ],
+    "canalRecherche": "PV"
+  },
+  {
+    "city": "Pont-du-Casse",
+    "code": "47209",
+    "dept": "47",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Pont-du-Casse",
+    "title": "Colis de Noël des personnes âgées isolées",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées et isolées de la commune.",
+    "note": "35 foyers bénéficiaires ; pas de décompte séparé des colis.",
+    "sources": [
+      {
+        "url": "https://www.ville-pontducasse.fr/wp-content/uploads/2024/02/2024-01-30-PROCES-VERBAL-CM.pdf#page=6",
+        "title": "Procès-verbal du conseil municipal du 30 janvier 2024",
+        "publisher": "Commune de Pont-du-Casse",
+        "date": "2024-01-30",
+        "locator": "Le compte rendu atteste les remises à domicile avant les fêtes de 2023."
+      }
+    ],
+    "canalRecherche": "PV"
+  },
+  {
+    "city": "Pont-du-Casse",
+    "code": "47209",
+    "dept": "47",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Pont-du-Casse",
+    "title": "Colis de Noël des personnes âgées isolées",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées et isolées de la commune.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://www.ville-pontducasse.fr/wp-content/uploads/2023/03/2023-01-30-PROCES-VERBAL-CM-PDC.pdf#page=7",
+        "title": "Procès-verbal du conseil municipal du 30 janvier 2023",
+        "publisher": "Commune de Pont-du-Casse",
+        "date": "2023-01-30",
+        "locator": "Le bilan municipal atteste les livraisons à domicile avant les fêtes de 2022."
+      }
+    ],
+    "canalRecherche": "PV"
+  }
+]

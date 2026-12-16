@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Jardin",
+    "code": "38199",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Jardin",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Tournée achevée fin décembre 2018 ; le total de cette édition n’est pas indiqué dans l’extrait public.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/isere-nord/2018/12/24/le-ccas-a-termine-sa-distribution-de-colis-gourmands-aux-aines",
+        "title": "Le CCAS a terminé sa distribution de colis gourmands aux aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2018-12-24",
+        "locator": "Titre et ouverture de l’article : fin des remises à domicile par le CCAS."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Courtenay",
+    "code": "38135",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Courtenay",
+    "title": "Colis gourmands des aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pu assister au repas",
+    "note": "Le bilan confirme les colis gourmands remis. Les colis personnalisés des personnes hospitalisées ne sont pas chiffrés ni ajoutés.",
+    "sources": [
+      {
+        "url": "https://www.courtenay38.fr/medias/files/bulletin-municipal-courtenay-2017-bdef-ilovepdf-compressed.pdf#page=8",
+        "title": "Bulletin municipal de Courtenay 2017",
+        "publisher": "Commune de Courtenay",
+        "date": "2017",
+        "locator": "Bilan 2016 du CCAS : distribution effective aux aînés absents du repas ; commune de l’Isère."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel"
+  },
+  {
+    "city": "Saint-Didier-en-Velay",
+    "code": "43177",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Saint-Didier-en-Velay",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans concernés",
+    "note": "Le repas du 2 décembre 2020 a été remplacé par des paniers gourmands, en retrait ou livrés. Les plus de 220 personnes concernées ne constituent pas une quantité de colis.",
+    "sources": [
+      {
+        "url": "https://st-didier-en-velay.fr/wp-content/uploads/sites/4/2025/02/bulletin-municipal-2021-compressed.pdf#page=36",
+        "title": "Bulletin municipal 2021",
+        "publisher": "Commune de Saint-Didier-en-Velay",
+        "date": "2021",
+        "locator": "Rubrique « Distribution des colis de Noël » : exercice 2020, modalités et composition alimentaire."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel"
+  },
+  {
+    "city": "Montguyon",
+    "code": "17241",
+    "dept": "17",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Montguyon",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan confirme les remises des 11 et 12 décembre 2023 ; aucun décompte de colis.",
+    "sources": [
+      {
+        "url": "https://www.montguyon.fr/wp-content/uploads/2025/07/La-Gazette_21-WEB3-1.pdf#page=25",
+        "title": "La Gazette de Montguyon n° 21",
+        "publisher": "Commune de Montguyon",
+        "date": "2025",
+        "locator": "Bilan 2023 du CCAS : distribution des 11 et 12 décembre et retour des bénéficiaires."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel"
+  },
+  {
+    "city": "Montguyon",
+    "code": "17241",
+    "dept": "17",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Montguyon",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan confirme les remises des 9 et 10 décembre 2024 ; aucun décompte de colis.",
+    "sources": [
+      {
+        "url": "https://www.montguyon.fr/wp-content/uploads/2025/07/La-Gazette_21-WEB3-1.pdf",
+        "title": "La Gazette de Montguyon n° 21",
+        "publisher": "Commune de Montguyon",
+        "date": "2025",
+        "locator": "Bilan 2024 du CCAS : distribution des 9 et 10 décembre et retour des bénéficiaires."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel"
+  }
+]

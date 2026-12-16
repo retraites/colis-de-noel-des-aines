@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Jonage",
+    "code": "69279",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Jonage",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 400,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant pas participer au repas des seniors",
+    "note": "Le bulletin janvier-février confirme les 400 colis remis à domicile le 6 décembre 2025. Le numéro de décembre décrit le choix d’un colis de produits gourmands.",
+    "sources": [
+      {
+        "url": "https://www.mairiedejonage.com/app/uploads/2026/01/41_jonage_fevrier_WEB.pdf#page=6",
+        "title": "Vivre Jonage n°41, janvier–février 2026, p. 6",
+        "publisher": "Commune de Jonage",
+        "date": null,
+        "locator": "Le récit des élus et du CCAS confirme le nombre réel de remises à domicile."
+      }
+    ],
+    "canalRecherche": "bulletins municipaux"
+  },
+  {
+    "city": "Fontenay-aux-Roses",
+    "code": "92032",
+    "dept": "92",
+    "region": "Île-de-France",
+    "org": "CCAS de Fontenay-aux-Roses",
+    "title": "Colis alimentaires de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés éligibles du CCAS",
+    "note": "Le rapport ventile 182 remises à l’Espace Loisirs Seniors, 29 à la Maison de Quartier et 41 à domicile, soit 252 dans ces trois circuits. Les 435 remises officielles comprennent des lots d’établissement, dont des cadeaux non alimentaires. Les 24 remises hors opération ne sont pas ventilées ; pas de total alimentaire saisi.",
+    "sources": [
+      {
+        "url": "https://www.fontenay-aux-roses.fr/wp-content/uploads/2026/07/DEL260624_29-RA-2025.pdf#page=71",
+        "title": "Rapport d’activité 2025 du CCAS, p. 69 (PDF p. 71)",
+        "publisher": "CCAS de Fontenay-aux-Roses",
+        "date": null,
+        "locator": "Le CCAS décrit les mets et boissons des colis et distingue les cadeaux non alimentaires en maison de retraite."
+      }
+    ],
+    "canalRecherche": "rapport d’activité CCAS"
+  },
+  {
+    "city": "Nanteuil-lès-Meaux",
+    "code": "77330",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Nanteuil-lès-Meaux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors ayant choisi le colis plutôt que le repas",
+    "note": "Paniers remis le 16 décembre 2023 à la salle polyvalente. Le repas avait eu lieu le 22 octobre. Aucun total de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.nanteuil-les-meaux.fr/medias/2024/01/01-NANTEUIL_Magazine_Septembre-2023-N62.pdf#page=9",
+        "title": "Nanteuil Magazine n°62, p. 9",
+        "publisher": "Commune de Nanteuil-lès-Meaux",
+        "date": null,
+        "locator": "Le compte rendu municipal distingue le colis gourmand et le repas et confirme les remises du samedi 16 décembre."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Arzon",
+    "code": "56005",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS d’Arzon",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans concernés par la distribution",
+    "note": "La presse atteste 200 colis remis avant le 12 décembre. Ne pas prendre les 600 habituels pour le bilan de 2026, ni présumer les remises complémentaires annoncées. Le colis contient notamment du vin, des terrines et des chocolats.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/12/vous-etes-des-incapables-prives-de-colis-de-noel-des-seniors-s-en-prennent-aux-agents-municipaux",
+        "title": "Le Dauphiné Libéré, reportage du 12 décembre sur les colis d’Arzon",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2026-12-12",
+        "locator": "Le reportage cite 200 remises attestées à la date de parution, un rattrapage étant encore à organiser."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Jonage",
+    "code": "69279",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Jonage",
+    "title": "Colis gourmands de Noël aux aînés du Galibier",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 40,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents du Galibier n’ayant pas participé au repas du CCAS",
+    "note": "Le 8 décembre 2022, 40 résidents du Galibier ont reçu un colis gourmand. La tournée des aînés du 10 décembre, présentée séparément dans le bulletin, n’est pas comprise dans ce nombre.",
+    "sources": [
+      {
+        "url": "https://www.mairiedejonage.com/app/uploads/2023/02/25_jonage_janvier_fevrier_WEB.pdf#page=2",
+        "title": "Vivre Jonage n°25, janvier–février 2023, p. 2",
+        "publisher": "Commune de Jonage",
+        "date": null,
+        "locator": "Le bulletin précise que 40 résidents absents au repas du CCAS ont reçu un colis gourmand le 8 décembre."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

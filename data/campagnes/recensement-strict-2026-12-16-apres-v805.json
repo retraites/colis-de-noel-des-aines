@@ -1,0 +1,33 @@
+[
+  {
+    "city": "Bélesta",
+    "code": "09047",
+    "dept": "09",
+    "region": "Occitanie",
+    "org": "Commune et Centre communal d’action sociale de Bélesta",
+    "title": "Colis de Noël du CCAS remis aux aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Bélesta âgés de plus de 65 ans.",
+    "note": "Quelques jours avant Noël 2016, la commune et le CCAS ont invité les aînés sous la halle. Les ayants droit ont reçu un colis de Noël comprenant des produits décrits pour leur qualité gustative, sans détail. La pâtisserie servie en pause est distincte ; les 130 personnes présentes ne sont pas un décompte des colis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2017/01/03/2489407-les-seniors-invites-a-feter-noel-sous-la-halle.html",
+        "title": "Les seniors invités à fêter Noël sous la halle",
+        "publisher": "La Dépêche du Midi",
+        "date": "2017-01-03",
+        "locator": "Article, récit de la fête de l’amitié et dernier paragraphe sur la remise."
+      }
+    ],
+    "canalRecherche": "presse locale libre"
+  }
+]

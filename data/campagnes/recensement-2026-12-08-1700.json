@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Milhaud",
+    "code": "30169",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune de Milhaud et centre socioculturel",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 67 ans et plus inscrits",
+    "note": "Le repas ayant été annulé, des colis ont été remis par les agents du centre avec le concours du CCAS. Le bilan mentionne plus de 600 habitants, pas un nombre exact de colis.",
+    "sources": [
+      {
+        "url": "https://www.milhaud.fr/images/PDF/BULLETIN_MUNICIPAL/BM_-_N15_-_JANVIER_2021.pdf#page=21",
+        "title": "Le Magazine de Milhaud no 15, janvier 2021",
+        "publisher": "Commune de Milhaud",
+        "date": "2021-01",
+        "locator": "Le magazine atteste la distribution et décrit les produits alimentaires : foie gras, terrines, dinde et douceurs."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Milhaud",
+    "code": "30169",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune de Milhaud",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 700,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 67 ans et plus",
+    "note": "Près de 700 colis individuels distribués. Deux colis différents étaient remis aux couples. La mairie a livré à domicile pour les personnes à mobilité réduite.",
+    "sources": [
+      {
+        "url": "https://www.milhaud.fr/images/PDF/BULLETIN_MUNICIPAL/BM_-_N18_-_JANVIER_2022.pdf#page=17",
+        "title": "Le Magazine de Milhaud no 18, janvier 2022",
+        "publisher": "Commune de Milhaud",
+        "date": "2022-01",
+        "locator": "Le bulletin distingue cette édition de Noël du repas annulé et atteste près de 700 remises de colis salés et sucrés."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Crozet",
+    "code": "01135",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Crozet",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 49,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "49 paniers remis. Les 76 convives du repas des aînés constituent un nombre distinct.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/f7f14764b6abcd442e2430e98f34ed0e",
+        "title": "Compte rendu du conseil municipal du 1er février 2022",
+        "publisher": "Commune de Crozet",
+        "date": "2022-02-01",
+        "locator": "Le compte rendu rapporte le bilan du CCAS pour le mois de décembre précédent et distingue les paniers du repas."
+      }
+    ],
+    "canalRecherche": "Compte rendu municipal"
+  },
+  {
+    "city": "Rixheim",
+    "code": "68278",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune de Rixheim",
+    "title": "Colis de Noël de produits locaux des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 775,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 72 ans",
+    "note": "Les 8 et 9 décembre, agents et élus ont remis des colis garnis de produits provenant des commerces de Rixheim.",
+    "sources": [
+      {
+        "url": "https://rixheim.fr/wp-content/uploads/2021/12/PV_20201217_VF-decembre.pdf#page=23",
+        "title": "Procès-verbal du conseil municipal du 17 décembre 2020, p. 23",
+        "publisher": "Commune de Rixheim",
+        "date": "2020-12-17",
+        "locator": "Le procès-verbal donne le bilan des 775 colis réellement distribués par les agents et les élus."
+      }
+    ],
+    "canalRecherche": "Procès-verbal municipal"
+  },
+  {
+    "city": "Vendeuvre-sur-Barse",
+    "code": "10401",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "Commune de Vendeuvre-sur-Barse",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 85,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Distribution le 10 décembre : 85 colis gourmands, distincts des 240 bons d’achat proposés en alternative.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/359ed3622e39287682adf8e434beb5a8",
+        "title": "Magazine municipal de Vendeuvre-sur-Barse, mars 2022",
+        "publisher": "Commune de Vendeuvre-sur-Barse",
+        "date": "2022-03",
+        "locator": "Le bulletin de mars rapporte le nombre de colis gourmands effectivement distribués aux aînés en décembre précédent."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

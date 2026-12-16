@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Geneuille",
+    "code": "25265",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Geneuille",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ayant choisi le colis plutôt que le bon repas.",
+    "note": "Le bulletin municipal confirme la remise du 20 décembre 2025 et indique 109 colis préparés avec des produits locaux, à distinguer des 100 bons repas choisis. Le total de colis effectivement retirés n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/3111/2025/bca_2025-1.pdf#page=16",
+        "title": "Bulletin municipal de Geneuille 2025",
+        "publisher": "Commune de Geneuille",
+        "date": "2025",
+        "locator": "Page 15 imprimée, rubrique Le colis des aînés."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Montan",
+    "code": "07279",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Municipalité et CCAS de Saint-Montan",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le reportage local montre la remise des colis gourmands en décembre 2022. Le nombre remis n’est pas indiqué dans la partie publique de l’article.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2022/12/14/colis-gourmand-pour-le-noel-des-aines",
+        "title": "Colis gourmand pour le Noël des aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2022-12-14",
+        "locator": "Titre et légende de la remise observée, avec l’organisateur indiqué en début d’article."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  },
+  {
+    "city": "Saint-Bueil",
+    "code": "38372",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Bueil",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le reportage confirme les colis gourmands offerts à Noël. Selon sa légende, élus et bénévoles se sont réparti la distribution de 81 colis, sans indication distincte du nombre effectivement remis.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2020/12/21/des-produits-gourmands-offerts-aux-seniors",
+        "title": "Des produits gourmands offerts aux seniors",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-21",
+        "locator": "Titre, légende et début du reportage associent le CCAS à la distribution de colis gourmands."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  },
+  {
+    "city": "Saint-Lô",
+    "code": "50502",
+    "dept": "50",
+    "region": "Normandie",
+    "org": "CCAS de Saint-Lô",
+    "title": "Distributions solidaires de colis alimentaires",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers accompagnés par le dispositif d’aide alimentaire.",
+    "note": "Le rapport d’activité indique 14 distributions organisées par le CCAS et 60 376 kg de denrées distribuées en 2024. Les distributions d’été des Restos du Cœur sont distinctes. Ni le poids des denrées ni le nombre de passages des bénéficiaires ne constituent un décompte de colis.",
+    "sources": [
+      {
+        "url": "https://saint-lo.fr/ad_attachment/CA2025-07-03-009-information-rapport-activite2024.pdf#page=18",
+        "title": "Rapport d’activité 2024 du CCAS de Saint-Lô",
+        "publisher": "CCAS de Saint-Lô",
+        "date": "2025-07-30",
+        "locator": "Rubrique Banque Alimentaire : organisateur, nombre de distributions et tonnage de denrées."
+      }
+    ],
+    "canalRecherche": "Rapport d’activité du CCAS"
+  },
+  {
+    "city": "Jebsheim",
+    "code": "68157",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune de Jebsheim",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le 13 décembre 2020, les élus ont remis aux aînés des colis de produits locaux qu’ils avaient composés la veille. Le compte rendu public ne donne pas le total.",
+    "sources": [
+      {
+        "url": "https://www.dna.fr/culture-loisirs/2020/12/16/des-douceurs-pour-les-aines",
+        "title": "Des douceurs pour les aînés",
+        "publisher": "Dernières Nouvelles d’Alsace",
+        "date": "2020-12-16",
+        "locator": "Chapeau et légende : remise effective, organisateur, date et composition alimentaire."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  }
+]

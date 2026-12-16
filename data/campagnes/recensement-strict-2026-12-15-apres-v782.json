@@ -1,0 +1,33 @@
+[
+  {
+    "city": "Saint-Julien-les-Villas",
+    "code": "10343",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "CCAS et commune de Saint-Julien-les-Villas",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ayant participé au goûter dansant.",
+    "note": "Le bulletin de janvier 2016 revient sur le goûter dansant du 3 décembre 2015 : les aînés ont reçu leurs colis gourmands de Noël avant de quitter la salle polyvalente. Le bulletin ne précise ni la quantité ni le contenu détaillé. Les brioches apportées à la maison de retraite et le goûter servi sur place sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.saintjulienlesvillas.fr/wp-content/uploads/2021/10/SANCEEN-24-JANV-2016-BDEF.pdf#page=27",
+        "title": "Le Sancéen n° 24, janvier 2016, p. 27",
+        "publisher": "Commune de Saint-Julien-les-Villas",
+        "date": null,
+        "locator": "Page 27, bilan du goûter dansant des aînés."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Mansac",
+    "code": "19124",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Mairie de Mansac",
+    "title": "Colis gourmands des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus",
+    "note": "Le bulletin municipal de janvier 2021 confirme que des colis gourmands ont été confectionnés et distribués pour remplacer le repas communal de décembre 2020 annulé. Le nombre remis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://def773hwqc19t.cloudfront.net/website/uploads/18635/2022/bulletin-janvier-2021_e8a57f9cf9b0f007a13e9ce766decff0.pdf#page=12",
+        "title": "Bulletin municipal de janvier 2021",
+        "publisher": "Commune de Mansac",
+        "date": null,
+        "locator": "Page 12 du PDF, « Colis gourmands pour les aînés de la commune »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Mansac",
+    "code": "19124",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Mairie de Mansac",
+    "title": "Colis gourmands des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus",
+    "note": "Le bulletin municipal de janvier 2022 confirme une nouvelle distribution de colis gourmands remplaçant le repas communal de décembre 2021, sans décompte des remises.",
+    "sources": [
+      {
+        "url": "https://def773hwqc19t.cloudfront.net/website/uploads/18635/2022/bulletin-janvier-2022_fe315ab9467e3ab90a1a4544dfd160eb.pdf#page=16",
+        "title": "Bulletin municipal de janvier 2022",
+        "publisher": "Commune de Mansac",
+        "date": null,
+        "locator": "Page 16 du PDF, « Colis gourmand pour les aînés »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Hanches",
+    "code": "28191",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "Mairie et CCAS de Hanches",
+    "title": "Colis alimentaires pendant le confinement",
+    "year": 2020,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles hanchoises qui en font la demande ou suivies par le CCAS",
+    "note": "Le bulletin municipal décrit une distribution de colis alimentaires issus de dons, avec des livraisons à domicile par les élus. Après le déconfinement, la nouvelle équipe a poursuivi l’aide pour plus de 20 familles. Ce chiffre ne dénombre pas les colis.",
+    "sources": [
+      {
+        "url": "https://www.ville-hanches.fr/public/Medias/griffon/griffon_62.pdf#page=2",
+        "title": "Le Griffon n°62",
+        "publisher": "Commune de Hanches",
+        "date": null,
+        "locator": "Page 2, « Distribution de colis alimentaires pendant la crise sanitaire »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Mignières",
+    "code": "28253",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "Mairie de Mignières",
+    "title": "Paniers gourmands de fin d’année",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus qui n’ont pas participé au repas",
+    "note": "Le bulletin de janvier 2023 confirme la tournée de distribution du 17 décembre 2022, en attelage, par les élus. Aucun décompte de paniers remis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ville-mignieres.fr/wp-content/uploads/2023/02/LechoMignerois-2023-BAT-final.pdf#page=24",
+        "title": "L’Écho Mignièrois n°5, janvier 2023",
+        "publisher": "Commune de Mignières",
+        "date": null,
+        "locator": "Page 24, rétrospective du 17 décembre"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Salagnon",
+    "code": "38467",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Salagnon",
+    "title": "Colis gourmands des aînés",
+    "year": 2013,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui n’avaient pas pu assister au repas",
+    "note": "Le reportage de décembre 2013 confirme la remise effective de colis gourmands aux personnes qui n’avaient pu participer au repas des aînés. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/isere-nord/2013/12/20/le-ccas-joue-au-pere-noel",
+        "title": "Le CCAS joue au père Noël",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2013-12-20",
+        "locator": "Compte rendu et légende de la remise"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

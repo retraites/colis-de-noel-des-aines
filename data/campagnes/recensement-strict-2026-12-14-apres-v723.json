@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Oraison",
+    "code": "04143",
+    "dept": "04",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune et CCAS d’Oraison",
+    "title": "Colis gastronomiques de fin d’année remis aux aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 310,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant se déplacer pour le repas de fin d’année.",
+    "note": "Le bilan de la fin 2017 indique que 310 colis gastronomiques ont été offerts aux aînés qui ne pouvaient venir au repas. Le menu et la centaine de convives relèvent du repas, pas du colis.",
+    "sources": [
+      {
+        "url": "https://oraison.fr/wp-content/uploads/2019/06/BM-Oraison-A4-N%C2%AF49-juin-2018.pdf#page=8",
+        "title": "Oraison infos n°49, juin 2018",
+        "publisher": "Commune d’Oraison",
+        "date": null,
+        "locator": "PDF p. 8, rubrique « Repas de fin d’année »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Bagnols-en-Forêt",
+    "code": "83008",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Bagnols-en-Forêt",
+    "title": "Boîtes de chocolats de Noël remises aux aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 146,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui ont choisi la boîte de chocolats plutôt que le repas.",
+    "note": "Le compte rendu du CCAS indique dans son bilan que 146 aînés ont reçu chacun une boîte de chocolats pour Noël 2019. Le repas est une autre formule et n’est pas compté.",
+    "sources": [
+      {
+        "url": "https://www.bagnolsenforet.fr/wp-content/uploads/2024/02/Proces-verbal-du-15-septembre-2023-site.pdf#page=8",
+        "title": "Procès-verbal du conseil d’administration du CCAS du 15 septembre 2023",
+        "publisher": "CCAS de Bagnols-en-Forêt",
+        "date": "2023-09-15",
+        "locator": "PDF p. 8, bilan de l’alternative au repas en 2019."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Caupenne-d'Armagnac",
+    "code": "32094",
+    "dept": "32",
+    "region": "Occitanie",
+    "org": "Commune de Caupenne-d’Armagnac",
+    "title": "Coffrets de Noël de produits locaux remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 104,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 65 ans résidant dans la commune ou en établissement.",
+    "note": "Le conseil municipal a remis 104 coffrets de produits locaux aux plus de 65 ans. La photographie de l’article montre directement le coffret ouvert, avec une bouteille, des bocaux et un sachet de produits alimentaires. La liste exhaustive n’est pas donnée.",
+    "sources": [
+      {
+        "url": "https://caupennedarmagnac.fr/storage/2024/01/Que-vous-at-dises16.pdf#page=13",
+        "title": "Que vous at dises n°16, décembre 2023",
+        "publisher": "Commune de Caupenne-d’Armagnac",
+        "date": null,
+        "locator": "PDF p. 13 / p. 9 imprimée, rubrique CCAS : compte rendu municipal et photographie du coffret ouvert."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-Sulpice-le-Guérétois",
+    "code": "23245",
+    "dept": "23",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Saint-Sulpice-le-Guérétois",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 80 ans et plus inscrits sur les listes électorales.",
+    "note": "Les conseillers municipaux ont remis le colis de Noël aux aînés. La photographie du colis de la commune montre des produits alimentaires en bocaux, des chocolats et une bouteille. Un colis a aussi été remis à des habitants hébergés en EHPAD, sans preuve de la même composition. Pas de total.",
+    "sources": [
+      {
+        "url": "https://www.saintsulpicelegueretois.fr/wp-content/uploads/2022/01/BULLETIN-JANVIER-2022.pdf#page=5",
+        "title": "Bulletin municipal de janvier 2022",
+        "publisher": "Commune de Saint-Sulpice-le-Guérétois",
+        "date": null,
+        "locator": "PDF p. 5, texte et photographie du colis distribué."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-Silvain-Bellegarde",
+    "code": "23241",
+    "dept": "23",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Saint-Silvain-Bellegarde",
+    "title": "Paniers gourmands de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 70 ans et plus inscrites sur les listes électorales communales.",
+    "note": "Le bulletin confirme qu’à Noël 2022, les aînés ont reçu, selon leur choix, un colis ou un bon repas. La photo du panier ouvert atteste des produits alimentaires, dont bocaux, fromage et confiseries. Les 51 bénéficiaires incluent les deux options ; le nombre de paniers n’est pas ventilé.",
+    "sources": [
+      {
+        "url": "https://www.saintsilvainbellegarde.ovh/sites/default/files/petit-journal/petit%20journal%20janvier%202023.pdf#page=9",
+        "title": "Le Petit Journal de Saint-Silvain-Bellegarde, janvier 2023",
+        "publisher": "Commune de Saint-Silvain-Bellegarde",
+        "date": null,
+        "locator": "PDF p. 9, bilan « Colis des aînés » et photographie."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

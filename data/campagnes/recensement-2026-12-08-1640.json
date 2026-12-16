@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Caunes-Minervois",
+    "code": "11081",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Caunes-Minervois",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 243,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de plus de 70 ans",
+    "note": "Paniers de produits locaux apportés à domicile. Les ballotins prévus en résidence ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2022/12/22/un-panier-garni-pour-le-noel-des-aines-10883383.php",
+        "title": "Un panier garni pour le Noël des aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2022-12-22",
+        "locator": "Le reportage atteste 243 remises à domicile par le maire et les conseillers et détaille le contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Arnas",
+    "code": "69013",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune d’Arnas",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 400,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Les élus confectionnent puis remettent à domicile les 400 colis le 12 décembre, en remplacement des activités annuelles.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2020/12/17/les-elus-retroussent-les-manches-pour-le-colis-de-noel-des-anciens",
+        "title": "Les élus retroussent les manches pour le colis de Noël des anciens",
+        "publisher": "Le Progrès",
+        "date": "2020-12-17",
+        "locator": "Le reportage distingue confection et remise le même jour et identifie les produits locaux."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Saint-Rogatien",
+    "code": "17391",
+    "dept": "17",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Saint-Rogatien",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 85 ans et plus",
+    "note": "Colis confectionnés par un commerce de la commune pour la remise du CCAS; le bulletin n’indique pas de total.",
+    "sources": [
+      {
+        "url": "https://www.mairie-saint-rogatien.fr/wp-content/uploads/2026/01/bulletin-janv-2026_web.pdf#page=17",
+        "title": "Bulletin municipal de Saint-Rogatien, janvier 2026, p. 17",
+        "publisher": "Commune de Saint-Rogatien",
+        "date": "2026-01",
+        "locator": "Le bulletin de janvier relate les remises de colis gourmands des fêtes précédentes aux aînés."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "La Bastide-des-Jourdans",
+    "code": "84009",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de La Bastide-des-Jourdans",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 140,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus",
+    "note": "Bilan de mai 2024 sur la fin d’année précédente : près de 140 colis apportés au domicile.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/047649f464867527c16602829b857c1e",
+        "title": "Toutes les infos de votre village, mai 2024",
+        "publisher": "Commune de La Bastide-des-Jourdans",
+        "date": "2024-05",
+        "locator": "La rubrique du CCAS décrit les remises de près de 140 colis gourmands à domicile lors des fêtes de fin d’année."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Cessieu",
+    "code": "38064",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Cessieu",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Distribution du 14 décembre 2024 avec des élus et des membres du CCAS; ne pas confondre avec l’aide alimentaire distincte évoquée dans le bulletin.",
+    "sources": [
+      {
+        "url": "https://www.cessieu.fr/documents/journal/cessieu_bulletin_2025_bd.pdf#page=17",
+        "title": "Bulletin municipal de Cessieu, 2025, p. 17",
+        "publisher": "Commune de Cessieu",
+        "date": "2025-01",
+        "locator": "Le bulletin confirme la distribution de colis de produits régionaux le 14 décembre 2024, sans total."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

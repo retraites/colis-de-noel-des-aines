@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Schiltigheim",
+    "code": "67447",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Ville et CCAS de Schiltigheim",
+    "title": "Colis gourmands de Noël",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1600,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 72 ans, dont résidents d’établissements",
+    "note": "Le magazine municipal annonce en titre 1 600 colis gourmands distribués. Il décrit le retrait à la Briqueterie, des livraisons à domicile et en établissement et un don séparé des restes à l’épicerie sociale sans quantité indiquée ; rien n’est ajouté au total publié.",
+    "sources": [
+      {
+        "url": "https://www.ville-schiltigheim.fr/wp-content/uploads/2022/02/si-fevrier-2022-web-1.pdf#page=19",
+        "title": "Schilick Infos n°160 (février 2022)",
+        "publisher": "Ville de Schiltigheim",
+        "date": null,
+        "locator": "p. 19, « 1600 colis gourmands distribués à l’occasion des fêtes »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Pouembout",
+    "code": "98825",
+    "dept": "988",
+    "region": "Nouvelle-Calédonie",
+    "org": "Mairie de Pouembout et Kiwanis Centre Ouest",
+    "title": "Colis alimentaires de première nécessité",
+    "year": 2016,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de la commune en difficulté",
+    "note": "Le quotidien atteste une remise le jeudi 7 janvier 2016 à dix personnes par des représentants du Kiwanis et de la mairie. Il s’agit d’un nombre de bénéficiaires, non d’un décompte de colis.",
+    "sources": [
+      {
+        "url": "https://www.lnc.nc/article/nord/pouembout/des-colis-alimentaires-pour-ceux-qui-en-ont-bien-besoin",
+        "title": "Des colis alimentaires pour ceux qui en ont bien besoin",
+        "publisher": "Les Nouvelles Calédoniennes",
+        "date": null,
+        "locator": "Chapeau de l’article, remise à Pouembout"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Domène",
+    "code": "38150",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Domène",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants inscrits de 70 ans et plus",
+    "note": "341 colis simples et 157 doubles (498) remis le 13 décembre au Diapason. Le total de la campagne n’est pas établi. Le type gourmand est confirmé par l’annonce du CCAS : https://www.intramuros.org/domene/actualites/714417.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2025/12/13/des-centaines-de-colis-de-noel-distribues",
+        "title": "Des centaines de colis de Noël distribués",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-13",
+        "locator": "Premier paragraphe, décompte des remises du 13 décembre"
+      }
+    ],
+    "canalRecherche": "presse locale recoupée avec le CCAS"
+  },
+  {
+    "city": "Arpaillargues-et-Aureillac",
+    "code": "30014",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "CCAS d’Arpaillargues-et-Aureillac",
+    "title": "Colis de Noël aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin récapitule la distribution de fin 2023 ; les colis contenaient des spécialités de la commune. Aucun total ni composition détaillée n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://arpaillargues-aureilhac.fr/app/uploads/sites/5/2023/12/LeMag13_janvier2024.pdf#page=12",
+        "title": "Le Mag n°13 (janvier 2024)",
+        "publisher": "Mairie d’Arpaillargues et Aureilhac",
+        "date": null,
+        "locator": "Rubrique « Le CCAS sur le pont »"
+      }
+    ],
+    "canalRecherche": "archives municipales"
+  },
+  {
+    "city": "Gallargues-le-Montueux",
+    "code": "30123",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "CCAS de Gallargues-le-Montueux",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "Le bulletin confirme la livraison à domicile avec des élèves de la MFR et montre les bocaux alimentaires dans le colis. Les inscriptions ne sont pas un décompte précis des colis. Le jour exact n’est pas retenu, le jour de semaine imprimé ne coïncidant pas avec la date.",
+    "sources": [
+      {
+        "url": "https://mairie-gallargues.fr/ad_attachment/2021/Mag%20n%C2%B022%20Janvier%202021%20BD.pdf#page=14",
+        "title": "Gallargues le m@g’ n°22 (janvier 2021)",
+        "publisher": "Ville de Gallargues-le-Montueux",
+        "date": null,
+        "locator": "p. 14, compte rendu de la vice-présidente du CCAS et photo du colis"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Lafitole",
+    "code": "65243",
+    "dept": "65",
+    "region": "Occitanie",
+    "org": "Commune de Lafitole",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "En remplacement du repas empêché par les contraintes sanitaires, la délégation Affaires sociales a remis à domicile en décembre des colis contenant des produits alimentaires lafitolais. Quantité non indiquée.",
+    "sources": [
+      {
+        "url": "https://www.lafitole.fr/wp-content/uploads/2021/04/2021-LEcho-Lafitolais-mars.pdf#page=4",
+        "title": "L’Écho lafitolais, mars 2021, p. 3",
+        "publisher": "Commune de Lafitole",
+        "date": "2021-03",
+        "locator": "Compte rendu municipal rétrospectif de la distribution à domicile et photographies des produits contenus ; vœux pour 2021 dans le même texte."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Brabant-sur-Meuse",
+    "code": "55070",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune de Brabant-sur-Meuse",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "En décembre 2020, le maire accompagnait la tournée qui remettait des paniers garnis aux aînés devant leur porte. Les friandises remises aux enfants sont distinctes. Quantité non indiquée.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/culture-loisirs/2020/12/28/le-pere-noel-a-distribue-des-cadeaux-aux-enfants-et-un-colis-aux-aines",
+        "title": "Le Père Noël a distribué des cadeaux aux enfants et un colis aux aînés",
+        "publisher": "L’Est Républicain",
+        "date": "2020-12-28",
+        "locator": "Titre daté et extrait public du reportage décrivant le panier garni remis devant la porte des aînés."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "La Chapelle-lès-Luxeuil",
+    "code": "70128",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de La Chapelle-lès-Luxeuil",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 72,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les élus ont remis 72 colis confectionnés avec des produits du cru en décembre 2020.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2020/12/23/des-colis-aux-produits-du-cru",
+        "title": "Des colis aux produits du cru",
+        "publisher": "L’Est Républicain",
+        "date": "2020-12-23",
+        "locator": "Article daté, dont le sous-titre indique 72 colis, et extrait public du récit confirmant les remises par les élus et les produits du cru."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Barges",
+    "code": "70049",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Barges",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le maire et les conseillers municipaux ont remis les colis composés de produits régionaux (terrines, gâteaux et chocolats). L’article mentionne 17 seniors et 3 employés devant en recevoir, sans bilan des colis effectivement remis à chaque public.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2021/12/29/les-colis-de-noel-remis-aux-aines",
+        "title": "Les colis de Noël remis aux aînés",
+        "publisher": "L’Est Républicain",
+        "date": "2021-12-29",
+        "locator": "Le reportage présente une remise à un aîné de la commune et décrit le contenu des colis."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Montreuillon",
+    "code": "58179",
+    "dept": "58",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Montreuillon",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus",
+    "note": "La commune a offert des colis gourmands aux habitants de 70 ans et plus, distribués avec le comité des fêtes et les bénévoles. Quantité non indiquée.",
+    "sources": [
+      {
+        "url": "https://www.montreuillon.fr/static/8429ce12bb7084914f7754e2e746faf2/bulletin-janvier--25pdf.pdf#page=19",
+        "title": "Bulletin municipal de janvier 2025, p. 19",
+        "publisher": "Commune de Montreuillon",
+        "date": "2025-01",
+        "locator": "Le bulletin confirme la distribution de fin 2024 et montre le contenu alimentaire du colis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

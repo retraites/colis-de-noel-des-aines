@@ -1,0 +1,164 @@
+[
+  {
+    "city": "Le Cheylas",
+    "code": "38100",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS du Cheylas",
+    "title": "Colis de Noël des aînés",
+    "year": 2010,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 230,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 66 ans et plus",
+    "note": "Remis le 18 décembre par des membres du conseil municipal et du CCAS.",
+    "sources": [
+      {
+        "url": "https://www.ville-le-cheylas.fr/sem/p2011.pdf#page=18",
+        "title": "Le Cheylas Infos n° 56",
+        "publisher": "Commune du Cheylas",
+        "date": "2011-04",
+        "locator": "Rubrique « Le colis » : 230 remises le 18 décembre et paniers alimentaires visibles."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel"
+  },
+  {
+    "city": "Le Cheylas",
+    "code": "38100",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS du Cheylas",
+    "title": "Paniers de Noël des aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Paniers de produits régionaux remis le samedi 19 décembre.",
+    "sources": [
+      {
+        "url": "https://www.ville-le-cheylas.fr/sem/sem66.pdf#page=15",
+        "title": "Le Cheylas Magazine n° 66",
+        "publisher": "Commune du Cheylas",
+        "date": "2016-05",
+        "locator": "Rubrique « Colis de Noël » confirmant les remises et le contenu régional."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel"
+  },
+  {
+    "city": "Gennes-Val-de-Loire",
+    "code": "49261",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "Commune et CCAS de Gennes-Val-de-Loire",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Bilan de l’édition de décembre 2020, publiée en janvier 2021. Ne pas retenir la coquille dans le millésime au début de la rubrique.",
+    "sources": [
+      {
+        "url": "https://www.gennesvaldeloire.fr/medias/2021/01/Lettre_Janvier-2021.pdf#page=24",
+        "title": "La Lettre de Gennes-Val-de-Loire n° 1",
+        "publisher": "Commune de Gennes-Val-de-Loire",
+        "date": "2021-01",
+        "locator": "Rubrique « Colis de Noël pour les anciens jeunes » : remise effective et contenu gourmand. L’annonce de septembre 2020 confirme le millésime."
+      },
+      {
+        "url": "https://www.gennesvaldeloire.fr/medias/2020/09/publication.pdf#page=5",
+        "title": "Bulletin municipal de septembre 2020",
+        "publisher": "Commune de Gennes-Val-de-Loire",
+        "date": "2020-09",
+        "locator": "Page 5 : remplacement des repas par des colis en décembre 2020."
+      }
+    ],
+    "canalRecherche": "Bulletin officiel"
+  },
+  {
+    "city": "Gennes-Val-de-Loire",
+    "code": "49261",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Gennes-Val-de-Loire",
+    "title": "Colis alimentaires de la Banque alimentaire",
+    "year": 2025,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers accompagnés par le CCAS",
+    "note": "Le bilan indique 19 foyers et 42 personnes aidées en 2025. Ce ne sont pas des nombres de colis.",
+    "sources": [
+      {
+        "url": "https://www.gennesvaldeloire.fr/medias/2026/07/5_2_CR_CA_2026_06_15.pdf#page=14",
+        "title": "Conseil d’administration du CCAS du 15 juin 2026",
+        "publisher": "CCAS de Gennes-Val-de-Loire",
+        "date": "2026-06-15",
+        "locator": "Délibération 09/2026-06-15 : bilan 2025 du dispositif de distribution de la Banque alimentaire coordonné localement par le CCAS."
+      }
+    ],
+    "canalRecherche": "Procès-verbal officiel"
+  },
+  {
+    "city": "Gennes-Val-de-Loire",
+    "code": "49261",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Gennes-Val-de-Loire",
+    "title": "Colis alimentaires de la Banque alimentaire",
+    "year": 2026,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers accompagnés par le CCAS",
+    "note": "Au 15 juin, 13 foyers (27 personnes) avaient reçu des colis depuis la reprise du 19 mars. Pas de décompte de colis ni de total annuel.",
+    "sources": [
+      {
+        "url": "https://www.gennesvaldeloire.fr/medias/2026/07/5_2_CR_CA_2026_06_15.pdf#page=14",
+        "title": "Conseil d’administration du CCAS du 15 juin 2026",
+        "publisher": "CCAS de Gennes-Val-de-Loire",
+        "date": "2026-06-15",
+        "locator": "Délibération 09/2026-06-15 : reprise des remises et nombre de foyers ayant reçu des colis."
+      }
+    ],
+    "canalRecherche": "Procès-verbal officiel"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Bougival",
+    "code": "78092",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Bougival",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 415,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 70 ans et plus",
+    "note": "Le bilan municipal indique 415 colis de Noël distribués en décembre 2023. Ces colis gourmands étaient accompagnés d’une carte des écoliers de Bougival.",
+    "sources": [
+      {
+        "url": "https://www.ville-bougival.fr/wp-content/uploads/2024/03/13994-MEP-BOUGIVAL-LA-GAZETTE-MI-MANDAT-WEB.pdf#page=13",
+        "title": "La Gazette de Bougival, numéro de mi-mandat",
+        "publisher": "Ville de Bougival",
+        "date": "2024-03",
+        "locator": "p. 13 — Colis de Noël, et rubrique Seniors"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bougival",
+    "code": "78092",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Bougival",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La gazette rétrospective confirme la remise des colis les 18 et 19 décembre 2025, avec des cartes préparées par les écoliers. La gazette de mi-mandat décrit les colis gourmands de ce dispositif annuel. Aucun total 2025 indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ville-bougival.fr/wp-content/uploads/2026/01/LA_GAZETTE_DE_BOUGIVAL_83_WEB.pdf#page=6",
+        "title": "La Gazette de Bougival n°83, janvier-février 2026",
+        "publisher": "Ville de Bougival",
+        "date": "2026-01",
+        "locator": "p. 6 — 18 et 19 décembre, Colis de Noël ; p. 11 — cartes des écoles"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Gometz-le-Châtel",
+    "code": "91275",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune de Gometz-le-Châtel",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin de janvier 2019 confirme les remises et décrit les produits alimentaires : soupe de courges, vin, chocolats et biscuits notamment. Les dons de certains aînés ne constituent pas le total distribué.",
+    "sources": [
+      {
+        "url": "https://cities.reseaudesvilles.fr/cities/247/documents/mprko492hhejyy.pdf#page=20",
+        "title": "Le Castelgommetzien, janvier 2019",
+        "publisher": "Commune de Gometz-le-Châtel",
+        "date": "2019-01",
+        "locator": "p. 20 — Colis de Noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Forges-les-Bains",
+    "code": "91249",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune de Forges-les-Bains",
+    "title": "Colis de Noël de produits locaux des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 260,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "Le bulletin confirme la distribution de 260 colis d’artisans locaux à Noël 2020. Les paniers-repas du réveillon constituent une opération distincte.",
+    "sources": [
+      {
+        "url": "https://www.forges-les-bains.fr/wp-content/uploads/2021/12/Magazine-Le-Petit-Forgeois-web.pdf#page=14",
+        "title": "Le Petit Forgeois, janvier 2021",
+        "publisher": "Commune de Forges-les-Bains",
+        "date": "2021-01",
+        "locator": "p. 14 — Famille et solidarité, colis de Noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Forges-les-Bains",
+    "code": "91249",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune de Forges-les-Bains",
+    "title": "Colis de Noël de produits locaux des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 270,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "Le bilan dénombre 125 colis pour les couples et 145 colis individuels, soit 270 colis remis. Contenu : soupe, confiture, biscuits, confit de canard, boisson et miel. Les dons ultérieurs ne sont pas ajoutés.",
+    "sources": [
+      {
+        "url": "https://www.forges-les-bains.fr/wp-content/uploads/2023/02/Petit-Forgeois-fevrier-mars-web-1.pdf#page=15",
+        "title": "Le Petit Forgeois, février-mars 2023",
+        "publisher": "Commune de Forges-les-Bains",
+        "date": "2023-02",
+        "locator": "p. 15 — Colis de Noël 2022"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

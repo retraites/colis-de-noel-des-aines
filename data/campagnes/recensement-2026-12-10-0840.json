@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Laissac-Sévérac l'Église",
+    "code": "12120",
+    "dept": "12",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Laissac-Sévérac l’Église",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 80 ans et plus vivant seuls à domicile",
+    "note": "Le bulletin communal de janvier 2022 confirme la distribution de fin 2021 par les élus du CCAS et de la mairie. Aucun nombre de colis indiqué.",
+    "sources": [
+      {
+        "url": "https://www.laissac-severacleglise.fr/uploads/sites/21/2022/04/Bulletin-Municipal-Janvier-2022.pdf#page=34",
+        "title": "Le Mag, janvier 2022, p. 34",
+        "publisher": "Commune de Laissac-Sévérac l’Église",
+        "date": "2022-01",
+        "locator": "Le bulletin confirme la distribution de colis gourmands aux aînés vivant seuls."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Aubagne",
+    "code": "13005",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS d’Aubagne",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif-solidaire",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aubagnais de plus de 65 ans disposant de ressources modestes",
+    "note": "Le magazine municipal revient sur les colis de Noël remis le jeudi 12 décembre 2024 par le CCAS. Le reportage ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://www.aubagne.fr/app/uploads/2024/12/AJJ887.pdf#page=3",
+        "title": "Aubagne au jour le jour n°887, p. 3",
+        "publisher": "Commune d’Aubagne",
+        "date": null,
+        "locator": "Retour municipal « Un Noël gourmand pour nos seniors » : remise du 12 décembre."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Maur-des-Fossés",
+    "code": "94068",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "Commune de Saint-Maur-des-Fossés",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors saint-mauriens",
+    "note": "Le magazine municipal de janvier 2023 confirme la remise du 7 décembre 2022 à l’Hôtel de Ville, sans publier un total.",
+    "sources": [
+      {
+        "url": "https://www.saint-maur.com/fileadmin/mediatheque/kiosque/SMI_123-VF_web.pdf#page=11",
+        "title": "Saint-Maur Infos n°123, janvier 2023, p. 11",
+        "publisher": "Commune de Saint-Maur-des-Fossés",
+        "date": "2023-01",
+        "locator": "Retour en images : remise de colis garnis de mets gourmands et festifs."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Maur-des-Fossés",
+    "code": "94068",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "Commune de Saint-Maur-des-Fossés",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors saint-mauriens",
+    "note": "Le magazine de janvier 2022 confirme plus de 2 350 colis gourmands remis, notamment le mercredi 15 décembre 2021 à l’Hôtel de Ville. Le nombre exact n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.saint-maur.com/fileadmin/mediatheque/kiosque/SMI_115_Web_V4.pdf#page=9",
+        "title": "Saint-Maur Infos n°115, janvier 2022, p. 9",
+        "publisher": "Commune de Saint-Maur-des-Fossés",
+        "date": "2022-01",
+        "locator": "Retour sur les remises de plus de 2 350 colis de Noël contenant des mets gourmands."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Auby",
+    "code": "59028",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS d’Auby",
+    "title": "Paniers solidaires de Noël des bénéficiaires du CCAS",
+    "year": 2025,
+    "family": "festif-solidaire",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires du CCAS d’Auby",
+    "note": "Le 19 décembre 2025, le CCAS a distribué à ses bénéficiaires des paniers de produits alimentaires pour Noël. Aucun nombre de paniers n’est indiqué. Cette distribution solidaire est distincte des colis gourmands remis aux aînés à la salle Michel Dujardin (rubrique 3) et des plateaux-repas (rubrique 5).",
+    "sources": [
+      {
+        "url": "https://auby.fr/sites/default/files/2026-02/Auby%20mag%20n%C2%B046-Janvier%3AFe%CC%81vrier%202026.pdf#page=9",
+        "title": "Aubymag n°46, janvier–février 2026, p. 9",
+        "publisher": "Commune d’Auby",
+        "date": "2026-01",
+        "locator": "Rubrique 2 : « Distribution des colis de Noël du CCAS », illustration datée du 19 décembre."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

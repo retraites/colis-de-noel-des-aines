@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Sérézin-du-Rhône",
+    "code": "69294",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Sérézin-du-Rhône",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "En décembre 2022, élus, membres du CCAS et bénévoles ont remis les colis gourmands estampillés Jardins de Lucie. Nombre non publié dans l’extrait public.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2022/12/19/distribution-de-colis-de-noel-estampilles-jardins-de-lucie",
+        "title": "Distribution de colis de Noël estampillés Jardins de Lucie",
+        "publisher": "Le Progrès",
+        "date": "2022-12-19",
+        "locator": "Le titre, la légende de la photo municipale et le corps de l’article attribuent la remise du samedi au CCAS et qualifient les colis de gourmands."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Dennevy",
+    "code": "71171",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Dennevy",
+    "title": "Paniers garnis de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village",
+    "note": "Le 10 décembre 2023, la mairie a remis des paniers garnis aux aînés. Le café et les gaufres servis pendant la rencontre ne sont pas décomptés comme paniers.",
+    "sources": [
+      {
+        "url": "https://www.dennevy.fr/static/85d59a7a19bb6c75d628436a89f88064/dennevy-bulletin-municipal-janvier--24-4-avec-compression.pdf#page=10",
+        "title": "Bulletin municipal de Dennevy, janvier 2024, p. 10",
+        "publisher": "Commune de Dennevy",
+        "date": null,
+        "locator": "Le bulletin rétrospectif indique la remise de paniers garnis du 10 décembre, sans nombre ni détail du contenu."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Dennevy",
+    "code": "71171",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Dennevy",
+    "title": "Paniers garnis de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village",
+    "note": "Le 10 décembre 2024, la mairie a remis des paniers garnis et l’équipe municipale les a apportés aux personnes absentes. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.dennevy.fr/static/e5f101b87fc62d6a2457c0155ce9eb5e/dennevy-bulletin-municipal-janvier--25-compressed.pdf#page=17",
+        "title": "Bulletin municipal de Dennevy, janvier 2025, p. 17",
+        "publisher": "Commune de Dennevy",
+        "date": null,
+        "locator": "Le bulletin revient sur la distribution des paniers garnis en mairie et les remises directes aux personnes empêchées."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Morvillars",
+    "code": "90072",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Morvillars",
+    "title": "Colis gastronomiques de Noël des aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus",
+    "note": "Des aînés ont retiré leur colis en mairie. Le compte rendu décrit 95 colis offerts, avec un repas cuisiné et des produits festifs, sans préciser le nombre final de retraits et livraisons.",
+    "sources": [
+      {
+        "url": "https://www.morvillars.fr/illicomag/pages/retro-2014---animations-dans-la-commune.pdf#page=54",
+        "title": "Rétro 2014, Colis de Noël aux aînés, p. 54",
+        "publisher": "Commune de Morvillars",
+        "date": null,
+        "locator": "Le récapitulatif municipal relate les retraits en mairie et décrit les colis gastronomiques. Environ cinquante personnes ont répondu à l’invitation, ce qui ne donne pas un total remis."
+      }
+    ],
+    "canalRecherche": "rétrospective municipale"
+  },
+  {
+    "city": "Morvillars",
+    "code": "90072",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Morvillars",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "Le CCAS a distribué des colis aux aînés après l’annulation du repas de Noël. Le bulletin municipal montre notamment la brioche et les friandises contenues dans un colis. Aucun total confirmé.",
+    "sources": [
+      {
+        "url": "https://www.morvillars.fr/illicomag/pages/janvier-2021.pdf#page=2",
+        "title": "Morvilight de janvier 2021 et reportage de décembre 2020",
+        "publisher": "Commune de Morvillars et L’Est Républicain",
+        "date": null,
+        "locator": "Le bulletin illustre le contenu des colis préparés pour les aînés et le journal du 12 décembre 2020 confirme la distribution par le CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin municipal et presse locale"
+  }
+]

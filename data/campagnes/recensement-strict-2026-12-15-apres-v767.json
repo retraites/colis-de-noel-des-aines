@@ -1,0 +1,195 @@
+[
+  {
+    "city": "Garges-lès-Gonesse",
+    "code": "95268",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Ville de Garges-lès-Gonesse",
+    "title": "Colis gourmands de fin d’année remis aux seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés gargéois, un colis par foyer selon le bilan municipal.",
+    "note": "En décembre 2025, les élus ont livré des colis de douceurs sucrées et d’en-cas salés ; d’autres ont été retirés au service municipal. Les deux publications municipales indiquent des totaux différents (650 dans le titre de Garges Infos et 531 dans Générations) : le nombre exact retenu reste vide.",
+    "sources": [
+      {
+        "url": "https://www.villedegarges.fr/sites/default/files/garges_infos_dec_janv_2026_v5.pdf#page=4",
+        "title": "Garges Infos, dossier « Le Bel âge », hiver 2025–2026",
+        "publisher": "Ville de Garges-lès-Gonesse",
+        "date": null,
+        "locator": "PDF p. 4, article sur les colis gourmands arrivés à destination."
+      },
+      {
+        "url": "https://www.villedegarges.fr/sites/default/files/generations_janv_2026_bat.pdf#page=2",
+        "title": "Générations n° 84, janvier 2026",
+        "publisher": "Ville de Garges-lès-Gonesse",
+        "date": null,
+        "locator": "PDF p. 2, bilan municipal des distributions de décembre 2025."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Surba",
+    "code": "09303",
+    "dept": "09",
+    "region": "Occitanie",
+    "org": "Commune de Surba",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; seuil non précisé.",
+    "note": "Le reportage relate que des colis gourmands ont été offerts aux aînés à la fin de la collation municipale de Noël. Ni le nombre ni la composition précise ne sont publiés. Les produits énumérés pour la collation ne sont pas attribués aux colis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2015/12/25/2244670-anciens-ont-eu-droit-collation-mairie.html",
+        "title": "Les anciens ont eu droit à la collation de la mairie",
+        "publisher": "La Dépêche du Midi",
+        "date": "2015-12-25",
+        "locator": "Article du 25 décembre 2015, dernier paragraphe du compte rendu."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Sauveterre",
+    "code": "30312",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune de Sauveterre (Gard)",
+    "title": "Corbeilles gourmandes de Noël remises à domicile aux aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "Le 14 décembre 2019, les élus ont porté une corbeille gourmande au domicile des aînés. Le bulletin indique près de 200 personnes, pas de nombre distinct de corbeilles ni de liste des produits.",
+    "sources": [
+      {
+        "url": "https://mairiesauveterre.fr/uploads/publications/24/f5ced6bb9a466ba39a46662b5375213e.pdf#page=21",
+        "title": "Bulletin municipal de Sauveterre, février 2020",
+        "publisher": "Commune de Sauveterre (Gard)",
+        "date": null,
+        "locator": "PDF p. 21, p. 19 imprimée, rubrique « Colis de Noël »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Pujaut",
+    "code": "30209",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Pujaut",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis ; seuil spécifique non précisé pour cette opération.",
+    "note": "Les élus ont remis des colis gourmands de produits de fête en salle polyvalente quelques jours avant Noël. Le bulletin distingue les convives du repas, la population de plus de 70 ans et la remise de colis, sans donner de nombre pour cette dernière.",
+    "sources": [
+      {
+        "url": "https://def773hwqc19t.cloudfront.net/website/uploads/9827/2024/bat_2023.pdf#page=55",
+        "title": "Bulletin d’informations de Pujaut, décembre 2023",
+        "publisher": "Commune de Pujaut",
+        "date": null,
+        "locator": "PDF p. 55, rubrique « Pour nos aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Sagy",
+    "code": "95535",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Commune de Sagy (Val-d’Oise)",
+    "title": "Coffrets gastronomiques de fin d’année remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 67 ans et plus, en couple ou seuls.",
+    "note": "Le 14 décembre 2024, élus et jeunes du conseil municipal ont remis à domicile des coffrets gastronomiques de spécialités régionales pour les fêtes. La jacinthe accompagnait le coffret. Le bulletin donne 163 seniors concernés, non un nombre exact de coffrets.",
+    "sources": [
+      {
+        "url": "https://sagy.fr/wp-content/uploads/2025/01/SAGY-INFOS-FEVRIER-2025WEB.pdf#page=14",
+        "title": "Sagy Infos n° 27, janvier 2025",
+        "publisher": "Commune de Sagy (Val-d’Oise)",
+        "date": null,
+        "locator": "PDF p. 14, rubrique « Un coffret gourmand pour 163 séniors »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Chavagne",
+    "code": "35076",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "Commune de Chavagne",
+    "title": "Colis gourmands de fin d’année remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers dont au moins une personne a 73 ans ou plus.",
+    "note": "Les élus ont remis des colis gourmands le 11 décembre 2021 en remplacement du repas de fin d’année. Le bulletin mentionne les commerçants locaux et la préparation par les élus, agents et membres du comité Solidarité, sans nombre ni liste d’aliments.",
+    "sources": [
+      {
+        "url": "https://www.chavagne.fr/medias/2022/01/JIM73.pdf#page=2",
+        "title": "Chavagne Infos n° 73, janvier 2022",
+        "publisher": "Commune de Chavagne",
+        "date": null,
+        "locator": "PDF p. 2 et 12, éditorial et bilan de la remise du 11 décembre 2021."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

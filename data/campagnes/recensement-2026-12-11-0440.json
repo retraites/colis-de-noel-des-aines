@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Vulbens",
+    "code": "74314",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Vulbens",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Vulbens",
+    "note": "Le bulletin municipal de janvier 2021 confirme que le CCAS a fait distribuer des colis gourmands avant Noël 2020, l’habituel moment de convivialité n’ayant pu avoir lieu. Le nombre remis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://vulbens.fr/wp-content/uploads/2021/01/2021-01-bulletin.pdf#page=24",
+        "title": "Bulletin municipal de Vulbens, janvier 2021",
+        "publisher": "Commune de Vulbens",
+        "date": "2021-01",
+        "locator": "Page 24 : bilan municipal et photographie de la remise."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Foug",
+    "code": "54205",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Foug et son CCAS",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Foug",
+    "note": "La presse locale confirme les remises de colis gourmands aux aînés de Foug en décembre 2020, par la municipalité et son CCAS. Le nombre de colis remis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/politique/2020/12/25/une-visite-de-fin-d-annee-a-la-centenaire-jeanne-mirabel",
+        "title": "La centenaire de la commune gâtée par la municipalité",
+        "publisher": "L’Est Républicain",
+        "date": "2020-12-25",
+        "locator": "Récit de la remise municipale aux aînés pour cette édition."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Seysses",
+    "code": "31547",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Seysses",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 433,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seyssois de 75 ans et plus",
+    "note": "Le magazine municipal relate la distribution de 433 colis gourmands aux aînés pour les fêtes de fin d’année 2025, par le CCAS.",
+    "sources": [
+      {
+        "url": "https://www.mairie-seysses.fr/wp-content/uploads/2026/03/EchoDuBinos_116_BD-1.pdf#page=4",
+        "title": "L’Écho du Binos n°116, retour en images sur décembre 2025 et janvier 2026",
+        "publisher": "Commune de Seysses",
+        "date": null,
+        "locator": "Page 4, rétrospective des fêtes et quantité de colis gourmands."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Barbazan-Debat",
+    "code": "65062",
+    "dept": "65",
+    "region": "Occitanie",
+    "org": "Commune de Barbazan-Debat",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 76 ans et plus inscrits sur les listes électorales",
+    "note": "Après annulation du repas, la commune a remis les colis de foie gras, confit et vin les 14 et 15 décembre 2021, avec un portage à domicile pour les absents. Les quelque 300 personnes visées ne constituent pas un décompte de colis remis.",
+    "sources": [
+      {
+        "url": "https://www.barbazan-debat.fr/index.php?amp%3Bid=9&page=VIE",
+        "title": "Colis de Noël pour les aînés, rétrospective municipale",
+        "publisher": "Commune de Barbazan-Debat",
+        "date": null,
+        "locator": "Rubrique « Colis de Noël pour les aînés » entre les actualités de décembre 2021 et janvier 2022."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Bourg-Madame",
+    "code": "66025",
+    "dept": "66",
+    "region": "Occitanie",
+    "org": "Commune de Bourg-Madame",
+    "title": "Colis gourmands du Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Participants au Noël des aînés de la commune",
+    "note": "Le bulletin municipal de janvier 2025 indique que le 11 décembre 2024, les participants au Noël des aînés ont chacun reçu un colis cadeau de produits gourmands en fin de journée. Aucun décompte de colis remis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.bourg-madame.fr/wp-content/uploads/2025/05/Bulletin-14-Janvier-2025web.pdf#page=8",
+        "title": "Bulletin municipal de Bourg-Madame n°14, janvier 2025",
+        "publisher": "Commune de Bourg-Madame",
+        "date": "2025-01",
+        "locator": "Page 8, retour sur l’événement avec remise de produits gourmands à chaque participant."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

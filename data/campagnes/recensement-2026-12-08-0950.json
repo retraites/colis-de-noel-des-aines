@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Chaligny",
+    "code": "54111",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "CCAS de Chaligny",
+    "title": "Colis de douceurs de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 70 ans et plus",
+    "note": "Le reportage de décembre atteste la remise par le CCAS et désigne les colis comme des douceurs. La partie accessible ne donne pas de quantité.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/social/2024/12/17/un-colis-de-douceurs-pour-noel",
+        "title": "Un colis de douceurs pour Noël",
+        "publisher": "L’Est Républicain",
+        "date": "2024-12-17",
+        "locator": "Le reportage confirme la remise de colis de douceurs aux aînés de Chaligny en décembre 2024."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Nozay",
+    "code": "44113",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Conseil municipal et CCAS de Nozay",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 137,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Nozéens de plus de 75 ans n’ayant pas participé au repas des aînés",
+    "note": "Le bulletin de janvier 2026 rend compte de la distribution à domicile en fin d’année 2025 et présente une photographie du panier garni.",
+    "sources": [
+      {
+        "url": "https://www.nozay44.fr/medias/sites/4/2026/01/N26_JANVIER-2026-WEB.pdf#page=4",
+        "title": "Nozay & vous, n° 26, Un colis pour les fêtes",
+        "publisher": "Commune de Nozay",
+        "date": "2026-01",
+        "locator": "137 colis ont été offerts et distribués à domicile par le conseil municipal et le CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Nozay",
+    "code": "44113",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Conseil municipal et CCAS de Nozay",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 174,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin de janvier 2022 distingue les 174 colis des 224 personnes qui en ont bénéficié.",
+    "sources": [
+      {
+        "url": "https://www.vay.fr/medias/sites/8/2022/01/httpswww.nozay44.frmediassites4202201N1-JANVIER-2022_WEB.pdf#page=7",
+        "title": "Nozay & vous, n° 1, Des colis de Noël pour les aînés",
+        "publisher": "Commune de Nozay",
+        "date": "2022-01",
+        "locator": "Le bulletin municipal de janvier 2022 atteste la distribution à domicile de 174 colis gourmands lors de la campagne de fin 2021."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Velaux",
+    "code": "13112",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Ville de Velaux",
+    "title": "Sacs gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 350,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 80 ans",
+    "note": "Le bulletin de janvier 2023 donne une quantité approchée et décrit des douceurs locales. Le spectacle des 65 ans et plus relève d’une autre action.",
+    "sources": [
+      {
+        "url": "https://www.velaux.fr/wp-content/uploads/2023/02/LeVelauxien_Janvier2023_BD_PLANCHE.pdf#page=6",
+        "title": "Le Velauxien, édition de janvier 2023",
+        "publisher": "Ville de Velaux",
+        "date": "2023-01",
+        "locator": "Près de 350 sacs gourmands ont été distribués lors des fêtes de fin d’année 2022."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Bueil",
+    "code": "38372",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Comité social consultatif de Saint-Bueil",
+    "title": "Coffrets gourmands remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 65,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le titre du reportage atteste la remise et son total. Le texte en accès libre ne détaille pas le contenu.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2025/12/23/65-coffrets-gourmands-remis-aux-aines-par-le-comite-social-consultatif",
+        "title": "65 coffrets gourmands remis aux aînés par le comité social consultatif",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-23",
+        "locator": "Le reportage de décembre 2025 atteste la remise de 65 coffrets gourmands aux aînés par le comité social consultatif de Saint-Bueil."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

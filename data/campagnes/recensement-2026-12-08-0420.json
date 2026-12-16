@@ -1,0 +1,219 @@
+[
+  {
+    "city": "Froberville",
+    "code": "76291",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS de Froberville",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 117,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le bulletin de janvier 2023 rapporte la livraison à domicile de 117 colis de Noël par le CCAS aux Frobervillais de plus de 70 ans. Ils contenaient notamment du miel, du pâté, de la confiture et des friandises artisanales.",
+    "sources": [
+      {
+        "url": "https://froberville.fr/wp-content/uploads/2023/01/Journal-municipal-janvier-2023-BAT-004.pdf#page=4",
+        "title": "Journal municipal de janvier 2023, p. 4",
+        "publisher": "Commune de Froberville",
+        "date": null,
+        "locator": "Le bulletin de janvier 2023 rapporte la livraison à domicile de 117 colis de Noël par le CCAS aux Frobervillais de plus de 70 ans. Ils contenaient notamment du miel, du pâté, de la confiture et des friandises artisanales."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Moyeuvre-Grande",
+    "code": "57491",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Ville de Moyeuvre-Grande",
+    "title": "Colis gastronomiques de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 700,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus",
+    "note": "Le magazine municipal de février 2023 annonce un bilan de 700 colis gastronomiques remis pour les fêtes de fin d’année aux habitants de 75 ans et plus, par la Ville et sa commission des aînés.",
+    "sources": [
+      {
+        "url": "https://www.mairie-moyeuvre-grande.fr/userfile/fichier-telechargement/1677164960-MAGAZINE-72---web.pdf#page=9",
+        "title": "Moyeuvre-Grande Le Mag n°72, février 2023, p. 9",
+        "publisher": "Ville de Moyeuvre-Grande",
+        "date": null,
+        "locator": "Le magazine municipal de février 2023 annonce un bilan de 700 colis gastronomiques remis pour les fêtes de fin d’année aux habitants de 75 ans et plus, par la Ville et sa commission des aînés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal indexé"
+  },
+  {
+    "city": "Étaples",
+    "code": "62318",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Ville d’Étaples-sur-Mer / Maison du retraité",
+    "title": "Colis de Noël des aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans et bénéficiaires de l’ACTP",
+    "note": "La Maison du retraité a organisé la distribution du 17 décembre. Le reportage municipal atteste une remise et décrit notamment le vin, la soupe de poisson, la terrine, le café et les galettes. Pas de total dans le texte relu.",
+    "sources": [
+      {
+        "url": "https://etaples-sur-mer.fr/distribution-de-colis-de-noel-aux-personnes-agees/",
+        "title": "Distribution de colis de Noël aux personnes âgées",
+        "publisher": "Ville d’Étaples-sur-Mer",
+        "date": "2014-12-17",
+        "locator": "La Maison du retraité a organisé la distribution du 17 décembre. Le reportage municipal atteste une remise et décrit notamment le vin, la soupe de poisson, la terrine, le café et les galettes. Pas de total dans le texte relu."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Étaples",
+    "code": "62318",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Ville d’Étaples-sur-Mer / Maison du retraité",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans n’optant pas pour le repas",
+    "note": "La mairie décrit le premier panier effectivement remis le 14 décembre et le lancement de la tournée. Il contenait notamment des produits locaux, des confiseries, du cidre et un bon pour un craquelin. Pas de bilan final de la remise.",
+    "sources": [
+      {
+        "url": "https://etaples-sur-mer.fr/debut-de-la-distribution-des-colis-de-noel-aux-aines-etaplois/",
+        "title": "Début de la distribution des colis de Noël aux aînés étaplois",
+        "publisher": "Ville d’Étaples-sur-Mer",
+        "date": "2020-12-15",
+        "locator": "La mairie décrit le premier panier effectivement remis le 14 décembre et le lancement de la tournée. Il contenait notamment des produits locaux, des confiseries, du cidre et un bon pour un craquelin. Pas de bilan final de la remise."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Étaples",
+    "code": "62318",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Ville d’Étaples-sur-Mer / Maison du retraité",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La Maison du retraité a organisé la distribution du 15 décembre avec biscuits, chocolats et craquelin. L’article indique près de 900 foyers livrés, pas un nombre explicite de colis.",
+    "sources": [
+      {
+        "url": "https://etaples-sur-mer.fr/journee-distribution-des-colis-de-noel-aux-personnes-agees/",
+        "title": "Journée distribution des colis de Noël aux personnes âgées",
+        "publisher": "Ville d’Étaples-sur-Mer",
+        "date": "2021-12-15",
+        "locator": "La Maison du retraité a organisé la distribution du 15 décembre avec biscuits, chocolats et craquelin. L’article indique près de 900 foyers livrés, pas un nombre explicite de colis."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Étaples",
+    "code": "62318",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Ville d’Étaples-sur-Mer / Maison du retraité",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "La Ville rapporte la préparation et la distribution avec les jeunes bénévoles et la Maison du retraité. L’annonce de préparation précise le craquelin ; le nombre préparé n’est pas repris comme décompte des remises.",
+    "sources": [
+      {
+        "url": "https://etaples-sur-mer.fr/la-jeunesse-aux-petits-soins-des-aines/",
+        "title": "La jeunesse aux petits soins des aînés",
+        "publisher": "Ville d’Étaples-sur-Mer",
+        "date": "2022-12-22",
+        "locator": "La Ville rapporte la préparation et la distribution avec les jeunes bénévoles et la Maison du retraité. L’annonce de préparation précise le craquelin ; le nombre préparé n’est pas repris comme décompte des remises. Composition : https://etaples-sur-mer.fr/attention-colis-de-noel-en-preparation/"
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Étaples",
+    "code": "62318",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Ville d’Étaples-sur-Mer / Maison du retraité",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "Le reportage municipal constate des remises lors du lancement de la tournée du 10 décembre. La note de préparation du 9 décembre précise que chaque colis comporte un craquelin. Les 1 200 foyers visés ne donnent pas le total des colis effectivement remis.",
+    "sources": [
+      {
+        "url": "https://etaples-sur-mer.fr/noel-sonne-a-la-porte-de-nos-aines/",
+        "title": "Noël sonne à la porte de nos aînés",
+        "publisher": "Ville d’Étaples-sur-Mer",
+        "date": "2025-12-10",
+        "locator": "Le reportage municipal constate des remises lors du lancement de la tournée du 10 décembre. La note de préparation du 9 décembre précise que chaque colis comporte un craquelin. Les 1 200 foyers visés ne donnent pas le total des colis effectivement remis. Composition : https://etaples-sur-mer.fr/preparation-des-colis-pour-nos-aines/"
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

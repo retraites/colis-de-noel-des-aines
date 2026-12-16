@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Pontcarré",
+    "code": "77374",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Pontcarré",
+    "title": "Colis gourmands de Noël aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 242,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 65 ans et plus inscrites",
+    "note": "242 colis de produits du terroir de Sarlat remis sur deux samedis de décembre. Le bulletin cite notamment foie gras, terrines, vin et chocolats.",
+    "sources": [
+      {
+        "url": "https://www.mairiepontcarre.net/wp-content/uploads/2023/02/Bulletin111-202301-Janvier-Fevrier-Mars-17388.pdf#page=12",
+        "title": "Bulletin municipal n° 111, janvier–mars 2023",
+        "publisher": "Commune de Pontcarré",
+        "date": "2023-01",
+        "locator": "p. 12 : 242 colis distribués en décembre, nature des produits et attribution au CCAS."
+      }
+    ],
+    "canalRecherche": "Archives municipales – domaine de l’annuaire Service Public"
+  },
+  {
+    "city": "Moncé-en-Belin",
+    "code": "72200",
+    "dept": "72",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Moncé-en-Belin",
+    "title": "Colis mensuels d’aide alimentaire",
+    "year": 2020,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles de la commune en difficulté",
+    "note": "Le bulletin indique que des légumes frais des jardins d’insertion complétaient les colis distribués chaque mois. Poids de la collecte et nombre de familles ne sont pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.monce-en-belin.com/wp-content/uploads/2024/08/bulletin_janvier_web.pdf#page=6",
+        "title": "Bulletin municipal, janvier 2021",
+        "publisher": "Commune de Moncé-en-Belin",
+        "date": "2021-01",
+        "locator": "p. 6, bilan de fin 2020 : colis d’aide alimentaire distribués chaque mois, distincts des bons."
+      }
+    ],
+    "canalRecherche": "Archives municipales – domaine de l’annuaire Service Public"
+  },
+  {
+    "city": "Argenteuil",
+    "code": "95018",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Commune d’Argenteuil",
+    "title": "Colis gourmands de Noël aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Argenteuil, y compris en maison de retraite",
+    "note": "Le retour municipal confirme la distribution de colis gourmands aux seniors résidant à domicile ou en établissement. Le nombre remis n’est pas publié dans la rubrique.",
+    "sources": [
+      {
+        "url": "https://www.argenteuil.fr/sites/default/files/media/downloads/argenteuil-en-seine_ndeg65.pdf#page=4",
+        "title": "Argenteuil ma ville n° 65, janvier 2025",
+        "publisher": "Commune d’Argenteuil",
+        "date": "2025-01",
+        "locator": "p. 4 : retour sur décembre 2024 et les colis gourmands effectivement distribués."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal – recherche complémentaire"
+  },
+  {
+    "city": "Le Pin",
+    "code": "77363",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS du Pin",
+    "title": "Colis gourmands de Noël aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits de la commune",
+    "note": "Le compte rendu signale la remise de colis gourmands, distincts des bons d’achat chez les commerçants. Aucun total de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/5714c77d74bc501e50752a6fcac208b2",
+        "title": "Conseil municipal du 16 décembre 2021",
+        "publisher": "Commune du Pin (Seine-et-Marne)",
+        "date": "2021-12-16",
+        "locator": "Informations municipales : colis gourmands offerts aux aînés inscrits. La commune relève des Plaines et Monts de France."
+      }
+    ],
+    "canalRecherche": "Conseil municipal – recherche complémentaire"
+  },
+  {
+    "city": "Vallenay",
+    "code": "18270",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "org": "Centre d’actions sociales de Vallenay",
+    "title": "Colis de dégustation de fin d’année",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes absentes du repas du centre d’actions sociales",
+    "note": "Retour municipal sur le repas du 7 décembre et les colis de dégustation reçus par les personnes absentes. Les huit coffrets de tombola distribués lors du repas ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://refonte-mairie-vallenay-fr.net-15.net/userfile/fichier-telechargement/1629213041-Bulletin-2019.pdf#page=16",
+        "title": "Bulletin municipal 2019",
+        "publisher": "Commune de Vallenay",
+        "date": "2019",
+        "locator": "p. 16 du PDF, rubrique « Centre d’actions sociales » : colis reçus par les absents au repas du 7 décembre."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal – recherche complémentaire"
+  }
+]

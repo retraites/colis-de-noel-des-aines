@@ -1,0 +1,281 @@
+[
+  {
+    "city": "Meursac",
+    "code": "17232",
+    "dept": "17",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Meursac",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 85 ans absents du repas du 24 novembre.",
+    "note": "Tournée à domicile ; total non donné.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/files/news/attachments/8182/2025271805985895_bulletin-municipal-2025-meursac.pdf#page=32",
+        "title": "Bulletin municipal de Meursac 2025",
+        "publisher": "Mairie de Meursac",
+        "date": "2025",
+        "locator": "Le bulletin atteste la distribution par les élus et présente le panier de produits."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Roullet-Saint-Estèphe",
+    "code": "16287",
+    "dept": "16",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Roullet-Saint-Estèphe",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 290,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Une opération de boîtes cadeaux pour enfants est décrite à part.",
+    "sources": [
+      {
+        "url": "https://www.roullet-saint-estephe.fr/wp-content/uploads/2021/05/Journal-ROULLET-101-JANVIER-2021.pdf#page=25",
+        "title": "Journal de Roullet-Saint-Estèphe, janvier 2021",
+        "publisher": "Mairie de Roullet-Saint-Estèphe",
+        "date": "2021-01",
+        "locator": "Le bulletin indique 290 colis alimentaires de Noël distribués par les élus."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Roullet-Saint-Estèphe",
+    "code": "16287",
+    "dept": "16",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Roullet-Saint-Estèphe",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 350,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés empêchés de se déplacer au repas.",
+    "note": "Les 164 convives du repas ne sont pas un effectif de colis.",
+    "sources": [
+      {
+        "url": "https://www.roullet-saint-estephe.fr/wp-content/uploads/2022/12/Journal-ROULLET-107-JANVIER-2023-23-12-2022-5.pdf#page=23",
+        "title": "Journal de Roullet-Saint-Estèphe, janvier 2023",
+        "publisher": "Mairie de Roullet-Saint-Estèphe",
+        "date": "2023-01",
+        "locator": "Le bulletin relate la distribution de 350 colis en décembre par les élus."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Gond-Pontouvre",
+    "code": "16154",
+    "dept": "16",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Gond-Pontouvre",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 650,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers avec une personne de 71 ans ou plus et habitants en maison de retraite.",
+    "note": "La vingtaine de corbeilles confiées ensuite à l’épicerie solidaire n’est pas incluse.",
+    "sources": [
+      {
+        "url": "https://www.gond-pontouvre.fr/wp-content/uploads/2022/04/BULLETIN-N%C2%B062.pdf#page=5",
+        "title": "Revue municipale n°62, avril 2022",
+        "publisher": "Mairie de Gond-Pontouvre",
+        "date": "2022-04",
+        "locator": "La revue atteste 650 paniers garnis remis lors des fêtes de fin d’année 2021."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Écoyeux",
+    "code": "17147",
+    "dept": "17",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune d’Écoyeux",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 107,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus.",
+    "note": "Produits régionaux dans un panier réutilisable.",
+    "sources": [
+      {
+        "url": "https://www.ecoyeux.fr/wp-content/uploads/2024/01/ECHOYEUX-jan-2024.pdf#page=17",
+        "title": "L’Échoyeux, janvier 2024",
+        "publisher": "Mairie d’Écoyeux",
+        "date": "2024-01",
+        "locator": "Le bulletin confirme la remise d’un panier à chacun des 107 aînés."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Vénérand",
+    "code": "17462",
+    "dept": "17",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Vénérand",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 94,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "57 colis individuels et 37 colis pour couples, remis à domicile.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/4cc0b2b4fea973f2b1f0bb5a7a3c5090",
+        "title": "Vénérand Nouvelles n°215, janvier 2025",
+        "publisher": "Mairie de Vénérand",
+        "date": "2025-01",
+        "locator": "Le bulletin municipal confirme la distribution avant les fêtes et distingue les deux formats."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Vénérand",
+    "code": "17462",
+    "dept": "17",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Vénérand",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 102,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "Remises effectuées à domicile par les conseillers municipaux.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/dbceaa41134cfbbfc2c218e3eee17706",
+        "title": "Vénérand Nouvelles n°218, janvier 2026",
+        "publisher": "Mairie de Vénérand",
+        "date": "2026-01",
+        "locator": "Le bulletin indique 102 colis gourmands remis pour les fêtes 2025."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Ifs",
+    "code": "14341",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Ville et CCAS d’Ifs",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 814,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "Le repas des aînés est une opération distincte.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/aa86cc7ca2177513886b8a5cbf695fe3",
+        "title": "Rapport 2025 de développement social urbain",
+        "publisher": "Mairie d’Ifs",
+        "date": "2026-06-18",
+        "locator": "Le rapport municipal confirme 814 colis gourmands remis pour les fêtes 2025."
+      }
+    ],
+    "canalRecherche": "rapport"
+  },
+  {
+    "city": "Dzaoudzi",
+    "code": "97608",
+    "dept": "976",
+    "region": "Mayotte",
+    "org": "CCAS de Dzaoudzi",
+    "title": "Colis alimentaires des fêtes de fin d’année",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants en situation de précarité.",
+    "note": "40 paquets constitués ; le reportage ne confirme pas que les 40 ont été remis.",
+    "sources": [
+      {
+        "url": "https://www.labattoir-infoplus.com/le-ccas-distribue-des-colis-alimentaires/",
+        "title": "Le CCAS distribue des colis alimentaires",
+        "publisher": "Labattoir Info Plus",
+        "date": "2019-01-05",
+        "locator": "Le reportage atteste des livraisons du CCAS le jeudi 27 décembre 2018 pendant les fêtes."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  }
+]

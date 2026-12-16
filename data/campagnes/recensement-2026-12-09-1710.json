@@ -1,0 +1,157 @@
+[
+  {
+    "city": "La Possession",
+    "code": "97408",
+    "dept": "974",
+    "region": "La Réunion",
+    "org": "CCAS de La Possession",
+    "title": "Colis alimentaires d’urgence après le cyclone Garance",
+    "year": 2025,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants sinistrés à La Possession.",
+    "note": "L’Union nationale des CCAS rapporte que les agents du CCAS ont distribué des colis alimentaires dès la levée de l’alerte. Environ 80 étaient prévus dans les dix jours, en partenariat notamment avec la Banque Alimentaire des Mascareignes ; le total effectif n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.unccas.org/cyclone-garance-la-possession-le-ccas-en-premiere-ligne-pour-venir-en-aide-aux-sinistres",
+        "title": "Cyclone Garance : à La Possession, le CCAS en première ligne pour venir en aide aux sinistrés",
+        "publisher": "Union nationale des CCAS",
+        "date": "2025-03-06",
+        "locator": "Distribution engagée dès la fin de l’alerte ; l’objectif n’est pas un bilan."
+      }
+    ],
+    "canalRecherche": "Retour du réseau des CCAS"
+  },
+  {
+    "city": "Viviers",
+    "code": "07346",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Viviers",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Viviers, hors simple décompte des convives.",
+    "note": "Le magazine confirme deux remises gourmandes au repas du 7 décembre, puis des retraits au CCAS les 15 et 16 décembre. Il cite 284 colis préparés par Les Chemins de Provence et des visites aux résidents en maison de retraite, sans bilan consolidé des colis remis.",
+    "sources": [
+      {
+        "url": "https://static.mairie-viviers.fr/media/documents/bm-01-2017-ilovepdf-compressed.pdf#page=4",
+        "title": "Bulletin municipal de Viviers n°4, janvier 2017",
+        "publisher": "Ville de Viviers",
+        "date": null,
+        "locator": "Page 4 : remises, retraits et nombre préparé distinct."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Viviers",
+    "code": "07346",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville et CCAS de Viviers",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 495,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Viviers.",
+    "note": "Lors du spectacle de décembre, les élus ont remis des colis garnis de spécialités locales. Le bilan du CCAS dénombre 495 colis distribués pour l’action de fin d’année ; il mentionne en plus 28 apports dans les EHPAD, non ajoutés faute de composition confirmée pour ces apports.",
+    "sources": [
+      {
+        "url": "https://static.mairie-viviers.fr/media/documents/bm10-page-a-page.pdf#page=7",
+        "title": "Bulletin municipal de Viviers n°10, octobre–décembre 2022",
+        "publisher": "Ville de Viviers",
+        "date": null,
+        "locator": "Pages 7 et 8 : spécialités locales et bilan CCAS de 495 colis, hors apports distincts."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Viviers",
+    "code": "07346",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville de Viviers",
+    "title": "Colis de gourmandises aux personnels de garde",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnels de garde des services de proximité.",
+    "note": "Le 31 décembre 2024, les élus ont remis des colis de gourmandises à des équipes de garde, notamment les personnels de l’EHPAD et les sapeurs-pompiers. Cette remise est distincte des colis des aînés et des colis d’hygiène aux résidents. Aucun nombre total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://static.mairie-viviers.fr/media/documents/viviers-bm-18-web.pdf#page=14",
+        "title": "Bulletin municipal de Viviers n°18, octobre–décembre 2024",
+        "publisher": "Ville de Viviers",
+        "date": null,
+        "locator": "Page 14, « Des colis pour ceux qui nous protègent » : remise de colis de gourmandises."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Sanary-sur-Mer",
+    "code": "83123",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Ville de Sanary-sur-Mer, avec les écoles",
+    "title": "Colis gourmands de Noël aux militaires",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 190,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Militaires destinataires du programme municipal de Noël.",
+    "note": "La presse locale rapporte 190 colis distribués par l’opération municipale de Noël, avec notamment foie gras, confiture et chocolats, accompagnés de dessins d’élèves. Ne pas confondre avec les actions du CCAS envers les aînés.",
+    "sources": [
+      {
+        "url": "https://lepetitvarois.fr/sanary-les-ecoliers-envoient-des-dessins-aux-militaires-en-mission-pour-noel/",
+        "title": "Les écoliers envoient des dessins aux militaires en mission pour Noël",
+        "publisher": "Le Petit Varois",
+        "date": "2022-11-16",
+        "locator": "Reportage sur l’édition de 2022, nombre de colis et composition alimentaire."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

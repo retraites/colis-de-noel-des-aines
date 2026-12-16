@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Jean-de-Folleville",
+    "code": "76592",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS de Saint-Jean-de-Folleville",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 113,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 65 ans",
+    "note": "Le CCAS a remis 113 colis sur un thème d’apéritif festif. Chaque colis était accompagné d’un bon d’achat de 50 €, qui n’est pas compté comme une remise distincte.",
+    "sources": [
+      {
+        "url": "https://www.saintjeandefolleville.fr/wp-content/uploads/2026/02/gazette_janvier2026-02.02-vecto-web.pdf#page=8",
+        "title": "La Gazette municipale, janvier 2026",
+        "publisher": "Commune de Saint-Jean-de-Folleville",
+        "date": "2026-01",
+        "locator": "La fin d’année du CCAS : contenu et total des remises de 2025."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Fleurbaix",
+    "code": "62338",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS de Fleurbaix",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 300,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 70 ans",
+    "note": "Les élus et les membres du CCAS ont distribué 300 colis à domicile le 12 décembre 2020. Les produits locaux étaient préparés par Poivre Rose. Les dons mentionnés dans le bulletin ne sont pas ajoutés.",
+    "sources": [
+      {
+        "url": "https://www.fleurbaix.fr/images/kiosque/2022/echo_50-2.pdf#page=15",
+        "title": "L’écho de Fleurbaix n°50, janvier-mars 2021",
+        "publisher": "Commune de Fleurbaix",
+        "date": "2021",
+        "locator": "Solidarité – le bulletin distingue la tournée effective des dons de colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Violès",
+    "code": "84149",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Violès",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 80 ans et plus",
+    "note": "Le reportage de décembre atteste le début des remises de colis, composés de produits gourmands sucrés ou salés. Aucun total n’est établi dans le passage accessible.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/vaucluse/2018/12/22/colis-gourmands-pour-les-aines",
+        "title": "Colis gourmands pour les aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2018-12-22",
+        "locator": "La commune a commencé la distribution aux aînés ; le contenu est donné dans l’article."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Romagnieu",
+    "code": "38343",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Romagnieu",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 140,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés bénéficiaires de la commune",
+    "note": "Le CCAS et les élus ont distribué 140 colis le 18 décembre. Le reportage mentionne notamment des chocolats et du vin pétillant, ainsi qu’une composition florale.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2021/12/20/colis-de-noel-mission-livraison-reussie-pour-le-ccas-et-des-elus",
+        "title": "Colis de Noël : mission livraison réussie pour le CCAS et des élus",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2021-12-20",
+        "locator": "La légende donne 140 colis remis ; la notice de l’article aux archives décrit le contenu."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Saint-Brice-Courcelles",
+    "code": "51474",
+    "dept": "51",
+    "region": "Grand Est",
+    "org": "Commune de Saint-Brice-Courcelles",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin municipal de mai 2026 situe en 2021 le début des remises de colis gourmands, en remplacement du repas proposé jusqu’en 2020. Il ne chiffre pas cette première édition. Le choix annoncé pour 2026 n’est pas inclus.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/e46a18214aa9274dd6f4aae8aed99331",
+        "title": "Saint-Brice-Courcelles Info, mai 2026",
+        "publisher": "Commune de Saint-Brice-Courcelles",
+        "date": "2026-05",
+        "locator": "Dispositif de fin d’année en faveur des aînés, rétrospective municipale distinguant 2021 et la formule prévue pour 2026."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

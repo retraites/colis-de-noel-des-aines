@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Arques-la-Bataille",
+    "code": "76026",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune et CCAS d’Arques-la-Bataille",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 300,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le bulletin de février 2026 fait le bilan des fêtes de fin d’année et compte 300 colis distribués. Il décrit des douceurs sucrées et salées et des achats locaux de chocolats. Arques-la-Bataille en Seine-Maritime, distincte d’Arques dans le Pas-de-Calais.",
+    "sources": [
+      {
+        "url": "https://s9703f3fb39ab6364.jimcontent.com/download/version/1769675639/module/12368485194/name/Arques%2BEnsemble%2B19.pdf#page=4",
+        "title": "Arques ensemble no 19, février 2026, Des colis pour nos aînés",
+        "publisher": "Commune d’Arques-la-Bataille",
+        "date": "2026-02",
+        "locator": "Page 4, rétrospective des fêtes : 300 colis distribués et description de leur contenu."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Arles",
+    "code": "13004",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS d’Arles et restaurant La Chassagnette",
+    "title": "Paniers solidaires de légumes frais",
+    "year": 2020,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 20,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes en difficulté fréquentant les foyers du CCAS",
+    "note": "La CCI relate une distribution de 20 paniers de légumes biologiques issus du jardin du restaurant La Chassagnette au Sambuc, en partenariat avec les équipes du CCAS, pendant le confinement. Les 5 à 6 personnes sont la capacité alimentaire indicative d’un panier, pas un nombre de bénéficiaires supplémentaires. Opération distincte des Paniers partagés du Pays d’Arles.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/des-entreprises-engag-es-dossier-sp-cial-p-5-cci-arles-7469065",
+        "title": "Le magazine des entrepreneurs du Pays d’Arles, été 2020, Les bons légumes bio du restaurant La Chassagnette",
+        "publisher": "CCI du Pays d’Arles",
+        "date": "2020",
+        "locator": "Page 5 : compte rendu du partenariat restaurant–CCAS et de la distribution des 20 paniers de légumes."
+      }
+    ],
+    "canalRecherche": "Magazine de la CCI"
+  },
+  {
+    "city": "Murviel-lès-Montpellier",
+    "code": "34179",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "CCAS de Murviel-lès-Montpellier et bénévoles de la Banque alimentaire",
+    "title": "Distribution de colis alimentaires",
+    "year": 2018,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires admis sur dossier de ressources",
+    "note": "Le bulletin municipal de septembre 2018 décrit la distribution régulière de colis par les bénévoles de la Banque alimentaire, avec permanences et dossiers suivis en mairie. Aucun nombre de colis remis n’est indiqué. Le millésime est celui de l’édition imprimée, pas de l’indexation.",
+    "sources": [
+      {
+        "url": "https://www.murviel.fr/wp-content/bulletinsmunicipaux/SEPTEMBRE_OK_web.pdf#page=9",
+        "title": "Murviel Infos, septembre 2018, Merci aux bénévoles de la Banque alimentaire",
+        "publisher": "Commune de Murviel-lès-Montpellier",
+        "date": "2018-09",
+        "locator": "Rubrique Banque alimentaire et permanences du CCAS : distribution décrite comme activité en cours."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Murviel-lès-Montpellier",
+    "code": "34179",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Murviel-lès-Montpellier",
+    "title": "Colis de douceurs de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 80 ans et plus",
+    "note": "Le bulletin de janvier 2024 confirme que les élus et les bénévoles du CCAS ont distribué des colis de douceurs aux aînés à la fin de 2023. Aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/25347debc001783ee938e589da371275",
+        "title": "Murviel Infos, janvier 2024, Des colis pour nos aînés",
+        "publisher": "Commune de Murviel-lès-Montpellier",
+        "date": "2024-01",
+        "locator": "Rubrique « Des colis pour nos aînés » du bulletin, paragraphe sur la remise de fin d’année."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal reproduit"
+  },
+  {
+    "city": "Saint-Jean-Saint-Maurice-sur-Loire",
+    "code": "42239",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Saint-Jean-Saint-Maurice-sur-Loire",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La Gazette municipale du premier trimestre 2025 confirme la distribution avant les fêtes de Noël 2024 de colis confectionnés par Le Serpentin, épicerie de produits locaux. Le repas du 25 janvier 2025 est distinct. Pas de total, et pas de cumul avec les coffrets en maison de retraite mentionnés à part.",
+    "sources": [
+      {
+        "url": "https://saintjeansaintmaurice.fr/Data/downloads/Article/5221923922_431_gazette-1er-trim-2025.pdf#page=2",
+        "title": "La Gazette municipale, premier trimestre 2025, Repas et colis des anciens",
+        "publisher": "Commune de Saint-Jean-Saint-Maurice-sur-Loire",
+        "date": "2025",
+        "locator": "Rubrique « Repas et colis des anciens » dans les manifestations et informations ; distribution terminée avant les fêtes."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

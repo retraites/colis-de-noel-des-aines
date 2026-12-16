@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Contamine-sur-Arve",
+    "code": "74087",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Contamine-sur-Arve",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés concernés, dont résidents en EHPAD",
+    "note": "Le compte rendu de Noël 2023 décrit des remises de colis composés de produits d’artisans locaux. Il dénombre 110 coffrets garnis, dont 33 pour couples et 3 pour des résidents en EHPAD ; il ne donne pas un décompte distinct des remises.",
+    "sources": [
+      {
+        "url": "https://www.contamine-sur-arve.fr/wp-content/uploads/2024/02/ContaSurArve_n5_2024-BD.pdf#page=45",
+        "title": "L’Essentiel n°5, revue municipale 2024, p. 45",
+        "publisher": "Commune de Contamine-sur-Arve",
+        "date": "2024-02",
+        "locator": "Bilan municipal des visites et de la composition ; 110 désigne les colis garnis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Contamine-sur-Arve",
+    "code": "74087",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Contamine-sur-Arve",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes et couples de plus de 75 ans",
+    "note": "Le bilan de Noël 2024 décrit les visites et remises de produits locaux. Le total de 118 correspond aux colis préparés (78 seuls, 36 couples, 4 EHPAD), pas à un décompte final de remises.",
+    "sources": [
+      {
+        "url": "https://www.contamine-sur-arve.fr/wp-content/uploads/2025/04/Lessentiel-2025.pdf#page=45",
+        "title": "L’Essentiel, janvier 2025, p. 45",
+        "publisher": "Commune de Contamine-sur-Arve",
+        "date": "2025-01",
+        "locator": "Bilan du CCAS : distribution effective et nature alimentaire, total final non publié."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Trédarzec",
+    "code": "22347",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "CCAS et commune de Trédarzec",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus, y compris en établissement",
+    "note": "Le bilan confirme les visites et remises de Noël 2024 entre Noël et le Nouvel An. Les 147 colis étaient à livrer, dont 15 en établissement ; aucun décompte final séparé. Le bulletin décrit notamment terrine, chocolats et gâteaux bretons.",
+    "sources": [
+      {
+        "url": "https://tredarzec.fr/images/documents/Bulletin_communal/MAIRIE_TREDARZEC_BULLETIN_44.pdf#page=17",
+        "title": "Mouezh Trédar n°44, début 2025, p. 17",
+        "publisher": "Commune de Trédarzec",
+        "date": "2025",
+        "locator": "Le bulletin rétrospectif relate les remises réelles et décrit la composition."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Le Touvet",
+    "code": "38511",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune du Touvet",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du Touvet",
+    "note": "Le reportage de décembre 2025 constate la remise de colis par le CCAS et les jeunes élus. Le colis réunissait notamment du confit de canard, des terrines et du pain d’épices. Aucun total confirmé dans le passage lu.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2025/12/08/les-benevoles-du-ccas-et-les-petits-conseillers-municipaux-ont-joue-au-pere-noel",
+        "title": "Le Dauphiné Libéré, 8 décembre 2025",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-08",
+        "locator": "Reportage sur les remises effectives et la composition des colis."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Le Touvet",
+    "code": "38511",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune du Touvet",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 200,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "Le bulletin rapporte près de 200 colis simples et doubles effectivement remis le vendredi 2 décembre 2022. Le repas du dimanche est distinct. Le bulletin d’automne confirme le caractère gourmand du colis pour cette édition.",
+    "sources": [
+      {
+        "url": "https://www.letouvet.com/wordpress/wp-content/uploads/2023/09/LeTouvetmag-Hiver-2022-23-web.pdf#page=9",
+        "title": "Le Touvet Mag, hiver 2022–2023, p. 9",
+        "publisher": "Commune du Touvet",
+        "date": "2022-12",
+        "locator": "Bilan municipal : près de 200 remis. Composition gourmande confirmée par le bulletin de programme : https://demo.letouvet.com/wp-content/uploads/2022/12/BM202210.pdf#page=24."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

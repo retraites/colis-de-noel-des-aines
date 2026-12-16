@@ -1,0 +1,33 @@
+[
+  {
+    "city": "Sauviat",
+    "code": "63414",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Sauviat",
+    "title": "Colis de Noël aux aînés du CCAS",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ayant choisi le colis plutôt que le repas ; âge minimum non indiqué.",
+    "note": "Le bilan du CCAS indique que les 42 aînés ayant choisi le colis ont reçu des produits locaux, notamment confiture, jus de fruits, rillettes, champignons et chocolats. Le chiffre de 42 concerne les personnes ayant choisi le colis, non un décompte séparé de colis. Le repas des aînés et les cadeaux aux enfants sont des opérations distinctes. Date précise de remise non indiquée.",
+    "sources": [
+      {
+        "url": "https://www.sauviat.fr/wp-content/uploads/2024/01/Info-Sauviat-60.pdf#page=2",
+        "title": "Info Sauviat n° 60, 1er trimestre 2024",
+        "publisher": "Commune de Sauviat",
+        "date": null,
+        "locator": "Page PDF 2, colonne gauche, rubrique Actions Noël du CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

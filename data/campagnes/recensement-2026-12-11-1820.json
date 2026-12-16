@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Arnaud-Guilhem",
+    "code": "31018",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune d’Arnaud-Guilhem",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 40,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le 11 décembre 2021, les élus ont remis une quarantaine de colis de produits locaux achetés par la mairie. Les 20 cadeaux pour enfants, offerts par le comité des fêtes, sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2021/12/14/la-commune-distribue-les-cadeaux-de-noel-9990963.php",
+        "title": "La Dépêche du Midi, 14 décembre 2021",
+        "publisher": "La Dépêche du Midi",
+        "date": "2021-12-14",
+        "locator": "Le reportage distingue les colis de produits locaux remis aux aînés des jouets offerts aux enfants."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Arnaud-Guilhem",
+    "code": "31018",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune d’Arnaud-Guilhem",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin communal rapporte la remise de colis aux aînés le 11 décembre 2022. Le procès-verbal du 5 décembre précise que les produits provenaient de producteurs locaux. Aucun total de colis remis n’est indiqué dans le bilan.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/301bd0364376dfcff29554c74a86f172",
+        "title": "Bulletin municipal n° 8, rubrique Arbre de Noël",
+        "publisher": "Commune d’Arnaud-Guilhem",
+        "date": "2023-02",
+        "locator": "Le bulletin confirme la remise ; le procès-verbal municipal de la même semaine établit l’origine des produits."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Genis-Pouilly",
+    "code": "01354",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Saint-Genis-Pouilly",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 335,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "En décembre 2021, 335 colis gourmands ont été remis en mairie. Le magazine municipal donne 335 dans son titre et plus de 330 dans le corps du bilan. Le CCAS a fait appel aux commerçants locaux.",
+    "sources": [
+      {
+        "url": "https://www.saint-genis-pouilly.fr/file/9036/download?token=LryUoEws#page=8",
+        "title": "Trait d’Union n° 188, février 2022, p. 8",
+        "publisher": "Ville de Saint-Genis-Pouilly",
+        "date": "2022-02",
+        "locator": "Le magazine confirme les remises et le caractère alimentaire des colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Laversine",
+    "code": "02415",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "Commune de Laversine",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La mairie rapporte la remise de colis aux aînés à Noël 2024. Les produits venaient d’une boutique de terroir à Villers-Cotterêts. Les bons d’achat pour les enfants sont distincts et ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/4259b8e0ddc179d16adddeb16dba7c08",
+        "title": "Compte rendu municipal de décembre 2024",
+        "publisher": "Commune de Laversine",
+        "date": "2024-12",
+        "locator": "Le compte rendu confirme les remises et précise la provenance des produits."
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Lorp-Sentaraille",
+    "code": "09289",
+    "dept": "09",
+    "region": "Occitanie",
+    "org": "Commune de Lorp-Sentaraille",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus",
+    "note": "Les élus ont remis des coffrets sucrés et salés aux aînés, avec un format simple et un format couple. L’article indique 130 administrés concernés, pas 130 colis remis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2023/12/21/de-beaux-colis-de-noel-distribues-aux-aines-11655847.php",
+        "title": "La Dépêche du Midi, 21 décembre 2023",
+        "publisher": "La Dépêche du Midi",
+        "date": "2023-12-21",
+        "locator": "Le reportage distingue les remises effectives, le contenu alimentaire et les administrés concernés."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

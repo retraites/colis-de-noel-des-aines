@@ -1,0 +1,133 @@
+[
+  {
+    "city": "Saffré",
+    "code": "44149",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Saffré",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 100,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 75 ans et plus ayant choisi le colis.",
+    "note": "Le CCAS et le conseil municipal des enfants ont distribué 100 colis composés de produits locaux aux aînés qui avaient choisi le colis plutôt que le repas du 7 octobre 2023.",
+    "sources": [
+      {
+        "url": "https://www.cc-nozay.fr/medias/2024/01/httpswww.saffre.frmediassites5202401SAFFRE-Janv-Fev-2024.pdf#page=5",
+        "title": "Saffré, bulletin municipal de janvier–février 2024",
+        "publisher": "Commune de Saffré",
+        "date": "2024-01",
+        "locator": "Page 5, « Des colis de Noël pour les aîné(e)s de la commune » : nombre remis et composition."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saffré",
+    "code": "44149",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Saffré",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 100,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 75 ans et plus ayant choisi le colis.",
+    "note": "Le CCAS et le conseil municipal des enfants ont distribué 100 colis principalement alimentaires, avec notamment des chocolats, des confitures, de la terrine et une infusion. Ce bilan est distinct de l’édition de 2023 et du Noël solidaire du 16 novembre.",
+    "sources": [
+      {
+        "url": "https://www.saffre.fr/medias/sites/5/2025/01/Saffre%CC%81_321-Janvier-Fe%CC%81vrier-2025web.pdf#page=8",
+        "title": "Saffré Infos n°321, janvier–février 2025",
+        "publisher": "Commune de Saffré",
+        "date": "2025-01",
+        "locator": "Page 8, rubrique « Des colis de Noël », volume effectivement remis et produits locaux."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Montsenelle",
+    "code": "50273",
+    "dept": "50",
+    "region": "Normandie",
+    "org": "CCAS et commune de Montsenelle",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans, y compris en EHPAD.",
+    "note": "Le bulletin de décembre confirme la remise de colis confectionnés par la Biscuiterie de Sainte-Mère-Église aux habitants de plus de 80 ans, y compris les résidents d’EHPAD. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.montsenelle.fr/ad_attachment/2021/bulletin%202021.pdf#page=1",
+        "title": "Regards de Montsenelle, décembre 2021",
+        "publisher": "Commune de Montsenelle",
+        "date": "2021-12",
+        "locator": "Page 1, éditorial sur les colis effectivement remis et leur confection par la biscuiterie."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Hennebont",
+    "code": "56083",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS d’Hennebont",
+    "title": "Colis de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 835,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Hennebontais de 75 ans et plus inscrits ; résidents des établissements visés par le CCAS.",
+    "note": "Le rapport distingue 700 colis remis en salle ou à domicile et 135 remis dans les EHPAD, soit 835 colis. Le magazine de novembre 2024 précise que ce colis contenait des douceurs sucrées et salées.",
+    "sources": [
+      {
+        "url": "https://www.hennebont.bzh/wp-content/uploads/DS20250703-PJ-Rapport-dactivites-2024-CCAS-Hennebont.pdf#page=23",
+        "title": "CCAS d’Hennebont, rapport d’activités 2024",
+        "publisher": "CCAS d’Hennebont",
+        "date": "2025-07-04",
+        "locator": "Page 23, bilan de la remise du 10 décembre et décompte séparé des EHPAD."
+      },
+      {
+        "url": "https://www.hennebont.bzh/wp-content/uploads/Hbt-NOV-2024-web.pdf#page=16",
+        "title": "Hennebont MAG, novembre 2024",
+        "publisher": "Ville d’Hennebont",
+        "date": "2024-11",
+        "locator": "Page 16, composition des colis de l’édition de 2024."
+      }
+    ],
+    "canalRecherche": "Rapport officiel et bulletin municipal"
+  }
+]

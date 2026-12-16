@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Bourg-lès-Valence",
+    "code": "26058",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville et CCAS de Bourg-lès-Valence",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le magazine de février 2023 confirme les remises des 14 au 16 décembre 2022. Le dossier de décembre 2022 précise que le panier contenait des produits locaux, proposé comme alternative à un spectacle. Aucun total de colis dans le bilan consulté.",
+    "sources": [
+      {
+        "url": "https://www.bourg-les-valence.fr/wp-content/uploads/dlm_uploads/2023/02/N216_Fevrier_Mag-BLV_Web.pdf#page=4",
+        "title": "BLV Mag n° 216, février 2023, p. 4",
+        "publisher": "Ville de Bourg-lès-Valence",
+        "date": "2023-02",
+        "locator": "Le bilan atteste des remises ; le dossier du même millésime décrit le panier."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Mers-les-Bains",
+    "code": "80533",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "Ville et CCAS de Mers-les-Bains",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 780,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le 18 décembre 2025, 450 colis individuels et 330 colis pour couples ont été remis salle Ernest Dailly. Le sac isotherme contenait notamment terrines, civet de canard, biscuits et chocolats.",
+    "sources": [
+      {
+        "url": "https://www.merslesbains.fr/wp-content/uploads/2026/01/JM-N-94-HIVER-2026-complet-ab-3.pdf#page=18",
+        "title": "Mers Info’ n° 94, hiver 2026, p. 16",
+        "publisher": "Ville de Mers-les-Bains",
+        "date": "2026",
+        "locator": "Le bulletin municipal confirme les 780 remises au total et détaille le contenu."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Mers-les-Bains",
+    "code": "80533",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "Ville et CCAS de Mers-les-Bains",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 65 ans et bénéficiaires",
+    "note": "La commune et le CCAS ont remis les 16 et 17 décembre 2020 un colis de produits et friandises, accompagné d’une carte. Le bulletin ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://www.merslesbains.fr/wp-content/uploads/2021/02/MERS-JM-HIVER-2021-reaplati.pdf#page=20",
+        "title": "Mers Info’ n° 74, hiver 2021, p. 18",
+        "publisher": "Ville de Mers-les-Bains",
+        "date": "2021",
+        "locator": "Le bilan communal précise les jours de remise et la nature du colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Houppeville",
+    "code": "76367",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Ville et CCAS de Houppeville",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les colis alimentaires ont été remis le 16 décembre 2025 à la salle des associations. Aucun décompte n’est donné dans le bulletin.",
+    "sources": [
+      {
+        "url": "https://www.houppeville.fr/sites/houppeville/files/BIM%2046.pdf#page=13",
+        "title": "Bulletin municipal n° 46, janvier 2026, p. 13",
+        "publisher": "Ville de Houppeville",
+        "date": "2026-01",
+        "locator": "Le bulletin municipal rapporte la remise de colis alimentaires avec l’adjointe au CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Houppeville",
+    "code": "76367",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Ville de Houppeville",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les colis alimentaires offerts par la municipalité ont été remis le 20 décembre 2022 à la salle des associations. Le bulletin ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://www.houppeville.fr/sites/houppeville/files/2023-02/Houppeville%20BIM37%20vs2.pdf#page=5",
+        "title": "L’Essentiel Houppeville n° 37, janvier 2023, p. 5",
+        "publisher": "Ville de Houppeville",
+        "date": "2023-01",
+        "locator": "Le bulletin confirme la remise et décrit les produits alimentaires."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,71 @@
+[
+  {
+    "city": "Ondres",
+    "code": "40209",
+    "dept": "40",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS d’Ondres",
+    "title": "Colis de gourmandises de Noël remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le CCAS a distribué les colis de gourmandises de Noël le 14 décembre 2023, salle Capranie, en présence des élus et de membres du conseil d’administration. Le nombre remis et la composition détaillée ne sont pas indiqués.",
+    "sources": [
+      {
+        "url": "https://www.ondres.fr/wp-content/uploads/2024/01/ondres_magazine_101_janvier2024.pdf#page=5",
+        "title": "Le magazine de la ville n° 101, janvier 2024",
+        "publisher": "Commune d’Ondres",
+        "date": null,
+        "locator": "PDF p. 5, « Les gourmandises de Noël »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Asnelles",
+    "code": "14022",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune d’Asnelles, commission municipale des affaires sociales",
+    "title": "Colis gourmands de fin d’année remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans.",
+    "note": "Le bulletin municipal de février 2021 confirme la remise de colis gourmands aux aînés pour les fêtes de fin d’année 2020 par la commission municipale des affaires sociales. Nombre de colis et ingrédients non indiqués.",
+    "sources": [
+      {
+        "url": "https://www.asnelles.fr/wp-content/uploads/2021/03/BM-f%C3%A9vrier-2021.pdf#page=15",
+        "title": "Asnelles Infos, février 2021",
+        "publisher": "Commune d’Asnelles",
+        "date": null,
+        "locator": "PDF p. 15, retour de la remise des colis gourmands."
+      },
+      {
+        "url": "https://www.asnelles.fr/wp-content/uploads/2021/03/BM-f%C3%A9vrier-2021.pdf#page=10",
+        "title": "Asnelles Infos, février 2021",
+        "publisher": "Commune d’Asnelles",
+        "date": null,
+        "locator": "PDF p. 10, commission municipale des affaires sociales et public concerné."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

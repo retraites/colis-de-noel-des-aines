@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Bonnemain",
+    "code": "35029",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "CCAS de Bonnemain",
+    "title": "Colis de Noël du CCAS",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 147,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus de Bonnemain",
+    "note": "Le bulletin de janvier 2018 confirme le portage des colis de Noël en 2017 : 98 colis individuels et 49 colis pour un couple, soit 147 colis remis. Les colis contenaient notamment du chocolat, de la terrine et des gâteaux.",
+    "sources": [
+      {
+        "url": "https://www.bonnemain.fr/wp-content/uploads/2024/07/bulletin_bonnemain_2018.pdf#page=9",
+        "title": "Bulletin municipal de Bonnemain, janvier 2018",
+        "publisher": "Commune de Bonnemain",
+        "date": "2018-01",
+        "locator": "P. 9, remise à domicile avec un colis par personne seule ou par couple."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bonnemain",
+    "code": "35029",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "CCAS de Bonnemain",
+    "title": "Colis de Noël du CCAS",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 140,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus de Bonnemain",
+    "note": "Le bulletin de janvier 2020 confirme le portage des colis de Noël en 2019 : 95 colis individuels et 45 colis pour un couple, soit 140 colis remis. Les colis contenaient notamment du chocolat, de la terrine et des gâteaux.",
+    "sources": [
+      {
+        "url": "https://www.bonnemain.fr/wp-content/uploads/2024/07/bulletin_bonnemain_dec2019.pdf#page=7",
+        "title": "Bulletin municipal de Bonnemain, janvier 2020",
+        "publisher": "Commune de Bonnemain",
+        "date": "2020-01",
+        "locator": "P. 7, remise à domicile avec un colis par personne seule ou par couple."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Jungholtz",
+    "code": "68159",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune de Jungholtz",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 100,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans de Jungholtz",
+    "note": "Le bulletin municipal confirme qu’une centaine de colis ont été confectionnés et livrés à domicile le 12 décembre 2020, à la place du repas collectif. Le coffret de produits alsaciens comprenait notamment des biscuits ; le menu comportait aussi une choucroute et un dessert.",
+    "sources": [
+      {
+        "url": "https://jungholtz.fr/wp-content/uploads/2022/01/BulMunicipal-2021-N29-Janvier.pdf#page=6",
+        "title": "S’ Dorfblättla, janvier 2021, n°29",
+        "publisher": "Commune de Jungholtz",
+        "date": "2021-01",
+        "locator": "Page 6 : quantité approximative, livraison effective et produits alimentaires."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Castétis",
+    "code": "64177",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Castétis",
+    "title": "Colis gourmands des aînés, campagne de Noël 2025",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Castétis absents ou empêchés au repas",
+    "note": "Le bulletin de janvier 2026 indique que les colis de la campagne de Noël 2025, préparés par la Cave d’Angèle, ont été distribués en janvier 2026 aux absents du repas. Le procès-verbal du 22 octobre 2025 rattache le colis à l’alimentation ; le nombre exact et les produits ne sont pas détaillés.",
+    "sources": [
+      {
+        "url": "https://www.castetis.fr/fileadmin/uploads/1_vie-communale/3_communication-municipale/2_bulletins-municipaux/Bulletin_janvier_2026.pdf#page=8",
+        "title": "Bulletin municipal de Castétis, janvier 2026",
+        "publisher": "Commune de Castétis",
+        "date": "2026-01",
+        "locator": "Page 8 : remise de janvier ; procès-verbal du conseil du 22 octobre 2025, rubrique repas et colis des aînés."
+      }
+    ],
+    "canalRecherche": "bulletin et conseil municipal"
+  },
+  {
+    "city": "Cherbourg-en-Cotentin",
+    "code": "50129",
+    "dept": "50",
+    "region": "Normandie",
+    "org": "CCAS de Cherbourg-en-Cotentin",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans disposant de ressources modestes",
+    "note": "La mairie annonce la tournée du 1er au 18 décembre 2026. Un reportage d’ICI Cotentin du 2 décembre confirme son démarrage et le portage des premiers colis, garnis notamment de madeleines et de chocolat. Aucun nombre définitif de colis effectivement remis n’est confirmé.",
+    "sources": [
+      {
+        "url": "https://podscan.fm/podcasts/les-journaux-ici-cotentin/episodes/le-journal-de-12h-ici-cotentin-356",
+        "title": "Les journaux, ICI Cotentin, 2 décembre 2026",
+        "publisher": "ICI Cotentin (Radio France)",
+        "date": "2026-12-02",
+        "locator": "Retranscription du journal de 12 h ; article municipal « Solidarité avec les aînés » du 1er décembre pour le périmètre."
+      }
+    ],
+    "canalRecherche": "presse locale et annonce municipale"
+  }
+]

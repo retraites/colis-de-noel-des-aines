@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Grenade",
+    "code": "31232",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Grenade",
+    "title": "Colis de Noël des aînés",
+    "year": 2009,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 75 ans et plus",
+    "note": "Le bulletin de mars 2010 rend compte des remises du Noël précédent. Les élus ont remis des colis à domicile : confit de canard, vin, boisson sans alcool et confiseries de fournisseurs locaux. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.mairie-grenade.fr/wp-content/uploads/2024/02/BM7_mars2010.pdf#page=8",
+        "title": "Bulletin municipal de Grenade, mars 2010, p. 8",
+        "publisher": "Commune de Grenade (Haute-Garonne)",
+        "date": "2010-03",
+        "locator": "Le bulletin confirme les remises et détaille les produits."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Gagnac-sur-Garonne",
+    "code": "31205",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Gagnac-sur-Garonne",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits en mairie",
+    "note": "Le reportage de décembre décrit une distribution déjà en cours, notamment lors du portage des repas à domicile, en remplacement du repas des aînés annulé. Aucun décompte final.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2020/12/24/animations-de-noel-et-colis-gourmands-9275887.php",
+        "title": "Animations de Noël et colis gourmands",
+        "publisher": "La Dépêche du Midi",
+        "date": "2020-12-24",
+        "locator": "Le reportage décrit des remises effectives et les distingue des animations des enfants."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Gagnac-sur-Garonne",
+    "code": "31205",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "CCAS de Gagnac-sur-Garonne",
+    "title": "Colis gourmands offerts en remplacement du repas des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 220,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant demandé un colis ou inscrits au repas",
+    "note": "Le CCAS indique que 220 colis gourmands ont été remis après le report du repas prévu le 29 janvier 2022.",
+    "sources": [
+      {
+        "url": "https://www.gagnac-sur-garonne.fr/wp-content/uploads/2022/02/GAGNACAIS-FEVRIER-2022-WEB.pdf#page=9",
+        "title": "Le Gagnacais, février 2022, p. 9",
+        "publisher": "Commune de Gagnac-sur-Garonne",
+        "date": "2022-02",
+        "locator": "Bilan municipal : 220 colis remis aux aînés, et non 220 inscriptions."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Cepoy",
+    "code": "45061",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Cepoy",
+    "title": "Colis gastronomiques de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans inscrits et empêchés d’assister au repas annuel",
+    "note": "Le bulletin relate et photographie la tournée du 8 décembre 2018. Il mentionne 140 colis à porter, sans bilan final séparé. Les plaids offerts en maison de retraite ne sont pas des colis alimentaires.",
+    "sources": [
+      {
+        "url": "https://www.ville-cepoy.fr/wp-content/uploads/2019/03/Cepoy-com-92-4.pdf#page=8",
+        "title": "Cepoy Communication, n° 92, p. 8",
+        "publisher": "Commune de Cepoy",
+        "date": "2019-03",
+        "locator": "Bilan municipal de la tournée et photographie d’une remise."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Cepoy",
+    "code": "45061",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "Commune et CCAS de Cepoy",
+    "title": "Colis gastronomiques de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits, âgés de 70 ans et plus",
+    "note": "Le bulletin confirme des remises en salle et à domicile. Il annonce 180 colis, mais détaille 54 colis couples et 102 individuels sans expliquer l’écart. Les 210 bénéficiaires ne sont pas un nombre de colis et les 20 colis cosmétiques d’EHPAD sont distincts. Total non retenu.",
+    "sources": [
+      {
+        "url": "https://www.ville-cepoy.fr/wp-content/uploads/2026/02/Cepoy-Com-119-2.pdf#page=8",
+        "title": "Cepoy Communication, n° 119, p. 8",
+        "publisher": "Commune de Cepoy",
+        "date": "2026-02",
+        "locator": "Bilan municipal de décembre 2025, remises vérifiées ; décompte interne incohérent."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

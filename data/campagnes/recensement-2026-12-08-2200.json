@@ -1,0 +1,146 @@
+[
+  {
+    "city": "Sainte-Cécile",
+    "code": "85202",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Sainte-Cécile",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 85 ans et plus et résidents de la résidence autonomie Les Grands-Parents.",
+    "note": "Le bulletin de janvier 2025 atteste les remises de Noël aux habitants de 85 ans et plus et aux résidents de la résidence autonomie. Les colis étaient confectionnés par l’épicerie fine L’Instant Thé de Chantonnay ; le bulletin ne donne pas de quantité ni la liste des produits.",
+    "sources": [
+      {
+        "url": "https://saintececile85.fr/wp-content/uploads/2025/01/Lyre-2025-1_compressed.pdf#page=26",
+        "title": "La Lyre 2025, bulletin municipal de Sainte-Cécile",
+        "publisher": "Commune de Sainte-Cécile",
+        "date": "2025-01",
+        "locator": "Page 26, distribution effective, public et confection par l’épicerie fine L’Instant Thé."
+      },
+      {
+        "url": "https://www.paysdechantonnay.fr/restaurations/salon-de-the-linstant-the/",
+        "title": "L’Instant Thé",
+        "publisher": "Pays de Chantonnay",
+        "locator": "Fiche de l’épicerie fine mentionnant les paniers gourmands."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal et établissement de confection"
+  },
+  {
+    "city": "Alissas",
+    "code": "07008",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS d’Alissas",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le reportage et sa légende confirment qu’au moins un colis gourmand a été remis lors de la tournée de décembre. Le total n’est pas établi.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/ardeche/2018/12/24/colis-gourmands-pour-les-aines",
+        "title": "Colis gourmands pour les aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2018-12-24",
+        "locator": "Titre et légende de la remise observée."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  },
+  {
+    "city": "Saint-Romans",
+    "code": "38453",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Mairie et CCAS de Saint-Romans",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "La mairie et le CCAS ont remplacé le repas par des colis de produits fermiers. Le reportage documente 190 colis (111 pour les personnes seules et 79 pour les couples), mais mentionne aussi « plus de 190 » : le total final n’est pas établi.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2020/12/12/distribution-des-colis-aux-aines-et-solidarite-locale",
+        "title": "Distribution des colis aux aînés et solidarité locale",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-12",
+        "locator": "Chapeau, légende et début du reportage : produits locaux, organisateurs, public et remise."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  },
+  {
+    "city": "Hennebont",
+    "code": "56083",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS d’Hennebont",
+    "title": "Colis de Noël des seniors",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 832,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors et résidents d’EHPAD, dont d’anciens habitants d’Hennebont.",
+    "note": "Le rapport d’activité indique 700 colis remis, principalement à la salle Chevassu, et 132 en EHPAD. Le marché des colis a été attribué à l’ESAT Alter Ego, dont l’activité de coffrets gourmands est documentée ; le détail du contenu n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://www.hennebont.bzh/wp-content/uploads/DS20240901pjbis.pdf#page=9",
+        "title": "Rapport d’activité 2023 du CCAS",
+        "publisher": "CCAS d’Hennebont",
+        "date": "2024-09-09",
+        "locator": "Page 9 : 700 colis et 132 autres en EHPAD."
+      },
+      {
+        "url": "https://www.hennebont.bzh/wp-content/uploads/DS20231202.pdf#page=2",
+        "title": "Compte rendu de délégation du 5 décembre 2023",
+        "publisher": "CCAS d’Hennebont",
+        "date": "2023-12-05",
+        "locator": "Attribution du marché des colis de Noël à l’ESAT Alter Ego, notifiée le 9 octobre 2023."
+      },
+      {
+        "url": "https://www.adapei56.com/wp-content/uploads/2022/09/Catalogue-2022-A5.pdf#page=8",
+        "title": "Catalogue des paniers gourmands",
+        "publisher": "Adapei du Morbihan",
+        "date": "2022",
+        "locator": "Offre de paniers et coffrets alimentaires préparés par l’ESAT Alter Ego ; n’établit pas la composition exacte de la commande d’Hennebont."
+      }
+    ],
+    "canalRecherche": "Rapport d’activité, marché et catalogue du fournisseur"
+  }
+]

@@ -1,0 +1,219 @@
+[
+  {
+    "city": "Les Clayes-sous-Bois",
+    "code": "78165",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS des Clayes-sous-Bois",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 120,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors éligibles ne participant pas au banquet",
+    "note": "Le 7 décembre, remise à l’Espace Jacqueline Auriol et à domicile pour certains. Les livraisons ne sont pas un total supplémentaire.",
+    "sources": [
+      {
+        "url": "https://www.lesclayessousbois.fr/news/seniors/colis-de-noel-les-clayes-sous-bois",
+        "title": "Des colis gourmands pour les seniors",
+        "publisher": "Ville des Clayes-sous-Bois",
+        "date": "2026-12-07",
+        "locator": "La ville confirme la distribution de 120 colis le 7 décembre."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "La Barben",
+    "code": "13009",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune et CCAS de La Barben",
+    "title": "Colis de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés bénéficiaires",
+    "note": "Plus de 80 colis de produits locaux livrés au domicile avant Noël ; pas de total exact.",
+    "sources": [
+      {
+        "url": "https://www.labarben.fr/wp-content/uploads/2026/02/JournalMairieLaBarbenJANV2026compressed.pdf#page=13",
+        "title": "Journal de la mairie de La Barben, janvier 2026, p. 13",
+        "publisher": "Commune de La Barben",
+        "date": "2026-01",
+        "locator": "Le bulletin confirme plus de 80 colis effectivement distribués aux seniors."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bompas",
+    "code": "66021",
+    "dept": "66",
+    "region": "Occitanie",
+    "org": "Commune de Bompas",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans",
+    "note": "Remises par les élus et les délégués de quartier ; l’ESAT Charles-de-Menditte a confectionné les colis. Aucun total annoncé.",
+    "sources": [
+      {
+        "url": "https://www.association-sauvy.fr/presse_archivesd2.php",
+        "title": "Colis de Noël à Bompas",
+        "publisher": "Association Joseph Sauvy",
+        "date": "2021-12-20",
+        "locator": "Le fournisseur associatif indique que la distribution municipale a bien été réalisée."
+      }
+    ],
+    "canalRecherche": "bilan du partenaire"
+  },
+  {
+    "city": "Arcueil",
+    "code": "94003",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "Commune d’Arcueil",
+    "title": "Colis de Noël des retraités",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Retraités et résidents en EHPAD",
+    "note": "Remises à la galerie Julio González et à domicile. Les 85 colis à l’EHPAD Grand Cèdre sont un groupe identifié, pas un chiffre communal total. Bons aux familles distincts.",
+    "sources": [
+      {
+        "url": "https://www.arcueil.fr/wp-content/uploads/2024/02/ANC-341-FEVRIER-2024.pdf#page=4",
+        "title": "Arcueil Notre Cité no 341, février 2024, p. 4",
+        "publisher": "Ville d’Arcueil",
+        "date": "2024-02",
+        "locator": "Le bulletin documente la remise et les livraisons aux retraités qui ne pouvaient venir."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Sathonay-Camp",
+    "code": "69292",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Sathonay-Camp",
+    "title": "Colis de Noël des aînés de Sathonay-Camp",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 68 ans",
+    "note": "Plus de 600 colis remis à domicile par la municipalité ; pas de total exact. La Métropole est une rubrique géographique, pas l’organisateur.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2022/12/24/plus-de-600-colis-de-noel-remis-aux-aines",
+        "title": "Plus de 600 colis de Noël remis aux aînés",
+        "publisher": "Le Progrès",
+        "date": "2022-12-24",
+        "locator": "Le reportage relate des remises par les élus de Sathonay-Camp pour les aînés."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Mandres-les-Roses",
+    "code": "94047",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Mandres-les-Roses",
+    "title": "Coffrets gourmands des seniors",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 70 ans inscrits",
+    "note": "Remise à la salle de la Bergerie les 19, 20 et 21 décembre. Quantité non publiée.",
+    "sources": [
+      {
+        "url": "https://www.mandreslesroses.fr/retour-en-images-remise-du-coffret-gourmand-aux-seniors-2023",
+        "title": "Retour en images : remise du coffret gourmand",
+        "publisher": "Ville de Mandres-les-Roses",
+        "date": "2023-12-26",
+        "locator": "Le bilan communal confirme que les seniors ont réceptionné leurs coffrets."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Stains",
+    "code": "93072",
+    "dept": "93",
+    "region": "Île-de-France",
+    "org": "Ville de Stains",
+    "title": "Colis de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors inscrits",
+    "note": "Les 1 920 colis sont les commandes, pas un décompte des remises. Total final non publié.",
+    "sources": [
+      {
+        "url": "https://www.stains.fr/actualites/fetes-solidaires-colis-de-noel/",
+        "title": "Fêtes solidaires – colis de Noël",
+        "publisher": "Ville de Stains",
+        "date": "2024-12-30",
+        "locator": "Le reportage municipal se déroule lors de la remise de colis par les agents et les bénévoles."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

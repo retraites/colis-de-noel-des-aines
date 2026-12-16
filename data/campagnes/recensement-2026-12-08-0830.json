@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Fleury-la-Vallée",
+    "code": "89167",
+    "dept": "89",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Fleury-la-Vallée",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 70 ans et plus ayant choisi le colis",
+    "note": "Le bulletin indique la remise du 16 décembre et identifie des biscuits et du pain d’épices. Les 72 convives du repas de novembre sont un autre décompte.",
+    "sources": [
+      {
+        "url": "https://def773hwqc19t.cloudfront.net/files/news/attachments/2591/2024127105012964713_bulletin_2024-1.pdf#page=12",
+        "title": "Le FleuryVallien, bulletin municipal de janvier 2024",
+        "publisher": "Mairie de Fleury-la-Vallée",
+        "date": "2024-01",
+        "locator": "Page 12 : remise de colis avec biscuits et pain d’épices le 16 décembre 2023."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Fleury-la-Vallée",
+    "code": "89167",
+    "dept": "89",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Fleury-la-Vallée",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 70 ans et plus ayant choisi le colis",
+    "note": "Le bulletin indique la remise du 14 décembre et donne des exemples de produits locaux. Le repas du 24 novembre est un événement distinct.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/11744/2025/bulletin_20janv2025.pdf#page=12",
+        "title": "Le FleuryVallien, bulletin municipal de janvier 2025",
+        "publisher": "Mairie de Fleury-la-Vallée",
+        "date": "2025-01",
+        "locator": "Page 12 : remise de colis garnis de produits locaux le 14 décembre 2024."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Entzheim",
+    "code": "67124",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune et CCAS d’Entzheim",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "236 colis ont été retirés à l’Escale au moment du conseil. Les 39 annoncés à domicile ne sont pas confirmés par ce document ; le total de campagne reste inconnu.",
+    "sources": [
+      {
+        "url": "https://www.entzheim.fr/wp-content/uploads/2025/02/5-10-decembre-2020.pdf#page=15",
+        "title": "Procès-verbal du conseil municipal du 10 décembre 2020",
+        "publisher": "Mairie d’Entzheim",
+        "date": "2020-12-10",
+        "locator": "Page 15 : des colis de produits festifs locaux ont été retirés à l’Escale."
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Le Passage",
+    "code": "38296",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS du Passage (Isère)",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le reportage de décembre atteste la distribution par les membres du CCAS, sans indiquer de quantité.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2025/12/23/les-aines-ont-recu-leurs-colis",
+        "title": "Les aînés ont reçu leurs colis",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-23",
+        "locator": "L’article confirme que le CCAS a distribué des colis gourmands aux aînés pour la fin de 2025."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Montilliers",
+    "code": "49211",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Montilliers",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans et résidents du Prieuré",
+    "note": "Le bulletin décrit les tournées aux aînés et confirme une remise aux résidents du Prieuré le 22 décembre. Aucun nombre de colis indiqué.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/fd6caa79daf2ec114442c01554a91376",
+        "title": "Bulletin municipal 2025, Préparation et distribution des colis de Noël",
+        "publisher": "Mairie de Montilliers",
+        "date": null,
+        "locator": "Page 23 : des colis gourmands ont été composés le 19 décembre ; le CCAS en a remis aux résidents du Prieuré le 22 décembre."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

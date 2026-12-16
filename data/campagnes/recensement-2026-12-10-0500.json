@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Montlouis-sur-Loire",
+    "code": "37156",
+    "dept": "37",
+    "region": "Centre-Val de Loire",
+    "org": "Ville et CCAS de Montlouis-sur-Loire",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 711,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La mairie indique 711 colis remis à domicile par les élus. Colis composé notamment de plats en bocaux et de chocolat, distinct du repas collectif.",
+    "sources": [
+      {
+        "url": "https://www.ville-montlouis-loire.fr/actualites/la-solidarite-au-coeur-de-laction-municipale/",
+        "title": "La solidarité au cœur de l’action municipale",
+        "publisher": "Ville de Montlouis-sur-Loire",
+        "date": null,
+        "locator": "Rubrique Le colis de Noël : total distribué en 2024."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Montlouis-sur-Loire",
+    "code": "37156",
+    "dept": "37",
+    "region": "Centre-Val de Loire",
+    "org": "Service municipal de l’emploi et de la solidarité, avec le Secours populaire et les Restos du Cœur",
+    "title": "Distribution de colis alimentaires pendant le confinement",
+    "year": 2020,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants aidés pendant le confinement",
+    "note": "Le service municipal a participé aux distributions pendant le confinement ; les colis étaient préparés par les associations. Le bulletin ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://www.ville-montlouis-loire.fr/medias/2021/01/Vivacite_159_janvier_fevrier_2021_min.pdf",
+        "title": "Vivacité no 159, retour sur l’année 2020",
+        "publisher": "Ville de Montlouis-sur-Loire",
+        "date": "2021-01",
+        "locator": "Page imprimée 8, repère 3 : participation du service municipal à la distribution de colis alimentaires."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Mathieu-de-Tréviers",
+    "code": "34276",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "CCAS de Saint-Mathieu-de-Tréviers (Paniers solidaires)",
+    "title": "Distributions hebdomadaires de colis alimentaires",
+    "year": 2026,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers fragiles de la commune",
+    "note": "La mairie décrit des remises hebdomadaires dans le cadre des Paniers solidaires, sous l’égide du CCAS, sans total publié. La collecte de novembre annoncée par ailleurs n’est pas comptée comme remise.",
+    "sources": [
+      {
+        "url": "https://www.ville-saint-mathieu-de-treviers.fr/actualites/deux-jours-pour-aider-collecte-alimentaire-les-6-et-7-novembre/",
+        "title": "Deux jours pour aider : collecte alimentaire les 6 et 7 novembre",
+        "publisher": "Ville de Saint-Mathieu-de-Tréviers",
+        "date": "2026-11-05",
+        "locator": "Corps de l’article : colis alimentaires distribués chaque semaine ; denrées périssables complétées par le CCAS."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Fontaines-sur-Saône",
+    "code": "69088",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Fontaines-sur-Saône",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne participant pas à l’après-midi festif",
+    "note": "Le CCAS a remis les colis gourmands au cours de décembre 2024 à ceux qui n’avaient pas participé à l’après-midi du 30 novembre. Le bulletin ne donne pas de nombre.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/881f53e4beb982b0c00779524e4acfa3",
+        "title": "Bulletin municipal no 68, hiver 2025",
+        "publisher": "Ville de Fontaines-sur-Saône",
+        "date": "2025",
+        "locator": "Page 11, passage sur les colis gourmands effectivement reçus à Noël."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Pontfaverger-Moronvilliers",
+    "code": "51440",
+    "dept": "51",
+    "region": "Grand Est",
+    "org": "CCAS de Pontfaverger-Moronvilliers",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 68 ans et plus n’assistant pas au repas",
+    "note": "Le bulletin confirme les dépôts par les élus et bénévoles. Les 163 se rapportent aux colis préparés le 14 décembre ; le nombre final remis n’est pas indiqué. Colis comprenant notamment chocolats et bûchettes.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/4010ae378e009336b7c9427e6646ea31",
+        "title": "Bulletin municipal de fin d’année 2024, Colis de Noël",
+        "publisher": "Commune de Pontfaverger-Moronvilliers",
+        "date": "2024-12",
+        "locator": "Article sur la préparation puis le dépôt des colis gourmands par les élus et bénévoles."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

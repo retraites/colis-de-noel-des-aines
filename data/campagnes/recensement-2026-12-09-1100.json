@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Bourgueil",
+    "code": "37031",
+    "dept": "37",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Bourgueil",
+    "title": "Sachets gourmands de fin d’année",
+    "year": 2020,
+    "family": "festif-solidaire",
+    "stage": "distribue",
+    "q": 335,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 73 ans et plus et habitants en situation de handicap suivis par les correspondants de quartiers",
+    "note": "335 sachets remis par les élus en décembre 2020. Biscuits et pâtes de fruits d’un artisan de la commune, avec un masque en tissu. Opération distincte de toute collecte ultérieure du conseil municipal des jeunes.",
+    "sources": [
+      {
+        "url": "https://www.bourgueil.fr/wp-content/uploads/2023/01/VivonsBourgueil3.pdf#page=9",
+        "title": "Vivons Bourgueil no 3, janvier 2021, CCAS",
+        "publisher": "Commune de Bourgueil",
+        "date": "2021-01",
+        "locator": "Page imprimée 16, rubrique CCAS : 335 sachets préparés et remis courant décembre."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Larçay",
+    "code": "37124",
+    "dept": "37",
+    "region": "Centre-Val de Loire",
+    "org": "Commune et CCAS de Larçay",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus ne pouvant ou ne souhaitant pas participer au repas",
+    "note": "Le bulletin de janvier–mars 2026 relate la distribution des fêtes de fin 2025 par les élus. Colis préparés pour le CCAS et comprenant du miel local ; La Charrette à Chambray-lès-Tours en est le fournisseur, pas le distributeur. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://www.ville-larcay.fr/fileadmin/www.ville-larcay.fr/MEDIA/_Publications/Larcay_Infos/2026/Larcay_Infos_40.pdf#page=6",
+        "title": "Larçay Infos no 40, janvier–mars 2026, CCAS",
+        "publisher": "Commune de Larçay",
+        "date": "2026",
+        "locator": "Page 6, « Repas de la nouvelle année et colis de Noël » : la remise est décrite au passé, distincte du repas de février 2026."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Moncel-sur-Seille",
+    "code": "54374",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Moncel-sur-Seille",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 63,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le bulletin décrit 63 colis remis à domicile avant Noël à 17 couples et 46 personnes. Gourmandises chocolatées et vin pétillant. Édition distincte des 79 remis en 2024.",
+    "sources": [
+      {
+        "url": "https://mairiedemoncelsurseille.com/wp-content/uploads/2026/03/Gdm-34.pdf#page=2",
+        "title": "Gazette de Moncel-sur-Seille no 34, Colis de Noël des anciens",
+        "publisher": "Commune de Moncel-sur-Seille",
+        "date": "2024-01",
+        "locator": "Page 2, colonne gauche : composition, visite de remise et décompte des 63 colis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Châteauneuf-de-Galaure",
+    "code": "26083",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Châteauneuf-de-Galaure",
+    "title": "Paniers garnis de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le CCAS rapporte 148 colis ou cadeaux livrés en décembre au total, avec panier garni, poinsettia ou bouteille selon l’âge. Le nombre de paniers alimentaires n’est pas ventilé. Les 75 caisses de denrées de la collecte de la Banque alimentaire sont une opération distincte.",
+    "sources": [
+      {
+        "url": "https://chateauneuf-de-galaure.fr/wp-content/uploads/sites/195/2021/05/Lettre-Mensuelle_Janvier-2021_6.pdf#page=2",
+        "title": "La Castelneuvoise no 6, janvier 2021, Du côté du CCAS",
+        "publisher": "Commune de Châteauneuf-de-Galaure",
+        "date": "2021-01",
+        "locator": "Page 2, « Distribution des colis de fin d’année aux ainés » : colis livrés par le CCAS en décembre."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Uffholtz",
+    "code": "68342",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune d’Uffholtz",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune, avec colis prévu pour les résidents à la maison de retraite",
+    "note": "L’Alsace décrit le retrait de colis le samedi 19 décembre 2020 à la mairie, en remplacement du repas annuel. Le contenu gourmand est illustré par la photographie des colis ouverts avec fruits et produits emballés. Les 185 personnes mentionnées ne sont pas un décompte exact des paniers effectivement remis.",
+    "sources": [
+      {
+        "url": "https://www.aux-aneries-uffholtz.fr/wp-content/uploads/2021/01/Alsace-24122020-min.pdf",
+        "title": "Distribution des colis de Noël aux aînés, 24 décembre 2020",
+        "publisher": "L’Alsace",
+        "date": "2020-12-24",
+        "locator": "Coupure relue visuellement : brefs compte rendu du retrait le samedi précédant la parution et photographie de colis."
+      }
+    ],
+    "canalRecherche": "Presse locale, coupure archivée"
+  }
+]

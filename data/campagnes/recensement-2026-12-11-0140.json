@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Marlieux",
+    "code": "01235",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Marlieux",
+    "title": "Colis de Noël des aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui n’avaient pas participé au repas communal",
+    "note": "Le site municipal atteste les remises par le CCAS et des bénévoles le 20 décembre 2014. Les colis de gourmandises étaient préparés par le boucher local. La quinzaine citée est le nombre approximatif de bénéficiaires, non un décompte de colis.",
+    "sources": [
+      {
+        "url": "https://marlieux.com/articles/381",
+        "title": "Distribution des colis de Noël par le CCAS",
+        "publisher": "Commune de Marlieux",
+        "date": "2014-12-27",
+        "locator": "Compte rendu municipal, remise du 20 décembre"
+      }
+    ],
+    "canalRecherche": "archives municipales"
+  },
+  {
+    "city": "Saint-Just-le-Martel",
+    "code": "87156",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Mairie de Saint-Just-le-Martel",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Le bulletin de février 2022 atteste la distribution par les élus avant les fêtes de fin 2021. Le guide communal 2022 confirme le caractère gourmand de ce programme annuel : https://saintjustlemartel.fr/wp-content/uploads/2022/01/Guide-des-arrivants-2022-internet.pdf#page=31. Les coffrets de remplacement du cabaret annulé de janvier 2022 ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://saintjustlemartel.fr/wp-content/uploads/2022/02/Bulletin-Fevrier-2022.pdf#page=10",
+        "title": "Vivre à Saint-Just-le-Martel, février 2022",
+        "publisher": "Mairie de Saint-Just-le-Martel",
+        "date": null,
+        "locator": "Rubrique « Festivités de fin d’année pour les aînés de la commune »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Andancette",
+    "code": "26009",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Mairie d’Andancette",
+    "title": "Colis gourmands de fin d’année",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Le bulletin indique que les conseillers municipaux ont distribué les colis gourmands après l’annulation du repas. Le nombre de 201 désigne les personnes qui ont reçu un colis, sans décompte séparé des colis.",
+    "sources": [
+      {
+        "url": "https://www.andancette.fr/wp-content/uploads/2022/07/202012_BulletinMunicipal_Decembre.pdf#page=7",
+        "title": "Bulletin municipal de décembre 2020",
+        "publisher": "Mairie d’Andancette",
+        "date": null,
+        "locator": "p. 7, retour sur la distribution aux aînés"
+      }
+    ],
+    "canalRecherche": "archives municipales"
+  },
+  {
+    "city": "Romilly-sur-Andelle",
+    "code": "27493",
+    "dept": "27",
+    "region": "Normandie",
+    "org": "Conseil municipal de Romilly-sur-Andelle",
+    "title": "Paniers gourmands à la résidence de la Potière",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de la Potière",
+    "note": "Le bulletin municipal confirme les remises individuelles du samedi 9 janvier 2021 par les élus, sans indication de quantité. Il s’agit du rendez-vous de la résidence, distinct de la tournée communale du 19 décembre 2020.",
+    "sources": [
+      {
+        "url": "https://communes.cdcla.fr/app/uploads/sites/14/2023/05/lettre_fev_2021.pdf#page=2",
+        "title": "Lettre de Romilly, février 2021",
+        "publisher": "Commune de Romilly-sur-Andelle",
+        "date": null,
+        "locator": "p. 2, vœux aux résidents de la Potière"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bléré",
+    "code": "37027",
+    "dept": "37",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Bléré",
+    "title": "Colis alimentaires remis en décembre",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires de l’aide alimentaire",
+    "note": "Le magazine municipal relate la distribution de colis alimentaires le 20 décembre 2024. Les cadeaux des salariés, les bons d’achat et le goûter organisé avec La Croix-en-Touraine sont des actions distinctes. Pas de total des colis alimentaires publié.",
+    "sources": [
+      {
+        "url": "https://www.ville-blere.fr/wp-content/uploads/2025/03/mag_infos_163-WEB.pdf#page=38",
+        "title": "Mag’ Infos n°163, Bléré",
+        "publisher": "Ville de Bléré",
+        "date": null,
+        "locator": "p. 38, rubrique « Noël du CCAS »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

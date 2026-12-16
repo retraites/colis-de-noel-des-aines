@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Plougastel-Daoulas",
+    "code": "29189",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Plougastel-Daoulas",
+    "title": "Colis gourmands des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 820,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Plougastel-Daoulas",
+    "note": "Le bilan 2021 du CCAS indique 820 colis gourmands distribués en mairie ou à domicile à la place du repas d’octobre annulé. Les 315 cadeaux aux résidents d’EHPAD sont mentionnés à part et ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://ville-plougastel.bzh/wp-content/uploads/2023/07/ABS-2023_PlougastelDaoulas_RapportFinal_.pdf#page=57",
+        "title": "Analyse des besoins sociaux 2023, bilan CCAS 2021, p. 57 du PDF",
+        "publisher": "CCAS de Plougastel-Daoulas",
+        "date": "2023",
+        "locator": "Le tableau indique le millésime, la remise et la distinction entre colis et cadeaux en établissement."
+      }
+    ],
+    "canalRecherche": "rapport du CCAS"
+  },
+  {
+    "city": "Charmoy",
+    "code": "89085",
+    "dept": "89",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Charmoy (Yonne)",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 81,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Charmoy",
+    "note": "Le bulletin rapporte 81 colis gourmands remis pour Noël 2020, dont 64 simples et 17 doubles, pour 98 personnes. Les colis contenaient des produits locaux ; des élues ont livré les personnes qui ne pouvaient pas se déplacer.",
+    "sources": [
+      {
+        "url": "https://www.charmoy89.fr/userfile/fichier-telechargement/1629902029-20210201-2253--Communication-bulletin-municipal---18-janvier-2020---envoi-imprimeur.pdf#page=6",
+        "title": "Bulletin municipal de janvier 2021, p. 6",
+        "publisher": "Commune de Charmoy",
+        "date": "2021-01",
+        "locator": "Le bilan distingue 81 colis remis et 98 bénéficiaires, et décrit les remises et le contenu local."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Amant-Tallende",
+    "code": "63315",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Saint-Amant-Tallende",
+    "title": "Ballotins de chocolat des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant pas se déplacer dans les commerces",
+    "note": "Le bilan du dispositif 2021 indique la remise de ballotins de chocolat à 23 personnes dont neuf en EHPAD. Le nombre de ballotins n’est pas indiqué séparément. Les bons d’achat pour les autres aînés ne sont pas comptés.",
+    "sources": [
+      {
+        "url": "https://saintamanttallende.fr/wp-content/uploads/2021/05/20210408-CR-CM-St-Amant.pdf#page=4",
+        "title": "Compte rendu du conseil municipal du 8 avril 2021, p. 4",
+        "publisher": "Commune de Saint-Amant-Tallende",
+        "date": "2021-04-08",
+        "locator": "Le compte rendu distingue les destinataires des ballotins physiquement remis et les bons d’achat."
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Mont-Saint-Aignan",
+    "code": "76451",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune de Mont-Saint-Aignan",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1018,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Le magazine municipal de janvier 2025 indique 1 018 colis individuels ou pour couples remis en décembre 2024. Le numéro 147, p. 7, précise que cette édition contenait des produits gourmands et du terroir.",
+    "sources": [
+      {
+        "url": "https://www.montsaintaignan.fr/fileadmin/mediatheque/Kiosque/Magazine/_149_Le_Mag_site.pdf#page=2",
+        "title": "Mont-Saint-Aignan Le Mag, n° 149, p. 2",
+        "publisher": "Commune de Mont-Saint-Aignan",
+        "date": "2025-01",
+        "locator": "Le bilan municipal donne le total physique et le numéro 147 documente le contenu de la même campagne."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Tourville-sur-Arques",
+    "code": "76707",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune de Tourville-sur-Arques",
+    "title": "Colis de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 150,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Tourville-sur-Arques",
+    "note": "L’archive municipale reproduit un article du 20 décembre 2017 selon lequel près de 150 colis de douceurs ont été distribués lors du retrait en mairie.",
+    "sources": [
+      {
+        "url": "https://www.tourville-sur-arques.fr/dans-presse-ccdf",
+        "title": "Les anciens ont reçu leur colis",
+        "publisher": "Paris-Normandie, reproduit par la commune de Tourville-sur-Arques",
+        "date": "2017-12-20",
+        "locator": "L’article reproduit par la mairie distingue les colis effectivement remis et décrit leur contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "archive de presse sur le site municipal"
+  }
+]

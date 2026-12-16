@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Nabord",
+    "code": "88429",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Saint-Nabord",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 620,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants à partir de 71 ans",
+    "note": "Plus de 620 colis de douceurs et produits locaux remis à domicile les deux premiers week-ends de décembre. Le bulletin ne donne pas le total exact.",
+    "sources": [
+      {
+        "url": "https://www.saint-nabord.fr/UserFiles/File/gazette-pdf/gazette-les-ptites-infos-n2.pdf#page=21",
+        "title": "Les p’tites infos n° 2, PDF p. 21",
+        "publisher": "Commune de Saint-Nabord",
+        "date": "2020-12",
+        "locator": "Retour municipal sur la distribution effective de l’édition de Noël 2020."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Nabord",
+    "code": "88429",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Saint-Nabord",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants à partir de 71 ans",
+    "note": "Les élus et des jeunes bénévoles ont remis à domicile les colis de douceurs et produits locaux début décembre, en remplacement du repas. Aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://www.saint-nabord.fr/UserFiles/File/gazette-pdf/2022/bulletinannee2021.pdf#page=14",
+        "title": "Bulletin municipal, bilan 2021, PDF p. 14",
+        "publisher": "Commune de Saint-Nabord",
+        "date": "2022-01",
+        "locator": "Retour municipal sur la distribution effective de l’édition de Noël 2021."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Nabord",
+    "code": "88429",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Saint-Nabord",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 487,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 71 ans et plus",
+    "note": "487 colis gourmands remis, notamment avec choucroute, terrine, biscuits et confiture de mirabelles.",
+    "sources": [
+      {
+        "url": "https://www.saint-nabord.fr/UserFiles/File/gazette-pdf/2024/bulletinannee2023.pdf#page=17",
+        "title": "Bulletin municipal, bilan 2023, PDF p. 17",
+        "publisher": "Commune de Saint-Nabord",
+        "date": "2024-01",
+        "locator": "Retour municipal sur la distribution effective de l’édition de Noël 2023."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Nabord",
+    "code": "88429",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Saint-Nabord",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 501,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 72 ans et plus n’ayant pas pu assister au repas",
+    "note": "Le compte rendu des remises de décembre indique 501 paniers avec des mets salés, des douceurs et du vin. Le repas d’octobre est distinct.",
+    "sources": [
+      {
+        "url": "https://www.saint-nabord.fr/UserFiles/File/gazette-pdf/2026/bulletin-n-19.pdf#page=10",
+        "title": "Bulletin municipal n° 19, bilan 2025, PDF p. 10",
+        "publisher": "Commune de Saint-Nabord",
+        "date": "2026-02",
+        "locator": "Retour municipal sur la distribution effective de l’édition de Noël 2025."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Duclair",
+    "code": "76222",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune et CCAS de Duclair",
+    "title": "Colis de chocolats de Noël à l’EHPAD",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de l’EHPAD de Duclair",
+    "note": "Des chocolats de Noël ont été remis aux résidents lors de la visite municipale du 22 décembre. Le nombre de colis n’est pas indiqué. Ne concerne pas la distribution à domicile.",
+    "sources": [
+      {
+        "url": "https://www.duclair.fr/actualites/distribution-de-colis-de-noel-a-lehpad/",
+        "title": "Distribution de colis de Noël à l’EHPAD",
+        "publisher": "Commune de Duclair",
+        "date": "2025-12",
+        "locator": "Retour municipal sur la remise en établissement du lundi 22 décembre 2025."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

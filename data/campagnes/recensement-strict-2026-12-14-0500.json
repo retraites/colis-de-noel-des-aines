@@ -1,0 +1,102 @@
+[
+  {
+    "city": "Ruy-Montceau",
+    "code": "38348",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Ruy-Montceau",
+    "title": "Colis alimentaires de Noël des aînés",
+    "year": 2012,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 248,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans de la commune.",
+    "note": "Le bulletin de janvier 2013 rend compte de 248 colis distribués avant Noël 2012 par le CCAS. Le colis réunissait foie gras, griottes, papillotes et vin. L’INSEE indique que la fusion simple de Ruy et Montceau était effective au 1er juillet 2012 (code 38348).",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/29189/2025/janvier_2013_courrier-ruymontois-.pdf#page=6",
+        "title": "Le Courrier Ruymontois, janvier 2013 — Colis de Noël",
+        "publisher": "Commune de Ruy-Montceau",
+        "date": null,
+        "locator": "P. 6, « Colis de Noël », et couverture de janvier 2013. Fichier municipal lisible et page contrôlée visuellement."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Rouen",
+    "code": "76540",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Ville de Rouen",
+    "title": "Colis gastronomiques de Noël des aînés",
+    "year": 2010,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 8000,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; le reportage rétrospectif indique que le dispositif créé en 2009 ciblait les plus de 70 ans.",
+    "note": "Le bilan municipal de 2010 confirme 8 000 colis de Noël distribués aux aînés. Le reportage ICI de novembre 2015 caractérise le dispositif municipal instauré en 2009 : colis alimentaires festifs incluant notamment foie gras et chocolats. Le chiffre de 2010 est celui de la source municipale, non la moyenne citée dans le reportage.",
+    "sources": [
+      {
+        "url": "https://rouen.fr/sites/default/files/legacy/rm343.pdf#page=15",
+        "title": "Rouen magazine n°343 — La rétro 2010",
+        "publisher": "Ville de Rouen",
+        "date": "2011-01-05",
+        "locator": "P. 15, encadré « Thé dansant » ; couverture du 5 au 19 janvier 2011. Page contrôlée visuellement."
+      },
+      {
+        "url": "https://www.ici.fr/infos/economie-social/plus-de-colis-de-noel-pour-7000-retraites-rouen-1446651924",
+        "title": "Plus de colis de Noël pour 7000 retraités à Rouen",
+        "publisher": "ICI Normandie (Radio France)",
+        "date": "2015-11-04",
+        "locator": "Rappel du colis alimentaire des aînés et de la composition festive depuis 2009."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Vieille-Église",
+    "code": "62852",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Vieille-Église",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2012,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le journal relate la remise par les élus de colis de Noël aux aînés de Vieille-Église, en commençant par le béguinage. Le colis réunissait notamment du chocolat, de la confiture, une bûche, une pintade et des Saint-Jacques. Aucun total n’est indiqué pour cette commune.",
+    "sources": [
+      {
+        "url": "https://www.fichier-pdf.fr/2012/12/28/nord-littoral-du-28-d-cembre-2012/nord-littoral-du-28-d-cembre-2012.pdf#page=19",
+        "title": "Nord Littoral du 28 décembre 2012 — Vieille-Église, « Un colis bien garni »",
+        "publisher": "Nord Littoral",
+        "date": "2012-12-28",
+        "locator": "P. 20 imprimée, p. 19 du fichier public. Rubrique « Communes » ; colonne Vieille-Église contrôlée sur le fac-similé."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  }
+]

@@ -1,0 +1,140 @@
+[
+  {
+    "city": "Puybegon",
+    "code": "81215",
+    "dept": "81",
+    "region": "Occitanie",
+    "org": "Commune de Puybegon",
+    "title": "Boîtes de chocolats de Noël offertes aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés présents au goûter de Noël du 9 décembre ; âge minimal non indiqué.",
+    "note": "Chaque participant est reparti avec une boîte de chocolats. Le loto et ses paniers de lot ne sont pas comptés, pas plus que les produits servis au goûter. Nombre de boîtes non publié.",
+    "sources": [
+      {
+        "url": "https://www.mairie-puybegon.com/wp-content/uploads/2023/12/ECHO-PDF-DEC-23-1.pdf#page=12",
+        "title": "Écho de Puybegon, décembre 2023",
+        "publisher": "Commune de Puybegon",
+        "date": null,
+        "locator": "PDF p. 12, « Noël des aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Murat",
+    "code": "15138",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Murat",
+    "title": "Paniers garnis de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés muratais de plus de 70 ans.",
+    "note": "Le bulletin indique que les élus ont apporté en décembre 2022 un panier garni contenant une bouteille de vin, une terrine et des chocolats. L’entrée de cinéma était un complément et n’est pas assimilée à un colis. Nombre non publié.",
+    "sources": [
+      {
+        "url": "https://www.murat.fr/userfile/fichier-telechargement/1672843215-n107.pdf#page=11",
+        "title": "Bulletin d’information de Murat n° 107, janvier 2023",
+        "publisher": "Commune de Murat",
+        "date": null,
+        "locator": "PDF p. 11, « Distribution des colis de Noël des aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Canteleu",
+    "code": "76157",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune de Canteleu",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 2400,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Canteleu ; seuil d’âge non indiqué dans les pièces citées.",
+    "note": "Le bulletin de janvier 2026 indique 2 400 colis remis lors des fêtes de décembre 2025. Le bulletin de novembre 2025 identifie le colis offert comme gourmand. Le marché concernant 2 340 colis salés et sucrés est un périmètre d’achat, non le chiffre de remise ; il ne remplace pas le bilan municipal. L’annonce de 2026 est une campagne distincte.",
+    "sources": [
+      {
+        "url": "https://www.ville-canteleu.fr/wp-content/uploads/2025/12/Le-Cantilien-042.pdf#page=4",
+        "title": "Le Cantilien n° 42, janvier 2026",
+        "publisher": "Commune de Canteleu",
+        "date": null,
+        "locator": "PDF p. 4, rétrospective des fêtes, total des colis remis."
+      },
+      {
+        "url": "https://www.ville-canteleu.fr/wp-content/uploads/2025/10/Le-Cantilien-040.pdf#page=15",
+        "title": "Le Cantilien n° 40, novembre 2025",
+        "publisher": "Commune de Canteleu",
+        "locator": "PDF p. 15, « Colis de Noël », nature et dates de la campagne.",
+        "date": null
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-Hilaire-de-Brethmas",
+    "code": "30259",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "CCAS de Saint-Hilaire-de-Brethmas",
+    "title": "Paniers garnis de Noël remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 279,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 80 ans et plus, seuls ou en couple.",
+    "note": "Le CCAS indique avoir distribué 279 paniers garnis en décembre 2024. Le bulletin municipal identifie cette distribution comme l’opération de Noël. Le rapport distingue 100 autres colis gourmands remis dans deux établissements, sans ventiler les deux publics : ils ne sont pas inclus dans le chiffre retenu.",
+    "sources": [
+      {
+        "url": "https://sainthilairedebrethmas.fr/app/uploads/sites/76/2025/04/2025_06_Finances_-_Budget_CCAS_-_Approbation_du_CFU_merge.pdf#page=19",
+        "title": "Compte financier unique 2024 du CCAS — rapport de présentation",
+        "publisher": "Commune de Saint-Hilaire-de-Brethmas",
+        "date": null,
+        "locator": "PDF p. 19, bilan de décembre 2024."
+      },
+      {
+        "url": "https://sainthilairedebrethmas.fr/app/uploads/sites/34/2024/11/ECHO_NOV_24_V8-def-pour-site-internet.pdf#page=12",
+        "title": "L’Écho de Saint-Hilaire, novembre 2024",
+        "publisher": "Commune de Saint-Hilaire-de-Brethmas",
+        "locator": "PDF p. 12, rubrique « Social – Santé », programme de Noël.",
+        "date": null
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

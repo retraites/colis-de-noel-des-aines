@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Jevoncourt",
+    "code": "54278",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Jevoncourt",
+    "title": "Colis de Noël du terroir des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 7,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "Un colis de produits du terroir offert par la commune à chacun des sept aînés. Les mugs avec papillotes remis à 40 foyers constituaient une autre opération.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/culture-loisirs/2020/12/30/colis-de-noel",
+        "title": "Jevoncourt, Colis de Noël, 30 décembre 2020",
+        "publisher": "L’Est Républicain",
+        "date": "2020-12-30",
+        "locator": "Compte rendu avec nombre, bénéficiaires et nature du colis."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Verosvres",
+    "code": "71571",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Vérosvres",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans n’ayant pas participé au repas",
+    "note": "Le CCAS a rendu visite aux aînés de plus de 80 ans n’ayant pas participé au repas et aux personnes hospitalisées, avec un colis contenant notamment des chocolats. Aucun total.",
+    "sources": [
+      {
+        "url": "https://www.verosvres.fr/uploads/verosvres/documents/bulletins-municipaux/2015-bulletin-municipal-verosvres.pdf#page=28",
+        "title": "Bulletin municipal de Vérosvres 2015, action sociale",
+        "publisher": "Commune de Vérosvres",
+        "date": null,
+        "locator": "Rétrospective du volet communal : remises de colis avec chocolats."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Verosvres",
+    "code": "71571",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Vérosvres",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 15,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans n’ayant pas participé au repas",
+    "note": "Un colis contenant notamment des chocolats remis à chacune des quinze personnes de plus de 80 ans n’ayant pas participé au repas. Organisation communale avec participation financière du CIAS.",
+    "sources": [
+      {
+        "url": "https://www.verosvres.fr/uploads/verosvres/documents/bulletins-municipaux/2017-bulletin-municipal-verosvres.pdf#page=36",
+        "title": "Bulletin municipal de Vérosvres 2017, action sociale",
+        "publisher": "Commune de Vérosvres",
+        "date": null,
+        "locator": "Rétrospective du volet communal : remises de colis avec chocolats."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Verosvres",
+    "code": "71571",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Vérosvres",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 22,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans n’ayant pas participé au repas",
+    "note": "Un colis contenant notamment des chocolats remis à chacune des vingt-deux personnes de plus de 80 ans empêchées de participer au repas. Organisation communale avec participation financière du CIAS.",
+    "sources": [
+      {
+        "url": "https://www.verosvres.fr/uploads/verosvres/documents/bulletins-municipaux/2018-bulletin-municipal-verosvres.pdf#page=32",
+        "title": "Bulletin municipal de Vérosvres 2018, action sociale",
+        "publisher": "Commune de Vérosvres",
+        "date": null,
+        "locator": "Rétrospective du volet communal : remises de colis avec chocolats."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Marolles-sur-Seine",
+    "code": "77279",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Marolles-sur-Seine",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus",
+    "note": "Le bulletin décrit la remise effective des colis le 14 décembre après le goûter. La photo du colis montre notamment des bocaux et un gâteau. Aucun total indiqué.",
+    "sources": [
+      {
+        "url": "https://www.marolles-sur-seine.fr/wp-content/uploads/2022/02/2022-01.pdf#page=7",
+        "title": "Bulletin municipal de Marolles-sur-Seine, janvier 2022, p. 7",
+        "publisher": "Commune de Marolles-sur-Seine",
+        "date": "2022-01",
+        "locator": "Article et reportage des remises du 14 décembre 2021."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

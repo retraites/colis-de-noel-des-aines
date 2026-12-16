@@ -1,0 +1,95 @@
+[
+  {
+    "city": "Cournonterral",
+    "code": "34088",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Cournonterral",
+    "title": "Coffrets gourmands remis pour le Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 90,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus, empêchés d’assister au repas par le handicap ou la maladie.",
+    "note": "Le bulletin municipal de janvier 2025 indique que les élus et les membres du conseil d’administration du CCAS ont porté à domicile 90 coffrets gourmands pour le Noël 2024 des aînés. Le repas du 14 décembre accueillant plus de 280 personnes était distinct ; le bulletin ne donne pas la date exacte des livraisons ni le détail des aliments.",
+    "sources": [
+      {
+        "url": "https://ville-cournonterral.fr/documents/kiosque/jc_janvier2025.pdf#page=12",
+        "title": "Cournon Mag’, Noël des aînés",
+        "publisher": "Commune de Cournonterral",
+        "date": null,
+        "locator": "Janvier 2025, page PDF 12."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Essert",
+    "code": "90039",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune et CCAS d’Essert",
+    "title": "Colis de Noël alimentaires remis à la Maison Âge et Vie",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 12,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés résidant à la Maison Âge et Vie.",
+    "note": "Le bulletin fait état de 12 colis de Noël déposés par le CCAS sous le sapin du salon commun le 17 décembre 2024. Les colis contenaient notamment des chocolats et biscuits de Noël. Le goûter et les autres remises en commune sont des opérations distinctes.",
+    "sources": [
+      {
+        "url": "https://www.essert.fr/wp-content/uploads/2023/10/www-ESSERT-ACTU-HIVER-2025.pdf#page=6",
+        "title": "Essert Actus, Distribution des colis de Noël à la Maison Âge et Vie",
+        "publisher": "Commune d’Essert",
+        "date": null,
+        "locator": "Hiver 2025, page 6."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Cyprien",
+    "code": "42211",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Cyprien (Loire)",
+    "title": "Colis gourmands de Noël distribués aux seniors",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de 73 ans et plus, personnes seules ou couples.",
+    "note": "Le retour municipal sur le week-end des 4 et 5 décembre 2021 indique que les élus ont distribué plus de 180 colis gourmands de Noël aux aînés. Le total exact et la composition détaillée ne sont pas indiqués.",
+    "sources": [
+      {
+        "url": "https://www.saintcyprien.fr/retour-en-photos-sur-les-evenements-du-week-end-des-4-et-5-decembre-a-saint-cyprien/",
+        "title": "Retour en photos sur les évènements du week-end des 4 et 5 décembre à Saint-Cyprien",
+        "publisher": "Commune de Saint-Cyprien (Loire)",
+        "date": null,
+        "locator": "Rétrospective du week-end des 4 et 5 décembre 2021, rubrique colis de Noël."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

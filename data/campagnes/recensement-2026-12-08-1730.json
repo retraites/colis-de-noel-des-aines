@@ -1,0 +1,188 @@
+[
+  {
+    "city": "Cagny",
+    "code": "14119",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune de Cagny",
+    "title": "Colis gourmands annuels des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 259,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus",
+    "note": "Les élus ont remis 107 colis pour les couples et 152 colis simples le 31 mars. Les 366 seniors sont le nombre de bénéficiaires, pas de colis.",
+    "sources": [
+      {
+        "url": "https://www.cagny.fr/mairie/nos-engagements/realisations-et-actions-municipales",
+        "title": "Réalisations et actions municipales, bilan de 2026",
+        "publisher": "Commune de Cagny",
+        "date": "2026-03",
+        "locator": "Le bilan de janvier à avril 2026 confirme les remises et les deux quantités."
+      }
+    ],
+    "canalRecherche": "Site municipal"
+  },
+  {
+    "city": "Cagny",
+    "code": "14119",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune de Cagny",
+    "title": "Colis gourmands annuels des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 268,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus",
+    "note": "Le 27 mars, la municipalité a remis 105 colis pour les couples et 163 colis simples. Les 373 seniors sont le nombre de bénéficiaires, pas de colis.",
+    "sources": [
+      {
+        "url": "https://www.cagny.fr/mairie/nos-engagements/realisations-et-actions-municipales",
+        "title": "Réalisations et actions municipales, bilan de 2025",
+        "publisher": "Commune de Cagny",
+        "date": "2025-03",
+        "locator": "Le bilan de février à mai 2025 confirme les retraits auprès des élus et le décompte par format."
+      }
+    ],
+    "canalRecherche": "Site municipal"
+  },
+  {
+    "city": "Cagny",
+    "code": "14119",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune de Cagny",
+    "title": "Colis gourmands annuels des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus",
+    "note": "Le 28 mars, les aînés ont retiré leurs colis préparés par une épicerie fine locale. La remise distincte de macarons à l’EHPAD n’est pas comprise.",
+    "sources": [
+      {
+        "url": "https://www.cagny.fr/mairie/nos-engagements/realisations-et-actions-municipales",
+        "title": "Réalisations et actions municipales, bilan de 2024",
+        "publisher": "Commune de Cagny",
+        "date": "2024-03",
+        "locator": "Le bilan de février à mai 2024 confirme le retrait de colis gourmands."
+      }
+    ],
+    "canalRecherche": "Site municipal"
+  },
+  {
+    "city": "Chamagnieu",
+    "code": "38067",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Chamagnieu, avec le conseil municipal des enfants",
+    "title": "Colis gourmands des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés invités qui n’ont pas pu assister au repas",
+    "note": "Le CCAS et des élus du conseil des enfants ont livré des colis aux personnes qui n’avaient pas pu assister au repas du 25 novembre.",
+    "sources": [
+      {
+        "url": "https://www.chamagnieu.com/wp-content/uploads/2022/03/BM-chamagnieu-2020.pdf#page=16",
+        "title": "L’écho du village, rubrique CCAS",
+        "publisher": "Commune de Chamagnieu",
+        "date": "2020",
+        "locator": "L’encadré date le repas de 2017 et rapporte la livraison de colis gourmands aux absents."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Chamagnieu",
+    "code": "38067",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Chamagnieu",
+    "title": "Colis gourmands des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers invités qui n’ont pas pu assister au repas des plus de 65 ans",
+    "note": "Le bulletin indique qu’environ une centaine de foyers absents du repas ont reçu un colis gourmand. Il ne donne pas de décompte exact de colis.",
+    "sources": [
+      {
+        "url": "https://www.chamagnieu.com/wp-content/uploads/2023/07/BM-Chamagnieu-2023.pdf#page=19",
+        "title": "L’écho du village, bilan CCAS, p. 18",
+        "publisher": "Commune de Chamagnieu",
+        "date": "2023",
+        "locator": "Le bilan du repas du 28 novembre 2022 revient sur le contenu des colis gourmands et les remerciements des bénéficiaires."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Chermignac",
+    "code": "17102",
+    "dept": "17",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS et commune de Chermignac",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le CCAS et les élus ont distribué des colis gourmands dont ont bénéficié 27 couples et 37 personnes seules. Le bulletin ne donne pas de décompte séparé de colis.",
+    "sources": [
+      {
+        "url": "https://www.chermignac.fr/wp-content/uploads/2025/03/Maquette-lien-chermignacais-janvier-2025.pdf#page=24",
+        "title": "Le Lien chermignacais, janvier 2025, p. 24",
+        "publisher": "Commune de Chermignac",
+        "date": "2025-01",
+        "locator": "Le bulletin de janvier 2025 relate les remises de Noël et décrit le contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

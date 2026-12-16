@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Boisemont",
+    "code": "95074",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "CCAS de Boisemont",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant ou ne souhaitant pas participer au repas",
+    "note": "Le Feuillet du quatrième trimestre relate les remises par les membres du CCAS le samedi 6 décembre 2025 aux aînés qui n’assistaient pas au repas de Noël. Le nombre de colis remis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://ville-boisemont.fr/sites/boisemont/files/document/2025-12/bulletin-4eme-trimestre-2025-web.pdf#page=4",
+        "title": "Le Feuillet, octobre–décembre 2025",
+        "publisher": "Commune de Boisemont",
+        "date": null,
+        "locator": "p. 4, retour sur le repas et les colis des seniors"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Le Cellier",
+    "code": "44028",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS du Cellier",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 150,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 85 ans et plus selon le dispositif du CCAS",
+    "note": "Le bilan municipal des actions 2025 recense 150 colis de Noël distribués. Le CCAS décrit le dispositif de colis gourmands remis à domicile aux aînés de la commune. Le bilan sépare les 78 boîtes solidaires, les trois kits scolaires et les 104 participants au repas des aînés.",
+    "sources": [
+      {
+        "url": "https://www.lecellier.fr/fileadmin/user_upload/LE_LIEN_N_123-double-page.pdf#page=2",
+        "title": "Le Lien n°123, janvier–février 2026",
+        "publisher": "Commune du Cellier",
+        "date": null,
+        "locator": "p. 2, principales actions 2025, Affaires sociales"
+      }
+    ],
+    "canalRecherche": "bulletin et page CCAS"
+  },
+  {
+    "city": "Droue-sur-Drouette",
+    "code": "28135",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Droue-sur-Drouette",
+    "title": "Paniers de gourmandises de Noël livrés aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 152,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Faute de repas de Noël, le CCAS a livré à domicile 152 paniers de gourmandises en un week-end à la fin de 2020. Les friandises remises aux écoliers relèvent d’un autre dispositif. Le bulletin ne précise pas le jour exact de livraison.",
+    "sources": [
+      {
+        "url": "https://www.mairie-droue-sur-drouette.fr/wp-content/uploads/sites/78/koba-documents/Bulletin_Municipal_2020-2021_WEB.pdf#page=6",
+        "title": "Bulletin municipal de Droue-sur-Drouette 2020–2021",
+        "publisher": "Commune de Droue-sur-Drouette",
+        "date": null,
+        "locator": "p. 6, Action sociale, Colis de Noël pour les aînés (total aussi p. 3)"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Roumégoux",
+    "code": "15166",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Roumégoux",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas du CCAS",
+    "note": "Le PV du 15 décembre atteste la remise des colis aux aînés absents du repas du 6 décembre. Le PV du 5 novembre annonçait une tournée distincte le week-end suivant. Le bilan ne précise ni le nombre remis ni la composition de cette édition.",
+    "sources": [
+      {
+        "url": "https://www.roumegoux.fr/userfile/fichier-telechargement/1774380258-seance-du-15-decembre-2025.pdf#page=7",
+        "title": "Procès-verbal du conseil municipal du 15 décembre 2025",
+        "publisher": "Commune de Roumégoux",
+        "date": "2026-03-24",
+        "locator": "p. 7, bilan du repas du CCAS et des colis remis aux absents"
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  }
+]

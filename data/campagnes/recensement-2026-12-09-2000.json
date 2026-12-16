@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Salazie",
+    "code": "97421",
+    "dept": "974",
+    "region": "La Réunion",
+    "org": "CCAS de Salazie",
+    "title": "Colis d’aide alimentaire d’urgence du CCAS",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 786,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Ménages bénéficiaires de l’aide alimentaire du CCAS",
+    "note": "Le réseau propre du CCAS a démarré en février 2024 avec la Banque alimentaire des Mascareignes. Le bilan communal indique 786 colis distribués, adaptés à la composition des foyers ; ne pas les additionner aux 20 familles mensuelles desservies par la Croix-Rouge.",
+    "sources": [
+      {
+        "url": "https://ville-salazie.fr/images/debat_d_orientation_budgetaire.pdf#page=10",
+        "title": "Rapport d’orientations budgétaires 2025, exercice 2024",
+        "publisher": "CCAS de Salazie",
+        "date": "2025-03-15",
+        "locator": "Le bilan des aides de 2024 donne explicitement 786 colis alimentaires distribués par le CCAS."
+      }
+    ],
+    "canalRecherche": "rapport du CCAS"
+  },
+  {
+    "city": "Blandy",
+    "code": "77034",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Blandy (Seine-et-Marne)",
+    "title": "Colis gourmands de fin d’année",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes seules de 75 ans et plus et bénéficiaires de l’allocation chauffage",
+    "note": "Le bulletin confirme des remises par les membres du CCAS en fin d’année. Il évoque une trentaine de personnes, pas un nombre de colis. Il s’agit de Blandy-les-Tours en Seine-et-Marne.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/blandy-les-tours-et-la-videoprotection-8054760",
+        "title": "Bulletin municipal de Blandy-les-Tours, décembre 2019",
+        "publisher": "Commune de Blandy (Seine-et-Marne)",
+        "date": null,
+        "locator": "La rubrique CCAS du bulletin reproduit confirme les remises et précise que le colis se compose de produits du terroir."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Rompon",
+    "code": "07198",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Rompon",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Rompon",
+    "note": "Après l’annulation du repas des aînés, la commune a distribué des colis quelques jours avant Noël 2020. Le bulletin montre des produits alimentaires garnissant les boîtes. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://rompon.fr/wp-content/uploads/2021/01/ROMPON-BULLETIN-N%C2%B031-Basse-definition.pdf#page=15",
+        "title": "Bulletin municipal de Rompon n°31, Vie municipale",
+        "publisher": "Commune de Rompon",
+        "date": null,
+        "locator": "Le retour municipal confirme la distribution avant Noël et illustre la composition alimentaire des colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Le Rove",
+    "code": "13088",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune du Rove",
+    "title": "Coffrets gourmands de fin d’année",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 563,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "Le bilan de Noël 2019 compte 563 coffrets gourmands distribués aux femmes. Les 463 cartons de six bouteilles de vin remis aux hommes sont une prestation distincte, non ajoutée à ce décompte.",
+    "sources": [
+      {
+        "url": "https://www.lerove.fr/pres-dun-millier-de-personnes-aux-voeux-du-maire-pour-une-soiree-pleine-de-convivialite/",
+        "title": "Vœux du maire : bilan de l’année 2019",
+        "publisher": "Commune du Rove",
+        "date": "2020-01-10",
+        "locator": "Le bilan officiel distingue les deux types de cadeaux et donne 563 coffrets gourmands effectivement distribués."
+      }
+    ],
+    "canalRecherche": "site communal"
+  },
+  {
+    "city": "Le Rove",
+    "code": "13088",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune du Rove",
+    "title": "Colis gourmands de fin d’année",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "Le communiqué de janvier 2021 confirme les remises de Noël 2020 en salle et des livraisons à domicile. Les plus de 1 000 retraits regroupent colis gourmands et lots de six bouteilles de vin ; pas de décompte alimentaire séparé.",
+    "sources": [
+      {
+        "url": "https://www.lerove.fr/le-maire-adresse-ses-meilleurs-voeux/",
+        "title": "Communiqué de vœux : bilan de Noël 2020",
+        "publisher": "Commune du Rove",
+        "date": "2021-01-10",
+        "locator": "Le communiqué rétrospectif distingue colis gourmands et lots de bouteilles et confirme les retraits par les seniors."
+      }
+    ],
+    "canalRecherche": "site communal"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Sorgues",
+    "code": "84129",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune et CCAS de Sorgues",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Sorguais de plus de 70 ans",
+    "note": "La Ville confirme la distribution commencée le 7 décembre, ainsi que la remise du 9 décembre à la résidence autonomie Le Ronquet. Plus de 2 000 colis sont annoncés sur l’ensemble de la permanence ; le total exact remis n’est pas établi. La remise en maison de retraite était encore annoncée pour le 11 décembre.",
+    "sources": [
+      {
+        "url": "https://www.sorgues.fr/decouvrir/la-municipalite/actualites/les-colis-de-noel-font-le-bonheur-de-nos-seniors.htm",
+        "title": "Les colis de Noël font le bonheur de nos seniors !",
+        "publisher": "Commune de Sorgues",
+        "date": "2026-12-09",
+        "locator": "L’actualité municipale confirme des remises et distingue les retraits tardifs et la remise à venir en maison de retraite."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Les Adrets-de-l'Estérel",
+    "code": "83001",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS des Adrets-de-l'Estérel",
+    "title": "Colis festifs de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 100,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Adréchois de 70 ans et plus",
+    "note": "La commune indique qu’environ cent colis alimentaires festifs ont été remis en mairie ou livrés à domicile. Des permanences de retrait restaient prévues ; le bilan final n’est pas établi. Le cadeau non alimentaire aux résidents de Bellestel est exclu.",
+    "sources": [
+      {
+        "url": "https://old.lesadretsdelesterel.fr/ccas-remise-de-colis-et-cadeaux-a-nos-seniors-pour-les-fetes-2020/",
+        "title": "CCAS – Remise de colis et cadeaux à nos seniors pour les fêtes 2020",
+        "publisher": "Commune des Adrets-de-l’Estérel",
+        "date": "2020-12-22",
+        "locator": "Le compte rendu confirme les remises et cite plusieurs produits alimentaires."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Gargas",
+    "code": "84047",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune et CCAS de Gargas",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 71 ans révolus",
+    "note": "Le bulletin indique que plus de 450 personnes ont reçu le colis le 19 décembre. Il distingue la remise du 21 décembre pour la pintade. Le décompte porte sur les personnes, sans dénombrement distinct des colis.",
+    "sources": [
+      {
+        "url": "https://www.gargas.fr/wp-content/uploads/2024/01/NewsLetter-N%C2%B013-Web.pdf#page=2",
+        "title": "Lettre d’information n°13, janvier 2024 – Joyeux Noël à nos aînés !",
+        "publisher": "Commune de Gargas",
+        "date": null,
+        "locator": "Page 2 : retour sur la remise du 19 décembre 2023 et sur les produits du colis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Jouarre",
+    "code": "77238",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Jouarre",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors inscrits au CCAS ayant choisi le colis",
+    "note": "Le retour municipal confirme la distribution du 6 décembre 2023. Le Jouarre Mag de novembre-décembre 2023, p. 6, identifie les colis de cette opération comme gourmands. Le nombre remis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://jouarre.fr/wp-content/uploads/2024/01/JOUARRE_la-lettre-du-maire_janvier-2024.pdf#page=4",
+        "title": "La lettre du maire, janvier 2024 – Distribution de colis de Noël",
+        "publisher": "Commune de Jouarre",
+        "date": null,
+        "locator": "Page 4 : compte rendu de la distribution du 6 décembre."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Roura",
+    "code": "97310",
+    "dept": "973",
+    "region": "Guyane",
+    "org": "Réserve communale de sécurité civile de Kourou",
+    "title": "Colis alimentaires d’urgence pendant la crise sanitaire",
+    "year": 2020,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 80,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles isolées avec enfants en difficulté financière",
+    "note": "La ville rapporte qu’environ 80 colis alimentaires ont été préparés et distribués au Pôle Culturel le 21 juillet 2020 par la réserve communale.",
+    "sources": [
+      {
+        "url": "https://www.ville-kourou.fr/retour-en-photos-de-la-campagne-de-confection-et-de-distribution-de-80-colis-alimentaires/",
+        "title": "Retour en photos de la campagne de confection et de distribution de 80 colis alimentaires",
+        "publisher": "Ville de Kourou",
+        "date": "2020-08-05",
+        "locator": "Retour municipal daté sur la campagne du 21 juillet."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Thiant",
+    "code": "59589",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Ville de Thiant",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 400,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Thiant inscrits ; colis couple si au moins un membre a 62 ans",
+    "note": "Le 13 décembre, les aînés ont retiré 210 colis pour couples et 190 individuels, soit 400 colis. Le colis contenait des produits du terroir, du vin et des friandises. Le même numéro du bulletin, étiqueté automne 2024, couvre des événements accomplis jusqu’en janvier 2025.",
+    "sources": [
+      {
+        "url": "https://thiant.fr/wordpress/documents_ext/Thiant-Infos.pdf#page=10",
+        "title": "Thiant Infos n°42, p. 10",
+        "publisher": "Ville de Thiant",
+        "date": "2025",
+        "locator": "Bilan municipal : remises, nombres physiques par formule et denrées documentés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bousbecque",
+    "code": "59098",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Bousbecque",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 499,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Bousbecque de 65 ans et plus inscrits",
+    "note": "Le 11 décembre, 499 colis fournis par le fabricant de coffrets gastronomiques Lou Berret ont été remis : 257 pour personnes seules et 242 pour couples. Une coquille a été offerte en plus, sans être comptée comme un autre colis.",
+    "sources": [
+      {
+        "url": "https://www.bousbecque.fr/wp-content/uploads/2025/04/Mag-avril-2025.pdf#page=32",
+        "title": "Magazine de Bousbecque, avril 2025, p. 32",
+        "publisher": "Commune de Bousbecque",
+        "date": "2025-04",
+        "locator": "Bilan municipal avec total remis, formule individuelle/couple et fournisseur de coffrets distingué de la coquille."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Le Bois-Plage-en-Ré",
+    "code": "17051",
+    "dept": "17",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS du Bois-Plage-en-Ré",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 300,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du Bois-Plage-en-Ré ayant opté pour un colis",
+    "note": "Près de 300 colis de produits locaux ont été distribués selon le bulletin rétrospectif de mars 2025. Le conseil de novembre 2024 situe le repas des aînés au 1er décembre 2024 et les retraits de cette édition à partir du 9 décembre. Les plus de 200 convives ne s’ajoutent pas aux colis.",
+    "sources": [
+      {
+        "url": "https://www.leboisplage.com/medias/2025/04/BM-mars-2025.pdf#page=16",
+        "title": "580 Le Mag, mars 2025, p. 16",
+        "publisher": "Commune du Bois-Plage-en-Ré",
+        "date": "2025-03",
+        "locator": "Le bulletin confirme le nombre approximatif et la composition ; le PV du 28 novembre 2024 date l’édition."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Varaville",
+    "code": "14724",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune et CCAS de Varaville",
+    "title": "Colis de Noël de produits locaux des aînés",
+    "year": 2008,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Varaville absents du repas de fin d’année",
+    "note": "Les personnes ne pouvant assister au repas ont reçu chez elles un colis de produits locaux livré par un membre du conseil municipal. Aucun total de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.varaville.fr/wp-content/uploads/2021/06/bulletin_municipal_40_ete_2009_1.pdf#page=7",
+        "title": "Bulletin municipal de Varaville n°40, été 2009, p. 7",
+        "publisher": "Commune de Varaville",
+        "date": "2009",
+        "locator": "Le bilan du CCAS décrit les remises et précise qu’il s’agit des colis 2008."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Varaville",
+    "code": "14724",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune et CCAS de Varaville",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2010,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Varaville absents du repas de fin d’année",
+    "note": "Après le repas du 10 décembre 2010, des colis de produits locaux des Saveurs d’Auge ont été remis aux personnes qui n’avaient pu y assister. La soixantaine de convives n’est pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.ot-varaville.fr/bulletins/bulletinmunicipalvaravilleete2011.pdf#page=7",
+        "title": "Bulletin municipal de Varaville, été 2011, p. 7",
+        "publisher": "Commune de Varaville",
+        "date": "2011",
+        "locator": "Le bilan du CCAS identifie l’année, la remise et les produits locaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

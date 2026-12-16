@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Cubzac-les-Ponts",
+    "code": "33143",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Cubzac-les-Ponts",
+    "title": "Colis gourmands des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 80 ans et plus",
+    "note": "Le bulletin distingue les colis gourmands des aînés et la collecte alimentaire organisée avec Saint-Gervais. Aucun total de colis indiqué.",
+    "sources": [
+      {
+        "url": "https://www.cubzaclesponts.fr/data/rawdata/bm-2025.pdf#page=7",
+        "title": "Bulletin municipal 2025, Événements solidaires",
+        "publisher": "Mairie de Cubzac-les-Ponts",
+        "date": "2025",
+        "locator": "Page 7 : le bilan communal de l’année 2024 atteste les remises aux personnes de 80 ans et plus."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Orly",
+    "code": "94054",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS d’Orly",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors orlysiens de plus de 62 ans",
+    "note": "Le bulletin indique 374 couples et 945 personnes seules servis le 12 décembre, pas un décompte distinct des coffrets. Les colis bien-être de l’EHPAD sont distincts et ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.mairie-orly.fr/wp-content/uploads/2024/12/ONV-n%C2%B0475-Janvier-Fevrier-2024.pdf#page=10",
+        "title": "Orly Notre Ville n°475, janvier–février 2024",
+        "publisher": "Mairie d’Orly",
+        "date": "2024-01",
+        "locator": "Page 10 : les élus et agents du CCAS ont remis des coffrets de produits alimentaires le 12 décembre 2023."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Puylaurens",
+    "code": "81219",
+    "dept": "81",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Puylaurens",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 126,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 83 ans et plus",
+    "note": "Le bulletin confirme que les 126 paquets de gourmandises locales ont été préparés puis livrés en mains propres au domicile.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/fbda9377f6e607d0fb4985452be674f8",
+        "title": "Bulletin municipal de février 2025, CCAS",
+        "publisher": "Mairie de Puylaurens",
+        "date": "2025-02",
+        "locator": "Page 34 : 126 colis gourmands distribués à domicile pour les fêtes 2024."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Marboz",
+    "code": "01232",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Marboz",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 188,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le reportage de décembre confirme la remise à la résidence autonomie, sans indication d’un décompte séparé pour d’autres lieux.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2024/12/16/188-colis-de-noel-distribues-par-le-centre-communal-d-action-sociale",
+        "title": "188 colis de Noël distribués par le Centre communal d’action sociale",
+        "publisher": "Le Progrès",
+        "date": "2024-12-16",
+        "locator": "Le reportage confirme 188 colis gourmands remis par le CCAS en décembre 2024."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "L'Étoile",
+    "code": "39217",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commission communale d’action sociale de L’Étoile (Jura)",
+    "title": "Colis gourmands de début d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 43,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de plus de 75 ans",
+    "note": "Les colis ont remplacé le traditionnel repas des aînés. La remise a eu lieu le 22 janvier 2022, et n’est pas attribuée à Noël 2021.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2022/01/24/les-aines-recoivent-un-colis-gourmand-du-ccas",
+        "title": "Les aînés reçoivent un colis gourmand du CCAS",
+        "publisher": "Le Progrès",
+        "date": "2022-01-24",
+        "locator": "Le reportage confirme la remise de 43 colis gourmands à L’Étoile le samedi 22 janvier 2022."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Vennecy",
+    "code": "45333",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Vennecy",
+    "title": "Colis gourmands des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans absents au repas",
+    "note": "Remise de colis gourmands après le repas du 13 novembre 2022. Le chiffre de près de 100 porte sur le repas.",
+    "sources": [
+      {
+        "url": "https://www.vennecy.fr/sites/default/files/media/document/2023-04/8.1%20-%20Bulletin%20municipal%20de%202023.pdf#page=20",
+        "title": "Bulletin municipal de 2023, p. 20",
+        "publisher": "Commune de Vennecy",
+        "date": "2023-04",
+        "locator": "Remise de colis gourmands après le repas du 13 novembre 2022. Le chiffre de près de 100 porte sur le repas."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Racho",
+    "code": "71473",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Saint-Racho",
+    "title": "Colis de friandises des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans non inscrits au repas",
+    "note": "Colis de friandises remis le 5 décembre 2021 après annulation du repas. Sept personnes seules et cinq couples ; pas de total de colis.",
+    "sources": [
+      {
+        "url": "https://fliphtml5.com/ismvo/mlun/Bulletin_Municipal_2020-2021/17/",
+        "title": "Bulletin municipal n° 26, p. 17",
+        "publisher": "Commune de Saint-Racho",
+        "date": "2021",
+        "locator": "Colis de friandises remis le 5 décembre 2021 après annulation du repas. Sept personnes seules et cinq couples ; pas de total de colis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Plouay",
+    "code": "56166",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS de Plouay",
+    "title": "Colis alimentaires mensuels du CCAS",
+    "year": 2021,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles bénéficiaires de l’aide alimentaire du CCAS",
+    "note": "En décembre 2021, le bulletin communal décrit les colis remis une fois par mois par le CCAS. Les denrées sont fournies par la Banque Alimentaire du Morbihan, et complétées par la collecte. Aucun volume 2021 renseigné.",
+    "sources": [
+      {
+        "url": "https://www.plouay.fr/wp-content/uploads/2024/10/1639749436bim-decembre-2021-web.pdf#page=17",
+        "title": "Bulletin d’informations municipales, décembre 2021, p. 17",
+        "publisher": "Commune de Plouay",
+        "date": "2021-12",
+        "locator": "Rubrique « Distribution de colis alimentaires aux familles bénéficiaires » : distributions mensuelles par le CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Poigny-la-Forêt",
+    "code": "78497",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS de Poigny-la-Forêt",
+    "title": "Paniers gourmands de Noël du CCAS",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 10,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires du CCAS",
+    "note": "Le journal de janvier 2021 décrit les cadeaux reçus par dix bénéficiaires, dont un panier gourmand chacun. Les chocolats et le coffret bien-être sont distincts. Les 16 colis de la Croix-Rouge ne sont pas ajoutés.",
+    "sources": [
+      {
+        "url": "https://www.poigny-la-foret.fr/wp-content/uploads/2021/12/journal-poigny-janvier-2021.pdf#page=23",
+        "title": "Poigny-la-Forêt Infos n° 13, p. 23",
+        "publisher": "Commune de Poigny-la-Forêt",
+        "date": "2021-01",
+        "locator": "Rubrique « Noël solidaire » : dix bénéficiaires ont reçu le panier gourmand à Noël 2020."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Pierre-d'Irube",
+    "code": "64496",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Saint-Pierre-d’Irube",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 549,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin municipal de début 2021 confirme que les 549 coffrets gourmands préparés pour 800 aînés ont été livrés à domicile par les élus et membres du CCAS. L’opération solidaire de boîtes de jouets et cadeaux est distincte.",
+    "sources": [
+      {
+        "url": "https://www.saintpierredirube.fr/wp-content/uploads/2021/02/st-pierre-bul-52-bat-2.pdf#page=12",
+        "title": "Begiz Begi n° 52, p. 12",
+        "publisher": "Commune de Saint-Pierre-d’Irube",
+        "date": "2021-02",
+        "locator": "Le dossier « Noël 2020 sous le signe de la solidarité » atteste la livraison à domicile des 549 coffrets."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

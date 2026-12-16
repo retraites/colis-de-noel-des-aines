@@ -1,0 +1,95 @@
+[
+  {
+    "city": "Montagny-en-Vexin",
+    "code": "60412",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Montagny-en-Vexin",
+    "title": "Paniers garnis de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 59,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 65 ans.",
+    "note": "La municipalité et le CCAS ont distribué 59 paniers de porte à porte. Ils comprenaient notamment des chocolats, du foie gras, des plats cuisinés et du pain d’épices. Jour exact non indiqué.",
+    "sources": [
+      {
+        "url": "https://www.montagnyenvexin.fr/wp-content/uploads/2022/01/mag.pub-n%C2%B023-janvier2022.pdf#page=1",
+        "title": "Bulletin municipal de Montagny-en-Vexin n° 23, janvier 2022",
+        "publisher": "Commune de Montagny-en-Vexin",
+        "date": null,
+        "locator": "PDF p. 1, rubrique « Noël des aînés de Montagny-en-Vexin 2021 »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Berrac",
+    "code": "32047",
+    "dept": "32",
+    "region": "Occitanie",
+    "org": "Commune de Berrac",
+    "title": "Colis gourmands des fêtes de fin d’année remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Octogénaires et nonagénaires du village.",
+    "note": "Pour les fêtes 2021–2022, la mairie et le conseil municipal des jeunes ont commencé à remettre à domicile, début janvier 2022, des colis de douceurs sucrées et salées. L’article ne donne ni quantité ni bilan final.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2022/01/13/des-colis-gourmands-pour-les-aines-10042832.php",
+        "title": "Des colis gourmands pour les aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2022-01-13",
+        "locator": "Reportage du 13 janvier 2022, visites et distribution de fin d’année."
+      }
+    ],
+    "canalRecherche": "presse-locale"
+  },
+  {
+    "city": "Burgnac",
+    "code": "87025",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Burgnac",
+    "title": "Colis gourmands des fêtes remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus.",
+    "note": "Les élus ont remis des colis gourmands mi-janvier 2022 à 47 couples et 30 personnes seules. Le bulletin décrit notamment des terrines, des plats préparés et des chocolats de Noël. Ces deux catégories de bénéficiaires ne sont pas un effectif de personnes.",
+    "sources": [
+      {
+        "url": "https://www.burgnac.fr/wp-content/uploads/2023/02/BulletinMunicipal2023-min.pdf#page=18",
+        "title": "Bulletin municipal de Burgnac, janvier 2023",
+        "publisher": "Commune de Burgnac",
+        "date": null,
+        "locator": "PDF p. 18, « Le colis des aînés » (bilan 2022)."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

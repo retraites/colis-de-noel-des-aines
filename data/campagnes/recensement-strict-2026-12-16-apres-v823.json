@@ -1,0 +1,33 @@
+[
+  {
+    "city": "Malafretaz",
+    "code": "01229",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Malafretaz",
+    "title": "Ballotins de chocolats de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés âgés de 75 ans et plus.",
+    "note": "Le bulletin municipal de janvier 2021 revient sur une distribution de ballotins de chocolats à Noël 2020 par le CCAS en lieu et place du repas habituel, avec des objets de Noël fabriqués par la garderie et des lettres du conseil municipal des enfants. Il évoque un peu moins d’une centaine de ballotins, sans total exact ni jour de remise. Le changement ultérieur de structure ne s’applique pas à cette opération.",
+    "sources": [
+      {
+        "url": "https://www.malafretaz.fr/media.php?id=262#page=6",
+        "title": "Malaf’Actu n° 3, rubrique CCAS",
+        "publisher": "Commune de Malafretaz",
+        "date": null,
+        "locator": "Janvier 2021, page 6."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

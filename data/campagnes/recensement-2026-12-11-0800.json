@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Nomeny",
+    "code": "54400",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Nomeny",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Nomeny de plus de 75 ans",
+    "note": "Les élus et le CCAS ont rendu visite aux aînés pour leur remettre un colis. Pour cette édition, le bulletin municipal proposait un assortiment de produits des producteurs du territoire ou un bon d’achat, non compté. Aucun nombre de paniers remis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/culture-loisirs/2019/12/28/le-colis-de-noel-une-tradition-tres-appreciee",
+        "title": "Le colis de Noël une tradition très appréciée",
+        "publisher": "L’Est Républicain",
+        "date": "2019-12-28",
+        "locator": "Remise relatée après Noël. Offre et composition décrites dans le bulletin municipal novembre–décembre 2019, p.3."
+      }
+    ],
+    "canalRecherche": "presse locale et bulletin municipal"
+  },
+  {
+    "city": "Étaples",
+    "code": "62318",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Ville d’Étaples-sur-Mer et CCAS",
+    "title": "Colis de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants d’Étaples-sur-Mer de 70 ans et plus",
+    "note": "Le CCAS et ses partenaires ont commencé les remises à domicile le 9 décembre. Le colis contient notamment du chocolat et une bougie artisanale. Les près de 1 600 personnes concernées ne constituent pas un décompte des colis remis.",
+    "sources": [
+      {
+        "url": "https://etaples-sur-mer.fr/des-visites-qui-annoncent-noel/",
+        "title": "Des visites qui annoncent Noël",
+        "publisher": "Ville d’Étaples-sur-Mer",
+        "date": "2026-12",
+        "locator": "Remises effectives annoncées a posteriori le 9 décembre ; chocolat confirmé par la présentation municipale du 30 novembre 2026."
+      }
+    ],
+    "canalRecherche": "actualité municipale"
+  },
+  {
+    "city": "Bédarieux",
+    "code": "34028",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "Ville et CCAS de Bédarieux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 155,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Bédarieux",
+    "note": "La Ville confirme rétrospectivement la remise de 155 paniers garnis pour Noël 2024, avec des produits du terroir et des douceurs artisanales. L’article ouvre aussi des inscriptions pour Noël 2025, qui ne sont pas un bilan de cette seconde année.",
+    "sources": [
+      {
+        "url": "https://www.bedarieux.fr/Actualites/Bedarieux-inscription-au-colis-gourmand-pour-les-aines/6978.html",
+        "title": "Bédarieux : inscription au colis gourmand pour les aînés",
+        "publisher": "Ville de Bédarieux",
+        "date": "2025-11-10",
+        "locator": "L’article daté de novembre 2025 attribue explicitement les 155 distributions à l’année précédente."
+      }
+    ],
+    "canalRecherche": "actualité municipale"
+  },
+  {
+    "city": "Saint-Cézert",
+    "code": "31473",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Saint-Cézert",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Saint-Cézert",
+    "note": "Le bulletin municipal de décembre 2025 confirme que les aînés ont reçu les colis confectionnés par la ferme de l’Azema. La photo montre un panier de produits alimentaires. Aucun nombre n’est donné.",
+    "sources": [
+      {
+        "url": "https://mairie-saintcezert.fr/_resource/documents%20PDF/Bulletins%20infos/Archives%20bulletins/2025%202%20D%C3%A9cembre.pdf?download=true#page=6",
+        "title": "Bulletin municipal de décembre 2025",
+        "publisher": "Commune de Saint-Cézert",
+        "date": "2025-12",
+        "locator": "Page 6 : remise et illustration du colis ; l’éditorial date le bulletin de décembre 2025."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Fontaine",
+    "code": "38169",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville de Fontaine",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1800,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Fontaine de 70 ans et plus",
+    "note": "Près de 1 800 colis contenant des produits bio et régionaux ont été distribués du 13 au 16 décembre en salle Edmond-Vigne. Le bulletin décrit aussi une remise en Ehpad, sans quantifier séparément ce volet.",
+    "sources": [
+      {
+        "url": "https://mairie-fontaine.fr/wp-content/uploads/2025/09/Fontaine_Rive_Gauche_375_janvier_2023.pdf#page=7",
+        "title": "Fontaine Rive Gauche n° 375",
+        "publisher": "Ville de Fontaine",
+        "date": "2023-01",
+        "locator": "Page 7 : bilan des remises et nature des produits."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

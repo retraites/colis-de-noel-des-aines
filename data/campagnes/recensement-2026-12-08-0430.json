@@ -1,0 +1,250 @@
+[
+  {
+    "city": "Saint-Julien-de-Coppel",
+    "code": "63368",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Julien-de-Coppel",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin rétrospectif indique que les aînés qui n’ont pas participé au repas ont reçu un colis de douceurs avant Noël 2019. Les dons équivalents aux associations ne sont pas comptés comme colis.",
+    "sources": [
+      {
+        "url": "https://www.saintjuliendecoppel.fr/wp-content/uploads/2014/08/BAT-BM-51-web-V3.pdf#page=8",
+        "title": "Bulletin municipal n°51, premier trimestre 2020, p. 8",
+        "publisher": "Commune de Saint-Julien-de-Coppel",
+        "date": null,
+        "locator": "Le bulletin rétrospectif indique que les aînés qui n’ont pas participé au repas ont reçu un colis de douceurs avant Noël 2019. Les dons équivalents aux associations ne sont pas comptés comme colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Julien-de-Coppel",
+    "code": "63368",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Julien-de-Coppel",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le CCAS rapporte que des colis gourmands confectionnés avec un traiteur de Bromont-Lamothe ont été distribués avant Noël 2020 pour remplacer le repas annulé. Pas de total dans le bulletin.",
+    "sources": [
+      {
+        "url": "https://www.saintjuliendecoppel.fr/wp-content/uploads/2014/08/ST-JULIEN_BM-53_WEB_2.pdf#page=11",
+        "title": "Bulletin municipal n°53, p. 11",
+        "publisher": "Commune de Saint-Julien-de-Coppel",
+        "date": null,
+        "locator": "Le CCAS rapporte que des colis gourmands confectionnés avec un traiteur de Bromont-Lamothe ont été distribués avant Noël 2020 pour remplacer le repas annulé. Pas de total dans le bulletin."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Julien-de-Coppel",
+    "code": "63368",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Julien-de-Coppel",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas, y compris en établissement",
+    "note": "Le CCAS indique avoir livré des colis de douceurs de Noël le 19 décembre 2015 aux aînés qui n’avaient pas participé au repas, avec des formats individuels, pour couples et pour les personnes en établissement. Aucun nombre publié pour cette année.",
+    "sources": [
+      {
+        "url": "https://www.saintjuliendecoppel.fr/ccas/permanences/",
+        "title": "Actions du CCAS : distribution du samedi 19 décembre 2015",
+        "publisher": "Commune de Saint-Julien-de-Coppel",
+        "date": null,
+        "locator": "Le CCAS indique avoir livré des colis de douceurs de Noël le 19 décembre 2015 aux aînés qui n’avaient pas participé au repas, avec des formats individuels, pour couples et pour les personnes en établissement. Aucun nombre publié pour cette année."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Oncy-sur-École",
+    "code": "91463",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune d’Oncy-sur-École",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La mairie rapporte la tournée municipale du 14 décembre 2021 et décrit notamment le foie gras, le canard confit et les desserts. Nombre de colis non publié.",
+    "sources": [
+      {
+        "url": "https://www.oncy-sur-ecole.fr/colis-des-seniors/",
+        "title": "Colis des séniors",
+        "publisher": "Commune de Oncy-sur-École",
+        "date": "2021-12-17",
+        "locator": "La mairie rapporte la tournée municipale du 14 décembre 2021 et décrit notamment le foie gras, le canard confit et les desserts. Nombre de colis non publié."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Oncy-sur-École",
+    "code": "91463",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune d’Oncy-sur-École",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La mairie rapporte la remise de colis par les élus en décembre 2023 ; le menu comprenait notamment du foie gras, de la fricassée de poulet aux écrevisses et du chocolat. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://www.oncy-sur-ecole.fr/quand-les-lutins-distribuent-les-cadeaux-des-anciens/",
+        "title": "Quand les lutins distribuent les cadeaux des anciens",
+        "publisher": "Commune de Oncy-sur-École",
+        "date": "2023-12-15",
+        "locator": "La mairie rapporte la remise de colis par les élus en décembre 2023 ; le menu comprenait notamment du foie gras, de la fricassée de poulet aux écrevisses et du chocolat. Aucun total publié."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Oncy-sur-École",
+    "code": "91463",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune d’Oncy-sur-École",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin de janvier 2025 confirme les remises de Noël 2024. L’article municipal de décembre décrit des colis avec du foie gras, de la volaille au champagne et des desserts ; son jour de semaine est discordant, donc pas de jour exact renseigné.",
+    "sources": [
+      {
+        "url": "https://www.oncy-sur-ecole.fr/la-tournee-des-lutins-encourages-par-les-enfants-des-ecoles/",
+        "title": "La tournée des Lutins et bulletin de janvier 2025",
+        "publisher": "Commune de Oncy-sur-École",
+        "date": "2024-12-10",
+        "locator": "Le bulletin de janvier 2025 confirme les remises de Noël 2024. L’article municipal de décembre décrit des colis avec du foie gras, de la volaille au champagne et des desserts ; son jour de semaine est discordant, donc pas de jour exact renseigné. Bilan : https://www.oncy-sur-ecole.fr/wp-content/uploads/202501_newsletter.pdf#page=4"
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Oncy-sur-École",
+    "code": "91463",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune d’Oncy-sur-École",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le reportage de la mairie constate les remises de la tournée du 16 décembre et décrit le foie gras, le canard confit, le dessert façon Tatin et le chocolat. Pas de total publié.",
+    "sources": [
+      {
+        "url": "https://www.oncy-sur-ecole.fr/les-petits-lutins-en-action/",
+        "title": "Les petits lutins en action",
+        "publisher": "Commune de Oncy-sur-École",
+        "date": "2025-12-17",
+        "locator": "Le reportage de la mairie constate les remises de la tournée du 16 décembre et décrit le foie gras, le canard confit, le dessert façon Tatin et le chocolat. Pas de total publié."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Arâches-la-Frasse",
+    "code": "74014",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS d’Arâches-la-Frasse",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans, y compris en EHPAD",
+    "note": "L’article municipal indique que la distribution des colis de Noël contenant du chocolat local a commencé. Les 235 colis sont ceux préparés, sans bilan des remises.",
+    "sources": [
+      {
+        "url": "https://www.aracheslafrasse.fr/des-colis-faits-maison-pour-nos-aines/",
+        "title": "Des colis faits maison pour nos aînés",
+        "publisher": "Commune de Arâches-la-Frasse",
+        "date": "2025-12-05",
+        "locator": "L’article municipal indique que la distribution des colis de Noël contenant du chocolat local a commencé. Les 235 colis sont ceux préparés, sans bilan des remises."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

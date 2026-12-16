@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Freneuse",
+    "code": "76282",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS de Freneuse (Seine-Maritime)",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 159,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "80 colis couples et 79 individuels. Deux boîtes de chocolat en EHPAD sont signalées à part.",
+    "sources": [
+      {
+        "url": "https://www.freneuse76.fr/la-municipalite/le-ccas",
+        "title": "Bilan de l’activité du CCAS en 2025",
+        "publisher": "Commune de Freneuse",
+        "date": null,
+        "locator": "Le bilan communal précise les deux formats de colis distribués."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Freneuse",
+    "code": "76282",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS de Freneuse (Seine-Maritime)",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 153,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "75 colis couples et 78 individuels. Quatre boîtes de chocolat en EHPAD sont signalées à part.",
+    "sources": [
+      {
+        "url": "https://www.freneuse76.fr/la-municipalite/le-ccas",
+        "title": "Bilan de l’activité du CCAS en 2024",
+        "publisher": "Commune de Freneuse",
+        "date": null,
+        "locator": "Le bilan communal précise les deux formats de colis distribués."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Saint-Martin-de-May",
+    "code": "14408",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "CCAS de Saint-Martin-de-May",
+    "title": "Colis de fin d’année des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 347,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune nouvelle.",
+    "note": "155 dans la commune déléguée de May-sur-Orne et 192 à Saint-Martin-de-Fontenay ; un total sur le code de la commune nouvelle.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/ba934fc16001d264aecb1f3251f2e970",
+        "title": "Bulletin municipal de Saint-Martin-de-May n° 3, hiver 2026",
+        "publisher": "Commune de Saint-Martin-de-May",
+        "date": null,
+        "locator": "Rubrique Colis des seniors du bilan 2025 : distributions effectives dans les deux communes déléguées."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Portiragnes",
+    "code": "34209",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "CCAS de Portiragnes",
+    "title": "Colis de Noël solidaires",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Bénéficiaires de l’aide alimentaire du CCAS.",
+    "note": "Le document n’isole pas le nombre de colis ou leur valeur hors chocolats.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/ac1b3bda78c62eb343a47a2eb8f9e0f5",
+        "title": "Conseil municipal du 17 janvier 2023",
+        "publisher": "Commune de Portiragnes",
+        "date": "2023-01-17",
+        "locator": "Le bilan de l’aide alimentaire distingue les colis festifs et chocolats remis le 20 décembre 2022."
+      }
+    ],
+    "canalRecherche": "proces-verbal"
+  },
+  {
+    "city": "Ambrumesnil",
+    "code": "76004",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune d’Ambrumesnil",
+    "title": "Colis de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 104,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Archive du samedi 14 décembre 2019, située parmi les actualités 2019, avant les comptes rendus 2020.",
+    "sources": [
+      {
+        "url": "https://www.ambrumesnil.fr/lactualite-municipale.html",
+        "title": "Remise des colis de Noël aux aînés et des cadeaux aux enfants",
+        "publisher": "Commune d’Ambrumesnil",
+        "date": null,
+        "locator": "Le récit municipal de la remise du 14 décembre indique un total de 104 colis."
+      }
+    ],
+    "canalRecherche": "mairie"
+  }
+]

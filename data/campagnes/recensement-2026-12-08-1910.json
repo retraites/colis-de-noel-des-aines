@@ -1,0 +1,195 @@
+[
+  {
+    "city": "Le Ménil",
+    "code": "88302",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "Commune du Ménil",
+    "title": "Colis de victuailles de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis plutôt que le repas",
+    "note": "La mairie a remis les colis de produits locaux les 5 et 6 décembre. Le bulletin indique 143 aînés ayant opté pour le colis, sans donner de décompte séparé des retraits ; les visites en EHPAD sont décrites à part.",
+    "sources": [
+      {
+        "url": "https://le-menil.fr/wp-content/uploads/sites/159/2025/10/LE-MENIL-Bulletin-municipal-2025.pdf#page=13",
+        "title": "Le Ménil, bulletin municipal 2025, p. 13",
+        "publisher": "Commune du Ménil",
+        "date": "2025",
+        "locator": "La rubrique du repas des aînés décrit les colis de victuailles effectivement distribués en mairie les 5 et 6 décembre 2024."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Bourghelles",
+    "code": "59096",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS de Bourghelles",
+    "title": "Sacs garnis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de 70 ans et plus",
+    "note": "Le 17 décembre 2023, le bulletin indique que 193 aînés ont reçu un sac de douceurs complété d’une coquille briochée.",
+    "sources": [
+      {
+        "url": "https://bourghelles.com/wp-content/uploads/2024/04/BM-2024.pdf#page=15",
+        "title": "Bourghelles, bulletin municipal 2024, p. 15",
+        "publisher": "Commune de Bourghelles",
+        "date": "2024",
+        "locator": "La rétrospective communale confirme la remise du sac garni et de la coquille aux aînés."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Bourghelles",
+    "code": "59096",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Bourghelles",
+    "title": "Colis de Noël des aînés avec une coquille briochée",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de 70 ans et plus",
+    "note": "La distribution du 12 décembre 2021 concernait 188 aînés. Le bulletin distingue ce passage des autres animations de Noël et décrit la coquille offerte avec le colis.",
+    "sources": [
+      {
+        "url": "https://bourghelles.com/wp-content/uploads/2023/01/BM-2022-st.pdf#page=12",
+        "title": "Bourghelles, bulletin municipal 2022, p. 12",
+        "publisher": "Commune de Bourghelles",
+        "date": "2022",
+        "locator": "Le bulletin municipal documente la tournée du dimanche 12 décembre et le complément alimentaire remis avec les colis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Bar-le-Duc",
+    "code": "55029",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Ville de Bar-le-Duc",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1400,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Barisiens de 70 ans et plus",
+    "note": "L’Est Républicain annonce le 14 décembre en soirée que 1 400 colis ont été distribués. La présentation de l’opération décrit des douceurs sucrées et salées du terroir.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/culture-loisirs/2024/12/14/la-grande-distribution-des-colis-seniors-a-fait-plus-d-un-millier-d-heureux",
+        "title": "La grande distribution des colis seniors a fait plus d’un millier d’heureux",
+        "publisher": "L’Est Républicain",
+        "date": "2024-12-14",
+        "locator": "Le compte rendu du jour de la remise donne 1 400 distribués, à distinguer du nombre initialement prévu."
+      },
+      {
+        "url": "https://www.estrepublicain.fr/culture-loisirs/2024/12/05/saint-nicolas-et-festivites-de-noel-demandez-le-programme",
+        "title": "Saint-Nicolas et festivités de Noël : demandez le programme",
+        "publisher": "L’Est Républicain",
+        "date": "2024-12-05",
+        "locator": "La présentation détaille le contenu sucré et salé des colis, sans confirmer la remise ; le compte rendu du 14 décembre en donne le bilan."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Boujan-sur-Libron",
+    "code": "34037",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "Commune de Boujan-sur-Libron",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 570,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le bulletin indique que la police municipale a remis 570 colis gourmands lors de l’édition de décembre 2025.",
+    "sources": [
+      {
+        "url": "https://www.boujansurlibron.com/wp-content/uploads/2026/01/Boujanais_46_BD.pdf#page=13",
+        "title": "Le Boujanais n° 46, janvier–mars 2026, p. 13",
+        "publisher": "Commune de Boujan-sur-Libron",
+        "date": "2026-01",
+        "locator": "La rubrique Noël à Boujan rapporte 570 colis gourmands effectivement remis aux aînés."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Boujan-sur-Libron",
+    "code": "34037",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "Commune de Boujan-sur-Libron",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 570,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Les policiers municipaux ont remis les colis gourmands à domicile lors de l’édition de Noël 2024. Un bulletin distinct documente l’édition 2025.",
+    "sources": [
+      {
+        "url": "https://www.boujansurlibron.com/wp-content/uploads/2025/01/Boujanais_42.pdf#page=12",
+        "title": "Le Boujanais n° 42, p. 12",
+        "publisher": "Commune de Boujan-sur-Libron",
+        "date": "2025-01",
+        "locator": "La rétrospective communale de Noël 2024 donne 570 colis gourmands livrés à domicile."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

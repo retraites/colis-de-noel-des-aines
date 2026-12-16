@@ -1,0 +1,95 @@
+[
+  {
+    "city": "Saint-Symphorien-d'Ozon",
+    "code": "69291",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Symphorien-d’Ozon",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 500,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants à partir de 70 ans",
+    "note": "Le bulletin municipal de janvier 2026 fait état de près de 500 colis gourmands remis par le CCAS en décembre 2025. Le nombre est un ordre de grandeur.",
+    "sources": [
+      {
+        "url": "https://www.saintsymphoriendozon.fr/wp-content/uploads/SSI-0126.pdf#page=6",
+        "title": "Saint-Sym’info n°125, janvier 2026",
+        "publisher": "Ville de Saint-Symphorien-d’Ozon",
+        "date": "2026-01",
+        "locator": "Rétro — Seniors"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Tossiat",
+    "code": "01422",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Tossiat",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le Progrès confirme la distribution de colis gourmands en décembre. Vingt-cinq colis étaient préparés ; le texte accessible ne permet pas de confirmer combien ont été remis.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2021/12/22/les-colis-de-noel-ont-ete-distribues-aux-anciens-de-la-commune",
+        "title": "Les colis de Noël ont été distribués aux anciens de la commune",
+        "publisher": "Le Progrès",
+        "date": "2021-12-22",
+        "locator": "Compte rendu de la distribution, et légende pour les colis préparés"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Viviers",
+    "code": "07346",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Viviers (Ardèche)",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 490,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants à partir de 65 ans",
+    "note": "Le bulletin confirme la remise de 490 colis le 9 décembre. Les 30 colis bien-être remis séparément en EHPAD sont exclus. Un précédent bulletin décrit les colis alimentaires de l’opération annuelle, sans fixer la composition de 2025.",
+    "sources": [
+      {
+        "url": "https://static.mairie-viviers.fr/media/documents/bm-22-w.pdf#page=12",
+        "title": "L’Écritoire, n°22",
+        "publisher": "Commune de Viviers",
+        "date": "2026",
+        "locator": "Social, santé, emploi, solidarité — colis de Noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

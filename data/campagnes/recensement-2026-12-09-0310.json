@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Desvres",
+    "code": "62268",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Desvres",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1000,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants nés avant le 31 décembre 1954.",
+    "note": "Le bulletin municipal d’avril 2019 revient sur les fêtes précédentes : plus de 1 000 colis gourmands ont été offerts par le CCAS et distribués sur deux jours par les élus et bénévoles. Le chiffre de 1 000 est un seuil et non un total exact.",
+    "sources": [
+      {
+        "url": "https://www.ville-desvres.fr/IMG/pdf/desvres_infos_avril_2019.pdf#page=6",
+        "title": "Desvres infos, avril 2019, rubrique Solidarité",
+        "publisher": "Ville de Desvres",
+        "date": null,
+        "locator": "Le bulletin municipal d’avril 2019 revient sur les fêtes précédentes : plus de 1 000 colis gourmands ont été offerts par le CCAS et distribués sur deux jours par les élus et bénévoles. Le chiffre de 1 000 est un seuil et non un total exact."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Barrême",
+    "code": "04022",
+    "dept": "04",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Barrême",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 50,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans.",
+    "note": "Le journal de décembre 2017 atteste la distribution municipale à domicile d’environ 50 colis gourmands constitués de produits du terroir. Le total est approximatif.",
+    "sources": [
+      {
+        "url": "https://fr.scribd.com/document/368200630/Le-journal-du-mois-de-decembre",
+        "title": "Le journal du mois de décembre 2017, distribution des colis de Noël",
+        "publisher": "Verdon-Info",
+        "date": null,
+        "locator": "Le journal de décembre 2017 atteste la distribution municipale à domicile d’environ 50 colis gourmands constitués de produits du terroir. Le total est approximatif."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain (copie indexée)"
+  },
+  {
+    "city": "Barrême",
+    "code": "04022",
+    "dept": "04",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Barrême",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 33,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village et anciens habitants en maison de retraite.",
+    "note": "Le bulletin de janvier 2022 confirme que les conseillères municipales ont remis 33 colis gourmands composés essentiellement de produits locaux pour Noël 2021 : 28 au village et 5 en maison de retraite.",
+    "sources": [
+      {
+        "url": "https://www.barreme.fr/wp-content/uploads/2022/10/Bulletin-2022-Barreme-impression-350-exemplaires_compressed.pdf#page=6",
+        "title": "Le Barrêmois, janvier 2022, paniers de Noël",
+        "publisher": "Commune de Barrême",
+        "date": null,
+        "locator": "Le bulletin de janvier 2022 confirme que les conseillères municipales ont remis 33 colis gourmands composés essentiellement de produits locaux pour Noël 2021 : 28 au village et 5 en maison de retraite."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Tullins",
+    "code": "38517",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Tullins",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 527,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 70 ans et plus.",
+    "note": "Le reportage du 16 décembre 2022 atteste la remise de 527 paniers gourmands organisée par le CCAS dans la salle des fêtes de Tullins-Fures.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2022/12/16/527-paniers-gourmands-remis-aux-aines",
+        "title": "527 paniers gourmands remis aux aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2022-12-16",
+        "locator": "Le reportage du 16 décembre 2022 atteste la remise de 527 paniers gourmands organisée par le CCAS dans la salle des fêtes de Tullins-Fures."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  },
+  {
+    "city": "Sainte-Marie-la-Mer",
+    "code": "66182",
+    "dept": "66",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Sainte-Marie-la-Mer",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés inscrits auprès du CCAS.",
+    "note": "Le journal municipal de début 2026 relate la remise de colis de Noël aux aînés, composée de gourmandises et de produits choisis pour les fêtes. Le total remis n’est pas indiqué. Il s’agit de Sainte-Marie-la-Mer dans les Pyrénées-Orientales, non d’une commune homonyme.",
+    "sources": [
+      {
+        "url": "https://www.saintemarielamer.com/app/uploads/2026/02/BAT_N71_LE_LIEN.pdf",
+        "title": "Le Lien n°71, Noël auprès de nos aînés",
+        "publisher": "Ville de Sainte-Marie-la-Mer",
+        "date": null,
+        "locator": "Bilan municipal des fêtes de fin d’année 2025 et description des colis gourmands."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  }
+]

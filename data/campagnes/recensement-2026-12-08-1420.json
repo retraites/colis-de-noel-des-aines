@@ -1,0 +1,157 @@
+[
+  {
+    "city": "La Saulce",
+    "code": "05162",
+    "dept": "05",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de La Saulce",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les colis de produits du terroir ont remplacé le repas de Noël et ont été remis avant les fêtes.",
+    "sources": [
+      {
+        "url": "https://www.lasaulce.fr/fileadmin/user_upload/Accueil/Bulletin_municipaux/La_Saulce_8_pages_01-2021.pdf#page=6",
+        "title": "Bulletin municipal de janvier 2021, Noël des aînés",
+        "publisher": "Commune de La Saulce",
+        "date": "2021-01",
+        "locator": "Le bulletin confirme que les membres du CCAS ont distribué les colis avant les fêtes de fin d’année 2020."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Rives de l'Yon",
+    "code": "85213",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Rives de l’Yon",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 135,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 80 ans et plus",
+    "note": "Remis par le CCAS et les bénévoles pendant les fêtes de fin d’année.",
+    "sources": [
+      {
+        "url": "https://www.rivesdelyon.fr/medias/2024/12/4-pages-JANVIER-2025-4.pdf#page=1",
+        "title": "Bulletin municipal n°6, Distribution des colis de Noël",
+        "publisher": "Commune de Rives de l’Yon",
+        "date": "2025-01",
+        "locator": "Le bulletin de janvier 2025 atteste la remise de 135 colis gourmands."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Chappes",
+    "code": "63089",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Chappes (Puy-de-Dôme)",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas pu assister au repas",
+    "note": "Coffrets biologiques et de produits locaux. Le repas avait eu lieu le 6 novembre.",
+    "sources": [
+      {
+        "url": "https://mairiechappes63.com/wp-content/uploads/2023/03/BULLETIN2023.pdf#page=12",
+        "title": "Bulletin municipal 2023, Repas des aînés et colis gourmands",
+        "publisher": "Commune de Chappes",
+        "date": null,
+        "locator": "Le bilan des activités de 2022 atteste la distribution des colis gourmands aux aînés empêchés."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Jonquières-Saint-Vincent",
+    "code": "30135",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "CCAS de Jonquières-Saint-Vincent",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas pu assister au repas",
+    "note": "Le compte rendu indique au moins 350 colis distribués en deux jours, sans établir de total exact.",
+    "sources": [
+      {
+        "url": "https://jonquieres-st-vincent.com/category/a-la-une/page/163/",
+        "title": "Distribution de colis gourmands pour les personnes absentes au repas de Noël",
+        "publisher": "Commune de Jonquières-Saint-Vincent",
+        "date": "2022-12-17",
+        "locator": "Le compte rendu communal du 17 décembre 2022 confirme la distribution par les membres du CCAS."
+      }
+    ],
+    "canalRecherche": "Actualité municipale"
+  },
+  {
+    "city": "Méry-sur-Seine",
+    "code": "10233",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "CCAS de Méry-sur-Seine",
+    "title": "Colis gourmands des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 167,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le colis gourmand a finalement remplacé le repas en raison du faible nombre de réponses pour celui-ci.",
+    "sources": [
+      {
+        "url": "https://cities.reseaudesvilles.fr/cities/287/documents/lozgp0jfnieeg8.pdf#page=6",
+        "title": "Bulletin municipal de Méry-sur-Seine, Repas ou colis des aînés 2023",
+        "publisher": "Commune de Méry-sur-Seine",
+        "date": null,
+        "locator": "Le bilan rétrospectif indique explicitement 167 colis distribués en 2022."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

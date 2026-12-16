@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Comines",
+    "code": "59152",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Comines",
+    "title": "Colis de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés cominois inscrits ayant choisi le colis",
+    "note": "La Ville confirme la distribution en cours sur son fil officiel repris dans la page d’accueil ; le rappel municipal fixe la remise à La Tannerie au mercredi 9 décembre 2026. La page d’inscription (https://www.ville-comines.fr/vie-pratique/actualites/2367-inscription-au-banquet-de-noel-des-aines-2026) indique des produits locaux. Le nombre remis n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.ville-comines.fr/",
+        "title": "Distribution des colis de Noël des aînés, actualité municipale",
+        "publisher": "Ville de Comines",
+        "date": null,
+        "locator": "Publication officielle reprise dans le fil de la Ville, et annonce municipale de la même campagne pour confirmer contenu et date."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Carqueiranne",
+    "code": "83034",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune et CCAS de Carqueiranne",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 70 ans et plus, en résidence principale",
+    "note": "Le magazine municipal confirme plus de 1 500 colis gourmands remis du lundi 2 au mercredi 4 décembre 2024 à la Maison des Associations Clair-Val. Le nombre exact n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.carqueiranne.fr/fileadmin/BROCHURES-ACCUEIL/CARQUEIRANNE_MAG_N_12.pdf#page=24",
+        "title": "Carqueiranne Mag n°12 – Un colis de Noël pour chaque senior",
+        "publisher": "Commune de Carqueiranne",
+        "date": null,
+        "locator": "Page 24 : bilan de la remise et description du colis gourmet."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Millery",
+    "code": "21413",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Millery (Côte-d’Or)",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 37,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés des six hameaux ayant choisi le colis",
+    "note": "Le bulletin indique que 37 personnes ayant préféré le colis au repas l’ont reçu à domicile. Le cadeau non alimentaire mentionné à part n’est pas compté.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/badc43ecc00cd4c8dd85034d8d21ed36",
+        "title": "La Gazette de Millery n°18 – Fêtes et manifestations 2025",
+        "publisher": "Commune de Millery",
+        "date": null,
+        "locator": "Page 4 du bulletin municipal : retour sur les remises à domicile de décembre 2025."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Millery",
+    "code": "21413",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Millery (Côte-d’Or)",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 29,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis plutôt que le repas",
+    "note": "Le bulletin de décembre 2024 dresse le bilan de l’opération : 38 participants au repas et 29 habitants ayant choisi le colis gourmand remis à domicile.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/56721390932c6ae5f5b80285274b80b0",
+        "title": "La Gazette de Millery n°17 – Fêtes et manifestations 2024",
+        "publisher": "Commune de Millery",
+        "date": null,
+        "locator": "Le retour de décembre 2024 distingue les bénéficiaires du repas et ceux du colis livré à domicile."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Lapte",
+    "code": "43114",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Lapte",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors n’ayant pas choisi le repas",
+    "note": "Le bulletin rapporte des remises de colis gourmands après le repas des aînés, ainsi qu’une remise de colis le 16 décembre. Il distingue les bons d’achat mais ne donne pas le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.lapte43.fr/uploads/images/services/QLfQgkxsJ73IVuIIK3HbsY9rXUJwNTaVD81uJaHgur8.pdf#page=5",
+        "title": "Bulletin municipal de Lapte, janvier 2024 – Conseil municipal des enfants et repas des seniors",
+        "publisher": "Commune de Lapte",
+        "date": null,
+        "locator": "Pages 4–5 : retour sur les remises de décembre 2023 et nature gourmande des colis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Vouziers",
+    "code": "08490",
+    "dept": "08",
+    "region": "Grand Est",
+    "org": "CCAS de Vouziers",
+    "title": "Colis de produits fins de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 660,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 68 ans et plus du secteur couvert par le CCAS",
+    "note": "Du 23 au 25 novembre 2020, 450 colis individuels et 210 colis pour couples ont été distribués. Le bilan décrit Vouziers historique et Vrizy ; Terron-sur-Aisne gardait un fonctionnement propre.",
+    "sources": [
+      {
+        "url": "https://www.ville-vouziers.fr/fileadmin/mediatheque/kiosque/Magazine_municipal/BM140-Decembre-2020-web.pdf#page=18",
+        "title": "Vouziers et Vous n°140, décembre 2020",
+        "publisher": "Ville de Vouziers",
+        "date": null,
+        "locator": "p. 18 : bilan du CCAS, 450 solos et 210 duos effectivement distribués."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Valambray",
+    "code": "14005",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune de Valambray",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 65 ans et plus",
+    "note": "Le bulletin illustre les remises et le contenu du colis. Il indique 309 colis offerts, mais mentionne des colis non réclamés donnés à l’épicerie sans les chiffrer : total effectivement remis aux aînés non établi.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/9072/2025/maquette_au_21.03.25.pdf#page=17",
+        "title": "Bulletin municipal de Valambray, rétrospective 2024",
+        "publisher": "Commune de Valambray",
+        "date": null,
+        "locator": "p. 17 : photographies des remises et contenu alimentaire ; mention des colis restants."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "La Devise",
+    "code": "17457",
+    "dept": "17",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de La Devise",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 104,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Faute de repas communal en 2020, l’équipe municipale a distribué 104 colis gourmands.",
+    "sources": [
+      {
+        "url": "https://www.la-devise.fr/ad_attachment/2020-%20Documents%20PDF%20a%CC%80%20Dwld/2020-12-Bulletin_Municipal_n3.pdf#page=23",
+        "title": "Bulletin municipal de La Devise n°3, décembre 2020",
+        "publisher": "Commune de La Devise",
+        "date": null,
+        "locator": "p. 23 du PDF : 104 colis distribués, illustration du contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "archives municipales"
+  },
+  {
+    "city": "Issel",
+    "code": "11175",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune d’Issel",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village",
+    "note": "Le reportage décrit la livraison par les élus en remplacement du repas et les produits locaux. Le total n’est pas indiqué dans le texte accessible.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2020/12/24/issel-les-colis-de-noel-pour-les-aines-du-village-9275524.php",
+        "title": "Issel : les colis de Noël pour les aînés du village",
+        "publisher": "La Dépêche du Midi",
+        "date": "2020-12-24",
+        "locator": "Paragraphes publics et légende : produits du terroir et livraison par les élus."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Villemagne",
+    "code": "11428",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune de Villemagne",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "La mairie a remis des colis garnis fin décembre 2018. Le reportage publié le 2 janvier 2019 ne donne pas de quantité.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2019/01/02/2933719-la-tournee-pour-les-colis-de-noel.html",
+        "title": "La tournée pour les colis de Noël",
+        "publisher": "La Dépêche du Midi",
+        "date": "2019-01-02",
+        "locator": "Le reportage daté de janvier revient sur la livraison de fin décembre et détaille le contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

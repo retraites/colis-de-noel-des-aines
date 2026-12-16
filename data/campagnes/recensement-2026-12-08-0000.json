@@ -1,0 +1,312 @@
+[
+  {
+    "city": "Is-sur-Tille",
+    "code": "21317",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS et commune d’Is-sur-Tille",
+    "title": "Colis gourmands du week-end des aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 284,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "164 retirés et 120 autres livrés à domicile ; remises hospitalières distinctes, exclues de ce décompte.",
+    "sources": [
+      {
+        "url": "https://is-sur-tille.fr/sortir/evenements/retour-sur-lactualite/repas-des-aines.html",
+        "title": "Repas des aînés",
+        "publisher": "Commune d’Is-sur-Tille",
+        "date": "2016-02-07",
+        "locator": "Le bilan distingue 164 colis distribués aux Capucins et 120 autres apportés à domicile."
+      }
+    ],
+    "canalRecherche": "publication municipale"
+  },
+  {
+    "city": "Is-sur-Tille",
+    "code": "21317",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS et commune d’Is-sur-Tille",
+    "title": "Colis gourmands du week-end des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 306,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remise début février ; 125 à domicile sont inclus dans le total. Les coffrets de beauté remis à l’hôpital ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://is-sur-tille.fr/sortir/evenements/retour-sur-lactualite/repas-des-aines-1.html",
+        "title": "Repas des aînés",
+        "publisher": "Commune d’Is-sur-Tille",
+        "date": "2017-02-05",
+        "locator": "Le bilan chiffre 306 colis gourmands remis, dont 125 à domicile."
+      }
+    ],
+    "canalRecherche": "publication municipale"
+  },
+  {
+    "city": "Is-sur-Tille",
+    "code": "21317",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS et commune d’Is-sur-Tille",
+    "title": "Colis gourmands du week-end des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 331,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan cite 331 colis et mentionne 102 personnes livrées ; ne pas additionner ces deux chiffres.",
+    "sources": [
+      {
+        "url": "https://is-sur-tille.fr/sortir/evenements/retour-sur-lactualite/repas-des-aines-2.html",
+        "title": "Repas des aînés",
+        "publisher": "Commune d’Is-sur-Tille",
+        "date": "2018-02-25",
+        "locator": "Le bilan municipal atteste la distribution festive des 331 colis gourmands."
+      }
+    ],
+    "canalRecherche": "publication municipale"
+  },
+  {
+    "city": "Is-sur-Tille",
+    "code": "21317",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS et commune d’Is-sur-Tille",
+    "title": "Colis gourmands du week-end des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 154,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les 273 bons d’achat sont une autre option et ne sont pas comptés.",
+    "sources": [
+      {
+        "url": "https://is-sur-tille.fr/sortir/evenements/retour-sur-lactualite/repas-des-aines-3.html",
+        "title": "Repas des aînés",
+        "publisher": "Commune d’Is-sur-Tille",
+        "date": "2019-02-03",
+        "locator": "Le bilan distingue les 154 colis gourmands remis et les bons d’achat."
+      }
+    ],
+    "canalRecherche": "publication municipale"
+  },
+  {
+    "city": "Dole",
+    "code": "39198",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Dole",
+    "title": "Colis de douceurs de fin d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 77 ans et plus inscrits",
+    "note": "Le reportage cite 1 880 inscriptions pour le colis, non un total remis. Le spectacle était une alternative.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2022/12/09/2-300-seniors-de-77-ans-et-plus-gates-par-la-ville",
+        "title": "2 300 seniors de 77 ans et plus gâtés par la Ville",
+        "publisher": "Le Progrès",
+        "date": "2022-12-09",
+        "locator": "La légende constate une remise par les élus et le texte identifie les colis de douceurs."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Bas-en-Basset",
+    "code": "43020",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Bas-en-Basset",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans",
+    "note": "620 colis à base de produits locaux confectionnés ; nombre final effectivement remis non publié dans le reportage.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2025/12/08/la-distribution-des-620-colis-pour-les-aines-a-commence",
+        "title": "La distribution des 620 colis pour les aînés a commencé",
+        "publisher": "Le Progrès",
+        "date": "2025-12-08",
+        "locator": "Le journaliste distingue les remises effectives aux permanences de celles à venir à domicile et en EHPAD."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Lucé",
+    "code": "28218",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Lucé",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1760,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 71 ans et plus",
+    "note": "Le bilan compte 1 760 colis simples ou doubles pour 2 220 bénéficiaires.",
+    "sources": [
+      {
+        "url": "https://www.xn--luc-dma.fr/wp-content/uploads/2025/01/Luce-Mag-22_BASSE-DEF.pdf#page=24",
+        "title": "Lucé Mag n°22, novembre-décembre 2024",
+        "publisher": "Commune de Lucé",
+        "date": null,
+        "locator": "Le bulletin revient sur les tournées et chiffre les colis livrés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Axat",
+    "code": "11021",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune d’Axat",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 75 ans",
+    "note": "Tournée à partir du 23 décembre. Le reportage mentionne 80 colis à distribuer, pas un décompte final.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2024/12/29/des-colis-de-noel-pour-les-aines-a-axat-12417727.php",
+        "title": "Des colis de Noël pour les aînés à Axat",
+        "publisher": "La Dépêche du Midi",
+        "date": "2024-12-29",
+        "locator": "Le compte rendu décrit la tournée et les produits locaux, dont foie gras, chocolats et nougats."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Marcilly-sur-Seine",
+    "code": "51343",
+    "dept": "51",
+    "region": "Grand Est",
+    "org": "Commune de Marcilly-sur-Seine",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 80,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans ne participant pas au repas",
+    "note": "Remise le 16 décembre de colis de produits artisanaux de Provence ; porte-à-porte et visites en établissement.",
+    "sources": [
+      {
+        "url": "https://marcillysurseine.fr/phocadownloadpap/userupload/marcillysurseine/BM%202023%20version%20definitive.pdf#page=40",
+        "title": "Bulletin municipal 2023, distribution du colis des aînés",
+        "publisher": "Commune de Marcilly-sur-Seine",
+        "date": null,
+        "locator": "Le bulletin indique expressément 80 colis remis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Chenôve",
+    "code": "21166",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS et commune de Chenôve",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 602,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors inscrits à la Maison des Aînés et résidents de l’EHPAD George Sand",
+    "note": "Décompte distinct des repas festifs et des animations.",
+    "sources": [
+      {
+        "url": "https://chenove.fr/sites/default/files/2025-04/MAG-Printemps-2025-DEF-WEB.pdf#page=17",
+        "title": "Chenôve Mag, printemps 2025, bilan du CCAS",
+        "publisher": "Commune de Chenôve",
+        "date": null,
+        "locator": "Le dossier municipal décrit les colis de gourmandises et chiffre à 602 les colis remis en 2024."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

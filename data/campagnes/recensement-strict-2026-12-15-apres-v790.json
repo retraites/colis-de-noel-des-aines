@@ -1,0 +1,95 @@
+[
+  {
+    "city": "Izel-lès-Équerchin",
+    "code": "62476",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune d’Izel-lès-Équerchin",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 130,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 68 ans et plus.",
+    "note": "Un peu plus de 130 valisettes de mets sucrés et salés et de boissons ont été offertes. Le retrait a eu lieu lors du marché de Noël du 6 décembre 2025 à la salle des fêtes. La maire a livré les personnes qui ne pouvaient pas se déplacer.",
+    "sources": [
+      {
+        "url": "https://www.izellesequerchin.fr/uploads/modules/publication/01/364_921_Izel-info-janvier-2026.pdf#page=3",
+        "title": "Izel Info, janvier 2026",
+        "publisher": "Commune d’Izel-lès-Équerchin",
+        "date": null,
+        "locator": "Page PDF 3, « Le colis de Noël des aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Domancy",
+    "code": "74103",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Domancy",
+    "title": "Colis de Noël garnis de produits régionaux remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans.",
+    "note": "Le CCAS et des bénévoles ont préparé des colis de produits régionaux salés et sucrés, dont une partie confectionnée par le lycée de Combloux. Les colis ont été remis le 21 décembre 2022 pendant l’après-midi festif ou livrés au domicile des absents. Le bulletin indique 77 personnes concernées, sans préciser le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.domancy.fr/IMG/pdf/domancy_bulletin_municipal_2022_-_janvier_2023.pdf#page=18",
+        "title": "Domancy, bulletin municipal n° 53, janvier 2023",
+        "publisher": "Commune de Domancy",
+        "date": null,
+        "locator": "Page 18 imprimée et PDF, rubriques « Colis de Noël des aînés » et « Après-midi dansant du 21 décembre 2022 »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Abrest",
+    "code": "03001",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS d’Abrest",
+    "title": "Colis gourmands de Noël remis à domicile aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans.",
+    "note": "Pour les fêtes de fin d’année 2023, le CCAS et la municipalité ont offert un colis gourmand que les élus ont distribué au domicile des aînés. Le nombre de colis et le détail des produits ne sont pas publiés.",
+    "sources": [
+      {
+        "url": "https://def773hwqc19t.cloudfront.net/website/uploads/10408/2024/bulletin_minicipal-pdf-janvier_2024.pdf#page=10",
+        "title": "Abrest Infos, le mag n° 43, janvier 2024",
+        "publisher": "Commune d’Abrest",
+        "date": null,
+        "locator": "Page 9 imprimée / PDF p. 10, « Les colis de Noël ont encore fait des heureux »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Parcé-sur-Sarthe",
+    "code": "72228",
+    "dept": "72",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Parcé-sur-Sarthe",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus qui ont préféré le colis au repas d’octobre.",
+    "note": "Le CCAS a distribué les colis de Noël les 10 et 11 décembre 2014. Ils contenaient des chocolats, des gâteaux secs, une terrine et une bouteille de vin cuit. Le bulletin ne donne pas le nombre de colis remis. Le repas d’octobre et le colis annoncé pour la maison de retraite sont des opérations distinctes.",
+    "sources": [
+      {
+        "url": "https://www.parce-sur-sarthe.fr/images/vie_municipale/publications/Journal/Parce_info_02.pdf#page=14",
+        "title": "Parcé infos n° 2, décembre 2014",
+        "publisher": "Commune de Parcé-sur-Sarthe",
+        "date": null,
+        "locator": "Page 14 imprimée et du PDF : encadré du CCAS et dates de remise sous « Le repas des Anciens »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Lunel",
+    "code": "34145",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "Ville de Lunel et CCAS",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Lunellois de plus de 65 ans disposant de revenus modestes.",
+    "note": "Le 12 décembre 2026, les élus et les équipes du foyer municipal des retraités et du CCAS ont remis en personne des colis gourmands aux aînés venus les retirer. La Ville mentionne 255 personnes seules et 34 couples bénéficiaires. Le retrait restait possible du 14 au 18 décembre, et le bilan ne donne pas le nombre de colis effectivement remis à la date de publication.",
+    "sources": [
+      {
+        "url": "https://www.lunel.com/2026/12/15/les-colis-de-noel-gourmands-remis-aux-seniors/",
+        "title": "Les colis de Noël gourmands remis aux seniors",
+        "publisher": "Ville de Lunel",
+        "date": "2026-12-15",
+        "locator": "Récit de la remise du 12 décembre 2026 au foyer municipal des retraités."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-Mitre-les-Remparts",
+    "code": "13098",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Saint-Mitre-les-Remparts",
+    "title": "Colis gourmands de Noël remis aux aînés à l’EHPAD",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de l’EHPAD Les Restanques.",
+    "note": "Le 9 décembre 2026, la municipalité a remis des colis gourmands de Noël aux résidents de l’EHPAD Les Restanques, avec la participation d’élus, du conseil municipal des jeunes et du centre de loisirs. Le nombre remis et le détail du contenu ne sont pas publiés. Cette fiche concerne uniquement la remise à l’EHPAD.",
+    "sources": [
+      {
+        "url": "https://www.saintmitrelesremparts.fr/actualites/noel-a-lehpad-les-restanques-un-moment-de-partage-entre-les-generations/",
+        "title": "Noël à l’EHPAD Les Restanques : un moment de partage entre les générations",
+        "publisher": "Commune de Saint-Mitre-les-Remparts",
+        "date": null,
+        "locator": "Récit de la remise municipale du 9 décembre 2026."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saillant",
+    "code": "63309",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saillant",
+    "title": "Colis de Noël alimentaires remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 53,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Saillant, dont des aînés en maison de retraite. Aucun seuil d’âge précisé.",
+    "note": "Le bulletin communal de juillet 2021 revient sur les 53 colis de victuailles et de gourmandises distribués par la municipalité avant les fêtes de fin d’année 2020. Il ne détaille pas les denrées ni le jour de la remise.",
+    "sources": [
+      {
+        "url": "https://www.saillant63.fr/userfile/fichier-telechargement/1627916019-bulletin-15.7.21.pdf#page=15",
+        "title": "Bulletin municipal de Saillant, juillet 2021",
+        "publisher": "Commune de Saillant",
+        "date": null,
+        "locator": "Page 15 imprimée et du PDF, « Colis de Noël »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

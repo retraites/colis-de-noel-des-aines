@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Châteauneuf-du-Rhône",
+    "code": "26085",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune de Châteauneuf-du-Rhône",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 306,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 65 ans.",
+    "note": "Les 10 et 11 décembre 2021, 169 colis individuels et 137 colis pour couples ont été remis. Les coffrets contenaient notamment du foie gras et des produits sucrés.",
+    "sources": [
+      {
+        "url": "https://www.chateauneufdurhone.fr/wp-content/uploads/2023/07/JANVIER-2022.pdf#page=11",
+        "title": "Magazine municipal n°4, janvier 2022",
+        "publisher": "Commune de Châteauneuf-du-Rhône",
+        "date": "2022-01",
+        "locator": "Page 11, composition et décompte des remises en décembre 2021."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Pouldergat",
+    "code": "29224",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "Commune de Pouldergat",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bulletin municipal de janvier 2025 rend compte des cartes de Noël préparées par les élèves puis remises avec les colis gourmands offerts par la commune. Le nombre remis n’est pas communiqué.",
+    "sources": [
+      {
+        "url": "https://www.pouldergat.fr/wp-content/uploads/2025/02/Gazetten-Pouldergat-n%C2%B082-janvier-2025.pdf.pdf#page=5",
+        "title": "Gazetten Pouldergat n°82, janvier 2025",
+        "publisher": "Commune de Pouldergat",
+        "date": "2025-01",
+        "locator": "Page 5, rubrique des fêtes de Noël, distribution et cartes destinées aux aînés."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Tallenay",
+    "code": "25557",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Tallenay",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 73 ans et plus.",
+    "note": "Les colis de produits festifs locaux ont été livrés à domicile en décembre en remplacement du repas des aînés. Le bulletin dénombre 77 personnes servies, pas un total distinct de colis.",
+    "sources": [
+      {
+        "url": "https://www.tallenay.fr/wp-content/uploads/2020/12/journal-de-tallenay-2020.pdf#page=8",
+        "title": "Journal de Tallenay, décembre 2020",
+        "publisher": "Commune de Tallenay",
+        "date": "2020-12",
+        "locator": "Page 8, remise des colis, contenu et personnes servies."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Tallenay",
+    "code": "25557",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Tallenay",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 61,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "61 colis contenant des produits régionaux ont été apportés à domicile à la mi-décembre ; le total comprend les formats individuels et pour couples.",
+    "sources": [
+      {
+        "url": "https://www.tallenay.fr/wp-content/uploads/2022/07/2021-Journal-de-Tallenay.pdf#page=11",
+        "title": "Journal de Tallenay, édition 2021",
+        "publisher": "Commune de Tallenay",
+        "date": "2021-12",
+        "locator": "Page 11, bilan des 61 colis effectivement apportés à domicile, et produits régionaux."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Tallenay",
+    "code": "25557",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Tallenay",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 65,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le rapport municipal confirme 65 colis remis lors de la rencontre du 10 décembre ou livrés au domicile, avec le concours de l’association Vivre à Tallenay.",
+    "sources": [
+      {
+        "url": "https://www.tallenay.fr/wp-content/uploads/2022/12/journal2022.pdf#page=10",
+        "title": "Journal de Tallenay, édition 2022",
+        "publisher": "Commune de Tallenay",
+        "date": "2022-12",
+        "locator": "Page 10, bilan « Aînés » retraçant les remises réelles."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

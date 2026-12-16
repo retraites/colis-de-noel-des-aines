@@ -1,0 +1,250 @@
+[
+  {
+    "city": "Bréal-sous-Montfort",
+    "code": "35037",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "Ville de Bréal-sous-Montfort",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 378,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "75 ans et plus",
+    "note": "Remises par les élus en décembre 2024. Le magazine est paru en 2025.",
+    "sources": [
+      {
+        "url": "https://www.brealsousmontfort.fr/wp-content/uploads/2025/02/BrealMag-FevMars2025vfvf.pdf#page=4",
+        "title": "Bréal Mag, février–mars 2025",
+        "publisher": "Ville de Bréal-sous-Montfort",
+        "date": null,
+        "locator": "Page 4 : bilan de la tournée et total de 378 colis gastronomiques."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bréal-sous-Montfort",
+    "code": "35037",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "Ville de Bréal-sous-Montfort",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "74 ans et plus",
+    "note": "Campagne de Noël 2023, remises entre fin décembre 2023 et début janvier 2024. Le chiffre de 423 correspond à la préparation.",
+    "sources": [
+      {
+        "url": "https://www.brealsousmontfort.fr/wp-content/uploads/2024/01/2024-Breal-mag-fev-mars-web.pdf#page=4",
+        "title": "Bréal Mag, février–mars 2024",
+        "publisher": "Ville de Bréal-sous-Montfort",
+        "date": null,
+        "locator": "Page 4 : remises faites par les élus, produits alimentaires locaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bréal-sous-Montfort",
+    "code": "35037",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "Ville de Bréal-sous-Montfort",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 360,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "74 ans et plus",
+    "note": "Campagne de Noël 2022, remise de la mi-décembre 2022 à la mi-janvier 2023.",
+    "sources": [
+      {
+        "url": "https://www.brealsousmontfort.fr/wp-content/uploads/2023/11/01.23_BrealMag_FevrierMars2023.pdf#page=3",
+        "title": "Bréal Mag, février–mars 2023",
+        "publisher": "Ville de Bréal-sous-Montfort",
+        "date": null,
+        "locator": "Pages 4–5 : 360 colis préparés dont le bulletin confirme la distribution par les élus."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "La Bazoche-Gouet",
+    "code": "28027",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de La Bazoche-Gouet",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 85 ans",
+    "note": "Remises le 18 décembre à 84 personnes. Le bilan ne donne pas un décompte séparé des colis.",
+    "sources": [
+      {
+        "url": "https://labazochegouet.fr/wp-content/uploads/2025/08/bulletin_bazoche_2024.pdf#page=29",
+        "title": "Bulletin municipal, bilan 2024",
+        "publisher": "Commune de La Bazoche-Gouet",
+        "date": null,
+        "locator": "Rubrique « Les actions 2024 » du CCAS : distribution de Noël aux plus de 85 ans."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "La Bazoche-Gouet",
+    "code": "28027",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de La Bazoche-Gouet",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 85 ans",
+    "note": "95 personnes ont reçu le colis gourmand. Le bulletin ne donne pas un total séparé de colis.",
+    "sources": [
+      {
+        "url": "https://labazochegouet.fr/wp-content/uploads/2024/12/bulletinbazoche_n_C2_B0_36__2022.pdf#page=35",
+        "title": "La Vie de notre commune, bulletin n° 36",
+        "publisher": "Commune de La Bazoche-Gouet",
+        "date": null,
+        "locator": "Bilan 2021 du CCAS : le traditionnel colis gourmand a été reçu par 95 personnes."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "La Bazoche-Gouet",
+    "code": "28027",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de La Bazoche-Gouet",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 85 ans",
+    "note": "94 personnes ont reçu un colis. Pas de total distinct de colis renseigné.",
+    "sources": [
+      {
+        "url": "https://labazochegouet.fr/wp-content/uploads/2024/12/bulletin_bazoche_n_C2_B0_37_2022.pdf#page=36",
+        "title": "Bulletin municipal n°37, bilan du CCAS",
+        "publisher": "Commune de La Bazoche-Gouet",
+        "date": null,
+        "locator": "Bilan 2022 : remise réalisée aux aînés, distincte du cadeau aux élèves."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "La Bazoche-Gouet",
+    "code": "28027",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de La Bazoche-Gouet",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 85 ans",
+    "note": "87 personnes ont reçu un colis. Pas de total distinct de colis renseigné.",
+    "sources": [
+      {
+        "url": "https://labazochegouet.fr/wp-content/uploads/2024/12/BULLETIN_bazoche_n_C2_B0_38_2023_VF.pdf#page=36",
+        "title": "Trait d’Union n°38, bilan du CCAS",
+        "publisher": "Commune de La Bazoche-Gouet",
+        "date": null,
+        "locator": "Bilan 2023 : remise réalisée aux aînés, distincte du cadeau aux élèves."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saintes-Maries-de-la-Mer",
+    "code": "13096",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune des Saintes-Maries-de-la-Mer",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors saintois inscrits",
+    "note": "Remise municipale du 8 au 15 décembre 2022. Ne pas confondre avec les colis départementaux remis au Regain Saintois.",
+    "sources": [
+      {
+        "url": "https://www.lessaintesmaries.fr/_objects/tao_medias/file/bat-n-6-mars-2023-734.pdf?1680530684=#page=11",
+        "title": "Entre mer & paluns, n° 6, hiver 2023",
+        "publisher": "Commune des Saintes-Maries-de-la-Mer",
+        "date": null,
+        "locator": "Page 10 : le bulletin rend compte de la distribution municipale aux seniors inscrits."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

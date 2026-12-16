@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Salins-les-Bains",
+    "code": "39500",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Salins-les-Bains",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 132,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 80 ans ayant choisi le colis",
+    "note": "132 colis de Noël 2018 effectivement distribués, distincts des 41 bons d’achat et de la sortie au restaurant. La composition n’est pas précisée.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/jura-39-edition-triangle-d-or/2019/01/27/les-aines-passent-a-table-et-le-ccas-recrute",
+        "title": "Les aînés passent à table et le CCAS recrute",
+        "publisher": "Le Progrès",
+        "date": "2019-01-27",
+        "locator": "Intertitre 132 colis et 41 bons d’achat distribués"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Salins-les-Bains",
+    "code": "39500",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Salins-les-Bains",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 80 ans et plus",
+    "note": "Le retour d’expérience du CCAS situe le questionnaire des bénéficiaires lors de la distribution de Noël 2014. Aucun nombre ni composition.",
+    "sources": [
+      {
+        "url": "https://www.unccas.org/repenser-le-reseau-de-proximite-un-moment-intergenerationnel",
+        "title": "Repenser le réseau de proximité : un moment intergénérationnel",
+        "publisher": "UNCCAS",
+        "date": "2019",
+        "locator": "Rubrique contexte, retour sur les remises de 2014"
+      }
+    ],
+    "canalRecherche": "UNCCAS"
+  },
+  {
+    "city": "Saizerais",
+    "code": "54490",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "CCAS de Saizerais",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de plus de 70 ans",
+    "note": "Retraits en mairie ou remises au domicile lors des fêtes de fin d’année 2021. Aucun nombre publié.",
+    "sources": [
+      {
+        "url": "https://www.saizerais.fr/wp-content/uploads/2022/04/Ptit-Journal-n%C2%B020.pdf#page=3",
+        "title": "P’tit Journal de Saizerais n°20, mars 2022",
+        "publisher": "Commune de Saizerais",
+        "date": "2022-03",
+        "locator": "p. 3, Colis de Noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Thouaré-sur-Loire",
+    "code": "44204",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Ville de Thouaré-sur-Loire",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 75 ans n’ayant pas participé au repas",
+    "note": "Les élus ont remis des colis gourmands aux plus de 75 ans absents du repas, distincts des 156 convives. Pas de quantité.",
+    "sources": [
+      {
+        "url": "https://www.thouare.fr/app/uploads/2023/11/LECHO-DE-THOUARE-JANVIER-2023-203.pdf#page=5",
+        "title": "L’Écho de Thouaré n°203, janvier 2023",
+        "publisher": "Ville de Thouaré-sur-Loire",
+        "date": "2023-01",
+        "locator": "p. 5, Distribution des colis de Noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Galmier",
+    "code": "42222",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Galmier",
+    "title": "Colis de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 310,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes seules de plus de 70 ans et couples de plus de 75 ans",
+    "note": "Le bulletin de décembre constate que plus de 310 colis de fin d’année ont été offerts. Le chiffre de 310 est un seuil, non le total exact ; produits de commerçants et de producteurs locaux.",
+    "sources": [
+      {
+        "url": "https://www.saint-galmier.fr/wp-content/uploads/2017/12/SAINT-GALMIER-MAG-28-BD-1.pdf#page=13",
+        "title": "Saint-Galmier Magazine n°28",
+        "publisher": "Ville de Saint-Galmier",
+        "date": "2017-12",
+        "locator": "p. 13, « Colis de Noël »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Boisset-et-Gaujac",
+    "code": "30042",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Municipalité et CCAS de Boisset-et-Gaujac",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 300,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le maire et les membres de la commission CCAS-Solidarité ont remis 300 colis les 15, 17, 22 et 24 décembre. Le bulletin remercie l’épicerie Coccimarket pour ses produits ; les colis ont remplacé le repas annulé.",
+    "sources": [
+      {
+        "url": "https://cdn1_2.reseaudescommunes.fr/cities/117/documents/njdv65eo1klsa.pdf#page=5",
+        "title": "Le Petit Boissetain n°19",
+        "publisher": "Commune de Boisset-et-Gaujac",
+        "date": null,
+        "locator": "p. 5, « Colis de Noël »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Gondecourt",
+    "code": "59266",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Municipalité et CCAS de Gondecourt",
+    "title": "Colis de Noël des aînés",
+    "year": 2008,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 68 ans",
+    "note": "Le bulletin rétrospectif atteste le début des remises en décembre 2008 et un contenu alimentaire : foie gras, vin, chocolat et coquille. Il évoque une opération de 450 colis sans isoler le total final remis.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/28477/2024/gondecourt_magazine_janv2009_c2123bcf.pdf#page=14",
+        "title": "Gondecourt Magazine, janvier 2009",
+        "publisher": "Commune de Gondecourt",
+        "date": "2009-01",
+        "locator": "p. 14, « Distribution des colis de Noël »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Philippsbourg",
+    "code": "57541",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune de Philippsbourg",
+    "title": "Colis de produits locaux pour les aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le reportage de fin décembre confirme que les aînés ont reçu des colis de produits locaux. Le conseil municipal avait cherché une alternative au repas de fin d’année ; quantité non confirmée dans la partie publique.",
+    "sources": [
+      {
+        "url": "https://www.dna.fr/culture-loisirs/2020/12/29/les-aines-ont-recu-des-colis-de-produits-locaux",
+        "title": "Les aînés ont reçu des colis de produits locaux",
+        "publisher": "Dernières Nouvelles d’Alsace",
+        "date": "2020-12-29",
+        "locator": "Titre et introduction du reportage communal"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Saint-André-lez-Lille",
+    "code": "59527",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Ville de Saint-André-lez-Lille",
+    "title": "Colis alimentaires de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le procès-verbal de décembre décrit la décision relative aux colis alimentaires et confirme que les élus les ont remis aux aînés. Aucun total de colis n’est indiqué dans le passage, distinct des cadeaux du personnel.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/1792ba8dc7912f02370e8f5de1cdd60c",
+        "title": "Procès-verbal du conseil municipal du 17 décembre 2024",
+        "publisher": "Ville de Saint-André-lez-Lille",
+        "date": "2024-12-17",
+        "locator": "Décision n°778 et échanges sur la distribution de Noël"
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  }
+]

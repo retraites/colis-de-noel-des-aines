@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Mitry-Mory",
+    "code": "77294",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Mairie de Mitry-Mory",
+    "title": "Colis gourmands de la Semaine bleue",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 184,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 90 ans, dont des résidents en établissement",
+    "note": "Le journal municipal de novembre confirme 184 colis de produits gourmands remis pour la Semaine bleue 2025. Les colis de Noël et les chèques de solidarité de décembre font l’objet d’un encadré séparé et ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.mitry-mory.fr/wp-content/uploads/2025/10/EVO_2025_592_novembre_BD.pdf#page=9",
+        "title": "L’Évolution n°592, novembre 2025",
+        "publisher": "Commune de Mitry-Mory",
+        "date": null,
+        "locator": "Page 9 : décompte des remises et description gourmande, distincts du programme de Noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Boissy-Saint-Léger",
+    "code": "94004",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "Mairie de Boissy-Saint-Léger",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le magazine municipal confirme que les aînés ont retiré leurs colis gourmands les 9 et 10 décembre 2025. Aucun nombre de coffrets remis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://ville-boissy.fr/wp-content/uploads/2025/12/Mag-195-dec-V2.pdf#page=7",
+        "title": "Boissy Mag n°195, décembre 2025",
+        "publisher": "Commune de Boissy-Saint-Léger",
+        "date": null,
+        "locator": "Page 7, retour sur les deux journées de remise"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Gervais",
+    "code": "85221",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Saint-Gervais",
+    "title": "Colis gourmands des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 115,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants du volet aînés du CCAS ne participant pas au repas",
+    "note": "Le conseil municipal du 21 novembre 2022 fait état de 115 colis remis la semaine suivant le repas des aînés du 20 octobre. Le bulletin d’automne précise que les colis, confectionnés par le CCAS, contenaient des produits de producteurs locaux.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/ffd7717fa70a4ab2237cbcb1f21c4492",
+        "title": "Conseil municipal du 21 novembre 2022",
+        "publisher": "Commune de Saint-Gervais (Vendée)",
+        "date": "2022-11-21",
+        "locator": "Bilan du repas et des 115 colis ; composition recoupée dans L’Écho gervinois automne 2022 p.4"
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "Busset",
+    "code": "03045",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Busset",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Le bulletin communal 2024 confirme que le CCAS a distribué les colis de Noël préparés par l’épicerie du village, Le Panier de Gaspard. Le nombre remis et la composition exacte ne sont pas donnés. L’opération est distincte des cabas solidaires proposés pendant l’année.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/website/uploads/2190/2025/bulletin_busset_2024.pdf#page=8",
+        "title": "Bulletin municipal de Busset 2024",
+        "publisher": "Commune de Busset",
+        "date": null,
+        "locator": "Page 8 du PDF, bilan annuel du CCAS et fournisseur des colis"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Gervais",
+    "code": "85221",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Saint-Gervais",
+    "title": "Colis gourmands des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus n’assistant pas au repas",
+    "note": "Le bulletin de l’hiver 2021 rapporte qu’une centaine de personnes ont reçu un colis gourmand, en plus des 72 personnes qui ont participé au repas. Le nombre de personnes ne fournit pas un décompte séparé des colis.",
+    "sources": [
+      {
+        "url": "https://saintgervais-vendee.fr/wp-content/uploads/2021/12/ECHO-GERVINOIS-HIVER-2021.pdf#page=6",
+        "title": "L’Écho gervinois, hiver 2021",
+        "publisher": "Commune de Saint-Gervais (Vendée)",
+        "date": null,
+        "locator": "Page 6, compte rendu des remises ; millésime confirmé par le bulletin de l’automne 2022"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Froidfond",
+    "code": "85095",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "Commune de Froidfond",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 75 ans",
+    "note": "Remise signalée dans la rétrospective communale de fin 2024 ; quantité non publiée.",
+    "sources": [
+      {
+        "url": "https://www.froidfond.fr/wp-content/uploads/sites/6/2024/12/2025-01_LETTRE-FROIDFONDAISE1.pdf#page=3",
+        "title": "Lettre froidfondaise, janvier 2025, p. 3",
+        "publisher": "Commune de Froidfond",
+        "date": null,
+        "locator": "Le bulletin rétrospectif indique que les colis gourmands ont été distribués aux plus de 75 ans."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Château-Renard",
+    "code": "45083",
+    "dept": "45",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Château-Renard",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 250,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans n’ayant pas assisté au repas",
+    "note": "250 colis de produits du Loiret distribués ; le budget annoncé inclut aussi le repas et n’est pas attribué aux seuls colis.",
+    "sources": [
+      {
+        "url": "https://www.chateau-renard.fr/userfile/fichier-telechargement/1738013757-la-grande-vie-de-chateau-2024.pdf#page=13",
+        "title": "La grande vie de Château, édition 2024, p. 13",
+        "publisher": "Commune de Château-Renard",
+        "date": null,
+        "locator": "Le bulletin revenant sur Noël avant la saison 2024 donne les 250 colis distribués aux seniors absents du repas et décrit leur composition."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Choisey",
+    "code": "39150",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Choisey",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 38,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés empêchés pour raisons de santé d’assister au repas communal",
+    "note": "38 colis gourmands remis à domicile la semaine avant Noël. Sept colis de bien-être déposés en EHPAD sont distincts et ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.choisey.fr/upl/pdf/bulletin_municipal/2022-01_JANVIER.pdf#page=11",
+        "title": "Bulletin municipal de janvier 2022, p. 11",
+        "publisher": "Commune de Choisey",
+        "date": null,
+        "locator": "La rétrospective décompte séparément les 38 colis gourmands livrés et les colis de bien-être."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Serris",
+    "code": "77449",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Ville de Serris",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 275,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "130 coffrets doubles et 145 coffrets simples distribués en mairie. Les cadeaux en EHPAD décrits plus loin sont une action séparée.",
+    "sources": [
+      {
+        "url": "https://www.serris.fr/fileadmin/0-PUBLICATIONS/Serrissien114.pdf#page=13",
+        "title": "Le Serrissien nº 114, mars 2021, p. 13",
+        "publisher": "Ville de Serris",
+        "date": null,
+        "locator": "Le bulletin rapporte les retraits du samedi 12 décembre 2020 et distingue les nombres de coffrets simples et doubles effectivement remis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Georges-de-Pointindoux",
+    "code": "85218",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "Commune et CCAS de Saint-Georges-de-Pointindoux",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 80 ans et plus",
+    "note": "Panier de produits locaux remis avant Noël en remplacement du repas des aînés. Quantité non publiée.",
+    "sources": [
+      {
+        "url": "https://cdn1_3.reseaudescommunes.fr/cities/526/documents/qthstbuy35ecw.pdf#page=5",
+        "title": "Bulletin municipal 2021, p. 5",
+        "publisher": "Commune de Saint-Georges-de-Pointindoux",
+        "date": null,
+        "locator": "Le bulletin de début 2021 confirme la distribution passée et l’origine alimentaire locale du panier."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

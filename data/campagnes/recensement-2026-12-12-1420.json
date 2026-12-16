@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Pournoy-la-Chétive",
+    "code": "57553",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune de Pournoy-la-Chétive",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés concernés par le repas municipal annulé",
+    "note": "Le bulletin rapporte une tournée municipale le premier samedi de décembre 2021 en remplacement du repas. Les 101 colis de produits locaux cités étaient préparés ; le bilan ne donne pas de total distinct de remises.",
+    "sources": [
+      {
+        "url": "https://www.pournoy-la-chetive.com/fileadmin/user_upload/pournoy-la-chetive/quoi_de_neuf/quoi_de_neuf_41_modifie.pdf#page=5",
+        "title": "Quoi de neuf ? Décembre 2021, p. 2 et 5",
+        "publisher": "Commune de Pournoy-la-Chétive",
+        "date": "2021-12",
+        "locator": "L’éditorial confirme la remise et la page 5 décrit la tournée et les produits locaux."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Etting",
+    "code": "57201",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune d’Etting",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Dans son bilan de l’édition de Noël 2021, la commune rappelle que la remise de paniers garnis avait déjà eu lieu à l’édition précédente. Pas de quantité ni de détail 2020.",
+    "sources": [
+      {
+        "url": "https://commune-etting.wixsite.com/etting/untitled",
+        "title": "La commune gâte ses Aînés, rétrospective communale",
+        "publisher": "Commune d’Etting",
+        "date": "2022",
+        "locator": "Le récit municipal de l’édition suivante confirme rétrospectivement la remise de paniers garnis à l’édition précédente."
+      }
+    ],
+    "canalRecherche": "Site communal"
+  },
+  {
+    "city": "Etting",
+    "code": "57201",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune d’Etting",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés à partir de 65 ans et résidents en maison de retraite",
+    "note": "Les élus ont remis des paniers de produits locaux et faits maison à domicile, avec un dessin d’écolier. Près de 200 bénéficiaires sont évoqués, résidents inclus ; ce n’est pas un nombre de paniers.",
+    "sources": [
+      {
+        "url": "https://commune-etting.wixsite.com/etting/untitled",
+        "title": "La commune gâte ses Aînés, rétrospective communale",
+        "publisher": "Commune d’Etting",
+        "date": "2022",
+        "locator": "Récit et photos de la remise, composition et bénéficiaires explicitement distincts du nombre de paniers."
+      }
+    ],
+    "canalRecherche": "Site communal"
+  },
+  {
+    "city": "La Frette",
+    "code": "38174",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de La Frette",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de La Frette (Isère)",
+    "note": "Le reportage de décembre atteste la distribution par le CCAS et identifie des colis gourmands. Pas de quantité vérifiée.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2022/12/22/des-colis-gourmands-pour-les-aines",
+        "title": "Des colis gourmands pour les aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2022-12-23",
+        "locator": "Titre et légende du reportage identifiant la distribution par le CCAS."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Pagny-sur-Meuse",
+    "code": "55398",
+    "dept": "55",
+    "region": "Grand Est",
+    "org": "Commune de Pagny-sur-Meuse",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "Le reportage confirme la tournée de fin 2025. Les quatre élus se sont réparti 85 colis à distribuer ; le décompte final des remises n’est pas établi dans la partie accessible.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2026/01/01/les-elus-ont-distribue-des-colis-gourmands-et-utiles-pour-noel",
+        "title": "Les élus ont distribué des colis gourmands et utiles pour Noël",
+        "publisher": "L’Est Républicain",
+        "date": "2026-01-01",
+        "locator": "Reportage de la tournée et légende précisant le stock à distribuer, pas le total final."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

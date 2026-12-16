@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Ris",
+    "code": "63301",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Ris",
+    "title": "Colis gastronomiques de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Ris âgés de 75 ans et plus",
+    "note": "En remplacement du repas collectif annulé, les aînés pouvaient choisir entre un repas sur place, un bon donnant droit à un repas à retirer, ou un colis gastronomique. Le bulletin confirme les remises et montre un colis fourni par un commerce de Puy-Guillaume. Les personnes en maison de retraite ont également été incluses dans l’action. Aucun total de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.communederis.fr/app/download/5816427924/bulletin%2Bmunicipal%2Bcompil.pdf#page=11",
+        "title": "Bulletin municipal, bilan 2020, p. 11",
+        "publisher": "Commune de Ris (Puy-de-Dôme)",
+        "date": "2021",
+        "locator": "Le CCAS indique les cadeaux effectivement distribués et montre le colis gastronomique."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Cauroir",
+    "code": "59141",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Cauroir",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La rétrospective municipale indique que les colis ont été déposés le matin du 6 décembre 2025. La photo du coffret ouvert montre notamment une terrine, une confiture, des biscuits, du jus et des friandises. Le goûter de l’après-midi est distinct. Quantité finale non indiquée.",
+    "sources": [
+      {
+        "url": "https://www.cauroir.fr/actualites/retrospectives/2025-decembre/2412-gouter-de-noel-des-aines-06-decembre-2025",
+        "title": "Goûter de Noël des aînés du 6 décembre 2025, texte et photo du colis",
+        "publisher": "Commune de Cauroir",
+        "date": "2025-12-07",
+        "locator": "Bilan des dépôts du matin et photo municipale du contenu alimentaire."
+      }
+    ],
+    "canalRecherche": "publication municipale"
+  },
+  {
+    "city": "Vred",
+    "code": "59629",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Vred",
+    "title": "Colis de fin d’année aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La commune confirme les remises et détaille le contenu, dont du jus de pomme, du miel, des chocolats et une terrine. Les 144 sont les colis préparés ; le bilan ne donne pas un décompte distinct des remises.",
+    "sources": [
+      {
+        "url": "https://mairie-vred.fr/distribution-des-colis-de-fin-dannee-aux-aines/",
+        "title": "Distribution des colis de fin d’année aux aînés",
+        "publisher": "Commune de Vred",
+        "date": "2025-12-26",
+        "locator": "La rétrospective municipale atteste des remises et des denrées."
+      }
+    ],
+    "canalRecherche": "publication municipale"
+  },
+  {
+    "city": "Val-de-Vesle",
+    "code": "51571",
+    "dept": "51",
+    "region": "Grand Est",
+    "org": "Commune de Val-de-Vesle",
+    "title": "Colis de Noël de produits marnais pour les aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le compte rendu du 24 janvier 2023 constate la distribution des colis de Noël 2022 et un refus. Le Moulin de la Prosnes avait confectionné les colis de produits locaux. Le total prévu de 87 dans la délibération préparatoire n’est pas un bilan final.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/1b377e894cf6d6d0fb7a127e3b4eac67",
+        "title": "Commission Communication et Animation, compte rendu du 24 janvier 2023",
+        "publisher": "Commune de Val-de-Vesle",
+        "date": "2023-01-24",
+        "locator": "La commission dresse un bilan des colis effectivement distribués aux plus de 70 ans."
+      }
+    ],
+    "canalRecherche": "compte rendu municipal"
+  },
+  {
+    "city": "Féchain",
+    "code": "59224",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Féchain",
+    "title": "Colis de friandises de Noël à la Rose des Vents",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées résidant à la Rose des Vents",
+    "note": "Le magazine municipal rétrospectif présente les friandises de Noël offertes aux résidents de La Rose des Vents par la municipalité lors du goûter de Noël 2018. Le nombre remis n’est pas indiqué. Les colis généraux aux aînés sont une rubrique distincte.",
+    "sources": [
+      {
+        "url": "https://www.fechain.fr/IMG/pdf/mp_fechain_mai_2019.pdf#page=19",
+        "title": "Magazine municipal de Féchain, mai 2019, « Colis de Noël à la Rose des Vents », p. 19",
+        "publisher": "Commune de Féchain",
+        "date": "2019-05",
+        "locator": "Le magazine rapporte le geste municipal et précise le contenu (friandises)."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

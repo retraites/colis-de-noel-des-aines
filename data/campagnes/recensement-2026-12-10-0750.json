@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Les Ponts-de-Cé",
+    "code": "49246",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "CCAS des Ponts-de-Cé",
+    "title": "Colis alimentaires hebdomadaires du CCAS",
+    "year": 2016,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers suivis par le CCAS",
+    "note": "Le magazine municipal de mai 2016 décrit deux distributions hebdomadaires de colis du CCAS, les mardi et jeudi, avec des produits adaptés au foyer. Aucun total de colis n’est indiqué. Les 196 personnes de l’année précédente ne sont pas un volume de colis.",
+    "sources": [
+      {
+        "url": "https://www.lespontsdece.fr/wp-content/uploads/2016/05/pont-de-ce-mag-mai-59_2016-bd.pdf#page=6",
+        "title": "Cél’info n°59, mai 2016, p. 6",
+        "publisher": "Commune des Ponts-de-Cé",
+        "date": "2016-05",
+        "locator": "Le dossier « Grand Angle » décrit les remises hebdomadaires à partir des denrées de la Banque alimentaire."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Pierre-de-Chandieu",
+    "code": "69289",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Pierre-de-Chandieu",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin municipal de janvier 2026 relate les remises sur deux demi-journées avec le conseil municipal des enfants. Aucun nombre de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.mairie-stpierredechandieu.com/images/docs/Accent%20sur%20l%27Actu/ACCENT-SUR-L%27ACTU_Version-accessible_2026-01.pdf#page=19",
+        "title": "L’Accent sur l’actu, janvier 2026, p. 19",
+        "publisher": "Commune de Saint-Pierre-de-Chandieu",
+        "date": "2026-01",
+        "locator": "Rétrospective des fêtes : distribution effective de colis gourmands sur deux demi-journées."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Pierre-de-Chandieu",
+    "code": "69289",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Saint-Pierre-de-Chandieu",
+    "title": "Colis garnis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 430,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin de janvier 2024 relate deux après-midis de distribution de colis garnis et des visites aux personnes empêchées. Il compte 270 colis simples et 160 doubles, soit 430 colis, non 590 unités.",
+    "sources": [
+      {
+        "url": "https://www.mairie-stpierredechandieu.com/images/docs/Accent%20sur%20l%27Actu/BM-SPdC_2024-01.pdf#page=10",
+        "title": "L’Accent sur l’actu, janvier 2024, pp. 16–17",
+        "publisher": "Commune de Saint-Pierre-de-Chandieu",
+        "date": "2024-01",
+        "locator": "Le bilan de Noël 2023 distingue les deux types de colis effectivement distribués."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Chantonnay",
+    "code": "85051",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "Commune de Chantonnay",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 500,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan de janvier 2022 atteste 500 colis gourmands remis, notamment lors du retrait du 11 décembre 2021.",
+    "sources": [
+      {
+        "url": "https://www.ville-chantonnay.fr/wp-content/plugins/creasit-base-documentaire/telechargement.php?doc=22294#page=7",
+        "title": "Cap Info n°88, janvier 2022, p. 7",
+        "publisher": "Commune de Chantonnay",
+        "date": "2022-01",
+        "locator": "La rétrospective donne 500 colis gourmands distribués pour Noël 2021."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Chantonnay",
+    "code": "85051",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "Commune de Chantonnay",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 650,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 72 ans et plus, un colis par foyer",
+    "note": "Le bulletin de janvier 2026 confirme 650 colis de Noël distribués aux aînés. Le bulletin de novembre–décembre 2025, p. 9, décrit la campagne correspondante comme des colis gourmands et prévoit le retrait le 20 décembre.",
+    "sources": [
+      {
+        "url": "https://www.ville-chantonnay.fr/medias/2026/01/Cap-Info-125-JANVIER-BD.pdf#page=2",
+        "title": "Cap Info n°125, janvier–février 2026, p. 2",
+        "publisher": "Commune de Chantonnay",
+        "date": "2026-01",
+        "locator": "Retour en images : 650 remises, recoupées avec le bulletin de novembre–décembre 2025 qui précise la nature du colis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

@@ -1,0 +1,95 @@
+[
+  {
+    "city": "Saint-Chéron",
+    "code": "91540",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "CCAS de Saint-Chéron avec les élus",
+    "title": "Tournée à domicile des colis de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 440,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants à partir de 70 ans",
+    "note": "Le bulletin de janvier–février 2021 confirme 440 colis remis à domicile le 12 décembre 2020. Le PV du 11 janvier 2021 annonce 449 colis distribués par le CCAS sans ventilation ; écart non expliqué, aucune addition. Le chiffre de 440 s’applique à la tournée décrite.",
+    "sources": [
+      {
+        "url": "https://saint-cheron.fr/wp-content/uploads/pdf/sceb/202101-SCEB.pdf#page=5",
+        "title": "St Chéron en Bref n°355, janvier–février 2021",
+        "publisher": "Commune de Saint-Chéron",
+        "date": "2021-01",
+        "locator": "Page 5, bilan Distribution du colis de Noël : 440 remises"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Mouxy",
+    "code": "73182",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Mouxy, avec des bénévoles",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le reportage du 16 décembre 2022 montre une remise par le CCAS, aidé par les bénévoles du club des aînés. Aucun total ni contenu précis dans le passage accessible.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2022/12/16/les-anciens-ont-brave-la-neige-pour-recuperer-leurs-colis-de-noel",
+        "title": "Les anciens ont bravé la neige pour récupérer leurs colis de Noël",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2022-12-16",
+        "locator": "Titre et légende du reportage : les aînés ont retiré leurs colis"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Plouay",
+    "code": "56166",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "Commune de Plouay, élus municipaux",
+    "title": "Colis de fin d’année remis aux aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 70 ans absentes au repas",
+    "note": "Le bulletin de décembre 2018 rapporte que les aînés absents au repas ont reçu un colis de fin d’année lors de la visite d’un élu. Pas de total ni de composition. Le panier offert au doyen pendant le repas n’est pas compté dans cette tournée.",
+    "sources": [
+      {
+        "url": "https://www.plouay.fr/wp-content/uploads/2024/10/1547630571bim57.pdf#page=12",
+        "title": "Bulletin d’informations municipales n°57, décembre 2018",
+        "publisher": "Commune de Plouay",
+        "date": "2018-12",
+        "locator": "Page 12, bilan du repas et des livraisons aux absents"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,109 @@
+[
+  {
+    "city": "Cheval-Blanc",
+    "code": "84038",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Cheval-Blanc, rubrique CCAS",
+    "title": "Colis de Noël des plus de 80 ans remis à domicile",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de plus de 80 ans.",
+    "note": "Le bulletin municipal confirme la remise à domicile du colis de Noël et précise que la plupart des produits étaient fabriqués dans les ateliers de l’ESAT de Robion qui a composé le colis. L’annuaire départemental confirme que ces ateliers fabriquaient des confitures et biscuits secs, sans permettre d’identifier la composition exacte de chaque colis. Les friandises offertes à la maison de retraite relèvent d’une remise distincte.",
+    "sources": [
+      {
+        "url": "https://www.ville-chevalblanc.fr/wp-content/uploads/2022/01/Bulletin-Municipal-janvier-2022.pdf#page=12",
+        "title": "Bulletin municipal de Cheval-Blanc, rubrique CCAS – ADMR",
+        "publisher": "Commune de Cheval-Blanc",
+        "date": null,
+        "locator": "Janvier 2022, p. 12, Colis de Noël."
+      },
+      {
+        "url": "https://www.vaucluse.fr/fileadmin/Documents_PDF/Nos_services/Solidarites/Handicap/MDPH_-_Livrets/2020/2020_Annuaire_ESAT.pdf#page=16",
+        "title": "Annuaire des ESAT de Vaucluse, La Roumanière à Robion",
+        "publisher": "Département de Vaucluse",
+        "date": null,
+        "locator": "Édition 2020, p. 16, activités de fabrication des ateliers de Robion."
+      }
+    ],
+    "canalRecherche": "bulletin municipal et annuaire départemental"
+  },
+  {
+    "city": "Claye-Souilly",
+    "code": "77118",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Ville et CCAS de Claye-Souilly",
+    "title": "Colis de Noël de produits locaux remis aux aînés à domicile",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 67 ans, sur inscription.",
+    "note": "Le bulletin municipal confirme le portage des colis de Noël du 10 au 13 décembre 2020. Les coffrets contenaient notamment du foie gras, du risotto aux cèpes, du pain d’épices et de la confiture. Le bulletin dénombre 963 colis confectionnés ; le nombre exact effectivement remis n’est pas repris ici. Le dispositif des maisons de retraite est distinct.",
+    "sources": [
+      {
+        "url": "https://www.calameo.com/books/005888244f9caa3d6bc39",
+        "title": "Claye-Souilly Magazine n° 4, Colis de Noël 100 % local",
+        "publisher": "Ville de Claye-Souilly",
+        "date": null,
+        "locator": "Février 2021, p. 14–15."
+      },
+      {
+        "url": "https://magjournal77.filousite.org/vie-locale/item/54400-claye-souilly-video-les-colis-aux-seniors-sont-composes-de-produits-achetes-localement/",
+        "title": "Les colis aux seniors sont composés de produits achetés dans la commune",
+        "publisher": "Magjournal77",
+        "date": "2020-12-18",
+        "locator": "Reportage sur la distribution, dont âge des aînés et portage à domicile."
+      }
+    ],
+    "canalRecherche": "bulletin municipal et presse locale"
+  },
+  {
+    "city": "Champvans",
+    "code": "39101",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Centre communal d’action sociale de Champvans, élus et bénévoles",
+    "title": "Colis de Noël du CCAS remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 169,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; seuil d’âge non indiqué.",
+    "note": "Le bulletin municipal atteste 169 colis de Noël distribués aux aînés en remplacement du repas habituel, dont 85 destinés aux couples. Les colis contenaient des produits des commerçants locaux : saucisson de gibier, gâteaux secs, chocolats, foie gras et terrines notamment.",
+    "sources": [
+      {
+        "url": "https://www.champvans.fr/content/uploads/2021/01/Champvans-Infos-N%C2%B0-294-Hiver-2020.pdf#page=13",
+        "title": "Champvans Infos n° 294, Colis de Noël",
+        "publisher": "Commune de Champvans",
+        "date": null,
+        "locator": "Hiver 2020, p. 13, rubrique Séniors."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

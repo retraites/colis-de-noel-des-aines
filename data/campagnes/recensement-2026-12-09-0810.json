@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Maransin",
+    "code": "33264",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Maransin",
+    "title": "Corbeilles de fruits de Noël",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 119,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 70 ans et plus",
+    "note": "119 corbeilles de fruits remises du 21 au 23 décembre 2023.",
+    "sources": [
+      {
+        "url": "https://maransin.fr/wp-content/uploads/sites/378/2025/07/Gazette-janvier-24-1.pdf#page=8",
+        "title": "Bulletin d’informations de janvier 2024",
+        "publisher": "Commune de Maransin",
+        "date": "2024-01",
+        "locator": "Page 8, rubrique Distribution des colis de Noël : 119 corbeilles distribuées."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Plouezoc'h",
+    "code": "29186",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Plouezoc’h",
+    "title": "Colis gourmands de Noël",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant bénéficier du repas du 27 novembre 2021",
+    "note": "Colis gourmands distribués à Noël, à domicile ou en établissement. Le nombre de colis gourmands n’est pas précisé. Les colis beauté et les 170 repas sont distincts.",
+    "sources": [
+      {
+        "url": "https://plouezoch.fr/images/pdf/bulletin_communal/plouezoch-01-2022n3.pdf#page=16",
+        "title": "Bulletin communal, janvier 2022",
+        "publisher": "Commune de Plouezoc’h",
+        "date": "2022-01",
+        "locator": "Page 16, rubrique CCAS : bilan des colis gourmands distribués à Noël."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Pajay",
+    "code": "38291",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Pajay",
+    "title": "Colis gourmands des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 120,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village de plus de 70 ans",
+    "note": "Le Dauphiné Libéré rapporte 120 colis gourmands distribués par le CCAS en mars 2023.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2023/03/26/120-colis-gourmands-distribues-aux-aines",
+        "title": "120 colis gourmands distribués aux aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2023-03-26",
+        "locator": "Titre et extrait public : 120 remises, attribution au CCAS."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Mantes-la-Jolie",
+    "code": "78361",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Ville de Mantes-la-Jolie — service Seniors",
+    "title": "Paniers gourmands de fin d’année remis à domicile",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors suivis par le service municipal",
+    "note": "Le bilan 2020 du service Seniors atteste la remise des paniers à domicile sans en indiquer le nombre.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/e177af7374b223a55cd1e107ce9d2a73",
+        "title": "Bilan 2020 du service Seniors, dossier du conseil municipal du 4 octobre 2021",
+        "publisher": "Ville de Mantes-la-Jolie",
+        "date": "2021-10-04",
+        "locator": "Section Service Seniors, rubrique Grands évènements, bilan 2020."
+      }
+    ],
+    "canalRecherche": "Bilan municipal"
+  }
+]

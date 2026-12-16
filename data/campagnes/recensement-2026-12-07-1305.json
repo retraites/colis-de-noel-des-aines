@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Ancône",
+    "code": "26008",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune d’Ancône",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 125,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Remise en salle du conseil, le 19 décembre. Le reportage précise que 125 colis ont été remis le 19 décembre. Il distingue les 80 repas et les 45 bons d’achat, qui ne sont pas inclus dans le chiffre des colis.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2025/12/20/des-colis-de-noel-enfin-distribues",
+        "title": "Des colis de Noël enfin distribués",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2025-12-20",
+        "locator": "Dernier paragraphe du reportage : 125 colis remis, distincts des 80 repas et 45 bons d’achat."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Touques",
+    "code": "14699",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Conseil municipal des jeunes et CCAS de Touques",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 40,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du quartier desservi par le conseil municipal des jeunes.",
+    "note": "Le nombre correspond à cette tournée seulement, et non au total communal.",
+    "sources": [
+      {
+        "url": "https://www.mairiedetouques.fr/les-colis-des-aines-distribues-par-le-cmj/",
+        "title": "Les colis des aînés distribués par le CMJ",
+        "publisher": "Ville de Touques",
+        "date": "2025-12-17",
+        "locator": "La mairie rapporte que les jeunes ont remis les 40 colis de leur quartier."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "La Seyne-sur-Mer",
+    "code": "83126",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de La Seyne-sur-Mer",
+    "title": "Colis de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 100,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de plus de 65 ans.",
+    "note": "Le bulletin donne un ordre de grandeur.",
+    "sources": [
+      {
+        "url": "https://www.la-seyne.fr/une-centaine-de-colis-de-noel-pour-les-seniors/",
+        "title": "Une centaine de colis de Noël pour les seniors",
+        "publisher": "Ville de La Seyne-sur-Mer",
+        "date": "2025-12-19",
+        "locator": "L’article municipal indique la remise d’une centaine de colis le 17 décembre à la Bourse du travail."
+      }
+    ],
+    "canalRecherche": "mairie"
+  },
+  {
+    "city": "Pont-Salomon",
+    "code": "43153",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Pont-Salomon",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "110 colis prévus ; nombre effectivement remis non précisé.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2025/12/19/les-aines-de-la-commune-ont-recu-leur-colis-de-noel",
+        "title": "Les aînés de la commune ont reçu leur colis de Noël",
+        "publisher": "Le Progrès",
+        "date": "2025-12-19",
+        "locator": "Le reportage confirme une remise effectuée le 18 décembre, avec possibilité de retrait ultérieur pour les absents."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Mens",
+    "code": "38226",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Mens et commune",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 130,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents âgés de 75 ans et plus.",
+    "note": "Le repas organisé en janvier 2025 est distinct.",
+    "sources": [
+      {
+        "url": "https://www.mairie-de-mens.fr/wp-content/uploads/2025/01/TUM_280Basse_def.pdf#page=3",
+        "title": "TUM n° 280, janvier 2025",
+        "publisher": "Commune de Mens",
+        "date": null,
+        "locator": "Le bulletin indique les 130 colis remis par les élus et le CCAS le samedi 14 décembre 2024."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

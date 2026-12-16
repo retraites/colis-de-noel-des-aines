@@ -1,0 +1,140 @@
+[
+  {
+    "city": "Rueil-Malmaison",
+    "code": "92063",
+    "dept": "92",
+    "region": "Île-de-France",
+    "org": "CCAS de Rueil-Malmaison",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 3308,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le CCAS comptabilise 3 308 colis remis. Les inscriptions aux repas dansants et les chèques de Noël Handicap sont distincts et ne sont pas comptés.",
+    "sources": [
+      {
+        "url": "https://webdelib.mairie-rueilmalmaison.fr/webdelibplus/jsp/showFile.jsp?pdf=EYxm5hbUgmkUf5i6vmXy51%2BKyPA8idJZEYE4p9aCApqRyzGpHtR%2F8jOavM7mte0m7FundQhO8HOmOMD9Bu%2F2%2FYjiVObWb9riNO218w38rxDR4cYm2jKaq%2FpXntGNebka7evpArPFKTanXgwmZfm11TxnAoTNf6Nv#page=6",
+        "title": "Compte rendu du conseil d’administration du CCAS du 10 décembre 2025, p. 6",
+        "publisher": "CCAS de Rueil-Malmaison",
+        "date": "2025-12-10",
+        "locator": "Le compte rendu compare les colis remis aux seniors en 2025 et en 2024. Rueil Infos n° 429 documente le caractère gourmand de l’édition 2025."
+      },
+      {
+        "url": "https://irp.cdn-website.com/5ddc5736/files/uploaded/Mise-en-page-Scoop-communication-Rueil-infos429.pdf#page=39",
+        "title": "Rueil Infos n° 429, p. 39",
+        "publisher": "Commune de Rueil-Malmaison",
+        "date": null,
+        "locator": "Le magazine municipal annonce l’inscription aux colis gourmands de cette édition."
+      }
+    ],
+    "canalRecherche": "Procès-verbal du CCAS et magazine municipal"
+  },
+  {
+    "city": "Rueil-Malmaison",
+    "code": "92063",
+    "dept": "92",
+    "region": "Île-de-France",
+    "org": "CCAS de Rueil-Malmaison",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 3200,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de 75 ans et plus, selon les conditions du CCAS",
+    "note": "Le compte rendu du CCAS donne le total de 3 200 colis remis en 2024 à titre de comparaison ; ce n’est ni le nombre de convives ni celui des chèques.",
+    "sources": [
+      {
+        "url": "https://webdelib.mairie-rueilmalmaison.fr/webdelibplus/jsp/showFile.jsp?pdf=EYxm5hbUgmkUf5i6vmXy51%2BKyPA8idJZEYE4p9aCApqRyzGpHtR%2F8jOavM7mte0m7FundQhO8HOmOMD9Bu%2F2%2FYjiVObWb9riNO218w38rxDR4cYm2jKaq%2FpXntGNebka7evpArPFKTanXgwmZfm11TxnAoTNf6Nv#page=6",
+        "title": "Compte rendu du conseil d’administration du CCAS du 10 décembre 2025, p. 6",
+        "publisher": "CCAS de Rueil-Malmaison",
+        "date": "2025-12-10",
+        "locator": "Le compte rendu donne le total 2024. Le profil de l’opération et le programme des seniors du CCAS décrivent le colis gourmand et les conditions."
+      },
+      {
+        "url": "https://www.villes-internet.net/actions/670d36570948c157432f102d",
+        "title": "Inscription aux festivités de Noël",
+        "publisher": "Commune de Rueil-Malmaison",
+        "date": null,
+        "locator": "La présentation municipale décrit l’option du colis gourmand pour cette édition."
+      }
+    ],
+    "canalRecherche": "Procès-verbal du CCAS et programme municipal"
+  },
+  {
+    "city": "Coupvray",
+    "code": "77132",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Coupvray",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 140,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne participant pas au repas de Noël",
+    "note": "Le CCAS indique 140 coffrets distribués, distincts des 145 personnes présentes au repas de l’Ermitage.",
+    "sources": [
+      {
+        "url": "https://www.coupvray.fr/wp-content/uploads/2025/06/magazine-janvier-2024.pdf#page=20",
+        "title": "Coupvray Mag n° 22, janvier 2024, p. 20",
+        "publisher": "Commune de Coupvray",
+        "date": "2024-01",
+        "locator": "La rubrique du CCAS rapporte la remise de 140 coffrets à l’occasion du Noël 2023."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Méry",
+    "code": "73155",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Méry",
+    "title": "Colis gourmands des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 167,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Faute de réponses suffisantes pour tenir un repas, le CCAS a distribué 167 colis gourmands en 2022.",
+    "sources": [
+      {
+        "url": "https://cities.reseaudesvilles.fr/cities/287/documents/lozgp0jfnieeg8.pdf#page=6",
+        "title": "Bulletin municipal de Méry, rubrique du CCAS, p. 6",
+        "publisher": "Commune de Méry",
+        "date": null,
+        "locator": "Le retour du CCAS fixe explicitement l’année 2022 et le total des colis effectivement distribués."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

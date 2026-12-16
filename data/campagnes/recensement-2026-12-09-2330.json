@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Mandelieu-la-Napoule",
+    "code": "06079",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Ville et CCAS de Mandelieu-la-Napoule",
+    "title": "Colis de Noël de produits régionaux des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 615,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Mandelieu-la-Napoule",
+    "note": "Le magazine municipal confirme 615 colis de produits régionaux remis en décembre 2017 ; 930 ballotins de chocolats sont comptés séparément par la source et ne sont pas ajoutés.",
+    "sources": [
+      {
+        "url": "https://www.mandelieu.fr/cms_viewFile.php?idtf=134674&path=MLN-Janvier-2018.pdf#page=26",
+        "title": "Magazine municipal de janvier 2018, Les colis de Noël",
+        "publisher": "Commune de Mandelieu-la-Napoule",
+        "date": null,
+        "locator": "Le bilan de janvier 2018 précise 615 colis de produits régionaux offerts en décembre 2017 et distingue les ballotins de chocolat."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Paul-lès-Durance",
+    "code": "13099",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Saint-Paul-lès-Durance",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 100,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Saint-Paul-lès-Durance",
+    "note": "Environ 100 colis effectivement livrés les 18 et 19 décembre 2017. Le détail des colis indique des douceurs sucrées et salées et des bons d’achat. Les remises en établissement ne sont pas isolées ; ne pas les additionner.",
+    "sources": [
+      {
+        "url": "https://www.stpaul.fr/wp-content/uploads/2021/02/St-Paul-35.pdf#page=14",
+        "title": "Bulletin municipal n°35, Noël avant l’heure avec le colis des Aînés",
+        "publisher": "Commune de Saint-Paul-lès-Durance",
+        "date": null,
+        "locator": "Le bulletin décrit une centaine de livraisons les 18 et 19 décembre et le contenu alimentaire des colis."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Coulommiers-la-Tour",
+    "code": "41065",
+    "dept": "41",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Coulommiers-la-Tour",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus",
+    "note": "Plus de 50 colis de produits festifs remis début décembre 2024, sans total exact indiqué. L’organisation est attribuée à la commission fêtes et cérémonies. Ne pas confondre avec la distribution de la commune voisine de Selommes.",
+    "sources": [
+      {
+        "url": "https://www.coulommiers-la-tour.fr/medias/files/bulletin-municipal-n-48-janvier-2025.pdf#page=9",
+        "title": "Bulletin municipal n°48, Vivre à Coulommiers-la-Tour",
+        "publisher": "Commune de Coulommiers-la-Tour",
+        "date": null,
+        "locator": "Le bulletin de janvier 2025 confirme les colis de produits festifs distribués au début du mois de décembre précédent."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Saint-Cyprien",
+    "code": "42211",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Cyprien (Loire)",
+    "title": "Coffrets gourmands des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 171,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 73 ans et plus",
+    "note": "Le reportage de décembre 2021 confirme 171 coffrets gourmands offerts, dont 96 pour des couples et 75 pour des bénéficiaires individuels.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/societe/2021/12/07/171-coffrets-gourmands-pour-les-aines",
+        "title": "171 coffrets gourmands pour les aînés",
+        "publisher": "Le Progrès",
+        "date": "2021-12-07",
+        "locator": "L’article décrit les coffrets gourmands déjà offerts par la municipalité de Saint-Cyprien (Loire) et en précise le nombre."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Saint-Sulpice-des-Rivoires",
+    "code": "38460",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Sulpice-des-Rivoires, élus et bénévoles",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Saint-Sulpice-des-Rivoires",
+    "note": "Le reportage et son résumé d’archive constatent les remises du 21 décembre 2024. Les 41 désignent les aînés, sans total de colis compté séparément.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2024/12/23/des-gourmandises-pour-les-aines",
+        "title": "Des gourmandises pour les aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2024-12-23",
+        "locator": "L’archive du journal attribue les remises aux élus et bénévoles le 21 décembre ; l’article local identifie la distribution de gourmandises."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

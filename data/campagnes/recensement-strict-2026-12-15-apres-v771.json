@@ -1,0 +1,64 @@
+[
+  {
+    "city": "Les Gets",
+    "code": "74134",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune des Gets",
+    "title": "Colis gourmands de Noël livrés aux aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ne pouvant pas se déplacer pour le repas de Noël.",
+    "note": "Le bulletin municipal de 2018 indique que les aînés qui ne pouvaient pas se déplacer ont reçu à domicile des colis de Noël contenant diverses gourmandises, préparés par le magasin Le Traîneau. Le jour exact de livraison, le nombre de colis et la composition détaillée ne sont pas publiés. Le menu et la fréquentation du repas municipal concernent une opération distincte.",
+    "sources": [
+      {
+        "url": "https://www.lesgets-mairie.fr/img/os_document/943-la-vie-getoise-n49-2018.pdf#page=16",
+        "title": "La Vie gétoise n° 49, 2018",
+        "publisher": "Commune des Gets",
+        "date": null,
+        "locator": "Page 16, rubrique « Repas de Noël des aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Guéret",
+    "code": "23096",
+    "dept": "23",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Ville de Guéret et CCAS",
+    "title": "Colis alimentaires de Noël distribués aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Guéret ; le sondage préalable a ciblé les personnes de plus de 75 ans inscrites sur les listes électorales.",
+    "note": "Le bulletin municipal confirme que les élus et l’équipe du CCAS, accompagnés de membres des conseils de quartier, ont distribué plus de 1 000 colis de Noël les 10 et 17 décembre 2022. Les colis étaient composés de produits salés et de douceurs. Les 1 454 personnes sont le périmètre du sondage de juillet 2022, qui a motivé le choix du colis plutôt qu’un repas, et non le nombre de colis ou de bénéficiaires. Le nombre exact de colis n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.ville-gueret.fr/wp-content/uploads/2023/01/MAG-134-WEB.pdf#page=6",
+        "title": "Guéret mag n° 134, hiver 2023",
+        "publisher": "Ville de Guéret",
+        "date": null,
+        "locator": "Page 6, « Une attention pour nos aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Ramonchamp",
+    "code": "88369",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "CCAS de Ramonchamp",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés en établissement et plus de 90 ans à domicile empêchés d’assister au repas",
+    "note": "Le CCAS décrit les visites en EHPAD ou à l’hôpital, puis les remises à domicile. Trente-quatre colis gourmands ont été préparés, sans total distinct des remises.",
+    "sources": [
+      {
+        "url": "https://www.ramonchamp.fr/wp-content/uploads/2024/03/BD-RAMONCHAMP-BM33.pdf#page=19",
+        "title": "Ramonchamp Mag n°33, janvier 2024, p. 19",
+        "publisher": "Commune de Ramonchamp",
+        "date": null,
+        "locator": "Le bilan confirme le contenu gourmand et la remise à des aînés avant la fin de 2023 ; 34 sont préparés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Charantonnay",
+    "code": "38081",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Charantonnay",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 50,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis plutôt que le repas",
+    "note": "50 colis remis en mairie le samedi 9 décembre. Le bulletin municipal 2025 confirme que Les Grands Gourmands avaient déjà fourni les colis gourmands l’année précédente à l’édition 2024.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2023/12/12/le-ccas-a-distribue-50-colis-de-noel-aux-aines",
+        "title": "Le CCAS a distribué 50 colis de Noël aux aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2023-12-12",
+        "locator": "Le reportage donne 50 colis remis par le CCAS et situe le retrait en mairie le 9 décembre 2023."
+      }
+    ],
+    "canalRecherche": "presse locale recoupée avec le bulletin municipal"
+  },
+  {
+    "city": "Champdivers",
+    "code": "39099",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Champdivers",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus n’ayant pu participer au repas",
+    "note": "Remises à domicile le 16 décembre aux aînés absents du banquet. Le bulletin Panorama 2017, édité pour 2018, n’indique pas de nombre.",
+    "sources": [
+      {
+        "url": "https://www.champdivers.fr/fichiers/articles-27-30.pdf#page=8",
+        "title": "Bulletin municipal, Panorama 2017",
+        "publisher": "Commune de Champdivers",
+        "date": null,
+        "locator": "Le retour du CCAS atteste les remises et décrit des colis gourmands."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Champdivers",
+    "code": "39099",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Champdivers",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus n’ayant pu participer au repas",
+    "note": "Remises à domicile le 14 décembre aux aînés qui n’avaient pu participer au repas. Le bulletin Panorama 2018, édité pour 2019, ne donne aucun total.",
+    "sources": [
+      {
+        "url": "https://www.champdivers.fr/fichiers/articles-26-29.pdf#page=8",
+        "title": "Bulletin municipal, Panorama 2018",
+        "publisher": "Commune de Champdivers",
+        "date": null,
+        "locator": "Le récit municipal de la tournée du 14 décembre atteste la distribution et sa nature gourmande."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Champdivers",
+    "code": "39099",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Champdivers",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus, en remplacement du banquet",
+    "note": "Colis de douceurs dans le contexte de l’annulation du banquet du 11 novembre. Le compte rendu municipal Panorama 2020 confirme le choix de produits locaux. Pas de décompte vérifié.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2020/12/19/les-seniors-recoivent-un-colis-de-douceurs",
+        "title": "Les seniors reçoivent un colis de douceurs",
+        "publisher": "Le Progrès",
+        "date": "2020-12-19",
+        "locator": "Le titre du reportage daté du 19 décembre atteste les réceptions, recoupées par le bulletin communal sur le contenu."
+      }
+    ],
+    "canalRecherche": "presse locale et bulletin municipal"
+  }
+]

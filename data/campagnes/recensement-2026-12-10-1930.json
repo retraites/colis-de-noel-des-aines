@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Montembœuf",
+    "code": "16225",
+    "dept": "16",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Montembœuf",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 165,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les conseillers municipaux ont préparé et aussitôt distribué 165 paniers garnis de Noël aux aînés. La composition détaillée n’est pas donnée.",
+    "sources": [
+      {
+        "url": "https://montemboeuf.fr/file/bulletin_jv_2025-page-par-page.pdf#page=3",
+        "title": "Bulletin municipal de janvier 2025",
+        "publisher": "Commune de Montembœuf",
+        "date": "2025-01",
+        "locator": "Vie municipale – Paniers garnis, Noël 2024 : 165 paniers préparés et distribués."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Solaize",
+    "code": "69296",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Solaize",
+    "title": "Colis-repas des fêtes pour les aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants empêchés d’assister au repas des aînés",
+    "note": "Des membres du CCAS et du Conseil municipal des jeunes ont distribué le colis-repas de fête le 12 décembre 2024. Le total n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/b47428416e300dd7bea45e86b40088ff",
+        "title": "Le Solarien n°36, mai 2025",
+        "publisher": "Commune de Solaize",
+        "date": "2025-05",
+        "locator": "p. 40 – distribution du colis-repas du CCAS le 12 décembre 2024."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Villerville",
+    "code": "14755",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune et CCAS de Villerville",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés invités au repas annuel",
+    "note": "Des colis contenant des chocolats et du champagne ont été distribués à l’issue du repas du 20 novembre 2021. Équemauville est le lieu de réception et non la commune organisatrice. Le nombre de colis n’est pas donné ; 72 correspond au nombre d’aînés présents.",
+    "sources": [
+      {
+        "url": "https://www.villerville.info/medias/files/2022-02-14113-.com-v3-compressed.pdf#page=3",
+        "title": "14113.com, Villerville vous informe, janvier-avril 2022",
+        "publisher": "Commune de Villerville",
+        "date": "2022",
+        "locator": "Repas annuel de nos aînés : nature et remise effective des colis, distinctes du nombre de convives."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Étienne-du-Bois",
+    "code": "01350",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Saint-Étienne-du-Bois",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune de l’Ain",
+    "note": "Les élus ont remis des colis garnis de produits locaux les 28 et 29 novembre 2020. Le bulletin indique 220 colis confectionnés sans isoler le total remis.",
+    "sources": [
+      {
+        "url": "https://www.st-etienne-du-bois.fr/wp-content/uploads/sites/12/2023/05/bulletin-2020_st-etienne-du-bois-web_compressed-1.pdf#page=25",
+        "title": "Bulletin municipal 2020",
+        "publisher": "Commune de Saint-Étienne-du-Bois",
+        "date": "2020",
+        "locator": "Distribution des colis de Noël, bilan du CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Étienne-du-Bois",
+    "code": "01350",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Saint-Étienne-du-Bois",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune de l’Ain ne participant pas au repas",
+    "note": "Le CCAS décrit la tournée à domicile et des colis garnis de produits locaux, notamment du confit de gésiers, de la confiture et du cidre. Il a préparé 150 colis ; le total effectivement remis n’est pas isolé.",
+    "sources": [
+      {
+        "url": "https://www.st-etienne-du-bois.fr/wp-content/uploads/sites/12/2023/05/3bulletin-2021_Mise-en-page-1_compressed.pdf#page=26",
+        "title": "Bulletin municipal 2021",
+        "publisher": "Commune de Saint-Étienne-du-Bois",
+        "date": "2021",
+        "locator": "Distribution des colis aux aînés, retour sur les remises et le contenu du colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

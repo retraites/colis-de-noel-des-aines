@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Bannalec",
+    "code": "29004",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Bannalec",
+    "title": "Colis de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans, à domicile ou en établissement",
+    "note": "Le bulletin municipal de janvier 2020 confirme les remises de Noël 2019 en EHPAD et à domicile. Les colis contenaient notamment du pâté, du café, des chocolats et des madeleines. Le nombre de 370 désigne les colis préparés et répartis entre les bénévoles ; le total effectivement remis n’est pas isolé.",
+    "sources": [
+      {
+        "url": "https://www.bannalec.fr/medias/2020/02/Bulletin-Bannalec-janvier-2020-1.pdf#page=4",
+        "title": "Bulletin municipal de Bannalec, janvier 2020",
+        "publisher": "Commune de Bannalec",
+        "date": "2020-01",
+        "locator": "Page 4 : remises et détail alimentaire distincts des 370 colis préparés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Nancy",
+    "code": "54395",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Ville de Nancy et CCAS",
+    "title": "Colis de Saint-Nicolas des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 7600,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Nancy",
+    "note": "Le magazine municipal confirme 7 600 colis répartis entre 6 300 formats individuels et 1 300 formats couples, distribués par La Poste du 2 au 24 décembre 2025. Ils contenaient des douceurs sucrées d’artisans locaux. Les bénéficiaires en établissement et retraits de janvier sont mentionnés séparément, sans être additionnés à ce chiffre.",
+    "sources": [
+      {
+        "url": "https://www.nancy.fr/fileadmin/NAN/publications/nancy-mag/2026-nancy-mag-11.pdf#page=7",
+        "title": "Nancy Mag n°11",
+        "publisher": "Ville de Nancy",
+        "date": "2026",
+        "locator": "Page 7 : bilan des colis remis par La Poste, hors autres formes de remise."
+      }
+    ],
+    "canalRecherche": "bilan municipal"
+  },
+  {
+    "city": "Nancy",
+    "code": "54395",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Ville de Nancy et CCAS",
+    "title": "Colis de Saint-Nicolas des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Nancy",
+    "note": "Le rapport municipal confirme que les aînés ont reçu le colis de Saint-Nicolas en 2024, avec notamment une tablette de chocolat d’un artisan nancéien. Les 7 800 cités correspondent au lot dont le contenant a été revu ; le rapport recense 7 452 foyers bénéficiaires, sans en faire un décompte de colis remis.",
+    "sources": [
+      {
+        "url": "https://www.nancy.fr/fileadmin/NAN/publications/rapports/2024-rdd.pdf#page=29",
+        "title": "Rapport de développement durable 2024",
+        "publisher": "Ville de Nancy",
+        "date": "2025",
+        "locator": "Page 29 : réception effective et chocolats locaux. Le rapport d’activité du CCAS établit le périmètre des foyers."
+      }
+    ],
+    "canalRecherche": "bilan municipal"
+  },
+  {
+    "city": "Nancy",
+    "code": "54395",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Ville de Nancy et CCAS",
+    "title": "Colis de Saint-Nicolas des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 5821,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Nancy",
+    "note": "Le rapport d’activité confirme 3 263 colis remis en mains propres et 2 558 déposés en boîte aux lettres par La Poste en 2023. Il présente le coffret gourmand en illustration, sans inventaire des produits. Les 1 260 colis livrés aux établissements et 394 retraits auprès du CCAS sont des voies distinctes, non ajoutées au chiffre postal.",
+    "sources": [
+      {
+        "url": "https://www.nancy.fr/fileadmin/NAN/services/solidarite/PDF/ccas/2023-ccas-rapport-activites.pdf#page=53",
+        "title": "Rapport d’activité du CCAS 2023",
+        "publisher": "Ville de Nancy",
+        "date": "2024",
+        "locator": "Page 53 : bilan des remises et livraisons postales, distinction des canaux."
+      }
+    ],
+    "canalRecherche": "bilan municipal"
+  },
+  {
+    "city": "Nancy",
+    "code": "54395",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Ville de Nancy et CCAS",
+    "title": "Colis de Saint-Nicolas des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Nancy",
+    "note": "Le compte administratif atteste la livraison à domicile des colis de fin d’année 2022. Le reportage précise qu’ils contenaient notamment des confiseries, de la confiture et des articles non alimentaires. La source comptable rapporte 7 493 livraisons postales, mais le bilan du CCAS détaille 3 367 remises en mains propres et 3 032 dépôts en boîte pour 2022, sans rapprochement des périmètres ; aucun total unique retenu.",
+    "sources": [
+      {
+        "url": "https://www.nancy.fr/fileadmin/NAN/vie-municipale/Budget_de_la_ville/PDF/compte-administratif/2022-rapport-compte-administratif.pdf#page=22",
+        "title": "Compte administratif 2022, rapport de présentation",
+        "publisher": "Ville de Nancy",
+        "date": "2023",
+        "locator": "Livraisons effectives ; contenu décrit par L’Est Républicain, 6 décembre 2022, « 8 500 colis de Noël offerts aux plus de 70 ans »."
+      }
+    ],
+    "canalRecherche": "bilan municipal"
+  }
+]

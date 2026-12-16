@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Chessy",
+    "code": "77111",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Chessy / CCAS",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 65 ans",
+    "note": "Le bilan de janvier confirme la remise du 13 décembre 2025. Le bulletin de novembre décrit l’opération du CCAS : colis gourmand pour les plus de 65 ans. Pas de quantité.",
+    "sources": [
+      {
+        "url": "https://www.chessy77.fr/?mdocs-file=47498#page=6",
+        "title": "Informations municipales de Chessy, janvier 2026 p. 6 et novembre 2025 p. 5",
+        "publisher": "Commune de Chessy (Seine-et-Marne)",
+        "date": null,
+        "locator": "Bilan rétrospectif daté ; la nature gourmande est précisée dans https://www.chessy77.fr/?mdocs-file=41475#page=5"
+      }
+    ],
+    "canalRecherche": "bulletins municipaux"
+  },
+  {
+    "city": "Roquemaure",
+    "code": "81228",
+    "dept": "81",
+    "region": "Occitanie",
+    "org": "CCAS de Roquemaure",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le CCAS rapporte que ses membres ont distribué les colis de produits locaux au domicile des aînés le week-end précédant le 17 décembre 2020. Aucune quantité publiée.",
+    "sources": [
+      {
+        "url": "https://www.roquemaure-tarn.fr/actualite/ccas-distribution-de-colis-aux-aines-village/",
+        "title": "Distribution de colis aux aînés du village par le CCAS",
+        "publisher": "Commune de Roquemaure (Tarn)",
+        "date": "2020-12-17",
+        "locator": "Le CCAS rapporte que ses membres ont distribué les colis de produits locaux au domicile des aînés le week-end précédant le 17 décembre 2020. Aucune quantité publiée."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Roquemaure",
+    "code": "81228",
+    "dept": "81",
+    "region": "Occitanie",
+    "org": "CCAS de Roquemaure",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "Le compte rendu du CCAS confirme la distribution de paniers gourmands en décembre 2022 avec des douceurs du Domaine de Beauvais. Aucune quantité publiée.",
+    "sources": [
+      {
+        "url": "https://www.roquemaure-tarn.fr/actualite/actions-ccas-enfants-aines-de-roquemaure/",
+        "title": "Actions du CCAS pour les enfants et les aînés de Roquemaure",
+        "publisher": "Commune de Roquemaure (Tarn)",
+        "date": "2022-12-12",
+        "locator": "Le compte rendu du CCAS confirme la distribution de paniers gourmands en décembre 2022 avec des douceurs du Domaine de Beauvais. Aucune quantité publiée."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Jarnosse",
+    "code": "42112",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Jarnosse (commission CCAS)",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant pas participer au repas",
+    "note": "Le bulletin publié au début de 2025 indique que les aînés absents au repas du jeudi 28 novembre 2024 ont reçu en décembre un colis de produits locaux. Le nombre de 33 concerne les invités au repas, pas les colis.",
+    "sources": [
+      {
+        "url": "https://commune-de-jarnosse.fr/wp-content/bulletin/Bulletin-2025.pdf#page=42",
+        "title": "Bulletin municipal n°42, p. 42",
+        "publisher": "Commune de Jarnosse",
+        "date": null,
+        "locator": "Le bulletin publié au début de 2025 indique que les aînés absents au repas du jeudi 28 novembre 2024 ont reçu en décembre un colis de produits locaux. Le nombre de 33 concerne les invités au repas, pas les colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Lux",
+    "code": "21361",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Lux / CCAS",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2013,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 45,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 70 ans et plus",
+    "note": "Le bulletin municipal de 2014 indique que les élus et le CCAS ont remis 45 paniers garnis le samedi 21 décembre 2013.",
+    "sources": [
+      {
+        "url": "https://www.mairie-lux21.fr/static/0494a8def18ee84ebbd2fecd08f86912/bulletin--14-avec-filigrane-et-couverture1.pdf#page=24",
+        "title": "Bulletin municipal 2014 n°14, p. 24",
+        "publisher": "Commune de Lux",
+        "date": null,
+        "locator": "Le bulletin municipal de 2014 indique que les élus et le CCAS ont remis 45 paniers garnis le samedi 21 décembre 2013."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

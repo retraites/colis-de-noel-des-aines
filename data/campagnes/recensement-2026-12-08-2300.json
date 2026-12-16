@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Thomas-la-Garde",
+    "code": "42290",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Thomas-la-Garde",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans ayant choisi le colis plutôt que le repas.",
+    "note": "Le reportage du 16 décembre confirme des remises lors de deux permanences en mairie. Il dénombre 53 personnes venues, sans décompter séparément les colis remis.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2025/12/16/colis-de-noel-ou-repas-le-ccas-gate-les-aines-de-la-commune",
+        "title": "Colis de Noël ou repas : le CCAS gâte les aînés de la commune",
+        "publisher": "Le Progrès",
+        "date": "2025-12-16",
+        "locator": "Légende et compte rendu des deux permanences ; nature gourmande explicite."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  },
+  {
+    "city": "Sermérieu",
+    "code": "38483",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Sermérieu",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "Le reportage rend compte de la distribution du 18 décembre 2021 aux aînés. Le nombre de colis remis n’est pas indiqué dans l’extrait public.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/societe/2021/12/20/sermerieu-des-gourmandises-pour-les-plus-de-70-ans",
+        "title": "Des gourmandises pour les plus de 70 ans",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2021-12-20",
+        "locator": "Titre et chapeau : nature gourmande et distribution effective le 18 décembre."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  },
+  {
+    "city": "Guégon",
+    "code": "56070",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS de Guégon",
+    "title": "Colis de Noël des résidents en établissement",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 35,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants accueillis en établissement, absents au repas du CCAS.",
+    "note": "Le bulletin municipal confirme 35 colis de gourmandises et produits d’hygiène distribués en décembre 2022. Il s’agit de colis mixtes, pas exclusivement alimentaires.",
+    "sources": [
+      {
+        "url": "https://www.guegon.fr/images/sampledata/la-mairie/bulletins/Mairie%20de%20Guegon%20BM%202023%20-%20BD.pdf#page=15",
+        "title": "Bulletin municipal de Guégon 2023",
+        "publisher": "Commune de Guégon",
+        "date": "2023",
+        "locator": "Rétrospective de décembre 2022, p. 13 imprimée : quantité réellement distribuée et nature mixte."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Guégon",
+    "code": "56070",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS de Guégon",
+    "title": "Colis de Noël des résidents en établissement",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Guégonnais à l’hôpital ou en structure et absents au repas du CCAS.",
+    "note": "La rétrospective de décembre 2024 rend compte des colis du CCAS déposés dans les établissements. Outre les douceurs, chaque colis comprenait des produits d’hygiène et les publications de la commune. Le nombre remis n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.guegon.fr/images/2026/BM-GUEGON%202025-op_compressed-1.pdf#page=13",
+        "title": "Bulletin municipal de Guégon 2025",
+        "publisher": "Commune de Guégon",
+        "date": "2025-12",
+        "locator": "Rétrospective de décembre 2024 : article du CCAS sur la distribution aux résidents et les douceurs."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Quincieux",
+    "code": "69163",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et Ville de Quincieux",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne souhaitant pas ou ne pouvant pas venir au repas ; colis de friandises pour les résidents en maison de retraite.",
+    "note": "Le bulletin municipal confirme les remises à domicile de colis gourmands de produits locaux à partir du 10 décembre 2022 et la remise de colis de friandises à des résidents en maison de retraite. Pas de total dans le bulletin.",
+    "sources": [
+      {
+        "url": "https://www.quincieux.fr/wp-content/uploads/2023/01/QUINCIEUX-INFO-Mairie-19-janv-2023-compressed.pdf#page=10",
+        "title": "Quincieux Info n° 23",
+        "publisher": "Commune de Quincieux",
+        "date": "2023-01",
+        "locator": "Page 10 : remise effective à partir du 10 décembre, destinataires et composition."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

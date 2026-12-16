@@ -1,0 +1,95 @@
+[
+  {
+    "city": "Pujaut",
+    "code": "30209",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune de Pujaut",
+    "title": "Colis alimentaires de Noël des aînés",
+    "year": 1990,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 210,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus.",
+    "note": "La municipalité a distribué 210 colis de gâteries aux personnes d’au moins 70 ans à la fin de 1990. Le bulletin distingue la campagne des vœux pour 1991.",
+    "sources": [
+      {
+        "url": "https://def773hwqc19t.cloudfront.net/website/uploads/6851/2021/pijoulen-n23-1991_2b1825d63fe81db374393090fa325fb1.pdf#page=6",
+        "title": "Le Pijoulen n° 23, janvier 1991 : Colis de fin d’année",
+        "publisher": "Commune de Pujaut",
+        "date": null,
+        "locator": "P. 6 du PDF, dernière page, encadré « Colis de fin d’année » contrôlé visuellement."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Pujaut",
+    "code": "30209",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune de Pujaut",
+    "title": "Colis alimentaires de Noël des aînés",
+    "year": 1991,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus.",
+    "note": "Le 18 décembre 1991, conseillers et agents municipaux ont distribué des colis comprenant friandises, charcuterie et jus de raisin pétillant. Le bilan mentionne environ 220 aînés visités, sans total séparé de colis.",
+    "sources": [
+      {
+        "url": "https://def773hwqc19t.cloudfront.net/website/uploads/6851/2021/pijoulen-n26-1992_f69a7c45dd5ca0c3a30fde4d31b8e007.pdf#page=3",
+        "title": "Le Pijoulen n° 26, janvier 1992 : Colis de fin d’année",
+        "publisher": "Commune de Pujaut",
+        "date": null,
+        "locator": "P. 3 du PDF, encadré « Colis de fin d’année » contrôlé visuellement."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Pujaut",
+    "code": "30209",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Commune de Pujaut",
+    "title": "Colis alimentaires de Noël des aînés",
+    "year": 1996,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés répondant au critère municipal de 70 ans.",
+    "note": "Le 21 décembre 1996, des élus et de jeunes volontaires ont distribué aux aînés des colis contenant des gâteries et du vin rosé. Le bulletin ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://def773hwqc19t.cloudfront.net/website/uploads/6851/2021/pijoulen-n36-1997_46ac2123bde59dd6dbd1c1b2d37591db.pdf#page=4",
+        "title": "Le Pijoulen n° 36, janvier 1997 : Colis de fin d’année",
+        "publisher": "Commune de Pujaut",
+        "date": null,
+        "locator": "P. 4 du PDF, encadré « Colis de Noël » contrôlé visuellement."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Goussonville",
+    "code": "78281",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS de Goussonville",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés conviés au repas du CCAS.",
+    "note": "Le bulletin municipal confirme que les aînés ont reçu un colis gourmand à l’occasion du repas du 12 décembre 2024. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.goussonville.fr/userfile/fichier-telechargement/1756815526-Bulletin-municipal-Janvier_2025.pdf#page=9",
+        "title": "Goussonville Infos, janvier 2025",
+        "publisher": "Commune de Goussonville",
+        "date": null,
+        "locator": "Page 9, Noël des Séniors le 12 décembre 2024"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Cranves-Sales",
+    "code": "74094",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Cranves-Sales",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 80 ans et plus, avec une attention séparée en EHPAD.",
+    "note": "Le bulletin municipal de janvier 2022 rapporte plus de 200 colis remis en décembre 2021. Il cite notamment terrine, biscuits et chocolat. Les sacs de friandises remis en EHPAD ne sont pas ajoutés au décompte.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/le-cranves-salien-information-communale-de-cranves-sales-1684804",
+        "title": "Le Cranves-Salien, janvier 2022",
+        "publisher": "Commune de Cranves-Sales",
+        "date": null,
+        "locator": "Page 10 du bulletin communal, Le sourire de nos aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Ballancourt-sur-Essonne",
+    "code": "91045",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Ville de Ballancourt-sur-Essonne",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Ballancourt de 70 ans et plus, dont ceux en maison de retraite.",
+    "note": "Le magazine de février 2024 rapporte que les élus ont livré les colis gourmands des fêtes de fin d’année 2023 aux domiciles et en maison de retraite. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ville-ballancourt.fr/wp-content/uploads/sites/76/koba-documents/BOM-F-VRIER-2024-DEF_2c4228e8.pdf#page=15",
+        "title": "Le Mag’ de Ballancourt-sur-Essonne n°124, février 2024",
+        "publisher": "Ville de Ballancourt-sur-Essonne",
+        "date": null,
+        "locator": "Page 15, distribution de colis gourmands"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Eyzin-Pinet",
+    "code": "38160",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS et commune d’Eyzin-Pinet",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 77 ans et plus qui n’ont pas participé au repas des seniors.",
+    "note": "Le bulletin confirme des livraisons à domicile le week-end du 15 décembre 2024 par les élus et le CCAS. Le colis réunissait sept mets différents ; aucun nombre remis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.eyzin-pinet.fr/wp-content/uploads/2025/04/Bulletin-mars-2025_site-internet.pdf#page=23",
+        "title": "Bulletin municipal d’Eyzin-Pinet, mars 2025",
+        "publisher": "Commune d’Eyzin-Pinet",
+        "date": null,
+        "locator": "Page 23, Colis de Noël du CCAS"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Still",
+    "code": "67480",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune de Still",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 187,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Still.",
+    "note": "Le bulletin fait état de 187 paniers distribués par les élus en remplacement du repas de Noël 2020. Il signale séparément l’acheminement de sept paniers vers des EHPAD, non ajouté au chiffre affiché.",
+    "sources": [
+      {
+        "url": "https://www.still-info.fr/illicomag/pages/stillinfo-janvier2021.pdf#page=7",
+        "title": "Still Info, janvier 2021",
+        "publisher": "Commune de Still",
+        "date": null,
+        "locator": "Page 7, Colis de Noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

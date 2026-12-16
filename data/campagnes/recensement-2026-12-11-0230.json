@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Mignières",
+    "code": "28253",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "Mairie de Mignières",
+    "title": "Paniers gourmands de fin d’année",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus qui n’ont pas participé au repas",
+    "note": "Le bulletin communal de mars 2022 relate la livraison par les élus, le 22 décembre 2021, de paniers garnis de produits du terroir. Il ne donne aucun nombre de paniers remis.",
+    "sources": [
+      {
+        "url": "https://www.ville-mignieres.fr/wp-content/uploads/2022/06/Journal-Communal-Mars-2022-HD-2.pdf#page=9",
+        "title": "L’Écho Mignièrois n°2, mars 2022",
+        "publisher": "Commune de Mignières",
+        "date": null,
+        "locator": "Page 9 : distribution en attelage le 22 décembre 2021"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Branoux-les-Taillades",
+    "code": "30051",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Mairie et CCAS de Branoux-les-Taillades",
+    "title": "Paniers gourmands des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant assister au repas",
+    "note": "Le journal intercommunal relate la tournée des élus et du CCAS dans les quartiers de Branoux-les-Taillades. Les colis contenaient notamment de la soupe de châtaigne, des pâtés et des biscuits. Le chiffre de 195 porte sur la préparation ; les 13 cadeaux bien-être en EHPAD sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.ales.fr/wp-content/uploads/2024/12/journal-ales-agglo-n128-janvier-2025.pdf#page=17",
+        "title": "Alès Agglo n°128, janvier 2025",
+        "publisher": "Alès Agglomération",
+        "date": null,
+        "locator": "Page 17, paragraphe portant explicitement sur la tournée à Branoux-les-Taillades"
+      }
+    ],
+    "canalRecherche": "journal intercommunal"
+  },
+  {
+    "city": "Saint-Bonnet-de-Mure",
+    "code": "69287",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Mairie de Saint-Bonnet-de-Mure",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 700,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le magazine municipal relate la distribution de près de 700 colis de mets gourmands pour les fêtes de fin d’année 2025. Le chiffre est approximatif.",
+    "sources": [
+      {
+        "url": "https://www.saintbonnetdemure.com/app/uploads/1/2025/12/RELFETS-95-janvier-2026.pdf#page=17",
+        "title": "Reflets n°95, janvier 2026",
+        "publisher": "Ville de Saint-Bonnet-de-Mure",
+        "date": null,
+        "locator": "Page 17, distribution des colis de Noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Bonnet-de-Mure",
+    "code": "69287",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Mairie de Saint-Bonnet-de-Mure",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 500,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "Le magazine municipal de janvier 2021 confirme la remise d’environ 500 colis gourmands en fin d’année 2020. Les coffrets distincts remis dans les deux maisons de retraite, sans décompte séparé, ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.saintbonnetdemure.com/app/uploads/2022/02/REFLETS_75-SBM-v5.pdf#page=11",
+        "title": "Reflets n°75, janvier 2021",
+        "publisher": "Ville de Saint-Bonnet-de-Mure",
+        "date": null,
+        "locator": "Page 11, « Nos anciens à l’honneur »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Veuzain-sur-Loire",
+    "code": "41167",
+    "dept": "41",
+    "region": "Centre-Val de Loire",
+    "org": "Mairie et CCAS de Veuzain-sur-Loire",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 440,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 76 ans inscrits sur les listes électorales",
+    "note": "Le bulletin indique que 440 colis garnis ont été distribués lors de l’opération du 26 novembre 2025. Les chocolats offerts en EHPAD le 4 décembre sont une action distincte, non ajoutée à ce total.",
+    "sources": [
+      {
+        "url": "https://www.veuzainsurloire.fr/wp-content/uploads/2026/02/BAT-VEUZAIN_44P.pdf#page=18",
+        "title": "Bulletin municipal de Veuzain-sur-Loire, 2026",
+        "publisher": "Commune de Veuzain-sur-Loire",
+        "date": null,
+        "locator": "Page 18, « Colis de Noël »"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

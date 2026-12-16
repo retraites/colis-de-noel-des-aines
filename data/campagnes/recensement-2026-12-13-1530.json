@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Les Tourrettes",
+    "code": "26353",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune des Tourrettes",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 70 ans inscrits",
+    "note": "Remise à la mairie le 5 décembre 2026 avec l’aide du conseil municipal des enfants. Les 82 inscrits ne sont pas un nombre de colis remis et le contenu du colis n’est pas donné.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2026/12/09/remise-des-colis-aux-aines",
+        "title": "Remise des colis aux aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2026-12-09",
+        "locator": "Reportage sur la distribution effective du 5 décembre"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Recy",
+    "code": "51453",
+    "dept": "51",
+    "region": "Grand Est",
+    "org": "Commune de Recy",
+    "title": "Colis de Noël de produits locaux remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 80,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 75 ans",
+    "note": "Environ 80 colis de produits locaux ont été distribués par la commune en 2020, pour remplacer le repas annulé. Le total est approximatif.",
+    "sources": [
+      {
+        "url": "https://www.recy.fr/media/bim72__016671000_1720_26012021.pdf#page=8",
+        "title": "Bulletin d’informations municipales n°72",
+        "publisher": "Commune de Recy",
+        "date": "2021-01",
+        "locator": "p. 8, rubrique Colis de nos aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Clichy-sous-Bois",
+    "code": "93014",
+    "dept": "93",
+    "region": "Île-de-France",
+    "org": "Ville de Clichy-sous-Bois",
+    "title": "Colis de Noël garnis de douceurs remis aux seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le magazine municipal n°152 confirme des remises par le maire et les élus à la Maison des seniors pendant trois jours autour de Noël 2025. Les colis contenaient des douceurs et de petits cadeaux. Le total n’est pas donné.",
+    "sources": [
+      {
+        "url": "https://www.clichy-sous-bois.fr/wp-content/uploads/2025/12/CSB-152_DEF2-WEB-PAGEaPAGE.pdf#page=10",
+        "title": "Clichy-sous-Bois Magazine n°152",
+        "publisher": "Ville de Clichy-sous-Bois",
+        "date": "2025-12",
+        "locator": "Page 10, retour sur les remises par les élus"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Romain-en-Gier",
+    "code": "69236",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Romain-en-Gier",
+    "title": "Colis de fin d’année remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le discours des vœux 2025 publié dans le bulletin n°15 revient sur la remise du 19 décembre 2024. Le n°14 p.9 annonçait cette date. Aucun nombre ni détail de contenu n’est donné.",
+    "sources": [
+      {
+        "url": "https://saintromainengier.fr/wp-content/uploads/2025/09/Journal-15_0_avril2024_final2.pdf#page=2",
+        "title": "Bulletin municipal n°15, discours des vœux 2025",
+        "publisher": "Commune de Saint-Romain-en-Gier",
+        "date": "2024-12-19",
+        "locator": "Page 2 : remise des colis aux aînés le 19 décembre"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

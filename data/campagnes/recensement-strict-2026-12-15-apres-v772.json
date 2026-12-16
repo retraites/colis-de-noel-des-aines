@@ -1,0 +1,64 @@
+[
+  {
+    "city": "Réhon",
+    "code": "54451",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "CCAS de Réhon",
+    "title": "Ballotins de chocolats de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 65 ans et plus, sans condition de ressources.",
+    "note": "Le journal communal de juillet 2021 revient sur le Noël précédent : le CCAS a offert des ballotins de chocolats aux aînés. La photographie de la rubrique montre la remise d’un ballotin ; le document ne précise ni le nombre total de colis ni le jour. Les ballotins restants remis aux étudiants de l’IUT et les masques sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.rehon.fr/wp-content/uploads/REHON-6-juin2021.pdf#page=16",
+        "title": "Réhon, journal d’information communale n° 6, juillet 2021",
+        "publisher": "Ville de Réhon",
+        "date": null,
+        "locator": "Page 16, rubrique « Noël au CCAS »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Seyssins",
+    "code": "38486",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Seyssins et CCAS",
+    "title": "Ballotins de chocolats de Noël distribués aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 750,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seyssinois de plus de 70 ans.",
+    "note": "Le magazine municipal indique que les élus et les agents du CCAS ont distribué 750 ballotins de chocolats de Noël, du 14 au 18 et le 23 décembre 2020, à l’espace Victor-Schoelcher et en salle Simone-Veil. Le repas de fin d’année avait été annulé. Le don solidaire évoqué dans le même texte est distinct du nombre de ballotins remis.",
+    "sources": [
+      {
+        "url": "https://www.seyssins.fr/uploads/Document/69/3557_330_Info-Seyssins-n-235.pdf#page=5",
+        "title": "Info Seyssins n° 235, janvier 2021",
+        "publisher": "Commune de Seyssins",
+        "date": null,
+        "locator": "Page 5, « Le mois en images », section du 14 au 18 et du 23 décembre 2020."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Œting",
+    "code": "57521",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune de Œting",
+    "title": "Colis de fin d’année remis aux seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le PV du 17 décembre 2024 confirme le début effectif des remises le 9 décembre ; elles se poursuivaient au jour du conseil. Les 131 annoncés pour l’ensemble de la campagne ne sont pas un bilan final. Contenu non indiqué.",
+    "sources": [
+      {
+        "url": "https://www.mairie-oeting.fr/wp-content/uploads/2025/03/PV-du-2024-12-17.pdf#page=9",
+        "title": "Procès-verbal du conseil municipal du 17 décembre 2024",
+        "publisher": "Commune de Œting",
+        "date": "2024-12-17",
+        "locator": "Page 9 : distribution commencée le 9 décembre"
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  },
+  {
+    "city": "La Norville",
+    "code": "91457",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de La Norville",
+    "title": "Paniers garnis et miel du Gâtinais remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis de Noël",
+    "note": "Le bulletin rappelle que les aînés ayant opté pour les colis sont repartis avec un panier garni accompagné de miel du Gâtinais au Café de Noël du 11 décembre 2024. Le banquet était une option distincte. Total non publié.",
+    "sources": [
+      {
+        "url": "https://www.lanorville91.fr/wp-content/uploads/2025/02/bulletin-norville-N81-WEB-compressed.pdf#page=19",
+        "title": "Bulletin municipal de La Norville n°81, février 2025",
+        "publisher": "Commune de La Norville",
+        "date": "2024-12-11",
+        "locator": "Page 19 : retour sur les remises au Café de Noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Belpech",
+    "code": "11033",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune de Belpech, avec les commerçants locaux",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 80 ans, seuls ou en couple",
+    "note": "Le reportage du 24 décembre confirme que les élus avaient commencé la remise de colis de produits du terroir, préparés par une épicerie et un boucher locaux. Aucun total de colis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2024/12/24/colis-de-noel-une-tradition-pour-les-aines-12410935.php",
+        "title": "Colis de Noël : une tradition pour les aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2024-12-24",
+        "locator": "Article du 24 décembre, texte et légende : distribution commencée."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Ferrière-la-Grande",
+    "code": "59230",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Ferrière-la-Grande, élus et services municipaux",
+    "title": "Remise de colis de Noël aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le compte rendu du 11 décembre 2024 confirme le début effectif des remises la veille à la salle des fêtes. Des remises demeuraient à faire ; le total et le détail du contenu ne sont pas connus.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/d540b93ec252bd052baea1895e855cbd",
+        "title": "Compte rendu municipal du 11 décembre 2024",
+        "publisher": "Commune de Ferrière-la-Grande",
+        "date": "2024-12-11",
+        "locator": "Rubrique Distribution des colis de Noël aux aînés : début effectif décrit"
+      }
+    ],
+    "canalRecherche": "procès-verbal municipal"
+  }
+]

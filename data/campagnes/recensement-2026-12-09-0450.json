@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Le Cellier",
+    "code": "44028",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS du Cellier",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 150,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants du Cellier âgés de 85 ans et plus, et résidents des établissements cités.",
+    "note": "Bilan de mi-décembre : 150 colis, dont 82 à la résidence Montclair et 11 aux Grenadières.",
+    "sources": [
+      {
+        "url": "https://www.lecellier.fr/fileadmin/LECELLIER/Kiosque/LE_LIEN_N_74_page_double.pdf#page=2",
+        "title": "Le Lien n° 74, février-mars 2021",
+        "publisher": "Commune du Cellier",
+        "date": null,
+        "locator": "Rubrique Distribution de colis de Noël aux aînés, bilan chiffré du CCAS."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Ceintrey",
+    "code": "54109",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "CCAS de Ceintrey",
+    "title": "Colis gourmands des seniors",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 50,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de Ceintrey.",
+    "note": "Remise les 28 et 29 décembre 2021.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/social/2022/01/02/des-colis-gourmands-pour-les-seniors",
+        "title": "Des colis gourmands pour les seniors",
+        "publisher": "L’Est Républicain",
+        "date": "2022-01-02",
+        "locator": "L’article confirme 50 colis gourmands distribués par le CCAS."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "La Trinité",
+    "code": "73302",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de La Trinité",
+    "title": "Colis gourmands des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de La Trinité en Savoie.",
+    "note": "Remise du 18 décembre par le conseil municipal en remplacement du goûter habituel. Pas de total confirmé.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/social/2021/12/22/une-distribution-de-colis-de-noel-honoree-par-le-conseil-municipal",
+        "title": "Une distribution de colis de Noël honorée par le conseil municipal",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2021-12-22",
+        "locator": "Le compte rendu et son extrait public confirment la remise de colis gourmands."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Chilly-Mazarin",
+    "code": "91161",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune de Chilly-Mazarin",
+    "title": "Colis gourmands de Noël en EHPAD",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de l’EHPAD.",
+    "note": "Remise municipale dans le cadre des festivités de décembre, distincte du repas de Noël des seniors. Aucun nombre indiqué.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/3a8f51017f8a82564b15bd437eaf9d87",
+        "title": "Chilly Mag, janvier 2025",
+        "publisher": "Commune de Chilly-Mazarin",
+        "date": null,
+        "locator": "Rubrique Distribution de colis gourmands à l’EHPAD : bilan de la remise municipale aux résidents."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Assieu",
+    "code": "38017",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS d’Assieu",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Assieu.",
+    "note": "Le journal confirme la remise du 12 décembre et les produits locaux. Le compte rendu municipal d’octobre 2024 décrit les colis annuels comme toujours composés de produits locaux et cite du vin et des cardons pour 2024, sans permettre de donner la composition détaillée de 2020.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2020/12/13/produits-locaux-et-emballages-reduits-pour-les-colis-des-aines",
+        "title": "Produits locaux et emballages réduits pour les colis des aînés",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-13",
+        "locator": "L’article confirme la distribution de Noël du 12 décembre 2020 par le CCAS."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

@@ -1,0 +1,71 @@
+[
+  {
+    "city": "Hénouville",
+    "code": "76354",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS d’Hénouville",
+    "title": "Boîtes de chocolats de fin d’année remises aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 80 ans et plus.",
+    "note": "Après l’annulation du colis prévu au marché de Noël 2020 pour les 65 ans et plus, le CCAS a fait remettre une boîte de chocolats et une jacinthe aux aînés de 80 ans et plus. La remise est confirmée au conseil municipal du 21 janvier 2021. Ni le jour précis ni le nombre de boîtes ne sont connus.",
+    "sources": [
+      {
+        "url": "https://www.henouville.fr/sites/henouville/files/PUBLICATIONS/la%20lettre%20de%20henouville%20No%2031.pdf#page=8",
+        "title": "La Lettre d’Hénouville n° 31, mars 2021",
+        "publisher": "Commune d’Hénouville",
+        "date": null,
+        "locator": "p. 8, rubrique « Colis de fin d’année aux aînés »"
+      },
+      {
+        "url": "https://www.henouville.fr/sites/henouville/files/vie%20municipale%20comptes%20rendus/2021%2001%2021%20-%20Compte%20rendu%20s%C3%A9ance%20du%20conseil%20municipal%20du%2021%2001%202021.pdf#page=21",
+        "title": "Compte rendu du conseil municipal du 21 janvier 2021",
+        "publisher": "Commune d’Hénouville",
+        "date": "2021-01-21",
+        "locator": "p. 21, informations et questions diverses : destinataires des boîtes et remplacement du colis initial."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "La Chapelle-de-Bragny",
+    "code": "71089",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de La Chapelle-de-Bragny",
+    "title": "Colis de Noël de produits locaux remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus.",
+    "note": "Le CCAS a distribué le 12 décembre 2020 des colis comprenant miel de Boyer, mousse d’escargot d’Étrigny, rillettes de cerf de Cluny et chocolat de Saint-Ambreuil. S’y ajoutaient un savon artisanal et une carte réalisée par les enfants. Aucun nombre de colis indiqué.",
+    "sources": [
+      {
+        "url": "https://www.lachapelledebragny.fr/static/e6b1b6110b71094710efea8f3c4fe050/egb-104--21-01.pdf#page=2",
+        "title": "Écho de Grosne et Bois n° 104, janvier 2021",
+        "publisher": "Commune de La Chapelle-de-Bragny",
+        "date": null,
+        "locator": "PDF p. 2, rubrique « Colis de Noël »"
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

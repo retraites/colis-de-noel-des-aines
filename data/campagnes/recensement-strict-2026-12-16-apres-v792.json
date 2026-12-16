@@ -1,0 +1,226 @@
+[
+  {
+    "city": "Saint-Marcellin",
+    "code": "38416",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Saint-Marcellin",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 740,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans.",
+    "note": "Le CCAS a distribué 740 colis les 6 et 7 décembre 2021 à la salle polyvalente. Ils contenaient des produits alimentaires festifs et une invitation à un spectacle. Le repas prévu le 9 décembre était distinct et a été reporté.",
+    "sources": [
+      {
+        "url": "https://www.saint-marcellin.fr/wp-content/uploads/2022/11/Saint-Marcellin-magazine-6_compressed-1.pdf#page=5",
+        "title": "Saint-Marcellin Magazine n° 6, janvier–février 2022",
+        "publisher": "Commune de Saint-Marcellin",
+        "date": null,
+        "locator": "Page PDF 5, « Colis de Noël »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Givors",
+    "code": "69091",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Givors",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 2000,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors givordins de 66 ans et plus.",
+    "note": "Près de 2 000 colis contenant des mets salés et sucrés ont été distribués en cinq jours dans plusieurs lieux de Givors, en décembre 2022. Le bulletin ne détaille pas les produits ni toutes les dates de la remise.",
+    "sources": [
+      {
+        "url": "https://www.givors.fr/wp-content/uploads/2023/01/LE_GIVORDIN_22_JANVIER_2023-01-10-WEB.pdf#page=11",
+        "title": "Le Givordin n° 22, janvier 2023",
+        "publisher": "Commune de Givors",
+        "date": null,
+        "locator": "Page 20 imprimée / PDF p. 11, rubrique Seniors."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Kruth",
+    "code": "68171",
+    "dept": "68",
+    "region": "Grand Est",
+    "org": "Commune de Kruth",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés empêchés d’assister au repas communal et ayant répondu à l’invitation.",
+    "note": "La commune a offert le colis de Noël aux aînés qui n’avaient pas pu se déplacer au repas du 17 décembre 2017. Le procès-verbal correspondant précise qu’il s’agissait d’un colis alimentaire provenant d’un commerce d’Oderen. Le nombre remis et la composition détaillée ne sont pas publiés. Le repas et le présent réservé aux convives sont distincts.",
+    "sources": [
+      {
+        "url": "https://kruth.fr/images/bc/bc-hiver-2018.pdf#page=6",
+        "title": "Bulletin communal de Kruth, hiver 2018",
+        "publisher": "Commune de Kruth",
+        "date": null,
+        "locator": "Page PDF 6, « La fête de Noël des seniors » : remise aux aînés qui n’ont pu se déplacer."
+      },
+      {
+        "url": "https://www.kruth.fr/images/cm/cm-13-10-2017.pdf#page=6",
+        "title": "Conseil municipal du 13 octobre 2017",
+        "publisher": "Commune de Kruth",
+        "date": "2017-10-13",
+        "locator": "Page PDF 6 : même repas des aînés du 17 décembre 2017, et nature alimentaire du colis prévu pour les absents."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Pavant",
+    "code": "02596",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Pavant",
+    "title": "Coffrets gourmands de Noël remis aux aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 85,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus.",
+    "note": "Les 17 et 18 décembre 2016, 85 coffrets gourmands ont été remis aux aînés : d’abord lors du spectacle de Noël, puis à domicile. Le bulletin indique un coût total de 2 030 euros, sans ventilation ni détail des aliments.",
+    "sources": [
+      {
+        "url": "https://www.pavant.fr/IMG/pdf/bulletin-pavant-2017.pdf#page=8",
+        "title": "Bulletin municipal de Pavant, 2017",
+        "publisher": "Commune de Pavant",
+        "date": null,
+        "locator": "Page 8 imprimée et PDF, rubrique CCAS, « Les colis de fin d’année »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Penta-di-Casinca",
+    "code": "2B207",
+    "dept": "2B",
+    "region": "Corse",
+    "org": "Commune de Penta-di-Casinca",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune, seuil d’âge non précisé.",
+    "note": "La commune relate la remise de colis de Noël à ses aînés en décembre 2024. Les photos de la remise montrent des coffrets garnis de denrées, dont des biscuits et des bocaux. Le nombre remis et le jour exact de la remise ne sont pas publiés.",
+    "sources": [
+      {
+        "url": "https://www.pentadicasinca.fr/fr/element/distribution-des-colis-de-noel-aux-aines-de-la-commune",
+        "title": "Distribution des colis de Noël aux aînés de la commune",
+        "publisher": "Commune de Penta-di-Casinca",
+        "date": "2024-12-16",
+        "locator": "Retour municipal et photographies officielles de la remise."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Penta-di-Casinca",
+    "code": "2B207",
+    "dept": "2B",
+    "region": "Corse",
+    "org": "Commune de Penta-di-Casinca",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune, seuil d’âge non précisé.",
+    "note": "La commune relate la remise de colis de Noël à ses aînés en décembre 2025. Les photos de la remise montrent des coffrets garnis de denrées, dont des biscuits et des bocaux. Le nombre remis et le jour exact de la remise ne sont pas publiés.",
+    "sources": [
+      {
+        "url": "https://www.pentadicasinca.fr/fr/element/distribution-des-colis-de-noel-aux-aines",
+        "title": "Distribution des colis de Noël aux aînés de la commune",
+        "publisher": "Commune de Penta-di-Casinca",
+        "date": "2025-12-18",
+        "locator": "Retour municipal et photographies officielles de la remise."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-Germain-sur-Ille",
+    "code": "35274",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "Commune de Saint-Germain-sur-Ille",
+    "title": "Paniers gourmands de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans.",
+    "note": "La commission municipale des affaires sociales a distribué le 18 décembre 2020 des paniers gourmands confectionnés par l’épicier local. Des sets de table réalisés par les enfants de la garderie accompagnaient les paniers. Le bulletin ne précise ni la quantité ni le détail des aliments.",
+    "sources": [
+      {
+        "url": "https://saint-germain-sur-ille.fr/wp-content/uploads/2021/04/echo_218_fevrier_2021_page_a_page.pdf#page=5",
+        "title": "L’Écho germinois n° 218, février–mars 2021",
+        "publisher": "Commune de Saint-Germain-sur-Ille",
+        "date": null,
+        "locator": "Page PDF 5, « Des colis de Noël… »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

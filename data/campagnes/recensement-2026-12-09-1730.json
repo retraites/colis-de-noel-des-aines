@@ -1,0 +1,126 @@
+[
+  {
+    "city": "Montrozier",
+    "code": "12157",
+    "dept": "12",
+    "region": "Occitanie",
+    "org": "CCAS de Montrozier",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 50,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune qui n’avaient pas pu prendre part au repas du 11 décembre.",
+    "note": "Le CCAS indique avoir distribué 50 colis de produits locaux (miel, nougat, charcuterie, vin) aux personnes empêchées. Ce chiffre est distinct des 70 convives.",
+    "sources": [
+      {
+        "url": "https://www.gages-montrozier.fr/uploads/sites/38/2023/08/journal_municipal-14-juillet-23.pdf#page=13",
+        "title": "Journal municipal n°14, juillet 2023",
+        "publisher": "Ville de Montrozier",
+        "date": null,
+        "locator": "Page 13 : bilan de fin 2022, 50 colis distribués aux aînés empêchés."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Bonnemain",
+    "code": "35029",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "CCAS de Bonnemain",
+    "title": "Colis de Noël du CCAS",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 127,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Bonnemain âgés de 75 ans et plus, seuls ou en couple.",
+    "note": "Le bulletin de janvier 2022 confirme le portage des colis de fin 2021, garnis notamment de denrées et de chocolats. Le décompte est de 86 colis pour des personnes seules et 41 colis pour des couples.",
+    "sources": [
+      {
+        "url": "https://www.bonnemain.fr/wp-content/uploads/2024/07/bonnemain-bulletin-janv22.pdf#page=13",
+        "title": "Bulletin municipal de Bonnemain, janvier 2022",
+        "publisher": "Ville de Bonnemain",
+        "date": null,
+        "locator": "Rubrique « Portage des colis de Noël » : remise et dénombrement par foyer."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Bonnemain",
+    "code": "35029",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "CCAS de Bonnemain",
+    "title": "Colis de Noël du CCAS",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 111,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Bonnemain âgés de 75 ans et plus, seuls ou en couple.",
+    "note": "Le bulletin de janvier 2023 confirme le portage des colis de fin 2022, garnis notamment de denrées et de chocolats. Le décompte est de 73 colis pour des personnes seules et 38 colis pour des couples.",
+    "sources": [
+      {
+        "url": "https://www.bonnemain.fr/wp-content/uploads/2024/07/bonnemain-bulletin-janv23.pdf#page=10",
+        "title": "Bulletin municipal de Bonnemain, janvier 2023",
+        "publisher": "Ville de Bonnemain",
+        "date": null,
+        "locator": "Rubrique « Portage des colis de Noël » : remise et dénombrement par foyer."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Bonnemain",
+    "code": "35029",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "CCAS de Bonnemain",
+    "title": "Colis de Noël du CCAS",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 89,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Bonnemain âgés de 75 ans et plus, seuls ou en couple.",
+    "note": "Le bulletin de janvier 2025 confirme le portage des colis de fin 2024, garnis notamment de denrées et de chocolats. Le décompte est de 55 colis pour des personnes seules et 34 colis pour des couples.",
+    "sources": [
+      {
+        "url": "https://www.bonnemain.fr/wp-content/uploads/2024/07/BULLETIN-BONNEMAIN-JANVIER-25.pdf#page=7",
+        "title": "Bulletin municipal de Bonnemain, janvier 2025",
+        "publisher": "Ville de Bonnemain",
+        "date": null,
+        "locator": "Rubrique « Portage des colis de Noël » : remise et dénombrement par foyer."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

@@ -1,0 +1,95 @@
+[
+  {
+    "city": "Boissy-sans-Avoir",
+    "code": "78084",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune de Boissy-sans-Avoir",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans.",
+    "note": "Le samedi 12 décembre 2020, les conseillers municipaux ont remis les colis à domicile. La photo du bilan montre un coffret d’épicerie fine ouvert, contenant des denrées ; le nombre de colis et le détail des produits ne sont pas publiés. La carte 2021 dans le coffret est une carte de vœux et ne date pas la remise.",
+    "sources": [
+      {
+        "url": "https://boissy-sans-avoir.fr/wp-content/uploads/2021/01/mairie-de-boissy-sans-avoir-BM2.pdf#page=4",
+        "title": "Bulletin municipal de Boissy-sans-Avoir n° 2, décembre 2020",
+        "publisher": "Commune de Boissy-sans-Avoir",
+        "date": null,
+        "locator": "PDF p. 4, « Distribution pour nos aînés », photographie du coffret ouvert contrôlée visuellement."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Maisonsgoutte",
+    "code": "67280",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune de Maisonsgoutte",
+    "title": "Colis gourmets de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village ; âge minimal non indiqué.",
+    "note": "Les conseillers municipaux ont distribué fin décembre les colis gourmets commandés par la municipalité, garnis de foie gras, terrine, vin, chocolats et douceurs sucrées. Le 12 décembre était la date de la fête annulée, pas de la distribution. Nombre non publié.",
+    "sources": [
+      {
+        "url": "https://www.maisonsgoutte.fr/wp-content/uploads/2022/02/journal-communal-janv2022.pdf#page=12",
+        "title": "Journal communal de Maisonsgoutte, janvier 2022",
+        "publisher": "Commune de Maisonsgoutte",
+        "date": null,
+        "locator": "PDF p. 12, « Noël des aînés 2021 »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Plouézec",
+    "code": "22214",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "Commune de Plouézec",
+    "title": "Colis gourmands de fin d’année remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 96,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents permanents de plus de 71 ans, inscrits et empêchés pour raisons de santé d’assister au repas.",
+    "note": "En fin d’année 2024, les élus et les référents de quartier ont remis à domicile 96 colis (60 pour les personnes seules et 36 pour les couples). Les colis contenaient des gourmandises salées et sucrées et des boissons. Le sac réutilisable était un complément.",
+    "sources": [
+      {
+        "url": "https://www.plouezec.fr/IMG/pdf/echo_des_falaises_n73_web.pdf#page=6",
+        "title": "L’Écho des falaises n° 73",
+        "publisher": "Commune de Plouézec",
+        "date": null,
+        "locator": "PDF p. 6, pages imprimées 10–11, « Distribution des colis »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

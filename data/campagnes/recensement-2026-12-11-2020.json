@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Le Relecq-Kerhuon",
+    "code": "29235",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS du Relecq-Kerhuon",
+    "title": "Colis alimentaires distribués par le CCAS",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": 358,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers accompagnés par le CCAS",
+    "note": "Le bilan du pôle Solidarités recense 358 colis alimentaires remis à 113 foyers en 2024. Le total de foyers n’est pas un nombre de colis. Ne comprend pas les paniers proposés aux absents du repas des aînés.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/f0521a94b272ef73939d1087a4c64467",
+        "title": "Procès-verbal du 11 décembre 2025, délibération 235–D93–25",
+        "publisher": "Ville du Relecq-Kerhuon",
+        "date": "2025-12-11",
+        "locator": "Rapport d’activité 2024 du pôle Solidarités : le CCAS a délivré 358 colis alimentaires à 113 foyers."
+      }
+    ],
+    "canalRecherche": "Procès-verbal municipal"
+  },
+  {
+    "city": "Nespouls",
+    "code": "19147",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS et commune de Nespouls",
+    "title": "Colis gastronomiques de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 60,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas du 27 novembre",
+    "note": "Colis distinct du repas ou du goûter. Les quantités indiquées se rapportent aux colis effectivement distribués.",
+    "sources": [
+      {
+        "url": "https://def773hwqc19t.cloudfront.net/website/uploads/12119/2022/nespoul_info52-def_ddbfca3e4fef9c62652cfc2175aa0e21.pdf#page=6",
+        "title": "Nespouls Infos n°52, p.6",
+        "publisher": "Commune de Nespouls",
+        "date": "2022-01",
+        "locator": "Le bulletin rapporte la remise de 60 colis gastronomiques par le CCAS et les élus avant Noël 2021."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Nespouls",
+    "code": "19147",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Nespouls",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 82,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Colis distinct du repas ou du goûter. Les quantités indiquées se rapportent aux colis effectivement distribués.",
+    "sources": [
+      {
+        "url": "https://def773hwqc19t.cloudfront.net/website/uploads/12119/2023/nespoulsinfos55_31c46033ef7900fcc7fda5deb2926eed.pdf#page=7",
+        "title": "Nespouls Infos n°55, p.7",
+        "publisher": "Commune de Nespouls",
+        "date": "2023-01",
+        "locator": "Le dossier CCAS sur les actions 2022 atteste la distribution de 82 colis gourmands à la veille de Noël."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Hélen",
+    "code": "22299",
+    "dept": "22",
+    "region": "Bretagne",
+    "org": "CCAS de Saint-Hélen",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants dès 70 ans inscrits sur les listes électorales et aînés en EHPAD",
+    "note": "Le colis remplaçait le repas et comprenait notamment chocolats, rillettes de poisson, biscuits et vin. Le bulletin ne donne pas de total remis.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/saint-helen-saint-helen-8857725",
+        "title": "Bulletin municipal de Saint-Hélen, bilan de l’année 2020",
+        "publisher": "Commune de Saint-Hélen",
+        "date": "2021-02",
+        "locator": "Rubrique « Colis de Noël » : la composition alimentaire et les remises par le CCAS sont confirmées."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Montcet",
+    "code": "01259",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commission d’action sociale de la commune de Montcet",
+    "title": "Coffrets gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans",
+    "note": "Le journal indique 13 personnes ayant reçu un coffret gourmand, sans total physique distinct. Les 31 aînés bénéficiant d’un cadeau ne sont pas 31 colis.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2021/12/25/treize-seniors-ont-recu-leurs-coffrets-gourmands-de-noel",
+        "title": "Treize seniors ont reçu leurs coffrets gourmands de Noël",
+        "publisher": "Le Progrès",
+        "date": "2021-12-25",
+        "locator": "Le titre et la légende de la photo attestent des coffrets effectivement remis par la commission municipale."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

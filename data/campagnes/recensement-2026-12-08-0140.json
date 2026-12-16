@@ -1,0 +1,188 @@
+[
+  {
+    "city": "Chaumont",
+    "code": "89093",
+    "dept": "89",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Chaumont (Yonne)",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus",
+    "note": "Colis à retirer en mairie ou livrés à domicile ; le bulletin décrit les remises et illustre la composition. Quantité non publiée.",
+    "sources": [
+      {
+        "url": "https://www.chaumont-sur-yonne.fr/static/5347a6c92b2db0817a92076bccc0abca/-23-fevrier-journal-chaumont-2.pdf#page=20",
+        "title": "Journal municipal, premier numéro de 2023",
+        "publisher": "Commune de Chaumont (Yonne)",
+        "date": null,
+        "locator": "Le bulletin rétrospectif des fêtes 2022 atteste la livraison et décrit un colis de produits alimentaires."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Arinthod",
+    "code": "39016",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune d’Arinthod",
+    "title": "Colis gourmands de fin d’année remis en EHPAD",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 20,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés en maison de retraite",
+    "note": "Remises rapportées dans trois EHPAD : 17 à Arinthod, 2 à Orgelet et 1 à Saint-Julien-sur-Suran. Les communes des établissements ne sont pas les organisatrices de cette opération.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/culture-loisirs/2025/12/16/cinquante-six-aines-partagent-un-repas-offert-par-la-municipalite",
+        "title": "Cinquante-six aînés partagent un repas offert par la municipalité",
+        "publisher": "Le Progrès",
+        "date": "2025-12-16",
+        "locator": "Le compte rendu du repas de fin d’année rapporte vingt colis gourmands remis dans trois EHPAD, sans les confondre avec les 56 convives."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Saint-Hymetière-sur-Valouse",
+    "code": "39137",
+    "dept": "39",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Saint-Hymetière-sur-Valouse",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 23,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés empêchés d’assister au repas",
+    "note": "Vingt-trois colis gourmands remis aux personnes qui ne pouvaient venir au repas de fin d’année.",
+    "sources": [
+      {
+        "url": "https://hebdo39.net/petite-montagne-arinthod-et-saint-hymetiere-honorent-leurs-aines-lors-des-repas-des-anciens/",
+        "title": "Arinthod et Saint-Hymetière honorent leurs aînés lors des repas des anciens",
+        "publisher": "Hebdo 39",
+        "date": "2026-01-02",
+        "locator": "Le compte rendu distingue cette commune d’Arinthod et attribue 23 remises à Saint-Hymetière-sur-Valouse."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Saint-Prest",
+    "code": "28358",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "Commune et CCAS de Saint-Prest",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 164,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus",
+    "note": "96 colis pour les couples et 68 colis pour les personnes seules. Le bulletin confirme 164 remises.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/704147a6658f636c1e79285929c8798f",
+        "title": "À l’Eure de Saint-Prest nº 12, janvier 2023, p. 6",
+        "publisher": "Commune de Saint-Prest",
+        "date": null,
+        "locator": "Le bulletin de janvier 2023 donne les deux volumes distribués en fin d’année 2022."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Boves",
+    "code": "80131",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "Commune de Boves",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 520,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le 19 décembre 2020, distribution à domicile de 520 colis gourmands par les élus.",
+    "sources": [
+      {
+        "url": "https://www.ville-boves.fr/wp-content/uploads/2021/01/Boves-actu-n2-bat-13012021.pdf#page=3",
+        "title": "Boves actu nº 2, janvier 2021, p. 3",
+        "publisher": "Commune de Boves",
+        "date": null,
+        "locator": "Le bulletin municipal de janvier 2021 donne la date de remise, le caractère gourmand et le total effectivement distribué."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Ambleny",
+    "code": "02011",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "Commune d’Ambleny",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 58,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "58 unités distribuées en décembre : 31 colis pour deux personnes et 27 pour une personne. Le repas dansant constituait une activité distincte.",
+    "sources": [
+      {
+        "url": "https://www.ambleny.fr/wp-content/uploads/2020/02/LEcho-de-la-tour-n%C2%B0-22.pdf#page=6",
+        "title": "L’Écho de la tour nº 22, octobre–décembre 2019, p. 6",
+        "publisher": "Commune d’Ambleny",
+        "date": null,
+        "locator": "Le bulletin municipal de fin 2019 confirme les deux volumes de colis gourmands distribués, sans prendre les bénéficiaires comme unités."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Brunoy",
+    "code": "91114",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "CCAS de Brunoy",
+    "title": "Colis alimentaires au Trait d’Union",
+    "year": 2021,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles de Brunoy",
+    "note": "Le CCAS de Brunoy a organisé une distribution de colis alimentaires le 17 mai 2021, au Trait d’Union, en partenariat avec la Région Île-de-France et Linkee. Le bulletin mentionne 200 familles, sans donner un nombre de colis distinct.",
+    "sources": [
+      {
+        "url": "https://www.brunoy.fr/wp-content/uploads/2021/06/MAG-202-JUIN-2021_BD.pdf#page=18",
+        "title": "Brunoy, le magazine municipal n° 202",
+        "publisher": "Ville de Brunoy",
+        "date": "2021-06",
+        "locator": "Page 18 : bilan d’une distribution réalisée ; CCAS organisateur, Région et Linkee partenaires."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Diéry",
+    "code": "63335",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Diéry",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 107,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Saint-Diéry",
+    "note": "Le bulletin municipal 2022 confirme que 107 colis gourmands ont été distribués aux seniors de Saint-Diéry pour Noël 2021. L’arbre de Noël organisé avec Saint-Pierre-Colamine concerne les enfants et n’est pas assimilé à cette remise.",
+    "sources": [
+      {
+        "url": "https://www.saintdiery.fr/gallery/Bulletin%20municipal%202022%20version%20d%C3%A9finitive.pdf#page=22",
+        "title": "Bulletin municipal 2022",
+        "publisher": "Commune de Saint-Diéry",
+        "date": "2022",
+        "locator": "Page 22 : mention rétrospective d’une distribution de 107 colis gourmands aux seniors de la commune."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Fontaine",
+    "code": "38169",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville de Fontaine",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1500,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Fontaine de plus de 70 ans",
+    "note": "La Ville indique plus de 1 500 colis remis du 10 au 12 décembre 2024 à la salle Edmond-Vigne. Le bulletin de septembre précisait que le colis de cette même édition contenait des produits du terroir.",
+    "sources": [
+      {
+        "url": "https://mairie-fontaine.fr/wp-content/uploads/2025/08/Fontaine_Rive_Gauche_395_janvier_2025.pdf#page=4",
+        "title": "Fontaine Rive Gauche n° 395",
+        "publisher": "Ville de Fontaine",
+        "date": "2025-01",
+        "locator": "Page 4 : plus de 1 500 remises. Composition corroborée par le n° 391 de septembre 2024, p. 7."
+      }
+    ],
+    "canalRecherche": "bulletins municipaux"
+  },
+  {
+    "city": "Mons-en-Pévèle",
+    "code": "59411",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Mons-en-Pévèle",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 330,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de Mons-en-Pévèle de plus de 70 ans",
+    "note": "Le journal communal de l’hiver 2021 indique près de 330 colis de Noël distribués aux aînés, comprenant des spécialités de la Pévèle. Le jour exact n’est pas repris, le jour de semaine imprimé ne coïncidant pas avec la date.",
+    "sources": [
+      {
+        "url": "https://mairie-monsenpevele.fr/images/publications/monsennouvelle/MonsEnPevele-2022-01-52-Web.pdf#page=9",
+        "title": "Mons en Nouvelles n° 52, hiver 2021",
+        "publisher": "Commune de Mons-en-Pévèle",
+        "date": "2022-01",
+        "locator": "Page 9 : décompte des remises et spécialités locales, dans le bulletin de l’hiver 2021."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Kogenheim",
+    "code": "67246",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune de Kogenheim",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Kogenheim",
+    "note": "Après l’annulation du repas, la commune a offert des paniers garnis le samedi précédant l’article du 22 décembre 2020. Le reportage ne donne pas de nombre dans le passage accessible.",
+    "sources": [
+      {
+        "url": "https://www.dna.fr/culture-loisirs/2020/12/22/des-paniers-garnis-pour-les-aines",
+        "title": "Des paniers garnis pour les aînés",
+        "publisher": "Dernières Nouvelles d’Alsace",
+        "date": "2020-12-22",
+        "locator": "Le titre et la légende du reportage attestent le panier garni et la remise effectuée."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

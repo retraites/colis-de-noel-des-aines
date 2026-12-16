@@ -1,0 +1,164 @@
+[
+  {
+    "city": "Troyes",
+    "code": "10387",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "Ville de Troyes",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Troyens de 70 ans et plus",
+    "note": "Le compte rendu du 12 décembre indique 4 077 colis distribués dont 709 aux Marots, mais le calendrier de retrait se prolonge après cette date : quantité finale non renseignée. L’avis BOAMP 25-126005 précise les produits alimentaires festifs.",
+    "sources": [
+      {
+        "url": "https://www.ville-troyes.fr/wp-content/uploads/2026/02/CR-CQ-Marots-12dec2025.pdf#page=7",
+        "title": "Conseil de quartier des Marots, retour sur la distribution du colis de Noël 2025",
+        "publisher": "Ville de Troyes",
+        "date": "2025-12-12",
+        "locator": "Le compte rendu municipal atteste des remises en décembre 2025 ; l’avis d’attribution confirme des critères alimentaires (champagne, dessert, biscuits)."
+      },
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb%3A25-126005",
+        "publisher": "BOAMP",
+        "title": "Avis d’attribution n° 25-126005, colis de Noël des aînés de Troyes",
+        "date": "2025-11-13",
+        "locator": "Critères alimentaires du même marché : champagne, dessert et biscuits. Le compte rendu municipal atteste la remise."
+      }
+    ],
+    "canalRecherche": "compte rendu municipal"
+  },
+  {
+    "city": "Mauves-sur-Loire",
+    "code": "44094",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Mauves-sur-Loire",
+    "title": "Colis gourmands à la résidence du Verger",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 61,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de la résidence du Verger",
+    "note": "Distribution en mai, distincte des campagnes de Noël.",
+    "sources": [
+      {
+        "url": "https://www.mauvessurloire.fr/medias/2018/06/LDDM-juin-2018-web.pdf#page=2",
+        "title": "Les Dits de Mauves, n° 108, Mauves en images",
+        "publisher": "Ville de Mauves-sur-Loire",
+        "date": "2018-06",
+        "locator": "Le bulletin confirme la remise en mains propres de 61 colis gourmands le 23 mai 2018."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Mauves-sur-Loire",
+    "code": "44094",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Ville de Mauves-sur-Loire",
+    "title": "Colis gourmands des aînés en juin",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis gourmand",
+    "note": "Une remise à la résidence du Verger, puis une seconde permanence en mairie ; total non indiqué.",
+    "sources": [
+      {
+        "url": "https://www.mauvessurloire.fr/medias/2022/07/LesDitsDeMauves_n146_2022_WEB.pdf#page=2",
+        "title": "Les Dits de Mauves, n° 146, Mauves en images",
+        "publisher": "Ville de Mauves-sur-Loire",
+        "date": "2022-07",
+        "locator": "Le bulletin confirme que les colis ont été remis le 15 juin à la résidence du Verger et le samedi suivant en mairie."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Colomban",
+    "code": "44155",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Commune et CCAS de Saint-Colomban",
+    "title": "Colis gourmands proposés en alternative au repas des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas pu assister au repas",
+    "note": "Le magazine distingue les colis alimentaires des bons cadeaux. Les 118 personnes correspondent au repas et non aux colis.",
+    "sources": [
+      {
+        "url": "https://st-colomban.fr/wp-content/uploads/2025/02/2024_01_STCO_MAG48.pdf#page=9",
+        "title": "Magazine d’informations municipales, n° 48, Repas des aînés",
+        "publisher": "Commune de Saint-Colomban",
+        "date": "2024-01",
+        "locator": "Le magazine municipal confirme la distribution de colis gourmands ou de bons par les conseillers et le CCAS après le repas du 18 novembre 2023."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Cormoranche-sur-Saône",
+    "code": "01123",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commission sociale de la commune de Cormoranche-sur-Saône",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 82,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La commission sociale municipale a confectionné et distribué les colis ; le reportage donne le total de 82.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2021/12/22/82-colis-gourmands-ont-ete-offerts-aux-aines-du-village",
+        "title": "82 colis gourmands ont été offerts aux aînés du village",
+        "publisher": "Le Progrès",
+        "date": "2021-12-22",
+        "locator": "Le reportage de décembre 2021 confirme la distribution de 82 colis gourmands par la commission sociale de la municipalité."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-07",
+  "producteur": "Mégalis Bretagne",
+  "pdf": 451,
+  "pdfAvecLectureIndividuelle": 142,
+  "pdfSansLectureIndividuelle": 309,
+  "statuts": {
+    "a_verifier": 304,
+    "campagne_lue": 120,
+    "doublon_lu": 4,
+    "hors_champ_automatique": 5,
+    "hors_champ_lu": 8,
+    "piste_lue": 10
+  },
+  "pages": 614,
+  "modesPages": {
+    "ocr": 395,
+    "texte": 200,
+    "texte_insuffisant": 19
+  },
+  "couverture": {
+    "toutesPagesExploitables": 432,
+    "certainesPagesExploitables": 19,
+    "aucunePageExploitable": 0,
+    "echecAcces": 0
+  },
+  "octets": 143271570,
+  "fiches": 120,
+  "nouvellesFiches": 119,
+  "fichesModifiees": 1,
+  "entreesJournal": 157,
+  "communesAvecFiche": 47,
+  "anneesCampagne": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "familles": {
+    "festif": 114,
+    "solidarite": 6
+  },
+  "stades": {
+    "achete": 1,
+    "annonce": 103,
+    "distribue": 9,
+    "prepare": 7
+  },
+  "avecQuantite": 27,
+  "avecMontantTotal": 14,
+  "avecMontantUnitaire": 48
+}

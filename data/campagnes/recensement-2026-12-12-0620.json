@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Sigean",
+    "code": "11379",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune et CCAS de Sigean",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 240,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 75 ans et plus, ou personnes handicapées de 67 ans et plus, ne pouvant participer au repas",
+    "note": "Le 10 décembre 2024, les élus et le CCAS ont remis 240 colis au gymnase. Le compte rendu municipal dénombre les colis distribués ; le rapport du CCAS corrobore 240 foyers servis. La photo officielle du coffret confirme des denrées, dont des conserves et des boissons.",
+    "sources": [
+      {
+        "url": "https://www.sigean.fr/decouvrir-sigean/actualites/1114-colis-noel2024.html",
+        "title": "Distribution des colis de Noël",
+        "publisher": "Commune de Sigean",
+        "date": "2024-12-14",
+        "locator": "Le compte rendu donne 240 colis. Photo des produits du coffret : https://www.sigean.fr/images/stories/2024-actualites/DECEMBRE/colis-noel2024.jpg"
+      }
+    ],
+    "canalRecherche": "bilan et photo officiels"
+  },
+  {
+    "city": "Bruay-sur-l'Escaut",
+    "code": "59112",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Bruay-sur-l’Escaut",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1500,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le magazine municipal du début de 2016 revient sur environ 1 500 paniers garnis distribués en trois lieux par la commission municipale chargée des personnes âgées à Noël 2015. Le goûter du club du troisième âge est distinct.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/es-voeux-une-tradition-qui-perdure-bruay-sur-l-escaut-1721608",
+        "title": "La Vie Bruaysienne n° 9, p. 8",
+        "publisher": "Commune de Bruay-sur-l’Escaut",
+        "date": "2016",
+        "locator": "L’article Pour Noël, les anciens n’ont pas été oubliés indique le nombre approximatif distribué et la nature gourmande."
+      }
+    ],
+    "canalRecherche": "bulletin municipal (copie publique)"
+  },
+  {
+    "city": "Bétheniville",
+    "code": "51054",
+    "dept": "51",
+    "region": "Grand Est",
+    "org": "Commune de Bétheniville",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin de 2021 retrace la remise de paniers de produits locaux pour les fêtes 2020. Les photos du lot montrent des bouteilles et des conserves. Un bon de boulangerie de 5 € a été ajouté par l’association Bétheniville en fête ; il ne constitue pas un panier. Aucun total de colis effectivement remis indiqué.",
+    "sources": [
+      {
+        "url": "https://mairie-betheniville.fr/wp-content/uploads/2021/06/vab2021n1.pdf#page=19",
+        "title": "Vivre à Bétheniville n° 1, p. 16 et 19–20",
+        "publisher": "Commune de Bétheniville",
+        "date": "2021",
+        "locator": "Rubrique Colis de Noël, reportage photographique du lot et bilan de janvier de l’association."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Rethel",
+    "code": "08362",
+    "dept": "08",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Rethel",
+    "title": "Colis de Noël de produits régionaux des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1270,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans de Rethel et de sa commune associée Pargny-Resson",
+    "note": "Le bilan municipal de 2024 atteste 1 270 colis de produits régionaux distribués par des élus et des bénévoles. Le chiffre couvre Rethel et Pargny-Resson ensemble. L’Insee identifie Pargny-Resson comme commune associée à Rethel ; ne pas créer un deuxième total.",
+    "sources": [
+      {
+        "url": "https://villederethel.fr/wp-content/uploads/2025/03/Belvedere_Info_n8.pdf#page=7",
+        "title": "Le Belvédère Info n° 8, p. 7",
+        "publisher": "Commune de Rethel",
+        "date": "2025",
+        "locator": "Rubrique Colis des aînés dans le bilan 2024, nombre de colis effectivement distribués."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Badens",
+    "code": "11023",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune de Badens",
+    "title": "Boîtes de chocolats de Noël des aînés",
+    "year": 2013,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "Le reportage du 1er janvier 2014 décrit les premières visites et remises de boîtes de chocolats par des agents municipaux lors des fêtes de fin 2013. Il ne chiffre pas les boîtes distribuées.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/article/2014/01/01/1785732-badens-des-chocolats-pour-les-aines.html",
+        "title": "Des chocolats pour les aînés",
+        "publisher": "La Dépêche du Midi",
+        "date": "2014-01-01",
+        "locator": "Le reportage atteste des visites et des remises de chocolats, séparément des colis des employés."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

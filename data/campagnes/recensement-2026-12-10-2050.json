@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Béréziat",
+    "code": "01040",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Béréziat",
+    "title": "Paniers gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Béréziat",
+    "note": "La presse locale a rendu compte de la livraison de paniers gourmands en décembre 2020 pour les 37 aînés concernés. Le CCAS confirme le caractère alimentaire de son opération. Le nombre de personnes ne vaut pas décompte de paniers distincts.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/social/2020/12/23/livraison-de-paniers-gourmands-pour-les-37-seniors",
+        "title": "Livraison de paniers gourmands pour les 37 seniors",
+        "publisher": "Le Progrès",
+        "date": "2020-12-23",
+        "locator": "Le reportage de décembre décrit la livraison ; la page municipale du CCAS corrobore l’organisateur et la nature des colis."
+      }
+    ],
+    "canalRecherche": "presse locale recoupée avec le CCAS"
+  },
+  {
+    "city": "Montpezat-sous-Bauzon",
+    "code": "07161",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Montpezat-sous-Bauzon",
+    "title": "Colis gourmands de Noël du CCAS",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Montpezat-sous-Bauzon",
+    "note": "Le reportage du 24 décembre confirme que le CCAS prépare et distribue les colis gourmands depuis le début de la semaine. Aucun total final n’est indiqué dans les éléments accessibles.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2020/12/24/distribution-des-colis-de-noel-du-ccas",
+        "title": "Distribution des colis de Noël du CCAS",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-24",
+        "locator": "Le titre et le résumé de l’archive du 24 décembre confirment la distribution en cours de colis gourmands."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Gageac-et-Rouillac",
+    "code": "24193",
+    "dept": "24",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Gageac-et-Rouillac",
+    "title": "Colis gourmands des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés d’au moins 75 ans",
+    "note": "Les élus ont commencé la distribution de colis gourmands le 7 janvier 2023. Le bulletin ne donne pas de total. L’année est celle de la remise de janvier.",
+    "sources": [
+      {
+        "url": "https://www.gageac-et-rouillac.fr/bulletin-municipal/12-avril-2023.pdf#page=31",
+        "title": "Bulletin municipal, avril 2023, p. 31",
+        "publisher": "Commune de Gageac-et-Rouillac",
+        "date": "2023-04",
+        "locator": "Le bilan communal indique le démarrage effectif et le caractère gourmand des colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Courville-sur-Eure",
+    "code": "28116",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Courville-sur-Eure",
+    "title": "Colis gourmands des aînés en complément du repas de printemps",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans ne pouvant se déplacer pour le repas",
+    "note": "Le reportage municipal de juillet 2025 revient sur le repas du 9 mars et sur la distribution de colis gourmands aux aînés qui ne pouvaient venir. Les 174 présents concernent le repas, pas les colis.",
+    "sources": [
+      {
+        "url": "https://www.courville-sur-eure.fr/userfile/fichier-telechargement/1774621404-Courvilleinfos64Web.pdf#page=17",
+        "title": "Courville Info, n° 64, juillet 2025, p. 17",
+        "publisher": "Commune de Courville-sur-Eure",
+        "date": "2025-07",
+        "locator": "Le bulletin décrit et illustre la distribution séparément du repas de mars."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bois-de-Haye",
+    "code": "54557",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Bois-de-Haye",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés absents du repas dansant",
+    "note": "Des colis gourmands ont été remis dans les mairies de Sexey-les-Bois et Velaine-en-Haye et livrés aux personnes qui ne pouvaient se déplacer. Le bulletin de janvier 2024 ne précise pas le nombre de colis remis en 2023.",
+    "sources": [
+      {
+        "url": "https://www.bois-de-haye.fr/wp-content/uploads/2024/01/BM-Bois-de-Haye-N5-janvier-2024-Site-internet.pdf#page=16",
+        "title": "Bulletin municipal d’informations n° 5, janvier 2024, p. 16",
+        "publisher": "Commune de Bois-de-Haye",
+        "date": "2024-01",
+        "locator": "Le bulletin rétrospectif confirme les retraits et les livraisons à domicile sur les deux communes déléguées."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

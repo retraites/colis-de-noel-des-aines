@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Lucenay-l'Évêque",
+    "code": "71266",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Comité d’action sociale de Lucenay-l’Évêque et bénévoles",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 67,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans en résidence principale dans la commune.",
+    "note": "Le bulletin indique que les 67 colis préparés ont été distribués à domicile. Il mentionne aussi les résidents en maison de retraite, sans décompte séparé.",
+    "sources": [
+      {
+        "url": "https://www.lucenay71.fr/static/2e312542e7981b2f95d2f0ff152546af/petit-lucenois-ndeg47-juin--22.pdf#page=3",
+        "title": "Le Petit Lucenois n° 47 (juin 2022), p. 3",
+        "publisher": "Commune de Lucenay-l’Évêque",
+        "date": "2022-06",
+        "locator": "Rubrique « Le colis des aînés 2021 » : production, distribution et dégustation."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Lucenay-l'Évêque",
+    "code": "71266",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Comité d’action sociale de Lucenay-l’Évêque et bénévoles",
+    "title": "Boîtes de chocolats de Noël en maison de retraite",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune hébergés en maison de retraite.",
+    "note": "Le bulletin confirme des boîtes de chocolats effectivement remises en maison de retraite sans en donner le nombre. Les quelque 70 colis distribués à domicile forment un volet distinct dont le contenu n’est pas décrit.",
+    "sources": [
+      {
+        "url": "https://0000003640.web.ternum-bfc.fr/sites/0000003640/files/Mes%20documents/Ma%20Mairie/Petit%20Lucenois/2021/petit-lucenois-ndeg45-juin-2021.pdf#page=8",
+        "title": "Le Petit Lucenois n° 45 (juin 2021), p. 8",
+        "publisher": "Commune de Lucenay-l’Évêque",
+        "date": "2021-06",
+        "locator": "Retour sur les colis de Noël de la mi-décembre 2020, p. 8 : remise de chocolats aux résidents."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Étainhus",
+    "code": "76250",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune et CCAS d’Étainhus",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin compte 77 colis remis lors du goûter le 14 décembre 2024 ; il confirme ensuite des livraisons à domicile sans les chiffrer. Aucun total communal n’est déduit. Les colis ouverts illustrés contiennent des denrées.",
+    "sources": [
+      {
+        "url": "https://www.etainhus.fr/sites/default/files/media/downloads/etainhus-infos_47.pdf#page=5",
+        "title": "Étainhus Infos n° 47 (janvier 2025), p. 5",
+        "publisher": "Commune d’Étainhus",
+        "date": "2025-01",
+        "locator": "Rubrique « Colis des aînés » : 77 remises sur place et remises à domicile non chiffrées ; colis alimentaires illustrés."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Jumièges",
+    "code": "76378",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS de Jumièges",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "Le bulletin municipal rend compte de colis de produits locaux offerts aux aînés. Les chèques-cadeaux remis à la suite de l’annulation du repas constituent une autre prestation.",
+    "sources": [
+      {
+        "url": "https://www.jumieges.fr/sites/jumieges/files/BM/Bulletin%20Municipal%20Jumi%C3%A8ges%202021_compressed.pdf#page=15",
+        "title": "Bulletin municipal de Jumièges (édition 2021), p. 15",
+        "publisher": "Commune de Jumièges",
+        "date": "2021",
+        "locator": "Bilan du CCAS : colis de Noël offerts, choix local et photographies alimentaires."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Jumièges",
+    "code": "76378",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "CCAS de Jumièges",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans",
+    "note": "Au bilan de fin 2020, la mairie décrit le colis de produits locaux offert aux plus de 65 ans. En revenant sur le Noël 2022, le bulletin de Jumièges confirme l’existence des colis alimentaires des années précédentes. Aucun total n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.jumieges.fr/sites/jumieges/files/BM/Bulletin%20Municipal%20Jumieges%202020-compress%C3%A9.pdf#page=5",
+        "title": "Bulletin municipal de Jumièges (édition 2020), p. 5",
+        "publisher": "Commune de Jumièges",
+        "date": null,
+        "locator": "Édito rétrospectif de fin 2020 ; continuité confirmée par le bulletin de 2023, p. 5 : https://www.jumieges.fr/sites/jumieges/files/2023-03/Bulletin%20municipal%20de%20Jumi%C3%A8ges%20-%20%C3%89dition%202023.pdf#page=5"
+      }
+    ],
+    "canalRecherche": "Bulletins municipaux"
+  }
+]

@@ -1,0 +1,95 @@
+[
+  {
+    "city": "Cournanel",
+    "code": "11105",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "CCAS de Cournanel",
+    "title": "Paniers garnis de produits locaux remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de plus de 70 ans",
+    "note": "Retraits le 18 décembre 2023, avec livraisons à domicile pour les personnes empêchées. Environ 146 personnes venues en mairie, pas un nombre total de colis.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2023/12/26/les-aines-bien-gates-a-cournanel-11663662.php",
+        "title": "Les aînés bien gâtés à Cournanel",
+        "publisher": "La Dépêche du Midi",
+        "date": "2023-12-26",
+        "locator": "Bilan des retraits et des livraisons dans le reportage"
+      }
+    ],
+    "canalRecherche": "presse locale"
+  },
+  {
+    "city": "Paillencourt",
+    "code": "59455",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Paillencourt",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remises en main propre en décembre 2020 après l’annulation du repas. Une boîte de chocolats et des masques par foyer relèvent d’un cadeau distinct. Pas de nombre ni de composition du colis des aînés.",
+    "sources": [
+      {
+        "url": "https://www.paillencourt.fr/wp-content/uploads/2021/01/Paillen-news20211.pdf#page=2",
+        "title": "Paillen’News janvier 2021",
+        "publisher": "Commune de Paillencourt",
+        "date": "2021-01",
+        "locator": "p. 2, commission des fêtes"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Rocbaron",
+    "code": "83106",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Service social de Rocbaron",
+    "title": "Colis gourmands remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors ayant choisi le colis plutôt que le repas dansant",
+    "note": "Distribution le 18 décembre 2022 au marché de Noël, avec de quoi préparer un repas gourmand. Pas de total.",
+    "sources": [
+      {
+        "url": "https://mairie-rocbaron.fr/fileadmin/user_upload/Rocbaron/Bulletin_municipal/BM_2023_01.pdf#page=5",
+        "title": "Vivre à Rocbaron, hiver 2022–2023",
+        "publisher": "Mairie de Rocbaron",
+        "date": "2023-01",
+        "locator": "p. 5, Aux petits soins pour nos séniors"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

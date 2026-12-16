@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Les Hermites",
+    "code": "37116",
+    "dept": "37",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS des Hermites",
+    "title": "Colis de Noël du CCAS",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés",
+    "note": "Le bilan intercommunal de mars 2023 décrit le remplacement du bon d’achat de Noël par un colis local contenant notamment fromage, confiture et rillettes. Le bulletin municipal 2023 confirme qu’il s’agissait de la deuxième édition. Aucun total publié.",
+    "sources": [
+      {
+        "url": "https://www.cc-castelrenaudais.fr/wp-content/uploads/2023/03/Mag-BD-sans-traits-de-coupe.pdf#page=20",
+        "title": "Magazine communautaire du Castelrenaudais, mars 2023",
+        "publisher": "Communauté de communes du Castelrenaudais",
+        "date": "2023-03",
+        "locator": "Les Hermites — Le CCAS des Hermites innove"
+      }
+    ],
+    "canalRecherche": "bulletin intercommunal"
+  },
+  {
+    "city": "Neauphlette",
+    "code": "78444",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune de Neauphlette",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans ayant choisi le colis",
+    "note": "Le bulletin décrit des colis de producteurs locaux distribués la veille de Noël. Il indique le public auquel ils étaient destinés, pas le total effectivement remis.",
+    "sources": [
+      {
+        "url": "https://www.mairie-breval.fr/userfile/fichier-telechargement/1739435428-FEVRIER-2025---WEB.pdf#page=9",
+        "title": "Bulletin municipal de Neauphlette, février 2025",
+        "publisher": "Commune de Neauphlette",
+        "date": "2025-02",
+        "locator": "Les colis de Noël"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Nieurlet",
+    "code": "59433",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Nieurlet",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 95,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes seules à partir de 65 ans et couples à partir de 70 ans",
+    "note": "Le 20 décembre, remise en salle puis à domicile. Le bulletin décompte 95 colis et cite notamment rillettes, miel, gaufres et jus de pomme.",
+    "sources": [
+      {
+        "url": "https://v-assets.cdnsw.com/fs/Root/g1lfz-BULLETIN-MUNICIPAL-2024-COMPRESSE.pdf#page=36",
+        "title": "Bulletin municipal de Nieurlet 2024",
+        "publisher": "Commune de Nieurlet",
+        "date": "2024",
+        "locator": "Distribution de colis aux aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Nieurlet",
+    "code": "59433",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Nieurlet",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 102,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes seules à partir de 65 ans et couples à partir de 70 ans",
+    "note": "Le samedi 14 décembre, remise à la salle polyvalente puis à domicile. Le bilan décompte 102 colis composés en majorité de produits locaux.",
+    "sources": [
+      {
+        "url": "https://v-assets.cdnsw.com/fs/Root/g9rl2-BULLETIN-MUNICIPAL-2025-compresse.pdf#page=37",
+        "title": "Bulletin municipal de Nieurlet 2025",
+        "publisher": "Commune de Nieurlet",
+        "date": "2025",
+        "locator": "Distribution de colis aux aînés"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Essé",
+    "code": "35108",
+    "dept": "35",
+    "region": "Bretagne",
+    "org": "CCAS d’Essé",
+    "title": "Colis de fin d’année des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Campagne de fin 2021 : colis garnis distribués au domicile les deux dernières semaines de décembre et la deuxième semaine de janvier. Le bilan mentionne quelques colis non remis lors de la tournée et ne donne pas de total final.",
+    "sources": [
+      {
+        "url": "https://esse.rafcom.bzh/sites/default/files/bulletin2022-06-01.pdf#page=6",
+        "title": "Bulletin municipal d’Essé, juin 2022",
+        "publisher": "Commune d’Essé",
+        "date": "2022-06",
+        "locator": "p. 6 — Vie municipale, colis de fin d’année"
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

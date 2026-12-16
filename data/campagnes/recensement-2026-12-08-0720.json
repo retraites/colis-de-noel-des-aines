@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Vals-les-Bains",
+    "code": "07331",
+    "dept": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Vals-les-Bains",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans inscrits sur les listes électorales",
+    "note": "La mairie confirme le début de la remise de colis de produits locaux le 30 novembre 2026. Le stock annoncé de près de 500 colis et les bons d’achat ne sont pas un nombre de colis effectivement retirés.",
+    "sources": [
+      {
+        "url": "https://www.vals-les-bains.fr/la-distribution-des-colis-de-noel-a-commence-en-mairie/",
+        "title": "La distribution des colis de Noël a commencé en mairie",
+        "publisher": "Commune de Vals-les-Bains",
+        "date": null,
+        "locator": "La mairie confirme le début de la remise de colis de produits locaux le 30 novembre 2026. Le stock annoncé de près de 500 colis et les bons d’achat ne sont pas un nombre de colis effectivement retirés."
+      }
+    ],
+    "canalRecherche": "source municipale"
+  },
+  {
+    "city": "Valbonne",
+    "code": "06152",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Valbonne",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 620,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin publié en janvier 2025 atteste qu’en décembre 2024 environ 620 colis gourmands ont été distribués au Pré des Arts. Les 92 colis parfumés remis en EHPAD sont distincts et ne sont pas comptés.",
+    "sources": [
+      {
+        "url": "https://www.ville-valbonne.fr/wp-content/uploads/2024/12/14989-MEP_VALBONNE_LInfo_471.-BD.pdf#page=9",
+        "title": "L’Info n°471, janvier 2025, p. 9",
+        "publisher": "Commune de Valbonne",
+        "date": null,
+        "locator": "Le bulletin publié en janvier 2025 atteste qu’en décembre 2024 environ 620 colis gourmands ont été distribués au Pré des Arts. Les 92 colis parfumés remis en EHPAD sont distincts et ne sont pas comptés."
+      }
+    ],
+    "canalRecherche": "source municipale"
+  },
+  {
+    "city": "Vourles",
+    "code": "69268",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Vourles",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le magazine municipal confirme 67 colis gourmands remis en salle le 10 décembre 2025, puis des livraisons à domicile le 13 sans décompte. Le total de l’opération n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.vourles.fr/wp-content/uploads/2026/02/Mag-janvier-2026-NUM.pdf#page=15",
+        "title": "Magazine de Vourles, janvier 2026, p. 15",
+        "publisher": "Commune de Vourles",
+        "date": null,
+        "locator": "Le magazine municipal confirme 67 colis gourmands remis en salle le 10 décembre 2025, puis des livraisons à domicile le 13 sans décompte. Le total de l’opération n’est pas publié."
+      }
+    ],
+    "canalRecherche": "source municipale"
+  },
+  {
+    "city": "Chappes",
+    "code": "63089",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Chappes (Puy-de-Dôme)",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant assister au repas",
+    "note": "Le bulletin municipal 2024 rapporte la distribution du samedi 9 décembre 2023 aux aînés empêchés d’assister au repas. Pas de nombre de colis publié.",
+    "sources": [
+      {
+        "url": "https://mairiechappes63.com/wp-content/uploads/2024/06/BULLETIN-2024.pdf#page=10",
+        "title": "Bulletin municipal de Chappes 2024, p. 10",
+        "publisher": "Commune de Chappes",
+        "date": null,
+        "locator": "Le bulletin municipal 2024 rapporte la distribution du samedi 9 décembre 2023 aux aînés empêchés d’assister au repas. Pas de nombre de colis publié."
+      }
+    ],
+    "canalRecherche": "source municipale"
+  },
+  {
+    "city": "Chappes",
+    "code": "63089",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Chappes (Puy-de-Dôme)",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant assister au repas",
+    "note": "Le bulletin municipal 2025 rapporte la distribution du samedi 7 décembre 2024 aux aînés empêchés d’assister au repas. Pas de nombre de colis publié.",
+    "sources": [
+      {
+        "url": "https://mairiechappes63.com/wp-content/uploads/2025/02/mairie-Chappes_Bulletin-2025-version-web.pdf#page=11",
+        "title": "Bulletin municipal de Chappes 2025, p. 11",
+        "publisher": "Commune de Chappes",
+        "date": null,
+        "locator": "Le bulletin municipal 2025 rapporte la distribution du samedi 7 décembre 2024 aux aînés empêchés d’assister au repas. Pas de nombre de colis publié."
+      }
+    ],
+    "canalRecherche": "source municipale"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Vernois-sur-Mance",
+    "code": "70548",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Vernois-sur-Mance",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans",
+    "note": "Le 23 décembre 2023, la commune a remis des cadeaux gourmands aux habitants de plus de 70 ans. Pas de total dans la partie accessible du reportage.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2023/12/26/des-cadeaux-de-noel-gourmands-ont-ete-remis-aux-seniors",
+        "title": "Des cadeaux de Noël gourmands ont été remis aux seniors",
+        "publisher": "L’Est Républicain",
+        "date": "2023-12-26",
+        "locator": "Le titre constate la remise et la nature gourmande ; l’extrait d’archive donne le jour, l’acteur et le public."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  },
+  {
+    "city": "Ottonville",
+    "code": "57530",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune d’Ottonville",
+    "title": "Paniers gourmands du repas des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Femmes participant au repas des aînés",
+    "note": "Le 4 octobre 2026, la mairie a remis aux femmes participant au repas des aînés des paniers crochetés garnis de macarons. Les autres cadeaux ne sont pas inclus ; les 65 convives ne sont pas un nombre de paniers.",
+    "sources": [
+      {
+        "url": "https://ottonville.fr/repas-des-seniors-2026/",
+        "title": "Repas des Seniors 2026",
+        "publisher": "Commune d’Ottonville",
+        "date": "2026-10-06",
+        "locator": "Le compte rendu communal date le repas et décrit précisément les paniers de macarons remis aux participantes."
+      }
+    ],
+    "canalRecherche": "Site municipal"
+  },
+  {
+    "city": "Tronchy",
+    "code": "71548",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Tronchy",
+    "title": "Repas de Noël en colis pour les aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 36,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans",
+    "note": "Le 18 décembre 2021, la commune a livré 36 repas de Noël sous forme de colis aux aînés. Le bulletin mentionne aussi deux résidents d’EHPAD sans les distinguer dans un total séparé.",
+    "sources": [
+      {
+        "url": "https://www.tronchy.fr/wp-content/uploads/2023/03/bulletin-tronchy-2023.pdf#page=10",
+        "title": "Bulletin municipal de Tronchy 2023, p. 10 du PDF",
+        "publisher": "Commune de Tronchy",
+        "date": "2023",
+        "locator": "Le bulletin indique 36 colis distribués et décrit la livraison à domicile du repas préparé par le restaurant."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Saint-Pierre-le-Vieux",
+    "code": "71469",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Saint-Pierre-le-Vieux",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le maire et les élus ont remis des paniers garnis à domicile en décembre 2020 à la place du repas des aînés. Les 34 personnes visitées ne sont pas un comptage des paniers.",
+    "sources": [
+      {
+        "url": "https://www.saintpierrelevieux71.fr/uploads/saint-pierre-le-vieux/documents/bulletins-municipaux/Bulletins%20municipaux%20annuels/Bulletin%20municipal%20SAINT%20PIERRE%20LE%20VIEUX%2001-2020.pdf#page=7",
+        "title": "Bulletin municipal de Saint-Pierre-le-Vieux 2020, p. 7",
+        "publisher": "Commune de Saint-Pierre-le-Vieux",
+        "date": "2020",
+        "locator": "P. 7 : remise effective des paniers garnis sur trois samedis. La p. 2 distingue les 34 visites du décompte des paniers, non indiqué."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Chagny",
+    "code": "71073",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Chagny",
+    "title": "Boîtes de chocolats de Pâques aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés chagnotins de plus de 80 ans",
+    "note": "Le CCAS a distribué des boîtes de chocolats à Pâques. Il s’agit d’une opération destinée aux plus de 80 ans, distincte des animations pour enfants et de Noël. Aucun nombre de boîtes précisé.",
+    "sources": [
+      {
+        "url": "https://www.chagny.fr/static/069a7acf0c435e7f6399985f715c6803/exe-n06-juillet--22-210x280-21juin.pdf#page=2",
+        "title": "Bulletin municipal de Chagny n° 6, juillet 2022, p. 2",
+        "publisher": "Commune de Chagny",
+        "date": "2022-07",
+        "locator": "La rubrique rétrospective donne l’organisme et le public, et montre la remise d’un paquet avec des boîtes de chocolat sur la table."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

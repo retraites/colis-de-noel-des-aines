@@ -1,0 +1,64 @@
+[
+  {
+    "city": "Landrethun-lès-Ardres",
+    "code": "62488",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Landrethun-lès-Ardres et CCAS",
+    "title": "Colis de friandises de Noël remis aux aînés en Ehpad",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 2,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune résidant en Ehpad, groupe confirmé par la source.",
+    "note": "Le maire a apporté des colis de friandises à deux aînés de la commune en Ehpad. Le bulletin mentionne aussi des colis de produits locaux pour 95 personnes de 68 ans et plus, sans confirmer leur nature alimentaire ; ils ne sont pas inclus dans le chiffre.",
+    "sources": [
+      {
+        "url": "https://www.landrethun-lez-ardres.fr/wp-content/uploads/2021/02/journal_communal_interactif_17022021_100dpi.pdf#page=15",
+        "title": "Journal communal de Landrethun-lès-Ardres, 2021",
+        "publisher": "Commune de Landrethun-lès-Ardres",
+        "date": null,
+        "locator": "PDF p. 15, rubrique CCAS, bilan de Noël 2020."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Riez",
+    "code": "04166",
+    "dept": "04",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Riez et CCAS",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "La commune et le CCAS ont distribué les colis les 14 et 21 décembre 2022. Ils contenaient notamment des terrines, du foie gras, une fricassée de canard et du vin. Nombre de colis et seuil d’âge non indiqués.",
+    "sources": [
+      {
+        "url": "https://www.ville-riez.fr/sites/default/files/2025-04/Le%20riezois%2078%202022.pdf#page=5",
+        "title": "Le Riézois n° 78, vœux 2023",
+        "publisher": "Commune de Riez",
+        "date": null,
+        "locator": "PDF p. 5, bilan de la distribution des colis de Noël."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

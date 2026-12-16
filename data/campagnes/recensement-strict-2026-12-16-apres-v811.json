@@ -1,0 +1,71 @@
+[
+  {
+    "city": "Hautmont",
+    "code": "59291",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Ville d’Hautmont",
+    "title": "Colis de Noël de la ville remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1821,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune, en couple ou seuls ; seuil d’âge non indiqué.",
+    "note": "Le bulletin municipal confirme la distribution de 1 097 colis individuels et 724 colis pour les couples par une cinquantaine de bénévoles. Ils contenaient notamment des chocolats et du café, ainsi qu’un calendrier 2023.",
+    "sources": [
+      {
+        "url": "https://archives.ville-hautmont.fr/wp-content/plugins/creasit-base-documentaire/telechargement.php?doc=24853#page=4",
+        "title": "Au cœur d’Hautmont, retour sur les colis de Noël",
+        "publisher": "Ville d’Hautmont",
+        "date": null,
+        "locator": "Janvier 2023, p. 4, bilan des fêtes de Noël 2022."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Grentheville",
+    "code": "14319",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Centre communal d’action sociale de Grentheville",
+    "title": "Colis de Noël du CCAS remis aux plus de 65 ans",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 160,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 65 ans.",
+    "note": "Le bulletin municipal confirme environ 160 colis remis en décembre 2020 après l’annulation du repas annuel des aînés. Ils contenaient des produits régionaux et festifs, dont du champagne. Le détail de l’édition 2021 est distinct.",
+    "sources": [
+      {
+        "url": "https://www.grentheville.fr/document/MAIRIE%20DE%20GRENTHEVILLE%20BULLETIN%20MUNICIPAL%202021.pdf#page=16",
+        "title": "Bulletin municipal 2021, bilan du CCAS",
+        "publisher": "Commune de Grentheville",
+        "date": null,
+        "locator": "Édition 2021, p. 16."
+      },
+      {
+        "url": "https://www.grentheville.fr/document/MAIRIE%20DE%20GRENTHEVILLE%20BULLETIN%20MUNICIPAL%202021.pdf#page=53",
+        "title": "Bulletin municipal 2021, les fournisseurs du colis de Noël",
+        "publisher": "Commune de Grentheville",
+        "date": null,
+        "locator": "Édition 2021, p. 53, rappel de la livraison de décembre 2020 par le CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

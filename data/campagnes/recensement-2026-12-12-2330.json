@@ -1,0 +1,95 @@
+[
+  {
+    "city": "Guerville",
+    "code": "78291",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune de Guerville et CCAS",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Guerville (Yvelines)",
+    "note": "La commune confirme le retrait de colis gourmands les 9 et 10 décembre 2020. Les colis contenaient notamment du chocolat, du foie gras, du risotto et des gâteaux. Le bulletin ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://www.guerville.fr/sites/guerville/fichiers/10320.pdf?date=1743766866#page=4",
+        "title": "Les Nouvelles de Guerville n°1, janvier 2021, p. 4",
+        "publisher": "Commune de Guerville",
+        "date": "2021-01",
+        "locator": "Le retour sur Noël 2020 confirme les dates de distribution et le contenu du colis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Le Soler",
+    "code": "66195",
+    "dept": "66",
+    "region": "Occitanie",
+    "org": "Commune du Soler et CCAS",
+    "title": "Colis de Noël gourmands des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 870,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du Soler",
+    "note": "Les élus et agents ont remis 870 colis les samedis 9 et 16 décembre 2023 à la salle des mariages. Les colis contenaient des gourmandises et d’autres cadeaux.",
+    "sources": [
+      {
+        "url": "https://www.lesoler.fr/solidarite/seniors/distribution-du-colis-des-aines/",
+        "title": "Distribution du colis aux aînés",
+        "publisher": "Commune du Soler",
+        "date": "2023-12",
+        "locator": "Le bilan municipal indique le total effectivement distribué sur les deux matinées, dates recoupées avec les annonces de 2023."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Rumegies",
+    "code": "59519",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Rumegies et commune",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Rumegies",
+    "note": "Le 14 décembre 2024, les membres du CCAS et les élus ont rendu visite aux 199 foyers bénéficiaires. Le bulletin décrit des colis gourmands, accompagnés de cartes réalisées par les élèves. Il mentionne 288 colis pour l’ensemble de l’opération, sans préciser combien ont effectivement été remis.",
+    "sources": [
+      {
+        "url": "https://www.rumegies.fr/wp-content/uploads/2023/01/Ruminfo-hiver-2024.pdf#page=17",
+        "title": "Rumegies Info, hiver 2024–2025, p. 17",
+        "publisher": "Commune de Rumegies",
+        "date": "2025",
+        "locator": "Le bulletin décrit rétrospectivement la tournée du 14 décembre, distingue les foyers des colis de l'opération."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

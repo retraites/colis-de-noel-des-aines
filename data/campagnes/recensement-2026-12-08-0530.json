@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Orgon",
+    "code": "13067",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune et CCAS d’Orgon",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 65 ans inscrites sur les listes électorales",
+    "note": "La gazette du printemps 2021 confirme les livraisons de colis gourmands lors de Noël 2020, en remplacement du repas des aînés annulé. Aucun nombre publié.",
+    "sources": [
+      {
+        "url": "https://orgon.fr/app/uploads/sites/55/2022/07/Gazette-29-04-21.pdf#page=10",
+        "title": "Gazette d’Orgon n°10, p. 10",
+        "publisher": "Commune d’Orgon",
+        "date": null,
+        "locator": "La gazette du printemps 2021 confirme les livraisons de colis gourmands lors de Noël 2020, en remplacement du repas des aînés annulé. Aucun nombre publié."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Orval",
+    "code": "18172",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS et commune d’Orval",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin rapporte la distribution du 4 décembre 2022 par les élus et décrit les douceurs ainsi que le miel local. Aucun décompte publié.",
+    "sources": [
+      {
+        "url": "https://www.ville-orval.fr/userfile/fichier-telechargement/1678444864-BM-2022-2023.pdf#page=8",
+        "title": "Bulletin municipal Orval 2022–2023, p. 8",
+        "publisher": "Commune d’Orval",
+        "date": null,
+        "locator": "Le bulletin rapporte la distribution du 4 décembre 2022 par les élus et décrit les douceurs ainsi que le miel local. Aucun décompte publié."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Orval",
+    "code": "18172",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS et commune d’Orval",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 268,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan 2024 du CCAS dans le bulletin communal décompte 268 colis de Noël distribués aux aînés. La photographie de la rubrique montre les produits alimentaires.",
+    "sources": [
+      {
+        "url": "https://www.ville-orval.fr/userfile/fichier-telechargement/1736776213-BM-ORVAL-2024-25.pdf#page=9",
+        "title": "Bulletin municipal Orval 2024, p. 9",
+        "publisher": "Commune d’Orval",
+        "date": null,
+        "locator": "Le bilan 2024 du CCAS dans le bulletin communal décompte 268 colis de Noël distribués aux aînés. La photographie de la rubrique montre les produits alimentaires."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Bousbach",
+    "code": "57101",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune de Bousbach",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 140,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le site municipal confirme que les élus ont livré à domicile plus de 140 colis gourmands, après l’annulation du repas des anciens.",
+    "sources": [
+      {
+        "url": "https://communedebousbach.fr/articles.php?lng=fr&mnuid=1283&pg=1709&tconfig=0",
+        "title": "Des colis gourmands pour les seniors",
+        "publisher": "Commune de Bousbach",
+        "date": "2020-12-21",
+        "locator": "Le site municipal confirme que les élus ont livré à domicile plus de 140 colis gourmands, après l’annulation du repas des anciens."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  },
+  {
+    "city": "Barbazan-Debat",
+    "code": "65062",
+    "dept": "65",
+    "region": "Occitanie",
+    "org": "CCAS de Barbazan-Debat",
+    "title": "Colis alimentaires du CCAS remis en juin",
+    "year": 2024,
+    "family": "solidarite",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles en situation de précarité",
+    "note": "Le reportage de juin 2024 atteste une remise de denrées de la Banque alimentaire organisée par le CCAS. Environ 25 familles sont suivies chaque mois, sans nombre de colis remis publié. Opération distincte des colis gourmands de Noël aux aînés.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2024/06/22/ccas-en-action-les-colis-alimentaires-distribues-12033701.php",
+        "title": "CCAS en action : les colis alimentaires distribués",
+        "publisher": "La Dépêche du Midi",
+        "date": "2024-06-22",
+        "locator": "Le reportage de juin 2024 atteste une remise de denrées de la Banque alimentaire organisée par le CCAS. Environ 25 familles sont suivies chaque mois, sans nombre de colis remis publié. Opération distincte des colis gourmands de Noël aux aînés."
+      }
+    ],
+    "canalRecherche": "presse locale"
+  }
+]

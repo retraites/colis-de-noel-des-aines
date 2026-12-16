@@ -1,0 +1,188 @@
+[
+  {
+    "city": "Beautiran",
+    "code": "33037",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Beautiran et CCAS",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 210,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 66 ans",
+    "note": "Les vœux de janvier 2025 font le bilan de 2024 et attestent les remises de fin d’année.",
+    "sources": [
+      {
+        "url": "https://www.mairie-beautiran.fr/wp-content/uploads/2025/01/Voeux_Beautiran_2025_.pdf#page=2",
+        "title": "Vœux de janvier 2025",
+        "publisher": "Commune de Beautiran",
+        "date": null,
+        "locator": "Page 2 : 210 colis gourmands préparés et distribués avec le CCAS."
+      }
+    ],
+    "canalRecherche": "bilan municipal"
+  },
+  {
+    "city": "Pavant",
+    "code": "02596",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "Commune de Pavant",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 70 ans ne pouvant pas participer à la fête municipale",
+    "note": "Le bulletin rapporte une distribution à domicile et décrit les produits fins qui composent le colis. Quantité non indiquée.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/796a265e5e937a2d2d219ecd3fe38c42",
+        "title": "Bulletin municipal 2025",
+        "publisher": "Commune de Pavant",
+        "date": null,
+        "locator": "Le compte rendu des fêtes de décembre 2024 confirme le portage des colis gourmands."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Le Pian-sur-Garonne",
+    "code": "33323",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune du Pian-sur-Garonne",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 150,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Distribution à domicile le 17 décembre 2022 par la commission sociale. Le bilan donne un volume approché.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/583d2c04f46d64f439ecaab73cc85d03",
+        "title": "Bulletin municipal, bilan de fin d’année 2022",
+        "publisher": "Commune du Pian-sur-Garonne",
+        "date": null,
+        "locator": "Le bulletin confirme qu’environ 150 colis gourmands ont été remis."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Lys",
+    "code": "31499",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Saint-Lys et CCAS",
+    "title": "Colis gourmands en remplacement du repas des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 647,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bilan distingue ces colis du dispositif d’aide alimentaire et du portage habituel des repas.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/19967055e258a3e211d6508624f8f0cb",
+        "title": "Rapport d’orientations budgétaires 2022",
+        "publisher": "Commune de Saint-Lys",
+        "date": null,
+        "locator": "Le bilan 2021 confirme 647 colis gourmands remis à la place du repas annuel des aînés."
+      }
+    ],
+    "canalRecherche": "rapport municipal"
+  },
+  {
+    "city": "Voulon",
+    "code": "86296",
+    "dept": "86",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Voulon",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 78,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 62 ans",
+    "note": "Le conseil municipal fait le bilan de 78 colis gourmands distribués avant Noël 2022.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/aa01511079893278d7955caaf9942b13",
+        "title": "Compte rendu du conseil municipal du 27 janvier 2023",
+        "publisher": "Commune de Voulon",
+        "date": "2023-01-27",
+        "locator": "Section 11-3 : le conseil confirme la distribution avant Noël et chiffre le bilan à 78 colis."
+      }
+    ],
+    "canalRecherche": "procès-verbal"
+  },
+  {
+    "city": "Nesle",
+    "code": "80585",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "Commune de Nesle et CCAS",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 70 ans sur inscription",
+    "note": "La mairie indique que 80 % ont répondu favorablement, mais ne publie pas le nombre de colis remis.",
+    "sources": [
+      {
+        "url": "https://www.ville-nesle.fr/des-colis-des-aines/",
+        "title": "Des colis pour les aînés",
+        "publisher": "Commune de Nesle",
+        "date": "2020-12-15",
+        "locator": "La mairie confirme que les aînés ont reçu un colis de produits locaux pour les fêtes."
+      }
+    ],
+    "canalRecherche": "site municipal"
+  }
+]

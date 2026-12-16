@@ -1,0 +1,64 @@
+[
+  {
+    "city": "Alleins",
+    "code": "13003",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune et CCAS d’Alleins",
+    "title": "Colis de Noël garnis de gourmandises locales remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Alleins ; seuil d’âge non indiqué.",
+    "note": "Le bulletin municipal confirme que les aînés ont bénéficié de la distribution des colis de Noël 2022 garnis de gourmandises de productions locales. Les élus, les membres du CCAS et les bénévoles ont contribué à leur préparation. Le repas du 23 décembre est distinct ; ni le nombre de colis ni la date exacte des remises ne sont précisés.",
+    "sources": [
+      {
+        "url": "https://www.alleins.fr/wp-content/uploads/2023/02/alleins-bm2023-a4-20p-web.pdf#page=6",
+        "title": "Vivre à Alleins, Rétrospective 2022, Un voyage gustatif… local !",
+        "publisher": "Commune d’Alleins",
+        "date": null,
+        "locator": "Page 6, rubrique Le joyeux Noël des seniors."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Don",
+    "code": "59670",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Don",
+    "title": "Colis de Noël alimentaires remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de la commune de plus de 70 ans.",
+    "note": "Le bulletin municipal confirme le portage des colis de Noël à domicile le samedi 14 décembre 2024 ou leur remise le dimanche 15 décembre. Les photos montrent des colis ouverts avec des produits alimentaires en bocaux et emballages. Le goûter était distinct ; aucun nombre de colis ni composition détaillée n’est publié.",
+    "sources": [
+      {
+        "url": "https://www.villededon.fr/wp-content/uploads/2025/04/Dis-Moi-Don-N%C2%B090-Mars-2025.pdf#page=18",
+        "title": "Dis Moi Don n° 90, Le colis de Noël pour nos aînés",
+        "publisher": "Commune de Don",
+        "date": null,
+        "locator": "Mars 2025, page 18."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

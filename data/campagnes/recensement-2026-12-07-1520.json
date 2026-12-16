@@ -1,0 +1,498 @@
+[
+  {
+    "city": "Beaufort-en-Anjou",
+    "code": "49021",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "Commune et CCAS de Beaufort-en-Anjou",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 472,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": null,
+    "sources": [
+      {
+        "url": "https://beaufortenanjou.fr/wp-content/uploads/2017/07/pv-cm-14120221.pdf#page=47",
+        "title": "Procès-verbal du conseil du 14 décembre 2021",
+        "publisher": "Commune de Beaufort-en-Anjou",
+        "date": "2021-12-14",
+        "locator": "Le compte rendu confirme que 472 colis aux aînés avaient été remis."
+      }
+    ],
+    "canalRecherche": "PV"
+  },
+  {
+    "city": "Dumbéa",
+    "code": "98805",
+    "dept": "988",
+    "region": "Nouvelle-Calédonie",
+    "org": "Kiwanis Dumbéa River, dans les locaux du CCAS de Dumbéa",
+    "title": "Colis solidaires de Noël",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles reçues lors de l’action du CCAS et du club.",
+    "note": "Nombre total non indiqué.",
+    "sources": [
+      {
+        "url": "https://kiwanisnc.org/wp-content/uploads/2023/02/Echo-4-2022-2023.pdf#page=6",
+        "title": "Écho du Kiwanis, édition 4, 2022–2023",
+        "publisher": "Kiwanis Nouvelle-Calédonie",
+        "date": null,
+        "locator": "Le bilan du partenaire indique que des familles sont reparties avec un colis de Noël lors de l’opération dans les locaux du CCAS."
+      }
+    ],
+    "canalRecherche": "rapport"
+  },
+  {
+    "city": "Bouloupari",
+    "code": "98802",
+    "dept": "988",
+    "region": "Nouvelle-Calédonie",
+    "org": "Kiwanis Sud-Ouest et Lions Club, avec la commune de Bouloupari",
+    "title": "Paniers alimentaires solidaires de Noël",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles et personnes âgées aux revenus modestes, choisies par les mairies.",
+    "note": "Pas de décompte communal dans le passage relu.",
+    "sources": [
+      {
+        "url": "https://voixducaillou.nc/wp-content/uploads/2023/12/146-LVDC-21-12-WEB.pdf#page=10",
+        "title": "Paniers de Noël",
+        "publisher": "La Voix du Caillou",
+        "date": "2023-12-21",
+        "locator": "Le reportage du 21 décembre relate les remises effectuées dans six communes distinctes, avec sélection par les mairies, dont Bouloupari."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Bouloupari",
+    "code": "98802",
+    "dept": "988",
+    "region": "Nouvelle-Calédonie",
+    "org": "Kiwanis Sud-Ouest et Lions Club, avec la mairie de Bouloupari",
+    "title": "Paniers solidaires de Noël",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles orientées vers les mairies partenaires.",
+    "note": "24 familles pour l’ensemble des six communes ; aucun chiffre attribuable à cette seule commune.",
+    "sources": [
+      {
+        "url": "https://kiwanisnc.org/noel-2019-actions-des-clubs-de-nouvelle-caledonie/",
+        "title": "Noël 2019 : actions des clubs de Nouvelle-Calédonie",
+        "publisher": "Kiwanis Nouvelle-Calédonie",
+        "date": null,
+        "locator": "Le bilan des organisateurs atteste une remise dans les six mairies participantes et cite Bouloupari."
+      }
+    ],
+    "canalRecherche": "rapport"
+  },
+  {
+    "city": "Thio",
+    "code": "98829",
+    "dept": "988",
+    "region": "Nouvelle-Calédonie",
+    "org": "Kiwanis Sud-Ouest et Lions Club, avec la commune de Thio",
+    "title": "Paniers alimentaires solidaires de Noël",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles et personnes âgées aux revenus modestes, choisies par les mairies.",
+    "note": "Pas de décompte communal dans le passage relu.",
+    "sources": [
+      {
+        "url": "https://voixducaillou.nc/wp-content/uploads/2023/12/146-LVDC-21-12-WEB.pdf#page=10",
+        "title": "Paniers de Noël",
+        "publisher": "La Voix du Caillou",
+        "date": "2023-12-21",
+        "locator": "Le reportage du 21 décembre relate les remises effectuées dans six communes distinctes, avec sélection par les mairies, dont Thio."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Thio",
+    "code": "98829",
+    "dept": "988",
+    "region": "Nouvelle-Calédonie",
+    "org": "Kiwanis Sud-Ouest et Lions Club, avec la mairie de Thio",
+    "title": "Paniers solidaires de Noël",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles orientées vers les mairies partenaires.",
+    "note": "24 familles pour l’ensemble des six communes ; aucun chiffre attribuable à cette seule commune.",
+    "sources": [
+      {
+        "url": "https://kiwanisnc.org/noel-2019-actions-des-clubs-de-nouvelle-caledonie/",
+        "title": "Noël 2019 : actions des clubs de Nouvelle-Calédonie",
+        "publisher": "Kiwanis Nouvelle-Calédonie",
+        "date": null,
+        "locator": "Le bilan des organisateurs atteste une remise dans les six mairies participantes et cite Thio."
+      }
+    ],
+    "canalRecherche": "rapport"
+  },
+  {
+    "city": "La Foa",
+    "code": "98813",
+    "dept": "988",
+    "region": "Nouvelle-Calédonie",
+    "org": "Kiwanis Sud-Ouest et Lions Club, avec la commune de La Foa",
+    "title": "Paniers alimentaires solidaires de Noël",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles et personnes âgées aux revenus modestes, choisies par les mairies.",
+    "note": "Pas de décompte communal dans le passage relu.",
+    "sources": [
+      {
+        "url": "https://voixducaillou.nc/wp-content/uploads/2023/12/146-LVDC-21-12-WEB.pdf#page=10",
+        "title": "Paniers de Noël",
+        "publisher": "La Voix du Caillou",
+        "date": "2023-12-21",
+        "locator": "Le reportage du 21 décembre relate les remises effectuées dans six communes distinctes, avec sélection par les mairies, dont La Foa."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "La Foa",
+    "code": "98813",
+    "dept": "988",
+    "region": "Nouvelle-Calédonie",
+    "org": "Kiwanis Sud-Ouest et Lions Club, avec la mairie de La Foa",
+    "title": "Paniers solidaires de Noël",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles orientées vers les mairies partenaires.",
+    "note": "24 familles pour l’ensemble des six communes ; aucun chiffre attribuable à cette seule commune.",
+    "sources": [
+      {
+        "url": "https://kiwanisnc.org/noel-2019-actions-des-clubs-de-nouvelle-caledonie/",
+        "title": "Noël 2019 : actions des clubs de Nouvelle-Calédonie",
+        "publisher": "Kiwanis Nouvelle-Calédonie",
+        "date": null,
+        "locator": "Le bilan des organisateurs atteste une remise dans les six mairies participantes et cite La Foa."
+      }
+    ],
+    "canalRecherche": "rapport"
+  },
+  {
+    "city": "Moindou",
+    "code": "98816",
+    "dept": "988",
+    "region": "Nouvelle-Calédonie",
+    "org": "Kiwanis Sud-Ouest et Lions Club, avec la commune de Moindou",
+    "title": "Paniers alimentaires solidaires de Noël",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles et personnes âgées aux revenus modestes, choisies par les mairies.",
+    "note": "Pas de décompte communal dans le passage relu.",
+    "sources": [
+      {
+        "url": "https://voixducaillou.nc/wp-content/uploads/2023/12/146-LVDC-21-12-WEB.pdf#page=10",
+        "title": "Paniers de Noël",
+        "publisher": "La Voix du Caillou",
+        "date": "2023-12-21",
+        "locator": "Le reportage du 21 décembre relate les remises effectuées dans six communes distinctes, avec sélection par les mairies, dont Moindou."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Moindou",
+    "code": "98816",
+    "dept": "988",
+    "region": "Nouvelle-Calédonie",
+    "org": "Kiwanis Sud-Ouest et Lions Club, avec la mairie de Moindou",
+    "title": "Paniers solidaires de Noël",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles orientées vers les mairies partenaires.",
+    "note": "24 familles pour l’ensemble des six communes ; aucun chiffre attribuable à cette seule commune.",
+    "sources": [
+      {
+        "url": "https://kiwanisnc.org/noel-2019-actions-des-clubs-de-nouvelle-caledonie/",
+        "title": "Noël 2019 : actions des clubs de Nouvelle-Calédonie",
+        "publisher": "Kiwanis Nouvelle-Calédonie",
+        "date": null,
+        "locator": "Le bilan des organisateurs atteste une remise dans les six mairies participantes et cite Moindou."
+      }
+    ],
+    "canalRecherche": "rapport"
+  },
+  {
+    "city": "Farino",
+    "code": "98806",
+    "dept": "988",
+    "region": "Nouvelle-Calédonie",
+    "org": "Kiwanis Sud-Ouest et Lions Club, avec la commune de Farino",
+    "title": "Paniers alimentaires solidaires de Noël",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles et personnes âgées aux revenus modestes, choisies par les mairies.",
+    "note": "À Farino, cinq foyers ou personnes aidés ; le bilan ne donne pas de total colis.",
+    "sources": [
+      {
+        "url": "https://voixducaillou.nc/wp-content/uploads/2023/12/146-LVDC-21-12-WEB.pdf#page=10",
+        "title": "Paniers de Noël",
+        "publisher": "La Voix du Caillou",
+        "date": "2023-12-21",
+        "locator": "Le reportage du 21 décembre relate les remises effectuées dans six communes distinctes, avec sélection par les mairies, dont Farino."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Farino",
+    "code": "98806",
+    "dept": "988",
+    "region": "Nouvelle-Calédonie",
+    "org": "Kiwanis Sud-Ouest et Lions Club, avec la mairie de Farino",
+    "title": "Paniers solidaires de Noël",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles orientées vers les mairies partenaires.",
+    "note": "24 familles pour l’ensemble des six communes ; aucun chiffre attribuable à cette seule commune.",
+    "sources": [
+      {
+        "url": "https://kiwanisnc.org/noel-2019-actions-des-clubs-de-nouvelle-caledonie/",
+        "title": "Noël 2019 : actions des clubs de Nouvelle-Calédonie",
+        "publisher": "Kiwanis Nouvelle-Calédonie",
+        "date": null,
+        "locator": "Le bilan des organisateurs atteste une remise dans les six mairies participantes et cite Farino."
+      }
+    ],
+    "canalRecherche": "rapport"
+  },
+  {
+    "city": "Sarraméa",
+    "code": "98828",
+    "dept": "988",
+    "region": "Nouvelle-Calédonie",
+    "org": "Kiwanis Sud-Ouest et Lions Club, avec la commune de Sarraméa",
+    "title": "Paniers alimentaires solidaires de Noël",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles et personnes âgées aux revenus modestes, choisies par les mairies.",
+    "note": "Pas de décompte communal dans le passage relu.",
+    "sources": [
+      {
+        "url": "https://voixducaillou.nc/wp-content/uploads/2023/12/146-LVDC-21-12-WEB.pdf#page=10",
+        "title": "Paniers de Noël",
+        "publisher": "La Voix du Caillou",
+        "date": "2023-12-21",
+        "locator": "Le reportage du 21 décembre relate les remises effectuées dans six communes distinctes, avec sélection par les mairies, dont Sarraméa."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Sarraméa",
+    "code": "98828",
+    "dept": "988",
+    "region": "Nouvelle-Calédonie",
+    "org": "Kiwanis Sud-Ouest et Lions Club, avec la mairie de Sarraméa",
+    "title": "Paniers solidaires de Noël",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Familles orientées vers les mairies partenaires.",
+    "note": "24 familles pour l’ensemble des six communes ; aucun chiffre attribuable à cette seule commune.",
+    "sources": [
+      {
+        "url": "https://kiwanisnc.org/noel-2019-actions-des-clubs-de-nouvelle-caledonie/",
+        "title": "Noël 2019 : actions des clubs de Nouvelle-Calédonie",
+        "publisher": "Kiwanis Nouvelle-Calédonie",
+        "date": null,
+        "locator": "Le bilan des organisateurs atteste une remise dans les six mairies participantes et cite Sarraméa."
+      }
+    ],
+    "canalRecherche": "rapport"
+  },
+  {
+    "city": "La Lande-Chasles",
+    "code": "49171",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "Commune de La Lande-Chasles",
+    "title": "Colis de Noël communaux",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 29,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants visés par l’opération communale.",
+    "note": "22 réponses au sondage de satisfaction, décomptées séparément.",
+    "sources": [
+      {
+        "url": "https://politique.pappers.fr/commune/document/d62b895c78863d74aef54bbb25fddfa6",
+        "title": "Compte rendu du conseil municipal du 19 février 2025",
+        "publisher": "Commune de La Lande-Chasles",
+        "date": "2025-02-19",
+        "locator": "Au bilan du sondage le conseil indique 29 colis de Noël distribués pour la fin d’année précédente."
+      }
+    ],
+    "canalRecherche": "PV"
+  },
+  {
+    "city": "La Bazoche-Gouet",
+    "code": "28027",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de La Bazoche-Gouet",
+    "title": "Colis de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 85 ans.",
+    "note": "79 personnes âgées ont reçu un colis ; aucune quantité distincte n’est donnée. Les enfants sont cités séparément.",
+    "sources": [
+      {
+        "url": "https://labazochegouet.fr/wp-content/uploads/2026/02/bulletin_bazoche-N%C2%B040-JANVIER-2026.pdf#page=36",
+        "title": "Bulletin municipal n°40",
+        "publisher": "Commune de La Bazoche-Gouet",
+        "date": null,
+        "locator": "Le bilan annuel du CCAS confirme la remise du 17 décembre 2025 à 79 aînés."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Saint-Sulpice",
+    "code": "01387",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commission sociale de Saint-Sulpice (Ain)",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 21,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans de Saint-Sulpice dans l’Ain.",
+    "note": "La commission sociale du conseil municipal a distribué 21 colis gourmands aux aînés à Noël 2021.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/politique/2021/12/26/les-sages-ont-recu-leurs-douceurs-de-noel-grace-a-la-commission-sociale",
+        "title": "Les sages ont reçu leurs douceurs de Noël grâce à la commission sociale",
+        "publisher": "Le Progrès",
+        "date": "2021-12-26",
+        "locator": "Le reportage et son extrait public indiquent 21 colis gourmands effectivement distribués."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  },
+  {
+    "city": "Marbache",
+    "code": "54351",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "CCAS et commune de Marbache",
+    "title": "Colis gastronomiques de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune ayant choisi le colis plutôt que le bon d’achat.",
+    "note": "Le reportage du 22 décembre confirme la remise de colis gastronomiques et, pour d’autres bénéficiaires, de bons d’achat. Il ne chiffre pas le nombre de colis remis dans sa partie publique.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/societe/2024/12/22/les-colis-et-bons-d-achat-ont-ete-distribues-aux-seniors",
+        "title": "Les colis et bons d’achat ont été distribués aux seniors",
+        "publisher": "L’Est Républicain",
+        "date": "2024-12-22",
+        "locator": "Titre et extrait du reportage : remises effectuées, nature gastronomique des colis distincts des bons."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  },
+  {
+    "city": "Domarin",
+    "code": "38149",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Domarin",
+    "title": "Paniers gourmands de Noël des seniors",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le reportage local du 20 décembre indique que les bénévoles ont commencé à remettre les paniers gourmands de Noël. Le total de paniers effectivement remis n’est pas publié dans l’extrait public.",
+    "sources": [
+      {
+        "url": "https://www.ledauphine.com/culture-loisirs/2020/12/20/le-ccas-n-a-pas-oublie-les-seniors",
+        "title": "Le CCAS n’a pas oublié les seniors",
+        "publisher": "Le Dauphiné Libéré",
+        "date": "2020-12-20",
+        "locator": "Extrait indexé dans les archives du 20 décembre et reportage direct identifié : début d’une distribution effective de paniers gourmands."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  },
+  {
+    "city": "Héricourt",
+    "code": "70285",
+    "dept": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS d’Héricourt",
+    "title": "Colis gourmands en remplacement du repas des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors d’Héricourt et de ses communes associées ayant choisi le colis plutôt que le bon d’achat.",
+    "note": "Le reportage d’avril 2021 confirme que le CCAS a entamé la remise de colis gourmands après l’annulation du repas de mars. Le titre mentionne 600 colis, mais la distribution était en cours et le total effectivement remis n’est pas établi.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/social/2021/04/07/600-colis-gourmands-pour-remplacer-le-repas-des-seniors",
+        "title": "600 colis gourmands pour remplacer le repas des seniors",
+        "publisher": "L’Est Républicain",
+        "date": "2021-04-07",
+        "locator": "Chapeau, reportage et légende d’un retrait, operation CCAS distincte du bon d’achat."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  },
+  {
+    "city": "Gye",
+    "code": "54242",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Gye",
+    "title": "Colis gourmands de Noël des seniors",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune.",
+    "note": "Le reportage du 26 décembre 2024 atteste des remises par la commune de colis gourmands, accompagnés d’une bouteille de champagne. Il ne donne pas le total remis dans sa partie publique.",
+    "sources": [
+      {
+        "url": "https://www.estrepublicain.fr/social/2024/12/26/le-maire-joue-le-pere-noel-avant-l-heure",
+        "title": "Le maire joue le père Noël avant l’heure",
+        "publisher": "L’Est Républicain",
+        "date": "2024-12-26",
+        "locator": "Légende d’une remise et début du compte rendu de distribution."
+      }
+    ],
+    "canalRecherche": "Presse locale de terrain"
+  }
+]

@@ -1,0 +1,343 @@
+[
+  {
+    "city": "Champagne-au-Mont-d'Or",
+    "code": "69040",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Champagne-au-Mont-d’Or",
+    "title": "Ballotins de chocolats de Noël remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 85 ans et plus.",
+    "note": "Les participants au goûter de Noël du 12 décembre 2025 ont chacun reçu un ballotin de chocolats. Les élus et le CCAS ont distribué le reste à domicile. Près d’une centaine correspond aux participants du goûter, pas au total des ballotins.",
+    "sources": [
+      {
+        "url": "https://www.mairiedechampagne.fr/wp-content/uploads/2025/12/BM_175_hiver-2025-26.pdf#page=20",
+        "title": "Le Journal des Champenois n°175, hiver 2025–2026",
+        "publisher": "Commune de Champagne-au-Mont-d’Or",
+        "date": null,
+        "locator": "PDF p. 20 (p. imprimée 18), Goûter des aînés, page vérifiée visuellement."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Gometz-le-Châtel",
+    "code": "91275",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune de Gometz-le-Châtel",
+    "title": "Colis de fin d’année de produits locaux remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune.",
+    "note": "La rétrospective municipale confirme que les seniors ont retiré leurs colis de fin d’année aux cafés-rencontres de décembre 2024. La page précise le caractère alimentaire et local du dispositif, sans nombre de colis pour cette édition.",
+    "sources": [
+      {
+        "url": "https://gometzlechatel.fr/en/rb/1709112/colis-de-fin-dannee-et-cafes-rencontres",
+        "title": "Colis de fin d’année et cafés-rencontres",
+        "publisher": "Commune de Gometz-le-Châtel",
+        "date": null,
+        "locator": "Section 2024, rétrospective des cafés-rencontres de décembre et introduction sur le contenu."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Gometz-le-Châtel",
+    "code": "91275",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune de Gometz-le-Châtel",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune.",
+    "note": "Pendant les restrictions sanitaires de 2020, les colis de fin d’année ont été remis devant la mairie. La page municipale détaille les produits franciliens, dont des chocolats artisanaux. Le nombre remis n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://gometzlechatel.fr/en/rb/1709112/colis-de-fin-dannee-et-cafes-rencontres",
+        "title": "Colis de fin d’année et cafés-rencontres",
+        "publisher": "Commune de Gometz-le-Châtel",
+        "date": null,
+        "locator": "Section 2020, remise devant la mairie et détail des produits."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Portes-lès-Valence",
+    "code": "26252",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Portes-lès-Valence",
+    "title": "1 254 coffrets gourmands de Noël offerts aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1254,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui n’ont pas pu assister au repas de Noël.",
+    "note": "Les conseillers municipaux ont remis les coffrets gourmands en mairie. Le magazine confirme 1 254 coffrets offerts, distincts des quelque 400 convives du repas.",
+    "sources": [
+      {
+        "url": "https://portes-les-valence.fr/images/pdf/PI-N177fe259523df4bb94dacc8a22a0f795f45.pdf#page=6",
+        "title": "Portes-Infos n°177, décembre 2025",
+        "publisher": "Commune de Portes-lès-Valence",
+        "date": null,
+        "locator": "PDF p. 6, p. imprimée 10, légende sous la photographie de la remise, contrôlée visuellement."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Yèbles",
+    "code": "77534",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Yèbles",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bulletin municipal rapporte la distribution du 12 décembre 2021 dans la salle polyvalente. Le colis contenait notamment foie gras, terrine, pintade, confiture et pain d’épices. Quantité non indiquée.",
+    "sources": [
+      {
+        "url": "https://www.yebles.fr/wp-content/uploads/sites/6/2022/03/YEBLES-BULLETIN-MUNICIPAL-MARS-2022-2.pdf#page=6",
+        "title": "L’Écho ébulien, mars 2022",
+        "publisher": "Commune de Yèbles",
+        "date": null,
+        "locator": "PDF p. 6, p. imprimée 11, Solidarité"
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Yèbles",
+    "code": "77534",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Yèbles",
+    "title": "Plus de 60 colis alimentaires de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bulletin municipal rapporte plus de 60 colis remis le 11 décembre 2022, à la salle polyvalente. Ils contenaient notamment du foie gras et une terrine. Total exact non précisé.",
+    "sources": [
+      {
+        "url": "https://www.yebles.fr/wp-content/uploads/sites/6/2023/01/YEBLES-BULLETIN-MUNICIPAL-JANVIER-2023-3.pdf#page=11",
+        "title": "L’Écho ébulien, janvier 2023",
+        "publisher": "Commune de Yèbles",
+        "date": null,
+        "locator": "PDF p. 11, section « … et un beau colis de Noël »"
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Cheppes-la-Prairie",
+    "code": "51148",
+    "dept": "51",
+    "region": "Grand Est",
+    "org": "Commune de Cheppes-la-Prairie",
+    "title": "Colis gourmands de fin d’année remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village.",
+    "note": "Le site municipal signale la remise du colis gourmand aux aînés et précise que la distribution est en cours au 27 décembre 2020. Ni le total remis ni la composition précise ne sont indiqués.",
+    "sources": [
+      {
+        "url": "https://mairiedecheppes.fr/#:~:text=Le%20colis%20gourmand%20de%20la%20municipalit%C3%A9",
+        "title": "Colis aux aînés du village",
+        "publisher": "Commune de Cheppes-la-Prairie",
+        "date": "2020-12-27",
+        "locator": "Actualité municipale datée du 27 décembre 2020."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Seyssuel",
+    "code": "38487",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Seyssuel et commune de Seyssuel",
+    "title": "Coffrets gourmands de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune, y compris les personnes en EHPAD.",
+    "note": "Le bulletin revient sur les coffrets de Noël 2020 distribués à domicile. Friandises et chocolats ont été ajoutés aux coffrets ; aucun décompte n’est publié.",
+    "sources": [
+      {
+        "url": "https://www.seyssuel.fr/Data/downloads/Article/0117656544_414_seyssuel-2021.pdf#page=3",
+        "title": "Bulletin municipal de Seyssuel 2021",
+        "publisher": "Commune de Seyssuel",
+        "date": null,
+        "locator": "PDF p. 3 (p. imprimée 4), rubrique CCAS ; éditorial PDF p. 2."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Bretteville-sur-Laize",
+    "code": "14100",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune et CCAS de Bretteville-sur-Laize",
+    "title": "Chocolats de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bulletin confirme la remise de présents de fin d’année aux aînés ; ils comprenaient des chocolats de l’ESAT de Colombelles. Quantité non indiquée.",
+    "sources": [
+      {
+        "url": "https://brettevillesurlaize-cingal.suisse-normande.com/wp-content/uploads/2021/02/bulletin-62-DECEMBRE-2020.pdf#page=20",
+        "title": "Bulletin municipal n° 62, décembre 2020",
+        "publisher": "Commune de Bretteville-sur-Laize",
+        "date": null,
+        "locator": "PDF p. 20, « Partager la magie de Noël avec nos aînés »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Saint-Quentin-de-Baron",
+    "code": "33466",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Saint-Quentin-de-Baron",
+    "title": "Ballotins de chocolats de fin d’année remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées et vulnérables suivies par le CCAS.",
+    "note": "La présidence du CCAS rapporte que des ballotins de chocolats ont été apportés avant les fêtes de fin d’année 2020. Quantité non indiquée.",
+    "sources": [
+      {
+        "url": "https://api-politique.pappers.fr/territoire/document/36e2b6337a85a71b3b162833a8675cf4/pdf#page=6",
+        "title": "Compte rendu du conseil municipal du 13 janvier 2021",
+        "publisher": "Commune de Saint-Quentin-de-Baron",
+        "date": "2021-01-13",
+        "locator": "PDF p. 6, dernière rubrique « CCAS »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Moulis-en-Médoc",
+    "code": "33297",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Moulis-en-Médoc",
+    "title": "Ballotins de chocolats de fin d’année remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Foyers comptant au moins une personne de plus de 75 ans.",
+    "note": "Le bulletin confirme la distribution de ballotins de chocolats pour les fêtes 2020 par les membres du CCAS. Quantité non indiquée.",
+    "sources": [
+      {
+        "url": "https://www.mairie-moulis-medoc.fr/wa_files/BULLETIN_20MUNICIPAL_20JANVIER_202021.pdf#page=14",
+        "title": "Bulletin municipal de Moulis-en-Médoc, janvier 2021",
+        "publisher": "Commune de Moulis-en-Médoc",
+        "date": null,
+        "locator": "PDF p. 14, « Centre Communal d’Actions Sociales »."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]

@@ -1,0 +1,71 @@
+[
+  {
+    "city": "Aubazines",
+    "code": "19013",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune d’Aubazines",
+    "title": "Colis de Noël de la commune remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 80 ans ou plus.",
+    "note": "Le bulletin municipal de février 2021 revient sur les colis de Noël de la municipalité, contenant notamment foie gras, chocolats et produits du terroir. Il indique que le maire et les conseillers se sont adressés à 70 aînés de la commune et qu’une brochure sociale a également été distribuée. Le chiffre de 70 porte sur les aînés, pas sur un nombre attesté de colis.",
+    "sources": [
+      {
+        "url": "https://www.ville-aubazine.fr/wp-content/uploads/2021/04/revue-fEVRIER-2021-v1.pdf#page=10",
+        "title": "Aubazine Mag n° 2, Un présent pour nos anciens à l’approche de Noël",
+        "publisher": "Commune d’Aubazines",
+        "date": null,
+        "locator": "Février 2021, p. 10."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Pignans",
+    "code": "83092",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune et CCAS de Pignans",
+    "title": "Colis de Noël du CCAS remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 70 ans et plus, selon l’annonce de la même édition.",
+    "note": "Le bulletin municipal confirme la remise des colis de Noël 2020 et précise qu’ils contenaient notamment des financiers. Une partie des colis n’a pas été retirée. La redistribution ultérieure des gâteaux restants en résidence est distincte et ne compte pas comme remise de colis.",
+    "sources": [
+      {
+        "url": "https://www.pignans.fr/pub/bm/2021/202104_BulletinMunicipal-web.pdf#page=12",
+        "title": "Bulletin municipal de Pignans, Colis de Noël",
+        "publisher": "Commune de Pignans",
+        "date": null,
+        "locator": "Avril 2021, p. 12, rubrique action sociale."
+      },
+      {
+        "url": "https://www.pignans.fr/%F0%9F%8E%81ccas-colis-de-noel-2020/",
+        "title": "CCAS : Colis de Noël 2020",
+        "publisher": "Commune de Pignans",
+        "date": "2020-11-27",
+        "locator": "Annonce officielle précisant les conditions d’âge de la même édition."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

@@ -1,0 +1,219 @@
+[
+  {
+    "city": "Mur-de-Sologne",
+    "code": "41157",
+    "dept": "41",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Mur-de-Sologne",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 235,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Remis en salle des fêtes ou livrés aux personnes ne pouvant se déplacer. Cinq colis adaptés pour des personnes hospitalisées ou en EHPAD sont mentionnés séparément et ne sont pas ajoutés au chiffre de 235.",
+    "sources": [
+      {
+        "url": "https://murdesologne.fr/wp-content/uploads/sites/456/2021/03/Bulletin-Mur-de-Sologne-janvier-2021-final-avec-signature.pdf#page=7",
+        "title": "Mur de Sologne Information, janvier 2021, p. 7",
+        "publisher": "Commune de Mur-de-Sologne",
+        "date": "2021-01",
+        "locator": "Le bulletin de janvier 2021 atteste la distribution par le CCAS et détaille les produits alimentaires."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Borest",
+    "code": "60087",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Borest",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Le bulletin décrit le contenu gourmand du colis. Aucun nombre de colis indiqué.",
+    "sources": [
+      {
+        "url": "https://www.borest.fr/wp-content/uploads/2024/06/GAZETTE-PRINTEMPS-2024-v.-23.05.2024.pdf#page=14",
+        "title": "La Gazette de Borest, printemps 2024, rubrique Colis CCAS",
+        "publisher": "Commune de Borest",
+        "date": "2024-05",
+        "locator": "Le CCAS indique avoir distribué les colis aux aînés en décembre précédent, soit décembre 2023."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Igon",
+    "code": "64270",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune d’Igon et conseil municipal des enfants",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "Les élus et le conseil municipal des enfants ont participé à la distribution du 20 décembre 2025.",
+    "sources": [
+      {
+        "url": "https://www.igon.fr/vie-municipale/projets-/-realisations",
+        "title": "Projets / Réalisations, Conseil municipal des enfants",
+        "publisher": "Commune d’Igon",
+        "date": null,
+        "locator": "La page municipale de bilan date la remise des colis gourmands du 20 décembre 2025."
+      }
+    ],
+    "canalRecherche": "Site municipal"
+  },
+  {
+    "city": "Igon",
+    "code": "64270",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune d’Igon et conseil municipal des enfants",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "La mairie indique une distribution distincte en décembre 2024, sans donner de quantité.",
+    "sources": [
+      {
+        "url": "https://www.igon.fr/vie-municipale/projets-/-realisations",
+        "title": "Projets / Réalisations, Conseil municipal des enfants",
+        "publisher": "Commune d’Igon",
+        "date": null,
+        "locator": "Le bilan municipal distingue les remises de colis gourmands de décembre 2024 et de décembre 2025."
+      }
+    ],
+    "canalRecherche": "Site municipal"
+  },
+  {
+    "city": "Vergèze",
+    "code": "30344",
+    "dept": "30",
+    "region": "Occitanie",
+    "org": "Ville de Vergèze et CCAS",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas de fin d’année",
+    "note": "Les 260 convives mentionnés dans le bulletin concernent le repas, pas les colis.",
+    "sources": [
+      {
+        "url": "https://vergeze.fr/wp-content/uploads/2025/12/MAG-Vergeze_N95_WEB.pdf#page=7",
+        "title": "Vergèze, décembre 2025, no 95, p. 7",
+        "publisher": "Commune de Vergèze",
+        "date": "2025-12",
+        "locator": "Le retour municipal sur les fêtes décrit les colis effectivement remis aux aînés absents du repas."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Mussig",
+    "code": "67310",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commune de Mussig et conseil municipal des jeunes",
+    "title": "Colis gourmands aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village",
+    "note": "Le conseil municipal des jeunes a distribué le 18 janvier des colis de produits locaux et de douceurs, sans décompte publié.",
+    "sources": [
+      {
+        "url": "https://mussig.fr/wp-content/uploads/2025/04/2025-02_bulletin_municipal.pdf#page=8",
+        "title": "Mussig’Info, mars 2025, p. 8",
+        "publisher": "Commune de Mussig",
+        "date": "2025-03",
+        "locator": "Le bulletin communal du mois de mars atteste les remises datées du 18 janvier 2025."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Grémévillers",
+    "code": "60288",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "Commune de Grémévillers",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2018,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 52,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus inscrits sur les listes électorales",
+    "note": "Les conseillers municipaux ont livré les colis de produits locaux au domicile des aînés le 15 décembre.",
+    "sources": [
+      {
+        "url": "https://www.gremevillers.fr/wp-content/uploads/2022/05/Gazette_n__23_Janvier_2019.pdf#page=16",
+        "title": "Gazette municipale no 23, janvier 2019, rubrique Le colis",
+        "publisher": "Commune de Grémévillers",
+        "date": "2019-01",
+        "locator": "Le bilan municipal atteste 52 colis effectivement livrés à domicile le 15 décembre 2018."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  }
+]

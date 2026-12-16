@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Méry-sur-Seine",
+    "code": "10233",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "CCAS de Méry-sur-Seine",
+    "title": "Colis alimentaires remis aux absents du repas des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 143,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus qui ont choisi le colis",
+    "note": "Le CCAS indique 143 colis distribués en marge du repas du 25 mars 2024. Les 49 convives ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://cities.reseaudesvilles.fr/cities/287/documents/uxtdbupmsgy0gab.pdf#page=34",
+        "title": "Bulletin municipal de Méry-sur-Seine, comptes rendus du CCAS",
+        "publisher": "Commune de Méry-sur-Seine",
+        "date": "2025",
+        "locator": "Le retour municipal donne le nombre de colis alimentaires effectivement distribués."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Méry-sur-Seine",
+    "code": "10233",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "CCAS de Méry-sur-Seine",
+    "title": "Colis gourmands remplaçant le repas des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune",
+    "note": "En février 2021, le CCAS a substitué la distribution de colis au repas des aînés. Aucun total pour cette édition ; les 167 du même bulletin concernent 2022 déjà recensé.",
+    "sources": [
+      {
+        "url": "https://cities.reseaudesvilles.fr/cities/287/documents/lozgp0jfnieeg8.pdf#page=6",
+        "title": "Bulletin municipal de Méry-sur-Seine, repas ou colis des aînés",
+        "publisher": "Commune de Méry-sur-Seine",
+        "date": "2023",
+        "locator": "Le bilan du CCAS explique que la distribution des colis gourmands a remplacé le repas en février 2021."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Razac-sur-l'Isle",
+    "code": "24350",
+    "dept": "24",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS et commune de Razac-sur-l’Isle",
+    "title": "Colis gourmands de fin d’année des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 440,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus",
+    "note": "440 colis garnis notamment de sablés à base de produits régionaux ont été remis par les élus en fin d’année.",
+    "sources": [
+      {
+        "url": "https://razacsurlisle.fr/files/2023/02/13.pdf#page=2",
+        "title": "Édition municipale nº 13, janvier 2023",
+        "publisher": "Commune de Razac-sur-l’Isle",
+        "date": "2023-01",
+        "locator": "Le bulletin confirme le contenu et le nombre de colis distribués pour la fin d’année 2022."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Razac-sur-l'Isle",
+    "code": "24350",
+    "dept": "24",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS et commune de Razac-sur-l’Isle",
+    "title": "Colis de produits locaux pour les aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus inscrits sur les listes électorales",
+    "note": "Le bulletin décrit une remise de colis par les élus, contenant notamment jus de pomme et confiture. Il ne donne pas de quantité.",
+    "sources": [
+      {
+        "url": "https://razacsurlisle.fr/files/2024/04/Bulletin-municipal-17.pdf#page=4",
+        "title": "Édition municipale nº 17, janvier 2024",
+        "publisher": "Commune de Razac-sur-l’Isle",
+        "date": "2024-01",
+        "locator": "Le bulletin de janvier 2024 relate la remise à la fin de l’année précédente et décrit les produits locaux."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Beauvoir-sur-Mer",
+    "code": "85018",
+    "dept": "85",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Beauvoir-sur-Mer",
+    "title": "Colis gourmands aux aînés, décembre 2020 à janvier 2021",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 385,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 73 ans et plus",
+    "note": "385 colis distribués en mairie ou à domicile sur toute la période de décembre 2020 à janvier 2021. Classé à l’année de clôture sans ventilation calendaire. Les repas à emporter ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/l-aluette-janvier-mars-2021-numero-159-magazine-6078106",
+        "title": "L’Aluette nº 159, janvier–mars 2021, p. 13",
+        "publisher": "Commune de Beauvoir-sur-Mer",
+        "date": "2021-01",
+        "locator": "La rétrospective distingue 385 colis gourmands sur les deux mois des 292 repas à emporter choisis."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal archivé"
+  }
+]

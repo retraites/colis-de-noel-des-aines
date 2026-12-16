@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Thaon-les-Vosges",
+    "code": "88465",
+    "dept": "88",
+    "region": "Grand Est",
+    "org": "Commune de Capavenir Vosges (aujourd’hui Thaon-les-Vosges)",
+    "title": "Valisettes gourmandes de Noël des aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 80 ans et plus de Thaon, Girmont et Oncourt",
+    "note": "Les élus de la commune nouvelle ont remis à domicile des valisettes de douceurs aux aînés des trois communes historiques. Le bulletin décompte 410 bénéficiaires, pas un nombre distinct de valisettes.",
+    "sources": [
+      {
+        "url": "https://cdn2_3.reseaudesvilles.fr/cities/296/documents/tjqlit3asy7r573.pdf#page=27",
+        "title": "Ligne Directe n°110",
+        "publisher": "Commune de Capavenir Vosges",
+        "date": "2017-01",
+        "locator": "Page 27, « Les colis de Noël distribués aux aînés »."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Coutouvre",
+    "code": "42074",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Coutouvre",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2013,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 60,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus n’ayant pas participé au repas communal",
+    "note": "Le CCAS indique 50 colis gourmands apportés à domicile pour 67 bénéficiaires et 10 en maison de retraite, soit 60 colis réellement remis.",
+    "sources": [
+      {
+        "url": "https://cdn2_4.reseaudespetitescommunes.fr/cities/784/documents/4ksqpeavr8u22xr.pdf#page=33",
+        "title": "Bulletin municipal de Coutouvre, bilan 2013",
+        "publisher": "Commune de Coutouvre",
+        "date": "2014",
+        "locator": "Page 33, bilan du CCAS et du repas des aînés."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Coutouvre",
+    "code": "42074",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Coutouvre",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés n’ayant pas participé au repas communal",
+    "note": "Les élus et le CCAS ont remis à la fin de décembre un colis gourmand aux aînés absents du repas. Le bulletin ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://cdn1_3.reseaudespetitescommunes.fr/cities/784/documents/lvcxpuz3sg96thy.pdf#page=33",
+        "title": "Bulletin municipal de Coutouvre, bilan 2014",
+        "publisher": "Commune de Coutouvre",
+        "date": "2015",
+        "locator": "Page 33, compte rendu du CCAS."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Saint-Ilpize",
+    "code": "43195",
+    "dept": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Ilpize",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune",
+    "note": "Le bulletin municipal confirme que les élus ont rendu visite aux seniors et leur ont remis des colis garnis. Total non indiqué.",
+    "sources": [
+      {
+        "url": "https://mairiest-ilpize.fr/wp-content/uploads/2024/01/BULLETIN-41.pdf#page=8",
+        "title": "Bulletin municipal n°41",
+        "publisher": "Commune de Saint-Ilpize",
+        "date": "2024-01",
+        "locator": "Page 8, retour sur la distribution de Noël."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Castelnau-de-Médoc",
+    "code": "33104",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune et CCAS de Castelnau-de-Médoc",
+    "title": "Paniers-repas du repas des aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 182,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ne pouvant pas se déplacer pour le repas communal",
+    "note": "Les élus ont distribué 182 paniers-repas aux personnes empêchées, selon le bulletin municipal. Ce nombre est distinct des quelque 200 inscriptions au repas de janvier.",
+    "sources": [
+      {
+        "url": "https://www.mairie-castelnau-medoc.fr/wp-content/uploads/2026/02/BULLETIN-MUNICIPAL_Janvier-2026_WEB.pdf#page=5",
+        "title": "Bulletin municipal, janvier 2026",
+        "publisher": "Commune de Castelnau-de-Médoc",
+        "date": "2026",
+        "locator": "Page 5, « Le repas des aînés »."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

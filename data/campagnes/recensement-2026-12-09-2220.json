@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Plonéour-Lanvern",
+    "code": "29174",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Plonéour-Lanvern",
+    "title": "Colis gourmands du CCAS",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes suivies par l’aide à domicile et le portage de repas",
+    "note": "Distribution attestée en fin d’année 2021. Le bulletin dénombre 210 colis gourmands confectionnés, distincts des 71 colis bien-être pour des résidents en établissement ; il n’isole pas le total effectivement remis pour chaque format.",
+    "sources": [
+      {
+        "url": "https://fr.scribd.com/document/717903463/Journal-municipal-de-Ploneour-Lanvern-n62",
+        "title": "Keleier n° 62, février 2022, « Colis de Noël »",
+        "publisher": "Commune de Plonéour-Lanvern",
+        "date": null,
+        "locator": "Le bulletin confirme la distribution et identifie spécifiquement le format gourmand offert à domicile."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Plonéour-Lanvern",
+    "code": "29174",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Plonéour-Lanvern",
+    "title": "Colis gourmands du CCAS",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents en établissement et personnes suivies par l’aide à domicile ou le portage des repas",
+    "note": "L’opération s’est déroulée fin 2022 ; le bulletin décrit les remises et les spécialités bretonnes. Les 250 colis confectionnés sont un volume préparé, pas décompté à la remise.",
+    "sources": [
+      {
+        "url": "https://fr.scribd.com/document/717902696/Keleier65-24p-fevrier2023-Web",
+        "title": "Keleier n° 65, février 2023, « Colis de Noël »",
+        "publisher": "Commune de Plonéour-Lanvern",
+        "date": null,
+        "locator": "Le bulletin confirme les remises et décrit des colis de spécialités gourmandes avec un plaid."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Pouldreuzic",
+    "code": "29225",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "CCAS de Pouldreuzic",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de 80 ans et plus, dont des résidents en EHPAD",
+    "note": "Le bulletin rapporte les remises des 5 et 12 décembre 2022 en salle Pierre-Jakez-Hélias aux aînés qui n’avaient pas pu assister au repas, ainsi que des remises en EHPAD. Les colis étaient principalement constitués de produits locaux. Le nombre remis n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.pouldreuzic.bzh/wp-content/uploads/2023/10/IMT-Magazine-Pouldreuzic-sept-2023-WEB.pdf#page=14",
+        "title": "Magazine de Pouldreuzic, septembre 2023, « Colis de Noël »",
+        "publisher": "Commune de Pouldreuzic",
+        "date": null,
+        "locator": "Le bilan local atteste les remises datées et le contenu local."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Malansac",
+    "code": "56123",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS et comité social, santé et seniors de Malansac",
+    "title": "Colis de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 80 ans n’ayant pas participé au repas",
+    "note": "Le bulletin indique que 104 seniors ont reçu des colis de produits locaux. Le nombre d’unités n’est pas publié séparément. Les 152 participants au repas du 3 décembre sont comptés à part.",
+    "sources": [
+      {
+        "url": "https://www.malansac.fr/wp-content/uploads/2024/03/MMAL-BULLETIN-N%C2%B0142-FEV-2024.pdf#page=6",
+        "title": "Bulletin municipal de Malansac n° 142, février 2024, « Repas des anciens et colis de Noël »",
+        "publisher": "Commune de Malansac",
+        "date": null,
+        "locator": "Le bulletin atteste la distribution et décrit le contenu, dont terrine, chocolats, confitures et madeleines."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  },
+  {
+    "city": "Moustoir-Ac",
+    "code": "56141",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "CCAS de Moustoir-Ac et conseil municipal des jeunes",
+    "title": "Colis de Noël des aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 84 ans",
+    "note": "Le bulletin 2017 revient sur les colis de Noël 2016, préparés par les jeunes et distribués avec le CCAS. Le nombre de colis n’est pas indiqué. Les 135 convives correspondent au repas annuel, distinct.",
+    "sources": [
+      {
+        "url": "https://moustoir-ac.fr/wp-content/uploads/2022/01/bulletin-2017.pdf#page=8",
+        "title": "Bulletin de Moustoir-Ac 2017, « Vie locale – CCAS »",
+        "publisher": "Commune de Moustoir-Ac",
+        "date": null,
+        "locator": "Le bulletin rétrospectif atteste les remises et précise que les colis contenaient des produits locaux."
+      }
+    ],
+    "canalRecherche": "bulletin municipal"
+  }
+]

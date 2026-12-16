@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Cussy-en-Morvan",
+    "code": "71165",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Cussy-en-Morvan",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans",
+    "note": "Les élus ont remis des colis de Noël avant les fêtes de 2024. Ils provenaient de l’épicerie du village et contenaient surtout des produits locaux. Le bulletin ne donne pas de total.",
+    "sources": [
+      {
+        "url": "https://www.cussy-en-morvan.fr/static/b43f7c7837b33d8dce408cb45b511162/cussy-bulletin-municipal--24-bd.pdf#page=23",
+        "title": "Bulletin municipal de Cussy-en-Morvan 2024",
+        "publisher": "Commune de Cussy-en-Morvan",
+        "date": "2025",
+        "locator": "Rubrique Colis de Noël : distribution effectuée par les élus et composition locale."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Cussy-en-Morvan",
+    "code": "71165",
+    "dept": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Cussy-en-Morvan",
+    "title": "Colis de Noël des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 75 ans",
+    "note": "Les élus ont distribué les colis de Noël 2022 aux aînés. Ils avaient été achetés à l’épicerie du village et étaient composés en majorité de produits locaux. Le bulletin ne donne pas de nombre.",
+    "sources": [
+      {
+        "url": "https://www.cussy-en-morvan.fr/static/c54326e1b6602102a6cae3cf5b59acde/cussy-bulletin-municipal--22.pdf#page=19",
+        "title": "Bulletin municipal de Cussy-en-Morvan 2022",
+        "publisher": "Commune de Cussy-en-Morvan",
+        "date": "2023",
+        "locator": "Rubrique Colis de Noël 2022 : distribution effectuée et composition locale."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Dampierre-sur-le-Doubs",
+    "code": "25191",
+    "dept": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Dampierre-sur-le-Doubs",
+    "title": "Paniers gourmands de fin d’année",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 45,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Dampierre-sur-le-Doubs",
+    "note": "Le 14 décembre 2024, les conseillers municipaux ont distribué 45 paniers gourmands à domicile, dans le cadre des fêtes de fin d’année.",
+    "sources": [
+      {
+        "url": "https://www.dampierre-sur-le-doubs.fr/userfiles/Comptes_rendus_du_conseil_municipal/Vivre_a_Dampierre_5.pdf#page=9",
+        "title": "Vivre à Dampierre n° 5, rétrospective 2024–2025",
+        "publisher": "Commune de Dampierre-sur-le-Doubs",
+        "date": "2026",
+        "locator": "Page 9 : quantité, date et tournée des élus à domicile."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Montbonnot-Saint-Martin",
+    "code": "38249",
+    "dept": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Montbonnot-Saint-Martin",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 289,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants inscrits de plus de 70 ans",
+    "note": "Le CCAS a remis 289 colis à la mairie fin 2024. Les boîtes de produits salés et sucrés étaient préparées par la Cave et l’Atelier Gourmand. Les chocolats offerts séparément à l’EHPAD ne sont pas inclus.",
+    "sources": [
+      {
+        "url": "https://www.montbonnot.fr/uploads/Epublication/epb_file/7e/629_977_4436_493_Bulletin-de-Montbonnot-128-ok.pdf#page=8",
+        "title": "Montbonnot-Saint-Martin n° 128, janvier 2025",
+        "publisher": "Commune de Montbonnot-Saint-Martin",
+        "date": "2025-01",
+        "locator": "Page 8 : bilan des remises en mairie, quantité et composition."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal"
+  },
+  {
+    "city": "Miglos",
+    "code": "09192",
+    "dept": "09",
+    "region": "Occitanie",
+    "org": "Commune de Miglos",
+    "title": "Colis garnis de Noël remis après les fêtes",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de 70 ans et plus",
+    "note": "Début janvier 2023, une élue a porté à domicile des colis de Noël composés de produits locaux et de friandises dans les cinq villages de la commune. Le nombre remis n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2023/01/10/la-tradition-du-colis-de-noel-demeure-10915221.php",
+        "title": "La tradition du colis de Noël demeure",
+        "publisher": "La Dépêche du Midi",
+        "date": "2023-01-10",
+        "locator": "Le reportage de janvier mentionne les remises effectuées après les fêtes et les denrées."
+      }
+    ],
+    "canalRecherche": "Presse locale"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Morillon",
+    "code": "74190",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Morillon (Haute-Savoie)",
+    "title": "Paniers garnis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 62 ans et plus",
+    "note": "Le bulletin municipal indique qu’au moins 200 paniers garnis de foie gras, chutney, papillotes et autres mets ont agrémenté les fêtes de 2020. Les élus sont allés à la rencontre des bénéficiaires. Le total exact n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.mairie-morillon.com/app/uploads/2022/03/Bulletin-municipal-Morillon-2021.pdf#page=7",
+        "title": "Bulletin municipal de Morillon 2021, Vivre à Morillon",
+        "publisher": "Commune de Morillon",
+        "date": "2021",
+        "locator": "Rubrique sur le remplacement du repas de 2020, paniers garnis remis lors des visites."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Gaja-et-Villedieu",
+    "code": "11158",
+    "dept": "11",
+    "region": "Occitanie",
+    "org": "Commune de Gaja-et-Villedieu",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 52,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 65 ans et plus",
+    "note": "Les élus ont remis 52 colis mêlant chocolats, vin local et bougie. La première remise a eu lieu en mairie.",
+    "sources": [
+      {
+        "url": "https://www.ladepeche.fr/2024/12/25/des-colis-pour-les-aines-de-gaja-et-villedieu-12412379.php",
+        "title": "Des colis pour les aînés de Gaja-et-Villedieu",
+        "publisher": "La Dépêche du Midi",
+        "date": "2024-12-25",
+        "locator": "Le compte rendu confirme les remises par les élus, le total et le contenu du colis."
+      }
+    ],
+    "canalRecherche": "presse"
+  },
+  {
+    "city": "Cuffies",
+    "code": "02245",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "CCAS et élus de Cuffies",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 65 ans inscrits et absents du repas des anciens",
+    "note": "Remise des sacs de gourmandises du 18 au 22 novembre 2024. Le total n’est pas indiqué.",
+    "sources": [
+      {
+        "url": "https://www.cuffies.fr/wp-content/uploads/2025/06/Le-Cufficien-n%C2%B0151.pdf#page=4",
+        "title": "Le Cufficien n°151, mars-avril 2025",
+        "publisher": "Commune de Cuffies",
+        "date": "2025",
+        "locator": "Le bilan municipal des actions de 2024 décrit les remises de novembre et leur contenu gourmand."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Asnières-sur-Oise",
+    "code": "95026",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "CCAS d’Asnières-sur-Oise",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 250,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés d’Asnières-sur-Oise",
+    "note": "Le CCAS a distribué 250 colis gourmands les 8 et 9 décembre, à Asnières et à Baillon.",
+    "sources": [
+      {
+        "url": "https://ville-asnieres-sur-oise.fr/sites/asnieres-sur-oise/files/document/Trait-union-janvier-2018.pdf#page=7",
+        "title": "Le Trait d’Union n°95, janvier 2018",
+        "publisher": "Commune d’Asnières-sur-Oise",
+        "date": "2018",
+        "locator": "Bilan municipal des deux journées de remise de décembre 2017."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  },
+  {
+    "city": "Donges",
+    "code": "44052",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Donges",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 376,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 73 ans et plus n’assistant pas au repas",
+    "note": "Le bilan confirme 376 colis distribués par le CCAS, distincts des 261 convives du repas. Le bulletin d’automne annonçait ces colis gourmands les 28 et 29 novembre.",
+    "sources": [
+      {
+        "url": "https://ville-donges.fr/wp-content/uploads/2025/01/ActuDonges_Mag18_web.pdf#page=2",
+        "title": "Actu’Donges n°18, bilan des fêtes",
+        "publisher": "Ville de Donges",
+        "date": "2025",
+        "locator": "Total des colis remis dans le bulletin n°18 ; leur caractère gourmand est précisé dans le n°17, page 17."
+      }
+    ],
+    "canalRecherche": "bulletin"
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Sarzeau",
+    "code": "56240",
+    "dept": "56",
+    "region": "Bretagne",
+    "org": "Commune et CCAS de Sarzeau",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 900,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes de plus de 75 ans inscrites au CCAS.",
+    "note": "Le magazine municipal relate la livraison de plus de 900 colis de produits locaux à domicile et en EHPAD en décembre 2020. L’alternative proposée aux aînés était un don à une association. 900 est un seuil, pas un total exact.",
+    "sources": [
+      {
+        "url": "https://fr.readkong.com/page/sarzeau-solidaire-et-investie-112n-3014523",
+        "title": "Sarzeau, solidaire et investie, bulletin municipal n°112",
+        "publisher": "Commune de Sarzeau",
+        "date": null,
+        "locator": "Le magazine municipal relate la livraison de plus de 900 colis de produits locaux à domicile et en EHPAD en décembre 2020. L’alternative proposée aux aînés était un don à une association. 900 est un seuil, pas un total exact."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu (copie indexée)"
+  },
+  {
+    "city": "Cagny",
+    "code": "14119",
+    "dept": "14",
+    "region": "Normandie",
+    "org": "Commune de Cagny",
+    "title": "Colis gourmands des aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune concernés par le repas remplacé.",
+    "note": "Le bilan de la commune rapporte que 330 seniors sont venus retirer un panier gourmand fin mars 2022. Le chiffre porte sur les seniors. Les boîtes de macarons distribuées séparément en EHPAD ne sont pas incluses.",
+    "sources": [
+      {
+        "url": "https://www.cagny.fr/mairie/nos-engagements/realisations-et-actions-municipales",
+        "title": "Réalisations et actions municipales, bilan 2022",
+        "publisher": "Commune de Cagny",
+        "date": null,
+        "locator": "Le bilan de la commune rapporte que 330 seniors sont venus retirer un panier gourmand fin mars 2022. Le chiffre porte sur les seniors. Les boîtes de macarons distribuées séparément en EHPAD ne sont pas incluses."
+      }
+    ],
+    "canalRecherche": "Bilan municipal relu"
+  },
+  {
+    "city": "Avermes",
+    "code": "03013",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS d’Avermes",
+    "title": "Colis gourmands livrés aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans n’ayant pas participé au repas communal.",
+    "note": "Le bulletin municipal de janvier 2026 relate qu’en fin d’année 2025, les membres du CCAS ont remis à domicile un colis gourmand aux aînés de plus de 80 ans qui n’ont pas pu assister au repas. Les quelque 200 convives ne sont pas un nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.avermes.fr/images/MAIRIE%20AVERMES%20-%20BM%20Janvier%202026-20p.pdf#page=5",
+        "title": "Avermes Ensemble, janvier 2026, événements passés",
+        "publisher": "Commune d’Avermes",
+        "date": null,
+        "locator": "Le bulletin confirme la remise effective à domicile."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Le Subdray",
+    "code": "18255",
+    "dept": "18",
+    "region": "Centre-Val de Loire",
+    "org": "Commune et CCAS du Subdray",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 116,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 65 ans.",
+    "note": "Le bulletin municipal de janvier 2024 revient sur la fête du 2 décembre 2023 et établit un bilan de 116 colis gourmands distribués sur la commune. La soixantaine d’habitants réunis à la salle de la Grange désigne l’assistance au spectacle, pas le total des colis.",
+    "sources": [
+      {
+        "url": "https://files.appli-intramuros.com/files/news/attachments/1193/2024124173119467869_vite-dit-janvier-2024.pdf#page=4",
+        "title": "Vite dit, janvier 2024, Noël des aînés",
+        "publisher": "Commune du Subdray",
+        "date": null,
+        "locator": "Le bulletin municipal indique 116 colis effectivement distribués."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  },
+  {
+    "city": "Villerupt",
+    "code": "54580",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "CCAS de Villerupt",
+    "title": "Paniers gourmands de Noël des aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 658,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de Villerupt bénéficiaires du dispositif du CCAS.",
+    "note": "Le bulletin municipal de décembre 2023 relate deux jours de distribution et comptabilise 658 colis gourmands remis les 18 et 19 décembre. Le repas des aînés est une opération distincte.",
+    "sources": [
+      {
+        "url": "https://www.mairie-villerupt.fr/UserFiles/File/mosa-52.pdf#page=12",
+        "title": "Mosaïque n°52, décembre 2023, solidarité et santé",
+        "publisher": "Ville de Villerupt",
+        "date": null,
+        "locator": "Le bilan du CCAS indique le nombre de paniers effectivement offerts les 18 et 19 décembre."
+      }
+    ],
+    "canalRecherche": "Bulletin municipal relu"
+  }
+]
