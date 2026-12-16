@@ -38,6 +38,29 @@ await build({
   },
 });
 if (!rendu) {
+  // La recherche et les réservations ne dépendent ni du registre ni des outils
+  // de suivi. Réutiliser leur JSX dans un seul module autonome pour le navigateur.
+  await build({
+    configFile:false, root:dossier, base:"./", envFile:false, publicDir:false,
+    css:{postcss:{plugins:[]}},
+    define:{__PANIER_AUTONOME__:"true"},
+    resolve:{alias:[
+      {find:"panier-local/jsx-runtime",replacement:resolve(dossier,"jsx-runtime.mjs")},
+      {find:"react/jsx-runtime",replacement:"preact/jsx-runtime"},
+      {find:/^react$/,replacement:"preact/compat"},
+    ]},
+    oxc:{jsx:{runtime:"automatic",importSource:"panier-local"}},
+    plugins:[{
+      name:"styles-des-missions-deja-publies",
+      enforce:"pre",
+      resolveId(id){if(id.endsWith(".css"))return "\0styles-integres"},
+      load(id){if(id==="\0styles-integres")return "export {}"},
+    }],
+    build:{manifest:".vite/participation.json",modulePreload:false,target:"es2022",
+      outDir:sortie, emptyOutDir:false,
+      rollupOptions:{preserveEntrySignatures:"strict",input:resolve(dossier,"participer.tsx")}
+    }
+  });
   await mkdir(sortie, { recursive: true });
   const html = await readFile(resolve(sortie, "index.html"), "utf8");
   for (const [page, titre] of Object.entries(pages)) {

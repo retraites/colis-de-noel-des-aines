@@ -78,6 +78,13 @@ function recherche(){
 async function demarrer(){
  let suivis=false;
  try{suivis=!!localStorage.getItem("panier-public:alertes:v1:"+new URL("./",location.href).pathname)}catch{}
+ if(page==="missions" && !suivis){
+   try {
+     const interfaceMissions=await import("__PARTICIPATION__");
+     interfaceMissions.activer();
+   } catch {return application()}
+   neige();ancre();return;
+ }
  if(detail && query.size){
    const chargement=racine.querySelector("[data-attente]");
    if(chargement){chargement.setAttribute("role","status");chargement.textContent="Ouverture du dossier…"}

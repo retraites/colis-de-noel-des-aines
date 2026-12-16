@@ -15,10 +15,11 @@
     "test": "node --test tests/*.test.mjs && npm run build && node portable/verifier.mjs"
   },
   "dependencies": {
+    "leaflet": "1.9.4",
+    "lucide-react": "1.31.0",
+    "preact": "10.29.8",
     "react": "19.2.6",
     "react-dom": "19.2.6",
-    "lucide-react": "1.31.0",
-    "leaflet": "1.9.4",
     "supercluster": "8.0.1"
   },
   "devDependencies": {

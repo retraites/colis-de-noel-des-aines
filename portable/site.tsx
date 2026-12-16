@@ -2,7 +2,7 @@ import { Header, Footer } from "../interface/entete";
 import { SuiviProvider } from "../interface/alertes";
 import Introuvable from "../app/not-found";
 
-type Apercu={total:number;pieces:import("./missions").Mission[]};
+type Apercu={total:number;annees:number[];pieces:import("./missions").Mission[]};
 async function contenu(page: string, query: URLSearchParams, apercu?:Apercu) {
   const champs = Object.fromEntries(query);
   const props = { searchParams: Promise.resolve(champs) };
@@ -19,7 +19,7 @@ async function contenu(page: string, query: URLSearchParams, apercu?:Apercu) {
     case "missions": {
       const {default:Missions} = await import("./missions");
       const donnees=typeof document==="undefined" ? "" : document.getElementById("missions-initiales")?.textContent;
-      return <Missions apercu={apercu ?? (donnees ? JSON.parse(donnees) : undefined)} />;
+      return <div id="missions-actives"><Missions apercu={apercu ?? (donnees ? JSON.parse(donnees) : undefined)} /></div>;
     }
     case "relecture": {
       const [a,b]=await Promise.all([import("./relecture"),import("./acces")]);
