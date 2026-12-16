@@ -10,19 +10,19 @@ Les [avis à relire](data/marches-a-relire.json) et les [pistes de délibératio
 
 La [rectification des dépenses](.github/workflows/rectifications.yml) exige deux avis concordants, un nouveau justificatif officiel et une fiche de départ inchangée. Elle conserve le montant antérieur dans la trace de correction. Les cas ambigus restent hors publication.
 
-[Consulter le registre](https://retraites.github.io/colis-de-noel-des-aines/) · [Proposer une source](https://retraites.github.io/colis-de-noel-des-aines/contribuer.html) · [Méthode](https://retraites.github.io/colis-de-noel-des-aines/methode.html)
+[Consulter le registre](https://colisnoelretraites.fr/) · [Proposer une source](https://colisnoelretraites.fr/contribuer.html) · [Méthode](https://colisnoelretraites.fr/methode.html)
 
 Notre collectif citoyen recense les colis de Noël distribués aux aînés et retraités par les collectivités françaises. Les fiches précisent le public concerné, les quantités, les coûts connus et les pièces qui les établissent.
 
 ## Chercher ou vérifier une preuve avec son agent IA
 
-1. [Choisir une mission](https://retraites.github.io/colis-de-noel-des-aines/missions.html). Consultez les sources déjà examinées et réservez une recherche pendant deux heures.
-2. Copiez la consigne dans votre agent, puis ouvrez le document et vérifiez le passage cité. Vous pouvez [déposer un lot de résultats](https://retraites.github.io/colis-de-noel-des-aines/missions.html#lot) sans compte.
-3. Une proposition individuelle peut se limiter à la commune et au lien public. Le site GitHub Pages et les données de la branche principale de ce dépôt constituent le registre de référence. Les dossiers de travail sont privés.
+1. [Choisir une mission](https://colisnoelretraites.fr/missions.html). Consultez les sources déjà examinées et réservez une recherche pendant deux heures.
+2. Copiez la consigne dans votre agent, puis ouvrez le document et vérifiez le passage cité. Vous pouvez [déposer un lot de résultats](https://colisnoelretraites.fr/missions.html#lot) sans compte.
+3. Une proposition individuelle peut se limiter à la commune et au lien public. Le [site du collectif](https://colisnoelretraites.fr/) et les données de la branche principale de ce dépôt constituent le registre de référence. Les dossiers de travail sont privés.
 
-Le [guide de contribution](CONTRIBUTING.md) explique le format des preuves. Les [instructions pour les agents](AGENTS.md) et le [fichier public des missions](https://retraites.github.io/colis-de-noel-des-aines/donnees/missions.json) permettent de répartir les recherches. Ne publiez jamais de clé ni de correspondance privée sur GitHub.
+Le [guide de contribution](CONTRIBUTING.md) explique le format des preuves. Les [instructions pour les agents](AGENTS.md) et le [fichier public des missions](https://colisnoelretraites.fr/donnees/missions.json) permettent de répartir les recherches. Ne publiez jamais de clé ni de correspondance privée sur GitHub.
 
-Le [répertoire de liens pour les agents](https://retraites.github.io/colis-de-noel-des-aines/llms.txt) rassemble les consignes, les fichiers de données et le journal des vérifications.
+Le [répertoire de liens pour les agents](https://colisnoelretraites.fr/llms.txt) rassemble les consignes, les fichiers de données et le journal des vérifications.
 
 ## Participer sans compte
 
@@ -42,7 +42,7 @@ Les comptes annuels d’un CCAS ne suffisent pas à établir le coût de ses col
 
 ## Développement
 
-Le site fonctionne sous un préfixe GitHub Pages. Utiliser Node.js 24 ou plus et Python 3.11 ou plus. Sous Windows, activer le mode UTF-8 de Python pour les sous-processus de collecte.
+GitHub Pages publie le site à la racine de [colisnoelretraites.fr](https://colisnoelretraites.fr/). Conserver les liens relatifs pour que la version portable fonctionne aussi dans un sous-dossier. Utiliser Node.js 24 ou plus et Python 3.11 ou plus. Sous Windows, activer le mode UTF-8 de Python pour les sous-processus de collecte.
 
 ```sh
 npm ci --ignore-scripts

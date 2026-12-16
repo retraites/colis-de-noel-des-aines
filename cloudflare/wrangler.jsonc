@@ -9,7 +9,8 @@
     "enabled": false
   },
   "vars": {
-    "ORIGINE": "https://retraites.github.io"
+    "ORIGINE": "https://colisnoelretraites.fr",
+    "ORIGINE_TRANSITOIRE": "https://retraites.github.io"
   },
   "build": {
     "command": "node preparer.mjs"

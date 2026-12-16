@@ -1,5 +1,6 @@
 import { cleAutomate, cleEdition } from "./automate.mjs";
 import { chercherReference } from "./references.mjs";
+import { transition } from "./origines.mjs";
 import { urlPublique } from "./.gen/lib/source-publique.mts";
 import fiches from "./.gen/fiches.json" with { type: "json" };
 
@@ -32,22 +33,22 @@ function sourceSure(source) {
   } catch { return ""; }
 }
 
-async function valider(d) {
+async function valider(d,secours) {
   if (!exact(d,["code","annee","fiche","centimes","taxe","source","page"])) return null;
   const {code,annee,fiche,centimes,taxe,page}=d;
   if (typeof code!=="string" || !/^(?:[0-9]{5}|2[AB][0-9]{3})$/.test(code) ||
       !Number.isInteger(annee) || typeof fiche!=="string" || /^(?:boamp|decp)-/.test(fiche) ||
       !Number.isInteger(centimes) || centimes<100 || centimes>50_000_000 ||
       ![null,"HT","TTC"].includes(taxe) || !Number.isInteger(page) || page<1 || page>150) return null;
-  const cible = Object.hasOwn(fiches,fiche) ? fiches[fiche] : await chercherReference(fiche);
+  const cible = Object.hasOwn(fiches,fiche) ? fiches[fiche] : await chercherReference(fiche,secours);
   if (!cible || cible.year!==annee || cible.code!==code) return null;
   const source=sourceSure(d.source);
   return source ? {code,annee,fiche,centimes,taxe,source,page} : null;
 }
 
-async function approuver(db,p) {
+async function approuver(db,p,secours) {
   if (!exact(p,["id","depense"]) || !uuid(p.id)) return echec(400,"Dossier non conforme.");
-  const d=await valider(p.depense);
+  const d=await valider(p.depense,secours);
   if (!d) return echec(400,"Mesure non conforme ou référence inconnue.");
   const {code,annee,fiche,centimes,taxe,source,page}=d;
   const brut=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(JSON.stringify(d)));
@@ -159,7 +160,7 @@ export async function edition(request,env,lire) {
     if (erreur) return echec(erreur,"Demande illisible ou trop volumineuse.");
     if (publication) return await terminer(env.DB,contenu);
     if (contenu && Object.hasOwn(contenu,"retrait")) return await retirer(env.DB,contenu);
-    return await approuver(env.DB,contenu);
+    return await approuver(env.DB,contenu,transition(env));
   } catch {
     return echec(503,"Synchronisation momentanément indisponible.");
   }

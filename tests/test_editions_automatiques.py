@@ -6,7 +6,7 @@ import unittest
 from contextlib import redirect_stderr, redirect_stdout
 from copy import deepcopy
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import MagicMock, call, patch
 from uuid import uuid4
 
 from scripts import editions_automatiques as edition
@@ -35,6 +35,7 @@ class EditionsTest(unittest.TestCase):
         securite = patch.object(edition, "HTTPSConnection", side_effect=AssertionError("Réseau interdit"))
         securite.start()
         self.addCleanup(securite.stop)
+        self.actif = self.enterContext(patch.object(edition.pages, "site_actif", return_value=edition.SITE))
 
     def proposer(self, **champs):
         ref = str(uuid4())
@@ -42,10 +43,12 @@ class EditionsTest(unittest.TestCase):
         return ref
 
     def requete(self, hote, chemin, *, cle=None, donnees=None):
-        if hote == edition.SITE:
+        if hote in (edition.SITE, edition.pages.ANCIEN_SITE):
             self.assertIsNone(cle)
             self.assertIsNone(donnees)
-            self.assertEqual(chemin, "/colis-de-noel-des-aines/donnees/campagnes.json")
+            self.assertEqual(hote, self.actif.return_value)
+            prefixe = "/" if hote == "colisnoelretraites.fr" else "/colis-de-noel-des-aines/"
+            self.assertEqual(chemin, prefixe + "donnees/campagnes.json")
             self.consultations += 1
             return self.site
         self.assertEqual(hote, "colis-contributions.collectif-colis-aines.workers.dev")
@@ -208,6 +211,57 @@ class EditionsTest(unittest.TestCase):
         self.assertEqual(self.preparer(), (0, True))
         self.assertFalse(self.accuses)
         self.assertFalse(self.dossier.exists())
+
+    def test_ancien_site_seulement_avant_la_bascule(self):
+        self.actif.return_value = "retraites.github.io"
+        ref = self.proposer()
+        self.fiche.update(amount=100.01, amountKind="depense", tax="TTC")
+        self.site = [self.fiche]
+        self.assertEqual(self.preparer(), (0,False))
+        self.assertEqual(self.accuses, {ref:"publie"})
+        self.actif.assert_called_once_with()
+
+    @patch.object(edition, "HTTPSConnection")
+    def test_seule_la_bascule_exacte_du_catalogue_est_admise_sans_cle(self, ouvrir):
+        ancien, chemin = "retraites.github.io", "/colis-de-noel-des-aines/donnees/campagnes.json"
+        cible = "https://colisnoelretraites.fr/donnees/campagnes.json"
+        for statut in (200, 302, 404):
+            ouvrir.reset_mock()
+            a, b = MagicMock(), MagicMock()
+            ouvrir.side_effect = [a,b]
+            premiere = a.getresponse.return_value.__enter__.return_value
+            premiere.status = 301
+            premiere.getheader.return_value = cible
+            seconde = b.getresponse.return_value.__enter__.return_value
+            seconde.status = statut
+            seconde.getheader.return_value = cible
+            seconde.read.return_value = b"[]"
+            if statut == 200:
+                self.assertEqual(edition._requete(ancien, chemin), [])
+            else:
+                with self.assertRaises(ValueError):
+                    edition._requete(ancien, chemin)
+            self.assertEqual(ouvrir.call_args_list, [call(ancien,timeout=30),call("colisnoelretraites.fr",timeout=30)])
+            self.assertEqual(b.request.call_args.args, ("GET","/donnees/campagnes.json"))
+            for c in (a,b):
+                self.assertNotIn("Authorization", c.request.call_args.kwargs["headers"])
+                c.close.assert_called_once()
+        for url in (cible + "?cle=1", cible.replace("https:", "http:"), cible.replace(".fr/", ".fr.tiers.fr/"),
+                    cible.replace("campagnes", "autre")):
+            a = MagicMock()
+            ouvrir.side_effect = [a]
+            reponse = a.getresponse.return_value.__enter__.return_value
+            reponse.status = 302
+            reponse.getheader.return_value = url
+            with self.assertRaises(ValueError):
+                edition._requete(ancien, chemin)
+        ouvrir.reset_mock()
+        for hote, fichier in ((ancien,edition.CATALOGUE), (edition.SITE, chemin), ("tiers.fr", edition.CATALOGUE)):
+            with self.assertRaises(ValueError):
+                edition._requete(hote, fichier)
+        with self.assertRaises(ValueError):
+            edition._requete(ancien, chemin, cle=self.cle)
+        ouvrir.assert_not_called()
 
     def test_conflits_et_ajout_independant(self):
         a = self.proposer()

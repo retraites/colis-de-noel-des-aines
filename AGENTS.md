@@ -4,7 +4,7 @@ Le collectif recense les colis alimentaires de Noël des aînés. Préparer une 
 
 ## Choisir une mission
 
-- Ouvrir [les missions](https://retraites.github.io/colis-de-noel-des-aines/missions.html). Le fichier public [donnees/missions.json](https://retraites.github.io/colis-de-noel-des-aines/donnees/missions.json) contient `version: 1` et un tableau `missions`. La réservation éventuelle se fait sur la page. L’export présente les pistes de l’édition, sans indiquer les réservations en cours.
+- Ouvrir [les missions](https://colisnoelretraites.fr/missions.html). Le fichier public [donnees/missions.json](https://colisnoelretraites.fr/donnees/missions.json) contient `version: 1` et un tableau `missions`. La réservation éventuelle se fait sur la page. L’export présente les pistes de l’édition, sans indiquer les réservations en cours.
 - En local, exécuter depuis la racine avec Node.js 24 ou plus récent. La lecture ne requiert ni installation ni clé.
 
 ```sh
@@ -29,4 +29,4 @@ Le dernier exemple utilise une adresse fictive à remplacer par le justificatif.
 
 ## Restituer
 
-Présenter à l’utilisateur un tableau JSON de propositions selon [le guide de contribution](CONTRIBUTING.md). Chaque ligne doit apporter une information nouvelle. Garder les notes de recherche hors des fichiers publiés. Ne déposer ni proposition, ni issue, ni modification du registre automatiquement. La chaîne de relecture privée du collectif est seule chargée d’examiner les contributions et de préparer une proposition de mise à jour. Le registre de référence est celui de retraites/colis-de-noel-des-aines sur GitHub Pages.
+Présenter à l’utilisateur un tableau JSON de propositions selon [le guide de contribution](CONTRIBUTING.md). Chaque ligne doit apporter une information nouvelle. Garder les notes de recherche hors des fichiers publiés. Ne déposer ni proposition, ni issue, ni modification du registre automatiquement. La chaîne de relecture privée du collectif est seule chargée d’examiner les contributions et de préparer une proposition de mise à jour. Consulter le [registre de référence](https://colisnoelretraites.fr/) et la branche principale du dépôt `retraites/colis-de-noel-des-aines`.

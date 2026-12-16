@@ -9,6 +9,9 @@ import subprocess
 import time
 
 DEPOT = "retraites/colis-de-noel-des-aines"
+SITE = "colisnoelretraites.fr"
+ANCIEN_SITE = "retraites.github.io"
+RACINES = {SITE: "/", ANCIEN_SITE: "/colis-de-noel-des-aines/"}
 REPRISE = "Rattrapage Pages "
 DELAI = 15 * 60
 
@@ -19,13 +22,51 @@ def api(route):
     return json.loads(r.stdout)
 
 
-def lire(sha):
-    # Aucun en-tête d'authentification sur le site. Ne pas suivre les redirections.
-    connexion = HTTPSConnection("retraites.github.io", timeout=12)
+def bascule(reponse, fichier="", controle=""):
+    """Reconnaître le même chemin à la racine, sans suivre de valeur reçue."""
+    cible = "https://" + SITE + "/" + fichier
+    admises = {cible, cible + controle}
+    if not fichier:
+        admises.update((cible[:-1], cible[:-1] + controle))
+    return reponse.status in (301, 302, 307, 308) and reponse.getheader("Location") in admises
+
+
+def site_actif():
+    """GitHub Pages redirige l'ancienne racine à l'activation du domaine."""
+    controle = "?controle=" + secrets.token_hex(8)
+    connexion = HTTPSConnection(ANCIEN_SITE, timeout=12)
     try:
-        chemin = f"/colis-de-noel-des-aines/revision-{sha}.json?controle={secrets.token_hex(8)}"
+        connexion.request("HEAD", RACINES[ANCIEN_SITE] + controle, headers={"Cache-Control": "no-cache"})
+        rep = connexion.getresponse()
+        if rep.status == 200:
+            return ANCIEN_SITE
+        if rep.status in (404, 410):
+            return SITE
+        # Aucune URL reçue ne devient une destination de requête. Seule
+        # la racine HTTPS attendue, avec ou sans notre sonde, signale la bascule.
+        if bascule(rep, controle=controle):
+            return SITE
+        raise RuntimeError(f"Adresse de publication Pages non vérifiable (HTTP {rep.status}).")
+    finally:
+        connexion.close()
+
+
+def lire(sha):
+    # Aucun en-tête d'authentification sur le site.
+    if not re.fullmatch("[0-9a-f]{40}", sha):
+        raise ValueError("Révision invalide.")
+    return _marqueur(site_actif(), f"revision-{sha}.json", sha)
+
+
+def _marqueur(site, fichier, sha):
+    controle = "?controle=" + secrets.token_hex(8)
+    chemin = RACINES[site] + fichier + controle
+    connexion = HTTPSConnection(site, timeout=12)
+    try:
         connexion.request("GET", chemin, headers={"Cache-Control": "no-cache", "Accept": "application/json"})
         rep = connexion.getresponse()
+        if site == ANCIEN_SITE and bascule(rep, fichier, controle):
+            return _marqueur(SITE, fichier, sha)
         if rep.status == 404:
             return False
         if rep.status != 200:
