@@ -31,6 +31,14 @@ const flocons = Array.from({ length: 36 }, (_, i) => {
 
 export function Neige() {
   const [active, activer] = useState<boolean | null>(null);
+  const [large, definirLarge] = useState(false);
+  useEffect(()=>{
+    const largeur = matchMedia("(min-width: 701px)");
+    const appliquer = () => definirLarge(largeur.matches);
+    appliquer();
+    largeur.addEventListener("change", appliquer);
+    return () => largeur.removeEventListener("change", appliquer);
+  },[]);
 
   useEffect(() => {
     try { activer(localStorage.getItem(cle) !== "off"); }
@@ -57,7 +65,7 @@ export function Neige() {
         <Snowflake size={20} aria-hidden="true" />
       </button>
       {active && createPortal(
-        <div className="chute-neige" aria-hidden="true">{flocons}</div>,
+        <div className="chute-neige" aria-hidden="true">{large&&flocons}</div>,
         document.body,
       )}
     </>
