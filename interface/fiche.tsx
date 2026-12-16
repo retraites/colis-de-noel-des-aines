@@ -36,6 +36,7 @@ import type { Campaign, Market, RecordBase } from "../lib/catalogue";
 import { Partage } from "./partage";
 import { ActionsCommune } from "./alertes";
 import { panierSenior } from "../lib/seniors.mjs";
+import { depenseParHabitant65, habitants65 } from "../lib/population-seniors.mjs";
 function fact(value: string, label: string, detail: string) {
   return (
     <div className="fact" key={label}>
@@ -63,6 +64,7 @@ export function Fiche({
     detail = fieldLabel(r.stage, stages),
     unit = !market ? unitInfo(c) : null;
   const href = r.code ? townLink(r.code) : null;
+  const ratio = market ? null : depenseParHabitant65(c);
   return (
     <main className="wrap sub-main" id="contenu">
       <div className="crumbs">
@@ -151,6 +153,14 @@ export function Fiche({
                 </>
               )}
             </div>
+            {ratio && (
+              <p>
+                La dépense de cette campagne représente <strong>{ratio} par habitant de 65 ans ou plus</strong>.
+                {" "}Le calcul inclut les {num(Math.round(habitants65(r.code, r.city)!))} habitants de cette tranche
+                d’âge recensés en 2023, y compris ceux qui n’ont pas reçu de colis.
+                {" "}<a href="/methode#population-65-plus">Source Insee et méthode de calcul</a>
+              </p>
+            )}
             {!market && !!c.tarifs?.length && (
               <div className="fiche-tarifs">
                 <h3>Montants par format</h3>

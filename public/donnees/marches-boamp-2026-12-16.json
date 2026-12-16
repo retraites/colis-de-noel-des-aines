@@ -1,0 +1,349 @@
+{
+  "releve": "2026-12-16T16:45:24+00:00",
+  "source": "DILA · BOAMP",
+  "documentation": "https://www.boamp.fr/pages/donnees-ouvertes-et-api/",
+  "borne_precedente": "2026-12-07",
+  "jusquau": "2026-12-16",
+  "traitement_dila": "2026-12-15T20:14:43.001000+00:00",
+  "derniere_date_observee": "2026-12-16",
+  "sources": {
+    "meta.json": {
+      "url": "https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/boamp",
+      "sha256": "0bd7d64ab79b90dcb76c4b67f660e155e3c888c904799ba83914904be8875292"
+    },
+    "max.json": {
+      "url": "https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/boamp/records?order_by=dateparution%20desc&limit=1&select=idweb,objet,dateparution",
+      "sha256": "0924ed8ebebaa9551cb2c5ac7ba36bd693311990fade69a18fb5ef16d326d94b"
+    },
+    "annuel.json": {
+      "url": "https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/boamp/exports/json?where=(search(objet%2C%22colis%22)%20OR%20search(objet%2C%22paniers%22)%20OR%20search(objet%2C%22panier%22)%20OR%20search(objet%2C%22coffret%22)%20OR%20search(objet%2C%22coffrets%22)%20OR%20search(objet%2C%22corbeille%22)%20OR%20search(objet%2C%22corbeilles%22)%20OR%20search(objet%2C%22ballotin%22)%20OR%20search(objet%2C%22ballotins%22)%20OR%20search(objet%2C%22cabas%22))%20AND%20dateparution%20%3E%3D%20date%272026-01-01%27%20AND%20dateparution%20%3C%3D%20date%272026-12-16%27&select=idweb%2Cobjet%2Cnomacheteur%2Cdateparution%2Ccode_departement%2Ctitulaire%2Cnature_libelle%2Csousnature_libelle%2Cannonce_lie%2Cannonces_anterieures%2Curl_avis%2Ccontractfolderid%2Cdonnees&limit=-1",
+      "sha256": "cf8ed2cf3987c6be2921de1649298a199597d2d24f3946b67ed221b3cab01cf9"
+    },
+    "decembre.json": {
+      "url": "https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/boamp/exports/json?where=dateparution%20%3E%3D%20date%272026-12-01%27%20AND%20dateparution%20%3C%3D%20date%272026-12-16%27&select=idweb%2Cobjet%2Cnomacheteur%2Cdateparution%2Ccode_departement%2Ctitulaire%2Cnature_libelle%2Csousnature_libelle%2Cannonce_lie%2Cannonces_anterieures%2Curl_avis%2Ccontractfolderid&limit=-1",
+      "sha256": "39e96738c337a85f949795cd8269dbadbe3d8da9d167d3d1325ddfb26b8cddd1"
+    },
+    "historique.json": {
+      "url": "https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/boamp/exports/json?where=(search(objet%2C%22colis%22)%20OR%20search(objet%2C%22paniers%22)%20OR%20search(objet%2C%22panier%22)%20OR%20search(objet%2C%22coffret%22)%20OR%20search(objet%2C%22coffrets%22)%20OR%20search(objet%2C%22corbeille%22)%20OR%20search(objet%2C%22corbeilles%22)%20OR%20search(objet%2C%22ballotin%22)%20OR%20search(objet%2C%22ballotins%22)%20OR%20search(objet%2C%22cabas%22))%20AND%20dateparution%20%3E%3D%20date%272008-01-01%27%20AND%20dateparution%20%3C%3D%20date%272026-12-16%27&select=idweb%2Cobjet%2Cnomacheteur%2Cdateparution%2Ccode_departement%2Ctitulaire%2Cnature_libelle%2Csousnature_libelle%2Cannonce_lie%2Cannonces_anterieures%2Curl_avis%2Ccontractfolderid&limit=-1",
+      "sha256": "55939d5749992dd0a02bdb217a25f434a59451c12a01303157a7f8bd2b4edd89"
+    },
+    "avant.json": {
+      "url": "https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/boamp/exports/json?where=%28search%28objet%2C%22colis%22%29+OR+search%28objet%2C%22paniers%22%29+OR+search%28objet%2C%22panier%22%29+OR+search%28objet%2C%22coffret%22%29+OR+search%28objet%2C%22coffrets%22%29+OR+search%28objet%2C%22corbeille%22%29+OR+search%28objet%2C%22corbeilles%22%29+OR+search%28objet%2C%22ballotin%22%29+OR+search%28objet%2C%22ballotins%22%29+OR+search%28objet%2C%22cabas%22%29%29+AND+dateparution+%3E%3D+date%272026-01-01%27+AND+dateparution+%3C%3D+date%272026-12-07%27&select=idweb%2Cobjet%2Cnomacheteur%2Cdateparution%2Ccode_departement%2Cnature_libelle%2Curl_avis%2Cdonnees&limit=-1",
+      "sha256": "b49dd445a99a1ad6a98c771106728ed66408799c01d6c718a058b41f78538f1e"
+    },
+    "integral.json": {
+      "url": "https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/boamp/exports/json?where=(search(donnees%2C%22colis%22)%20OR%20search(donnees%2C%22paniers%22)%20OR%20search(donnees%2C%22panier%22)%20OR%20search(donnees%2C%22coffret%22)%20OR%20search(donnees%2C%22coffrets%22)%20OR%20search(donnees%2C%22corbeille%22)%20OR%20search(donnees%2C%22corbeilles%22)%20OR%20search(donnees%2C%22ballotin%22)%20OR%20search(donnees%2C%22ballotins%22)%20OR%20search(donnees%2C%22cabas%22))%20AND%20dateparution%20%3E%3D%20date%272026-12-01%27%20AND%20dateparution%20%3C%3D%20date%272026-12-16%27&select=idweb%2Cobjet%2Cnomacheteur%2Cdateparution%2Ccode_departement%2Ctitulaire%2Cnature_libelle%2Csousnature_libelle%2Cannonce_lie%2Cannonces_anterieures%2Curl_avis%2Ccontractfolderid%2Cdonnees&limit=-1",
+      "sha256": "8e0dbe10deeca700320681ab891d29114a61960e57167c13d5cf3e2dc54597ec"
+    },
+    "elargie.json": {
+      "url": "https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/boamp/exports/json?where=(search(donnees%2C%22colis%22)%20OR%20search(donnees%2C%22paniers%22)%20OR%20search(donnees%2C%22panier%22)%20OR%20search(donnees%2C%22coffret%22)%20OR%20search(donnees%2C%22coffrets%22)%20OR%20search(donnees%2C%22corbeille%22)%20OR%20search(donnees%2C%22corbeilles%22)%20OR%20search(donnees%2C%22ballotin%22)%20OR%20search(donnees%2C%22ballotins%22)%20OR%20search(donnees%2C%22cabas%22))%20AND%20dateparution%20%3E%3D%20date%272026-01-01%27%20AND%20dateparution%20%3C%3D%20date%272026-12-16%27%20AND%20(search(donnees%2C%22seniors%22)%20OR%20search(donnees%2C%22a%C3%AEn%C3%A9s%22)%20OR%20search(donnees%2C%22no%C3%ABl%22)%20OR%20search(donnees%2C%22retrait%C3%A9s%22)%20OR%20search(donnees%2C%22fin%20d%27ann%C3%A9e%22))&select=idweb%2Cobjet%2Cnomacheteur%2Cdateparution%2Ccode_departement%2Ctitulaire%2Cnature_libelle%2Csousnature_libelle%2Cannonce_lie%2Cannonces_anterieures%2Curl_avis%2Ccontractfolderid%2Cdonnees&limit=-1",
+      "sha256": "3003d94377e899432a13803b70901b84f5304e4312c4a7ed513795194a070cd8"
+    },
+    "26-105101.pdf": {
+      "url": "https://www.boamp.fr/telechargements/FILES/PDF/2026/10/26-105101.pdf",
+      "sha256": "33c7a390736c210e21e96e721c20b4f23861043b4f89de698caaf08fbe568292"
+    },
+    "26-71050.pdf": {
+      "url": "https://www.boamp.fr/telechargements/FILES/PDF/2026/07/26-71050.pdf",
+      "sha256": "b258f086678f9e9a63a9b3c9fd89173716f45aec84c8b60573b49978c9b3c46d"
+    },
+    "26-33873.pdf": {
+      "url": "https://www.boamp.fr/telechargements/FILES/PDF/2026/04/26-33873.pdf",
+      "sha256": "8621e34f63bc0a8c2998918721fa2da651390d6ce7c81cb5e243b2e35f102c84"
+    },
+    "26-82580.pdf": {
+      "url": "https://www.boamp.fr/telechargements/FILES/PDF/2026/08/26-82580.pdf",
+      "sha256": "553e250cf12aaa80f6bd798658e8e52629ab53b96b1ff96c24a799fcf36d993c"
+    },
+    "26-72114.pdf": {
+      "url": "https://www.boamp.fr/telechargements/FILES/PDF/2026/07/26-72114.pdf",
+      "sha256": "1d0e910a1d431bd0258252f219695630a76510ca413798bb59572acf7a44fbd4"
+    },
+    "26-66420.pdf": {
+      "url": "https://www.boamp.fr/telechargements/FILES/PDF/2026/07/26-66420.pdf",
+      "sha256": "1fd7377ac1cf71215d42d81eb691cce56d38eecf3f451625e95e99dbe6615ed4"
+    },
+    "26-32877.pdf": {
+      "url": "https://www.boamp.fr/telechargements/FILES/PDF/2026/03/26-32877.pdf",
+      "sha256": "dff416c1a42c8970bc8f538a014c027ead9f3088ccfb545bc5631e2d83ef06e1"
+    },
+    "26-116127.pdf": {
+      "url": "https://www.boamp.fr/telechargements/FILES/PDF/2026/12/26-116127.pdf",
+      "sha256": "9df41bdd503ffa2b63c38d43deaa9221084eeb7db43849e1fb9f5c72e421600d"
+    },
+    "26-88652.pdf": {
+      "url": "https://www.boamp.fr/telechargements/FILES/PDF/2026/09/26-88652.pdf",
+      "sha256": "769e1d5ca826932230755817e6b7cb526faf9fa0d6a27bdda8a34f1638ef76b8"
+    },
+    "26-114440.pdf": {
+      "url": "https://www.boamp.fr/telechargements/FILES/PDF/2026/11/26-114440.pdf",
+      "sha256": "364970c8fb6249825f61ba1af4d66cd91c5dafc79a5463d17f985f8eaecbc362"
+    }
+  },
+  "controles": {
+    "objets_2008_au_16_decembre_2026": 5014,
+    "objets_2026_au_7_decembre": 333,
+    "objets_2026_au_16_decembre": 340,
+    "objets_nouveaux": 7,
+    "tous_avis_du_1er_au_16_decembre": 5123,
+    "tous_avis_du_8_au_16_decembre": 2822,
+    "par_nature_du_8_au_16_decembre": {
+      "Avis de marché": 1748,
+      "Résultat de marché": 897,
+      "Avis informatif": 4,
+      "Avis d'annulation": 4,
+      "Rectificatif": 160,
+      "Modification": 5,
+      "Avis en cas de transparence ex ante volontaire": 4
+    },
+    "references_au_registre_dans_annonce_lie_ou_annonces_anterieures_en_decembre": [],
+    "recherche_dans_les_descriptions_en_decembre": 80,
+    "recherche_dans_les_descriptions_avec_public_ou_saison_en_2026": 282,
+    "avis_supplementaires_par_les_descriptions": 221,
+    "collecte": {
+      "sans_indice_senior_pertinent": 3707,
+      "avis_du_registre_retrouves": 720,
+      "avis_bruts": 5014,
+      "numeros_uniques": 5014,
+      "references_boamp_du_registre": 720,
+      "lots_en_echec": 0,
+      "rattachements_ecartes": {
+        "nom d’acheteur non univoque": 30,
+        "opérateur ou groupement supracommunal": 32,
+        "acheteur ou département insuffisamment identifié": 18
+      },
+      "pistes_nouvelles": 507,
+      "communes": 155,
+      "communes_annees": 375,
+      "pistes_sur_exercice_deja_connu": 427,
+      "couples_avec_plusieurs_nouveaux_avis": 113
+    },
+    "requetes": [
+      {
+        "debut": "2008-01-01",
+        "fin": "2010-12-31",
+        "url": "https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/boamp/exports/json?where=%28search%28objet%2C%22colis%22%29+OR+search%28objet%2C%22paniers%22%29+OR+search%28objet%2C%22panier%22%29+OR+search%28objet%2C%22coffret%22%29+OR+search%28objet%2C%22coffrets%22%29+OR+search%28objet%2C%22corbeille%22%29+OR+search%28objet%2C%22corbeilles%22%29+OR+search%28objet%2C%22ballotin%22%29+OR+search%28objet%2C%22ballotins%22%29+OR+search%28objet%2C%22cabas%22%29%29+AND+dateparution+%3E%3D+date%272008-01-01%27+AND+dateparution+%3C%3D+date%272010-12-31%27&select=idweb%2Cobjet%2Cnomacheteur%2Cdateparution%2Ccode_departement%2Cnature_libelle%2Curl_avis%2Cdonnees&limit=-1",
+        "etat": "parcouru",
+        "avis": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "debut": "2011-01-01",
+        "fin": "2013-12-31",
+        "url": "https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/boamp/exports/json?where=%28search%28objet%2C%22colis%22%29+OR+search%28objet%2C%22paniers%22%29+OR+search%28objet%2C%22panier%22%29+OR+search%28objet%2C%22coffret%22%29+OR+search%28objet%2C%22coffrets%22%29+OR+search%28objet%2C%22corbeille%22%29+OR+search%28objet%2C%22corbeilles%22%29+OR+search%28objet%2C%22ballotin%22%29+OR+search%28objet%2C%22ballotins%22%29+OR+search%28objet%2C%22cabas%22%29%29+AND+dateparution+%3E%3D+date%272011-01-01%27+AND+dateparution+%3C%3D+date%272013-12-31%27&select=idweb%2Cobjet%2Cnomacheteur%2Cdateparution%2Ccode_departement%2Cnature_libelle%2Curl_avis%2Cdonnees&limit=-1",
+        "etat": "parcouru",
+        "avis": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "debut": "2014-01-01",
+        "fin": "2016-12-31",
+        "url": "https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/boamp/exports/json?where=%28search%28objet%2C%22colis%22%29+OR+search%28objet%2C%22paniers%22%29+OR+search%28objet%2C%22panier%22%29+OR+search%28objet%2C%22coffret%22%29+OR+search%28objet%2C%22coffrets%22%29+OR+search%28objet%2C%22corbeille%22%29+OR+search%28objet%2C%22corbeilles%22%29+OR+search%28objet%2C%22ballotin%22%29+OR+search%28objet%2C%22ballotins%22%29+OR+search%28objet%2C%22cabas%22%29%29+AND+dateparution+%3E%3D+date%272014-01-01%27+AND+dateparution+%3C%3D+date%272016-12-31%27&select=idweb%2Cobjet%2Cnomacheteur%2Cdateparution%2Ccode_departement%2Cnature_libelle%2Curl_avis%2Cdonnees&limit=-1",
+        "etat": "parcouru",
+        "avis": 1022,
+        "sha256": "5809bc0f1d7f098407a1c155ee4651b3c737d4896fab5e0388f1f140f546c3db"
+      },
+      {
+        "debut": "2017-01-01",
+        "fin": "2019-12-31",
+        "url": "https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/boamp/exports/json?where=%28search%28objet%2C%22colis%22%29+OR+search%28objet%2C%22paniers%22%29+OR+search%28objet%2C%22panier%22%29+OR+search%28objet%2C%22coffret%22%29+OR+search%28objet%2C%22coffrets%22%29+OR+search%28objet%2C%22corbeille%22%29+OR+search%28objet%2C%22corbeilles%22%29+OR+search%28objet%2C%22ballotin%22%29+OR+search%28objet%2C%22ballotins%22%29+OR+search%28objet%2C%22cabas%22%29%29+AND+dateparution+%3E%3D+date%272017-01-01%27+AND+dateparution+%3C%3D+date%272019-12-31%27&select=idweb%2Cobjet%2Cnomacheteur%2Cdateparution%2Ccode_departement%2Cnature_libelle%2Curl_avis%2Cdonnees&limit=-1",
+        "etat": "parcouru",
+        "avis": 1285,
+        "sha256": "2c7f4a094d981582181cb0ad5033f932fa02b53901343011424978ab3a13f3b3"
+      },
+      {
+        "debut": "2020-01-01",
+        "fin": "2022-12-31",
+        "url": "https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/boamp/exports/json?where=%28search%28objet%2C%22colis%22%29+OR+search%28objet%2C%22paniers%22%29+OR+search%28objet%2C%22panier%22%29+OR+search%28objet%2C%22coffret%22%29+OR+search%28objet%2C%22coffrets%22%29+OR+search%28objet%2C%22corbeille%22%29+OR+search%28objet%2C%22corbeilles%22%29+OR+search%28objet%2C%22ballotin%22%29+OR+search%28objet%2C%22ballotins%22%29+OR+search%28objet%2C%22cabas%22%29%29+AND+dateparution+%3E%3D+date%272020-01-01%27+AND+dateparution+%3C%3D+date%272022-12-31%27&select=idweb%2Cobjet%2Cnomacheteur%2Cdateparution%2Ccode_departement%2Cnature_libelle%2Curl_avis%2Cdonnees&limit=-1",
+        "etat": "parcouru",
+        "avis": 1199,
+        "sha256": "9e4a7c67d2f59fc548c0fbee7bde5713f07d46a51af9b3a3fa45054317920d7f"
+      },
+      {
+        "debut": "2023-01-01",
+        "fin": "2025-12-31",
+        "url": "https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/boamp/exports/json?where=%28search%28objet%2C%22colis%22%29+OR+search%28objet%2C%22paniers%22%29+OR+search%28objet%2C%22panier%22%29+OR+search%28objet%2C%22coffret%22%29+OR+search%28objet%2C%22coffrets%22%29+OR+search%28objet%2C%22corbeille%22%29+OR+search%28objet%2C%22corbeilles%22%29+OR+search%28objet%2C%22ballotin%22%29+OR+search%28objet%2C%22ballotins%22%29+OR+search%28objet%2C%22cabas%22%29%29+AND+dateparution+%3E%3D+date%272023-01-01%27+AND+dateparution+%3C%3D+date%272025-12-31%27&select=idweb%2Cobjet%2Cnomacheteur%2Cdateparution%2Ccode_departement%2Cnature_libelle%2Curl_avis%2Cdonnees&limit=-1",
+        "etat": "parcouru",
+        "avis": 1168,
+        "sha256": "a5208f892c622a7c7c8acdfaa50a8ea660469cfa111993cef42c7499c3832b4c"
+      },
+      {
+        "debut": "2026-01-01",
+        "fin": "2026-12-16",
+        "url": "https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/boamp/exports/json?where=%28search%28objet%2C%22colis%22%29+OR+search%28objet%2C%22paniers%22%29+OR+search%28objet%2C%22panier%22%29+OR+search%28objet%2C%22coffret%22%29+OR+search%28objet%2C%22coffrets%22%29+OR+search%28objet%2C%22corbeille%22%29+OR+search%28objet%2C%22corbeilles%22%29+OR+search%28objet%2C%22ballotin%22%29+OR+search%28objet%2C%22ballotins%22%29+OR+search%28objet%2C%22cabas%22%29%29+AND+dateparution+%3E%3D+date%272026-01-01%27+AND+dateparution+%3C%3D+date%272026-12-16%27&select=idweb%2Cobjet%2Cnomacheteur%2Cdateparution%2Ccode_departement%2Cnature_libelle%2Curl_avis%2Cdonnees&limit=-1",
+        "etat": "parcouru",
+        "avis": 340,
+        "sha256": "c033cbcfa966ad7814a721fbbe0e946d1c387e8d6adde47b80bafdf86dcc2cb3"
+      }
+    ],
+    "lots_anterieurs_identiques": 7,
+    "lots_anterieurs": 7,
+    "pistes_identiques": true
+  },
+  "avis_hors_sujet": [
+    {
+      "id": "26-121278",
+      "date": "2026-12-15",
+      "objet": "Affranchissement, Collecte, Remise et Expédition en France et à l'étranger des courriers et colis de la MDPH des Bouches-du-Rhône",
+      "nature": "Avis de marché",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121278",
+      "motif": "Affranchissement et expédition du courrier de la MDPH des Bouches-du-Rhône."
+    },
+    {
+      "id": "26-120279",
+      "date": "2026-12-13",
+      "objet": "Impression, façonnage, colisage et livraison des ouvrages de Santé publique France à destination du grand public et des professionnels de santé",
+      "nature": "Avis de marché",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120279",
+      "motif": "Impression et colisage des ouvrages de Santé publique France."
+    },
+    {
+      "id": "26-119916",
+      "date": "2026-12-13",
+      "objet": "Conception, réalisation, fourniture de paniers alimentaires biologiques et prestations associées à destination des femmes enceintes paloises",
+      "nature": "Avis de marché",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119916",
+      "motif": "Paniers alimentaires biologiques destinés aux femmes enceintes de Pau."
+    },
+    {
+      "id": "26-118889",
+      "date": "2026-12-10",
+      "objet": "Confection et la livraison de petits déjeuners, de coffret de repas chauds, et de boissons à destination des personnes retenues administrativement en Guadeloupe",
+      "nature": "Avis de marché",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118889",
+      "motif": "Repas chauds et boissons pour les personnes retenues administrativement en Guadeloupe."
+    },
+    {
+      "id": "26-119345",
+      "date": "2026-12-10",
+      "objet": "REHABILITATION ET EXTENTION D'UNE CABANE  PASTORALE A PRAOU Section A, parcelle 7  04120 Rougon",
+      "nature": "Avis de marché",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119345",
+      "motif": "Travaux de réhabilitation et d’extension d’une cabane pastorale à Rougon."
+    },
+    {
+      "id": "26-119447",
+      "date": "2026-12-10",
+      "objet": "Services postaux : Affranchissement et Acheminement des courriers et colis postaux de la Mairie de Saint-Herblain",
+      "nature": "Avis de marché",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119447",
+      "motif": "Services postaux pour la mairie de Saint-Herblain."
+    },
+    {
+      "id": "26-118155",
+      "date": "2026-12-08",
+      "objet": "Transport par malles et colis pour les différents concours organisés par le Service des Concours Agronomiques et Vétérinaires (SCAV) d’AgroParisTech",
+      "nature": "Avis de marché",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118155",
+      "motif": "Transport de matériel pour les concours agronomiques et vétérinaires d’AgroParisTech."
+    }
+  ],
+  "ajouts": [
+    {
+      "id": "26-32877",
+      "date": "2026-03-31",
+      "objet": "Fourniture et livraison de valisettes cartonnées garnies pour les fêtes de fin d'année 2026",
+      "nature": "Avis de marché",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-32877",
+      "registre": "boamp-26-32877",
+      "commune": "Montélimar",
+      "note": "La Ville consulte pour des valisettes garnies à livrer pour les fêtes de fin d’année 2026. Les 114 000 € HT correspondent à la borne haute de l’estimation."
+    },
+    {
+      "id": "26-66420",
+      "date": "2026-07-03",
+      "objet": "Fourniture de cadeaux de fin d’année destinés aux seniors de la ville de Montreuil",
+      "nature": "Avis de marché",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-66420",
+      "registre": "boamp-26-66420",
+      "commune": "Montreuil",
+      "note": "La distribution des coffrets est prévue entre décembre et janvier. L’avis ne chiffre pas la valeur du marché."
+    },
+    {
+      "id": "26-72114",
+      "date": "2026-07-20",
+      "objet": "ACHAT ET LIVRAISON FOURNITURE DE PRODUITS FESTIFS",
+      "nature": "Avis de marché",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-72114",
+      "registre": "boamp-26-72114",
+      "commune": "Saint-Amand-les-Eaux",
+      "note": "Les caractéristiques principales précisent la destination des produits. La consultation porte la référence COLISDESAINES2026."
+    },
+    {
+      "id": "26-82580",
+      "date": "2026-08-24",
+      "objet": "ACQUISITION DES COFFRETS CADEAUX POUR LES FESTIVITES DE FIN D’ANNEE DESTINES AUX SENIORS DE LA COMMUNE NOUVELLE DE SAINT-DENIS",
+      "nature": "Avis de marché",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-82580",
+      "registre": "boamp-26-82580",
+      "commune": "Saint-Denis",
+      "note": "Malgré une mention générale contradictoire sur les plafonds, le détail du lot alimentaire indique un maximum de 100 000 € HT. Le lot 2 de coffrets bien-être est exclu. Le montant des commandes reste inconnu."
+    }
+  ],
+  "corrections": [
+    {
+      "registre": "boamp-26-70390",
+      "commune": "Martigues",
+      "note": "L’avis du 28 octobre annonce l’attribution du 16 octobre 2026 du marché 26F0060000. La prévision comprend 2 450 colis pour couples (21 à 23 € HT) et 3 050 colis individuels (12 à 14 € HT). L’accord-cadre s’exécute par bons de commande. Les quantités livrées et la dépense effective restent inconnues.",
+      "sources": [
+        "https://www.boamp.fr/telechargements/FILES/PDF/2026/10/26-105101.pdf#page=1",
+        "https://www.boamp.fr/pages/avis/?q=idweb:26-70390"
+      ]
+    },
+    {
+      "registre": "boamp-26-42189",
+      "commune": "Barentin",
+      "note": "L’avis d’attribution du marché 2026006 mentionne 50 000 € HT. La consultation estimait le besoin à 200 000 € HT, reconductions comprises. Les prix sont fixés par marché subséquent. La saison de distribution reste inconnue.",
+      "sources": [
+        "https://www.boamp.fr/telechargements/FILES/PDF/2026/07/26-71050.pdf#page=1",
+        "https://www.boamp.fr/pages/avis/?q=idweb:26-42189"
+      ]
+    },
+    {
+      "registre": "boamp-26-33769",
+      "commune": "Pau",
+      "note": "La valeur concerne l’ensemble des fournitures alimentaires pour la confection des colis. L’avis évalue par exemple le lot 1 (conserves) à 62 000 € HT pour sa durée totale. Le rectificatif du 2 avril ne modifie que l’identité de la présidence du CCAS. Les conditions financières sont inchangées.",
+      "sources": [
+        "https://www.boamp.fr/pages/avis/?q=idweb:26-33769",
+        "https://www.boamp.fr/telechargements/FILES/PDF/2026/04/26-33873.pdf#page=1"
+      ]
+    },
+    {
+      "registre": "decp-216703009000112026F00028_15897300",
+      "commune": "Molsheim",
+      "note": "Notification initiale. L’enregistrement donne le montant initial déclaré pour le contrat ou le lot. Le BOAMP confirme le fournisseur et la date du 13 novembre 2026, mais indique 34 € HT sans préciser la portée de cette valeur. Les 1 500 € HT déclarés dans les données essentielles sont conservés dans l’attente d’une clarification.",
+      "sources": [
+        "https://www.boamp.fr/telechargements/FILES/PDF/2026/12/26-116127.pdf#page=1"
+      ]
+    },
+    {
+      "registre": "decp-266204130000552026983526fx_15897300",
+      "commune": "Harnes",
+      "note": "Notification initiale. L’enregistrement donne le montant initial déclaré pour le contrat ou le lot. La consultation du CCAS de Harnes, référence 983.5.26, estimait le besoin à 41 000 € HT. Le montant notifié est identique. Les deux publications concernent le même achat.",
+      "sources": [
+        "https://www.boamp.fr/telechargements/FILES/PDF/2026/09/26-88652.pdf#page=2"
+      ]
+    }
+  ],
+  "pistes_non_integrees": [
+    {
+      "id": "26-114440",
+      "date": "2026-11-25",
+      "objet": "Portage de repas à domicile et services d’accompagnement des personnes âgées et/ou en situation de handicap du CCAS de Dammarie-lès-Lys",
+      "nature": "Avis de marché",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114440",
+      "piece": "https://www.boamp.fr/telechargements/FILES/PDF/2026/11/26-114440.pdf#page=2",
+      "commune": "Dammarie-lès-Lys",
+      "motif": "Le portage de repas comprend des colis de Noël en prestation accessoire. Le plafond porte sur l’ensemble des services. Aucune part des colis n’est ventilée."
+    }
+  ],
+  "limites": [
+    "Les sept avis nouveaux sur les mots de l’objet sont hors sujet. Aucun ne rejoint le registre.",
+    "Les ajouts et corrections proviennent tous d’avis antérieurs au 8 décembre, relus dans les PDF.",
+    "Les mots recherchés, les liens incomplets et les délais de parution limitent la couverture.",
+    "Les quatre ajouts sont des consultations. Aucun montant ne prouve une dépense effective.",
+    "Le résultat de Barentin reste hors de la sélection de Noël. La saison est indéterminée.",
+    "Le BOAMP de Molsheim mentionne 34 € HT sans unité explicite. La DECP conserve ses 1 500 € HT.",
+    "Le relevé segmenté des pistes est établi avant le rapprochement des pièces jointes au registre."
+  ]
+}

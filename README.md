@@ -24,6 +24,8 @@ La relecture assistée par Dot se fait en privé. Seule une dépense absente d�
 
 - [Campagnes](public/donnees/campagnes.csv) et [tarifs par formule](public/donnees/tarifs.csv)
 - [Avis et lots de marché](public/donnees/marches.csv)
+- [Actualisation du 16 décembre](public/donnees/methode-marches.md) et [scripts de contrôle](scripts/marches). Les bilans DECP et BOAMP conservent les dates, les empreintes des fichiers et les limites des rapprochements.
+- [Population de 65 ans ou plus par commune](public/donnees/population-65-plus.csv) et [provenance Insee](public/donnees/population-65-plus-source.json). La commande `python -B scripts/population_seniors.py --help` décrit la régénération et la vérification à partir des archives du recensement 2023.
 - [Dictionnaire des champs](public/donnees/dictionnaire.csv)
 
 Les comptes annuels d’un CCAS ne suffisent pas à établir le coût de ses colis. Une valeur absente reste inconnue. Les montants des accords-cadres et les plafonds demeurent séparés des dépenses constatées.

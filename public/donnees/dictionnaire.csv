@@ -2,6 +2,8 @@
 id;Identifiant stable de la campagne ou de la pièce de marché.
 city;Nom du territoire documenté ou de la commune de l’acheteur.
 code;Code INSEE communal, identifiant du territoire collectif ou vide si le périmètre est supracommunal.
+population_65_plus;Habitants âgés de 65 ans ou plus selon le recensement Insee 2023, tous sexes, géographie au 1er janvier 2026. La valeur non arrondie peut être fractionnaire. Une commune absente du fichier demeure sans donnée.
+population_totale;Effectif de la commune tous âges confondus dans le même recensement. Les effectifs de population ne dénombrent pas les bénéficiaires.
 dept;Code officiel du département ou de la collectivité.
 region;Région ou collectivité de rattachement.
 year;Année de campagne ou année de publication/notification du marché.

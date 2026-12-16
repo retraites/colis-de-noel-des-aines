@@ -1,0 +1,432 @@
+{
+  "releve_utc": "2026-12-16T16:47:33.742090+00:00",
+  "apres": "2026-12-06",
+  "date_arret": "2026-12-16",
+  "sources": {
+    "colmo-meta.json": {
+      "url": "https://www.data.gouv.fr/api/1/datasets/608c055b35eb4e6ee20eb325/",
+      "sha256": "32ebd03a9b80fecd1025a777395f28751b0a03bbb6dada77490ae0143579c764",
+      "octets": 24972,
+      "recupere_utc": "2026-12-16T16:35:40.047331+00:00"
+    },
+    "decp.csv.gz": {
+      "url": "https://static.data.gouv.fr/resources/donnees-essentielles-de-la-commande-publique-consolidees-format-tabulaire/22847056-61df-452d-837d-8b8ceadbfc52/20261216-030919/decp.csv.gz",
+      "sha256": "ed2ab4da0304c3b6bba3a4cc2f056a904c39794a840b8c4a201b4d43dea0ea85",
+      "octets": 444079918,
+      "recupere_utc": "2026-12-16T16:36:21.958924+00:00"
+    },
+    "aws-declaration.json": {
+      "url": "https://static.data.gouv.fr/resources/declaration-des-donnees-essentielles-avenue-web-systemes/20261023-223016/2026-export-donnees-essentielles-2026-10-24-00-30-15.json",
+      "sha256": "5f462b8fd429f778692a5831256d20132ba1be4315e8fb6e3c545bbbfbb3324f",
+      "octets": 1734414,
+      "recupere_utc": "2026-12-16T16:43:42.400674+00:00"
+    },
+    "canteleu.json": {
+      "url": "https://recherche-entreprises.api.gouv.fr/search?q=21760157400163&per_page=1",
+      "sha256": "cafcf4f982dd83bde6334077b539d3d5e064f4019d9c4c3455e2224d499bc569",
+      "octets": 7290,
+      "recupere_utc": "2026-12-16T16:39:09.169351+00:00"
+    },
+    "preuve-119.json": {
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2221570672200018%22+and+id%3D%222026CCAS26030%22+and+datenotification%3Ddate%272026-10-19%27&limit=10",
+      "sha256": "b40a5ce424590aa2d85084c9a423d90252d3ba8a22202193a62874533698a3a3",
+      "octets": 33,
+      "recupere_utc": "2026-12-16T16:42:14.361671+00:00"
+    },
+    "preuve-120.json": {
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/exports/json?where=codecpv%3D%2715897300-5%27+and+datepublicationdonnees%3E%3Ddate%272026-11-20%27&limit=-1",
+      "sha256": "7a234897580a1c9f15cc67f0022b1314dcdcc32e9b4481c7a6df8cb1082b5393",
+      "octets": 24524,
+      "recupere_utc": "2026-12-16T16:42:14.922661+00:00"
+    },
+    "decp-2022-meta.json": {
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides",
+      "sha256": "7d41d930de7e3f8ee6c8dd84ac815012543c6d92bc601dc6ebebe74292914868",
+      "octets": 14951,
+      "recupere_utc": "2026-12-16T16:35:39.418706+00:00"
+    },
+    "decp-2022-marches-valides.json": {
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/exports/json?where=search%28objet%2C%22colis%22%29+or+search%28objet%2C%22coffrets%22%29+or+search%28objet%2C%22coffret%22%29+or+search%28objet%2C%22paniers%22%29+or+search%28objet%2C%22panier%22%29+or+search%28objet%2C%22corbeilles%22%29+or+search%28objet%2C%22corbeille%22%29&limit=-1",
+      "sha256": "13b32733b17137e6dfbb4c0d4c90634c1e250ca0978bd93af1023e13b14c8f90",
+      "octets": 3443740,
+      "recupere_utc": "2026-12-16T16:36:10.995542+00:00"
+    },
+    "decp-v3-marches-valides-meta.json": {
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-v3-marches-valides",
+      "sha256": "7691693ac6dd2f75d60e8015d9e9ea62e2243ae5972eba54bd9bd3cc0627d48c",
+      "octets": 11058,
+      "recupere_utc": "2026-12-16T16:36:07.829881+00:00"
+    },
+    "decp-v3-marches-valides.json": {
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-v3-marches-valides/exports/json?where=search%28objet%2C%22colis%22%29+or+search%28objet%2C%22coffrets%22%29+or+search%28objet%2C%22coffret%22%29+or+search%28objet%2C%22paniers%22%29+or+search%28objet%2C%22panier%22%29+or+search%28objet%2C%22corbeilles%22%29+or+search%28objet%2C%22corbeille%22%29&limit=-1",
+      "sha256": "8e1d08adebe9cb61b99d3f9e660cb0202f5d470613ad508767c451fc5dc96271",
+      "octets": 2087887,
+      "recupere_utc": "2026-12-16T16:36:10.061675+00:00"
+    },
+    "decp_augmente-meta.json": {
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp_augmente",
+      "sha256": "4d6be8843cb1bac55bde202a2c52271b2458e1aa9a4e6002440e8f1aa0e91d49",
+      "octets": 10731,
+      "recupere_utc": "2026-12-16T16:36:07.438714+00:00"
+    },
+    "decp_augmente.json": {
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp_augmente/exports/json?where=search%28objetmarche%2C%22colis%22%29+or+search%28objetmarche%2C%22coffrets%22%29+or+search%28objetmarche%2C%22coffret%22%29+or+search%28objetmarche%2C%22paniers%22%29+or+search%28objetmarche%2C%22panier%22%29+or+search%28objetmarche%2C%22corbeilles%22%29+or+search%28objetmarche%2C%22corbeille%22%29&limit=-1",
+      "sha256": "c4a3034a995ad8b15f4f17e26f43513be0cea4efd783864d75a18ea4e840b0f2",
+      "octets": 3029576,
+      "recupere_utc": "2026-12-16T16:36:10.475106+00:00"
+    }
+  },
+  "schemas": {
+    "decp-2022-marches-valides": {
+      "lignes": 1585,
+      "mise_a_jour": "2026-12-14T16:16:31.242000+00:00",
+      "sha256_extrait_kit": "9f8d0bc277f591bf0814eb0813517cfe8678ccc4e2204b018733224639892c70"
+    },
+    "decp-v3-marches-valides": {
+      "lignes": 1269,
+      "mise_a_jour": "2026-08-08T06:09:40.346000+00:00",
+      "sha256_extrait_kit": "b7a433074dc6ca9e69bfe6d37e1e09fb2cccf5c82779063f69c11705bf1e862d"
+    },
+    "decp_augmente": {
+      "lignes": 2009,
+      "mise_a_jour": "2023-10-23T07:38:50.695000+00:00",
+      "sha256_extrait_kit": "10deaec022d3df24e1ad7cdb1db2225c2758d2a6dc6f69dcffc7b495cc8f2f7c"
+    }
+  },
+  "licence": "Licence Ouverte 2.0 · Colmo, DAJ et data.gouv.fr",
+  "colibre": {
+    "lignes": 3400023,
+    "lignes_filtrees": 4099,
+    "sha256_extrait_kit": "d9d3068d4098bc47dd7eb9177ad67030720ee1275a212302a9470040e60f24c8",
+    "ids_rejoues": 1117,
+    "ids_initiaux": 1119,
+    "alias_a_ne_pas_ajouter": [
+      "decp-213401920000112024CCA_15897300",
+      "decp-2176016570001824C_15897300",
+      "decp-217601657000184852157920_15897300",
+      "decp-262101066002522024CCPA0371_15840000",
+      "decp-263810178000162024M24CCAS_15897300",
+      "decp-267600443000192024CCAS0_15897300"
+    ],
+    "ids_absents_conserves": [
+      "decp-210400941000142022000020363800_15000000",
+      "decp-213401920000112024CCA33_15897300",
+      "decp-2176016570001824C00_15897300",
+      "decp-21760165700018485215792000_15897300",
+      "decp-262101066002522024CCPA037101_15840000",
+      "decp-262101066002522024CCPA037102_15840000",
+      "decp-263810178000162024M24CCAS01_15897300",
+      "decp-267600443000192024CCAS002_15897300"
+    ]
+  },
+  "ajouts": {
+    "fonds": 11,
+    "registre_noel": 6,
+    "hors_perimetre": [
+      "decp-2693001170001820262026006_15897300",
+      "decp-2193002900001820262026062_15897300",
+      "decp-217601574001632026COLIS_AINE_15897300",
+      "decp-219400587000162026ThNJAaXotP00_15897300",
+      "decp-2000835250001020265101_15897300"
+    ]
+  },
+  "corrections": {
+    "fonds": 23,
+    "registre_noel": 9,
+    "hors_perimetre": [
+      "decp-260600226000701786020427hoid62tlpp5r_15897300",
+      "decp-219101797000132025QJXfnWLgOc00_15897300",
+      "decp-26060047300011202423C0044-00_15897300",
+      "decp-213401920000112024CCA33_15897300",
+      "decp-263810178000162024M24CCAS01_15897300",
+      "decp-267600443000192024CCAS002_15897300",
+      "decp-2606002260007017860204066vk1mordt7nf_15897300",
+      "decp-216207654002882026_1200_15897300",
+      "decp-267600260000172026_06_15800000",
+      "decp-265902916000472025_19_02_15897300",
+      "decp-216207654002882025_3700_15897300",
+      "decp-216207654002882024_2500_15897300",
+      "decp-2660028070001120232023_700_15897300",
+      "decp-215706722000182026CCAS26030_15897300"
+    ]
+  },
+  "ajouts_publies_apres_releve": [
+    "decp-2693001170001820262026006_15897300",
+    "decp-2193002900001820262026062_15897300",
+    "decp-217601574001632026COLIS_AINE_15897300"
+  ],
+  "controles_ministeriels": [
+    {
+      "id": "decp-2693001170001820262026006_15897300",
+      "notification": "2026-09-29",
+      "publication": "2026-12-10",
+      "nature": "notification",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2226930011700018%22+and+id%3D%2220262026006%22+and+datenotification%3Ddate%272026-09-29%27&limit=10",
+      "sha256_reponse": "4455181c371d3d93a5669ff89918a90654667f6dc2ddd70b6d9f944f60da3125"
+    },
+    {
+      "id": "decp-2193002900001820262026062_15897300",
+      "notification": "2026-10-16",
+      "publication": "2026-12-09",
+      "nature": "notification",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2221930029000018%22+and+id%3D%2220262026062%22+and+datenotification%3Ddate%272026-10-16%27&limit=10",
+      "sha256_reponse": "76b77f35f443b67fbadbc9f1bf5d889f0dd0707359fd788f63d13f986ef8d184"
+    },
+    {
+      "id": "decp-217601574001632026COLIS_AINE_15897300",
+      "notification": "2026-11-05",
+      "publication": "2026-12-08",
+      "nature": "notification",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2221760157400163%22+and+id%3D%222026COLIS+AINE%22+and+datenotification%3Ddate%272026-11-05%27&limit=10",
+      "sha256_reponse": "649044fad3595932b9575223227ceda37b071af2f88b8f56fc28f167ba66f57f"
+    },
+    {
+      "id": "decp-21950019600130202615202601_15897300",
+      "notification": "2026-10-27",
+      "publication": "2026-12-01",
+      "nature": "notification",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2221950019600130%22+and+id%3D%22202615202601%22+and+datenotification%3Ddate%272026-10-27%27&limit=10",
+      "sha256_reponse": "2cdccee5a6c90e8dba15755297b16575609fe3d26ab4b993d7791f4f0b0f2d2d"
+    },
+    {
+      "id": "decp-215904103000112026i2yUL6PiQb00_15897300",
+      "notification": "2026-10-26",
+      "publication": "2026-11-26",
+      "nature": "notification",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2221590410300011%22+and+id%3D%222026i2yUL6PiQb00%22+and+datenotification%3Ddate%272026-10-26%27&limit=10",
+      "sha256_reponse": "4b6c96b36491d3f3f6ffbf7ff3f4297539bf41599d11eacb374e9c90d16ad17a"
+    },
+    {
+      "id": "decp-260600226000701786020376ix3xq5v4mrcf_15897300",
+      "notification": "2026-10-29",
+      "publication": "2026-11-23",
+      "nature": "rapprochement",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2226060022600070%22+and+id%3D%22202625MS06303%22+and+datenotification%3Ddate%272026-10-29%27&limit=10",
+      "sha256_reponse": "15c6ae77255a0e1fd4d2431298bf6ff5c288384b65e87636d6c1397c503e8d9f"
+    },
+    {
+      "id": "decp-260600440000362026FS2602CCAS_15897300",
+      "notification": "2026-10-21",
+      "publication": "2026-11-23",
+      "nature": "notification",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2226060044000036%22+and+id%3D%222026FS2602CCAS%22+and+datenotification%3Ddate%272026-10-21%27&limit=10",
+      "sha256_reponse": "9a7f2b06da430973177bc9025dc4b54eb66a092f58de12943c4f44b3c955ec1e"
+    },
+    {
+      "id": "decp-260600226000701786020427hoid62tlpp5r_15897300",
+      "notification": "2026-10-29",
+      "publication": "2026-11-23",
+      "nature": "rapprochement",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2226060022600070%22+and+id%3D%22202625MS06505%22+and+datenotification%3Ddate%272026-10-29%27&limit=10",
+      "sha256_reponse": "ed7ac5c91606d2c32fd9c6fd06c3a851e2b4a341231293ad2116aff6774cd1d6"
+    },
+    {
+      "id": "decp-219400587000162026ThNJAaXotP00_15897300",
+      "notification": "2026-10-22",
+      "publication": "2026-11-09",
+      "nature": "notification",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2221940058700016%22+and+id%3D%222026ThNJAaXotP00%22+and+datenotification%3Ddate%272026-10-22%27&limit=10",
+      "sha256_reponse": "9526ef6368ef7752a49841fdc0a86c6154066d7fe4ce4dbda79f7bb979c830da"
+    },
+    {
+      "id": "decp-217701085000112026-P7BuZ1Y0p00_15897300",
+      "notification": "2026-08-20",
+      "publication": "2026-08-25",
+      "nature": "notification",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2221770108500011%22+and+id%3D%222026-P7BuZ1Y0p00%22+and+datenotification%3Ddate%272026-08-20%27&limit=10",
+      "sha256_reponse": "9e9f939dcae4db670c530dac44053fdbd0a1a4e59ff897ad52fde2364bb45a1e"
+    },
+    {
+      "id": "decp-219300142000112026tafjglstkY00_15897300",
+      "notification": "2026-08-13",
+      "publication": "2026-08-17",
+      "nature": "notification",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2221930014200011%22+and+id%3D%222026tafjglstkY00%22+and+datenotification%3Ddate%272026-08-13%27&limit=10",
+      "sha256_reponse": "6abc9a9b678864f8d10d6356866ce8a21e7be43f814051d9a06f277f2b374596"
+    },
+    {
+      "id": "decp-26920024200064202626M0600_15897300",
+      "notification": "2026-07-29",
+      "publication": "2026-07-29",
+      "nature": "rapprochement",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2221920004500017%22+and+id%3D%222026ALWbCBteUK00%22+and+datenotification%3Ddate%272026-07-29%27&limit=10",
+      "sha256_reponse": "5bd44b067e3193eb7f423b80578edab6ff5ef8786114121df8c3f12d90571a0d"
+    },
+    {
+      "id": "decp-215904103000112025Ryn7iKHOBL00_15897300",
+      "notification": "2025-12-04",
+      "publication": "2026-03-20",
+      "nature": "rapprochement",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2221590410300011%22+and+id%3D%222025Ryn7iKHOBL00%22+and+datenotification%3Ddate%272025-12-04%27&limit=10",
+      "sha256_reponse": "8eb27654b2aa37292f9275cae39ce5a9bb7ddbca5de04ea906121dcf9a26ea6c"
+    },
+    {
+      "id": "decp-219101797000132025QJXfnWLgOc00_15897300",
+      "notification": "2025-10-29",
+      "publication": "2026-01-21",
+      "nature": "rapprochement",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2221910179700013%22+and+id%3D%222025QJXfnWLgOc00%22+and+datenotification%3Ddate%272025-10-29%27&limit=10",
+      "sha256_reponse": "940074f49816cd958d59183feb4fabaf64fc27fc5b2111115c55efd69aad24c4"
+    },
+    {
+      "id": "decp-26060047300011202423C0044-00_15897300",
+      "notification": "2024-12-03",
+      "publication": "2024-12-05",
+      "nature": "rapprochement",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2226060047300011%22+and+id%3D%22202423C0044-00%22+and+datenotification%3Ddate%272024-12-03%27&limit=10",
+      "sha256_reponse": "a67375a66a3e90d56e25b304a8b1fec837733e301bc24b469183372083bed2d5"
+    },
+    {
+      "id": "decp-213401920000112024CCA33_15897300",
+      "notification": "2024-10-14",
+      "publication": "2024-11-19",
+      "nature": "rapprochement",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2221340192000011%22+and+id%3D%222024CCA%22+and+datenotification%3Ddate%272024-10-14%27&limit=10",
+      "sha256_reponse": "c27743b0846b73df3a517fcfb1be7e89fc58159a3614cf64e9cc6a341db74ee2"
+    },
+    {
+      "id": "decp-2176016570001824C00_15897300",
+      "notification": "2024-06-20",
+      "publication": "2024-06-20",
+      "nature": "rapprochement",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2221760165700018%22+and+id%3D%2224C%22+and+datenotification%3Ddate%272024-06-20%27&limit=10",
+      "sha256_reponse": "2aef5b35f67bd2ca2a83c7acb1f51e46f27a4fd277fc354b06f2d5c42f5f62e6"
+    },
+    {
+      "id": "decp-21760165700018485215792000_15897300",
+      "notification": "2026-06-26",
+      "publication": "2026-06-26",
+      "nature": "rapprochement",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2221760165700018%22+and+id%3D%224852157920%22+and+datenotification%3Ddate%272026-06-26%27&limit=10",
+      "sha256_reponse": "a6eb38bdb29198023537d20b1c9fe0a37527f49953d2fa843a4813661163fe63"
+    },
+    {
+      "id": "decp-262101066002522024CCPA037101_15840000",
+      "notification": "2024-10-15",
+      "publication": "2024-10-22",
+      "nature": "rapprochement",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2226210106600252%22+and+id%3D%222024CCPA0371%22+and+datenotification%3Ddate%272024-10-15%27&limit=10",
+      "sha256_reponse": "4d7c62eefdade2f699c7f66ee81c54807260fac651c0897077281222a7e2cf72"
+    },
+    {
+      "id": "decp-262101066002522024CCPA037102_15840000",
+      "notification": "2024-10-14",
+      "publication": "2024-10-22",
+      "nature": "rapprochement",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2226210106600252%22+and+id%3D%222024CCPA0371%22+and+datenotification%3Ddate%272024-10-14%27&limit=10",
+      "sha256_reponse": "d7f4e766aea2897c6e769aecf88013581bae004733ea0795458cc8b2405c76d2"
+    },
+    {
+      "id": "decp-263810178000162024M24CCAS01_15897300",
+      "notification": "2024-10-16",
+      "publication": "2024-10-16",
+      "nature": "rapprochement",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2226381017800016%22+and+id%3D%222024M24CCAS%22+and+datenotification%3Ddate%272024-10-16%27&limit=10",
+      "sha256_reponse": "d0c0bd49d6dba159ccb2dfb1e556706ee7a178c44190d0d1e9a48a59927fe4a8"
+    },
+    {
+      "id": "decp-267600443000192024CCAS002_15897300",
+      "notification": "2024-10-15",
+      "publication": "2024-10-15",
+      "nature": "rapprochement",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2226760044300019%22+and+id%3D%222024CCAS0%22+and+datenotification%3Ddate%272024-10-15%27&limit=10",
+      "sha256_reponse": "441d2d8decf1b64f0bc2a1d0b0f8da014c59384fd47cf0baa7ef8007098168c5"
+    },
+    {
+      "id": "decp-2606002260007017860204066vk1mordt7nf_15897300",
+      "notification": "2026-10-29",
+      "publication": "2026-11-23",
+      "nature": "rapprochement",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2226060022600070%22+and+id%3D%22202625MS06404%22+and+datenotification%3Ddate%272026-10-29%27&limit=10",
+      "sha256_reponse": "2692bfc57a5c2d13e89e68cc4f05d8c2c11a97ddca717a06eebaed4426021e77"
+    },
+    {
+      "id": "decp-219300142000112026EGJOgCSf_g00_15897300",
+      "notification": "2026-08-13",
+      "publication": "2026-08-17",
+      "nature": "notification",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2221930014200011%22+and+id%3D%222026EGJOgCSf_g00%22+and+datenotification%3Ddate%272026-08-13%27&limit=10",
+      "sha256_reponse": "d93f50f974a8466a11100d207e527539cbde74216afdf4b6ec47a76d9d10e240"
+    },
+    {
+      "id": "decp-216207654002882026_1200_15897300",
+      "notification": "2026-09-11",
+      "publication": "2026-09-11",
+      "nature": "rapprochement",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2221620765400288%22+and+id%3D%222026%2F1200%22+and+datenotification%3Ddate%272026-09-11%27&limit=10",
+      "sha256_reponse": "c1cd338247488dc28ee571a94ed7e904594fd5b596fdcf92cff4c5d96469d2b9"
+    },
+    {
+      "id": "decp-267600260000172026_06_15800000",
+      "notification": "2026-08-03",
+      "publication": "2026-09-01",
+      "nature": "rapprochement",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2226760026000017%22+and+id%3D%222026.06%22+and+datenotification%3Ddate%272026-08-03%27&limit=10",
+      "sha256_reponse": "ece01b2c42aa3e331b5bb985654ccd97ef70194493aa6b2272e4279a2b1bf59e"
+    },
+    {
+      "id": "decp-265902916000472025_19_02_15897300",
+      "notification": "2025-09-30",
+      "publication": "2025-08-01",
+      "nature": "rapprochement",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2226590291600047%22+and+id%3D%222025.19.02%22+and+datenotification%3Ddate%272025-09-30%27&limit=10",
+      "sha256_reponse": "7087bdd6c4086d27332c05c2f7710182e8c2bc3f4622fecd77725352b3b3995b"
+    },
+    {
+      "id": "decp-216207654002882025_3700_15897300",
+      "notification": "2025-07-04",
+      "publication": "2025-07-04",
+      "nature": "rapprochement",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2221620765400288%22+and+id%3D%222025%2F3700%22+and+datenotification%3Ddate%272025-07-04%27&limit=10",
+      "sha256_reponse": "34b339482d4f6a25d630f273eaec6fe9c1446f61b3fd3cf2289fa07c03384572"
+    },
+    {
+      "id": "decp-216207654002882024_2500_15897300",
+      "notification": "2024-08-29",
+      "publication": "2024-08-30",
+      "nature": "rapprochement",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2221620765400288%22+and+id%3D%222024%2F2500%22+and+datenotification%3Ddate%272024-08-29%27&limit=10",
+      "sha256_reponse": "38d8906945f70dfbccb6870a9bfad36e96f87af3c066173f0be0d9eb141c9e9a"
+    },
+    {
+      "id": "decp-21450208000226202424_29_15800000",
+      "notification": "2024-07-16",
+      "publication": "2024-08-21",
+      "nature": "rapprochement",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2221450208000226%22+and+id%3D%22202424%2F29%22+and+datenotification%3Ddate%272024-07-16%27&limit=10",
+      "sha256_reponse": "d1006bbfca397ab9c7d1ee3c34d82666967f64f9d08b39c5c3d2ec639bef888e"
+    },
+    {
+      "id": "decp-2660028070001120232023_700_15897300",
+      "notification": "2023-10-03",
+      "publication": "2024-02-28",
+      "nature": "rapprochement",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2226600280700011%22+and+id%3D%2220232023%2F7%22+and+datenotification%3Ddate%272023-10-03%27&limit=10",
+      "sha256_reponse": "3ee683534469a66934afee1ba07b16e9fdbf1e087ddfeb3f6359ca31707f219b"
+    },
+    {
+      "id": "decp-260600226000701786020454u9x5pzt84kun_15842100",
+      "notification": "2026-10-29",
+      "publication": "2026-11-23",
+      "nature": "rapprochement",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2226060022600070%22+and+id%3D%22202625MS06606%22+and+datenotification%3Ddate%272026-10-29%27&limit=10",
+      "sha256_reponse": "a505fe1e75e8b2f46e1e0247807283ec22c0040f0a0630ae6e293e1f6d84f9b7"
+    },
+    {
+      "id": "decp-2000835250001020265101_15897300",
+      "notification": "2026-11-18",
+      "publication": "2026-11-24",
+      "nature": "notification",
+      "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2220008352500010%22+and+id%3D%2220265101%22+and+datenotification%3Ddate%272026-11-18%27&limit=10",
+      "sha256_reponse": "50b28f1d3df83cdfe5193722bc83a95f3d1cc08a3639e90f5d0586dcb537d046"
+    }
+  ],
+  "controle_cpv": 12,
+  "modification_thionville": "decp-215706722000182026CCAS26030_15897300",
+  "limites": [
+    "L’ancien lien gzip du 6 décembre a renvoyé HTTP 404. Comparaison avec le fonds par identifiant et déclaration, sans suppression.",
+    "Les requêtes ministérielles et le consolidé n’ont pas la même couverture. Les liens vérifiés individuellement portent sur les déclarations relues.",
+    "Dates de notification et de publication distinctes. Les ajouts publiés avant le 7 décembre sont des rattrapages.",
+    "Les montants des accords-cadres et les lots ne sont pas des dépenses exécutées. Les consultations liées restent distinctes."
+  ]
+}

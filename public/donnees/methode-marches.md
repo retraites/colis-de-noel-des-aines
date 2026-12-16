@@ -2,6 +2,16 @@
 
 Les achats retenus concernent les paniers de Noël et de fin d’année destinés aux aînés et aux retraités. La sélection porte sur l’objet du marché, le lot et sa description. La date de notification seule ne suffit pas. Si un contrat regroupe plusieurs fêtes, seuls les lots rattachables à Noël ou à la fin de l’année figurent au registre. Le [manifeste de contrôle](marches-manifeste.json) donne les effectifs par catégorie et l’empreinte du registre publié.
 
+## Actualisation du 16 décembre 2026
+
+Le relevé reprend les 1 731 notices et lots du fonds initial. La recherche sur les 3 400 023 lignes du fichier consolidé de Colmo, les déclarations du ministère et les avis du BOAMP ajoute 15 références au fonds. Les doublons sont rapprochés sur l’acheteur, le titulaire, l’objet, la durée et les dates. Les identifiants anciens restent disponibles lorsque le producteur modifie sa déclaration.
+
+Le registre passe de 852 à 863 références. Six attributions et quatre consultations de 2026 sont retrouvées dans des publications antérieures. Le rapprochement de la procédure toulousaine 24VC0245AOO avec [l’avis 25-136004](https://www.boamp.fr/telechargements/FILES/PDF/2025/12/25-136004.pdf) permet de réintégrer une attribution de 2025. Les 175 001 € HT déclarés sur douze mois et le plafond de 253 500 € figurent dans une même fiche. Aucun montant payé pour Noël 2025 n’en est déduit.
+
+Treize références déjà publiées ont été enrichies, dont la consultation de Martigues désormais assortie d’un résultat d’attribution. Les trois déclarations repérées après le 6 décembre à Drancy et Canteleu attendent une preuve de la période festive. Sur les 2 822 avis parus du 8 au 16 décembre au BOAMP, aucun des sept nouveaux intitulés repérés ne correspond aux colis de Noël des aînés.
+
+Le [bilan DECP](marches-decp-2026-12-16.json) et le [bilan BOAMP](marches-boamp-2026-12-16.json) détaillent les ressources, critères, empreintes et limites. Sur les 507 pistes BOAMP identifiées avant rapprochement, six ont rejoint les sources du fonds. Les [501 autres avis](collecte/boamp.json) demeurent des pistes documentaires.
+
 ## Ce que les pièces établissent
 
 Un avis de consultation décrit le besoin de l’acheteur. Une notification renseigne sur l’attribution d’un contrat à un fournisseur. Les bons de commande, mandats, factures et bilans de distribution permettent d’établir les dépenses exécutées et les volumes remis. Plusieurs lots peuvent concourir à la même opération. Un plafond pluriannuel peut couvrir plusieurs distributions. Ces particularités rendent l’addition générale des montants ininterprétable. Une campagne peut apparaître dans les fiches de distribution et dans les pièces de son marché.
@@ -18,7 +28,7 @@ Un avis de consultation décrit le besoin de l’acheteur. Une notification rens
 
 Le fichier Colibre a été produit le 6 décembre 2026. Le modèle repris de ce projet identifie un lot par l’acheteur, l’identifiant local du marché et le code CPV. Les sources complémentaires restent accessibles dans chaque fiche. La documentation technique ministérielle détaille les montants à renseigner, la durée de référence et le régime des accords-cadres. [Guide des données essentielles, ministère de l’Économie](https://www.economie.gouv.fr/files/files/media-document/FT_publication_donnees_essentielles_commande_publique.pdf)
 
-## Extraction et rapprochements
+## Extraction et rapprochements du fonds initial
 
 1. Recherche dans les objets de marché des formes « colis », « coffret », « panier » et « corbeille », au singulier et au pluriel. La présélection Colibre examine également le terme « gourmandise ». Sur le flux Colibre, l’import conserve les notifications initiales identifiées par la valeur zéro du champ de modification et applique la date d’arrêt à la notification et à la publication.
 2. Sélection des objets et des acheteurs pertinents par des critères de texte portant sur les paniers garnis, la dimension festive, les destinataires ou les prestations sociales. Le filtre retient aussi les ingrédients intégrés aux lots nommément associés à une opération. Les objets identifiables de voirie, électricité, propreté ou logistique sans rapport avec une distribution sont écartés. Certains montants portent sur la préparation ou des fournitures associées. Le libellé et l’étendue du lot en précisent le périmètre.

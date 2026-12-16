@@ -1,0 +1,59 @@
+{
+  "titre": "Population âgée de 65 ans ou plus par commune",
+  "producteur": "Insee",
+  "jeu": "Recensement de la population, exploitation principale",
+  "annee": 2023,
+  "geographie": "2026-01-01",
+  "sources": {
+    "rp2023": {
+      "champ": "France hors Mayotte",
+      "publication": "https://www.insee.fr/fr/statistiques/9005956",
+      "date_publication": "2026-10-13",
+      "archive": "https://www.insee.fr/fr/statistiques/fichier/9005956/DS_RP_POPULATION_PRINC_2023_CSV_FR.zip",
+      "sha256": "553ab6016f4693e820efefd683740ec571d54226aaf7b7ad52fbd27b2d4c01bf",
+      "table": "DS_RP_POPULATION_PRINC_2023_data.csv"
+    },
+    "rp2023_com": {
+      "champ": "Saint-Pierre-et-Miquelon, Saint-Barthélemy et Saint-Martin",
+      "publication": "https://www.insee.fr/fr/statistiques/9006084?sommaire=9006414",
+      "date_publication": "2026-06-25",
+      "archive": "https://www.insee.fr/fr/statistiques/fichier/9006084/base_cc_evol_struct_pop_com_2023_csv.zip",
+      "sha256": "7215c0b6319b79e9e4184ccb07416de043f5a1c9c0cd8e94022149021bb95bf1",
+      "sous_archive": "DS_RP_POPULATION_PRINC_COM.zip",
+      "table": "DS_RP_POPULATION_PRINC_COM.csv"
+    }
+  },
+  "selection": {
+    "TIME_PERIOD": "2023",
+    "FREQ": "A",
+    "GEO_OBJECT": "COM",
+    "SEX": "_T",
+    "RP_MEASURE": "POP",
+    "OBS_STATUS": "A",
+    "AGE": "Y_GE65"
+  },
+  "mesure": "Effectif OBS_VALUE des 65 ans ou plus, tous sexes, sans arrondi supplémentaire. Le CSV inclut aussi le total tous âges (AGE=_T).",
+  "lecture": "Les effectifs pondérés du recensement peuvent être fractionnaires. Ce sont des habitants. Le nombre de bénéficiaires et les conditions locales d’attribution restent distincts.",
+  "perimetre": "Codes communaux du 1er janvier 2026. Pour les communes nouvelles, seul le périmètre communal de cette géographie est retenu. Paris, Lyon et Marseille figurent chacune une fois. Aucune ventilation des anciennes communes ni extrapolation aux collectivités hors champ.",
+  "absence": "Une clé absente indique une donnée indisponible. Un effectif nul interdit aussi le calcul d’un ratio.",
+  "controle": {
+    "communes_annuaire": 34958,
+    "communes_renseignees": 34860,
+    "communes_france_hors_mayotte": 34858,
+    "communes_saint_pierre_et_miquelon": 2,
+    "communes_absentes_par_territoire": {
+      "976": 17,
+      "987": 48,
+      "988": 33
+    },
+    "collectivites_hors_annuaire": [
+      "97701",
+      "97801"
+    ],
+    "arrondissements_municipaux_ecartes": 45,
+    "communes_avec_effectif_nul": 10,
+    "france_hors_mayotte_65_plus_insee": 14412774.99459,
+    "france_hors_mayotte_65_plus_somme_communale": 14412774.99469,
+    "ecart": "La somme des effectifs communaux peut différer légèrement du total national publié en raison de la précision décimale du fichier Insee."
+  }
+}
