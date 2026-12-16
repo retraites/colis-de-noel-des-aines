@@ -1,7 +1,14 @@
 // Les liens et formulaires GET du HTML pré-rendu fonctionnent sans charger le catalogue.
 const page=location.pathname.split("/").pop()?.replace(/\.html$/,"")||"index";
 const query=new URLSearchParams(location.search), racine=document.getElementById("panier");
-const application=()=>import("__APPLICATION__");
+let feuille;
+function stylesComplets(){
+  if(feuille)return;
+  feuille=document.createElement("link");feuille.rel="stylesheet";feuille.href="__STYLES__";
+  feuille.addEventListener("error",()=>{feuille.remove();feuille=null},{once:true});
+  document.head.append(feuille);
+}
+const application=()=>{stylesComplets();return import("__APPLICATION__")};
 const interactives=new Set(["missions","relecture","contribuer","alertes"]);
 const detail=["fiche","marche","commune"].includes(page);
 function ancre(){
@@ -36,7 +43,7 @@ function recherche(){
  async function actualiser(){
   if(code) {code.remove();code=null;const n=champ.form.elements.saisie;if(n)n.disabled=false}
   const q=champ.value.trim();if(q.length<2)return fermer();
-  charge??=import("__SUGGESTIONS__");
+  stylesComplets();charge??=import("__SUGGESTIONS__");
   try{
    const agence=await charge;const rows=await agence.suggestions(q,champ.form.elements.departement?.value||"");
    if(document.activeElement!==champ||q!==champ.value.trim())return;
@@ -91,7 +98,7 @@ async function demarrer(){
     let actif=false;
     const charger=async()=>{
       if(actif)return;actif=true;obs?.disconnect();
-      try{await import("__REGISTRE__")}catch{actif=false;zone.setAttribute("aria-busy","false");zone.insertAdjacentHTML("afterbegin",'<p role="alert">Chargement impossible. <a href="./index.html#registre">Réessayer</a></p>')}
+      try{stylesComplets();await import("__REGISTRE__")}catch{actif=false;zone.setAttribute("aria-busy","false");zone.insertAdjacentHTML("afterbegin",'<p role="alert">Chargement impossible. <a href="./index.html#registre">Réessayer</a></p>')}
     };
     const obs='IntersectionObserver'in window?new IntersectionObserver(es=>{if(es.some(x=>x.isIntersecting))charger()},{rootMargin:'110px'}):null;
     if(obs)obs.observe(zone);else charger();
@@ -99,7 +106,7 @@ async function demarrer(){
    }
  }
  if(detail&&query.size){
-   const donnerLaMain=()=>import("__FICHE__");
+   const donnerLaMain=()=>{stylesComplets();return import("__FICHE__")};
    const main=document.querySelector("main");
    if(main){
      const cible=main.querySelector(".actions-ville button");
