@@ -74,11 +74,11 @@ def _document_municipal(adresse, m, public):
     if (re.search(r"[%@\\<>?#\x00-\x1f\x7f]|(?:gh[pousr]_|github_pat_|bearer|token|password|signature|sessionid)", chemin, re.I)
             or re.search(r"(?:^|[^0-9])(?:0|33)[1-9](?:[._ -]?[0-9]{2}){4}(?![0-9])", chemin)
             or re.search(r"%(?:2f|5c)", adresse.path, re.I)
-            or any(t in ("", ".", "..") or len(t) > 180 for t in chemin.split("/")[1:])):
+            or any(t in ("", ".", "..") or len(t) > 180 for t in chemin.rstrip("/").split("/")[1:])):
         return False
     # Fichiers documentaires sur le seul site officiel de cette commune.
     return (chemin.lower().endswith(".pdf") or bool(re.fullmatch(r"/file/[0-9]+/download", chemin))
-            or bool(re.search(r"\b(?:colis|paniers?|coffrets?|aines|seniors|noel|retraites)\b", _texte(chemin))))
+            or bool(re.search(r"\b(?:colis|paniers?|coffrets?|aines|seniors|noel|retraites|ccas)\b", _texte(chemin))))
 
 
 def piece(url, m, public=PUBLIC):
@@ -100,6 +100,8 @@ def piece(url, m, public=PUBLIC):
         editeur = "Actes de la collectivité · SITIV"
     elif LYON.fullmatch(base) and m.get("dept") == "69":
         editeur = "Profil d’acheteur du Grand Lyon"
+    elif re.fullmatch(r"https://www\.marches-publics\.info/avis/index\.cfm\?IDS=[0-9]{1,4}&fuseaction=pub\.affPublication&refPub=MPI-pub-[0-9]{10}&serveur=MPI", base):
+        editeur = "Profil d’acheteur · Marchés publics"
     elif (re.fullmatch(r"https://www\.e-marchespublics\.com/appel-offre/[a-z-]+/[a-z-]+/[a-z-]+/[0-9]{4,10}/[0-9]{2,9}", base)
           and "/" + "-".join(t for t in _texte(m["city"]).split() if len(t) > 1) + "/" in base):
         editeur = "Profil d’acheteur · e-marchespublics"

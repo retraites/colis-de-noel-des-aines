@@ -9,6 +9,7 @@ const PAR_PARTIE = 100;
 const MAX_OCTETS = 8 * 1024 * 1024;
 const boamp = /^https:\/\/www\.boamp\.fr\/pages\/avis\/\?q=idweb:\d{2}-\d{1,8}$/;
 const lyon = /^https:\/\/marchespublics\.grandlyon\.com\/avis\/index\.cfm\?IDS=6&fuseaction=pub\.affPublication&refPub=MPI-pub-\d{1,20}&serveur=MPI$/;
+const profil = /^https:\/\/www\.marches-publics\.info\/avis\/index\.cfm\?IDS=[0-9]{1,4}&fuseaction=pub\.affPublication&refPub=MPI-pub-[0-9]{10}&serveur=MPI$/;
 const sensible = /(?:gh[pousr]_|github_pat_)|(?:^|[^a-z0-9])(?:access[_-]?token|api[_-]?key|authorization|bearer|password|secret|signature|sessionid|token)(?:$|[^a-z0-9])/i;
 // Ne pas confondre un numéro de téléphone et les chiffres d'un SIRET plus long.
 const telephone = /(?:^|[^\d])(?:\+33\s?(?:\(0\))?|0)[1-9](?:[ .-]?\d{2}){4}(?!\d)/;
@@ -17,7 +18,7 @@ function lienAdmis(lien) {
   if (typeof lien!=="string" || lien.length>2048 || urlPublique(lien)!==lien) return false;
   const [base,ancre,...suite]=lien.split("#");
   if (suite.length || (ancre!==undefined && !/^page=[1-9]\d{0,5}$/.test(ancre))) return false;
-  if (base.includes("?")) return boamp.test(base) || lyon.test(base);
+  if (base.includes("?")) return boamp.test(base) || lyon.test(base) || profil.test(base);
   try {
     const clair=decodeURIComponent(base).normalize("NFKC");
     // Pas de séparateur masqué, de double encodage, d'adresse ou de contrôle.
