@@ -102,7 +102,11 @@ def _classer(ligne, campagnes, dossier, public):
             or d["taxe"] not in ("HT", "TTC", None) or not isinstance(d["fiche"], str)
             or not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,199}", d["fiche"])):
         raise depenses.Refus
-    if depenses.valider_source(d["source"], d["code"], campagnes, public, d["page"]) != d["source"]:
+    fiches = [c for c in campagnes if c.get("id") == d["fiche"] and c.get("code") == d["code"]
+              and c.get("year") == d["annee"]]
+    org = depenses.organisme(fiches[0]) if len(fiches) == 1 else None
+    if depenses.valider_source(d["source"], d["code"], campagnes, public, d["page"],
+                               annee=d["annee"], organisme=org) != d["source"]:
         raise depenses.Refus
     chemin = dossier / (d["fiche"] + ".json")
     if chemin.is_symlink():

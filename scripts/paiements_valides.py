@@ -72,7 +72,8 @@ def valider(d, marches, campagnes, public=PUBLIC):
     if any(c.get("amountKind") == "depense" for c in candidates):
         raise ValueError("Une dépense existe déjà pour ce Noël.")
     if (not isinstance(source, str) or not source.lower().endswith(".pdf")
-            or depenses.valider_source(source, code, campagnes, public, page) != source):
+            or depenses.valider_source(source, code, campagnes, public, page,
+                                       annee=annee, organisme=payeur) != source):
         raise ValueError("Justificatif non admissible.")
     return {k: d[k] for k in CHAMPS}
 
