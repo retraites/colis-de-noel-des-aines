@@ -84,6 +84,18 @@ class PublicationMarches(unittest.TestCase):
             with patch.object(edition,"recevoir",return_value=[d]):
                 edition.confirmer()
 
+    def test_seuls_les_exports_deja_verifies_evitent_le_second_controle_pr(self):
+        workflow = (mv.ROOT / ".github/workflows/pages.yml").read_text(encoding="utf-8")
+        filtre = workflow.split("  pull_request:\n")[1].split("  workflow_dispatch:")[0]
+        self.assertIn("paths-ignore:", filtre)
+        self.assertEqual({l.strip()[3:-1] for l in filtre.splitlines() if l.strip().startswith("- '")},
+                         {*edition.EXPORTS, "data/marches-valides/*.json"})
+        self.assertIn("push:\n    branches: [main]\n  pull_request:", workflow)
+        for action in ("marches.yml","pages.yml"):
+            s = (mv.ROOT / ".github/workflows" / action).read_text(encoding="utf-8")
+            for test in ("npm test", "node --test", "unittest discover"):
+                self.assertIn(test, s)
+
     def test_isoler_decembre_et_bloquer_un_conflit(self):
         fonds = {m["id"]: m for m in mv.charger(mv.FONDS)}
         clamart = fonds["boamp-25-3529"]

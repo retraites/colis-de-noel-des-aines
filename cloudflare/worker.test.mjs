@@ -463,6 +463,13 @@ const achat = "https://marchespublics.grandlyon.com/avis/index.cfm?IDS=6&fuseact
 const bulletin = "https://mairie.example.org/actualit%C3%A9s/bulletin%20hiver.pdf#page=9";
 const decision = {id:"decp-Exemple_42",empreinte:"a".repeat(64),sources:[avis,achat,bulletin]};
 const paquet = {marches:[decision]};
+test("les références numériques des profils d’acheteur excluent les paramètres libres",async t=>{
+  const {env}=configMarches(t);
+  const url="https://www.marches-publics.info/avis/index.cfm?IDS=25&fuseaction=pub.affPublication&refPub=MPI-pub-2025091004&serveur=MPI";
+  for (const [lien,statut] of [[url,204],[url+"&commentaire=libre",400],[url.replace("2025091004","inconnu"),400]]) {
+    assert.equal((await relais(env,{corps:{marches:[{...decision,sources:[lien]}]}})).status,statut);
+  }
+});
 function configMarches(t) {
   const contexte=configEdition(t);
   contexte.local.exec(readFileSync(new URL("migrations/0007_marches.sql",import.meta.url),"utf8"));

@@ -82,7 +82,7 @@ Le seul champ de premier niveau est `marches`, un tableau de 0 à 1 000 objets a
 
 - `id` est unique dans le lot et commence par `decp-` ou `boamp-`. Seules les lettres ASCII, les chiffres, le tiret et le soulignement sont autorisés, sur 250 caractères au maximum.
 - `empreinte` contient 64 caractères hexadécimaux minuscules. Le Worker contrôle le format. Le script de publication doit recalculer le SHA-256 de la ligne brute et contrôler sa concordance avant toute intégration.
-- `sources` contient une à trois URL HTTPS publiques distinctes de 2 048 caractères au maximum. Seule l’ancre facultative `#page=N` est acceptée. Les seuls paramètres admis sont ceux des avis BOAMP par identifiant et des références numériques `MPI-pub-` de Grand Lyon. Le Worker rejette les coordonnées et secrets reconnaissables. Il ne consulte pas les liens. Les scripts restent responsables de la vérification des documents et de leur caractère public.
+- `sources` contient une à trois URL HTTPS publiques distinctes de 2 048 caractères au maximum. Seule l’ancre facultative `#page=N` est acceptée. Les seuls paramètres admis sont ceux des avis BOAMP par identifiant et des références numériques `MPI-pub-` du Grand Lyon et de Marchés publics Info. Le Worker rejette les coordonnées et secrets reconnaissables. Il ne consulte pas les liens. Dot lit les documents. Les scripts vérifient leur provenance et leur concordance avec le fonds.
 
 La taille maximale de cet envoi est de 8 Mio. Un lot invalide ou une erreur d’écriture laisse intact l’instantané précédent. La table D1 contient uniquement les décisions courantes, réparties par groupes de 100 au maximum. Elle est indépendante des propositions, des dépenses et des avis privés.
 
