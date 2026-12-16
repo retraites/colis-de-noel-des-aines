@@ -30,6 +30,21 @@ def verifier():
         if a!=b:raise ValueError()
     print("Lot limité aux montants demandés et à leurs justificatifs.")
 
+def etat_pr(pr, depot, base, tete, branche):
+    if (pr["state"]!="open" or pr["draft"] is not False
+            or pr["head"]["repo"]["full_name"]!=depot or pr["head"]["ref"]!=branche
+            or pr["head"]["sha"]!=tete or pr["base"]["ref"]!="main" or pr["base"]["sha"]!=base
+            or pr["mergeable"] is False):
+        raise ValueError()
+    return "pret" if pr["mergeable"] is True and pr.get("mergeable_state")=="clean" else "attendre"
+
 if __name__=="__main__":
-    try:verifier()
-    except Exception:raise SystemExit("Le lot ne correspond pas exactement aux changements attendus.") from None
+    import sys
+    try:
+        if len(sys.argv)==6 and sys.argv[1]=="--etat-pr":
+            print(etat_pr(json.load(sys.stdin),*sys.argv[2:]))
+        elif len(sys.argv)==1:
+            verifier()
+        else:
+            raise ValueError()
+    except Exception:raise SystemExit("Le lot ou la PR ne correspond pas exactement aux changements attendus.") from None
