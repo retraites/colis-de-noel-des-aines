@@ -33,10 +33,17 @@ async function liste(db, params) {
       "SELECT f.proposition AS id,f.issue,e.statut FROM file_automate f " +
       "JOIN correspondance_edition c ON c.proposition=f.proposition " +
       "JOIN file_edition e ON e.ref=c.ref " +
-      "WHERE f.issue IS NOT NULL AND e.statut IN ('publie','conflit') " +
+      "WHERE f.issue IS NOT NULL " +
       "ORDER BY f.issue,f.proposition"
     )]);
-    return json({suivis:lot.results});
+    // Même lecture pour les décisions finales et les attentes à rapprocher
+    // des issues. Conserver le contrat historique de la liste des suivis.
+    const suivis=[], attentes=[];
+    for (const {id,issue,statut} of lot.results) {
+      if (statut==="attente") attentes.push({id,issue});
+      else if (statut==="publie" || statut==="conflit") suivis.push({id,issue,statut});
+    }
+    return json({suivis,attentes});
   }
   const limite=params.get("limite") ?? "20";
   if ([...params.keys()].some(k=>k!=="limite") || params.getAll("limite").length>1 ||
