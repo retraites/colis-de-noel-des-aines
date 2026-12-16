@@ -11,7 +11,7 @@ node preparer.mjs
 node --test worker.test.mjs relecture.test.mjs reservations.test.mjs
 ```
 
-La préparation copie les modules de validation partagés et génère un index réduit des fiches et des missions dans `.gen/`. Les fichiers de ce répertoire sont régénérés à chaque déploiement. Redéployer le Worker après l’ajout de nouvelles fiches ou un changement du référentiel communal pour qu’il reconnaisse les nouveaux identifiants.
+La préparation copie les modules de validation partagés et génère des index réduits dans `.gen/` à chaque déploiement. Redéployer le Worker après l’ajout de campagnes, de références au registre brut ou un changement du référentiel communal. Un marché déjà présent dans le registre brut au déploiement peut recevoir des contributions dès son intégration au site.
 
 ## Première activation du service
 
@@ -69,6 +69,24 @@ La migration `0006_edition.sql` sépare les montants publiables de la correspond
 3. L’automate privé interroge `GET /api/automate?suivi=1` avec sa propre clé. Le tableau `suivis` contient uniquement `id`, `issue` et `statut` pour les résultats finaux reliés à une issue. Plusieurs dossiers peuvent justifier la même édition. Aucune de ces étapes ne modifie les avis ni l’état de relecture d’origine.
 
 Pour vérifier l’activation sans consulter de donnée réelle, `HEAD /api/edition` avec la clé d’édition doit renvoyer 204 sans corps.
+
+## Relais des marchés validés
+
+Appliquer la migration isolée `0007_marches.sql` avant d’activer les scripts. Les deux clés de la passerelle d’édition restent distinctes. Les requêtes vers `/api/marches` passent en HTTPS avec `Authorization: Bearer …`, sans origine navigateur ni paramètre dans l’adresse.
+
+- `HEAD` avec l’une des deux clés vérifie l’accès et le schéma. La réponse 204 est vide.
+- `POST` avec `CLE_AUTOMATE` et `Content-Type: application/json` remplace toute la liste en une transaction. La réponse 204 est vide. En cas d’interruption le script peut renvoyer la même liste. Sérialiser les envois pour éviter de remplacer une révision récente par une plus ancienne.
+- `GET` avec `CLE_EDITION` renvoie le dernier instantané complet, initialement `{"marches":[]}`. La lecture conserve la liste. Il n’y a aucun accusé de publication.
+
+Le seul champ de premier niveau est `marches`, un tableau de 0 à 1 000 objets ayant exactement trois champs. Une liste vide efface l’instantané. En cas d’échec de la collecte, conserver l’instantané précédent en suspendant l’envoi.
+
+- `id` est unique dans le lot et commence par `decp-` ou `boamp-`. Seules les lettres ASCII, les chiffres, le tiret et le soulignement sont autorisés, sur 250 caractères au maximum.
+- `empreinte` contient 64 caractères hexadécimaux minuscules. Le Worker contrôle le format. Le script de publication doit recalculer le SHA-256 de la ligne brute et contrôler sa concordance avant toute intégration.
+- `sources` contient une à trois URL HTTPS publiques distinctes de 2 048 caractères au maximum. Seule l’ancre facultative `#page=N` est acceptée. Les seuls paramètres admis sont ceux des avis BOAMP par identifiant et des références numériques `MPI-pub-` de Grand Lyon. Le Worker rejette les coordonnées et secrets reconnaissables. Il ne consulte pas les liens. Les scripts restent responsables de la vérification des documents et de leur caractère public.
+
+La taille maximale de cet envoi est de 8 Mio. Un lot invalide ou une erreur d’écriture laisse intact l’instantané précédent. La table D1 contient uniquement les décisions courantes, réparties par groupes de 100 au maximum. Elle est indépendante des propositions, des dépenses et des avis privés.
+
+Le formulaire vérifie aussi les identifiants de `data/contrats.json` avec un index séparé limité à la commune, au département, au code INSEE et à l’année. Une personne connaissant l’identifiant d’un marché brut peut donc déposer une pièce avant sa sélection publique. Ce dépôt n’est pas une validation. L’index supplémentaire est réservé au formulaire. Il n’étend ni l’édition des dépenses ni les droits d’intégration de la rédaction.
 
 ## Relecture privée et accès
 

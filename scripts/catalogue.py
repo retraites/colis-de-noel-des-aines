@@ -11,6 +11,7 @@ from zoneinfo import ZoneInfo
 from pathlib import Path
 from couverture import build_coverage
 from depenses_validees import integrer as integrer_depenses
+from marches_valides import appliquer as appliquer_marches
 from collecte.lexique import mention_senior
 from collecte.perimetre_marches import marche_senior
 
@@ -41,7 +42,8 @@ def publier_manifeste(marches):
     empreinte = hashlib.sha256((PUBLIC / "marches.json").read_bytes()).hexdigest()
     original.update(
         fichier="marches.json", empreinte_sha256=empreinte,
-        perimetre="Paniers de Noël et de fin d’année destinés aux aînés ou retraités. Le titre du lot ou la description doit permettre de rattacher le marché aux fêtes.",
+        perimetre="Paniers de Noël et de fin d’année destinés aux aînés ou retraités. Le titre, la description ou les pièces publiques rapprochées doivent permettre de rattacher le marché aux fêtes.",
+        marches_reintegres_sur_pieces=len(list((DATA/"marches-valides").glob("*.json"))),
         notices_ou_lots=len(marches),
         attributions=sum(m["stage"]=="attribution" for m in marches),
         consultations=sum(m["stage"]=="consultation" for m in marches),
@@ -150,7 +152,8 @@ def build():
     rattacher_au_millesime(campaigns)
     # Conserver les pièces sources dans data/. Publier exclusivement le périmètre
     # de Noël, avant tout calcul de couverture, de tarif ou de position sur la carte.
-    eligibles=[m for m in json.loads((DATA/"contrats.json").read_text()) if marche_senior(m)]
+    fonds = appliquer_marches(json.loads((DATA/"contrats.json").read_text()))
+    eligibles=[m for m in fonds if marche_senior(m)]
     selection=json.loads(subprocess.run(
         ["node", str(ROOT/"scripts/selection-noel.mjs")],
         input=json.dumps({"campagnes":campaigns, "marches":eligibles},ensure_ascii=False).encode("utf-8"),
@@ -158,6 +161,9 @@ def build():
     ).stdout)
     campaigns=selection["campagnes"]
     markets=selection["marches"]
+    validations = {f.stem for f in (DATA/"marches-valides").glob("*.json")}
+    if not validations <= {m["id"] for m in markets}:
+        raise ValueError("Marché relu hors du périmètre de Noël.")
     assert campaigns and markets, "Sélection de Noël vide"
     integrer_depenses(campaigns, DATA / "depenses-validees", PUBLIC)
     campaigns.sort(key=lambda r:(-r["year"],r["city"],r["title"]))
@@ -187,4 +193,3 @@ def build():
     print(f"{len(campaigns)} campagnes, {len(markets)} marchés, {len(DIRECTORY)} communes")
 if __name__=="__main__":
     build()
-

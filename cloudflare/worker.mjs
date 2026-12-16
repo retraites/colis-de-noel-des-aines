@@ -1,29 +1,37 @@
 import { automate, automateActif, cleAutomate, cleEdition } from "./automate.mjs";
 import { edition } from "./edition.mjs";
+import { marches } from "./marches.mjs";
 import { relecture, acces, authentifier } from "./relecture.mjs";
 import { reservations, missionConnue } from "./reservations.mjs";
 import { empreinteDepot, validerFormulaire } from "./.gen/lib/depot.mts";
 import { sansCoordonnees } from "./.gen/lib/source-publique.mts";
 import fiches from "./.gen/fiches.json" with { type: "json" };
+import contrats from "./.gen/contrats.json" with { type: "json" };
 
 const MAX_OCTETS = 12_000;
 const tropLong = "Le formulaire dépasse la taille maximale autorisée.";
 const temporaire = "Trop de demandes en peu de temps. Réessayez dans une minute.";
 
 // La taille annoncée est facultative. Limiter aussi la lecture effective du flux.
-async function lire(request) {
-  if (Number(request.headers.get("content-length")) > MAX_OCTETS) return { erreur: 413 };
+async function lire(request, maximum=MAX_OCTETS) {
+  if (Number(request.headers.get("content-length")) > maximum) return { erreur: 413 };
   if (!request.body) return { erreur: 400 };
   const reader = request.body.getReader();
-  const data = new Uint8Array(MAX_OCTETS);
+  let data = new Uint8Array(Math.min(MAX_OCTETS,maximum));
   let longueur = 0;
   try {
     for (;;) {
       const { done, value } = await reader.read();
       if (done) break;
-      if (longueur + value.byteLength > MAX_OCTETS) {
+      const taille = longueur + value.byteLength;
+      if (taille > maximum) {
         await reader.cancel().catch(() => {});
         return { erreur: 413 };
+      }
+      if (taille>data.byteLength) {
+        const suite = new Uint8Array(Math.min(maximum,Math.max(taille,data.byteLength*2)));
+        suite.set(data);
+        data = suite;
       }
       data.set(value, longueur);
       longueur += value.byteLength;
@@ -75,6 +83,7 @@ export default {
     const url = new URL(request.url);
     const route = url.pathname;
     if (route==="/api/edition") return edition(request,env,lire);
+    if (route==="/api/marches") return marches(request,env,lire);
     if (route==="/api/automate") return automate(request,env,lire);
     const prive = route==="/api/relecture" || route==="/api/acces";
     const depot = route==="/api/propositions";
@@ -138,7 +147,8 @@ export default {
       if (!data || typeof data!=="object" || Array.isArray(data)) return refus(400,"Formulaire invalide.");
       const { mission="", ...formulaire } = data;
       if (mission!=="" && !missionConnue(mission)) return refus(400,"Mission inconnue. Actualisez la liste des missions.");
-      const p = validerFormulaire(formulaire,id=>Object.hasOwn(fiches,id) ? fiches[id] : undefined);
+      const p = validerFormulaire(formulaire,id=>Object.hasOwn(fiches,id) ? fiches[id] :
+        Object.hasOwn(contrats,id) ? contrats[id] : undefined);
       if (typeof p === "string") return refus(400,p);
       if (coordonnees(p)) return refus(400,"Retirez les coordonnées personnelles de votre proposition.");
       if (!(await env.CAMPAGNE.limit({key:(p.code || p.fiche)+"/"+p.annee})).success) return ralentir();
