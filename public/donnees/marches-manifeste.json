@@ -1,19 +1,19 @@
 {
-  "date_arret": "2026-12-06",
+  "date_arret": "2026-12-16",
   "fichier": "marches.json",
-  "empreinte_sha256": "6b6c3fb827c183ea0c03acb24bdb14e8152a1e161f2966f3fae08d6a7fc3e9ef",
-  "notices_ou_lots": 852,
-  "attributions": 574,
-  "consultations": 278,
-  "communes": 215,
+  "empreinte_sha256": "c493b8b8604b97230525fbed0f28f7438a50807044aa38e3c1a1b4911cc7cc93",
+  "notices_ou_lots": 863,
+  "attributions": 582,
+  "consultations": 281,
+  "communes": 219,
   "autres_territoires_ou_organismes": 1,
   "exercices": [
     2015,
     2026
   ],
-  "montants_qualifies": 481,
-  "notices_avec_lien_ministeriel": 306,
-  "licence_colibre": "Licence Ouverte / Open Licence 2.0 – Colmo, 6 décembre 2026",
+  "montants_qualifies": 490,
+  "notices_avec_lien_ministeriel": 321,
+  "licence_colibre": "Licence Ouverte / Open Licence 2.0 – Colmo, 16 décembre 2026",
   "controles": {
     "identifiants_uniques": true,
     "codes_hors_perimetre_communaux_a_null": true,
@@ -23,32 +23,56 @@
     "couverture_exhaustive_attestee": false,
     "recalcul_hors_connexion_identique": true
   },
-  "extraits": {
-    "recherche-api-raw-colibre.json": {
-      "nombre_de_lignes": 4118,
-      "sha256": "73113bdae3e45c98057e11e332bfae95bfd7f32f5f353bca7f9bc7dc7b6adb27"
-    },
-    "recherche-api-raw-decp-2022-marches-valides.json": {
-      "nombre_de_lignes": 1555,
-      "sha256": "7bd08dbbe308eefca77dcfccb782573ff621271aaa427e4800db7edbbffcc601"
-    },
-    "recherche-api-raw-decp-v3-marches-valides.json": {
-      "nombre_de_lignes": 1269,
-      "sha256": "b7a433074dc6ca9e69bfe6d37e1e09fb2cccf5c82779063f69c11705bf1e862d"
-    },
-    "recherche-api-raw-decp_augmente.json": {
-      "nombre_de_lignes": 2009,
-      "sha256": "10deaec022d3df24e1ad7cdb1db2225c2758d2a6dc6f69dcffc7b495cc8f2f7c"
-    },
-    "recherche-api-raw-boamp.json": {
-      "nombre_de_lignes": 4393,
-      "sha256": "50d79538bc28641e80e5f4e5aa5297c7de1cbe7f9a00e4d2aab0bfaad8a6161a"
-    },
-    "marche-boamp-sources.tmp.json": {
-      "nombre_de_lignes": 4401,
-      "sha256": "ae6e5e0d20680f60da6a32365f47b20f287c30131b39ea834a4504a6c52849f1"
+  "source_colibre_gzip_sha256": "ed2ab4da0304c3b6bba3a4cc2f056a904c39794a840b8c4a201b4d43dea0ea85",
+  "perimetre": "Paniers de Noël et de fin d’année destinés aux aînés ou retraités. Le titre du lot ou la description doit permettre de rattacher le marché aux fêtes.",
+  "fonds_avant_actualisation": {
+    "date_arret": "2026-12-06",
+    "revision": "d792b25e9b3abdfe6c17086ca3abe101e5685889",
+    "notices_ou_lots": 852,
+    "bruts": 1731,
+    "empreinte_sha256": "6b6c3fb827c183ea0c03acb24bdb14e8152a1e161f2966f3fae08d6a7fc3e9ef",
+    "source_colibre_gzip_sha256": "3a7e2fd31acd76141981f043594a2b7c91fa3b3bfa7d3a46c2f7d0e39e43b05a",
+    "extraits": {
+      "recherche-api-raw-colibre.json": {
+        "nombre_de_lignes": 4118,
+        "sha256": "73113bdae3e45c98057e11e332bfae95bfd7f32f5f353bca7f9bc7dc7b6adb27"
+      },
+      "recherche-api-raw-decp-2022-marches-valides.json": {
+        "nombre_de_lignes": 1555,
+        "sha256": "7bd08dbbe308eefca77dcfccb782573ff621271aaa427e4800db7edbbffcc601"
+      },
+      "recherche-api-raw-decp-v3-marches-valides.json": {
+        "nombre_de_lignes": 1269,
+        "sha256": "b7a433074dc6ca9e69bfe6d37e1e09fb2cccf5c82779063f69c11705bf1e862d"
+      },
+      "recherche-api-raw-decp_augmente.json": {
+        "nombre_de_lignes": 2009,
+        "sha256": "10deaec022d3df24e1ad7cdb1db2225c2758d2a6dc6f69dcffc7b495cc8f2f7c"
+      },
+      "recherche-api-raw-boamp.json": {
+        "nombre_de_lignes": 4393,
+        "sha256": "50d79538bc28641e80e5f4e5aa5297c7de1cbe7f9a00e4d2aab0bfaad8a6161a"
+      },
+      "marche-boamp-sources.tmp.json": {
+        "nombre_de_lignes": 4401,
+        "sha256": "ae6e5e0d20680f60da6a32365f47b20f287c30131b39ea834a4504a6c52849f1"
+      }
     }
   },
-  "source_colibre_gzip_sha256": "3a7e2fd31acd76141981f043594a2b7c91fa3b3bfa7d3a46c2f7d0e39e43b05a",
-  "perimetre": "Paniers de Noël et de fin d’année destinés aux aînés ou retraités. Le titre du lot ou la description doit permettre de rattacher le marché aux fêtes."
+  "actualisation": {
+    "decp": "marches-decp-2026-12-16.json",
+    "boamp": "marches-boamp-2026-12-16.json",
+    "bruts": 1746,
+    "ajouts_au_fonds": 15,
+    "mises_a_jour_du_fonds": 29,
+    "rattachement_sur_piece": {
+      "id": "decp-213105554000172525V3_15897300",
+      "avis": "25-136004",
+      "justificatifs": [
+        "https://www.boamp.fr/telechargements/FILES/PDF/2025/12/25-136004.pdf",
+        "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2221310555400017%22+and+id%3D%222525%22+and+datenotification%3Ddate%272025-08-27%27&limit=10"
+      ]
+    },
+    "depenses_executees_ajoutees": 0
+  }
 }

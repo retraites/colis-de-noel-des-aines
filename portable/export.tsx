@@ -5,6 +5,7 @@ const annees = Object.keys(millesimes).sort().reverse();
 const sources = [
   ["campagnes.csv", "Campagnes"],
   ["marches.csv", "Marchés publics"],
+  ["population-65-plus.csv", "Population de 65 ans ou plus · Insee 2023"],
   ["tarifs.csv", "Tarifs par format"],
   ["couverture-communes.csv", "Couverture des communes"],
   ["dictionnaire.csv", "Dictionnaire des champs"],
@@ -41,6 +42,8 @@ function Index() {
       <nav className="base-links" aria-label="Fichiers JSON">
         <a href="/donnees/campagnes.json" download>Campagnes · JSON</a>
         <a href="/donnees/marches.json" download>Marchés · JSON</a>
+        <a href="/donnees/population-65-plus.json" download>Population de 65 ans ou plus · JSON</a>
+        <a href="/donnees/population-65-plus-source.json" download>Sources Insee · JSON</a>
         <a href="/donnees/journal-verifications.json" download>Journal des vérifications · JSON</a>
         <a href="/recherches/file">File documentaire · JSON</a>
         <a href="/recherches/file?public=seniors">Pistes concernant les aînés · JSON</a>

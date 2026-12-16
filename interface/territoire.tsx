@@ -26,6 +26,7 @@ import {
   etatCommune,
 } from "../lib/couverture";
 import { ActionsCommune } from "./alertes";
+import { habitants65, depenseParHabitant65 } from "../lib/population-seniors.mjs";
 type Props = {
   code: string;
   name: string;
@@ -72,6 +73,7 @@ export function Territoire({
   collectivite,
   children,
 }: Props) {
+  const seniors = collectivite ? null : habitants65(code, name);
   const proposer =
     "/contribuer?commune=" +
     encodeURIComponent(name) +
@@ -102,6 +104,14 @@ export function Territoire({
             (collectivite ? " · Exercice " : " · Commune au 1ᵉʳ janvier ") +
               annee}
         </p>
+        {!collectivite && (
+          <p>
+            {seniors == null
+              ? "Effectif des 65 ans ou plus indisponible pour ce périmètre"
+              : <><strong>{num(Math.round(seniors))}</strong> {Math.round(seniors) === 1 ? "habitant" : "habitants"} de 65 ans ou plus</>}
+            {" · "}<a href="/methode#population-65-plus">Insee, recensement 2023</a>
+          </p>
+        )}
       </div>
       {!collectivite && historique && <ActionsCommune code={code} />}
       <div className="two-col">
@@ -116,7 +126,9 @@ export function Territoire({
             </h2>
             {rows.length ? (
               <div className="town-years">
-                {rows.map((r) => (
+                {rows.map((r) => {
+                  const ratio = seniors == null ? null : depenseParHabitant65(r);
+                  return (
                   <a href={ficheLink(r)} key={r.id}>
                     <b className="year-chip">{r.year}</b>
                     <div>
@@ -125,10 +137,12 @@ export function Territoire({
                         {quantity(r)}
                         {r.amount != null ? " · " + amount(r) : r.unit != null || r.tarifs?.length ? " · " + unit(r) : ""}
                       </small>
+                      {ratio && <small>{ratio} par habitant de 65 ans ou plus · population 2023</small>}
                     </div>
                     <FileSearch size={16} />
                   </a>
-                ))}
+                  );
+                })}
               </div>
             ) : (
               <div className="empty small-empty">

@@ -69,6 +69,7 @@ const sections = [
   ["preuves", "Comment lire une fiche"],
   ["travaux", "Travaux existants"],
   ["indicateurs", "Calcul des indicateurs"],
+  ["population-65-plus", "Habitants de 65 ans ou plus"],
   ["enquete-publique", "Enquête sur pièces publiques"],
   ["couverture", "Couverture par exercice"],
   ["donnees", "Données et révisions"],
@@ -288,6 +289,13 @@ export default function Page() {
             </p>
             <h3>DECP, Colibre et BOAMP</h3>
             <p>
+              Le relevé du 16 décembre 2026 comprend 582 attributions et 281 consultations.
+              Un avis peut couvrir plusieurs années ou plusieurs publics.
+              {" "}<a href="/donnees/methode-marches.md">Protocole et résultats</a>
+              {" · "}<a href="/donnees/marches-decp-2026-12-16.json">Bilan des déclarations</a>
+              {" · "}<a href="/donnees/marches-boamp-2026-12-16.json">Bilan des avis</a>
+            </p>
+            <p>
               Le registre réutilise la consolidation des données essentielles de
               la commande publique de Colibre, l’identification des acheteurs et
               titulaires et les numéros d’avis du BOAMP. Les intitulés de colis,
@@ -361,6 +369,39 @@ export default function Page() {
                 la dépense nationale ni de connaître les montants réellement payés.
               </p>
             )}
+          </section>
+          <section id="population-65-plus" className="panel method-section">
+            <h2>Habitants de 65 ans ou plus</h2>
+            <p>
+              Le dossier communal indique combien d’habitants avaient au moins 65 ans
+              au recensement de 2023. Chaque commune fixe ses propres conditions
+              d’attribution. Seule une pièce sur la distribution peut préciser
+              combien de personnes ont reçu un colis.
+            </p>
+            <p>
+              Pour les campagnes à partir de 2023, nous divisons la dépense exécutée
+              documentée pour la campagne par cet effectif communal, conservé sans
+              arrondi. L’effectif affiché est arrondi à l’unité et le résultat au
+              centime. La population de référence reste celle de 2023, y compris
+              pour Noël 2025. Ce repère diffère du prix d’un colis et du coût par
+              bénéficiaire. Les budgets, commandes, plafonds et montants de marchés
+              sont exclus du calcul.
+            </p>
+            <p>
+              L’Insee publie les effectifs par commune dans la géographie du
+              1ᵉʳ janvier 2026. Nous utilisons directement la tranche « 65 ans ou plus »
+              tous sexes confondus. Les deux fichiers couvrent 34 860 des 34 958 communes
+              de l’annuaire. Les 98 communes de Mayotte, de Polynésie française et
+              de Nouvelle-Calédonie restent sans valeur dans cette édition.
+              Nous n’affichons aucun ratio si l’effectif manque, vaut zéro ou si le
+              code et le nom de la commune ne correspondent plus.
+            </p>
+            <p>
+              <a href="https://www.insee.fr/fr/statistiques/9005956">Insee, France hors Mayotte</a>
+              {" · "}<a href="https://www.insee.fr/fr/statistiques/9006084?sommaire=9006414">Insee, complément pour Saint-Pierre-et-Miquelon</a>
+              {" · "}<a href="/donnees/population-65-plus.csv" download>Télécharger les effectifs (CSV)</a>
+              {" · "}<a href="/donnees/population-65-plus-source.json">Sources et contrôles</a>
+            </p>
           </section>
           <section id="enquete-publique" className="panel method-section">
             <h2>Enquête sur pièces publiques</h2>
@@ -647,6 +688,8 @@ export default function Page() {
                 ["tarifs.csv", "Tarifs par format et pièces justificatives · CSV"],
                 ["marches.csv", "Marchés · CSV"],
                 ["marches.json", "Marchés · JSON"],
+                ["population-65-plus.csv", "Population de 65 ans ou plus · CSV"],
+                ["population-65-plus.json", "Population de 65 ans ou plus · JSON"],
                 ["communes.json", "Annuaire 2026 · JSON"],
                 ["controle-marches-2026.csv", "Suivi des marchés de 2026 · CSV"],
                 ["journal-verifications.json", "Constats sourcés · JSON"],
