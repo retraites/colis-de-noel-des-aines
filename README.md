@@ -1,5 +1,13 @@
 # Les colis de Noël des aînés
 
+## Veille automatisée pour Noël 2025
+
+Chaque jour à 03 h 17 UTC, la [collecte nationale](.github/workflows/sources.yml) relève les déclarations DECP et les avis BOAMP, les [délibérations et les comptes de CCAS](public/donnees/sources-locales.md), les compléments à l’annuaire DILA et les révisions du recensement Insee de 2023. Les rapprochements se font par identifiants institutionnels. Les différents millésimes géographiques restent distincts. Un changement de série ou de périmètre suspend l’import concerné.
+
+Les [avis à relire](data/marches-a-relire.json) et les [pistes de délibérations](public/donnees/pistes-scdl-2025.json) orientent les recherches. Seule la relecture documentaire peut conduire à une nouvelle fiche ou à une dépense attestée. Les totaux annuels des CCAS ne sont jamais imputés aux colis. Une source inaccessible est réessayée séparément. Le registre conserve ses dernières données vérifiées.
+
+La [rectification des dépenses](.github/workflows/rectifications.yml) exige deux avis concordants, un nouveau justificatif officiel et une fiche de départ inchangée. Elle conserve le montant antérieur dans la trace de correction. Les cas ambigus restent hors publication.
+
 [Consulter le registre](https://retraites.github.io/colis-de-noel-des-aines/) · [Proposer une source](https://retraites.github.io/colis-de-noel-des-aines/contribuer.html) · [Méthode](https://retraites.github.io/colis-de-noel-des-aines/methode.html)
 
 Notre collectif citoyen recense les colis de Noël distribués aux aînés et retraités par les collectivités françaises. Les fiches précisent le public concerné, les quantités, les coûts connus et les pièces qui les établissent.

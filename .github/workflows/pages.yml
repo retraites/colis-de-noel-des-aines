@@ -10,6 +10,7 @@ on:
       - 'data/marches-valides/*.json'
       - 'data/paiements-valides/*.json'
       - 'data/territoires-valides/*.json'
+      - 'data/rectifications-validees/*.json'
       - 'data/centres-campagnes.json'
       - 'public/donnees/territoires.json'
       - 'public/donnees/territoires.csv'
@@ -24,6 +25,12 @@ on:
       - 'public/donnees/marches.csv'
       - 'public/donnees/marches-manifeste.json'
       - 'public/donnees/controle-marches-2026.csv'
+      - 'data/marches-a-relire.json'
+      - 'public/donnees/sites-mairies/*.json'
+      - 'public/donnees/source-sites-mairies.json'
+      - 'public/donnees/pistes-scdl-2025.json'
+      - 'public/donnees/contexte-ccas-2025.json'
+      - 'public/donnees/population-65-plus*'
       - 'public/donnees/couverture-communes.csv'
   workflow_dispatch:
 

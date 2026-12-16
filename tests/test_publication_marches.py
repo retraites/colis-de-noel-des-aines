@@ -97,9 +97,12 @@ class PublicationMarches(unittest.TestCase):
         self.assertEqual({l.strip()[3:-1] for l in filtre.splitlines() if l.strip().startswith("- '")},
                          {*edition.EXPORTS, *editions_paiements.EXPORTS, *editions_territoires.EXPORTS,
                           "data/marches-valides/*.json", "data/paiements-valides/*.json",
-                          "data/territoires-valides/*.json"})
+                          "data/territoires-valides/*.json", "data/rectifications-validees/*.json", "data/marches-a-relire.json",
+                          "public/donnees/sites-mairies/*.json", "public/donnees/source-sites-mairies.json",
+                          "public/donnees/population-65-plus*", "public/donnees/pistes-scdl-2025.json",
+                          "public/donnees/contexte-ccas-2025.json"})
         self.assertIn("push:\n    branches: [main]\n  pull_request:", workflow)
-        for action in ("marches.yml","paiements.yml","territoires.yml","pages.yml"):
+        for action in ("marches.yml","paiements.yml","territoires.yml","pages.yml","sources.yml","rectifications.yml"):
             s = (mv.ROOT / ".github/workflows" / action).read_text(encoding="utf-8")
             for test in ("npm test", "node --test", "unittest discover"):
                 self.assertIn(test, s)

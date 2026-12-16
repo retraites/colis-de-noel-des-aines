@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / "public/donnees"
 DOSSIER = ROOT / "data/marches-valides"
 FONDS = ROOT / "data/contrats.json"
+PISTES = ROOT / "data/marches-a-relire.json"
 # Les mairies de secteur ont des sites distincts de celui de Marseille.
 SECTEURS = {
     "decp-211300553062862025F18710_15897300": "https://marseille1112.fr/sites/default/files/pdf/programme-festivite-mairie1112-2025-v4-1.pdf",
@@ -49,6 +50,14 @@ def identifiant(obj):
 
 def charger(fichier):
     return json.loads(Path(fichier).read_bytes())
+
+
+def reunir(fonds, pistes):
+    """Conserver l'ordre des deux fonds et interdire toute substitution."""
+    lignes = [*fonds, *pistes]
+    if len({m["id"] for m in lignes}) != len(lignes):
+        raise ValueError("Identifiant de marché en double.")
+    return lignes
 
 
 def _domaine(nom):
@@ -207,7 +216,7 @@ def selection(lignes, decisions, publies, public=PUBLIC, limite=30):
     return ajouts
 
 
-def appliquer(lignes, dossier=DOSSIER, public=PUBLIC):
+def appliquer(lignes, dossier=DOSSIER, public=PUBLIC, *, pistes=()):
     decisions = {}
     for fichier in sorted(dossier.glob("*.json")):
         d = charger(fichier)
@@ -215,6 +224,10 @@ def appliquer(lignes, dossier=DOSSIER, public=PUBLIC):
         if fichier.name != cle + ".json" or cle in decisions or fichier.is_symlink():
             raise ValueError("Décision de marché incohérente.")
         decisions[cle] = d
+    # Même un intitulé explicite de Noël reste invisible jusqu'à validation.
+    # La décision lie l'identifiant au contenu exact par son empreinte.
+    reunir(lignes, pistes)
+    lignes = [*lignes, *(m for m in pistes if m["id"] in decisions)]
     if not decisions.keys() <= {m["id"] for m in lignes}:
         raise ValueError("Marché absent du fonds.")
     return [completer(m, decisions[m["id"]], public) if m["id"] in decisions else m for m in lignes]

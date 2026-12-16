@@ -741,6 +741,24 @@ const territoire = {
 const communes = {territoires:[territoire]};
 const territoires = (env,options) => relais(env,options,"/api/territoires");
 
+test("les rectifications ne transfèrent que la correction documentée de la version visée",async t=>{
+  const {env,local}=configPaiements(t);
+  local.exec(readFileSync(new URL("migrations/0010_rectifications.sql",import.meta.url),"utf8"));
+  const appel=options=>relais(env,options,"/api/rectifications");
+  const d={fiche:"12345-2025-colis",code:"12345",annee:2025,empreinte:"a".repeat(64),centimes:2000,
+    taxe:"TTC",source:"https://mairie.exemple.fr/bilan.pdf",page:1};
+  const corps={rectifications:[d]};
+  assert.equal((await appel({corps,cle:env.CLE_EDITION})).status,403);
+  assert.equal((await appel({cle:env.CLE_AUTOMATE})).status,403);
+  assert.equal((await appel({corps})).status,204);
+  for(const erreur of [{page:151},{fiche:"../fiche"},{annee:2024},{code:"12346"},{empreinte:"a"},
+      {source:d.source+"?nom=ref"},{montant:100},{centimes:5.2},{texte:"renseignement"}]){
+    assert.equal((await appel({corps:{rectifications:[{...d,...erreur}]}})).status,400);
+  }
+  assert.equal((await appel({corps:{rectifications:[d,d]}})).status,400);
+  assert.deepEqual(await (await appel()).json(),corps);
+});
+
 test("le relais territorial refuse les navigateurs, les paramètres, les accès croisés et les envois trop longs",async t=>{
   const {env,local}=configPaiements(t);
   for (const cle of [env.CLE_EDITION,env.CLE_AUTOMATE]) {

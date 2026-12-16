@@ -45,12 +45,13 @@ def recevoir():
     return lot["marches"]
 
 
-def preparer(decisions, dossier=mv.DOSSIER, fonds=mv.FONDS, public=mv.PUBLIC):
+def preparer(decisions, dossier=mv.DOSSIER, fonds=mv.FONDS, public=mv.PUBLIC, pistes=mv.PISTES):
     if not decisions:
         return 0
     if dossier.is_symlink():
         raise ValueError()
-    ajouts = mv.selection(mv.charger(fonds), decisions, mv.charger(public / "marches.json"), public)
+    lignes = mv.reunir(mv.charger(fonds), mv.charger(pistes))
+    ajouts = mv.selection(lignes, decisions, mv.charger(public / "marches.json"), public)
     if ajouts:
         dossier.mkdir(exist_ok=True)
         for obj in ajouts:
@@ -99,7 +100,9 @@ def valider_lot(fonds, avant, apres, decisions):
 
 def verifier():
     decisions = lire_ajouts()
-    valider_lot(json.loads(git("show", "HEAD:data/contrats.json")),
+    fonds = mv.reunir(json.loads(git("show", "HEAD:data/contrats.json")),
+                      json.loads(git("show", "HEAD:data/marches-a-relire.json")))
+    valider_lot(fonds,
                 json.loads(git("show", "HEAD:public/donnees/marches.json")),
                 json.loads(git("show", ":public/donnees/marches.json")), decisions)
 

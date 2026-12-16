@@ -3,6 +3,7 @@ import { edition } from "./edition.mjs";
 import { marches } from "./marches.mjs";
 import { paiements } from "./paiements.mjs";
 import { territoires } from "./territoires.mjs";
+import { rectifications } from "./rectifications.mjs";
 import { relecture, acces, authentifier } from "./relecture.mjs";
 import { reservations, missionConnue } from "./reservations.mjs";
 import { empreinteDepot, validerFormulaire } from "./.gen/lib/depot.mts";
@@ -88,6 +89,7 @@ export default {
     if (route==="/api/marches") return marches(request,env,lire);
     if (route==="/api/paiements") return paiements(request,env,lire);
     if (route==="/api/territoires") return territoires(request,env,lire);
+    if (route==="/api/rectifications") return rectifications(request,env,lire);
     if (route==="/api/automate") return automate(request,env,lire);
     const prive = route==="/api/relecture" || route==="/api/acces";
     const depot = route==="/api/propositions";
