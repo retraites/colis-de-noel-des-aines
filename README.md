@@ -38,6 +38,18 @@ python3 -B -m unittest discover -s tests -p 'test_*.py'
 
 Le dossier de publication est `out/`. Pour une modification de campagne, conserver son identifiant, relire les justificatifs puis lancer `python3 -B scripts/catalogue.py` et les tests. Les vérifications GitHub Actions sont lancées à chaque proposition de modification du code et à chaque mise à jour de la branche principale. Seule la branche principale est publiée.
 
+## Contrôler le site avec Lighthouse
+
+Lancer [le contrôle dans GitHub Actions](https://github.com/retraites/colis-de-noel-des-aines/actions/workflows/lighthouse.yml) avec « Run workflow ». Chaque exécution produit des tableaux pour le mobile et l’ordinateur. Ils couvrent les pages publiques, des exemples de fiches et les pages sans sélection. Un score sous 100 ou une mesure incomplète signale le contrôle en échec. La publication du registre reste indépendante.
+
+Pour mesurer en local avec Chrome installé, exécuter ces commandes depuis la racine du dépôt. Le navigateur ouvre le **site en ligne** avec un profil temporaire. Ajouter des noms de page à la commande de mesure, par exemple `index missions relecture`, pour limiter le contrôle. La synthèse et les relevés restent dans `work/lighthouse/`.
+
+```sh
+npm install --prefix work/lighthouse --ignore-scripts --no-save --no-audit --no-fund lighthouse@13.5.0 chrome-launcher@1.2.3
+node scripts/lighthouse.mjs
+node scripts/lighthouse.mjs --bureau
+```
+
 ## Réception des sources
 
 Le [service Cloudflare](cloudflare/README.md) reçoit les formulaires sans compte dans une base de relecture privée. Le site et les données publiques sont indépendants de ce service. Le formulaire ne demande ni identité ni coordonnées. Les hébergeurs traitent les requêtes réseau. Les échanges publics sur GitHub sont associés aux pseudonymes de leurs auteurs.

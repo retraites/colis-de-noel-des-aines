@@ -11,16 +11,23 @@ import { RechercheAccueil } from "../interface/recherche-seniors";
 import Introuvable from "../app/not-found";
 
 type Params = Record<string, string>;
+// Le rendu des dossiers annuels réutilise le même millésime pour chaque commune.
+type Commune = ReturnType<typeof annuaireAnnuel>[number];
+const annuaires = new Map<number,Map<string,Commune>>();
+function annuaireIndexe(annee:number) {
+  if (!annuaires.has(annee)) annuaires.set(annee,new Map(annuaireAnnuel(annee).map(c=>[c[0],c] as const)));
+  return annuaires.get(annee)!;
+}
 export function dossier({ code = "", annee = "" }: Params) {
   if (annee && !anneeValide(annee)) annee = "";
-  const actuelles = annuaireAnnuel(dernierCOG);
-  const commune = annuaireAnnuel(Number(annee) || dernierCOG).find(c => c[0] === code);
+  const actuelles = annuaireIndexe(dernierCOG);
+  const commune = annuaireIndexe(Number(annee) || dernierCOG).get(code);
   const liste = campaigns.filter(c => c.code === code);
   const collectivite = !commune && !isCommune(code) && !!liste.length;
   if (!commune && !liste.length) return <Introuvable />;
   const nom = commune?.[1] || liste[0].city;
   const dept = commune?.[2] || liste[0]?.dept || "";
-  const historique = actuelles.some(c => c[0] === code);
+  const historique = actuelles.has(code);
   const rows = liste.filter(c => !annee || c.year === Number(annee));
   const notices = markets.filter(m => m.code === code && (!annee || m.year === Number(annee))).sort((a,b) => b.year - a.year);
   const controles = verifications.filter(v => v.code === code && (!annee || v.year === Number(annee)));

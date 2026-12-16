@@ -10,7 +10,7 @@ const racine = fileURLToPath(new URL("../",import.meta.url));
 const donnees = async nom => JSON.parse(await readFile(join(racine,"public","donnees",nom+".json"),"utf8"));
 const defaut = join(racine,"out");
 
-export async function genererFragments(destination=defaut) {
+export async function genererFragments(destination=defaut,missions=[]) {
   const dossier = resolve(destination instanceof URL ? fileURLToPath(destination) : destination,"fiches");
   const [campagnes,marches,controles,communes] = await Promise.all(
     ["campagnes","marches","journal-verifications","communes"].map(donnees)
@@ -20,10 +20,17 @@ export async function genererFragments(destination=defaut) {
   const historiques = new Set(campagnes.map(c=>c.code).filter(Boolean));
   const actuelles = new Set(communes.map(c=>c[0]));
   const codes = new Set([...historiques,...[...marches,...controles].map(c=>c.code).filter(code=>actuelles.has(code))]);
+  const annees=await donnees("millesimes-communes");
+  const annuels=new Set();
+  for (const piece of [...campagnes,...marches,...controles,...missions]) {
+    const {code}=piece, an=piece.year||piece.annee;
+    if (actuelles.has(code)) codes.add(code);
+    if (codes.has(code)&&Object.hasOwn(annees,an)) annuels.add(code+"_"+an);
+  }
   const raccourcis = new Map([...campagnes,...marches].map(({id,city,code,year,org})=>[id,{city,code,year,org}]));
   const classes = new Map();
   const groupes = new Map();
-  for (const [page,ids] of [["fiche",campagnes.map(c=>c.id)],["marche",marches.map(m=>m.id)],["commune",codes]]) {
+  for (const [page,ids] of [["fiche",campagnes.map(c=>c.id)],["marche",marches.map(m=>m.id)],["commune",codes],["annuel",annuels]]) {
     for (const id of ids) {
       const nom = fichierFragment(page,id);
       if (!nom) throw Error("Identifiant de page non pris en charge dans "+page);
@@ -36,12 +43,15 @@ export async function genererFragments(destination=defaut) {
   let octets=0, nombre=0;
   // Seul le lot en cours reste en mémoire. L'en-tête et le pied de page sont
   // stockés une seule fois, puis recollés sans altérer la structure à hydrater.
-  for (const [nom,{page,ids}] of groupes) {
+  for (const [nom,{page:type,ids}] of groupes) {
+    const annuel=type==="annuel",page=annuel?"commune":type;
     if (!classes.has(page)) classes.set(page,new Set());
     const lot = {debut:null,fin:null,corps:Object.create(null)};
     for (const id of ids) {
-      const query = new URLSearchParams([[page==="commune"?"code":"id",id]]);
+      const query = annuel ? new URLSearchParams({code:id.slice(0,-5),annee:id.slice(-4)}) :
+        new URLSearchParams([[page==="commune"?"code":"id",id]]);
       const html = (await rendre(page,query.toString())).replace(/^(?:<link\b(?=[^>]*\brel="preload")[^>]*>)+/,"");
+      if (annuel && html.includes("<h1>Fiche introuvable</h1>")) continue;
       const debut = html.indexOf("<main"), fin = html.lastIndexOf("</main>")+7;
       if (debut<1 || fin<=debut || !contenuValide(html) || Object.hasOwn(lot.corps,id)) {
         throw Error("Rendu invalide ou dupliqué pour "+page+" "+id);
@@ -54,9 +64,10 @@ export async function genererFragments(destination=defaut) {
       if(page!=="commune"){lot.references??=Object.create(null);lot.references[id]=raccourcis.get(id)}
       nombre++;
     }
+    if (!lot.debut) continue;
     const json=JSON.stringify(lot);
     octets+=Buffer.byteLength(json);
-    if (octets>180_000_000) throw Error("Les fiches pré-rendues dépassent 180 Mo.");
+    if (octets>260_000_000) throw Error("Les fiches pré-rendues dépassent 260 Mo.");
     await writeFile(join(dossier,nom),json);
   }
   console.log(nombre+" pages détaillées dans "+groupes.size+" lots, "+(octets/1e6).toFixed(1)+" Mo.");

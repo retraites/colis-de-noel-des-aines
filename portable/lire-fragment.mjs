@@ -1,5 +1,5 @@
 // Les noms de fichiers ne contiennent jamais de texte reçu dans l'URL.
-const lots = { fiche:300, marche:36, commune:160 };
+const lots = { fiche:300, marche:36, commune:160, annuel:320 };
 
 export function fichierFragment(page,id) {
   if (!Object.hasOwn(lots,page) || typeof id !== "string" || !/^[a-zA-Z0-9_-]{1,250}$/.test(id)) return null;
@@ -18,11 +18,13 @@ export function contenuValide(html) {
 }
 
 export async function lireFragment(page,query) {
-  if (!Object.hasOwn(lots,page) || (page==="commune" && query.has("annee"))) return null;
+  if (!Object.hasOwn(lots,page) || query.getAll("annee").length>1) return null;
   const ids = query.getAll(page==="commune" ? "code" : "id");
   if (ids.length!==1) return null;
-  const id = ids[0];
-  const nom = fichierFragment(page,id);
+  const annee=page==="commune" && query.get("annee");
+  if (annee && !/^\d{4}$/.test(annee))return null;
+  const id = annee ? ids[0]+"_"+annee : ids[0];
+  const nom = fichierFragment(annee?"annuel":page,id);
   if (!nom) return null;
   try {
     const reponse = await fetch("./fiches/" + nom, { mode:"same-origin", credentials:"omit", redirect:"error" });
