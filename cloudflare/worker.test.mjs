@@ -7,6 +7,8 @@ import { DatabaseSync } from "node:sqlite";
 import worker from "./worker.mjs";
 import fiches from "./.gen/fiches.json" with { type: "json" };
 import contrats from "./.gen/contrats.json" with { type: "json" };
+import { URL_INDEX, lireIndex } from "./references.mjs";
+import { documentPublic } from "./instantane.mjs";
 
 const config = JSON.parse(readFileSync(new URL("wrangler.jsonc", import.meta.url), "utf8"));
 const origin = config.vars.ORIGINE;
@@ -740,6 +742,38 @@ const territoire = {
 };
 const communes = {territoires:[territoire]};
 const territoires = (env,options) => relais(env,options,"/api/territoires");
+
+test("les empreintes de fichier Mégalis ne sont pas confondues avec un numéro",()=>{
+  const lien="https://data.megalis.bretagne.bzh/OpenData/123456789/Deliberation/2025/3/"+"a".repeat(54)+"0612345678.pdf";
+  assert.equal(documentPublic(lien),true);
+  assert.equal(documentPublic(lien.replace("megalis","exemple")),false);
+  assert.equal(documentPublic(lien+"?token=test"),false);
+});
+
+test("le formulaire et la relecture acceptent une publication nouvelle sans transmettre le dépôt à GitHub",async t=>{
+  const {env}=configEdition(t);
+  const id="91114-2025-colis-de-noel-des-aines", avis="boamp-25-1234567";
+  const campagne=[id,"91114","Brunoy",2025,"91"], marche=[avis,"91114","Brunoy",2025,"91"];
+  const doc={version:1,lignes:[campagne,marche]};
+  assert.throws(()=>lireIndex({version:1,lignes:[campagne,campagne]}));
+  assert.throws(()=>lireIndex({version:1,lignes:[[id,"91115","Brunoy",2025,"91"]]}));
+  assert.throws(()=>lireIndex({version:1,lignes:[[...marche,"donnée inutile"]]}));
+  const acces=t.mock.method(globalThis,"fetch",async (url,opt)=>{
+    assert.equal(url,URL_INDEX);
+    assert.equal(opt.redirect,"error");
+    assert.equal(opt.credentials,"omit");
+    assert.equal(opt.body,undefined);
+    assert.equal(opt.headers,undefined);
+    return Response.json(doc);
+  });
+  const r=await envoi(env,{...example,annee:2025,fiche:id,source:budget.source});
+  assert.equal(r.status,201);
+  const recu=await r.json();
+  assert.equal((await approuver(env,recu.id,{...budget,annee:2025,fiche:id})).status,200);
+  assert.equal((await envoi(env,{...example,annee:2024,fiche:avis})).status,400);
+  assert.equal((await envoi(env,{...example,annee:2025,fiche:avis})).status,201);
+  assert.equal(acces.mock.callCount(),1);
+});
 
 test("les rectifications ne transfèrent que la correction documentée de la version visée",async t=>{
   const {env,local}=configPaiements(t);

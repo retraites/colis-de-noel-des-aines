@@ -17,6 +17,9 @@ PUBLIC = ROOT / "public" / "donnees"
 DOSSIER = ROOT / "data" / "depenses-validees"
 CHAMPS = ("code", "annee", "fiche", "centimes", "taxe", "source", "page")
 LIMITE = 8192
+MEGALIS = re.compile(r"https://data\.megalis\.bretagne\.bzh/OpenData/([0-9]{9})/Deliberation/"
+                     r"(2025|2026)/[1-9][0-9]{0,9}/[a-f0-9]{64}\.pdf")
+JEU_MEGALIS = "https://www.data.gouv.fr/datasets/60645c94e2bfd21cdc16c0be"
 
 
 class Refus(ValueError):
@@ -113,7 +116,61 @@ def _sites(public):
     return {hote: next(iter(codes)) for hote, codes in communes.items() if len(codes) == 1}
 
 
-def valider_source(source, code, campagnes, public=PUBLIC, page=None):
+def organisme(fiche):
+    texte = (fiche.get("org") or "").lower()
+    centre = bool(re.search(r"\bccas\b|centre communal", texte))
+    ville = bool(re.search(r"\b(?:ville|commune|mairie)\b", texte))
+    if centre != ville:
+        return "ccas" if centre else "commune"
+    return None
+
+
+def megalis(source, code, annee, organisme, public=PUBLIC):
+    """Admissibilité documentaire seule. La page et ses affirmations restent à vérifier."""
+    m = MEGALIS.fullmatch(source) if isinstance(source, str) else None
+    if (not m or not _code_valide(code) or type(annee) is not int or annee != 2025
+            or organisme not in ("commune", "ccas") or code[:2] not in ("22", "29", "35", "56")):
+        return False
+    chemin = Path(public) / "pistes-scdl-2025.json"
+    if not chemin.is_file() or chemin.is_symlink():
+        return False
+    doc = json.loads(chemin.read_bytes(), object_pairs_hook=_objet)
+    if doc.get("annee") != 2025 or doc.get("version") != 1:
+        return False
+    pistes = [p for p in doc["pistes"] if p.get("url") == source]
+    archive = not pistes
+    if archive:
+        pistes = [p for p in doc.get("archivesValidees", []) if p.get("url") == source]
+    if len(pistes) != 1:
+        return False
+    p = pistes[0]
+    indices = p.get("indices")
+    if (p.get("code") != code or p.get("annee") != annee or p.get("organisme") != organisme
+            or p.get("source") != JEU_MEGALIS or not isinstance(indices, list) or not indices
+            or "perimetreMixte" in indices or m[2] == "2026" and "anneeExplicite" not in indices
+            or not re.fullmatch(m[2] + r"-[0-9]{2}-[0-9]{2}", p.get("date", ""))):
+        return False
+    if sum(sum(map(int, str(int(c) * (1 + i % 2)))) for i, c in enumerate(m[1])) % 10:
+        return False
+    if archive and p.get("siren") != m[1]:
+        return False
+    if organisme == "commune":
+        # Codification des SIREN municipaux historiques des quatre départements.
+        return m[1].startswith("21" + code[:2] + "0" + code[2:])
+    # Un compte annuel peut disparaître du dernier export. Le rattachement
+    # antérieur d'une pièce déjà validée reste alors reproductible.
+    if any((v.get("url"), v.get("code"), v.get("organisme"), v.get("siren")) ==
+           (source, code, organisme, m[1]) for v in doc.get("archivesValidees", [])):
+        return True
+    centres = Path(public) / "contexte-ccas-2025.json"
+    if not centres.is_file() or centres.is_symlink():
+        return False
+    comptes = json.loads(centres.read_bytes(), object_pairs_hook=_objet)
+    return (comptes.get("annee") == 2025 and
+            [c["siren"] for c in comptes["communes"] if c.get("code") == code] == [m[1]])
+
+
+def valider_source(source, code, campagnes, public=PUBLIC, page=None, *, annee=None, organisme=None):
     """Retourner l'URL documentaire sans son éventuel repère #page=N."""
     if not _code_valide(code) or not isinstance(source, str) or len(source) > 2048:
         raise Refus("Source ou code invalide.")
@@ -127,6 +184,10 @@ def valider_source(source, code, campagnes, public=PUBLIC, page=None):
     if not adresse:
         raise Refus("Adresse HTTPS non admissible.")
     hote, chemin = adresse.groups()
+    if hote == "data.megalis.bretagne.bzh":
+        if page is not None and page <= 9999 and megalis(base, code, annee, organisme, public):
+            return base
+        raise Refus("Délibération non rattachée à cette campagne.")
     if (len(hote) > 253 or not re.fullmatch(r"(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}", hote)
             or hote.rsplit(".", 1)[-1] in {"localhost", "local", "internal", "onion", "lan", "home", "invalid", "arpa", "intranet"}
             or re.search(r"%(?![0-9A-Fa-f]{2})|%(?:0.|1.|2[eEfF]|5[cC]|7[fF])", chemin)
@@ -157,7 +218,8 @@ def valider(depense, campagnes, public=PUBLIC):
     correspondances = [c for c in campagnes if c["id"] == identifiant]
     if len(correspondances) != 1 or not candidats(code, annee, correspondances):
         raise Refus("Fiche absente, ambiguë, incompatible ou déjà chiffrée.")
-    lien = valider_source(source, code, campagnes, public, page)
+    lien = valider_source(source, code, campagnes, public, page, annee=annee,
+                          organisme=organisme(correspondances[0]))
     return dict(code=code, annee=annee, fiche=identifiant, centimes=centimes,
                 taxe=taxe, source=lien, page=page)
 

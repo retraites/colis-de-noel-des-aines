@@ -4,6 +4,7 @@ import { marches } from "./marches.mjs";
 import { paiements } from "./paiements.mjs";
 import { territoires } from "./territoires.mjs";
 import { rectifications } from "./rectifications.mjs";
+import { chercherReference } from "./references.mjs";
 import { relecture, acces, authentifier } from "./relecture.mjs";
 import { reservations, missionConnue } from "./reservations.mjs";
 import { empreinteDepot, validerFormulaire } from "./.gen/lib/depot.mts";
@@ -153,8 +154,11 @@ export default {
       if (!data || typeof data!=="object" || Array.isArray(data)) return refus(400,"Formulaire invalide.");
       const { mission="", ...formulaire } = data;
       if (mission!=="" && !missionConnue(mission)) return refus(400,"Mission inconnue. Actualisez la liste des missions.");
+      const idSaisi=typeof formulaire.fiche==="string" ? formulaire.fiche.trim() : "";
+      const nouvelle=idSaisi && !Object.hasOwn(fiches,idSaisi) && !Object.hasOwn(contrats,idSaisi)
+        ? await chercherReference(idSaisi) : undefined;
       const p = validerFormulaire(formulaire,id=>Object.hasOwn(fiches,id) ? fiches[id] :
-        Object.hasOwn(contrats,id) ? contrats[id] : undefined);
+        Object.hasOwn(contrats,id) ? contrats[id] : id===idSaisi ? nouvelle : undefined);
       if (typeof p === "string") return refus(400,p);
       if (coordonnees(p)) return refus(400,"Retirez les coordonnées personnelles de votre proposition.");
       if (!(await env.CAMPAGNE.limit({key:(p.code || p.fiche)+"/"+p.annee})).success) return ralentir();

@@ -15,7 +15,11 @@ export function documentPublic(base) {
     const clair=decodeURIComponent(base).normalize("NFKC");
     // Pas de séparateur masqué, de double encodage, d'adresse ou de contrôle.
     if (/[\p{Cc}\p{Cf}\\@?#]|%[\da-f]{2}/iu.test(clair)) return false;
-    return !sensible.test(clair) && !telephone.test(clair);
+    // L'identifiant de fichier SHA-256 d'un acte Mégalis peut contenir
+    // une succession de chiffres. Le reste du chemin reste contrôlé.
+    const chemin=/^https:\/\/data\.megalis\.bretagne\.bzh\/OpenData\/\d{9}\/Deliberation\/202[56]\/\d{1,10}\/[a-f0-9]{64}\.pdf$/.test(base)
+      ? clair.slice(0,-68) : clair;
+    return !sensible.test(clair) && !telephone.test(chemin);
   } catch {
     return false;
   }

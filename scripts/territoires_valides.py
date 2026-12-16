@@ -52,11 +52,13 @@ def lien(d):
     return d["source"] + (f'#page={d["page"]}' if d["page"] else "")
 
 
-def _piece(url, page, code, public):
+def _piece(url, page, code, public, organisme=None):
     if (type(page) is not int or not isinstance(url, str) or len(url) > 2048
             or not re.fullmatch(r"https://[a-z0-9.-]+/[A-Za-z0-9_.%/-]+", url)):
         return False
     site = urlsplit(url)
+    if site.hostname == "data.megalis.bretagne.bzh":
+        return 1 <= page <= 9999 and depenses.megalis(url, code, ANNEE, organisme, public)
     if depenses._sites(public).get(site.hostname) != code:
         return False
     if url.lower().endswith(".pdf"):
@@ -103,7 +105,7 @@ def valider(d, campagnes, public=PUBLIC):
     code, annee, etat, org, source, page = (d[k] for k in CHAMPS)
     if (not depenses._code_valide(code) or type(annee) is not int or annee != ANNEE
             or not isinstance(etat, str) or etat not in LIBELLES or org not in ("commune", "ccas", "autre")
-            or code not in communes(Path(public)) or not _piece(source, page, code, Path(public))):
+            or code not in communes(Path(public)) or not _piece(source, page, code, Path(public), org)):
         raise ValueError("Commune, année, état ou source non admissible.")
     fiches = _fiches(campagnes, d)
     if len(fiches) > 1:
@@ -126,8 +128,9 @@ def _ajouter(campagnes, d, public, depts):
     org = {"commune": "Ville de " + ville, "ccas": "CCAS de " + ville,
            "autre": "Organisme local à " + ville}[d["organisme"]]
     repere = f'Page {d["page"]}.' if d["page"] else "Publication municipale."
+    editeur = org if depenses.MEGALIS.fullmatch(d["source"]) else "Ville de " + ville
     source = dict(url=lien(d), title=LIBELLES[etat] + " · Noël 2025",
-                  publisher="Ville de " + ville, date=None, locator=repere)
+                  publisher=editeur, date=None, locator=repere)
     existantes = _fiches(campagnes, d)
     if existantes:
         fiche = existantes[0]

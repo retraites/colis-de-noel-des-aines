@@ -15,8 +15,10 @@ from urllib.request import build_opener, HTTPRedirectHandler, Request
 
 if __package__:
     from .collecte import scdl
+    from . import depenses_validees as depenses
 else:
     from collecte import scdl
+    import depenses_validees as depenses
 
 RACINE = Path(__file__).resolve().parents[1]
 PUBLIC = RACINE / "public" / "donnees"
@@ -282,6 +284,33 @@ def importer(fichiers, rattachements, historique):
                 usage="Pistes lexicales sans valeur de preuve. Vérifier la campagne, les bénéficiaires et le document.")
 
 
+def archiver(actes, precedent, dossier=RACINE / "data", public=PUBLIC):
+    """Conserver les rattachements des seules décisions déjà intégrées.
+
+    L'ancien index et son contexte sont encore sur disque lors du contrôle.
+    Une piste non retenue ne devient donc pas une autorisation permanente.
+    """
+    demandes = set()
+    for famille in ("territoires-valides", "paiements-valides", "depenses-validees"):
+        for chemin in (dossier / famille).glob("*.json"):
+            verifier(not chemin.is_symlink())
+            ligne = json.loads(chemin.read_bytes(), object_pairs_hook=depenses._objet)
+            source = ligne["source"]
+            if ligne["annee"] == AN and depenses.MEGALIS.fullmatch(source):
+                demandes.add((source, ligne["code"], ligne.get("organisme", ligne.get("payeur"))))
+    if not demandes:
+        return
+    archive = {}
+    for piste in precedent.get("pistes", []) + precedent.get("archivesValidees", []):
+        source, code, org = piste["url"], piste["code"], piste["organisme"]
+        if (source, code, org) not in demandes and (source, code, None) not in demandes:
+            continue
+        verifier(depenses.megalis(source, code, AN, org, public))
+        archive[source] = dict(piste, siren=depenses.MEGALIS.fullmatch(source)[1])
+    verifier(all(url in archive and archive[url]["code"] == code for url, code, _ in demandes))
+    actes["archivesValidees"] = [archive[url] for url in sorted(archive)]
+
+
 def run(ancien=None, complet=False):
     csv.field_size_limit(8 * 1024**2)
     codes = communes()
@@ -299,8 +328,9 @@ def run(ancien=None, complet=False):
     contexte["sources"] = [dict(url=url, sha256=sha(b)) for url, b in ((OFGL, ofgl), (DILA, dila))]
     rattachements = {s: (c, "commune") for s, c in municipal.items() if c in codes}
     rattachements.update({s: (c, "ccas") for s, c in ccas.items()})
-    historique = json.loads(ACTES.read_bytes()) if ACTES.exists() and not complet else {}
-    actes = importer(fichiers, rattachements, historique)
+    historique = json.loads(ACTES.read_bytes()) if ACTES.exists() else {}
+    actes = importer(fichiers, rattachements, {} if complet else historique)
+    archiver(actes, historique)
     actes["catalogues"] = requetes
     actes["referentiels"] = [dict(url=url, sha256=sha(b)) for url, b in ((BANATIC, banatic), (DILA, dila))]
     for fichier, rapport in ((ACTES, actes), (COMPTES, contexte)):
