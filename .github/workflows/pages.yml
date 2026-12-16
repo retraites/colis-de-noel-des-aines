@@ -4,11 +4,15 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
-    # Les lots automatiques testent l'arbre exact dans marches.yml et paiements.yml.
+    # Les circuits automatiques vérifient l'arbre exact avant chaque fusion.
     # Le déploiement sur main conserve tous les tests, quelle que soit la source.
     paths-ignore:
       - 'data/marches-valides/*.json'
       - 'data/paiements-valides/*.json'
+      - 'data/territoires-valides/*.json'
+      - 'data/centres-campagnes.json'
+      - 'public/donnees/territoires.json'
+      - 'public/donnees/territoires.csv'
       - 'public/donnees/paiements.json'
       - 'public/donnees/paiements.csv'
       - 'public/donnees/campagnes.json'

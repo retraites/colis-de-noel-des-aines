@@ -13,6 +13,7 @@ from couverture import build_coverage
 from depenses_validees import integrer as integrer_depenses
 from marches_valides import appliquer as appliquer_marches
 import paiements_valides
+import territoires_valides
 from collecte.lexique import mention_senior
 from collecte.perimetre_marches import marche_senior
 
@@ -166,6 +167,9 @@ def build():
     if not validations <= {m["id"] for m in markets}:
         raise ValueError("Marché relu hors du périmètre de Noël.")
     assert campaigns and markets, "Sélection de Noël vide"
+    territoires = territoires_valides.appliquer(campaigns)
+    dump(PUBLIC/"territoires.json", territoires)
+    csv_table(PUBLIC/"territoires.csv", territoires, territoires_valides.CHAMPS)
     integrer_depenses(campaigns, DATA / "depenses-validees", PUBLIC)
     paiements = paiements_valides.appliquer(campaigns, markets)
     dump(PUBLIC/"paiements.json", paiements)

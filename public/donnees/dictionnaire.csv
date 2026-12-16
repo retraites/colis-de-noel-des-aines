@@ -61,3 +61,9 @@ paiements.source;Adresse du PDF public attestant le paiement.
 paiements.page;Page du justificatif dans le PDF en comptant la première page comme 1.
 paiements.marches;Liste JSON des identifiants des avis et lots du registre reliés à cette dépense. Vide pour un paiement rattaché à une campagne sans référence de marché.
 paiements.payeur;Organisme payeur de la campagne (commune ou ccas).
+territoires.code;Code INSEE de la commune au 1er janvier de l’année considérée. Chaque constat territorial validé est intégré aux campagnes.
+territoires.annee;Année de Noël. La première série concerne 2025.
+territoires.etat;Dernière étape vérifiée (annonce, partielle ou remise). Une remise partielle atteste une partie de la distribution. Aucune quantité ni dépense déduite.
+territoires.organisme;Organisme intervenant dans l’opération (commune, ccas ou autre). Le payeur peut être différent.
+territoires.source;Document public de la commune attestant cette étape.
+territoires.page;Page du fichier PDF à partir de 1. La valeur 0 indique un article HTML.
