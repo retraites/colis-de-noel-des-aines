@@ -105,7 +105,7 @@ async function demarrer(){
       try{stylesComplets();await import("__REGISTRE__")}catch{actif=false;zone.setAttribute("aria-busy","false");zone.insertAdjacentHTML("afterbegin",'<p role="alert">Chargement impossible. <a href="./index.html#registre">Réessayer</a></p>')}
     };
     const obs='IntersectionObserver'in window?new IntersectionObserver(es=>{if(es.some(x=>x.isIntersecting))charger()}):null;
-    if(obs && !query.size && location.hash!=="#registre")obs.observe(zone.querySelector(".data-panel")||zone);else charger();
+    if(obs && !query.size && location.hash!=="#registre")obs.observe(zone.querySelector(".searchbox")||zone);else charger();
     zone.addEventListener("focusin",charger,{once:true});
     zone.addEventListener("pointerenter",charger,{once:true});
     // Conserver une commande actionnée avant l’arrivée du catalogue.

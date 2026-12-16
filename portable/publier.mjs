@@ -16,6 +16,21 @@ const motif="data:image/svg+xml,"+encodeURIComponent(neige.replace(/>\s+</g,"><"
 const fichier=async p=>readFile(new URL(p,import.meta.url),"utf8");
 const manifest=JSON.parse(await lire('.vite/manifest.json'));
 const chunk=nom=>"./"+Object.values(manifest).find(t=>t.name===nom&&t.isEntry).file;
+// Démarrer en parallèle les dépendances des écrans interactifs. Ne jamais
+// précharger les imports dynamiques du catalogue, des cartes ou des exports.
+function modulesInitiaux(page){
+  if(!["missions","relecture"].includes(page))return "";
+  const modules=new Set();
+  function visiter(entree){
+    if(!entree||modules.has(entree.file))return;
+    modules.add(entree.file);
+    for(const nom of entree.imports||[])visiter(manifest[nom]);
+  }
+  visiter(manifest["index.html"]);
+  visiter(manifest[page+".tsx"]);
+  if(page==="relecture")visiter(manifest["acces.tsx"]);
+  return [...modules].map(url=>'<link rel="modulepreload" href="./'+url+'">').join("");
+}
 const lecteur=(await fichier('lire-fragment.mjs')).replaceAll("export ","");
 const code=lecteur+'\n'+(await fichier('demarrage.mjs')).replace("__REGISTRE__",chunk("registre")).replace("__SUGGESTIONS__",chunk("suggestions")).replace("__FICHE__",chunk("details")).replace("__APPLICATION__",chunk("index")).replace("__STYLES__","./assets/"+cssURL);
 const facades=Object.keys(pages);
@@ -27,7 +42,7 @@ for(const page of facades) {
  const apercu=model.match(/^(?:<link\b[^>]+>)+/)?.[0] || '';
  const corps=model.slice(apercu.length);
  const initial=stylesInitiaux(css,corps,classes.get(page),page).replaceAll("url(./visuels/neige.svg)",'url("'+motif+'")');
- const html=source.replace(/<script type="module"[^>]+><\/script>/g,"").replace(/<link rel="modulepreload"[^>]*>/g,"").replace('</body>',()=>bloc+'<script type="module">'+code+'</script></body>').replace('<link rel="icon"',()=> (page==='index'||page==='seniors'?'<link rel="preload" as="image" type="image/avif" media="(max-width: 700px)" href="./visuels/noel-mobile.avif" fetchpriority="high"><link rel="preload" as="image" type="image/avif" media="(min-width: 701px)" href="./visuels/noel-large.avif" fetchpriority="high">':'')+'<link rel="icon"').replace(/<link rel="stylesheet".+?>/,()=>apercu+'\n    <style>'+initial+'</style>')
+ const html=source.replace(/<script type="module"[^>]+><\/script>/g,"").replace(/<link rel="modulepreload"[^>]*>/g,"").replace('</body>',()=>bloc+'<script type="module">'+code+'</script></body>').replace('<link rel="icon"',()=> (page==='index'||page==='seniors'?'<link rel="preload" as="image" type="image/avif" media="(max-width: 700px)" href="./visuels/noel-mobile.avif" fetchpriority="high"><link rel="preload" as="image" type="image/avif" media="(min-width: 701px)" href="./visuels/noel-large.avif" fetchpriority="high">':'')+'<link rel="icon"').replace(/<link rel="stylesheet".+?>/,()=>apercu+modulesInitiaux(page)+'\n    <style>'+initial+'</style>')
  .replace('<div id="panier"><p role="status">Ouverture du registre…</p></div>',()=>'<div id="panier" data-prerendu="1">'+corps+'</div>')
  .replace(/<noscript>.*?<\/noscript>/,'');
  if(!html.includes('id="contenu"')) throw Error(page+' sans contenu');
