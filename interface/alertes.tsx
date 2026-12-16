@@ -35,7 +35,7 @@ function Incident() {
 export function ActionsCommune({ code }: { code: string }) {
   const { suivis, attente, actualiser, erreur } = useContext(Alertes);
   const suivi = suivis.find(s => s.commune[0] === code);
-  return <div className="actions-ville">
+  return <div className="actions-ville" data-code={code}>
     <button className="btn light" aria-pressed={!!suivi} disabled={attente || !!erreur}
       onClick={() => actualiser({ code, action: suivi ? "retirer" : "suivre" })}>
       {suivi ? <Check size={17} aria-hidden="true" /> : <Bell size={17} aria-hidden="true" />}

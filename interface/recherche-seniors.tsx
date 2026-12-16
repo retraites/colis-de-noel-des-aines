@@ -5,7 +5,14 @@ import { deptInfo, stageNames } from "../lib/catalogue-format";
 import type { Commune } from "../lib/catalogue";
 import { annuaireActuel } from "../lib/annuaire-client";
 import { chemin } from "../lib/chemins.mjs";
-import { libelleCode, localiser } from "../lib/postal.mjs";
+let geographie: typeof import("../lib/postal.mjs") | undefined;
+async function lieuxEtCodes(){
+  const [liste,index]=await Promise.all([annuaireActuel(),import("../lib/postal.mjs")]);
+  geographie=index;
+  return liste;
+}
+const libelleCode=(q:string, code:string)=>geographie?.libelleCode(q,code) || "Insee "+code;
+const localiser=(list:Commune[],q:string,dept="",proposer=false)=>geographie?.localiser(list,q,dept,proposer)||[];
 
 type Props = {
   recherche: string;
@@ -58,7 +65,7 @@ export function ChampCommune({ texte, choix, dept = "", accueil, titre, modifier
   function suggerer() {
     ouvrir(true);
     // Le formulaire GET reste utilisable même en cas d’échec des suggestions.
-    if (!communes.length) annuaireActuel().then(charger).catch(() => {});
+    if (!communes.length) lieuxEtCodes().then(charger).catch(() => {});
   }
 
   return (
@@ -186,7 +193,7 @@ export function AjouterCommune({ titre, action, codes, ajouter, inactif }: {
     if (choix) return ajouterChoix(choix);
     if (!texte.trim()) return informer("Indiquez une commune ou un code postal.");
     try {
-      const resultats = localiser(await annuaireActuel(), texte);
+      const resultats = localiser(await lieuxEtCodes(), texte);
       if (resultats.length === 1) return ajouterChoix(resultats[0]);
       montrer(resultats);
       informer(resultats.length ? "Choisissez votre commune." : "Aucune commune trouvée. Vérifiez le nom ou le code postal.");

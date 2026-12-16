@@ -1,0 +1,31 @@
+import {readFile, writeFile, readdir} from 'node:fs/promises';
+import {pages} from './pages.mjs';
+import {rendre} from '../work/rendu-autonome/rendu.js';
+import {genererMissions} from '../scripts/missions.mjs';
+
+import {genererFragments} from "./fragments.mjs";
+genererMissions();
+const sortie=new URL('../out/',import.meta.url);
+const lire=(p)=>readFile(new URL(p,sortie),'utf8');
+const cssURL=(await readdir(new URL('assets/',sortie))).find(t=>t.endsWith('.css'));
+const css=(await lire('assets/'+cssURL)).replaceAll('../visuels/','./visuels/').replaceAll('../fonts/','./fonts/').replaceAll('../carte/','./carte/').replaceAll('../favicon','./favicon');
+const fichier=async p=>readFile(new URL(p,import.meta.url),"utf8");
+const manifest=JSON.parse(await lire('.vite/manifest.json'));
+const chunk=nom=>"./"+Object.values(manifest).find(t=>t.name===nom&&t.isEntry).file;
+const lecteur=(await fichier('lire-fragment.mjs')).replaceAll("export ","");
+const code=lecteur+'\n'+(await fichier('demarrage.mjs')).replace("__REGISTRE__",chunk("registre")).replace("__SUGGESTIONS__",chunk("suggestions")).replace("__FICHE__",chunk("details")).replace("__APPLICATION__",chunk("index"));
+const facades=Object.keys(pages);
+for(const page of facades) {
+ const source=await lire(page+'.html');
+ const model=await rendre(page);
+ const apercu=model.match(/^(?:<link\b[^>]+>)+/)?.[0] || '';
+ const corps=model.slice(apercu.length);
+ const html=source.replace(/<script type="module"[^>]+><\/script>/g,"").replace(/<link rel="modulepreload"[^>]*>/g,"").replace('</body>',()=>'<script type="module">'+code+'</script></body>').replace('<link rel="icon"',()=> (page==='index'||page==='seniors'?'<link rel="preload" as="image" type="image/avif" media="(max-width: 700px)" href="./visuels/noel-mobile.avif" fetchpriority="high"><link rel="preload" as="image" type="image/avif" media="(min-width: 701px)" href="./visuels/noel-large.avif" fetchpriority="high">':'')+'<link rel="icon"').replace(/<link rel="stylesheet".+?>/,()=>apercu+'\n    <style>'+css+'</style>')
+ .replace('<div id="panier"><p role="status">Ouverture du registre…</p></div>',()=>'<div id="panier" data-prerendu="1">'+corps+'</div>')
+ .replace(/<noscript>.*?<\/noscript>/,'');
+ if(!html.includes('id="contenu"')) throw Error(page+' sans contenu');
+ await writeFile(new URL(page+'.html',sortie),html);
+}
+console.log(facades.length+' pages pré-rendues.');
+
+await genererFragments();

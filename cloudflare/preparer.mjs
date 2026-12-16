@@ -2,6 +2,7 @@
 import { readFile, mkdir, writeFile, copyFile } from "node:fs/promises";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
+import { construireMissions } from "../scripts/missions.mjs";
 
 const cible = fileURLToPath(new URL("./.gen/", import.meta.url));
 const racine = process.argv[2] ? resolve(process.argv[2]) : resolve(cible, "../..");
@@ -11,8 +12,8 @@ const modules = [
   "lib/recherche.mts", "lib/source-publique.mts", "data/lexique-seniors.json",
   "public/donnees/communes.json"
 ];
-const [campagnes, marches] = await Promise.all([
-  donnees("campagnes"), donnees("marches"),
+const [campagnes, marches, pieces] = await Promise.all([
+  donnees("campagnes"), donnees("marches"), donnees("collecte/file-documentaire"),
   ...modules.map(async path => {
     const destination = resolve(cible, path);
     await mkdir(dirname(destination), { recursive: true });
@@ -26,5 +27,13 @@ for (const { id, city, code, year, dept } of [...campagnes, ...marches]) {
   }
   fiches[id] = { city, code: code || null, year, dept };
 }
-await writeFile(resolve(cible, "fiches.json"), JSON.stringify(fiches));
-console.log("Index de validation actualisé pour " + Object.keys(fiches).length + " fiches.");
+// Même filtre et même clé que l'édition publique, y compris sans dossier out/.
+const ids = construireMissions(pieces,campagnes).missions.map(m => m.id);
+if (ids.some(id => !/^m[0-9a-f]{16}$/.test(id)) || new Set(ids).size !== ids.length) {
+  throw new Error("Liste de missions incohérente.");
+}
+await Promise.all([
+  writeFile(resolve(cible, "fiches.json"), JSON.stringify(fiches)),
+  writeFile(resolve(cible, "missions.json"), JSON.stringify(ids))
+]);
+console.log("Index de validation actualisé pour " + Object.keys(fiches).length + " fiches et " + ids.length + " missions.");

@@ -5,12 +5,40 @@
   "workers_dev": true,
   "preview_urls": false,
   "send_metrics": false,
-  "observability": { "enabled": false },
-  "vars": { "ORIGINE": "https://retraites.github.io" },
-  "build": { "command": "node preparer.mjs" },
+  "observability": {
+    "enabled": false
+  },
+  "vars": {
+    "ORIGINE": "https://retraites.github.io"
+  },
+  "build": {
+    "command": "node preparer.mjs"
+  },
   "ratelimits": [
-    { "name": "ENVOIS", "namespace_id": "872011", "simple": { "limit": 120, "period": 60 } },
-    { "name": "CAMPAGNE", "namespace_id": "872012", "simple": { "limit": 12, "period": 60 } }
+    {
+      "name": "ENVOIS",
+      "namespace_id": "872011",
+      "simple": {
+        "limit": 120,
+        "period": 60
+      }
+    },
+    {
+      "name": "CAMPAGNE",
+      "namespace_id": "872012",
+      "simple": {
+        "limit": 12,
+        "period": 60
+      }
+    },
+    {
+      "name": "LECTURES",
+      "namespace_id": "872013",
+      "simple": {
+        "limit": 1200,
+        "period": 60
+      }
+    }
   ],
   "d1_databases": [
     {

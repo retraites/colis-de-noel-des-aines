@@ -3,21 +3,21 @@
   src: url("/fonts/dm-sans.woff2") format("woff2");
   font-weight: 100 1000;
   font-style: normal;
-  font-display: swap;
+  font-display: optional;
 }
 @font-face {
   font-family: "DM Serif Text";
   src: url("/fonts/dm-serif.woff2") format("woff2");
   font-weight: 400 700;
   font-style: normal;
-  font-display: swap;
+  font-display: optional;
 }
 @font-face {
   font-family: "DM Serif Text";
   src: url("/fonts/dm-serif-italic.woff2") format("woff2");
   font-weight: 400 700;
   font-style: italic;
-  font-display: swap;
+  font-display: optional;
 }
 :root {
   --ink: #123b33;
@@ -2018,6 +2018,7 @@ textarea.field {
   display: block;
   font-size: 0.85rem;
 }
+.audit-list a {min-height:32px;padding-block:6px;overflow-wrap:anywhere}
 .audit-list a,
 .audit-site a,
 .audit-note a,
@@ -2141,3 +2142,18 @@ textarea.field {
 .reg-tarif + .reg-tarif { margin-top: .55rem; }
 .fiche-tarifs { margin-top: 1.4rem; }
 .fiche-tarifs h3 { font-size: 1.4rem; }
+
+.appel-collectif,.liens-collectif,.espace-acces form {display:flex;gap:14px 28px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.appel-collectif{margin:1rem 0 1.5rem;padding:1.05rem 1.45rem;border:1px solid #c9ded2;border-radius:16px;background:#edf5ee;color:#153e33;line-height:1.55}
+.appel-collectif>div{flex:1 1 420px}.appel-collectif strong{display:block;font-size:1.1rem}
+.liens-collectif{justify-content:flex-start;margin:1.25rem 0}.liens-collectif a{text-decoration:underline;text-underline-offset:.2rem;color:#17503e;padding:5px 0}
+.espace-acces{margin:1.25rem 0;overflow-wrap:anywhere}.espace-acces summary{font-weight:bold;cursor:pointer;min-height:28px}
+.espace-acces form{justify-content:flex-start;align-items:end}.espace-acces label{display:grid;gap:7px;min-width:0}.espace-acces input{max-width:100%}.espace-acces p,.espace-acces li{margin:.8rem 0}
+
+/* Réserver l'espace des sections longues qui ne sont pas encore à l'écran. */
+@supports (content-visibility:auto) {
+  @media(max-width:700px) {
+    #registre-actif {content-visibility:auto;contain-intrinsic-size:auto 970px}
+    .dashboard .scope {content-visibility:auto;contain-intrinsic-size:auto 300px}
+  }
+}

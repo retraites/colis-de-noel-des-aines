@@ -1,0 +1,54 @@
+.missions { max-width: 1160px; overflow-wrap: anywhere; }
+.missions .btn { min-height: 44px; white-space: normal; }
+.missions .sub-title { padding-block: 1.15rem; }
+.missions .sub-title h1 { font-size: clamp(2.45rem,5vw,3.8rem); }
+.missions .sub-title p { max-width: 850px; }
+.mi-ligne, .mi-pieces, .mi-pages, .mi-actions > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .6rem 1rem;
+}
+.mi-ligne { font-size: .9rem; color: var(--muted); }
+.mi-ligne > a, .mi-pieces a { padding-block: .35rem; min-height: 32px; }
+.mi-guide { padding: .8rem 1rem; border-left: 3px solid var(--forest); background: #eaf1e6; font-size: .95rem; }
+.mi-filtres { display: grid; grid-template-columns: minmax(0,1.3fr) repeat(3,minmax(0,1fr)) auto; align-items: end; gap: .9rem; padding: 1rem; }
+.mi-filtres label { font-size: .9rem; font-weight: 650; }
+.mi-filtres label svg { vertical-align: middle; }
+.mi-filtres .field { font-size: 1rem; min-width: 0; min-height: 44px; }
+.mi-bilan { justify-content: space-between; margin-block: 1.6rem .5rem; min-height: 46px; }
+.mi-bilan h2 { font-size: clamp(1.7rem,3vw,2.1rem); color: var(--ink); }
+.mi-info { font-size: .9rem; margin-bottom: 1.1rem; color: var(--muted); min-height: 1.5rem; }
+.mi-liste { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
+.mi-carte, .mi-attente, .mi-vide { padding: clamp(1rem, 2vw, 1.5rem); }
+.mi-attente { min-height: 26rem; background: linear-gradient(var(--white),#f5f4ed); }
+.mi-carte { display: flex; flex-direction: column; gap: .65rem; }
+/* Les cartes hors écran restent dans l’ordre de tabulation et la recherche du navigateur. */
+.mi-carte:nth-child(n+3) { content-visibility: auto; contain-intrinsic-block-size: auto 26rem; }
+.mi-carte h3 { font-size: clamp(1.6rem,2.5vw,2rem); }
+.mi-type { border-radius: 2rem; background: #e5efe5; font-weight: 700; color: var(--forest); padding: .2rem .65rem; }
+.mi-type[data-statut=a_recouper] { background: var(--cream); color: #784116; }
+.mi-carte strong { display: inline-flex; gap: .3rem; align-items: center; color: var(--forest); }
+.mi-carte p { font-size: .96rem; }
+.mi-carte small, .mi-carte .mi-editeur { font-size: .88rem; color: var(--muted); }
+.mi-doc { display: flex; align-items: baseline; gap: .55rem; font-weight: 650; padding-block: .4rem; }
+.mi-doc svg { align-self: flex-start; margin-top: .2rem; }
+.mi-pieces { font-size: .9rem; column-gap: .9rem; }
+.mi-actions { margin-top: auto; padding-top: 1rem; border-top: 1px solid var(--line); }
+.mi-actions > div { gap: .5rem; }
+.mi-actions .btn { padding-inline: .8rem; }
+.mi-reserve { flex-basis: 100%; font-weight: 650; }
+.mi-actions [role=status]:not(:empty) { display: block; margin-top: .7rem; }
+.mi-pages { justify-content: center; margin-top: 1.6rem; }
+.mi-vide { display: grid; gap: .85rem; justify-items: center; text-align: center; }
+@media (max-width: 940px) { .mi-filtres { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 760px) {
+  .mi-liste { grid-template-columns: minmax(0,1fr); }
+  .mi-carte:nth-child(n+2) { content-visibility: auto; contain-intrinsic-block-size: auto 31rem; }
+  .mi-bilan h2 { flex-basis: 100%; }
+}
+@media (max-width: 530px) {
+  .mi-filtres, .mi-actions > div { display: grid; grid-template-columns: minmax(0,1fr); }
+  .mi-pages { gap: .55rem; }
+  .mi-pages .btn { padding-inline: .65rem; }
+}

@@ -9,7 +9,7 @@ const cle = "colis-noel:neige";
 
 // La suite R2 répartit les flocons même si on en affiche moins sur mobile.
 // Les délais négatifs démarrent la chute à des hauteurs différentes.
-const flocons = Array.from({ length: 60 }, (_, i) => {
+const flocons = Array.from({ length: 36 }, (_, i) => {
   const cristal = i % 5 === 0;
   const taille = cristal ? 11 + i % 7 : 2 + i % 4;
   const duree = 18 + (i * 7) % 13;

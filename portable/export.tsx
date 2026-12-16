@@ -1,39 +1,99 @@
 import { useEffect, useState } from "react";
-import { anneeValide } from "../lib/couverture";
+import millesimes from "../public/donnees/millesimes-communes.json";
 
-async function fabriquer(fichier: string) {
-  if (fichier === "/recherches/file" || fichier === "/recherches/file?public=seniors") {
-    const { GET } = await import("../app/recherches/file/route");
-    return GET(new Request(new URL(fichier, location.href)));
-  }
-  const route = /^\/api\/(annuaire|enquetes)\/(\d{4})(?:\?format=csv)?$/.exec(fichier);
-  if (!route || !anneeValide(route[2])) throw Error();
-  const annee = route[2];
-  const service = route[1] === "annuaire" ? await import("../app/api/annuaire/[annee]/route") :
-    await import("../app/api/enquetes/[annee]/route");
-  return service.GET(new Request(new URL("?format=csv", location.href)), { params: Promise.resolve({ annee }) });
+const annees = Object.keys(millesimes).sort().reverse();
+const sources = [
+  ["campagnes.csv", "Campagnes"],
+  ["marches.csv", "Marchés publics"],
+  ["tarifs.csv", "Tarifs par format"],
+  ["couverture-communes.csv", "Couverture des communes"],
+  ["dictionnaire.csv", "Dictionnaire des champs"],
+];
+
+function Index() {
+  return <>
+    <section className="panel detailpanel">
+      <h2>Fichiers du registre</h2>
+      <p>Les fichiers CSV s’ouvrent dans un tableur. Conservez les codes INSEE au format texte.</p>
+      <div className="base-links">
+        {sources.map(([nom, titre]) =>
+          <a className="btn light" key={nom} href={"/donnees/" + nom} download>{titre} · CSV</a>)}
+      </div>
+    </section>
+    <section className="panel detailpanel">
+      <h2>Exports par année</h2>
+      <form className="barre-outils" method="get" action="/export">
+        <label>Fichier à préparer
+          <select className="field" name="fichier">
+            <optgroup label="Annuaire des communes">
+              {annees.map(an => <option key={an} value={"/api/annuaire/" + an + "?format=csv"}>Communes {an} · CSV</option>)}
+            </optgroup>
+            <optgroup label="Enquêtes communales">
+              {annees.map(an => <option key={an} value={"/api/enquetes/" + an + "?format=csv"}>Enquêtes {an} · CSV</option>)}
+            </optgroup>
+          </select>
+        </label>
+        <button className="btn green" type="submit">Préparer le fichier</button>
+      </form>
+    </section>
+    <section className="panel detailpanel">
+      <h2>Données et sources</h2>
+      <nav className="base-links" aria-label="Fichiers JSON">
+        <a href="/donnees/campagnes.json" download>Campagnes · JSON</a>
+        <a href="/donnees/marches.json" download>Marchés · JSON</a>
+        <a href="/donnees/journal-verifications.json" download>Journal des vérifications · JSON</a>
+        <a href="/recherches/file">File documentaire · JSON</a>
+        <a href="/recherches/file?public=seniors">Pistes concernant les aînés · JSON</a>
+      </nav>
+    </section>
+  </>;
 }
-export function Export({ fichier }: { fichier: string }) {
+
+function Preparation({ fichier }: { fichier: string }) {
   const [sortie, preparer] = useState<{ nom: string; url: string }>();
   const [erreur, signaler] = useState(false);
+  const an = /^\/api\/(?:annuaire|enquetes)\/(\d{4})(?:\?format=csv)?$/.exec(fichier)?.[1];
+  const valide = (an && annees.includes(an)) || fichier === "/recherches/file" || fichier === "/recherches/file?public=seniors";
   useEffect(() => {
-    let url = "", actif = true;
-    fabriquer(fichier).then(async rep => {
-      if (!rep.ok) throw Error();
-      const nom = rep.headers.get("content-disposition")?.match(/filename="([^"]+)"/)?.[1];
-      if (!nom) throw Error();
-      const blob = await rep.blob();
-      if (actif) {
-        url = URL.createObjectURL(blob);
-        preparer({ url, nom });
-      }
-    }).catch(() => signaler(true));
-    return () => { actif = false; if (url) URL.revokeObjectURL(url); };
-  }, [fichier]);
+    if (!valide) return;
+    let url = "";
+    let travail: Worker | undefined;
+    function echec() {
+      travail?.terminate();
+      signaler(true);
+    }
+    try {
+      travail = new Worker(new URL("./export-worker.ts", import.meta.url), { type: "module" });
+      travail.onerror = echec;
+      travail.onmessageerror = echec;
+      travail.onmessage = ({ data }) => {
+        if (!(data?.blob instanceof Blob) || !data.nom) return echec();
+        url = URL.createObjectURL(data.blob);
+        preparer({ url, nom: data.nom });
+        travail?.terminate();
+      };
+      travail.postMessage(fichier);
+    } catch { echec(); }
+    return () => {
+      travail?.terminate();
+      if (url) URL.revokeObjectURL(url);
+    };
+  }, [fichier, valide]);
+
+  return <section className="panel detailpanel">
+    <h2>{an ? "Export de l’année " + an : "Export documentaire"}</h2>
+    <div role="status">
+      {sortie ? <a className="btn green" href={sortie.url} download={sortie.nom}>Télécharger {sortie.nom}</a>
+        : <p>{!valide || erreur ? "Ce fichier est indisponible." : "Préparation du fichier sur votre appareil…"}</p>}
+    </div>
+    <p><a href="/export">Voir tous les fichiers</a></p>
+  </section>;
+}
+
+export function Export({ fichier }: { fichier: string }) {
   return <main className="wrap sub-main" id="contenu">
-    <a href="/methode#donnees">Retour aux données</a>
+    <a className="crumb" href="/methode#donnees">Retour aux données</a>
     <div className="sub-title"><h1>Télécharger <em>les données.</em></h1></div>
-    {sortie ? <a className="btn green" href={sortie.url} download={sortie.nom}>Télécharger {sortie.nom}</a>
-      : <p role="status">{erreur ? "Ce fichier est indisponible." : "Préparation du fichier…"}</p>}
+    {fichier ? <Preparation key={fichier} fichier={fichier} /> : <Index />}
   </main>;
 }

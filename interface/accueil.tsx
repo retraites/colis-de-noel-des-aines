@@ -96,8 +96,9 @@ export function Accueil() {
             </a>
           ))}
         </nav>
+        <aside className="appel-collectif"><div><strong>Une commune à documenter ?</strong> Retrouvez les pièces déjà lues et cherchez ce qui manque, seul ou avec votre agent IA.</div><a className="btn green" href="/missions">Choisir une recherche</a></aside>
         <div className="register-layout" id="registre">
-          <Registre />
+          <div id="registre-actif" style={{minWidth:0}}><Registre /></div>
           <aside className="side">
             <section className="panel scope national-scope" aria-labelledby="titre-couverture">
               <h2 className="eyebrow" id="titre-couverture">

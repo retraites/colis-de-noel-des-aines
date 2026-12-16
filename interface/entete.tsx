@@ -40,6 +40,8 @@ export function Footer() {
         <Brand />
         <span>Collectif citoyen indépendant</span>
         <nav aria-label="Pied de page">
+          <a href="/missions">Participer aux recherches</a>
+          <a href="/relecture">Relecture</a>
           <a href="/base#sources-pistes">Sources et pistes</a>
           <a href="/couverture">Couverture territoriale</a>
           <a href="/methode">Méthodologie</a>

@@ -1,3 +1,5 @@
+import { createHash, randomBytes } from "node:crypto";
+import missions from "./.gen/missions.json" with { type: "json" };
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
@@ -16,7 +18,9 @@ const example = {
 function environnement(t) {
   const local = new DatabaseSync(":memory:");
   t.after(() => local.close());
-  local.exec(readFileSync(new URL("migrations/0001_propositions.sql", import.meta.url), "utf8"));
+  for (const nom of ["0001_propositions","0002_relecture","0003_reservations","0004_missions_proposees"]) {
+    local.exec(readFileSync(new URL("migrations/" + nom + ".sql",import.meta.url),"utf8"));
+  }
   const DB = {
     prepare(sql) {
       const statement = local.prepare(sql);
@@ -35,7 +39,7 @@ function environnement(t) {
     },
   };
   const compteur = { limit: async () => ({ success: true }) };
-  return { local, env: { ORIGINE: origin, DB, ENVOIS: compteur, CAMPAGNE: compteur } };
+  return { local, env: { LECTURES: compteur, ORIGINE: origin, DB, ENVOIS: compteur, CAMPAGNE: compteur } };
 }
 function envoi(env, p=example, opts={}) {
   const { method="POST", path="/api/propositions", headers={}, body=JSON.stringify(p) } = opts;
@@ -55,7 +59,7 @@ test("CORS limité au site et aucun point d’accès public à la file", async t
   assert.equal(tiers.status, 403);
   assert.equal(tiers.headers.has("Access-Control-Allow-Origin"), false);
   assert.equal((await envoi(env, null, {method:"GET"})).status, 405);
-  assert.equal((await envoi(env, null, {path:"/api/relecture"})).status, 404);
+  assert.equal((await envoi(env, null, {path:"/api/relecture"})).status, 401);
   assert.equal((await envoi(env, null, {headers:{"Content-Type":"text/plain"}})).status, 415);
 });
 
@@ -129,4 +133,81 @@ test("limitation des envois et absence de faux accusé de réception en cas de p
   assert.equal(panne.status,503);
   assert.equal((await panne.json()).id,undefined);
   assert.equal(local.prepare("SELECT COUNT(*) AS n FROM propositions").get().n,0);
+});
+
+function admin(local) {
+  const cle = randomBytes(32).toString("hex");
+  local.prepare("INSERT INTO relecteurs(id,role,empreinte,cree) VALUES('administration','admin',?,?)")
+    .run(createHash("sha256").update(cle).digest("hex"),Date.now());
+  return {Authorization:"Bearer "+cle};
+}
+
+test("CORS, taille, limite privée et aucun secret dans les clés de comptage",async t=>{
+  const {env,local}=environnement(t);
+  const a = admin(local);
+  for (const path of ["/api/relecture","/api/acces","/api/missions"]) {
+    const pre = await envoi(env,null,{method:"OPTIONS",path,headers:{"Access-Control-Request-Method":"GET"}});
+    assert.equal(pre.status,204);
+    assert.equal(pre.headers.get("Access-Control-Allow-Headers").includes("Authorization"),path!=="/api/missions");
+    assert.equal((await envoi(env,null,{path,headers:a,body:"x".repeat(12001)})).status,413);
+    assert.equal((await envoi(env,null,{path,headers:{...a,Origin:"https://interdit.example.org"}})).status,403);
+  }
+  const refus = await envoi({...env,ENVOIS:{limit:async({key})=>{
+    assert.ok(!key.includes(a.Authorization.slice(7)));
+    return {success:false};
+  }}},null,{method:"GET",path:"/api/relecture",headers:a});
+  assert.equal(refus.status,429);
+  assert.equal(refus.headers.get("Cache-Control"),"no-store");
+});
+
+test("l’administration crée un accès personnel, jamais un deuxième admin, et la révocation est définitive",async t=>{
+  const {env,local}=environnement(t);
+  const path="/api/acces", headers=admin(local);
+  const creation={action:"creer",id:"benevole-1"};
+  const retrait={action:"revoquer",id:creation.id};
+  assert.equal((await envoi(env,creation,{path})).status,401);
+  assert.equal((await envoi(env,{...creation,role:"admin"},{path,headers})).status,400);
+  const compte = await envoi(env,creation,{path,headers});
+  assert.equal(compte.status,200);
+  assert.equal(compte.headers.get("Access-Control-Allow-Origin"),origin);
+  const perso=await compte.json();
+  assert.equal(perso.id,creation.id);
+  assert.match(perso.cle,/^[a-f0-9]{64}$/);
+  const auth={Authorization:"Bearer "+perso.cle};
+  const ligne=local.prepare("SELECT * FROM relecteurs WHERE id=?").get(perso.id);
+  assert.equal(ligne.role,"relecteur");
+  assert.equal(ligne.empreinte,createHash("sha256").update(perso.cle).digest("hex"));
+  assert.equal((await envoi(env,null,{method:"GET",path,headers:auth})).status,403);
+  assert.equal((await envoi(env,{action:"creer",id:"intrus"},{path,headers:auth})).status,403);
+  assert.equal((await envoi(env,retrait,{path,headers:auth})).status,403);
+  assert.equal((await envoi(env,creation,{path,headers})).status,409);
+  assert.equal((await envoi(env,{...retrait,id:"administration"},{path,headers})).status,409);
+  const lire=()=>envoi(env,null,{path:"/api/relecture?vue=file",method:"GET",headers:auth});
+  assert.equal((await lire()).status,200);
+  assert.equal((await envoi(env,retrait,{path,headers})).status,200);
+  assert.equal((await lire()).status,401);
+  assert.equal((await envoi(env,creation,{path,headers})).status,409);
+  const liste = await (await envoi(env,null,{method:"GET",path,headers})).json();
+  assert.equal(liste.membres.length,2);
+  assert.ok(!liste.membres.some(m=>m.id==="intrus"));
+  assert.equal(liste.membres.find(m=>m.id===perso.id).actif,false);
+  assert.doesNotMatch(JSON.stringify(liste),/empreinte|[a-f0-9]{64}/);
+});
+
+test("la réservation et les propositions indépendantes coexistent sans publication du contenu",async t=>{
+  const {env,local}=environnement(t);
+  const id = missions[0], path="/api/missions";
+  assert.equal((await envoi(env,{id,action:"reserver"},{path})).status,200);
+  const lire=async()=>await (await envoi(env,null,{method:"GET",path})).json();
+  assert.deepEqual((await lire()).proposees,[]);
+  assert.equal((await envoi(env,{...example,mission:"non-publique"})).status,400);
+  assert.equal((await envoi(env,{...example,mission:""})).status,201);
+  assert.equal((await envoi(env,{...example,mission:id})).status,200);
+  assert.equal((await envoi(env,{...example,mission:id,observations:example.observations+" En page 4."})).status,201);
+  const etat=await lire();
+  assert.deepEqual(etat.proposees,[id]);
+  assert.equal(etat.reservations.length,1);
+  assert.doesNotMatch(JSON.stringify(etat),/Brunoy|cle|observations|source|empreinte/);
+  local.exec("UPDATE propositions SET etat='classee'");
+  assert.deepEqual((await lire()).proposees,[]);
 });

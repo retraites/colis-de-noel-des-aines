@@ -2,6 +2,7 @@
 *.csv text eol=crlf
 *.png binary
 *.webp binary
+*.avif binary
 *.jpg binary
 *.woff2 binary
 *.zip binary

@@ -23,6 +23,7 @@ export function Formulaire({
   redacteur,
   entries,
   configuration,
+  prefill = {},
 }: {
   initial: Pick<Brouillon, "commune" | "annee" | "fiche" | "code_insee" | "organisme">;
   marche: boolean;
@@ -30,6 +31,7 @@ export function Formulaire({
   redacteur: boolean;
   entries: Entry[];
   configuration?: { depot: string; contact: string };
+  prefill?: { source?:string; mission?:string };
 }) {
   const [form, setForm] = useState<Form>({
     ...initial,
@@ -47,7 +49,7 @@ export function Formulaire({
   const ajouterRecuIA = useCallback((recu: Entry) => setMine(avant => [recu, ...avant.filter(x => x.id !== recu.id)]), []);
   const sending = useRef(false);
   const [relire, demanderRelecture] = useState(false);
-  const cle = ancienneCle + ":" + cleBrouillon(initial);
+  const cle = ancienneCle + ":" + cleBrouillon(initial) + (prefill.mission ? ":" + prefill.mission : "");
   useEffect(() => {
     let saved: Partial<Form> = {};
     let fromLegacy = false;
@@ -73,7 +75,7 @@ export function Formulaire({
       annee: saved.annee ?? (initial.annee || String(anneeCourante())),
       fiche: saved.fiche ?? initial.fiche,
       organisme: saved.organisme ?? initial.organisme,
-      source: saved.source ?? "",
+      source: saved.source ?? prefill.source ?? "",
       observations: saved.observations ?? "",
       reference: saved.reference ?? referenceDepot(),
     });
@@ -92,13 +94,14 @@ export function Formulaire({
   const source = useRef<HTMLInputElement>(null);
   const anneeMax = anneeCourante();
   useEffect(() => {
+    if (form.fiche || communes.length || (!ouvert && !form.commune)) return;
     const controller = new AbortController();
     fetch(chemin("/donnees/communes.json"), { signal: controller.signal })
       .then(r => r.ok ? r.json() : [])
       .then(data => { if (Array.isArray(data)) setCommunes(data); })
       .catch(() => {}); // Le serveur peut aussi reconnaître le nom saisi.
     return () => controller.abort();
-  }, []);
+  }, [ouvert, Boolean(form.commune),form.fiche,communes.length]);
   const suggestions = ouvert && !form.code_insee && form.commune.trim().length >= 2
     ? trouverCommunes(communes, form.commune, "", true) : [];
   function modifier(champs: Partial<Brouillon>) {
@@ -126,7 +129,12 @@ export function Formulaire({
     if (!form.fiche && !publicDocumente(form.observations))
       return setError("Précisez comment la source désigne les aînés ou retraités, par exemple avec un âge minimum.");
     if (!form.fiche && !panierDeNoelDocumente(form.observations)) return setError(precisionNoel);
-    const lieux = !form.fiche && !form.code_insee ? trouverCommunes(communes, form.commune, "") : [];
+    let liste=communes;
+    if(!form.fiche&&!form.code_insee&&!liste.length) {
+      try {liste=await (await fetch(chemin("/donnees/communes.json"))).json();}
+      catch {return setError("Impossible de vérifier la commune. Réessayez dans un instant.");}
+    }
+    const lieux = !form.fiche && !form.code_insee ? trouverCommunes(liste, form.commune, "") : [];
     if (lieux.length > 1)
       return setError("Plusieurs communes portent ce nom. Sélectionnez la bonne commune dans la liste.");
     if (!form.fiche && !form.code_insee && !lieux.length)
@@ -149,7 +157,7 @@ export function Formulaire({
         credentials: "omit",
         redirect: "error",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(proposition),
+        body: JSON.stringify(prefill.mission ? {...proposition,mission:prefill.mission} : proposition),
       });
       const result = await response.json() as Entry & { message?: string; deja_recue?: boolean };
       if (!response.ok || !result.id) throw Error(result.message || "L’envoi n’a pas abouti. Votre brouillon est conservé.");
@@ -192,6 +200,8 @@ export function Formulaire({
         <h1>Proposer <em>une source.</em></h1>
         <p>Partagez un bulletin municipal, un article ou une délibération sur les paniers garnis de Noël ou de fin d’année destinés aux aînés et retraités.</p>
       </div>
+      <p className="liens-collectif"><a href="/missions">Choisir une recherche ou proposer un lot</a>
+        <a href="/relecture">Espace des relecteurs</a></p>
       <div className="proposer-colonnes">
         <section className="panel detailpanel">
           {sent ? (
@@ -207,6 +217,7 @@ export function Formulaire({
           ) : (
             <form className="contrib-form" onSubmit={submit}>
               <fieldset disabled={busy || !loaded}>
+                {prefill.mission && <p className="formnotice">Cette proposition complète une <a href={"/missions?id=" + prefill.mission}>recherche du collectif</a>. Remplacez le lien prérempli si vous avez trouvé une autre pièce.</p>}
                 {form.fiche && <p className="formnotice">
                   <a href={(marche ? "/marche/" : "/fiche/") + encodeURIComponent(form.fiche)}>Complément à la fiche de {form.commune} · {form.annee}</a>
                   <a href="/contribuer">Autre campagne</a>

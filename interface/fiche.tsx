@@ -82,7 +82,7 @@ export function Fiche({
           </h1>
           <p className="record-title">{r.title}</p>
         </div>
-        <Partage record={r} statut={statut} market={market} />
+        <div data-partage={JSON.stringify({record:{id:r.id,city:r.city,year:r.year,title:r.title,q:r.q,amount:r.amount,amountKind:r.amountKind,tax:r.tax,org:r.org,sources:[{publisher:r.sources[0]?.publisher}]},statut,market})}><Partage record={r} statut={statut} market={market} /></div>
       </div>
       <div className="chips">
         <span>
