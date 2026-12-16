@@ -22,6 +22,10 @@ const variantes = {
 const cibles = Object.entries(pages).map(([page,titre])=>[page,titre,variantes[page]??page+".html"]);
 for(const nom of ["commune","fiche","marche","export"]) cibles.push([nom+"-index",pages[nom]+" sans sélection",nom+".html"]);
 cibles.push(["commune-annee","Dossier communal annuel","commune.html?code=29108&annee=2026"]);
+// Comparer les mêmes pages à des positions différentes, sans toucher
+// aux paramètres de Lighthouse, aux notes ou au seuil de réussite.
+const inverse=process.env.ORDRE_AUDIT==="inverse";
+if(inverse)cibles.reverse();
 const bureau=process.argv.includes("--bureau");
 const appareil=bureau ? "ordinateur" : "mobile";
 const profil=bureau ? (await moduleLocal("lighthouse/core/config/desktop-config.js")).default : undefined;
@@ -31,6 +35,7 @@ const sortie=new URL(appareil+"/",dossier);
 await mkdir(sortie,{recursive:true});
 const lignes = [
   "## Lighthouse "+appareil+" sur le site en ligne","",
+  "Ordre de visite "+(inverse?"inversé":"habituel")+". Première page — "+cibles.find(([p])=>!filtres.length||filtres.includes(p))[1]+".","",
   "Un chargement par URL, avec un exemple de chaque famille de dossiers et un contrôle des pages sans sélection. Les résultats peuvent varier selon le réseau et le processeur.","",
   "| Page | Performance | Accessibilité | Bonnes pratiques | SEO | Navigation par agent | LCP (s) |",
   "|:--|--:|--:|--:|--:|--:|--:|"

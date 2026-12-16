@@ -44,6 +44,8 @@ Le dossier de publication est `out/`. Pour une modification de campagne, conserv
 
 Lancer [le contrôle dans GitHub Actions](https://github.com/retraites/colis-de-noel-des-aines/actions/workflows/lighthouse.yml) avec « Run workflow ». Chaque exécution produit des tableaux pour le mobile et l’ordinateur. Ils couvrent les pages publiques, des exemples de fiches et les pages sans sélection. Un score sous 100 ou une mesure incomplète signale le contrôle en échec. La publication du registre reste indépendante.
 
+Pour rechercher un effet du premier chargement, lancer une seconde fois le contrôle en choisissant l’ordre « inverse ». Les URL, le profil Lighthouse et le seuil restent identiques. Conserver les deux relevés et comparer en particulier la première et la dernière page.
+
 Pour mesurer en local avec Chrome installé, exécuter ces commandes depuis la racine du dépôt. Le navigateur ouvre le **site en ligne** avec un profil temporaire. Ajouter des noms de page à la commande de mesure, par exemple `index missions relecture`, pour limiter le contrôle. La synthèse et les relevés restent dans `work/lighthouse/`.
 
 ```sh
