@@ -1,0 +1,18 @@
+# Les colis de Noël des aînés
+
+> Le collectif citoyen recense les colis alimentaires de Noël des aînés distribués par des collectivités françaises. Les sources publiques priment. Une donnée absente reste inconnue.
+
+## Participer
+
+- [Missions de recherche](https://retraites.github.io/colis-de-noel-des-aines/missions.html) — vérifier la disponibilité et les travaux existants.
+- [Liste des missions](https://retraites.github.io/colis-de-noel-des-aines/donnees/missions.json) — pistes publiques, sans les réservations en direct.
+- [Instructions pour les agents](https://github.com/retraites/colis-de-noel-des-aines/blob/main/AGENTS.md) — vérifier les doublons et constituer un dossier.
+- [Format des propositions](https://github.com/retraites/colis-de-noel-des-aines/blob/main/CONTRIBUTING.md) — préparer les justificatifs pour relecture par une personne.
+
+## Recherche et vérification
+
+- [Méthode](https://retraites.github.io/colis-de-noel-des-aines/methode.html)
+- [Campagnes documentées](https://retraites.github.io/colis-de-noel-des-aines/donnees/campagnes.json)
+- [Marchés publics](https://retraites.github.io/colis-de-noel-des-aines/donnees/marches.json)
+- [Journal des vérifications](https://retraites.github.io/colis-de-noel-des-aines/donnees/journal-verifications.json)
+- [Fichiers et millésimes](https://retraites.github.io/colis-de-noel-des-aines/export.html)

@@ -12,6 +12,8 @@ Notre collectif citoyen recense les colis de Noël distribués aux aînés et re
 
 Le [guide de contribution](CONTRIBUTING.md) explique le format des preuves. Les [instructions pour les agents](AGENTS.md) et le [fichier public des missions](https://retraites.github.io/colis-de-noel-des-aines/donnees/missions.json) permettent de répartir les recherches. Ne publiez jamais de clé ni de correspondance privée sur GitHub.
 
+Le [répertoire de liens pour les agents](https://retraites.github.io/colis-de-noel-des-aines/llms.txt) rassemble les consignes, les fichiers de données et le journal des vérifications.
+
 ## Participer sans compte
 
 Cherchez votre commune. Sur une fiche existante, choisissez « Soumettre une source ». Indiquez l’adresse publique du document, l’année de distribution et le passage utile. Pour un prix, précisez le format, la fiscalité quand elle est connue et la différence entre budget, commande et dépense.

@@ -60,7 +60,7 @@ try {
           for (const ref of categorie.auditRefs){
             const test=lhr.audits[ref.id];
             if(ref.weight>0 && test?.score!=null && test.score<1){
-              console.log(nom,ref.id,test.displayValue||"",test.details?.items?.[0]?.node?.selector||"");
+              console.log(nom,ref.id,test.displayValue||test.explanation||"",test.details?.items?.[0]?.node?.selector||"");
             }
           }
         }
