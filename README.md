@@ -8,7 +8,7 @@ Notre collectif citoyen recense les colis de Noël distribués aux aînés et re
 
 1. [Choisir une mission](https://retraites.github.io/colis-de-noel-des-aines/missions.html). Consultez les sources déjà examinées et réservez une recherche pendant deux heures.
 2. Copiez la consigne dans votre agent, puis ouvrez le document et vérifiez le passage cité. Vous pouvez [déposer un lot de résultats](https://retraites.github.io/colis-de-noel-des-aines/missions.html#lot) sans compte.
-3. [Relire les propositions](https://retraites.github.io/colis-de-noel-des-aines/relecture.html) avec une clé personnelle fournie par le collectif. Deux relecteurs distincts doivent s’accorder. En cas de désaccord, une troisième personne tranche. La publication reste une étape séparée.
+3. Une proposition individuelle peut se limiter à la commune et au lien public. Le site GitHub Pages et les données de la branche principale de ce dépôt constituent le registre de référence. Les dossiers de travail sont privés.
 
 Le [guide de contribution](CONTRIBUTING.md) explique le format des preuves. Les [instructions pour les agents](AGENTS.md) et le [fichier public des missions](https://retraites.github.io/colis-de-noel-des-aines/donnees/missions.json) permettent de répartir les recherches. Ne publiez jamais de clé ni de correspondance privée sur GitHub.
 
@@ -16,9 +16,9 @@ Le [répertoire de liens pour les agents](https://retraites.github.io/colis-de-n
 
 ## Participer sans compte
 
-Cherchez votre commune. Sur une fiche existante, choisissez « Soumettre une source ». Indiquez l’adresse publique du document, l’année de distribution et le passage utile. Pour un prix, précisez le format, la fiscalité quand elle est connue et la différence entre budget, commande et dépense.
+Cherchez votre commune. Sur une fiche existante, choisissez « Soumettre une source ». Indiquez l’adresse publique du document. Si vous les connaissez, précisez l’année et la page. Pour un prix, précisez le format, la fiscalité quand elle est connue et la différence entre budget, commande et dépense.
 
-Le collectif relit chaque proposition avant publication. Ne joignez aucun renseignement privé. Lorsque la réception en ligne est indisponible, le bouton de téléchargement conserve la proposition sur votre appareil. Seul un accusé de réception confirme un envoi.
+La relecture assistée par Dot se fait en privé. Seule une dépense absente d’une campagne existante peut être ajoutée automatiquement, après contrôle de la page du PDF et des données de la commune. Une incertitude laisse le dossier en attente. Ne joignez aucun renseignement privé. Lorsque la réception en ligne est indisponible, le bouton de téléchargement conserve la proposition sur votre appareil. Seul un accusé de réception confirme un envoi.
 
 ## Données
 

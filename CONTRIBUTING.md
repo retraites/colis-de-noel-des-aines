@@ -2,8 +2,8 @@
 
 1. [Choisir une mission](https://retraites.github.io/colis-de-noel-des-aines/missions.html) puis la réserver si elle est disponible. Les pistes à lire demandent un premier examen. Pour une piste à recouper, commencer par le motif et les éléments manquants.
 2. Consulter la fiche de la commune et chercher la pièce publique la plus précise. Une délibération, une facture publiée ou le bilan du CCAS peuvent compléter un bulletin communal. Vérifier la période, le public et la composition des colis.
-3. Préparer le lien du document, le numéro de page, la commune, l’année de la distribution et un résumé en quelques lignes. Si le chiffre concerne les personnes ou les foyers, le préciser. Une commande et un plafond budgétaire ne prouvent pas le coût final.
-4. Utiliser [le formulaire du collectif](https://retraites.github.io/colis-de-noel-des-aines/contribuer.html) sans compte. Vérifier le résumé avant de l’envoyer. Si le formulaire propose seulement un téléchargement, conserver le fichier. Le téléchargement ne transmet rien. La rédaction relit chaque proposition avant publication.
+3. Un lien HTTPS public et la commune suffisent pour un envoi individuel. On peut préciser la page, l’année de distribution et le passage utile si on les connaît. Si le chiffre concerne les personnes ou les foyers, le préciser. Une commande et un plafond budgétaire ne prouvent pas le coût final.
+4. Utiliser [le formulaire du collectif](https://retraites.github.io/colis-de-noel-des-aines/contribuer.html) sans compte. Vérifier le lien avant de l’envoyer. Si le formulaire propose seulement un téléchargement, conserver le fichier. Le téléchargement ne transmet rien. Le collectif réserve la relecture par Dot à un dépôt privé distinct. Un montant peut être intégré automatiquement après contrôle de sa pièce justificative.
 
 Le formulaire ne demande ni nom ni courriel. Éviter les coordonnées, listes de bénéficiaires, liens privés ou signés et identifiants de connexion. Les hébergeurs traitent les requêtes réseau. Les actions publiques sur GitHub peuvent dévoiler votre pseudonyme.
 

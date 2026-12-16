@@ -294,7 +294,7 @@ export default function Missions({apercu, filtres}:{apercu?:Apercu; filtres?:{q:
       <p>Choisissez une pièce à vérifier. Réservez-la deux heures pour éviter de travailler à plusieurs sur la même piste. Vous pouvez toujours apporter une preuve supplémentaire.</p>
     </div>
     <p className="mi-guide">Vous pouvez demander une seconde recherche à votre agent IA. Vérifiez vous-même les pièces avant l’envoi.
-      Deux avis humains concordants sont nécessaires pour retenir une source.</p>
+      Le collectif utilise Dot pour relire les pièces en privé. Un contrôle du document précède tout ajout automatique de montant.</p>
     <div id="lot"><Importer depot={depot}/></div>
     {!id && <div className="panel mi-filtres" role="search" aria-label="Filtrer les missions">
       <label><Search size={16}/> Commune ou code INSEE
