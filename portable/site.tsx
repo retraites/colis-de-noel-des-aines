@@ -8,7 +8,8 @@ async function contenu(page: string, query: URLSearchParams, apercu?:Apercu) {
   const props = { searchParams: Promise.resolve(champs) };
   if (((page==="fiche" || page==="marche") && !champs.id) || (page==="commune" && !champs.code)) {
     const titre = page==="fiche" ? "Fiche de campagne" : page==="marche" ? "Marché public" : "Dossier communal";
-    return <main className="wrap sub-main" id="contenu">
+    // Le pied de page doit rester en dessous du premier écran pendant le chargement du dossier.
+    return <main className="wrap sub-main" id="contenu" style={{minHeight:"calc(100svh - 3.75rem)"}}>
       <div className="sub-title"><h1>{titre}</h1></div>
       <p data-attente="">Choisissez un dossier dans le registre pour en consulter les sources.</p>
       <a className="btn green" href="/#registre">Parcourir le registre</a>

@@ -67,8 +67,19 @@ body:has(input:focus, textarea:focus, select:focus, .atlas-frame:focus-within, d
 @media (max-width: 950px) {
   .chute-neige > span:nth-child(n + 41) { display: none; }
 }
-@media (max-width: 600px) {
-  .chute-neige > span:nth-child(n + 27) { display: none; }
+/* Un seul mouvement par flocon sur petit écran, sans filtre à recalculer. */
+@media (max-width: 700px) {
+  .chute-neige > span:nth-child(n + 13) { display: none; }
+  .chute-neige > span { animation-name: tomber-mobile; }
+  .chute-neige > span:empty { box-shadow: none; }
+  .chute-neige svg { filter: none; }
+}
+@keyframes tomber-mobile {
+  0% { transform: translate(0,0) rotate(0deg); }
+  25% { transform: translate(var(--brise),calc(25vh + 10px)) rotate(42deg); }
+  50% { transform: translate(0,calc(50vh + 20px)) rotate(84deg); }
+  75% { transform: translate(var(--brise),calc(75vh + 30px)) rotate(126deg); }
+  100% { transform: translate(0,calc(100vh + 40px)) rotate(168deg); }
 }
 @media print, (prefers-reduced-motion: reduce), (forced-colors: active) {
   .chute-neige, .bouton-neige { display: none; }
