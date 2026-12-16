@@ -10,6 +10,7 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 from pathlib import Path
 from couverture import build_coverage
+from depenses_validees import integrer as integrer_depenses
 from collecte.lexique import mention_senior
 from collecte.perimetre_marches import marche_senior
 
@@ -158,6 +159,7 @@ def build():
     campaigns=selection["campagnes"]
     markets=selection["marches"]
     assert campaigns and markets, "Sélection de Noël vide"
+    integrer_depenses(campaigns, DATA / "depenses-validees", PUBLIC)
     campaigns.sort(key=lambda r:(-r["year"],r["city"],r["title"]))
     dump(PUBLIC/"campagnes.json",campaigns)
     with gzip.open(DATA/"centres-communes.json.gz", "rt") as flux:

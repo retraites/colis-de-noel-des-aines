@@ -47,7 +47,8 @@ function transaction(db, fn) {
 }
 
 function inserer(db, table, colonnes, ligne) {
-  const valeurs = colonnes.map(c => ligne[c] ?? null);
+  // La colonne des bases SQLite existantes est NOT NULL. La sentinelle 0 reste interne.
+  const valeurs = colonnes.map(c => c === "annee" && ligne[c] === null ? 0 : ligne[c] ?? null);
   const existant = db.prepare("SELECT " + colonnes.join(",") + " FROM " + table + " WHERE id=?").get(ligne.id);
   if (existant) {
     if (colonnes.some((c, i) => existant[c] !== valeurs[i]))
@@ -74,7 +75,8 @@ export async function deposer(db, objet) {
 }
 export function exporter(db) {
   return transaction(db, () => ({ ...version,
-    propositions: db.prepare("SELECT " + champs.join(",") + " FROM propositions ORDER BY cree,id").all(),
+    propositions: db.prepare("SELECT " + champs.map(c => c === "annee" ? "NULLIF(annee,0) AS annee" : c).join(",") +
+      " FROM propositions ORDER BY cree,id").all(),
     decisions: db.prepare("SELECT " + journal.join(",") + " FROM decisions ORDER BY cree,id").all(),
   }));
 }
@@ -90,7 +92,8 @@ export async function importer(db, fichier) {
     throw Error("Format de sauvegarde inconnu.");
   const lignes = [];
   for (const p of fichier.propositions) {
-    if (!p || typeof p.id !== "string" || !p.id || !etats.includes(p.etat) || !Number.isInteger(p.annee)
+    if (!p || typeof p.id !== "string" || !p.id || !etats.includes(p.etat) ||
+      (p.annee !== null && (!Number.isInteger(p.annee) || p.annee === 0))
       || typeof p.source !== "string" || typeof p.commune !== "string" || typeof p.observations !== "string")
       throw Error("Proposition non conforme.");
     lignes.push({ ...p, empreinte: await empreinteDepot(p) });
@@ -110,11 +113,12 @@ export function decider(db, id, apres, motif, fiche = null) {
   if (!["a_verifier", "retenue", "classee", "integree"].includes(apres) || !motif?.trim())
     throw Error("Précisez l’état et le motif de votre décision.");
   return transaction(db, () => {
-    const p = db.prepare("SELECT etat,annee,code FROM propositions WHERE id=?").get(id);
+    const p = db.prepare("SELECT etat,annee,code,fiche,commune FROM propositions WHERE id=?").get(id);
     if (!p) throw Error("Proposition introuvable.");
     if (apres === "integree") {
       const cible = fiches.get(fiche);
-      if (!cible || cible.year !== p.annee || (p.code && cible.code !== p.code))
+      if (!cible || (p.annee !== 0 && cible.year !== p.annee) ||
+        (p.code ? cible.code !== p.code : p.fiche !== fiche || p.commune !== cible.city))
         throw Error("Précisez l’identifiant d’une fiche publiée de la bonne commune et de la bonne année.");
     }
     inserer(db, "decisions", journal, { id: randomUUID(), proposition: id, avant: p.etat,

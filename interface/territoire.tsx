@@ -75,6 +75,7 @@ export function Territoire({
   const proposer =
     "/contribuer?commune=" +
     encodeURIComponent(name) +
+    (!collectivite ? "&code_insee=" + encodeURIComponent(code) : "") +
     (annee ? "&annee=" + annee : "");
   return (
     <main className="wrap sub-main" id="contenu">

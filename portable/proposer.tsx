@@ -1,6 +1,7 @@
 import { fichierFragment } from "./lire-fragment.mjs";
 import { Formulaire } from "../interface/formulaire";
 import { isCommune } from "../lib/catalogue-format";
+import { anneeAdmise } from "../lib/contribution-ia.mts";
 import { urlPublique } from "../lib/source-publique.mts";
 import "../app/contribuer/contribuer.css";
 
@@ -23,8 +24,9 @@ export async function proposer(p: Record<string, string>) {
   const prefill = /^m[a-f0-9]{16}$/.test(p.mission || "") ? {mission:p.mission,source:urlPublique(p.source) || ""} : {};
   const initial = {
     commune: fiche?.city ?? (p.commune || "").slice(0, 180),
-    code_insee: fiche?.code && isCommune(fiche.code) ? fiche.code : "",
-    annee: fiche ? String(fiche.year) : /^\d{4}$/.test(p.annee) ? p.annee : "",
+    code_insee: fiche ? (fiche.code && isCommune(fiche.code) ? fiche.code : "")
+      : p.commune && p.code_insee && isCommune(p.code_insee) ? p.code_insee : "",
+    annee: fiche ? String(fiche.year) : /^\d{4}$/.test(p.annee) && anneeAdmise(Number(p.annee)) ? p.annee : "",
     fiche: fiche?.id || "", organisme: fiche?.org || "",
   };
   const configuration = { depot: "", contact: "" };

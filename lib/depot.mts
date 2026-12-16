@@ -1,5 +1,5 @@
 import annuaire from "../public/donnees/communes.json" with { type: "json" };
-import { adressePourDoublon, anneeAdmise, nombreMots, objet, panierDeNoelDocumente, precisionNoel, publicDocumente } from "./contribution-ia.mts";
+import { adressePourDoublon, anneeAdmise, nombreMots, objet } from "./contribution-ia.mts";
 import { cleLieu } from "./seniors.mts";
 import { urlPublique } from "./source-publique.mts";
 
@@ -10,7 +10,7 @@ export const codes = new Map(communes.map(row => [row[0], row]));
 export const noms = communes.map(row => [row, cleLieu(row[1])] as const);
 
 type Depot = {
-  code: string | null; commune: string; annee: number; organisme: string;
+  code: string | null; commune: string; annee: number | null; organisme: string;
   source: string; observations: string; fiche?: string; reference?: string;
 };
 const champs = ["commune", "annee", "code_insee", "organisme", "source", "observations", "fiche", "reference"];
@@ -23,15 +23,17 @@ export function validerFormulaire(raw: unknown, chercher: (id: string) => Fiche 
   const commune = champ("commune"), code = champ("code_insee").toUpperCase();
   const fiche = champ("fiche"), reference = champ("reference"), organisme = champ("organisme");
   const observations = champ("observations");
-  const annee = typeof raw.annee === "string" && /^\d{4}$/.test(raw.annee) ? Number(raw.annee) : raw.annee;
-  if (!anneeAdmise(annee)) return "Indiquez une année entre 2004 et l’année en cours.";
+  // Une piste sans date reste à instruire, même si le document vient de paraître.
+  const annee = raw.annee == null || raw.annee === "" ? null
+    : typeof raw.annee === "string" && /^\d{4}$/.test(raw.annee) ? Number(raw.annee) : raw.annee;
+  if (annee !== null && !anneeAdmise(annee))
+    return "Indiquez une année entre 2004 et l’année en cours ou laissez ce champ vide.";
   if (!commune || commune.length > 180 || (code && !codeInsee.test(code)) ||
-    organisme.length > 220 || fiche.length > 300 || !/^[a-zA-Z0-9-]{16,80}$/.test(reference))
+    organisme.length > 220 || fiche.length > 300 || (raw.reference !== undefined && !/^[a-zA-Z0-9-]{16,80}$/.test(reference)))
     return "Vérifiez la commune, le code INSEE et l’organisme.";
   const source = urlPublique(raw.source);
   if (!source || source.length > 2048 || !nombreMots(raw.source,8,2048))
     return "Indiquez un lien HTTPS public de 2 048 caractères au maximum.";
-  if (observations.length < 10) return "Décrivez la pièce en 10 à 3 500 caractères.";
   const base = { source, observations, reference, annee, organisme: organisme || "Organisme non précisé" };
   const dept = commune.match(/\s*\((\d{2,3}|2[AB])\)$/i);
   const nom = cleLieu(dept ? commune.slice(0,dept.index) : commune);
@@ -39,14 +41,11 @@ export function validerFormulaire(raw: unknown, chercher: (id: string) => Fiche 
   if (fiche) {
     // Une ancienne commune ou un territoire intercommunal peut manquer à l'annuaire courant.
     const cible = chercher(fiche);
-    if (!cible || cible.year !== annee || (cleLieu(cible.city) !== cleLieu(commune) &&
+    if (!cible || (annee !== null && cible.year !== annee) || (cleLieu(cible.city) !== cleLieu(commune) &&
       (cleLieu(cible.city) !== nom || cible.dept !== departement)) || (code && code !== cible.code))
       return "La commune et l’année doivent correspondre à la fiche associée.";
-    return { ...base, fiche, commune: cible.city, code: cible.code && codeInsee.test(cible.code) ? cible.code : null };
+    return { ...base, fiche, annee: cible.year, commune: cible.city, code: cible.code && codeInsee.test(cible.code) ? cible.code : null };
   }
-  if (!publicDocumente(observations))
-    return "Indiquez comment la source désigne les aînés ou retraités parmi les bénéficiaires, par exemple par un âge minimum.";
-  if (!panierDeNoelDocumente(observations)) return precisionNoel;
   const correspondances = noms.filter(([[c,,d],n]) => (!code || c === code) &&
     (!departement || departement === d) && (n === nom || c.toLowerCase() === nom));
   if (correspondances.length !== 1)
@@ -64,7 +63,7 @@ export async function empreinteDepot(p: Depot) {
   return Array.from(new Uint8Array(hash), b => b.toString(16).padStart(2,"0")).join("");
 }
 
-type Recu = { id: string; etat: string; commune: string; annee: number; code: string | null; empreinte: string | null };
+type Recu = { id: string; etat: string; commune: string; annee: number | null; code: string | null; empreinte: string | null };
 export async function deposer(db: D1Database, auteur: string, p: Depot) {
   if (!auteur) return { status: 401, body: { message: "Connexion requise." } };
   const empreinte = await empreinteDepot(p);

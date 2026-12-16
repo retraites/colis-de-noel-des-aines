@@ -1,3 +1,5 @@
+import { automate, automateActif, cleAutomate, cleEdition } from "./automate.mjs";
+import { edition } from "./edition.mjs";
 import { relecture, acces, authentifier } from "./relecture.mjs";
 import { reservations, missionConnue } from "./reservations.mjs";
 import { empreinteDepot, validerFormulaire } from "./.gen/lib/depot.mts";
@@ -42,7 +44,7 @@ function coordonnees(p) {
   return /[\w.+-]+@[\w-]+(?:\.[\w-]+)+/i.test(lien);
 }
 
-async function recevoir(db, p, mission) {
+async function recevoir(db, p, mission, relayer) {
   // La contrainte UNIQUE et le lot transactionnel évitent une double inscription
   // si deux envois identiques arrivent ensemble. Aucun identifiant de visiteur.
   const hash = await empreinteDepot(p);
@@ -51,8 +53,12 @@ async function recevoir(db, p, mission) {
     db.prepare(
       "INSERT INTO propositions (id,empreinte,code,commune,annee,organisme,source,observations,fiche,cree) " +
       "VALUES (?,?,?,?,?,?,?,?,?,?) ON CONFLICT(empreinte) DO NOTHING"
-    ).bind(id,hash,p.code,p.commune,p.annee,p.organisme,p.source,p.observations,p.fiche || null,Date.now()),
+    ).bind(id,hash,p.code,p.commune,p.annee ?? 0,p.organisme,p.source,p.observations,p.fiche || null,Date.now()),
     db.prepare("SELECT id FROM propositions WHERE empreinte = ?").bind(hash),
+    // Seul l'UUID nouvellement proposé peut entrer dans cette file. En cas de
+    // doublon, cet UUID n'existe pas, même si la proposition historique existe.
+    ...(relayer ? [db.prepare("INSERT INTO file_automate (proposition,cree) " +
+      "SELECT id,cree FROM propositions WHERE id=?").bind(id)] : []),
     ...(mission ? [db.prepare("INSERT INTO missions_proposees (proposition,mission) SELECT id,? FROM propositions " +
       "WHERE empreinte=? ON CONFLICT(proposition) DO NOTHING").bind(mission,hash)] : [])
   ]);
@@ -68,6 +74,8 @@ export default {
     const refus = (status, message) => repondre(status, { message });
     const url = new URL(request.url);
     const route = url.pathname;
+    if (route==="/api/edition") return edition(request,env,lire);
+    if (route==="/api/automate") return automate(request,env,lire);
     const prive = route==="/api/relecture" || route==="/api/acces";
     const depot = route==="/api/propositions";
     if ((!depot && !prive && route!=="/api/missions") || (url.search && route!=="/api/relecture")) {
@@ -100,6 +108,7 @@ export default {
       } else {
         if (!(await env.LECTURES.limit({key:route})).success) return ralentir();
         if (prive) {
+          if (cleAutomate(request,env) || cleEdition(request,env)) return refus(403,"Cette clé ne donne aucun droit de relecture.");
           const hash = await authentifier(request);
           if (!hash) return refus(401,"Clé de relecture requise.");
           const limite = route==="/api/acces" && request.method==="POST" ? env.CAMPAGNE : env.ENVOIS;
@@ -133,7 +142,7 @@ export default {
       if (typeof p === "string") return refus(400,p);
       if (coordonnees(p)) return refus(400,"Retirez les coordonnées personnelles de votre proposition.");
       if (!(await env.CAMPAGNE.limit({key:(p.code || p.fiche)+"/"+p.annee})).success) return ralentir();
-      const recu = await recevoir(env.DB,p,mission);
+      const recu = await recevoir(env.DB,p,mission,automateActif(env));
       return repondre(recu.deja_recue ? 200 : 201,recu);
     } catch {
       return refus(503, "Opération non confirmée. Réessayez plus tard.");

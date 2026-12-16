@@ -29,4 +29,4 @@ Le dernier exemple utilise une adresse fictive à remplacer par le justificatif.
 
 ## Restituer
 
-Présenter à l’utilisateur un tableau JSON de propositions selon [le guide de contribution](CONTRIBUTING.md). Chaque ligne doit apporter une information nouvelle. Garder les notes de recherche hors des fichiers publiés. Ne déposer ni proposition, ni issue, ni modification du registre automatiquement. La relecture humaine précède toute publication.
+Présenter à l’utilisateur un tableau JSON de propositions selon [le guide de contribution](CONTRIBUTING.md). Chaque ligne doit apporter une information nouvelle. Garder les notes de recherche hors des fichiers publiés. Ne déposer ni proposition, ni issue, ni modification du registre automatiquement. La chaîne de relecture privée du collectif est seule chargée d’examiner les contributions et de préparer une proposition de mise à jour. Le registre de référence est celui de retraites/colis-de-noel-des-aines sur GitHub Pages.

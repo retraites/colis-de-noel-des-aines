@@ -1,0 +1,101 @@
+// Ce point de terminaison n'est jamais utilisé dans le navigateur. Les nouvelles
+// propositions sont inscrites dans la file dans la transaction du dépôt.
+export function automateActif(env) {
+  return typeof env.CLE_AUTOMATE==="string" && /^[0-9a-f]{64}$/i.test(env.CLE_AUTOMATE);
+}
+
+function verifieCle(request,cle) {
+  const match = /^Bearer ([0-9a-f]{64})$/i.exec(request.headers.get("Authorization") || "");
+  if (!match || typeof cle!=="string" || !/^[0-9a-f]{64}$/i.test(cle)) return false;
+  const encoder = new TextEncoder();
+  const a = encoder.encode(match[1]), b = encoder.encode(cle);
+  if (typeof crypto.subtle.timingSafeEqual === "function") return crypto.subtle.timingSafeEqual(a,b);
+  // Même longueur garantie par les deux validations ci-dessus (tests Node).
+  let difference=0;
+  for (let i=0;i<64;i++) difference |= a[i]^b[i];
+  return difference===0;
+}
+
+export function cleEdition(request,env) {
+  return verifieCle(request,env.CLE_EDITION);
+}
+export function cleAutomate(request,env) {
+  return verifieCle(request,env.CLE_AUTOMATE) && !cleEdition(request,env);
+}
+
+const headers = { "Cache-Control":"private, no-store", Vary:"Authorization" };
+const json = (contenu, status=200) => Response.json(contenu,{status,headers});
+const echec = (status,message) => json({message},status);
+
+async function liste(db, params) {
+  if (params.get("suivi")==="1" && params.size===1) {
+    const [lot] = await db.batch([db.prepare(
+      "SELECT f.proposition AS id,f.issue,e.statut FROM file_automate f " +
+      "JOIN correspondance_edition c ON c.proposition=f.proposition " +
+      "JOIN file_edition e ON e.ref=c.ref " +
+      "WHERE f.issue IS NOT NULL AND e.statut IN ('publie','conflit') " +
+      "ORDER BY f.issue,f.proposition"
+    )]);
+    return json({suivis:lot.results});
+  }
+  const limite=params.get("limite") ?? "20";
+  if ([...params.keys()].some(k=>k!=="limite") || params.getAll("limite").length>1 ||
+      !/^(?:[1-9]|[1-4][0-9]|50)$/.test(limite)) return echec(400,"Limite de 1 à 50 dossiers.");
+  // Lecture sans consommation. Une interruption avant l'accusé laisse le dossier
+  // disponible au prochain passage. Aucun journal, vote ou accès de relecteur.
+  const [compte,lot] = await db.batch([
+    db.prepare("SELECT COUNT(*) AS total FROM file_automate WHERE issue IS NULL"),
+    db.prepare("SELECT p.id,p.commune,p.code,NULLIF(p.annee,0) AS annee,p.source,p.organisme," +
+      "p.observations,p.fiche,p.cree FROM file_automate f JOIN propositions p ON f.proposition=p.id " +
+      "WHERE f.issue IS NULL ORDER BY f.cree,f.proposition LIMIT ?").bind(Number(limite))
+  ]);
+  return json({dossiers:lot.results,total:compte.results[0].total});
+}
+
+async function accuser(db, p) {
+  if (!p || typeof p!=="object" || typeof p.id!=="string" ||
+      !/^[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$/.test(p.id) ||
+      !Number.isSafeInteger(p.issue) || p.issue<1 ||
+      Object.keys(p).some(k=>k!=="id" && k!=="issue")) {
+    return echec(400,"Identifiant ou numéro de suivi invalide.");
+  }
+  // Un seul accusé par dossier. Des dossiers distincts peuvent compléter la même issue.
+  const [,etabli] = await db.batch([
+    db.prepare("UPDATE file_automate SET issue=?,prise_en_charge=? WHERE proposition=? AND issue IS NULL")
+      .bind(p.issue,Date.now(),p.id),
+    db.prepare("SELECT issue FROM file_automate WHERE proposition=?").bind(p.id)
+  ]);
+  const ligne = etabli.results[0];
+  if (!ligne) return echec(404,"Dossier absent de la file.");
+  if (ligne.issue!==p.issue) return echec(409,"Ce dossier est déjà pris en charge sous un autre numéro.");
+  return json({id:p.id,issue:p.issue});
+}
+
+export async function automate(request,env,lire) {
+  if (request.headers.has("Origin") || request.headers.has("Sec-Fetch-Site")) {
+    return echec(403,"Accès réservé à l’automate.");
+  }
+  if (!cleAutomate(request,env)) return echec(401,"Authentification requise.");
+  const url = new URL(request.url);
+  if (url.pathname!=="/api/automate" || (url.search && request.method!=="GET")) {
+    return echec(400,"Adresse incorrecte.");
+  }
+  try {
+    if (!(await env.LECTURES.limit({key:"automate"})).success) return echec(429,"Réessayez plus tard.");
+    if (request.method==="HEAD") {
+      // Vérifier le schéma sans renvoyer ni même sélectionner un dossier.
+      await env.DB.batch([env.DB.prepare("SELECT proposition,issue,prise_en_charge,cree FROM file_automate LIMIT 0")]);
+      return new Response(null,{status:204,headers});
+    }
+    if (request.method==="GET") return await liste(env.DB,url.searchParams);
+    if (request.method!=="POST") return echec(405,"Méthode refusée.");
+    if (!/^application\/json(?:\s*;|$)/i.test(request.headers.get("Content-Type") || "")) {
+      return echec(415,"Le contenu doit être au format JSON.");
+    }
+    const {contenu,erreur}=await lire(request);
+    if (erreur) return echec(erreur,"Accusé de réception illisible ou trop volumineux.");
+    return await accuser(env.DB,contenu);
+  } catch {
+    return echec(503,"Synchronisation momentanément indisponible.");
+  }
+}

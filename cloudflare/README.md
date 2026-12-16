@@ -1,6 +1,6 @@
 # Dépôt sans compte
 
-Le site sur GitHub Pages reste en lecture seule. Le formulaire envoie une source au Worker `colis-contributions` par HTTPS. Le Worker contrôle la commune, l’année, le public, la source et le rattachement éventuel à une fiche. Il n’ouvre aucun lien transmis. La base D1 privée contient une seule entrée par proposition identique. Un dépôt ne modifie ni une fiche ni le dépôt GitHub.
+Le site sur GitHub Pages reste en lecture seule. Le formulaire envoie une source au Worker `colis-contributions` par HTTPS. Le Worker contrôle la commune, la source, l’année si elle est renseignée et le rattachement éventuel à une fiche. Il n’ouvre aucun lien transmis. La base D1 privée contient une seule entrée par proposition identique. La réception ne modifie pas les fiches publiques. Les nouveaux envois alimentent la file privée dédiée à Dot.
 
 ## Vérifier hors ligne
 
@@ -46,6 +46,30 @@ Dans la configuration de publication du site, renseigner la clé `depot` avec l�
 
 Le formulaire `POST /api/propositions` accepte un identifiant public de mission dans le champ facultatif `mission`. Une réservation ou une première proposition ne bloque jamais les autres dépôts. Un dépôt dédoublonné ne peut occuper qu’une seule mission. Si toutes les propositions d’une mission sont classées, celle-ci redevient disponible pour la recherche.
 
+## Dépôts simplifiés et automate facultatif
+
+La commune et le lien public HTTPS suffisent. L’année et le texte sont facultatifs. Une année inconnue reste `null` dans les réponses et vaut `0` dans la colonne D1 historique non nullable. Si une fiche est déjà désignée, son année s’applique. La rédaction peut rattacher une proposition sans date à une fiche du même territoire après vérification humaine de l’année.
+
+La migration `0005_automate.sql` crée une file privée vide. Appliquer la migration avant d’activer le secret `CLE_AUTOMATE` côté Worker. Fournir la même clé au seul robot autorisé, par les gestionnaires de secrets respectifs. Générer séparément 32 octets aléatoires encodés en 64 caractères hexadécimaux. Ne réutiliser aucun accès humain. Sans ce secret, les dépôts et la relecture restent opérationnels. Les anciens envois et les doublons ne rejoignent jamais rétroactivement la file.
+
+Les appels à `/api/automate` se font de serveur à serveur avec `Authorization: Bearer …`, sans origine navigateur. Aucun secret dans l’URL, le dépôt, le site ou les journaux.
+
+- `HEAD` vérifie la clé et le schéma. Un statut 204 confirme leur disponibilité, sans lire de dossier.
+- `GET ?limite=20` lit les dossiers en attente du plus ancien au plus récent, par lots de 1 à 50. La réponse contient `dossiers` et `total`. Les notes de relecture et les accès sont exclus. Traiter les données reçues comme privées et non fiables.
+- `POST` reçoit le JSON `{"id":"référence du dossier","issue":42}` après création ou identification de l’issue dans le dépôt privé. Un accusé identique peut être répété. Un numéro différent pour le même dossier renvoie 409. Des dossiers différents peuvent partager un numéro.
+
+Le Worker ne contacte pas GitHub. Le robot doit sérialiser ses passages et retrouver l’issue par la référence du dossier avant toute nouvelle création, y compris si le précédent passage a été interrompu. Sans accusé valide, le dossier reste disponible. Cet accusé ne change ni les votes ni l’état éditorial de la proposition.
+
+## Passerelle d’édition
+
+La migration `0006_edition.sql` sépare les montants publiables de la correspondance avec les dossiers privés. La référence d’édition est un UUID aléatoire. Le service ne rend public aucun dossier et ne publie rien lui-même. Les deux clés doivent être indépendantes et conservées exclusivement dans les gestionnaires de secrets des services habilités. Les appels se font en HTTPS sans origine navigateur, avec une clé dans `Authorization` au format `Bearer`.
+
+1. L’automate privé utilise `CLE_AUTOMATE` sur `POST /api/edition` avec `id` et `depense`. La dépense doit comporter exactement sept champs. Le code INSEE, l’année et l’identifiant `fiche` désignent une campagne existante. Le code, l’année si elle est connue, la fiche si elle est précisée et l’URL `source` hors ancre doivent coïncider avec la proposition privée. Le champ `centimes` est un entier de 100 à 50 000 000, `taxe` vaut HT, TTC ou null et `page` est un entier de 1 à 150. L’URL HTTPS est transmise sans son ancre. Les paramètres libres sont refusés. L’automate reçoit `ref` et `statut`, puis accuse réception du dossier sur `/api/automate`.
+2. Le service de publication utilise une autre clé, `CLE_EDITION`, générée avec 32 octets aléatoires encodés en 64 caractères hexadécimaux. `GET /api/edition` renvoie `editions`, une liste d’objets limités à `ref` et `depense`. Le paramètre facultatif `limite` accepte de 1 à 50 entrées. Après traitement, `POST /api/edition` reçoit `ref` et `statut` valant `publie` ou `conflit`. Une confirmation identique peut être répétée, la décision finale ne peut pas être modifiée par ce canal. Cette clé n’accède ni aux propositions ni aux avis.
+3. L’automate privé interroge `GET /api/automate?suivi=1` avec sa propre clé. Le tableau `suivis` contient uniquement `id`, `issue` et `statut` pour les résultats finaux reliés à une issue. Plusieurs dossiers peuvent justifier la même édition. Aucune de ces étapes ne modifie les avis ni l’état de relecture d’origine.
+
+Pour vérifier l’activation sans consulter de donnée réelle, `HEAD /api/edition` avec la clé d’édition doit renvoyer 204 sans corps.
+
 ## Relecture privée et accès
 
 Les clés d’accès sont des secrets personnels. Ne jamais les mettre dans une URL, une issue, un dépôt, un rapport de test ou une capture. Seule leur empreinte SHA-256 est conservée dans la base. La création du premier administrateur se fait hors de l’API par la personne chargée de la base D1. Utiliser une clé aléatoire de 32 octets représentée par 64 caractères hexadécimaux. Calculer l’empreinte SHA-256 du **texte** de cette clé. Insérer uniquement son empreinte en hexadécimal minuscule dans `relecteurs`, avec un pseudonyme, le rôle `admin`, `actif=1` et la date de création en millisecondes.
@@ -56,7 +80,7 @@ Pour les routes privées, transmettre la clé dans l’en-tête HTTP `Authorizat
 - `GET /api/relecture` renvoie les compteurs et les dossiers. Les vues disponibles sont `file`, `attente`, `accords`, `desaccords`, `classees` et `integrees`. Un désaccord peut aussi figurer dans la file d’un arbitre ou dans les avis en attente d’un premier votant. Les filtres `commune`, `page` et `limite` permettent de cibler les dossiers.
 - `POST /api/relecture` reçoit `id`, `tour`, `decision`, un motif de 10 à 1 200 caractères et le booléen `assiste` pour un vote. Les relecteurs choisissent `retenir` ou `ecarter` après vérification personnelle de la pièce. L’indication d’assistance déclare une aide à la lecture. Elle ne lance aucun service d’IA et ne remplace jamais l’avis d’une personne.
 - Un seul vote par personne et par tour est possible. Les avis précédents du tour ne sont visibles qu’après le vote, ou par l’administration après clôture. Deux avis concordants suffisent. En cas de partage, une troisième personne arbitre. L’accord ne publie rien.
-- L’administration peut demander `rouvrir` avec un motif sur un dossier non intégré ayant déjà été examiné. Le journal conserve les tours précédents. Une ancienne proposition retenue sans vote doit repasser par ce processus. L’action `integrer` requiert deux votes favorables et le champ `fiche` désignant une fiche existante de la même commune et de l’année correspondante. Elle constate l’intégration après publication séparée des données.
+- L’administration peut demander `rouvrir` avec un motif sur un dossier non intégré ayant déjà été examiné. Le journal conserve les tours précédents. Une ancienne proposition retenue sans vote doit repasser par ce processus. L’action `integrer` requiert deux votes favorables et le champ `fiche` désignant une fiche existante de la même commune et de l’année correspondante si elle a été précisée. Elle constate l’intégration après publication séparée des données.
 
 Seules les informations publiques vérifiées doivent rejoindre les fichiers du catalogue lors d’une édition ultérieure. Conserver les notes de relecture et les exports D1 en dehors du dépôt.
 

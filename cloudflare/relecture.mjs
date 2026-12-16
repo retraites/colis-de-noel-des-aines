@@ -34,7 +34,7 @@ const avis = "CASE WHEN v.id IS NOT NULL OR (r.role='admin' AND p.etat<>'a_verif
   "'motif',a.motif,'assiste',a.assiste,'cree',a.cree)) FROM (" +
   "SELECT * FROM journal_relecture j WHERE j.proposition=p.id AND j.tour=p.tour " +
   "AND j.decision IN ('retenir','ecarter') ORDER BY j.cree,j.rowid) a) END AS avis";
-const champs = "p.id,p.commune,p.code,p.annee,p.fiche,p.source,p.organisme,p.observations,p.cree,p.tour," +
+const champs = "p.id,p.commune,p.code,NULLIF(p.annee,0) AS annee,p.fiche,p.source,p.organisme,p.observations,p.cree,p.tour," +
   statut + " AS statut,v.decision AS monVote,p.pour+p.contre AS nbVotes," + avis;
 const totaux = Object.entries(vues).map(([k,filtre]) => "COUNT(CASE WHEN " + filtre + " THEN 1 END) AS "+k).join(",");
 
@@ -116,7 +116,7 @@ async function enregistrer(db, hash, acte) {
       : "contre=contre+1, etat=CASE WHEN contre=1 THEN 'classee' ELSE 'a_verifier' END";
   } else if (decision === "integrer") {
     const cible = fiches[fiche];
-    conditions += " AND r.role='admin' AND p.etat='retenue' AND p.pour=2 AND p.annee=? ";
+    conditions += " AND r.role='admin' AND p.etat='retenue' AND p.pour=2 AND (p.annee=0 OR p.annee=?) ";
     args.push(cible.year);
     if (cible.code && /^(?:\d{5}|2[AB]\d{3})$/.test(cible.code)) {
       conditions += "AND p.code=?";
