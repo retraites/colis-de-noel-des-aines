@@ -6,7 +6,7 @@ import { urlPublique } from "../lib/source-publique.mts";
 import { Importer } from "./importer";
 import "./missions.css";
 
-type Mission = {
+export type Mission = {
   id: string; titre: string; url: string; statut: "a_lire" | "a_recouper"; code: string | null;
   commune: string | null; annee: number | null; motif: string | null; editeur: string; date: string | null;
   canal: string; rattachement: string; indiceRemise: boolean; manque: string;
@@ -118,7 +118,7 @@ function depotValide(valeur: unknown) {
   return !u.username && !u.password && !u.hash && !u.search && u.pathname.endsWith("/api/propositions") ? u.href : "";
 }
 
-export default function Missions() {
+export default function Missions({apercu}:{apercu?:{total:number;pieces:Mission[]}}) {
   const [missions, enregistrer] = useState<Mission[] | null>(null);
   const [depot, configurer] = useState("");
   const [incident, erreur] = useState(false);
@@ -257,7 +257,10 @@ export default function Missions() {
       return !mots.length || chercher(m, mots);
     });
   }, [missions, id, annee, statut, recherche, suivi, reservations]);
-  const pages = Math.ceil(resultats.length / taille);
+  const initial = !missions && !id && !annee && !statut && !recherche && !suivi ? apercu : undefined;
+  const total = initial?.total ?? resultats.length;
+  const visibles = initial?.pieces ?? resultats;
+  const pages = Math.ceil(total / taille);
   const position = Math.min(page,pages || 1);
   function effacer() {
     cibler(""); saisir(""); choisir(""); filtrer(""); suivre(""); aller(1); dire("");
@@ -305,7 +308,7 @@ export default function Missions() {
     </div>}
     <div className="mi-ligne mi-bilan">
       <h2 tabIndex={-1} ref={liste} aria-live="polite">
-        {id ? "Mission sélectionnée" : !missions ? "Pièces à examiner" : resultats.length.toLocaleString("fr-FR") + " mission" + (resultats.length > 1 ? "s" : "")}
+        {id ? "Mission sélectionnée" : !missions && !initial ? "Pièces à examiner" : total.toLocaleString("fr-FR") + " mission" + (total > 1 ? "s" : "")}
       </h2>
       {id && <button className="btn green" type="button" onClick={effacer}>Toutes les missions</button>}
       <button type="button" className="btn light" disabled={!api || actif} onClick={() => { dire(""); verifier(v => v + 1); }}>
@@ -317,19 +320,19 @@ export default function Missions() {
       "La réservation est facultative. Ce navigateur garde la référence nécessaire pour la libérer.")}</p>
     {incident ? <div className="panel mi-vide"><p role="alert">La liste des missions n’a pas pu être ouverte.</p>
       <button type="button" className="btn light" onClick={() => relire(n => n + 1)}>Réessayer</button></div> :
-      !missions ? <div className="mi-liste" aria-busy="true" aria-label="Chargement des missions">
+      !missions && !initial ? <div className="mi-liste" aria-busy="true" aria-label="Chargement des missions">
         <div className="panel mi-attente">Chargement des missions…</div><div className="panel mi-attente" aria-hidden="true"/>
-      </div> : !resultats.length ? <div className="panel mi-vide">
+      </div> : !visibles.length ? <div className="panel mi-vide">
         <p>{id ? "Cette mission ne figure plus dans la liste actuelle." : "Aucune piste ne correspond à ces critères."}</p>
         <button type="button" className="btn light" onClick={effacer}>Voir toutes les missions</button>
       </div> : <div className="mi-liste">
-        {resultats.slice((position-1)*taille, position*taille).map(m =>
+        {visibles.slice((position-1)*taille, position*taille).map(m =>
           <Carte key={m.id} m={m} place={places.get(m.id) || libre} action={reserver} indisponible={actif || etat !== "pret"}/>)}
       </div>}
     {pages > 1 && <nav aria-label="Pages des missions" className="mi-pages">
       <button type="button" aria-label="Page précédente" disabled={position <= 1} className="btn light" onClick={() => tourner(position-1)}><ChevronLeft size={17}/> Précédente</button>
       <span>{position} / {pages}</span>
-      <button type="button" aria-label="Page suivante" disabled={position >= pages} className="btn light" onClick={() => tourner(position+1)}>Suivante <ChevronRight size={17}/></button>
+      <button type="button" aria-label="Page suivante" disabled={!missions || position >= pages} className="btn light" onClick={() => tourner(position+1)}>Suivante <ChevronRight size={17}/></button>
     </nav>}
   </main>;
 }

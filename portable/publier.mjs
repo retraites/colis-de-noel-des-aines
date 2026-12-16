@@ -21,11 +21,13 @@ const code=lecteur+'\n'+(await fichier('demarrage.mjs')).replace("__REGISTRE__",
 const facades=Object.keys(pages);
 for(const page of facades) {
  const source=await lire(page+'.html');
- const model=await rendre(page);
+ const donnees=page==="missions"?{total:missions.length,pieces:missions.slice(0,8)}:undefined;
+ const bloc=donnees ? '<script id="missions-initiales" type="application/json">'+JSON.stringify(donnees).replaceAll("<","\\u003c")+'</script>' : "";
+ const model=await rendre(page,"",donnees);
  const apercu=model.match(/^(?:<link\b[^>]+>)+/)?.[0] || '';
  const corps=model.slice(apercu.length);
- const initial=stylesInitiaux(css,corps,classes.get(page)).replaceAll("url(./visuels/neige.svg)",'url("'+motif+'")');
- const html=source.replace(/<script type="module"[^>]+><\/script>/g,"").replace(/<link rel="modulepreload"[^>]*>/g,"").replace('</body>',()=>'<script type="module">'+code+'</script></body>').replace('<link rel="icon"',()=> (page==='index'||page==='seniors'?'<link rel="preload" as="image" type="image/avif" media="(max-width: 700px)" href="./visuels/noel-mobile.avif" fetchpriority="high"><link rel="preload" as="image" type="image/avif" media="(min-width: 701px)" href="./visuels/noel-large.avif" fetchpriority="high">':'')+'<link rel="icon"').replace(/<link rel="stylesheet".+?>/,()=>apercu+'\n    <style>'+initial+'</style>')
+ const initial=stylesInitiaux(css,corps,classes.get(page),page).replaceAll("url(./visuels/neige.svg)",'url("'+motif+'")');
+ const html=source.replace(/<script type="module"[^>]+><\/script>/g,"").replace(/<link rel="modulepreload"[^>]*>/g,"").replace('</body>',()=>bloc+'<script type="module">'+code+'</script></body>').replace('<link rel="icon"',()=> (page==='index'||page==='seniors'?'<link rel="preload" as="image" type="image/avif" media="(max-width: 700px)" href="./visuels/noel-mobile.avif" fetchpriority="high"><link rel="preload" as="image" type="image/avif" media="(min-width: 701px)" href="./visuels/noel-large.avif" fetchpriority="high">':'')+'<link rel="icon"').replace(/<link rel="stylesheet".+?>/,()=>apercu+'\n    <style>'+initial+'</style>')
  .replace('<div id="panier"><p role="status">Ouverture du registre…</p></div>',()=>'<div id="panier" data-prerendu="1">'+corps+'</div>')
  .replace(/<noscript>.*?<\/noscript>/,'');
  if(!html.includes('id="contenu"')) throw Error(page+' sans contenu');

@@ -82,11 +82,12 @@ function Preparation({ fichier }: { fichier: string }) {
 
   return <section className="panel detailpanel">
     <h2>{an ? "Export de l’année " + an : "Export documentaire"}</h2>
-    <div role="status">
-      {sortie ? <a className="btn green" href={sortie.url} download={sortie.nom}>Télécharger {sortie.nom}</a>
-        : <p>{!valide || erreur ? "Ce fichier est indisponible." : "Préparation du fichier sur votre appareil…"}</p>}
+    <p role="status" style={{overflowWrap:"anywhere"}}>{sortie ? "Fichier prêt · "+sortie.nom :
+      !valide || erreur ? "Ce fichier est indisponible." : "Préparation du fichier sur votre appareil…"}</p>
+    <div style={{display:"flex",gap:"16px",flexWrap:"wrap",marginBlock:"18px 6px"}}>
+      {sortie && <a className="btn green" style={{minHeight:46}} href={sortie.url} download={sortie.nom}>Télécharger le fichier</a>}
+      <a className="btn light" style={{minHeight:46}} href="/export">Voir tous les fichiers</a>
     </div>
-    <p><a href="/export">Voir tous les fichiers</a></p>
   </section>;
 }
 

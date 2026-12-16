@@ -8,7 +8,7 @@ function stylesComplets(){
   feuille.addEventListener("error",()=>{feuille.remove();feuille=null},{once:true});
   document.head.append(feuille);
 }
-const application=()=>{stylesComplets();return import("__APPLICATION__")};
+const application=()=>{if(!["missions","relecture"].includes(page))stylesComplets();return import("__APPLICATION__")};
 const interactives=new Set(["missions","relecture","contribuer","alertes"]);
 const detail=["fiche","marche","commune"].includes(page);
 function ancre(){
@@ -82,7 +82,10 @@ async function demarrer(){
    if(chargement){chargement.setAttribute("role","status");chargement.textContent="Ouverture du dossier…"}
    const fragment=await lireFragment(page,query);
    if(!fragment)return application();
-   racine.innerHTML=fragment;
+   const main=racine.querySelector("main");
+   const debut=fragment.indexOf("<main"),fin=fragment.lastIndexOf("</main>");
+   if(!main||debut<0||fin<=debut)return application();
+   main.outerHTML=fragment.slice(debut,fin+7);
    racine.dataset.fragment="1";
    const titre=racine.querySelector('h1')?.textContent?.trim();if(titre)document.title=titre+" · Colis de Noël";
    ancre();
