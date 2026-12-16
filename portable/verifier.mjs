@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { rendre } from "../work/rendu-autonome/rendu.js";
+import { fichierFragment, contenuValide } from "./lire-fragment.mjs";
 import { pages } from "./pages.mjs";
 import { application } from "./http.mjs";
 import { ouvrir } from "./redaction.mjs";
@@ -37,6 +38,20 @@ for (const [module,nom] of [["details","activer"],["suggestions","suggestions"]]
   const produit=readFileSync("out/"+cible.file,"utf8");
   assert.match(produit,new RegExp("export\\s*\\{[^}]*\\b"+nom+"\\b"),module+" inaccessible au démarrage");
 }
+const total = Object.create(null);
+for (const fichier of readdirSync("out/fiches")) {
+  const type = fichier.split("-")[0];
+  const {debut,corps,fin}=JSON.parse(readFileSync("out/fiches/"+fichier,"utf8"));
+  for (const [id,fiche] of Object.entries(corps)) {
+    assert.equal(fichierFragment(type,id), fichier);
+    assert.ok(contenuValide(debut+fiche+fin) && !fiche.includes("<h1>Fiche introuvable</h1>"),id);
+    total[type]=(total[type]||0)+1;
+  }
+}
+assert.equal(total.fiche,annonces.length);
+assert.equal(total.marche,marches.length);
+assert.ok(total.commune && total.annuel);
+console.log("Dossiers vérifiés",total);
 const db=ouvrir(":memory:");
 const app=application(db);
 for (const lien of liens) assert.equal((await app(new Request("https://test.invalid/"+lien,{method:"HEAD"}))).status,200,lien);

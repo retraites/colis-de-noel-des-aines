@@ -34,6 +34,11 @@
   --serif: "DM Serif Text", Georgia, serif;
   --sans: "DM Sans", Arial, sans-serif;
 }
+/* Les polices natives permettent de lire immédiatement sur petit écran. */
+@media (max-width: 700px) {
+  :root { --serif: Georgia, "Times New Roman", serif; --sans: Arial, sans-serif; }
+  html body {text-rendering: auto}
+}
 * {
   box-sizing: border-box;
 }
