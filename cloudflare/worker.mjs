@@ -5,6 +5,7 @@ import { paiements } from "./paiements.mjs";
 import { territoires } from "./territoires.mjs";
 import { rectifications } from "./rectifications.mjs";
 import { chercherReference } from "./references.mjs";
+import { autorisee, transition } from "./origines.mjs";
 import { relecture, acces, authentifier } from "./relecture.mjs";
 import { reservations, missionConnue } from "./reservations.mjs";
 import { empreinteDepot, validerFormulaire } from "./.gen/lib/depot.mts";
@@ -97,9 +98,10 @@ export default {
     if ((!depot && !prive && route!=="/api/missions") || (url.search && route!=="/api/relecture")) {
       return refus(404,"Adresse inconnue.");
     }
-    if (!env.ORIGINE || request.headers.get("Origin")!==env.ORIGINE) return refus(403,"Origine refusée.");
+    const origine = request.headers.get("Origin");
+    if (!autorisee(origine,env)) return refus(403,"Origine refusée.");
     const methodes = depot ? ["POST"] : ["GET","POST"];
-    headers.set("Access-Control-Allow-Origin", env.ORIGINE);
+    headers.set("Access-Control-Allow-Origin", origine);
     headers.set("Access-Control-Allow-Methods", [...methodes,"OPTIONS"].join(", "));
     headers.set("Access-Control-Allow-Headers", prive ? "Content-Type, Authorization" : "Content-Type");
     if (request.method==="OPTIONS") {
@@ -156,7 +158,7 @@ export default {
       if (mission!=="" && !missionConnue(mission)) return refus(400,"Mission inconnue. Actualisez la liste des missions.");
       const idSaisi=typeof formulaire.fiche==="string" ? formulaire.fiche.trim() : "";
       const nouvelle=idSaisi && !Object.hasOwn(fiches,idSaisi) && !Object.hasOwn(contrats,idSaisi)
-        ? await chercherReference(idSaisi) : undefined;
+        ? await chercherReference(idSaisi,transition(env)) : undefined;
       const p = validerFormulaire(formulaire,id=>Object.hasOwn(fiches,id) ? fiches[id] :
         Object.hasOwn(contrats,id) ? contrats[id] : id===idSaisi ? nouvelle : undefined);
       if (typeof p === "string") return refus(400,p);

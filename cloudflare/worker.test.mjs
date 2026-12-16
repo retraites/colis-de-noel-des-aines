@@ -12,6 +12,8 @@ import { documentPublic } from "./instantane.mjs";
 
 const config = JSON.parse(readFileSync(new URL("wrangler.jsonc", import.meta.url), "utf8"));
 const origin = config.vars.ORIGINE;
+const ancienSite = "https://retraites.github.io";
+const ancienIndex = ancienSite+"/colis-de-noel-des-aines/donnees/references-collecte.json";
 const example = {
   code_insee: "91114", commune: "Brunoy", annee: "2024", organisme: "CCAS de Brunoy",
   observations: "Le bilan indique 904 colis de Noël distribués aux aînés.",
@@ -43,7 +45,7 @@ function environnement(t) {
     },
   };
   const compteur = { limit: async () => ({ success: true }) };
-  return { local, env: { LECTURES: compteur, ORIGINE: origin, DB, ENVOIS: compteur, CAMPAGNE: compteur } };
+  return { local, env: { LECTURES: compteur, ...config.vars, DB, ENVOIS: compteur, CAMPAGNE: compteur } };
 }
 function envoi(env, p=example, opts={}) {
   const { method="POST", path="/api/propositions", headers={}, body=JSON.stringify(p) } = opts;
@@ -65,6 +67,63 @@ test("CORS limité au site et aucun point d’accès public à la file", async t
   assert.equal((await envoi(env, null, {method:"GET"})).status, 405);
   assert.equal((await envoi(env, null, {path:"/api/relecture"})).status, 401);
   assert.equal((await envoi(env, null, {headers:{"Content-Type":"text/plain"}})).status, 415);
+});
+
+test("les deux origines exactes partagent les dépôts et les réservations pendant la bascule",async t=>{
+  assert.equal(origin,"https://colisnoelretraites.fr");
+  assert.ok([ancienSite,undefined].includes(config.vars.ORIGINE_TRANSITOIRE));
+  const {env}=environnement(t);
+  env.ORIGINE_TRANSITOIRE=ancienSite;
+  const acces=t.mock.method(globalThis,"fetch",async()=>{ throw Error("Aucun accès extérieur attendu"); });
+  for (const Origin of [origin,ancienSite]) {
+    for (const path of ["/api/propositions","/api/missions","/api/relecture","/api/acces"]) {
+      const pre=await envoi(env,null,{path,method:"OPTIONS",headers:{Origin,"Access-Control-Request-Method":"POST"}});
+      assert.equal(pre.status,204);
+      assert.equal(pre.headers.get("Access-Control-Allow-Origin"),Origin);
+      assert.equal(pre.headers.get("Vary"),"Origin");
+      assert.equal(pre.headers.has("Access-Control-Allow-Credentials"),false);
+      assert.equal(pre.headers.get("Access-Control-Allow-Headers").includes("Authorization"),
+        ["/api/relecture","/api/acces"].includes(path));
+    }
+    assert.equal((await envoi(env,null,{path:"/api/relecture",method:"GET",headers:{Origin}})).status,401);
+  }
+  const path="/api/missions",id=missions[0];
+  const reservation=await envoi(env,{id,action:"reserver"},{path,headers:{Origin:ancienSite}});
+  assert.equal(reservation.status,200);
+  assert.equal(reservation.headers.get("Access-Control-Allow-Origin"),ancienSite);
+  const {cle}=await reservation.json();
+  const etat=await envoi(env,null,{path,method:"GET"});
+  assert.equal(etat.headers.get("Access-Control-Allow-Origin"),origin);
+  assert.equal((await etat.json()).reservations[0].id,id);
+  assert.equal((await envoi(env,{id,action:"reserver"},{path})).status,409);
+  const depot=await envoi(env,example,{headers:{Origin:ancienSite}});
+  assert.equal(depot.status,201);
+  assert.equal(depot.headers.get("Access-Control-Allow-Origin"),ancienSite);
+  delete env.ORIGINE_TRANSITOIRE;
+  assert.equal((await envoi(env,example)).status,200);
+  assert.equal((await envoi(env,{id,cle,action:"liberer"},{path})).status,200);
+  for (const chemin of [path,"/api/propositions","/api/relecture","/api/acces"]) {
+    const r=await envoi(env,example,{path:chemin,headers:{Origin:ancienSite}});
+    assert.equal(r.status,403);
+    assert.equal(r.headers.has("Access-Control-Allow-Origin"),false);
+  }
+  assert.equal(acces.mock.callCount(),0);
+});
+
+test("ni joker, ni sous-domaine, ni chemin, même en cas de configuration incorrecte",async t=>{
+  const {env}=environnement(t);
+  for (const Origin of ["null","*",origin+"/","http://colisnoelretraites.fr",origin+":443",
+    "https://www.colisnoelretraites.fr",origin+".example.org","https://retraites.github.io.example.org",
+    ancienSite+"/colis-de-noel-des-aines",ancienSite+", "+origin,"https://autre.github.io"]) {
+    for (const vars of [{ORIGINE_TRANSITOIRE:ancienSite},{ORIGINE_TRANSITOIRE:Origin},{ORIGINE:Origin}]) {
+      const r=await envoi({...env,...vars},example,{headers:{Origin}});
+      assert.equal(r.status,403);
+      assert.equal(r.headers.has("Access-Control-Allow-Origin"),false);
+    }
+  }
+  const sansOrigine=await worker.fetch(new Request("https://collectif.example.org/api/missions"),env);
+  assert.equal(sansOrigine.status,403);
+  assert.equal((await envoi({...env,ORIGINE:undefined})).status,403);
 });
 
 test("dépôt sans compte, sans métadonnées du navigateur et sans identifiant fourni par le visiteur", async t => {
@@ -908,6 +967,80 @@ test("le formulaire et la relecture acceptent une publication nouvelle sans tran
   assert.equal((await envoi(env,{...example,annee:2024,fiche:avis})).status,400);
   assert.equal((await envoi(env,{...example,annee:2025,fiche:avis})).status,201);
   assert.equal(acces.mock.callCount(),1);
+});
+
+test("l’index de secours contourne uniquement une indisponibilité, jamais une redirection",async t=>{
+  assert.equal(URL_INDEX,"https://colisnoelretraites.fr/donnees/references-collecte.json");
+  const fiche="91114-2025-colis-de-noel-des-aines";
+  const doc={version:1,lignes:[[fiche,"91114","Brunoy",2025,"91"]]};
+  let incident;
+  const acces=t.mock.method(globalThis,"fetch",async (url,opt)=>{
+    assert.equal(opt.redirect,"error");
+    assert.equal(opt.credentials,"omit");
+    assert.equal(opt.headers,undefined);
+    assert.equal(opt.body,undefined);
+    if(url===URL_INDEX) return incident();
+    assert.equal(url,ancienIndex);
+    return Response.json(doc);
+  });
+  const incidents=[
+    ()=>{ throw Error("Propagation DNS"); },
+    ()=>new Response(null,{status:404}),
+    ()=>new Response("<html>OVHcloud · domaine réservé</html>",{headers:{"Content-Type":"text/html"}}),
+    ()=>new Response("<html>Parking</html>",{headers:{"Content-Type":"application/json"}}),
+    ()=>Response.json({parking:true,version:1,lignes:doc.lignes}),
+    ()=>Response.redirect("https://tiers.example.org/autre.json"),
+    ()=>Object.defineProperty(Response.json(doc),"url",{value:"https://tiers.example.org/autre.json"}),
+    ()=>Object.defineProperty(Response.json(doc),"redirected",{value:true})
+  ];
+  for(const [numero,simuler] of incidents.entries()) {
+    incident=simuler;
+    const {chercherReference}=await import("./references.mjs?bascule="+numero);
+    acces.mock.resetCalls();
+    assert.equal((await chercherReference(fiche,true)).code,"91114");
+    assert.equal((await chercherReference(fiche,true)).year,2025);
+    assert.deepEqual(acces.mock.calls.map(c=>c.arguments[0]),[URL_INDEX,ancienIndex]);
+    // Sans la variable de transition, ne jamais réutiliser le cache historique.
+    await assert.rejects(chercherReference(fiche,false));
+    assert.deepEqual(acces.mock.calls.map(c=>c.arguments[0]),[URL_INDEX,ancienIndex,URL_INDEX]);
+    incident=()=>Response.json(doc);
+    assert.equal((await chercherReference(fiche,false)).code,"91114");
+    assert.equal(acces.mock.calls.at(-1).arguments[0],URL_INDEX);
+  }
+});
+
+test("le formulaire et l’édition rebasculent vers l’index principal dès sa disponibilité",async t=>{
+  const {env}=configEdition(t);
+  env.ORIGINE_TRANSITOIRE=ancienSite;
+  const {code,city,dept}=Object.values(fiches).find(c=>/^\d{5}$/.test(c.code) &&
+    c.dept && !Object.hasOwn(fiches,c.code+"-2025-colis-de-noel-des-aines"));
+  const fiche=code+"-2025-colis-de-noel-des-aines";
+  const doc={version:1,lignes:[[fiche,code,city,2025,dept]]};
+  const formulaire={...example,annee:2025,fiche,source:budget.source,code_insee:code,commune:city};
+  const mesure={...budget,annee:2025,fiche,code};
+  let heure=Date.now()+130000,pret=false;
+  t.mock.method(Date,"now",()=>heure);
+  const acces=t.mock.method(globalThis,"fetch",async url=>{
+    if(url===URL_INDEX && !pret) return new Response("Parking OVH",{headers:{"Content-Type":"text/html"}});
+    return Response.json(doc);
+  });
+  const depot=await envoi(env,formulaire,{headers:{Origin:ancienSite}});
+  assert.equal(depot.status,201);
+  const {id}=await depot.json();
+  heure+=21000;
+  assert.equal((await approuver(env,id,mesure)).status,200);
+  assert.deepEqual(acces.mock.calls.map(c=>c.arguments[0]),[URL_INDEX,ancienIndex,URL_INDEX,ancienIndex]);
+  pret=true;
+  heure+=21000;
+  assert.equal((await envoi(env,formulaire)).status,200);
+  assert.equal(acces.mock.callCount(),5);
+  assert.equal(acces.mock.calls.at(-1).arguments[0],URL_INDEX);
+  delete env.ORIGINE_TRANSITOIRE;
+  pret=false;
+  heure+=121000;
+  assert.equal((await approuver(env,id,mesure)).status,503);
+  assert.equal(acces.mock.callCount(),6);
+  assert.equal(acces.mock.calls.at(-1).arguments[0],URL_INDEX);
 });
 
 test("les rectifications ne transfèrent que la correction documentée de la version visée",async t=>{

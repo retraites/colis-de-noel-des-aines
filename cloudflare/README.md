@@ -1,6 +1,6 @@
 # Dépôt sans compte
 
-Le site sur GitHub Pages reste en lecture seule. Le formulaire envoie une source au Worker `colis-contributions` par HTTPS. Le Worker contrôle la commune, la source, l’année si elle est renseignée et le rattachement éventuel à une fiche. Il n’ouvre aucun lien transmis. La base D1 privée contient une seule entrée par proposition identique. La réception ne modifie pas les fiches publiques. Les nouveaux envois alimentent la file privée dédiée à Dot.
+Le [site du collectif](https://colisnoelretraites.fr/) hébergé sur GitHub Pages reste en lecture seule. Le formulaire envoie une source au Worker `colis-contributions` par HTTPS. Le Worker contrôle la commune, la source, l’année si elle est renseignée et le rattachement éventuel à une fiche. Il n’ouvre aucun lien transmis. La base D1 privée contient une seule entrée par proposition identique. La réception ne modifie pas les fiches publiques. Les nouveaux envois alimentent la file privée dédiée à Dot.
 
 ## Vérifier hors ligne
 
@@ -17,7 +17,7 @@ La préparation copie les modules de validation partagés et génère des index 
 
 Choisir un sous-domaine public `workers.dev` sans nom personnel. L’adresse publique du Worker contiendra ce sous-domaine. Le compte Cloudflare doit être celui du collectif. Le dépôt GitHub ne requiert aucun jeton de l’administrateur Cloudflare pour ce service.
 
-La configuration ne permet les requêtes des navigateurs que depuis `https://retraites.github.io`. Pour un autre hébergement, régler `vars.ORIGINE` dans `wrangler.jsonc` sur l’origine HTTPS, sans chemin ni barre oblique finale. Toutes les pages d’un même domaine GitHub Pages partagent cette origine. Cette règle du navigateur ne prouve pas l’identité de l’émetteur.
+Pour accepter les requêtes du site, régler `vars.ORIGINE` dans `wrangler.jsonc` sur `https://colisnoelretraites.fr`, sans chemin ni barre oblique finale. Le Worker compare exactement cette valeur à l’origine du navigateur. Un sous-domaine comme `www` a une autre origine. Cette règle du navigateur ne prouve pas l’identité de l’émetteur.
 
 Vérifier le compte avant de créer la base. La commande de création ne se lance qu’une fois. Pour une base déjà créée, retrouver son identifiant dans le tableau de bord Cloudflare.
 

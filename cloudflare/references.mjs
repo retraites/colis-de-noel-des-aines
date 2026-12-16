@@ -1,5 +1,8 @@
-// Une seule adresse publique fixe. Aucun paramètre ni en-tête du formulaire.
-export const URL_INDEX = "https://retraites.github.io/colis-de-noel-des-aines/donnees/references-collecte.json";
+import { SITE, GITHUB } from "./origines.mjs";
+
+// Adresses fixes, sans paramètre ni en-tête du formulaire.
+export const URL_INDEX = SITE + "/donnees/references-collecte.json";
+const SECOURS = GITHUB + "/colis-de-noel-des-aines/donnees/references-collecte.json";
 const campagne = /^(?:\d{5}|2[ab]\d{3})-2025-colis-de-noel-des-aines$/;
 const marche = /^(?:boamp-\d{2}-\d{1,8}|decp-\d{14}[a-zA-Z0-9_-]{1,230})$/;
 const codeValide = /^(?:\d{5}|2[AB]\d{3})$/;
@@ -9,7 +12,7 @@ function eligible(id){
 }
 
 export function lireIndex(doc) {
-  if(doc?.version!==1 || !Array.isArray(doc.lignes) || doc.lignes.length>60000)
+  if(doc?.version!==1 || !Array.isArray(doc.lignes) || Object.keys(doc).length!==2 || doc.lignes.length>60000)
     throw Error("Références invalides");
   const index=new Map();
   for(const ligne of doc.lignes) {
@@ -26,17 +29,32 @@ export function lireIndex(doc) {
   return index;
 }
 
-let index, limite=0;
-export async function chercherReference(id) {
-  if(!eligible(id)) return;
-  if(!index || Date.now()>limite) {
-    const rep=await fetch(URL_INDEX,{redirect:"error",credentials:"omit",signal:AbortSignal.timeout(6000)});
-    if(rep.status!==200||!rep.headers.get("content-type")?.startsWith("application/json")||
-       Number(rep.headers.get("content-length"))>10000000) throw Error("Index inaccessible");
-    const raw=await rep.text();
-    if(raw.length>10000000) throw Error("Index trop grand");
-    index=lireIndex(JSON.parse(raw));
-    limite=Date.now()+120000;
+async function charger(url,delai) {
+  const rep=await fetch(url,{redirect:"error",credentials:"omit",signal:AbortSignal.timeout(delai)});
+  // Une page de parking peut répondre 200. N'accepter que l'index JSON exact,
+  // jamais le contenu d'une redirection ni l'adresse indiquée par celle-ci.
+  if(rep.status!==200 || rep.redirected || (rep.url && rep.url!==url) ||
+     !/^application\/json(?:\s*;|$)/i.test(rep.headers.get("content-type")||"") ||
+     Number(rep.headers.get("content-length"))>10000000) {
+    rep.body?.cancel().catch(()=>{});
+    throw Error("Index inaccessible");
   }
-  return index.get(id);
+  const raw=await rep.text();
+  if(raw.length>10000000) throw Error("Index trop grand");
+  return {index:lireIndex(JSON.parse(raw)),url,limite:Date.now()+(url===SECOURS?20000:120000)};
+}
+
+let cache;
+export async function chercherReference(id,secours=false) {
+  if(!eligible(id)) return;
+  if(!cache || Date.now()>=cache.limite || (!secours && cache.url===SECOURS)) {
+    // Partager le budget de six secondes pendant la propagation DNS. Seul
+    // l'ancien fichier public prédéfini peut prendre le relais.
+    try { cache=await charger(URL_INDEX,secours?3000:6000); }
+    catch (erreur) {
+      if(!secours) throw erreur;
+      cache=await charger(SECOURS,3000);
+    }
+  }
+  return cache.index.get(id);
 }

@@ -4,15 +4,15 @@
 
 ## Participer
 
-- [Missions de recherche](https://retraites.github.io/colis-de-noel-des-aines/missions.html) — vérifier la disponibilité et les travaux existants.
-- [Liste des missions](https://retraites.github.io/colis-de-noel-des-aines/donnees/missions.json) — pistes publiques, sans les réservations en direct.
+- [Missions de recherche](https://colisnoelretraites.fr/missions.html) — vérifier la disponibilité et les travaux existants.
+- [Liste des missions](https://colisnoelretraites.fr/donnees/missions.json) — pistes publiques, sans les réservations en direct.
 - [Instructions pour les agents](https://github.com/retraites/colis-de-noel-des-aines/blob/main/AGENTS.md) — vérifier les doublons et constituer un dossier.
 - [Format des propositions](https://github.com/retraites/colis-de-noel-des-aines/blob/main/CONTRIBUTING.md) — préparer les justificatifs pour relecture par une personne.
 
 ## Recherche et vérification
 
-- [Méthode](https://retraites.github.io/colis-de-noel-des-aines/methode.html)
-- [Campagnes documentées](https://retraites.github.io/colis-de-noel-des-aines/donnees/campagnes.json)
-- [Marchés publics](https://retraites.github.io/colis-de-noel-des-aines/donnees/marches.json)
-- [Journal des vérifications](https://retraites.github.io/colis-de-noel-des-aines/donnees/journal-verifications.json)
-- [Fichiers et millésimes](https://retraites.github.io/colis-de-noel-des-aines/export.html)
+- [Méthode](https://colisnoelretraites.fr/methode.html)
+- [Campagnes documentées](https://colisnoelretraites.fr/donnees/campagnes.json)
+- [Marchés publics](https://colisnoelretraites.fr/donnees/marches.json)
+- [Journal des vérifications](https://colisnoelretraites.fr/donnees/journal-verifications.json)
+- [Fichiers et millésimes](https://colisnoelretraites.fr/export.html)
