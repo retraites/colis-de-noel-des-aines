@@ -1,6 +1,14 @@
 name: Mesurer le site public avec Lighthouse
 on:
   workflow_dispatch:
+    inputs:
+      ordre:
+        description: Ordre de visite pour vérifier l’effet du démarrage du navigateur
+        type: choice
+        default: habituel
+        options:
+          - habituel
+          - inverse
 
 permissions:
   contents: read
@@ -33,4 +41,6 @@ jobs:
       - name: Installer Lighthouse à part
         run: npm install --prefix work/lighthouse --ignore-scripts --no-save --no-audit --no-fund lighthouse@13.5.0 chrome-launcher@1.2.3
       - name: Mesurer les pages en ligne et afficher la synthèse
+        env:
+          ORDRE_AUDIT: ${{ inputs.ordre }}
         run: node scripts/lighthouse.mjs ${{ matrix.option }}
