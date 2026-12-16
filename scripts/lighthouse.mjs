@@ -53,6 +53,8 @@ try {
       });
       if(scores.some(s=>s<100)){
         ecarts++;
+        const longues=lhr.audits["long-tasks"].details?.items||[];
+        for(const t of longues.slice(0,3)) console.log(nom,"tâche longue",Math.round(t.duration)+" ms",String(t.url||"").split("?")[0].slice(0,112));
         for(const cle of criteres){
           const categorie=lhr.categories[cle];
           for (const ref of categorie.auditRefs){
