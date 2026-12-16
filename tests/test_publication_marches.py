@@ -47,6 +47,10 @@ class PublicationMarches(unittest.TestCase):
             self.assertEqual(mv.selection([dict(self.auby, **{champ:"différent"})], [d], []), [])
 
     def test_adresses_non_publiables_et_public_incompatible(self):
+        for ref, url in mv.SECTEURS.items():
+            mairie = {"code": "13055", "id": ref}
+            self.assertEqual(mv.piece(url, mairie)["url"], url)
+            self.assertRaises(ValueError, mv.piece, url, self.bron)
         for lien in (self.lyon, self.journal + "#autre", self.journal.split("#")[0] + "?token=123",
                      "https://auby.fr.evil.invalid/noel.pdf", "https://auby.fr/../actes.pdf",
                      "https://auby.fr/p%40x.fr.pdf", "https://auby.fr/secret%252f.pdf",

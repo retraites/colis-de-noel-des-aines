@@ -20,6 +20,11 @@ ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / "public/donnees"
 DOSSIER = ROOT / "data/marches-valides"
 FONDS = ROOT / "data/contrats.json"
+# Les mairies de secteur ont des sites distincts de celui de Marseille.
+SECTEURS = {
+    "decp-211300553062862025F18710_15897300": "https://marseille1112.fr/sites/default/files/pdf/programme-festivite-mairie1112-2025-v4-1.pdf",
+    "decp-211300553062862025F18765_15897300": "https://mairie1-7.marseille.fr/actualites/week-end-magique-samedi-6-et-dimanche-7-decembre-2025",
+}
 IDENTIFIANT = re.compile(r"(?:decp|boamp)-[A-Za-z0-9_-]{1,244}")
 BOAMP = re.compile(r"https://www\.boamp\.fr/(?:telechargements/FILES/PDF/20[0-9]{2}/(?:0[1-9]|1[0-2])/[0-9]{2}-[0-9]{1,7}\.pdf|pages/avis/\?q=idweb:[0-9]{2}-[0-9]{1,7})")
 LYON = re.compile(r"https://marchespublics\.grandlyon\.com/avis/index\.cfm\?IDS=[0-9]{1,3}&fuseaction=pub\.affPublication&refPub=MPI-pub-[0-9]{6,15}&serveur=MPI")
@@ -94,6 +99,8 @@ def piece(url, m, public=PUBLIC):
     sitiv = re.fullmatch(r"https://actes\.sitiv\.fr/actes/[A-Z0-9_]{3,48}/[0-9]{2}_DE-[0-9]{3}-([0-9]{9})-20[0-9]{6}-[A-Z0-9_-]{2,65}__[a-f0-9]{8,24}\.pdf", base)
     if BOAMP.fullmatch(base):
         editeur = "DILA · BOAMP"
+    elif m.get("code") == "13055" and SECTEURS.get(m["id"]) == base:
+        editeur = "Ville de Marseille · Mairie de secteur"
     elif re.fullmatch(r"https://ted\.europa\.eu/fr/notice/[1-9][0-9]{0,6}-20[0-9]{2}/pdf", base):
         editeur = "Journal officiel de l’Union européenne · TED"
     elif sitiv and m["id"].startswith("decp-" + sitiv[1]):
