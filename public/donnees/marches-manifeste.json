@@ -1,18 +1,18 @@
 {
   "date_arret": "2026-12-16",
   "fichier": "marches.json",
-  "empreinte_sha256": "5badb2b9d12fddab14a134c869b3185a3e1dd96b3d43bb01ba18fdf3ed8edf7e",
-  "notices_ou_lots": 875,
-  "attributions": 591,
+  "empreinte_sha256": "2e46634cea04d004754e2d1d6407f6b9a16024e3e1081c654cb061ebcdf9d66e",
+  "notices_ou_lots": 886,
+  "attributions": 602,
   "consultations": 284,
-  "communes": 229,
+  "communes": 237,
   "autres_territoires_ou_organismes": 1,
   "exercices": [
     2015,
     2026
   ],
-  "montants_qualifies": 501,
-  "notices_avec_lien_ministeriel": 329,
+  "montants_qualifies": 512,
+  "notices_avec_lien_ministeriel": 336,
   "licence_colibre": "Licence Ouverte / Open Licence 2.0 – Colmo, 16 décembre 2026",
   "controles": {
     "identifiants_uniques": true,
@@ -75,5 +75,5 @@
     },
     "depenses_executees_ajoutees": 0
   },
-  "marches_reintegres_sur_pieces": 12
+  "marches_reintegres_sur_pieces": 23
 }
