@@ -73,14 +73,14 @@
     "stage": "distribue",
     "q": 821,
     "approx": false,
-    "amount": null,
-    "amountKind": "inconnu",
+    "amount": 16990.72,
+    "amountKind": "commande",
     "tax": null,
     "unit": null,
     "unitKind": "inconnu",
     "unitTax": null,
     "eligibility": "Seniors accompagnés par le CCAS et résidents d’EHPAD.",
-    "note": "700 en salle ou à domicile et 121 en établissement.",
+    "note": "Le CCAS chiffre la commande à 16 990,72 € pour 700 colis remis en salle ou à domicile et 121 en établissement. Le budget initial de 15 700 € portait sur 870 colis. Les deux rapports ne précisent ni la fiscalité ni le montant effectivement payé.",
     "sources": [
       {
         "url": "https://www.hennebont.bzh/wp-content/uploads/PJDS20260603-PRESENTATION-DU-RAPPORT-DACTIVITES-2025.pdf#page=26",
@@ -88,6 +88,13 @@
         "publisher": "CCAS d’Hennebont",
         "date": "2026-06-25",
         "locator": "Le rapport détaillé atteste la distribution du 10 décembre 2025 et récapitule 821 colis."
+      },
+      {
+        "url": "https://www.hennebont.bzh/wp-content/uploads/PJDS20260203-Rapport-dorientations-budgetaires-2026-du-CCAS-dHENNEBONT-tampo.pdf#page=18",
+        "title": "Rapport d’orientations budgétaires 2026 du CCAS d’Hennebont",
+        "publisher": "CCAS d’Hennebont",
+        "date": "2026-02-06",
+        "locator": "Page 18, bilan 2025. Le tableau distingue le budget prévu du coût des 821 colis et traite le spectacle et le goûter séparément."
       }
     ],
     "canalRecherche": "rapport"
