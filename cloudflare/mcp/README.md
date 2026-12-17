@@ -28,7 +28,7 @@ const resultat = await proposerAvecReprises(client, pieceConfirmee, {
 });
 ```
 
-Le reçu `recue` confirme l’enregistrement. Le statut `attente_documentaire` signale une pièce conservée en privé pour vérification documentaire. Le statut `en_relecture` signale une transmission pour examen individuel. Les pièces ne sont jamais validées par leur simple réception.
+Le reçu `recue` confirme l’enregistrement. Une pièce en `attente_documentaire` attend une relecture automatique sur indices. Le statut `en_relecture` indique qu’un dossier individuel est ouvert. Pour un lien bloqué, Dot reçoit uniquement des indices normalisés et des références du registre public. La pièce initiale reste privée. L’issue peut être `a_recouper` si une vérification complémentaire est nécessaire ou `classee` pour un doublon confirmé. La réception et la relecture ne garantissent pas la publication. Ne pas renvoyer la même proposition.
 
 ## Exploitation
 
@@ -45,4 +45,4 @@ npx wrangler deploy --config wrangler.local.jsonc --keep-vars
 npx wrangler deploy --config mcp/wrangler.jsonc --keep-vars
 ```
 
-Appliquer la migration additive `0017_attente_documentaire.sql` avant la mise à jour des Workers et du robot de classement. Le contrôle en production peut se faire avec une recherche publique et une simulation de dépôt. En cas de retour en arrière, rétablir le robot avant les Workers et conserver la table technique.
+Appliquer les migrations additives `0017_attente_documentaire.sql` et `0018_relectures_documentaires.sql` avant la mise à jour du service privé et du robot de classement. Le contrôle en production peut se faire avec une recherche publique et une simulation de dépôt. En cas de retour en arrière, rétablir le robot avant les Workers et conserver les tables techniques.

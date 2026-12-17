@@ -1,3 +1,5 @@
+import { aRelire, enregistrerRelecture, signalDocumentaire } from "./documentaires.mjs";
+
 // Ce point de terminaison n'est jamais utilisé dans le navigateur. Les nouvelles
 // propositions sont inscrites dans la file dans la transaction du dépôt.
 export function automateActif(env) {
@@ -39,11 +41,13 @@ export function demande(texte) {
 }
 
 async function liste(db, params) {
+  if (params.get("documentaire")==="1" && params.size===1)
+    return json(await aRelire(db,demande));
   if (params.get("signal")==="1" && params.size===1) {
     // Le détecteur n'a besoin ni du contenu, ni du nombre de dépôts.
     const [lot]=await db.batch([db.prepare(
       "SELECT (EXISTS(SELECT 1 FROM file_automate WHERE issue IS NULL AND reprendre_apres<=? LIMIT 1) "+
-      "OR EXISTS(SELECT 1 FROM file_edition WHERE statut='attente' LIMIT 1)) AS pret"
+      "OR EXISTS(SELECT 1 FROM file_edition WHERE statut='attente' LIMIT 1) OR "+signalDocumentaire+") AS pret"
     ).bind(Date.now())]);
     return json({travail:lot.results[0].pret===1});
   }
@@ -106,26 +110,43 @@ async function reporter(db,p) {
 }
 
 async function accuser(db, p) {
+  const documentaire=p && Object.hasOwn(p,"documentaire");
   if (!p || typeof p!=="object" || typeof p.id!=="string" ||
       !/^[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$/.test(p.id) ||
       !Number.isSafeInteger(p.issue) || p.issue<1 ||
+      (documentaire && (p.issue<=4 || !["en_relecture","a_recouper","classee"].includes(p.documentaire))) ||
       (Object.hasOwn(p,"attente_documentaire") && (p.attente_documentaire!==true || p.issue<=4)) ||
-      Object.keys(p).some(k=>k!=="id" && k!=="issue" && k!=="attente_documentaire")) {
+      Object.keys(p).some(k=>k!=="id" && k!=="issue" && k!==(documentaire?"documentaire":"attente_documentaire"))) {
     return echec(400,"Identifiant ou numéro de suivi invalide.");
   }
+  if (documentaire) {
+    const ligne=await enregistrerRelecture(db,p);
+    if (!ligne) return echec(404,"Dossier absent de la file.");
+    if (ligne.issue!==p.issue || ligne.statut!==p.documentaire)
+      return echec(409,"Ce suivi documentaire ne correspond pas au dossier ou à son état.");
+    return json({id:p.id,issue:p.issue,documentaire:p.documentaire});
+  }
   // Un seul accusé par dossier. Des dossiers distincts peuvent compléter la même issue.
-  const [,etabli] = await db.batch([
-    db.prepare("UPDATE file_automate SET issue=?,prise_en_charge=? WHERE proposition=? AND issue IS NULL")
-      .bind(p.issue,Date.now(),p.id),
-    db.prepare("SELECT issue FROM file_automate WHERE proposition=?").bind(p.id),
-    ...(p.attente_documentaire===true ? [
-      db.prepare("INSERT OR IGNORE INTO tickets_documentaires(issue) SELECT issue FROM file_automate "+
-        "WHERE proposition=? AND issue=?").bind(p.id,p.issue)
-    ] : [])
+  // Ne jamais requalifier un ticket individuel ou réutiliser un ticket de relecture.
+  const attente=p.attente_documentaire===true;
+  const lot = await db.batch([
+    ...(attente ? [
+      db.prepare("INSERT OR IGNORE INTO tickets_documentaires(issue) SELECT ? FROM file_automate "+
+        "WHERE proposition=? AND issue IS NULL AND NOT EXISTS (SELECT 1 FROM file_automate WHERE issue=?) "+
+        "AND NOT EXISTS (SELECT 1 FROM relectures_documentaires WHERE issue=?)")
+        .bind(p.issue,p.id,p.issue,p.issue)
+    ] : []),
+    db.prepare("UPDATE file_automate SET issue=?,prise_en_charge=? WHERE proposition=? AND issue IS NULL "+
+      "AND NOT EXISTS (SELECT 1 FROM relectures_documentaires WHERE issue=?) "+
+      "AND EXISTS (SELECT 1 FROM tickets_documentaires WHERE issue=?)=?")
+      .bind(p.issue,Date.now(),p.id,p.issue,p.issue,Number(attente)),
+    db.prepare("SELECT f.issue,t.issue IS NOT NULL AS attente FROM file_automate f "+
+      "LEFT JOIN tickets_documentaires t ON t.issue=f.issue WHERE f.proposition=?").bind(p.id)
   ]);
-  const ligne = etabli.results[0];
+  const ligne = lot.at(-1).results[0];
   if (!ligne) return echec(404,"Dossier absent de la file.");
-  if (ligne.issue!==p.issue) return echec(409,"Ce dossier est déjà pris en charge sous un autre numéro.");
+  if (ligne.issue!==p.issue || Boolean(ligne.attente)!==attente)
+    return echec(409,"Ce numéro est déjà affecté à un autre suivi.");
   return json({id:p.id,issue:p.issue});
 }
 

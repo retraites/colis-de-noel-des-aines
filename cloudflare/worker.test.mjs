@@ -561,8 +561,8 @@ test("la réservation et les propositions indépendantes coexistent sans publica
 // File du robot. Les identifiants et les clés n’existent qu’en mémoire dans ce test.
 const nouvelle = {commune:"Brunoy",source:"https://mairie.example.org/sans-date.pdf"};
 function activer({local,env}) {
-  local.exec(readFileSync(new URL("migrations/0005_automate.sql",import.meta.url),"utf8"));
-  local.exec(readFileSync(new URL("migrations/0015_reessais.sql",import.meta.url),"utf8"));
+  for (const nom of ["0005_automate","0015_reessais","0017_attente_documentaire","0018_relectures_documentaires"])
+    local.exec(readFileSync(new URL("migrations/"+nom+".sql",import.meta.url),"utf8"));
   env.CLE_AUTOMATE=randomBytes(32).toString("hex");
 }
 function robot(env,options={}) {
@@ -636,7 +636,8 @@ test("veille bornée, fragmentée, résistante aux écritures concurrentes et au
 test("le signal privé ignore les dépôts différés, préserve les reprises et ne renvoie aucun détail",async t=>{
   const {env,local}=environnement(t);
   activer({env,local});
-  local.exec(readFileSync(new URL("migrations/0006_edition.sql",import.meta.url),"utf8"));
+  for (const nom of ["0006_edition","0011_retrait_edition","0013_droits","0014_minimisation"])
+    local.exec(readFileSync(new URL("migrations/"+nom+".sql",import.meta.url),"utf8"));
   const lire=()=>robot(env,{params:"?signal=1"});
   assert.equal((await robot(env,{cle:null,params:"?signal=1"})).status,401);
   assert.deepEqual(await (await lire()).json(),{travail:false});
