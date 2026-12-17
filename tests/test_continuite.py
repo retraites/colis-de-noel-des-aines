@@ -1,0 +1,123 @@
+"""Contrôle du catalogue sans dépôt Git, réseau, variable secrète ni compilation."""
+from contextlib import redirect_stdout
+from io import StringIO
+import json
+from pathlib import Path
+import tempfile
+from unittest import TestCase
+from unittest.mock import patch
+
+from scripts import continuite as c
+
+
+TETE, BASE, PUBLIE = "a"*40, "b"*40, "c"*40
+ANCIEN = dict(id="archive", year=2024)
+CAMPAGNE = dict(id="fiche", year=2025, amountKind="commande", amount=600)
+DEPENSE = dict(id="reglee", year=2025, amountKind="depense", amount=600, tax=None)
+PAIEMENT = dict(code="01001", annee=2025, centimes=10000)
+AVANT = c.indicateurs([ANCIEN, CAMPAGNE, DEPENSE], [PAIEMENT])
+
+
+class Continuité(TestCase):
+    def pertes(self, lignes, paiements=None, anciens=None):
+        return c.pertes(AVANT, c.indicateurs(lignes, paiements if paiements is not None else [PAIEMENT]),
+                        anciens or {})
+
+    def test_decroissance_et_remplacement_cache(self):
+        for ligne, indicateurs in ((ANCIEN, ["campagnes"]), (CAMPAGNE, ["campagnes", "campagnes_2025"]),
+                                   (DEPENSE, ["campagnes", "campagnes_2025", "depenses_2025"])):
+            autres = [q for q in [ANCIEN, CAMPAGNE, DEPENSE] if q != ligne]
+            for lignes in (autres, [*autres, dict(ligne, id="autre")]):
+                self.assertEqual(list(self.pertes(lignes).values()), [indicateurs])
+
+    def test_perte_de_millesime_et_perte_de_depense(self):
+        r = self.pertes([ANCIEN, dict(CAMPAGNE, year=2024), DEPENSE, dict(CAMPAGNE, id="autre")])
+        self.assertEqual(list(r.values()), [["campagnes_2025"]])
+        for changement in (dict(amount=None), dict(amountKind="budget"), dict(amountKind="commande")):
+            r = self.pertes([ANCIEN, dict(CAMPAGNE, amountKind="depense"), dict(DEPENSE, **changement)])
+            self.assertEqual(list(r.values()), [["depenses_2025"]])
+        self.assertFalse(self.pertes([ANCIEN, CAMPAGNE, dict(DEPENSE, amount=513.3)]))
+        self.assertFalse(self.pertes([ANCIEN, CAMPAGNE, DEPENSE, dict(CAMPAGNE, id="nouvelle")]))
+
+    def test_paiements_separes_des_fiches(self):
+        r = self.pertes([ANCIEN, CAMPAGNE, DEPENSE], [dict(PAIEMENT, code="01002")])
+        self.assertEqual(list(r.values()), [["paiements_2025"]])
+        self.assertFalse(self.pertes([ANCIEN, CAMPAGNE, DEPENSE], [dict(PAIEMENT, centimes=100)]))
+
+    def test_renvoi_valide_et_fusion_masquee(self):
+        renvoi = {"reglee": "nouvelle"}
+        lignes = [ANCIEN, CAMPAGNE, dict(DEPENSE, id="nouvelle")]
+        self.assertFalse(self.pertes(lignes, anciens=renvoi))
+        self.assertEqual(list(self.pertes([ANCIEN, CAMPAGNE, dict(CAMPAGNE, id="nouvelle")],
+                                          anciens=renvoi).values()), [["depenses_2025"]])
+        self.assertTrue(self.pertes([ANCIEN, DEPENSE], anciens={"fiche": "reglee"}))
+        self.assertTrue(self.pertes([ANCIEN, lignes[2]], anciens={**renvoi, "fiche": "nouvelle"}))
+
+    def test_exception_ciblee_non_reutilisable_sans_texte_libre(self):
+        apres = c.indicateurs([ANCIEN, CAMPAGNE], [PAIEMENT])
+        h, noms = next(iter(c.pertes(AVANT, apres, {}).items()))
+        aide = dict(empreinte=h, indicateurs=noms, date="2026-12-17", motif="doublon")
+        self.assertFalse(c.comparer(AVANT, apres, {}, [], [aide]))
+        self.assertTrue(c.comparer(AVANT, apres, {}, [aide], [aide]))
+        self.assertEqual(c.comparer(AVANT, apres, {}, [], [dict(aide, indicateurs=noms[:2])]),
+                         {h: ["depenses_2025"]})
+        self.assertTrue(c.comparer(AVANT, apres, {}, [], [dict(aide, empreinte="0"*64)]))
+        with self.assertRaises(ValueError):
+            c.comparer(AVANT, apres, {}, [aide], [])
+        for champs in (dict(motif="commentaire libre"), dict(auteur="non"), dict(indicateurs=["*"]),
+                       dict(date="hier"), dict(empreinte="*")):
+            with self.assertRaises(ValueError):
+                c.journal([dict(aide, **champs)])
+
+    def test_refus_jeux_ambigus(self):
+        for fiches in ([], [CAMPAGNE, CAMPAGNE], [dict(DEPENSE, amount=True)], [dict(DEPENSE, amount=-1)]):
+            with self.assertRaises(ValueError):
+                c.indicateurs(fiches, [])
+
+    @patch.object(c, "git")
+    def test_sha_initial_push_groupe_pr_et_reprise(self, git):
+        self.assertEqual(c.bases("pull_request", TETE, BASE, None), [BASE])
+        self.assertEqual(c.bases("push", TETE, BASE, PUBLIE), [BASE, PUBLIE])
+        self.assertEqual(c.bases("push", TETE, BASE, BASE), [BASE])
+        for base in ("main", None, "--all", "0"*40, "f"*41):
+            with self.assertRaises(ValueError):
+                c.bases("pull_request", TETE, base, None)
+        git.assert_not_called()
+        git.return_value = (TETE + " " + BASE).encode()
+        self.assertEqual(c.bases("workflow_dispatch", TETE, None, PUBLIE), [BASE, PUBLIE])
+        git.return_value = TETE.encode()
+        self.assertEqual(c.bases("push", TETE, "0"*40, None), [])
+
+    @patch.object(c, "git")
+    def test_un_push_suivant_une_regression_precedemment_refusee_ne_la_masque_pas(self, git):
+        def simuler(action, *args):
+            if action == "rev-parse":
+                return TETE.encode()
+            if action == "ls-tree":
+                return c.CAMPAGNES.encode()
+            if action == "cat-file":
+                return b""
+            self.assertEqual(action, "show")
+            sha, chemin = args[0].split(":")
+            if chemin == c.CAMPAGNES:
+                return json.dumps([CAMPAGNE, DEPENSE] if sha == PUBLIE else [CAMPAGNE]).encode()
+            return b"{}" if chemin == c.ALIAS else b"[]"
+        git.side_effect = simuler
+        sortie = StringIO()
+        with redirect_stdout(sortie), self.assertRaises(c.Ecart):
+            c.verifier(dict(GITHUB_SHA=TETE, GITHUB_EVENT_NAME="push", BASE_CONTINUITE=BASE,
+                            DERNIERE_PUBLICATION=PUBLIE))
+        self.assertNotIn(DEPENSE["id"], sortie.getvalue())
+        self.assertIn("depenses_2025", sortie.getvalue())
+
+    @patch.object(c, "git", return_value=b"[]")
+    def test_sortie_meme_revision(self, git):
+        with tempfile.TemporaryDirectory() as temporaire, patch.object(c, "RACINE", Path(temporaire)):
+            donnees = c.RACINE / "out" / "donnees"
+            donnees.mkdir(parents=True)
+            for fichier in ("campagnes.json", "paiements.json"):
+                (donnees / fichier).write_bytes(b"[]")
+            c.verifier_sortie(TETE)
+            (donnees / "campagnes.json").write_bytes(b"[1]")
+            with self.assertRaises(c.Ecart):
+                c.verifier_sortie(TETE)

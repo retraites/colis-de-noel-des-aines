@@ -8,6 +8,7 @@ import { chercherReference } from "./references.mjs";
 import { autorisee, transition } from "./origines.mjs";
 import { relecture, acces, authentifier } from "./relecture.mjs";
 import { confidentialite, droits } from "./droits.mjs";
+import { minimiser } from "./minimisation.mjs";
 import { reservations, missionConnue } from "./reservations.mjs";
 import { validerFormulaire } from "./.gen/lib/depot.mts";
 import { recevoir, verifierDepot } from "./depots.mjs";
@@ -61,8 +62,16 @@ export default {
     if (route==="/api/paiements") return paiements(request,env,lire);
     if (route==="/api/territoires") return territoires(request,env,lire);
     if (route==="/api/rectifications") return rectifications(request,env,lire);
-    if (route==="/api/automate") return automate(request,env,lire);
-    const boite = route==="/api/confidentialite", gestion = route==="/api/droits";
+    if (route==="/api/automate") {
+      const resultat = await automate(request,env,lire);
+      // Une panne de maintenance ne doit ni bloquer les accusés ni exposer
+      // les données. Les dossiers non traités restent éligibles au prochain lot.
+      if (resultat.ok && request.method==="GET" && !url.searchParams.has("suivi"))
+        await minimiser(env.DB).catch(()=>{});
+      return resultat;
+    }
+    const resume = route==="/api/droits/resume";
+    const boite = route==="/api/confidentialite", gestion = route==="/api/droits" || resume;
     const prive = route==="/api/relecture" || route==="/api/acces" || gestion;
     const depot = route==="/api/propositions";
     if ((!depot && !boite && !prive && route!=="/api/missions") || (url.search && route!=="/api/relecture") ||
@@ -71,7 +80,7 @@ export default {
     }
     const origine = request.headers.get("Origin");
     if (!autorisee(origine,env)) return refus(403,"Origine refusée.");
-    const methodes = depot || boite ? ["POST"] : ["GET","POST"];
+    const methodes = resume ? ["GET"] : depot || boite ? ["POST"] : ["GET","POST"];
     headers.set("Access-Control-Allow-Origin", origine);
     headers.set("Access-Control-Allow-Methods", [...methodes,"OPTIONS"].join(", "));
     headers.set("Access-Control-Allow-Headers", prive ? "Content-Type, Authorization" : "Content-Type");
@@ -121,7 +130,12 @@ export default {
         data = contenu;
       }
       if (gestion || boite) {
-        const resultat = gestion ? await droits(env.DB,hash,request.method,data) : await confidentialite(data,env);
+        const resultat = gestion ? await droits(env.DB,hash,request.method,data,resume) : await confidentialite(data,env);
+        if (resume && resultat.ok) {
+          try { await minimiser(env.DB); }
+          catch { headers.set("X-Entretien","a-reprendre"); }
+          headers.set("Access-Control-Expose-Headers","X-Entretien");
+        }
         headers.forEach((v,k)=>resultat.headers.set(k,v));
         if (resultat.status===429) resultat.headers.set("Retry-After","60");
         return resultat;

@@ -2,7 +2,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Check, Download, FileText, LockKeyhole, Send } from "lucide-react";
 import { chemin, telechargerJSON, autonome } from "../lib/chemins.mjs";
-import { brouillonCompatible, cleBrouillon } from "../lib/brouillon-contribution.mjs";
+import { brouillonCompatible, cleBrouillon, remarqueDepot, signalCorrection } from "../lib/brouillon-contribution.mjs";
 import { anneeDuDepot, suggestionsDepot } from "../lib/liens-contribution.mjs";
 import { ContributionIA } from "./contribution-ia";
 import { trouverCommunes } from "../lib/seniors.mjs";
@@ -32,7 +32,7 @@ export function Formulaire({
   redacteur: boolean;
   entries: Entry[];
   configuration?: { depot: string; contact: string };
-  prefill?: { source?:string; mission?:string };
+  prefill?: { source?:string; mission?:string; correction?:boolean };
 }) {
   const [form, setForm] = useState<Form>({
     ...initial,
@@ -50,15 +50,16 @@ export function Formulaire({
   const ajouterRecuIA = useCallback((recu: Entry) => setMine(avant => [recu, ...avant.filter(x => x.id !== recu.id)]), []);
   const sending = useRef(false);
   const [relire, demanderRelecture] = useState(false);
-  const cle = ancienneCle + ":" + cleBrouillon(initial) + (initial.code_insee ? ":" + initial.code_insee : "") +
+  const correction = autonome && prefill.correction === true;
+  const cle = ancienneCle + ":" + cleBrouillon(initial, correction) + (initial.code_insee ? ":" + initial.code_insee : "") +
     (prefill.mission ? ":" + prefill.mission : "");
   useEffect(() => {
     let saved: Partial<Form> = {};
     let fromLegacy = false;
     try {
       const byContext = sessionStorage.getItem(cle);
-      fromLegacy = byContext === null;
-      const parsed = JSON.parse((byContext ?? sessionStorage.getItem(ancienneCle)) || "{}");
+      fromLegacy = byContext === null && !correction;
+      const parsed = JSON.parse((fromLegacy ? sessionStorage.getItem(ancienneCle) : byContext) || "{}");
       if (parsed && typeof parsed === "object" && (!fromLegacy || (brouillonCompatible(initial, parsed) &&
           (!initial.code_insee || !parsed.code_insee || initial.code_insee === parsed.code_insee)))) {
         demanderRelecture(parsed.relire === true);
@@ -83,7 +84,7 @@ export function Formulaire({
       reference: saved.reference ?? referenceDepot(),
     });
     setLoaded(true);
-  }, [cle, initial.commune, initial.annee, initial.fiche, initial.code_insee, initial.organisme, prefill.source]);
+  }, [cle, correction, initial.commune, initial.annee, initial.fiche, initial.code_insee, initial.organisme, prefill.source]);
   useEffect(() => {
     if (loaded && !sent)
       try {
@@ -173,6 +174,7 @@ export function Formulaire({
       return setError("Choisissez une commune de l’annuaire pour identifier le territoire.");
     const proposition = {
       ...form, source: lien, annee: anneeDuDepot(form, initial),
+      observations: remarqueDepot(form.observations, correction),
       commune: lieux[0]?.[1] ?? form.commune, code_insee: lieux[0]?.[0] ?? form.code_insee,
     };
     if (fichier) {
@@ -212,6 +214,7 @@ export function Formulaire({
   if (initial.fiche) contexte.set("fiche", initial.fiche);
   else {
     if (initial.commune) contexte.set("commune", initial.commune);
+    if (initial.code_insee) contexte.set("code_insee", initial.code_insee);
     if (initial.annee) contexte.set("annee", initial.annee);
   }
   const retour = "/contribuer" + (contexte.size ? "?" + contexte : "");
@@ -237,8 +240,13 @@ export function Formulaire({
       </div>
       <div className="sub-title">
         <span className="eyebrow rule">Contribution citoyenne</span>
-        <h1>Proposer <em>une source.</em></h1>
-        <p>Un lien public et la commune suffisent, même si vous ne connaissez ni l’année ni le montant des colis de Noël.</p>
+        {correction ? <>
+          <h1>Signaler <em>une erreur.</em></h1>
+          <p>Indiquez le document public qui permet de corriger la fiche. La relecture reçoit le signal de correction. Votre remarque reste privée.</p>
+        </> : <>
+          <h1>Proposer <em>une source.</em></h1>
+          <p>Un lien public et la commune suffisent, même si vous ne connaissez ni l’année ni le montant des colis de Noël.</p>
+        </>}
       </div>
       <div className="proposer-colonnes">
         <section className="panel detailpanel">
@@ -255,10 +263,13 @@ export function Formulaire({
           ) : (
             <form className="contrib-form" onSubmit={submit}>
               <fieldset disabled={busy || !loaded}>
-                {prefill.mission && <p className="formnotice">Cette proposition complète une <a href={"/missions?id=" + prefill.mission}>recherche du collectif</a>. Remplacez le lien prérempli si vous avez trouvé une autre pièce.</p>}
+                {prefill.mission && <p className="formnotice">Cette proposition complète une <a href={"/missions?id=" + prefill.mission}>recherche du collectif</a>.{" "}
+                  {form.fiche && !prefill.source
+                    ? "La remise est déjà attestée. Ajoutez le justificatif public de la dépense réellement payée pour les colis, avec la page si possible."
+                    : "Remplacez le lien prérempli si vous avez trouvé une autre pièce."}</p>}
                 {form.fiche && <p className="formnotice">
                   <a href={(marche ? "/marche/" : "/fiche/") + encodeURIComponent(form.fiche)}>Complément à la fiche de {form.commune} · {form.annee}</a>
-                  <a href="/contribuer">Autre campagne</a>
+                  <a href={correction ? "/contribuer?correction=1" : "/contribuer"}>Autre campagne</a>
                 </p>}
                 <label>
                   Lien public du document
@@ -285,7 +296,7 @@ export function Formulaire({
                     {form.code_insee && <small>Code INSEE {form.code_insee}</small>}
                   </div>
                 )}
-                <details ref={precisions}>
+                <details ref={precisions} open={correction || undefined}>
                   <summary>{!form.fiche && form.annee ? "Noël " + form.annee + " · Modifier ou préciser" : "Ajouter une précision"} (facultatif)</summary>
                   <fieldset>
                     {!form.fiche && <label>
@@ -297,8 +308,8 @@ export function Formulaire({
                     </label>}
                     <label>
                       Page ou remarque
-                      <textarea className="field" rows={2} maxLength={3500}
-                        placeholder="Ex. page 8, rubrique « Colis des aînés »"
+                      <textarea className="field" rows={correction ? 3 : 2} maxLength={3500 - (correction ? signalCorrection.length : 0)}
+                        placeholder={correction ? "Indiquez la page, la donnée contestée et la correction proposée." : "Ex. page 8, rubrique « Colis des aînés »"}
                         value={form.observations} onChange={e => modifier({observations: e.target.value})} />
                     </label>
                     <label>
@@ -317,7 +328,7 @@ export function Formulaire({
                 {error && <p className="error" role="alert">{error}</p>}
                 {enLigne ? (
                   <button type="submit" className="btn green">
-                    <Send size={16} /> {busy ? "Transmission en cours…" : "Transmettre la source"}
+                    <Send size={16} /> {busy ? "Transmission en cours…" : correction ? "Transmettre la correction" : "Transmettre la source"}
                   </button>
                 ) : autonome ? null : (
                   <a className="btn green" target="_top" href={"/signin-with-chatgpt?return_to=" + encodeURIComponent(retour)}>
@@ -339,6 +350,12 @@ export function Formulaire({
           {!autonome && !sent && <ContributionIA signed={signed} draft={form} onDraft={completer}
             onRecu={ajouterRecuIA} disabled={!loaded || busy} />}
           <div className="proposer-aide">
+            {autonome && <>
+              {correction ? <a href={retour}>Proposer une source sans correction</a>
+                : <a href={retour + (contexte.size ? "&" : "?") + "correction=1"}>Signaler une erreur</a>}
+              <a href="/charte#contester">Charte et traitement des corrections</a>
+              {correction && <p>Pour vos données personnelles, utilisez le <a href="/confidentialite#demande">formulaire confidentiel</a>.</p>}
+            </>}
             <h2>Quel lien partager ?</h2>
             <p>Un bulletin municipal, un article, une délibération ou un bilan du CCAS qui parle des colis de Noël des aînés.</p>
             <h2>Après l’envoi</h2>

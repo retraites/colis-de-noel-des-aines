@@ -1,4 +1,6 @@
 export const pages = {
+  charte: "Charte éditoriale et licence des données",
+  kit: "Kit de communication",
   confidentialite: "Mentions légales et confidentialité",
   missions: "Recherches à mener", relecture: "Espace des relecteurs",
   index: "Les colis de Noël des aînés", seniors: "Trouver un panier",
@@ -10,6 +12,8 @@ export const pages = {
 };
 
 export const descriptions = {
+  charte: "Consultez les règles de publication des colis de Noël des aînés, signalez une erreur avec une source et vérifiez les conditions de réutilisation des données.",
+  kit: "Associations et presse locale, faites connaître la carte des colis de Noël des aînés avec une affiche imprimable, un code QR et des messages à copier.",
   confidentialite: "Consultez les règles de confidentialité du collectif, gérez les copies hors ligne et adressez une demande privée aux responsables du site.",
   index: "Votre commune propose-t-elle des colis de Noël aux aînés ? Retrouvez les distributions, les montants documentés et leurs sources sur la carte du collectif.",
   missions: "Trouvez une pièce à vérifier pour documenter les colis de Noël des aînés. Consultez les recherches déjà menées et réservez une mission.",

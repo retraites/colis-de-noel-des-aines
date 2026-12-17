@@ -43,7 +43,7 @@
 #diffusion header button { font: 1.65rem/1 system-ui; width: 44px; padding: 0; border: 0; border-radius: 50%; background: #eaf0e8; }
 #diffusion :is(a, button):hover { background: #e6efe2; border-color: var(--pin); }
 #diffusion :is(.fort,[aria-pressed=true]) { background: var(--pin); color: white; border-color: var(--pin); }
-#diffusion .fort:hover { background: #10392f; }
+#diffusion :is(.fort,[aria-pressed=true]):hover { background: #10392f; color: white; }
 #diffusion :focus-visible { outline: 3px solid #ad2f34; outline-offset: 2px; }
 #diffusion textarea { width: 100%; margin-top: .6rem; padding: .4rem; border: 1px solid var(--pin); }
 #diffusion p[role=status] { font-size: .88rem; font-weight: 650; color: var(--pin); margin: .65rem 0; }
@@ -51,6 +51,9 @@
 #diffusion .diff-sortie { display: flex; gap: .7rem; align-items: center; }
 #diffusion .diff-sortie div { display: grid; gap: .45rem; flex: 1; }
 #diffusion img { width: 40%; height: auto; max-height: 11rem; object-fit: contain; border-radius: .65rem; }
+#diffusion .diff-qr { flex-wrap: wrap; justify-content: center; }
+#diffusion .diff-qr div { flex-basis: 10.5rem; }
+#diffusion .diff-qr img { width: min(100%, 13rem); max-height: none; image-rendering: pixelated; border-radius: 0; }
 @media (max-width: 375px) {
   #diffusion .diff-liens { grid-template-columns: repeat(2, minmax(0,1fr)); }
   #diffusion .diff-sortie { gap: .4rem; }

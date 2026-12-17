@@ -3,6 +3,7 @@ import { fileURLToPath } from "node:url";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { relative, resolve } from "node:path";
 import { pages, descriptions } from "./pages.mjs";
+import { noticeLicence } from "./licence.mjs";
 
 const dossier = fileURLToPath(new URL(".", import.meta.url));
 const racine = resolve(dossier, "..");
@@ -71,5 +72,6 @@ if (!rendu) {
       .replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + description + '">'));
   }
   await writeFile(resolve(sortie, ".nojekyll"), "");
+  await writeFile(resolve(sortie, "donnees/licence.txt"), noticeLicence);
   await writeFile(resolve(sortie, "configuration.json"), await readFile(resolve(dossier, "configuration.json")));
 }

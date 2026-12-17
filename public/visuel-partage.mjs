@@ -11,7 +11,8 @@ function codeCommune(adresse) {
   try {
     const u = new URL(adresse, "https://" + domaine);
     const page = u.pathname.split("/").pop();
-    const code = page === "commune.html" ? u.searchParams.get("code")
+    const code = /^commune-(?:\d{5}|2[AB]\d{3})\.html$/.test(page) ? page.slice(8,-5)
+      : page === "commune.html" ? u.searchParams.get("code")
       : page === "fiche.html" ? u.searchParams.get("id")?.split("-")[0] : "";
     return /^(?:\d{5}|2[AB]\d{3})$/.test(code) ? code : "";
   } catch {

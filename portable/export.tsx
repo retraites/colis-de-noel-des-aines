@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import millesimes from "../public/donnees/millesimes-communes.json";
+import { perimetre } from "./licence.mjs";
 
 const annees = Object.keys(millesimes).sort().reverse();
 const sources = [
@@ -102,6 +103,7 @@ export function Export({ fichier }: { fichier: string }) {
   return <main className="wrap sub-main" id="contenu">
     <a className="crumb" href="/methode#donnees">Retour aux données</a>
     <div className="sub-title"><h1>Télécharger <em>les données.</em></h1></div>
+    <p style={{marginBottom:"1.25rem"}}>{perimetre} <a href="/charte#licence">Périmètre et attribution</a> · <a href="/donnees/licence.txt" download>Télécharger la notice (TXT)</a></p>
     {fichier ? <Preparation key={fichier} fichier={fichier} /> : <Index />}
   </main>;
 }

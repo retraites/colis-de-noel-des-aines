@@ -1,8 +1,5 @@
-import { Fragment } from "react";
 import {
   CalendarDays,
-  Coins,
-  FileSearch,
   Landmark,
   MapPin,
   Plus,
@@ -19,7 +16,6 @@ import {
   montantTarif,
   naturesTarif,
   num,
-  stages,
   unitInfo,
 } from "../lib/catalogue-format";
 import type { Campaign, Market } from "../lib/catalogue";
@@ -34,6 +30,10 @@ import { autonome } from "../lib/chemins.mjs";
 import { liensDossier } from "../lib/liens-contribution.mjs";
 import { habitants65, depenseParHabitant65 } from "../lib/population-seniors.mjs";
 import { paiements, type PaiementDossier } from "../lib/paiements.mjs";
+import {
+  anneesDossier, depenseConstatee, etatDistribution, missionDepense, nombreColis, type BilanAnnuel,
+} from "../lib/dossier-communal.mjs";
+import { urlPublique } from "../lib/source-publique.mjs";
 type Props = {
   code: string;
   name: string;
@@ -46,27 +46,10 @@ type Props = {
   collectivite: boolean;
   children?: React.ReactNode;
 };
-function quantity(r: Campaign) {
-  return r.q == null
-    ? "Non publié"
-    : num(r.q) +
-        (r.approx ? "*" : "") +
-        " · " +
-        fieldLabel(r.stage, stages).toLowerCase();
-}
-function amount(r: Campaign) {
-  return r.amount == null
-    ? "Non publié"
-    : euros(r.amount) +
-        " " +
-        (r.tax || "") +
-        " · " +
-        fieldLabel(r.amountKind, amountNames);
-}
 function unit(r: Campaign) {
   const u = unitInfo(r);
-  return u ? euros(u.value) + " " + u.tax + " · " + u.label :
-    r.tarifs?.map(t => t.format + " · " + naturesTarif[t.nature] + " " + montantTarif(t)).join(" / ") || "Non publié";
+  return u ? u.label + " · " + euros(u.value) + (u.tax ? " " + u.tax : "") :
+    r.tarifs?.map(t => t.format + " · " + naturesTarif[t.nature] + " " + montantTarif(t)).join(" / ");
 }
 function Justificatif({ paiement }: { paiement: PaiementDossier }) {
   return (
@@ -79,6 +62,83 @@ function Justificatif({ paiement }: { paiement: PaiementDossier }) {
     </p>
   );
 }
+function resume(bilan: BilanAnnuel) {
+  const c = bilan.campagnes[0];
+  if (bilan.campagnes.length > 1) return bilan.campagnes.length + " campagnes distinctes";
+  const p = bilan.paiements[0];
+  if (p?.montant != null) return "Dépense constatée · " + euros(p.montant);
+  if (c && depenseConstatee(c)) return "Dépense constatée · " + euros(c.amount!);
+  if (!c) return "À documenter";
+  return (c.q != null ? nombreColis(c) : etatDistribution(c)) +
+    (c.amount != null ? " · " + fieldLabel(c.amountKind, amountNames) + " " + euros(c.amount) : "");
+}
+
+function Campagne({ fiche: c, bilan, population }: {
+  fiche: Campaign; bilan: BilanAnnuel; population: boolean;
+}) {
+  const paiement = bilan.paiements.find(p => p.fiche === c.id);
+  const payeHorsFiche = bilan.paiements.some(p => p.montant != null);
+  const depense = depenseConstatee(c);
+  const ratio = population ? depenseParHabitant65(c) : null;
+  const tarif = unit(c);
+  const mission = autonome && missionDepense(c, bilan.paiements.length > 0);
+  const sources = c.sources.map(s => ({ ...s, href:urlPublique(s.url) })).filter(s => s.href);
+  return (
+    <article className="dc-campagne" id={paiement?.ancre}>
+      <h3>{c.title}</h3>
+      <p className="dc-org">{c.org}</p>
+      <dl className="dc-faits">
+        <div data-confirme={depense ? "oui" : undefined}>
+          <dt>{depense ? "Dépense constatée" : "Dépense pour ces colis"}</dt>
+          <dd>{depense ? euros(c.amount!) : payeHorsFiche ? "Voir le total annuel" : "Inconnue"}</dd>
+          {depense && <dd className="dc-complement">{c.tax || paiement?.taxe || "Fiscalité non précisée"}</dd>}
+        </div>
+        <div data-confirme={c.stage === "distribue" ? "oui" : undefined}>
+          <dt>{etatDistribution(c)}</dt>
+          <dd>{nombreColis(c)}</dd>
+        </div>
+      </dl>
+      {ratio && <p className="dc-info">{ratio} par habitant de 65 ans ou plus · population 2023</p>}
+      {!depense && c.amount != null && <p className="dc-prev">
+        {fieldLabel(c.amountKind, amountNames)} · <strong>{euros(c.amount)}</strong> {c.tax || "· fiscalité non précisée"}
+      </p>}
+      {tarif && <p className="dc-info">{tarif}</p>}
+      <p className="dc-public"><strong>Bénéficiaires</strong> {c.eligibility || "Conditions à préciser"}</p>
+      {paiement && <Justificatif paiement={paiement} />}
+      <div className="dc-liens">
+        <a href={ficheLink(c)}>Voir la fiche</a>
+        {mission ? (
+          <a href={"/missions?statut=depense&fiche=" + encodeURIComponent(c.id)}>Rechercher la dépense</a>
+        ) : !depense && !payeHorsFiche ? (
+          <a href={"/contribuer?fiche=" + encodeURIComponent(c.id)}>Ajouter un justificatif</a>
+        ) : null}
+      </div>
+      {sources.length > 0 ? <details className="dc-sources">
+        <summary>{sources.length === 1 ? "Consulter la source" : "Consulter les " + sources.length + " sources"}</summary>
+        <ul>{sources.map((s, i) => <li key={i}>
+          <a href={s.href!} rel="noreferrer">{s.title || s.publisher || "Document public"}</a>
+          {s.locator && <small>{s.locator}</small>}
+        </li>)}</ul>
+      </details> : <a className="dc-info" href={ficheLink(c) + "#sources"}>Sources de la campagne</a>}
+    </article>
+  );
+}
+
+function Bilan({ bilan, population }: { bilan: BilanAnnuel; population: boolean }) {
+  return <>
+    {bilan.paiements.map(p => p.montant == null ? null : (
+      <div className="dc-paiement" id={p.ancre} key={p.ancre}>
+        <strong>Dépense constatée · {euros(p.montant)}</strong> · {p.taxe}
+        {p.ratio && <p>{p.ratio} par habitant de 65 ans ou plus · population 2023</p>}
+        <Justificatif paiement={p} />
+      </div>
+    ))}
+    {bilan.campagnes.map(c => <Campagne key={c.id} fiche={c} bilan={bilan} population={population} />)}
+    {!bilan.campagnes.length && bilan.paiements.length > 0 &&
+      <p>La dépense est documentée. La remise des colis et les bénéficiaires restent à préciser.</p>}
+  </>;
+}
+
 export function Territoire({
   code,
   name,
@@ -94,7 +154,21 @@ export function Territoire({
   const historique = !!nomActuel;
   const seniors = collectivite ? null : habitants65(code, name);
   const reglements = !collectivite && historique ? paiements.dossier(code, name, annee, rows) : [];
-  const horsFiche = reglements.filter((p): p is PaiementDossier & { montant: number } => p.montant != null);
+  const [principal, ...archives] = anneesDossier(rows, reglements, annee, historique && nomActuel === name);
+  const aDocumenter = !principal || (!principal.campagnes.length && !principal.paiements.length);
+  const campagneUnique = principal?.campagnes.length === 1 ? principal.campagnes[0] : null;
+  const invitation = principal?.annee === 2025 ? (
+    campagneUnique && depenseConstatee(campagneUnique)
+      ? "Noël 2025 · Dépense constatée pour les colis des aînés · " + euros(campagneUnique.amount!) + " " + (campagneUnique.tax || "· fiscalité non précisée") + ". Retrouvez le justificatif."
+      : principal.paiements.length || principal.campagnes.some(depenseConstatee)
+        ? "Noël 2025 · Consultez les dépenses documentées et leurs justificatifs pour les colis des aînés."
+        : principal.campagnes.some(c => c.stage === "distribue")
+          ? "Noël 2025 · La remise de colis aux aînés est attestée. Aidez-nous à retrouver le montant réellement dépensé."
+          : "Noël 2025 · Avez-vous une source publique sur la distribution de colis aux aînés ?"
+  ) : null;
+  const cible = principal && nomActuel === name
+    ? liensDossier(code, name, nomActuel, String(principal.annee), [])[0]?.href
+    : undefined;
   const liens = liensDossier(code, name, nomActuel, annee, rows.length ? rows : notices);
   return (
     <main className="wrap sub-main" id="contenu">
@@ -106,7 +180,7 @@ export function Territoire({
         <span>{name}</span>
       </div>
       <div className="sub-title">
-        <span className="eyebrow rule">DOSSIER TERRITORIAL</span>
+        <span className="eyebrow rule">{collectivite ? "DOSSIER TERRITORIAL" : "DOSSIER COMMUNAL"}</span>
         <h1>
           {name}
           <em>.</em>
@@ -133,82 +207,39 @@ export function Territoire({
       <div className="suivi-entete" style={{ flexWrap: "wrap", marginBottom: "1rem" }}>
         {!collectivite && historique && <ActionsCommune code={code} />}
         {autonome && <button type="button" className="btn light" aria-haspopup="dialog"
-          data-diffuser={JSON.stringify({ code, annee, titre: name, etiquette: collectivite ? "Dossier territorial" : "Dossier communal",
-            texte: rows.length || notices.length
+          data-diffuser={JSON.stringify({ code, annee, actuelle: !collectivite && !!nomActuel && nomActuel === name, titre: name, etiquette: collectivite ? "Dossier territorial" : "Dossier communal",
+            texte: invitation || (rows.length || notices.length
               ? "Colis de Noël des aînés · " + [rows.length && num(rows.length) + (rows.length === 1 ? " campagne" : " campagnes"),
                 notices.length && num(notices.length) + (notices.length === 1 ? " marché" : " marchés")].filter(Boolean).join(" et ") + (annee ? " en " + annee : "") + ". Consultez les sources."
-              : "Aidez-nous à retrouver une source sur les colis de Noël des aînés" + (annee ? " en " + annee : "") + "." })}>
+              : "Aidez-nous à retrouver une source sur les colis de Noël des aînés" + (annee ? " en " + annee : "") + ".") })}>
           <Share2 size={16} aria-hidden="true" />Partager ce dossier</button>}
       </div>
       <div className="two-col">
         <div>
-          {horsFiche.length > 0 && (
-            <section className="panel detailpanel">
-              <span className="eyebrow"><Coins size={16} /> PAIEMENTS</span>
-              <h2>{horsFiche.length === 1 ? "Dépense pour les colis" : "Dépenses pour les colis"}</h2>
-              <dl className="info-list">
-                {horsFiche.map(p => (
-                  <div key={p.annee} id={p.ancre}>
-                    <dt>Noël {p.annee}</dt>
-                    <dd>
-                      <strong>{euros(p.montant)}</strong> · {p.taxe}
-                      {p.ratio && <p>{p.ratio} par habitant de 65 ans ou plus · population 2023</p>}
-                      <Justificatif paiement={p} />
-                    </dd>
-                  </div>
-                ))}
-              </dl>
+          <section className="panel detailpanel dc-bilan">
+            <h2><CalendarDays size={21} aria-hidden="true" />{principal ? "Noël " + principal.annee : "Colis de Noël"}</h2>
+            {aDocumenter ? (
+              <div className="dc-manque">
+                <h3>La dépense reste à documenter</h3>
+                <p>Aucune fiche de campagne pour cette année. La commune a pu distribuer des colis sans publier de bilan.</p>
+                {cible && <a className="btn light" href={cible}>
+                  <Plus size={16} aria-hidden="true" /> Proposer une source pour {principal.annee}
+                </a>}
+              </div>
+            ) : <Bilan bilan={principal} population={seniors != null} />}
+          </section>
+          {archives.length > 0 && (
+            <section className="panel detailpanel dc-archives">
+              <h2>Autres années</h2>
+              {archives.map((bilan,i) => (
+                <details key={bilan.annee} className="dc-annee" open={aDocumenter && i === 0}>
+                  <summary><strong>{bilan.annee}</strong> {resume(bilan)}</summary>
+                  <Bilan bilan={bilan} population={seniors != null} />
+                </details>
+              ))}
             </section>
           )}
           {children}
-          <section className="panel detailpanel">
-            <span className="eyebrow">
-              <CalendarDays size={16} /> ARCHIVES
-            </span>
-            <h2>
-              {annee ? "Campagnes de " + annee : "Les campagnes par année"}
-            </h2>
-            {rows.length ? (
-              <div className="town-years">
-                {rows.map((r) => {
-                  const ratio = seniors == null ? null : depenseParHabitant65(r);
-                  const paiement = reglements.find(p => p.fiche === r.id);
-                  return (
-                    <Fragment key={r.id}>
-                      <a href={ficheLink(r)} id={paiement?.ancre}>
-                        <b className="year-chip">{r.year}</b>
-                        <div>
-                          <strong>{r.title}</strong>
-                          <small>
-                            {quantity(r)}
-                            {r.amount != null ? " · " + amount(r) : r.unit != null || r.tarifs?.length ? " · " + unit(r) : ""}
-                          </small>
-                          {ratio && <small>{ratio} par habitant de 65 ans ou plus · population 2023</small>}
-                        </div>
-                        <FileSearch size={16} />
-                      </a>
-                      {paiement && <Justificatif paiement={paiement} />}
-                    </Fragment>
-                  );
-                })}
-              </div>
-            ) : reglements.length ? (
-              <p>La dépense est documentée. Une pièce sur les bénéficiaires ou la remise des colis compléterait le dossier.</p>
-            ) : (
-              <div className="empty small-empty">
-                <FileSearch size={26} />
-                <h3>Campagnes à documenter</h3>
-                <p>
-                  Aucune fiche de campagne dans le registre pour cette sélection. Les observations et pistes disponibles figurent dans les sources du dossier.
-                </p>
-                {liens.length === 1 && (
-                  <a className="btn light" href={liens[0].href}>
-                    <Plus size={15} /> Proposer une première pièce
-                  </a>
-                )}
-              </div>
-            )}
-          </section>
           <section className="panel detailpanel">
             <span className="eyebrow">
               <Landmark size={15} /> COMMANDE PUBLIQUE
@@ -220,6 +251,7 @@ export function Territoire({
             </h2>
             {notices.length ? (
               <>
+                <p className="dc-info">Un marché peut couvrir plusieurs lots ou années. Son montant ne suffit pas à établir la dépense de Noël.</p>
                 <div className="town-years">
                   {notices.map((m) => (
                     <a href={ficheLink(m, true)} key={m.id}>

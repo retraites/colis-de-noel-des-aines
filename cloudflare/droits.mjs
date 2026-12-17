@@ -70,12 +70,15 @@ export async function confidentialite(p,env) {
   return recu.identique ? succes() : erreur(409,"Cette clé correspond déjà à une autre demande.");
 }
 
-export async function droits(db,hash,methode,p) {
+export async function droits(db,hash,methode,p,resume=false) {
   const qui = db.prepare("SELECT role FROM relecteurs WHERE empreinte=? AND actif=1").bind(hash);
   const maintenant = Date.now();
   const purge = db.prepare(expiration+" AND "+admin).bind(maintenant,hash);
   const requetes = [qui,purge];
-  if (methode==="GET") {
+  if (resume) {
+    requetes.push(db.prepare("SELECT COUNT(*) AS n,MIN(cree) AS debut FROM demandes_droits " +
+      "WHERE reponse IS NULL AND "+admin).bind(hash));
+  } else if (methode==="GET") {
     requetes.push(db.prepare("SELECT id,motif,message,cree,reponse,expiration FROM demandes_droits WHERE " +
       admin+" ORDER BY (reponse IS NOT NULL),cree,id LIMIT 50").bind(hash));
   } else {
@@ -92,6 +95,10 @@ export async function droits(db,hash,methode,p) {
   const [moi,,liste,lecture] = await db.batch(requetes);
   if (!moi.results.length) return erreur(401,"Clé absente, invalide ou désactivée.");
   if (moi.results[0].role!=="admin") return erreur(403,"Accès réservé à l’administration.");
+  if (resume) {
+    const {n,debut} = liste.results[0];
+    return Response.json({enAttente:n,ancienneteJours:n ? Math.max(0,Math.floor((maintenant-debut)/jour)) : null});
+  }
   if (methode==="GET") return Response.json({demandes:liste.results});
   if (!lecture) return erreur(400,consigne);
   const recu = lecture.results[0];

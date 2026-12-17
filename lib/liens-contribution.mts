@@ -3,7 +3,7 @@ import { cleLieu, trouverCommunes } from "./seniors.mts";
 import type { Commune, RecordBase } from "./catalogue";
 
 type Lieu = { commune: string | null; code: string | null; annee: number | string | null };
-type Mission = Lieu & { id: string; rattachement: string; url: string };
+type Mission = Lieu & { id: string; rattachement: string; url: string; statut?: string; fiche?: string };
 type Fiche = Pick<RecordBase, "id" | "title" | "year" | "code">;
 
 export function parametresContribution({ commune, code, annee }: Lieu) {
@@ -17,9 +17,24 @@ export function parametresContribution({ commune, code, annee }: Lieu) {
 export function lienDepot(m: Mission) {
   const p = parametresContribution({ ...m, code: m.rattachement === "relu" ? m.code : null });
   p.set("mission", m.id);
-  const source = urlPublique(m.url);
-  if (source) p.set("source", source);
+  if (m.statut === "depense") {
+    // La pièce de remise est déjà publiée. Laisser le lien du paiement à saisir.
+    if (m.fiche) p.set("fiche", m.fiche);
+  } else {
+    const source = urlPublique(m.url);
+    if (source) p.set("source", source);
+  }
   return "./contribuer.html?" + p;
+}
+
+// Une fiche départementale porte son propre identifiant. Le serveur valide
+// ensuite l’existence de cette fiche, son nom et son année dans le catalogue.
+export function lieuDuLotValide({ code_insee, fiche, annee }: {
+  code_insee: string; fiche?: string; annee: number | string;
+}) {
+  if (/^cd-(?:\d{2,3}|2[ab])-\d{4}-/.test(fiche || ""))
+    return !code_insee && fiche!.split("-")[2] === String(annee);
+  return /^(?:\d{5}|2[AB]\d{3})$/.test(code_insee);
 }
 
 // Si la liste courte s’arrête sur un homonyme exact, proposer aussi les suivants.
