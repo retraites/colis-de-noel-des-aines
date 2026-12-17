@@ -8,6 +8,7 @@ import {genererMissions} from '../scripts/missions.mjs';
 import {stylesInitiaux} from "./styles.mjs";
 import {genererFragments} from "./fragments.mjs";
 import {genererReperes} from "./reperes-carte.mjs";
+import {genererApercus} from "./apercu-carte.mjs";
 import {genererQR} from "./generer-qr.mjs";
 import {publierDossiers} from "./dossiers-publics.mjs";
 import {publierPreuves} from "./preuves.mjs";
@@ -17,10 +18,24 @@ const lire=(p)=>readFile(new URL(p,sortie),'utf8');
 const cssURL=(await readdir(new URL('assets/',sortie))).find(t=>t.endsWith('.css'));
 const css=(await lire('assets/'+cssURL)).replaceAll('../visuels/','./visuels/').replaceAll('../fonts/','./fonts/').replaceAll('../carte/','./carte/').replaceAll('../favicon','./favicon');
 const [{classes}]=await Promise.all([genererFragments(sortie,missions),genererReperes(sortie),genererQR(sortie)]);
+const gardeApercu=await genererApercus(sortie);
 const neige=await lire("visuels/neige.svg");
 const motif="data:image/svg+xml,"+encodeURIComponent(neige.replace(/>\s+</g,"><").trim()).replaceAll("'","%27");
 const fichier=async p=>readFile(new URL(p,import.meta.url),"utf8");
 const manifest=JSON.parse(await lire('.vite/manifest.json'));
+// Des indications de téléchargement pour la seule carte initiale. La frise
+// d'accueil et le formulaire de recherche gardent la priorité sur le registre.
+const avancement=new Set();
+function ajouterModule(cle) {
+ const entree=manifest[cle];
+ if(!entree || avancement.has(entree.file))return;
+ avancement.add(entree.file);
+ for(const dep of entree.imports || [])ajouterModule(dep);
+}
+ajouterModule("registre.tsx");
+ajouterModule("../interface/carte-communale.tsx");
+const carteJS=[...avancement].filter(nom=>/\/(?:registre|carte-communale|postal|couverture|recherche-seniors)-/.test(nom));
+if(Object.values(manifest).some(m=>m.name==="catalogue" && avancement.has(m.file)))throw Error("Le registre initial charge les sources détaillées");
 const chunk=nom=>"./"+Object.values(manifest).find(t=>t.name===nom&&t.isEntry).file;
 // Démarrer en parallèle les dépendances des écrans interactifs. Ne jamais
 // précharger les imports dynamiques du catalogue, des cartes ou des exports.
@@ -40,7 +55,7 @@ function modulesInitiaux(page){
 }
 const clientMissions="./"+JSON.parse(await lire(".vite/participation.json"))["participer.tsx"].file;
 const lecteur=(await fichier('lire-fragment.mjs')).replaceAll("export ","");
-const code=lecteur+'\n'+(await fichier('demarrage.mjs')).replace("__REGISTRE__",chunk("registre")).replace("__SUGGESTIONS__",chunk("suggestions")).replace("__FICHE__",chunk("details")).replace("__APPLICATION__",chunk("index")).replace("__PARTICIPATION__",clientMissions).replace("__STYLES__","./assets/"+cssURL);
+const code=lecteur+'\n'+(await fichier('demarrage.mjs')).replace("__REGISTRE__",chunk("registre")).replace("__SUGGESTIONS__",chunk("suggestions")).replace("__FICHE__",chunk("details")).replace("__APPLICATION__",chunk("index")).replace("__PARTICIPATION__",clientMissions).replace("__STYLES__","./assets/"+cssURL).replace("/* CARTE_JS */ []",JSON.stringify(carteJS));
 const facades=Object.keys(pages);
 for(const page of facades) {
  const source=await lire(page+'.html');
@@ -53,7 +68,7 @@ for(const page of facades) {
  const html=source.replace(/<script type="module"[^>]+><\/script>/g,"").replace(/<link rel="modulepreload"[^>]*>/g,"").replace('</body>',()=>bloc+'<script type="module">'+code+'</script></body>').replace('<link rel="icon"',()=> (page==='index'||page==='seniors'?'<link rel="preload" as="image" type="image/avif" media="(max-width: 700px)" href="./visuels/noel-mobile.avif" fetchpriority="high"><link rel="preload" as="image" type="image/avif" media="(min-width: 701px)" href="./visuels/noel-large.avif" fetchpriority="high">':'')+'<link rel="icon"').replace(/<link rel="stylesheet".+?>/,()=>apercu+modulesInitiaux(page)+'\n    <style>'+initial+'</style>')
  .replace('<div id="panier"><p role="status">Ouverture du registre…</p></div>',()=>'<div id="panier" data-prerendu="1">'+corps+'</div>')
  .replace(/<noscript>.*?<\/noscript>/,'')
- .replace('</head>',()=>metadonnees(page)+'</head>');
+ .replace('</head>',()=>metadonnees(page)+(page==="index" ? gardeApercu : "")+'</head>');
  if(!html.includes('id="contenu"')) throw Error(page+' sans contenu');
  await writeFile(new URL(page+'.html',sortie),html);
 }

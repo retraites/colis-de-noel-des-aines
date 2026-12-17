@@ -12,6 +12,9 @@ function ressources(manifeste) {
     for (const dep of module.imports || []) visiter(dep);
   }
   for (const cle of ["style.css", "registre.tsx", "suggestions.ts", "details.tsx"]) visiter(cle);
+  for (const [cle, module] of Object.entries(manifeste)) {
+    if (module.name === "carte-communale") visiter(cle);
+  }
   return [...fichiers].sort();
 }
 
@@ -29,14 +32,16 @@ export async function preparerPWA(sortie) {
   const partage = ["partager.js", "partage.css", "visuel-partage.mjs",
     "qr-partage.js", "visuels/qr-accueil.png",
     "visuels/panier.webp", "visuels/houx.svg", "visuels/neige.svg", "visuels/village.svg"];
-  const modules = [...ressources(JSON.parse(manifeste)), "donnees/communes.json", ...partage,
+  const carte = ["visuels/carte-mobile.webp", "visuels/carte-moyenne.webp", "visuels/carte-large.webp"];
+  const modules = [...ressources(JSON.parse(manifeste)), "donnees/communes.json", ...partage, ...carte,
+    "donnees/carte/metropole.geojson", "donnees/carte/reperes-metropole.json",
     "fonts/dm-sans.woff2", "fonts/dm-serif.woff2", "fonts/dm-serif-italic.woff2"];
   let code = modele.replace("/* NOM_FRAGMENT */", () => noms)
     .replace("/* MODULES_PUBLICS */ []", () => JSON.stringify(modules));
   const empreinte = createHash("sha256").update(code).update(manifeste);
   const lots = {};
   const fichiers = ["index.html", "commune.html", "fiche.html", "marche.html", "hors-ligne.html",
-    "pwa.js", "app.webmanifest", "favicon.svg", "visuels/noel-mobile.avif", "visuels/noel-large.avif", ...partage,
+    "pwa.js", "app.webmanifest", "favicon.svg", "visuels/noel-mobile.avif", "visuels/noel-large.avif", ...partage, ...carte,
     ...fragments.filter(nom => nom.endsWith(".json")).sort().map(nom => "fiches/" + nom)];
   // Les lots ont des noms stables et changent avec les données. Ne pas les
   // recopier dans le worker, ni charger tout le registre en mémoire.

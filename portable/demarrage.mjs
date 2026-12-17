@@ -95,6 +95,9 @@ function recherche(){
  })
 }
 async function demarrer(){
+ if(page==="index")document.addEventListener("pointerdown",event=>{
+   if(event.target.closest?.(".atlas-apercu"))document.documentElement.setAttribute("data-carte-demandee","");
+ },{passive:true});
  let suivis=false;
  try{suivis=!!localStorage.getItem("panier-public:alertes:v1:"+new URL("./",location.href).pathname)}catch{}
  if(page==="missions" && !suivis){
@@ -128,21 +131,34 @@ async function demarrer(){
     let actif=false;
     const charger=async()=>{
       if(actif)return;actif=true;obs?.disconnect();
-      try{stylesComplets();await import("__REGISTRE__")}catch{actif=false;zone.setAttribute("aria-busy","false");zone.insertAdjacentHTML("afterbegin",'<p role="alert">Chargement impossible. <a href="./index.html#registre">Réessayer</a></p>')}
+      // Dès que la consultation commence, charger les ressources indépendantes
+      // en parallèle sans attendre l'exécution de React ou la création de Leaflet.
+      if(!document.documentElement.hasAttribute("data-criteres") && zone.querySelector(".atlas-apercu")){
+        const fichiers=/* CARTE_JS */ [];
+        for(const nom of [...fichiers,"donnees/carte/metropole.geojson","donnees/carte/reperes-metropole.json"]){
+          const lien=document.createElement("link");
+          lien.rel=nom.endsWith(".js")?"modulepreload":"preload";
+          if(lien.rel==="preload")lien.as="fetch";
+          lien.crossOrigin="anonymous";lien.href="./"+nom;
+          document.head.append(lien);
+        }
+      }
+      try{stylesComplets();await import("__REGISTRE__");zone.removeEventListener("click",memoriser)}catch{actif=false;zone.setAttribute("aria-busy","false");zone.insertAdjacentHTML("afterbegin",'<p role="alert">Chargement impossible. <a href="./index.html#registre">Réessayer</a></p>')}
     };
     const obs='IntersectionObserver'in window?new IntersectionObserver(es=>{if(es.some(x=>x.isIntersecting))charger()}):null;
     if(obs && !query.size && location.hash!=="#registre")obs.observe(zone.querySelector(".searchbox")||zone);else charger();
     zone.addEventListener("focusin",charger,{once:true});
     zone.addEventListener("pointerenter",charger,{once:true});
     // Conserver une commande actionnée avant l’arrivée du catalogue.
-    zone.addEventListener("click",event=>{
+    function memoriser(event){
       const bouton=event.target.closest("button");if(!bouton||bouton.disabled)return;
       const indice=Array.from(zone.querySelectorAll("button")).indexOf(bouton);
       if(indice<0)return;
       const support=zone.parentElement;
       support.dataset.commande=String(indice);
       bouton.setAttribute("aria-busy","true");charger();
-    });
+    }
+    zone.addEventListener("click",memoriser);
    }
  }
  if(detail&&query.size){
