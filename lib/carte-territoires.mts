@@ -72,7 +72,10 @@ export function classerCampagnes(
     const actuelle = fusion && (!annee || Number(annee) >= fusion.depuis);
     const code = actuelle ? fusion.code : r.code;
     const nom = actuelle ? fusion.nom : r.city;
-    const coord = fusion && !actuelle ? fusion.ancienPoint : centres[code];
+    // Le centre géométrique de Cayenne tombe en mer. Même point intérieur
+    // que le libellé du fond de Guyane, issu du contour communal.
+    const coord = fusion && !actuelle ? fusion.ancienPoint
+      : code === "97302" ? [-52.30995, 4.93924] : centres[code];
     if (!coord) {
       aLocaliser.push(r);
       continue;

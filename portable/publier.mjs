@@ -5,12 +5,13 @@ import {genererMissions} from '../scripts/missions.mjs';
 
 import {stylesInitiaux} from "./styles.mjs";
 import {genererFragments} from "./fragments.mjs";
+import {genererReperes} from "./reperes-carte.mjs";
 const {missions}=genererMissions();
 const sortie=new URL('../out/',import.meta.url);
 const lire=(p)=>readFile(new URL(p,sortie),'utf8');
 const cssURL=(await readdir(new URL('assets/',sortie))).find(t=>t.endsWith('.css'));
 const css=(await lire('assets/'+cssURL)).replaceAll('../visuels/','./visuels/').replaceAll('../fonts/','./fonts/').replaceAll('../carte/','./carte/').replaceAll('../favicon','./favicon');
-const {classes}=await genererFragments(sortie,missions);
+const [{classes}]=await Promise.all([genererFragments(sortie,missions),genererReperes(sortie)]);
 const neige=await lire("visuels/neige.svg");
 const motif="data:image/svg+xml,"+encodeURIComponent(neige.replace(/>\s+</g,"><").trim()).replaceAll("'","%27");
 const fichier=async p=>readFile(new URL(p,import.meta.url),"utf8");
