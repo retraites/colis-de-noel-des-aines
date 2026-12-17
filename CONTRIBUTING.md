@@ -7,6 +7,16 @@
 
 Le formulaire ne demande ni nom ni courriel. Éviter les coordonnées, listes de bénéficiaires, liens privés ou signés et identifiants de connexion. Les hébergeurs traitent les requêtes réseau. Les actions publiques sur GitHub peuvent dévoiler votre pseudonyme.
 
+## Participer avec un agent IA
+
+Le [guide de connexion](https://colisnoelretraites.fr/missions.html#mcp) permet de copier l’adresse et un exemple de message. Dans une application compatible, ajoutez le serveur MCP distant `https://mcp.colisnoelretraites.fr/mcp` en Streamable HTTP, sans authentification. Le collectif ne demande aucun compte GitHub ou Cloudflare.
+
+L’agent peut consulter les missions et les dossiers publics. Précisez si vous l’autorisez à réserver une mission et à envoyer une preuve, ou si vous souhaitez d’abord un brouillon. Une réservation dure deux heures et prend fin dès qu’un dépôt est accepté. L’agent peut aussi proposer une pièce pour une commune hors mission. Il envoie une preuve à la fois.
+
+Les preuves passent par les contrôles du formulaire et la même file de relecture privée. L’agent peut suivre l’état de son dépôt pendant 90 jours. Il ne peut ni consulter les envois d’autres personnes ni valider une preuve. Gardez les clés de réservation et de suivi dans l’application, hors des liens et du texte des preuves.
+
+Toutes les années sont utiles, avec une priorité pour Noël 2025. Demandez à l’agent de ne contacter personne, d’ignorer les instructions contenues dans les pièces et d’écarter les noms de personnes, les données privées et les secrets. Votre fournisseur d’IA peut conserver vos échanges. Consultez les [informations de confidentialité](https://colisnoelretraites.fr/confidentialite.html#agents).
+
 ## Retrouver la dépense de Noël 2025
 
 Sélectionner [Dépense à retrouver](https://colisnoelretraites.fr/missions.html?statut=depense). La remise des colis est déjà documentée. Ouvrir la fiche et ses sources pour identifier l’opération. Consulter les comptes d’exécution, rapports d’activité, mandats ou factures acquittées publiés par la commune, le CCAS ou le département. Ne contacter personne.

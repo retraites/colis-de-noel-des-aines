@@ -1511,7 +1511,7 @@ test("le formulaire et la relecture acceptent une publication nouvelle sans tran
   assert.throws(()=>lireIndex({version:1,lignes:[[...marche,"donnée inutile"]]}));
   const acces=t.mock.method(globalThis,"fetch",async (url,opt)=>{
     assert.equal(url,URL_INDEX);
-    assert.equal(opt.redirect,"error");
+    assert.equal(opt.redirect,"manual");
     assert.equal(opt.credentials,"omit");
     assert.equal(opt.body,undefined);
     assert.equal(opt.headers,undefined);
@@ -1532,7 +1532,7 @@ test("l’index de secours contourne uniquement une indisponibilité, jamais une
   const doc={version:1,lignes:[[fiche,"91114","Brunoy",2025,"91"]]};
   let incident;
   const acces=t.mock.method(globalThis,"fetch",async (url,opt)=>{
-    assert.equal(opt.redirect,"error");
+    assert.equal(opt.redirect,"manual");
     assert.equal(opt.credentials,"omit");
     assert.equal(opt.headers,undefined);
     assert.equal(opt.body,undefined);
