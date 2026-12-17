@@ -1,0 +1,157 @@
+[
+  {
+    "city": "Sansac-de-Marmiesse",
+    "code": "15221",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Sansac-de-Marmiesse",
+    "title": "Colis gourmands de décembre 2025 pour les aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 80 ans et plus qui ne pouvaient pas participer au repas.",
+    "note": "Le CCAS a distribué les colis garnis le 14 décembre 2025, au lendemain du repas de fin d’année. Le chiffre de 113 désigne les convives. Le nombre de colis remis reste inconnu.",
+    "sources": [
+      {
+        "url": "https://sansacdemarmiesse.fr/fr/media/bulletin-n-48/#page=28",
+        "title": "Bulletin municipal n° 48, janvier 2026",
+        "publisher": "Commune de Sansac-de-Marmiesse",
+        "date": null,
+        "locator": "Rubrique du CCAS, page 26 imprimée (page 28 du PDF). La distribution est datée par rapport au repas du 13 décembre."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Casson",
+    "code": "44027",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "CCAS de Casson",
+    "title": "Colis gourmands de décembre 2025 pour les aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 73 ans et plus ne pouvant participer au repas des aînés.",
+    "note": "Le CCAS a proposé le colis gourmand à 55 personnes. La distribution a eu lieu le 8 décembre 2025, en partie à domicile. Le bulletin ne précise pas combien de colis ont été remis.",
+    "sources": [
+      {
+        "url": "https://casson.fr/fileadmin/Minisites/casson/Illustrations/Ville/MAG-JAN2026-LAFEUILLEdeCHENE_V3.pdf#page=6",
+        "title": "La Feuille de chêne, janvier 2026",
+        "publisher": "Commune de Casson",
+        "date": null,
+        "locator": "Page 6, actualités du CCAS. Le bilan distingue le repas du 6 décembre et la distribution du 8 décembre."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Fontenay-Saint-Père",
+    "code": "78246",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS de Fontenay-Saint-Père",
+    "title": "Colis gourmands de Noël des aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 70 ans ayant choisi le colis de Noël.",
+    "note": "Le CCAS a remis les paniers gourmands et les cartes de Noël le 19 décembre 2025. Le repas du 11 janvier 2026 constitue une opération distincte.",
+    "sources": [
+      {
+        "url": "https://www.fontenay-saint-pere.fr/wp-content/uploads/2026/01/Fontenay-Saint-Pere-BMO-55-SD.pdf#page=14",
+        "title": "Bulletin municipal n° 55, janvier 2026",
+        "publisher": "Commune de Fontenay-Saint-Père",
+        "date": null,
+        "locator": "Page 14, bilan du CCAS sur le repas et les colis de Noël des seniors."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Bainville-sur-Madon",
+    "code": "54043",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune de Bainville-sur-Madon",
+    "title": "Colis gourmands de décembre 2025 pour les aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de 70 ans et plus n’ayant pas participé à la sortie au cabaret.",
+    "note": "Les élus ont remis des colis gourmands en décembre 2025. Le bulletin ne précise ni la quantité distribuée ni le montant de la commande.",
+    "sources": [
+      {
+        "url": "https://www.bainvillesurmadon.com/wp-content/uploads/2026/03/Bulletin-Municipal-2026.pdf#page=33",
+        "title": "Bulletin municipal 2026 de Bainville-sur-Madon",
+        "publisher": "Commune de Bainville-sur-Madon",
+        "date": null,
+        "locator": "Page 33, remise des colis aux aînés qui n’ont pas participé à la sortie."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  },
+  {
+    "city": "Bonson",
+    "code": "42022",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Bonson",
+    "title": "Colis de Noël des seniors",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 333,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de Bonson (Loire).",
+    "note": "Les 15 et 16 décembre 2025, la commune a distribué 189 colis individuels et 144 colis pour deux personnes, soit 333 colis. Le bulletin mentionne aussi 24 colis livrés en EHPAD sans préciser s’ils sont inclus. Ils ne sont pas ajoutés au décompte.",
+    "sources": [
+      {
+        "url": "https://www.mairie-bonson.fr/wp-content/uploads/2026/04/Reduite-Vf-hors-calendrier-21-01-REVUE-MUNICIPALE-JANVIER-2026.pdf#page=18",
+        "title": "Revue municipale de Bonson, janvier 2026",
+        "publisher": "Commune de Bonson (Loire)",
+        "date": null,
+        "locator": "Page 18, bilan de la remise de Noël. Le texte détaille les deux formats et la photographie du colis ouvert montre les produits alimentaires."
+      }
+    ],
+    "canalRecherche": "publication-municipale"
+  }
+]
