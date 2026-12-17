@@ -1,0 +1,48 @@
+{
+  "name": "colis-visites",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-04-15",
+  "workers_dev": true,
+  "preview_urls": false,
+  "send_metrics": false,
+  "observability": {
+    "enabled": false,
+    "logs": {
+      "enabled": false,
+      "invocation_logs": false
+    },
+    "traces": {
+      "enabled": false
+    }
+  },
+  "d1_databases": [
+    {
+      "binding": "COMPTEUR",
+      "database_name": "colis-frequentation",
+      "database_id": "00000000-0000-0000-0000-000000000000"
+    }
+  ],
+  "ratelimits": [
+    {
+      "name": "ENTREES",
+      "namespace_id": "872021",
+      "simple": {
+        "limit": 300,
+        "period": 60
+      }
+    },
+    {
+      "name": "OUVERTURES",
+      "namespace_id": "872022",
+      "simple": {
+        "limit": 30,
+        "period": 60
+      }
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "15 23 * * *"
+    ]
+  }
+}
