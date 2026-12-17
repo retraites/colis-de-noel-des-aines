@@ -12,6 +12,7 @@ const choix = prefixe + "choix";
 const accueil = "index.html";
 const secours = "hors-ligne.html";
 const communs = [accueil, secours, "commune.html", "fiche.html", "marche.html",
+  "visuels/carte-mobile.webp", "visuels/carte-moyenne.webp", "visuels/carte-large.webp",
   "favicon.svg", "app.webmanifest", "pwa.js", "visuels/noel-mobile.avif", "visuels/noel-large.avif"];
 const ressources = new Set([...communs, ...modulesPublics]);
 const adresse = nom => new URL(nom, racine).href;

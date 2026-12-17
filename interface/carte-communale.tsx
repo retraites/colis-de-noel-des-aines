@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { Scan } from "lucide-react";
 import * as L from "leaflet";
 import { indexCommunes } from "../lib/carte-groupes.mjs";
+import { ciblePx, ecartGroupes, emplacement, espacement, margesCarte, stylesCarte, type Obstacle } from "../lib/carte-disposition.mjs";
 import { CommunesCarte } from "./communes-carte";
 import { nomsCarte } from "./noms-carte";
 import type { FeatureCollection } from "geojson";
@@ -88,23 +89,7 @@ function limitesDe(t: Surface) {
   const [s, o, n, e] = t.cadre;
   return L.latLngBounds([s, o], [n, e]);
 }
-
-const styles: Record<string, L.PathOptions> = {
-  voisin: { color: "#c5cabb", fillColor: "#e9e9de", weight: 1, fillOpacity: 1 },
-  territoire: {
-    color: "#abbba9",
-    fillColor: "#faf9eb",
-    weight: 1.25,
-    fillOpacity: 1,
-  },
-  limite: { color: "#c7cfbc", fill: false, weight: 0.9 },
-  eau: { color: "#a9c7cd", weight: 1.25, fill: false },
-};
-
-// La zone cliquable reste plus large que le cercle dessiné.
-const ciblePx = 32;
-const espacement = ciblePx + 3;
-type Obstacle = { gauche: number; haut: number; droite: number; bas: number };
+const styles: Record<string, L.PathOptions> = stylesCarte;
 
 // Réserver aussi les commandes flottantes et les losanges des territoires.
 // Le point géographique sert toujours au zoom et à l’ouverture de la fiche.
@@ -127,27 +112,8 @@ function obstacles(carte: L.Map) {
 }
 
 function positionLibre(p: L.Point, taille: L.Point, interdits: Obstacle[]) {
-  const marge = ciblePx / 2;
-  const x = Math.max(marge, Math.min(taille.x - marge, p.x));
-  const y = Math.max(marge, Math.min(taille.y - marge, p.y));
-  const libre = (x: number, y: number) => !interdits.some(r =>
-    x > r.gauche && x < r.droite && y > r.haut && y < r.bas);
-  if (libre(x, y)) return L.point(x, y);
-  // L’emplacement admissible le plus proche se trouve sur le bord d’un obstacle.
-  let distance = Infinity;
-  let resultat = L.point(x, y);
-  for (const a of [x, ...interdits.flatMap(r => [r.gauche, r.droite])]) {
-    if (a < marge || a > taille.x - marge) continue;
-    for (const b of [y, ...interdits.flatMap(r => [r.haut, r.bas])]) {
-      if (b < marge || b > taille.y - marge || !libre(a, b)) continue;
-      const d = (a - x) ** 2 + (b - y) ** 2;
-      if (d < distance) {
-        distance = d;
-        resultat = L.point(a, b);
-      }
-    }
-  }
-  return resultat;
+  const {x,y} = emplacement(p, taille, interdits);
+  return L.point(x,y);
 }
 
 function positionTerritoire(carte: L.Map, t: Surface, interdits: Obstacle[]) {
@@ -271,12 +237,14 @@ export function CarteCommunale({
   surfaces,
   annee,
   cadrerResultats,
+  surOuverture,
 }: {
   zone: string;
   points: PointCommune[];
   surfaces: Surface[];
   annee: string;
   cadrerResultats: boolean;
+  surOuverture?: () => void;
 }) {
   const conteneur = useRef<HTMLDivElement>(null);
   const [carte, setCarte] = useState<L.Map | null>(null);
@@ -339,10 +307,10 @@ export function CarteCommunale({
       else return;
     }
     if (!cadre.isValid()) return;
-    const mobile = carte.getSize().x <= 520;
+    const marges = margesCarte(carte.getSize().x, zone);
     carte.fitBounds(cadre, {
-      paddingTopLeft: [mobile ? 14 : 32, 24],
-      paddingBottomRight: [zone !== "metropole" ? 70 : mobile ? 42 : 54, 28],
+      paddingTopLeft: [marges.gauche, marges.haut],
+      paddingBottomRight: [marges.droite, marges.bas],
       maxZoom: zone === "metropole" ? 11 : 14, animate: false,
     });
     vueInitiale.current = true;
@@ -553,7 +521,7 @@ export function CarteCommunale({
           }
           return pos;
         },
-        separer ? 0 : taille.x < 520 ? ciblePx : carte.getZoom() < 6 ? 40 : espacement,
+        ecartGroupes(taille.x, carte.getZoom(), separer),
       );
       const visibles = new Set<string>();
       for (const g of groupes) {
@@ -612,6 +580,13 @@ export function CarteCommunale({
   useEffect(() => {
     if (carte) return navigationClavier(carte);
   }, [carte, points, surfaces, annee, emprise]);
+  useEffect(() => {
+    if (!surOuverture || !carte || etatFond !== "pret") return;
+    // Leaflet dessine le fond sur Canvas à la trame suivante. Conserver
+    // l’aperçu jusqu’après ce dessin, le cadrage et la pose des marqueurs.
+    let trame = requestAnimationFrame(() => { trame = requestAnimationFrame(surOuverture); });
+    return () => cancelAnimationFrame(trame);
+  }, [surOuverture, carte, etatFond, emprise]);
 
   return (
     <div className="atlas-frame">
@@ -645,6 +620,7 @@ export function CarteCommunale({
         <div className="atlas-status" role="alert">
           Fond de carte indisponible.{" "}
           <button onClick={() => setEssai(essai + 1)}>Réessayer</button>
+          {surOuverture && <button type="button" onClick={surOuverture}>Afficher les points seuls</button>}
         </div>
       )}
     </div>

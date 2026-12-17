@@ -1,16 +1,20 @@
 "use client";
-import { lazy, Suspense, useEffect, useMemo, useRef, useState } from "react";
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { ChevronDown, Globe } from "lucide-react";
 import centresJson from "../data/centres-campagnes.json";
 import { deptInfo, ficheLink, num } from "../lib/catalogue-format";
 import type { RecordBase } from "../lib/catalogue";
 import { classerCampagnes } from "../lib/carte-territoires.mjs";
 import { vuesCarte, zonesCarte, type VueCarte } from "../lib/carte-contours.mjs";
-import { chemin } from "../lib/chemins.mjs";
+import { autonome, chemin } from "../lib/chemins.mjs";
 import "./carte.css";
 
 const CarteCommunale = lazy(() => import("./carte-communale").then(
   module => ({ default: module.CarteCommunale }),
+  () => ({ default: () => <div className="atlas-frame">
+    <div className="atlas-loading" />
+    <div className="atlas-status" role="alert">Carte interactive indisponible. Vous pouvez consulter la liste.</div>
+  </div> }),
 ));
 
 const attente = (
@@ -48,6 +52,9 @@ export default function CarteCampagnes({
   const vue = vues.get(zone) ?? vide;
   const cadre = useRef<HTMLDivElement>(null);
   const [proche, initialiser] = useState(false);
+  const [ouverte, ouvrir] = useState(false);
+  const surOuverture = useCallback(() => ouvrir(true), []);
+  const apercu = autonome && !ouverte && zone === "metropole" && !cadrerResultats;
   useEffect(() => {
     if (proche || !cadre.current) return;
     if (typeof IntersectionObserver === "undefined") {
@@ -93,7 +100,7 @@ export default function CarteCampagnes({
               {total || (cadrerResultats ? "Aucun résultat pour ces filtres" : "Aucune campagne recensée")}
             </span>
           </div>
-          <div ref={cadre}>
+          <div ref={cadre} className={apercu ? "atlas-apercu" : undefined}>
             {proche ? (
               <Suspense fallback={attente}>
                 <CarteCommunale
@@ -103,9 +110,17 @@ export default function CarteCampagnes({
                   surfaces={vue.surfaces}
                   annee={annee}
                   cadrerResultats={cadrerResultats}
+                  surOuverture={apercu ? surOuverture : undefined}
                 />
               </Suspense>
             ) : attente}
+            {apercu && <picture>
+              <source media="(max-width: 520px)" srcSet={chemin("/visuels/carte-mobile.webp")} />
+              <source media="(max-width: 1040px)" srcSet={chemin("/visuels/carte-moyenne.webp")} />
+              <img src="/visuels/carte-large.webp" alt={"Aperçu de la carte des campagnes en métropole · " + total}
+                width="1584" height="864" fetchPriority="low" decoding="async" />
+            </picture>}
+            {apercu && <span className="atlas-activation" role="status">Activation de la carte…</span>}
           </div>
           <figcaption className="atlas-caption">
             <div className="atlas-legend" aria-label="Légende de la carte">
