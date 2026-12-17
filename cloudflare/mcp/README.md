@@ -28,7 +28,9 @@ const resultat = await proposerAvecReprises(client, pieceConfirmee, {
 });
 ```
 
-Le reçu `recue` confirme l’enregistrement. Une pièce en `attente_documentaire` attend une relecture automatique sur indices. Le statut `en_relecture` indique qu’un dossier individuel est ouvert. Pour un lien bloqué, Dot reçoit uniquement des indices normalisés et des références du registre public. La pièce initiale reste privée. L’issue peut être `a_recouper` si une vérification complémentaire est nécessaire ou `classee` pour un doublon confirmé. La réception et la relecture ne garantissent pas la publication. Ne pas renvoyer la même proposition.
+Le reçu `recue` confirme l’enregistrement. Une pièce en `attente_documentaire` attend une relecture automatique sur indices. Pour un lien bloqué, Dot reçoit uniquement des indices normalisés et des références du registre public. La pièce initiale reste privée. L’issue peut être `a_recouper` si une vérification complémentaire est nécessaire ou `classee` pour un doublon confirmé.
+
+Un dossier à recouper peut repasser en `en_relecture` pendant la recherche d’une autre preuve puis sa vérification indépendante. Il revient à `a_recouper` si un doute subsiste. Le statut `publiee` s’applique après confirmation de la publication. La réception et la relecture ne garantissent pas la publication. Ne pas renvoyer la même proposition.
 
 ## Exploitation
 
@@ -45,4 +47,4 @@ npx wrangler deploy --config wrangler.local.jsonc --keep-vars
 npx wrangler deploy --config mcp/wrangler.jsonc --keep-vars
 ```
 
-Appliquer les migrations additives `0017_attente_documentaire.sql` et `0018_relectures_documentaires.sql` avant la mise à jour du service privé et du robot de classement. Le contrôle en production peut se faire avec une recherche publique et une simulation de dépôt. En cas de retour en arrière, rétablir le robot avant les Workers et conserver les tables techniques.
+Appliquer les migrations additives `0017_attente_documentaire.sql`, `0018_relectures_documentaires.sql` et `0019_suivi_complements.sql` avant la mise à jour du service privé et du robot de classement. Le contrôle en production peut se faire avec une recherche publique et une simulation de dépôt. En cas de retour en arrière, rétablir le robot avant les Workers et conserver les tables techniques.

@@ -349,6 +349,140 @@ test("le reçu MCP distingue la décision documentaire des votes et de la public
   }
 });
 
+test("les compléments reprennent les anciens dossiers puis les suivants sans divulguer les pièces",async t=>{
+  const {creer,requete,suivi,signal,local,compter}=circuitDocumentaire(t);
+  t.mock.method(globalThis,"fetch",async()=>assert.fail("aucune pièce distante"));
+  const lire=async()=> (await requete("?complements=1")).json();
+  const precedent=creer(2024);
+  const anciens=[creer(),creer(),creer()];
+  const dossiers=[...anciens,precedent];
+  for(const [i,id] of dossiers.entries()){
+    assert.ok((await suivi(id,100+i)).ok);
+    assert.ok((await suivi(id,100+i,"a_recouper")).ok);
+  }
+  const attendus=dossiers.map((id,i)=>({id,issue:100+i,complement:"a_recouper",empreinte_source:null}));
+  assert.deepEqual(await lire(),{dossiers:attendus,total:4});
+  assert.deepEqual(await signal(),{travail:false});
+  assert.equal(compter("suivi_complements"),0);
+  const suite=creer(2026);
+  assert.ok((await suivi(suite,104)).ok);
+  assert.deepEqual(await lire(),{dossiers:attendus,total:4});
+  assert.ok((await suivi(suite,104,"a_recouper")).ok);
+  attendus.push({id:suite,issue:104,complement:"a_recouper",empreinte_source:null});
+  const hash=createHash("sha256").update("https://exemple.org/d%C3%A9lib%C3%A9ration-no%C3%ABl-aines.pdf?paiement=1").digest("hex");
+  const id=anciens[0];
+  const maj=complement=>requete("",{id,issue:100,complement});
+  assert.equal((await maj("seconde_lecture")).status,409);
+  assert.equal((await maj("publiee")).status,409);
+  for(const complement of ["a_recouper","recherche","a_recouper","recherche","seconde_lecture","a_recouper",
+      "recherche","seconde_lecture","publiee"]){
+    const r=await maj(complement);
+    assert.equal(r.status,200);
+    assert.deepEqual(await r.json(),{id,issue:100,complement});
+    const instant=local.prepare("SELECT modifie FROM suivi_complements WHERE proposition=?").get(id).modifie;
+    assert.equal((await maj(complement)).status,200);
+    assert.equal(local.prepare("SELECT modifie FROM suivi_complements WHERE proposition=?").get(id).modifie,instant);
+    if(complement==="recherche") assert.equal((await maj("publiee")).status,409);
+    if(complement==="seconde_lecture") assert.equal((await maj("recherche")).status,409);
+    if(complement==="publiee") attendus.shift();
+    else {
+      attendus[0].complement=complement;
+      attendus[0].empreinte_source=complement==="a_recouper" ? null : hash;
+    }
+    assert.deepEqual(await lire(),{dossiers:attendus,total:attendus.length});
+  }
+  for(const s of ["a_recouper","recherche","seconde_lecture"]) assert.equal((await maj(s)).status,409);
+  assert.equal(compter("suivi_complements"),1);
+  assert.equal(compter("journal_relecture"),0);
+  assert.equal(compter("file_edition"),0);
+  assert.equal(compter("correspondance_edition"),0);
+  assert.equal(local.prepare("SELECT COUNT(*) AS n FROM propositions WHERE etat='a_verifier'").get().n,5);
+  assert.equal(local.prepare("SELECT COUNT(*) AS n FROM relectures_documentaires WHERE statut='a_recouper'").get().n,5);
+  assert.equal(local.prepare("SELECT COUNT(*) AS n FROM file_automate WHERE issue=10").get().n,5);
+  assert.deepEqual(await signal(),{travail:false});
+});
+
+test("les compléments exigent le bon ticket et la clé privée, même après une décision concurrente",async t=>{
+  const {creer,requete,suivi,prive,local,compter}=circuitDocumentaire(t);
+  const id=creer(),autre=creer(),normal=creer(2025,25);
+  const corps={id,issue:15,complement:"recherche"};
+  const chemin="?complements=1";
+  const post=modif=>requete("",{...corps,...modif});
+  for(const suffixe of ["&complements=1","&signal=1","&suivi=1","&documentaire=1","&limite=1"])
+    assert.equal((await requete(chemin+suffixe)).status,400);
+  for(const entetes of [{Authorization:""},{Authorization:"Bearer "+prive.CLE_EDITION},{Origin:"https://site.test"}]){
+    const attendu=entetes.Origin?403:401;
+    assert.equal((await requete(chemin,null,entetes)).status,attendu);
+    assert.equal((await requete("",corps,entetes)).status,attendu);
+  }
+  for(const modif of [{issue:4},{issue:"15"},{complement:"valider"},{complement:"en_relecture"},{complement:null},
+      {complement:["recherche"]},{reessai:1},{documentaire:"a_recouper"},{attente_documentaire:true},{source:"lien"}])
+    assert.equal((await post(modif)).status,400);
+  assert.equal((await post({id:crypto.randomUUID()})).status,404);
+  assert.equal((await post({id:normal,issue:25})).status,409);
+  assert.equal((await post({})).status,409);
+  assert.ok((await suivi(id,15)).ok);
+  assert.ok((await suivi(autre,16)).ok);
+  assert.equal((await post({})).status,409);
+  assert.ok((await suivi(id,15,"a_recouper")).ok);
+  assert.ok((await suivi(autre,16,"classee")).ok);
+  for(const modif of [{issue:16},{id:autre},{id:autre,issue:16},{issue:10}])
+    assert.equal((await post(modif)).status,409);
+  assert.equal(compter("suivi_complements"),0);
+  assert.ok((await post({})).ok);
+  const ensemble=await Promise.all(["a_recouper","seconde_lecture"].map(complement=>post({complement})));
+  if(ensemble[0].ok) assert.equal(ensemble[1].status,409);
+  assert.deepEqual(await (await requete(chemin)).json(),{dossiers:[{id,issue:15,complement:"a_recouper",empreinte_source:null}],total:1});
+  local.prepare("INSERT INTO retraits_edition VALUES(?,NULL,?)").run(id,Date.now());
+  assert.equal((await post({})).status,409);
+  assert.equal((await post({complement:"a_recouper"})).status,409);
+  assert.deepEqual(await (await requete(chemin)).json(),{dossiers:[],total:0});
+});
+
+test("aucun complément sur une édition, une pièce minimisée ou après décision éditoriale",async t=>{
+  const {creer,requete,suivi,local}=circuitDocumentaire(t);
+  const ids=Array.from({length:5},()=>creer());
+  for(const [i,id] of ids.entries()){
+    await suivi(id,20+i);
+    await suivi(id,20+i,"a_recouper");
+    assert.ok((await requete("",{id,issue:20+i,complement:"recherche"})).ok);
+  }
+  const ref=crypto.randomUUID();
+  local.prepare("INSERT INTO file_edition(ref,empreinte,code,annee,fiche,centimes,taxe,source,page,cree) VALUES(?,?,?,?,?,?,?,?,?,?)")
+    .run(ref,secret(),"62193",2025,"exemple",2400,"TTC","https://exemple.org/bilan.pdf",1,1);
+  local.prepare("INSERT INTO correspondance_edition VALUES(?,?)").run(ids[0],ref);
+  local.prepare("UPDATE propositions SET minimise=? WHERE id=?").run(Date.now(),ids[1]);
+  for(const [i,etat] of ["retenue","classee","integree"].entries())
+    local.prepare("UPDATE propositions SET etat=? WHERE id=?").run(etat,ids[i+2]);
+  for(const [i,id] of ids.entries())
+    assert.equal((await requete("",{id,issue:20+i,complement:"seconde_lecture"})).status,409);
+  assert.deepEqual(await (await requete("?complements=1")).json(),{dossiers:[],total:0});
+});
+
+test("le suivi MCP résume les compléments sans divulguer de ticket ni déclencher une publication",async t=>{
+  const {outil,local,requete,suivi,compter}=circuitDocumentaire(t);
+  const {cle_suivi}=await outil("proposer_preuve",exemple);
+  const etat=()=>outil("suivre_proposition",{cle_suivi});
+  const {id}=local.prepare("SELECT id FROM propositions").get();
+  await requete("",{id,issue:10,attente_documentaire:true});
+  await suivi(id,22);
+  await suivi(id,22,"a_recouper");
+  assert.deepEqual(await etat(),{statut:"a_recouper"});
+  for(const [complement,statut] of [["recherche","en_relecture"],["a_recouper","a_recouper"],
+      ["recherche","en_relecture"],["seconde_lecture","en_relecture"],["publiee","publiee"]]){
+    assert.ok((await requete("",{id,issue:22,complement})).ok);
+    assert.deepEqual(await etat(),{statut});
+  }
+  assert.equal(compter("file_edition"),0);
+  assert.equal(compter("journal_relecture"),0);
+  local.prepare("INSERT INTO retraits_edition VALUES(?,NULL,?)").run(id,Date.now());
+  assert.deepEqual(await etat(),{statut:"a_recouper"});
+  for(const [vote,statut] of [["retenue","retenue"],["classee","classee"],["integree","publiee"]]){
+    local.prepare("UPDATE propositions SET etat=? WHERE id=?").run(vote,id);
+    assert.deepEqual(await etat(),{statut});
+  }
+});
+
 test("Limites actives et aucune ouverture des liens proposés",async t=>{
   const {env,prive,compter}=contexte(t);
   t.mock.method(globalThis,"fetch",async()=>{throw Error("Sortie réseau inattendue")});
