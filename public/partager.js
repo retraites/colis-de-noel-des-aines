@@ -8,8 +8,13 @@ export function sujet(href, fiche, meta = {}) {
   const origine = new URL(".", href);
   const page = new URL(href).pathname.split("/").pop();
   const url = new URL("./" + (page || ""), origine);
-  if (page === "commune.html" && /^(?:\d{5}|2[AB]\d{3}|(?:CIAS|EPCI|CD|CT)-[0-9A-Z]{2,12})$/.test(fiche?.code)) {
-    url.searchParams.set("code", fiche.code);
+  if ((page === "commune.html" || page === "commune-"+fiche?.code+".html") && /^(?:\d{5}|2[AB]\d{3}|(?:CIAS|EPCI|CD|CT)-[0-9A-Z]{2,12})$/.test(fiche?.code)) {
+    if (/^(?:\d{5}|2[AB]\d{3})$/.test(fiche.code) && fiche.actuelle && (!fiche.annee || String(fiche.annee)==="2025")) {
+      url.pathname=origine.pathname+"commune-"+fiche.code+".html";
+    } else {
+      url.pathname=origine.pathname+"commune.html";
+      url.searchParams.set("code", fiche.code);
+    }
     if (/^20\d\d$/.test(fiche.annee)) url.searchParams.set("annee", fiche.annee);
   } else if (["fiche.html","marche.html"].includes(page) && fiche?.id && /^[a-zA-Z0-9_-]{1,250}$/.test(fiche.id)) {
     url.searchParams.set("id", fiche.id);
@@ -61,10 +66,11 @@ function ouvrir(d) {
     '<button class="diff-legende">Copier la légende</button></div>' +
     '<textarea aria-label="Texte à copier" readonly hidden></textarea><p class="diff-etat" role="status"></p>' +
     '<div class="diff-liens"></div>' +
-    '<section><h3>Instagram, TikTok et stories</h3>' +
-    '<p>Choisissez un format, puis enregistrez l’image ou partagez-la avec une appli. Ajoutez le lien dans votre publication.</p>' +
+    '<section><h3>Visuels et code QR</h3>' +
+    '<p>Pour Instagram ou TikTok, ajoutez le lien à votre publication. Pour une affiche, choisissez le code QR.</p>' +
     '<div class="diff-ligne"><button data-format="story" aria-pressed="false">Story · 9∶16</button>' +
-    '<button data-format="carte" aria-pressed="false">Carte · paysage</button></div>' +
+    '<button data-format="carte" aria-pressed="false">Carte · paysage</button>' +
+    '<button data-format="qr" aria-pressed="false">Code QR</button></div>' +
     '<p role="status" class="diff-image-etat"></p><div class="diff-sortie" hidden><img alt=""><div><a class="fort">Enregistrer le PNG</a>' +
     '<button hidden>Partager l’image</button></div></div></section></div>';
   const el = s => boite.querySelector(s);
@@ -125,15 +131,18 @@ function ouvrir(d) {
       b.disabled = true;
     }
     try {
-      const {creerVisuel} = await import("./visuel-partage.mjs");
-      const blob = await creerVisuel(d, format);
+      const qr = format === "qr";
+      const blob = qr ? await (await import("./qr-partage.js")).creerQR(d.adresse)
+        : await (await import("./visuel-partage.mjs")).creerVisuel(d, format);
       if (generation !== tour || !boite.open) return;
       image.src = blobURL = URL.createObjectURL(blob);
-      image.alt = "Aperçu du visuel pour " + d.titre;
+      sortie.classList.toggle("diff-qr", qr);
+      image.alt = (qr ? "Code QR pour " : "Aperçu du visuel pour ") + d.titre;
       const fichier = el(".diff-sortie a");
       fichier.href = blobURL;
       fichier.download = "colis-noel-" + format + ".png";
-      attente.textContent = format === "story" ? "Format vertical · 1 080 × 1 920 px" : "Format paysage · 1 200 × 630 px";
+      attente.textContent = qr ? "Ce code QR ouvre " + d.adresse
+        : format === "story" ? "Format vertical · 1 080 × 1 920 px" : "Format paysage · 1 200 × 630 px";
       sortie.hidden = false;
       if (navigator.share && navigator.canShare && typeof File === "function") {
         const files = [new File([blob], fichier.download, {type:"image/png"})];

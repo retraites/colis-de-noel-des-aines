@@ -47,7 +47,87 @@ function lireDemande(d: Demande): Demande {
   };
 }
 
-export default function DemandesConfidentialite({ requete }: { requete: Requete }) {
+type Bilan = { enAttente: number; ancienneteJours: number | null };
+
+// Afficher les seuls agrégats avant toute ouverture de la correspondance.
+export function RappelConfidentialite({ requete, revision }: { requete: Requete; revision: number }) {
+  const [bilan, afficher] = useState<Bilan | null>(null);
+  const [indisponible, signaler] = useState(false);
+  const [actif, activer] = useState(false);
+  const [refus, expliquer] = useState(false);
+  const dernier = useRef(0);
+  const notification = useRef<Notification | null>(null);
+  const compatible = typeof Notification !== "undefined" && typeof Notification.requestPermission === "function";
+
+  useEffect(() => {
+    let present = true, occupe = false;
+    async function lire() {
+      if (occupe) return;
+      occupe = true;
+      try {
+        const b = await requete<Bilan>("/api/droits/resume");
+        if (!present) return;
+        if (!Number.isSafeInteger(b.enAttente) || b.enAttente < 0 ||
+            (b.enAttente === 0 ? b.ancienneteJours !== null :
+              b.ancienneteJours === null || !Number.isSafeInteger(b.ancienneteJours) || b.ancienneteJours < 0))
+          throw Error();
+        afficher(b); signaler(false);
+      } catch {
+        if (present) { afficher(null); signaler(true); }
+      } finally { occupe = false; }
+    }
+    void lire();
+    const timer = window.setInterval(() => { if (!document.hidden || actif) void lire(); }, 15 * 60_000);
+    function auRetour() { if (!document.hidden) void lire(); }
+    document.addEventListener("visibilitychange", auRetour);
+    return () => {
+      present = false;
+      window.clearInterval(timer);
+      document.removeEventListener("visibilitychange", auRetour);
+    };
+  }, [requete, revision, actif]);
+
+  useEffect(() => () => { notification.current?.close(); }, []);
+  useEffect(() => {
+    if (!actif || !bilan?.enAttente) notification.current?.close();
+    if (!actif || !bilan) return;
+    if (bilan.enAttente > dernier.current) {
+      try {
+        notification.current?.close();
+        notification.current = new Notification("Rappel du collectif", {
+          body: "Consultez votre espace d’administration.", tag: "rappel-collectif", silent: true,
+        });
+      } catch { activer(false); expliquer(true); }
+    }
+    dernier.current = bilan.enAttente;
+  }, [actif, bilan]);
+
+  async function basculer() {
+    if (actif) { activer(false); dernier.current = 0; return; }
+    try {
+      const autorisation = await Notification.requestPermission();
+      activer(autorisation === "granted"); expliquer(autorisation !== "granted");
+    } catch { expliquer(true); }
+  }
+  const age = bilan?.ancienneteJours;
+  return <section className="panel rel-bloc" aria-label="Suivi de confidentialité">
+    <div className="rel-ligne">
+      <span role="status" aria-atomic="true">
+        {!bilan ? (indisponible ? "Suivi de confidentialité indisponible." : "Vérification des demandes…") :
+          bilan.enAttente === 0 ? "Aucune demande de confidentialité en attente." :
+          <><strong>{bilan.enAttente} demande{bilan.enAttente > 1 ? "s" : ""} de confidentialité en attente</strong>
+            {" · "}{age === 0 ? "depuis moins de 24 h" : "la plus ancienne depuis " + age + (age === 1 ? " jour" : " jours")}</>}
+      </span>
+      {compatible && <button type="button" className="btn light" aria-pressed={actif} onClick={basculer}>
+        {actif ? "Désactiver les rappels locaux" : "Activer les rappels locaux"}
+      </button>}
+    </div>
+    {compatible && <small>{refus ? "Notifications indisponibles. Le compteur reste visible ici." :
+      "Rappel facultatif sur cet appareil, sans détail, uniquement pendant cette session. Vérification toutes les 15 minutes."}</small>}
+  </section>;
+}
+
+export default function DemandesConfidentialite({ requete, actualiser }: { requete: Requete; actualiser: () => void }) {
   const [liste, definirListe] = useState<Demande[]>([]);
   const [id, choisir] = useState("");
   const [brouillon, saisir] = useState("");
@@ -74,6 +154,7 @@ export default function DemandesConfidentialite({ requete }: { requete: Requete 
         if (!actif.current) return;
         if (recu.ok !== true) throw Error();
         transmis = true;
+        actualiser();
         saisir("");
         definirListe([]);
         annoncer("Réponse transmise. La personne peut la consulter pendant 90 jours avec son code privé.");
@@ -82,6 +163,7 @@ export default function DemandesConfidentialite({ requete }: { requete: Requete 
       if (!actif.current) return;
       if (!Array.isArray(demandes) || demandes.length > 50) throw Error();
       const lignes = demandes.map(lireDemande);
+      if (!envoi && cible) actualiser();
       if (new Set(lignes.map(d => d.id)).size !== lignes.length) throw Error();
       const choix = lignes.find(d => d.id === cible) ?? lignes[0];
       if (!choix || choix.id !== cible || choix.reponse !== null) saisir("");

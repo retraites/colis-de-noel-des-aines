@@ -24,6 +24,7 @@ async function edition(t) {
     "index.html":"Accueil", "commune.html":"Commune", "fiche.html":"Campagne", "marche.html":"Marché",
     "visuels/noel-mobile.avif":"mobile", "visuels/noel-large.avif":"bureau",
     "partager.js":"partager", "visuel-partage.mjs":"visuel", "partage.css":"styles",
+    "qr-partage.js":"qr", "visuels/qr-accueil.png":"affiche",
     "visuels/panier.webp":"panier", "visuels/houx.svg":"houx",
     "visuels/neige.svg":"neige", "visuels/village.svg":"village",
   };
@@ -190,7 +191,7 @@ test("Les actions privées, jetons, recherches libres, autres sites et autres pr
   }
   assert.equal(app.requetes.length, debut);
   assert.ok(await app.requete("assets/public-123.js"));
-  const partage = ["partager.js", "partage.css", "visuel-partage.mjs"];
+  const partage = ["partager.js", "partage.css", "visuel-partage.mjs", "qr-partage.js", "visuels/qr-accueil.png"];
   await Promise.all(partage.map(chemin => app.requete(chemin)));
   app.enLigne = false;
   for (const chemin of partage) assert.equal(await (await app.requete(chemin)).text(), chemin);

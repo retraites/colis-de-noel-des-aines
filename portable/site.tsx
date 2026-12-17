@@ -16,6 +16,8 @@ async function contenu(page: string, query: URLSearchParams, apercu?:Apercu) {
     </main>;
   }
   switch (page) {
+    case "charte": return (await import("./charte")).default();
+    case "kit": return (await import("./kit")).default();
     case "confidentialite": return (await import("./confidentialite")).default();
     case "missions": {
       const {default:Missions} = await import("./missions");

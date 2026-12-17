@@ -23,7 +23,9 @@
     "supercluster": "8.0.1"
   },
   "devDependencies": {
+    "@napi-rs/canvas": "0.1.80",
     "postcss": "8.5.23",
+    "qrcode": "1.5.4",
     "vite": "8.0.13"
   }
 }

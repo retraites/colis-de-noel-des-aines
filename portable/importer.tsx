@@ -2,6 +2,7 @@ import { useRef, useState, type ChangeEvent } from "react";
 import { Check, Download, FileUp, Send } from "lucide-react";
 import { telechargerJSON } from "../lib/chemins.mts";
 import { sansCoordonnees, urlPublique } from "../lib/source-publique.mts";
+import { lieuDuLotValide } from "../lib/liens-contribution.mts";
 import { adressePourDoublon, anneeAdmise, panierDeNoelDocumente, publicDocumente } from "../lib/contribution-ia.mts";
 import "./importer.css";
 
@@ -54,8 +55,8 @@ function lireLigne(raw: unknown, deja: Set<string>, lot: Set<string>): Ligne {
   }
   if (!valide || Object.entries(x).some(([k, v]) => !autorises.includes(k) ||
     (typeof v !== "string" && !(k === "annee" && Number.isInteger(v))))) return erreur("Champ inconnu ou format non accepté. Vérifiez le modèle.");
-  if (!fiche.commune || fiche.commune.length > 180 || !/^(?:\d{5}|2[AB]\d{3})$/.test(fiche.code_insee))
-    return erreur("Vérifiez la commune et son code INSEE à cinq caractères.");
+  if (!fiche.commune || fiche.commune.length > 180 || !lieuDuLotValide(fiche))
+    return erreur("Vérifiez le code INSEE de la commune ou, pour un département, la fiche et son année sans code communal.");
   if (!/^\d{4}$/.test(String(fiche.annee)) || !anneeAdmise(Number(fiche.annee))) return erreur("Année attendue entre 2004 et l’année en cours.");
   if (!fiche.source) return erreur("Lien HTTPS public absent ou invalide. Les liens privés sont exclus.");
   if (fiche.organisme.length > 220 || fiche.observations.length < 10 || (fiche.fiche?.length || 0) > 300)
@@ -154,7 +155,9 @@ export function Importer({ depot }: { depot: string }) {
         <summary>Voir le modèle JSON</summary>
         <pre>{exemple}</pre>
         <p>Les champs facultatifs <code>fiche</code> et <code>mission</code> acceptent l’identifiant fourni par le collectif.
-          Gardez les codes INSEE entre guillemets, y compris les zéros initiaux.</p>
+          Gardez les codes INSEE entre guillemets, y compris les zéros initiaux.
+          Pour un département, indiquez le nom du département dans <code>commune</code>, renseignez
+          la <code>fiche</code> et laissez <code>code_insee</code> vide.</p>
       </details>
       <label>Ouvrir un fichier JSON (UTF-8, 512 Kio maximum)
         <input type="file" className="field" accept=".json,application/json" onChange={ouvrir} disabled={lecture || occupe}/>

@@ -3,6 +3,7 @@ from datetime import datetime, timezone
 from http.client import HTTPSConnection
 import json
 import os
+from pathlib import Path
 import re
 import secrets
 import subprocess
@@ -79,6 +80,38 @@ def _marqueur(site, fichier, sha):
         connexion.close()
 
 
+def _catalogue(site, fichier, attendu):
+    """Seuls les deux hôtes de publication sont admissibles, sans en-tête d'accès."""
+    controle = "?controle=" + secrets.token_hex(8)
+    connexion = HTTPSConnection(site, timeout=15)
+    try:
+        connexion.request("GET", RACINES[site] + fichier + controle,
+                           headers={"Cache-Control": "no-cache", "Accept": "application/json",
+                                    "Accept-Encoding": "identity"})
+        rep = connexion.getresponse()
+        if site == ANCIEN_SITE and bascule(rep, fichier, controle):
+            return _catalogue(SITE, fichier, attendu)
+        if rep.status == 404:
+            return False
+        if rep.status != 200:
+            raise RuntimeError(f"Catalogue indisponible (HTTP {rep.status}).")
+        # Le build recopie ces JSON à l'identique. Limiter la lecture, y
+        # compris en cas de réponse HTML ou d'absence de Content-Length.
+        return rep.read(len(attendu) + 1) == attendu
+    finally:
+        connexion.close()
+
+
+def donnees_conformes():
+    site = site_actif()
+    public = Path(__file__).resolve().parents[1] / "public"
+    for fichier in ("donnees/campagnes.json", "donnees/paiements.json"):
+        if not _catalogue(site, fichier, (public / fichier).read_bytes()):
+            print("::warning::Le fichier " + fichier + " ne correspond pas à la révision de référence.")
+            return False
+    return True
+
+
 def verifier(sha, maintenant):
     if not re.fullmatch("[0-9a-f]{40}", sha):
         raise ValueError("Révision invalide.")
@@ -88,8 +121,8 @@ def verifier(sha, maintenant):
     for essai in range(3):
         if essai:
             time.sleep(8)
-        if lire(sha):
-            return "Version publique conforme à main · " + sha
+        if lire(sha) and donnees_conformes():
+            return "Version publique, campagnes et paiements conformes à main · " + sha
     historique = api(f"actions/workflows/pages.yml/runs?branch=main&head_sha={sha}&per_page=100")
     runs = historique["workflow_runs"]
     if historique["total_count"] != len(runs):
@@ -112,11 +145,15 @@ def verifier(sha, maintenant):
         raise RuntimeError("Aucune publication réussie. Vérifier les tests du registre.")
     subprocess.run(["gh", "workflow", "run", "pages.yml", "--repo", DEPOT, "--ref", "main",
                     "-f", "reprise_coherence=oui"], check=True, timeout=25)
-    return "Version absente après trois lectures. Republication demandée · " + sha
+    return "Version absente ou données divergentes après trois lectures. Republication demandée · " + sha
 
 
 if __name__ == "__main__":
     if (os.getenv("GITHUB_REPOSITORY") != DEPOT or os.getenv("GITHUB_REF") != "refs/heads/main"
             or os.getenv("GITHUB_EVENT_NAME") not in {"schedule", "workflow_dispatch"}):
         raise SystemExit("Contexte incorrect.")
-    print(verifier(os.environ["GITHUB_SHA"], datetime.now(timezone.utc)))
+    try:
+        print(verifier(os.environ["GITHUB_SHA"], datetime.now(timezone.utc)))
+    except Exception:
+        print("::error title=Cohérence de la publication::Vérifier le déploiement, les campagnes et les paiements sur GitHub Pages.")
+        raise

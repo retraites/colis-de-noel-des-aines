@@ -100,7 +100,8 @@ class PublicationMarches(unittest.TestCase):
                           "data/territoires-valides/*.json", "data/rectifications-validees/*.json", "data/marches-a-relire.json",
                           "public/donnees/sites-mairies/*.json", "public/donnees/source-sites-mairies.json",
                           "public/donnees/population-65-plus*", "public/donnees/pistes-scdl-2025.json",
-                          "public/donnees/contexte-ccas-2025.json"})
+                          "public/donnees/contexte-ccas-2025.json"} -
+                         {"public/donnees/campagnes.json", "public/donnees/paiements.json"})
         self.assertIn("push:\n    branches: [main]\n  pull_request:", workflow)
         for action in ("marches.yml","paiements.yml","territoires.yml","pages.yml","sources.yml","rectifications.yml"):
             s = (mv.ROOT / ".github/workflows" / action).read_text(encoding="utf-8")

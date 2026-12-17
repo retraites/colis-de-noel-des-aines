@@ -27,6 +27,7 @@ export async function preparerPWA(sortie) {
   const noms = lecteur.split("export function contenuValide")[0].replace("export function", "function");
   if (!noms.includes("function fichierFragment") || noms.includes("export ")) throw Error("Lecteur de dossiers invalide");
   const partage = ["partager.js", "partage.css", "visuel-partage.mjs",
+    "qr-partage.js", "visuels/qr-accueil.png",
     "visuels/panier.webp", "visuels/houx.svg", "visuels/neige.svg", "visuels/village.svg"];
   const modules = [...ressources(JSON.parse(manifeste)), "donnees/communes.json", ...partage,
     "fonts/dm-sans.woff2", "fonts/dm-serif.woff2", "fonts/dm-serif-italic.woff2"];
