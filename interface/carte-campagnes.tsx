@@ -118,7 +118,7 @@ export default function CarteCampagnes({
                 <i className="atlas-dot autre" />
                 Remise à établir
               </span>
-              {vue.points.length > 1 && <span>
+              {vue.points.length > 8 && <span>
                 <i className="atlas-group-key">4</i>Communes regroupées
               </span>}
               </>}
@@ -127,8 +127,8 @@ export default function CarteCampagnes({
               )}
             </div>
             <p>{total ? <>
-              {vue.points.length > 1 && "Sélectionnez un nombre pour voir les communes du groupe, ou un point pour ouvrir ses fiches. "}
-              {vue.points.length === 1 && "Sélectionnez le point pour voir les fiches de la commune. "}
+              {vue.points.length > 8 && "Sélectionnez un nombre pour voir les communes du groupe, ou un point pour ouvrir ses fiches. "}
+              {vue.points.length > 0 && vue.points.length <= 8 && "Sélectionnez un point pour voir les fiches de la commune. "}
               {vue.surfaces.length > 0 && "Le losange violet donne accès aux campagnes du territoire. "}
               Au clavier, déplacez-vous entre les repères avec les flèches et ouvrez-les avec Entrée.
             </> : "Cette carte ne comporte aucune fiche pour la sélection en cours. Cela ne signifie pas qu’il n’y a pas eu de distribution."}</p>
