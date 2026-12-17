@@ -24,6 +24,9 @@ const attente = (
 );
 
 const centres: Record<string, number[]> = centresJson;
+// React doit retrouver la même référence à chaque rendu, sinon il remplace
+// les boutons autonomes pendant que le fond vectoriel est encore en transit.
+const contenuDirect = Object.freeze({ __html: "" });
 const vide: VueCarte = { points: [], surfaces: [] };
 const nomZone = (code: string) =>
   code === "metropole" ? "France métropolitaine" :
@@ -53,7 +56,14 @@ export default function CarteCampagnes({
   const cadre = useRef<HTMLDivElement>(null);
   const [proche, initialiser] = useState(false);
   const [ouverte, ouvrir] = useState(false);
-  const surOuverture = useCallback(() => ouvrir(true), []);
+  const surOuverture = useCallback(() => {
+    const direct = cadre.current?.querySelector(".atlas-direct");
+    // Un doigt posé sur un repère doit le retrouver au relâchement, même
+    // si le fond et les marqueurs Leaflet finissent de charger entre-temps.
+    if (direct?.hasAttribute("data-appui") || direct?.querySelector(":focus-visible")) {
+      direct.addEventListener("atlas-libre", () => ouvrir(true), { once: true });
+    } else ouvrir(true);
+  }, []);
   const apercu = autonome && !ouverte && zone === "metropole" && !cadrerResultats;
   useEffect(() => {
     if (proche || !cadre.current) return;
@@ -114,6 +124,9 @@ export default function CarteCampagnes({
                 />
               </Suspense>
             ) : attente}
+            {/* Le générateur insère les boutons autonomes avant la première image.
+                Cette zone est laissée intacte pendant l’hydratation du registre. */}
+            {apercu && <div className="atlas-direct" suppressHydrationWarning dangerouslySetInnerHTML={contenuDirect} />}
             {apercu && <picture>
               <source media="(max-width: 520px)" srcSet={chemin("/visuels/carte-mobile.webp")} />
               <source media="(max-width: 1040px)" srcSet={chemin("/visuels/carte-moyenne.webp")} />

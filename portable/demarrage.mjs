@@ -96,7 +96,7 @@ function recherche(){
 }
 async function demarrer(){
  if(page==="index")document.addEventListener("pointerdown",event=>{
-   if(event.target.closest?.(".atlas-apercu"))document.documentElement.setAttribute("data-carte-demandee","");
+   if(event.target.closest?.(".atlas-apercu")&&!event.target.closest(".atlas-direct"))document.documentElement.setAttribute("data-carte-demandee","");
  },{passive:true});
  let suivis=false;
  try{suivis=!!localStorage.getItem("panier-public:alertes:v1:"+new URL("./",location.href).pathname)}catch{}
@@ -151,8 +151,8 @@ async function demarrer(){
     zone.addEventListener("pointerenter",charger,{once:true});
     // Conserver une commande actionnée avant l’arrivée du catalogue.
     function memoriser(event){
-      const bouton=event.target.closest("button");if(!bouton||bouton.disabled)return;
-      const indice=Array.from(zone.querySelectorAll("button")).indexOf(bouton);
+      const bouton=event.target.closest("button");if(!bouton||bouton.disabled||bouton.closest(".atlas-direct"))return;
+      const indice=Array.from(zone.querySelectorAll("button:not(.atlas-direct button)")).indexOf(bouton);
       if(indice<0)return;
       const support=zone.parentElement;
       support.dataset.commande=String(indice);

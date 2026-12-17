@@ -8,6 +8,8 @@ import { indexCommunes } from "../lib/carte-groupes.mts";
 import { etiquettes } from "../lib/carte-libelles.mts";
 import { ecartGroupes, emplacement, espacement, margesCarte, stylesCarte } from "../lib/carte-disposition.mts";
 import { filtresAvances, registreInitial } from "../lib/navigation-registre.mts";
+import { normaliserRecherche } from "../lib/recherche.mts";
+import { activerPoints } from "./points-directs.mjs";
 
 // La réserve latérale du fond laisse l’écran rogner les pays voisins, sans
 // étirer la carte ni couper de communes selon les proportions du conteneur.
@@ -101,8 +103,8 @@ function tracer(ctx, geo, projeter, style) {
   ctx.stroke();
 }
 
-function dessiner(vue, fond, villes, taille) {
-  const {projeter, zoom, groupes, territoires} = disposer(vue, fond, taille);
+function dessiner(vue, fond, villes, taille, plan) {
+  const {projeter, zoom, groupes, territoires} = plan;
   const {x, y, largeur} = taille;
   const densite = taille.nom === "mobile" ? 2 : 1.5;
   const canvas = createCanvas(largeur * densite, y * densite);
@@ -181,11 +183,55 @@ function dessiner(vue, fond, villes, taille) {
   return canvas.encode("webp", 82);
 }
 
+// Une seule ligne par commune pour les trois cadrages. Le numéro de groupe
+// désigne exactement la pastille dessinée, même si les dimensions changent.
+export function indexApercus(vue, plans, departements) {
+  const ordre = new Intl.Collator("fr",{sensitivity:"base"});
+  const villes = [...vue.points].sort((a,b) => ordre.compare(a.nom,b.nom) || a.code.localeCompare(b.code));
+  const index = new Map(villes.map(p => [p.code, [p.code, p.nom, +p.remise]]));
+  const fiches = {};
+  const archives = {};
+  const extraire = p => { fiches[p.code] = p.fiches.map(f => [f.year,f.id,f.title]); };
+  for (const p of villes) {
+    const autres = p.fiches.filter(f => f.code && f.code !== p.code);
+    if (autres.length) archives[p.code] = autres.map(f => [f.code,f.city,f.year]);
+  }
+  const zones = vue.surfaces.map(s => {
+    extraire(s);
+    return [s.code,s.nom,s.type];
+  });
+  const cadres = plans.map(({groupes, territoires}, i) => {
+    const {x,y,largeur} = formats[i];
+    const position = ({pos}) => [pos.x-x/2, pos.y-y/2];
+    groupes.forEach((g,n) => {
+      if (g.nombre === 1) extraire(g.villes[0]);
+      for (const p of g.villes) {
+        const ligne = index.get(p.code);
+        if (ligne?.length !== i+3) throw Error("Commune en double dans l’aperçu");
+        ligne.push(n);
+      }
+    });
+    if (villes.some(p=>index.get(p.code).length !== i+4)) throw Error("Groupe absent de l’aperçu");
+    return {largeur, hauteur:y, groupes:groupes.map(position), territoires:territoires.map(position)};
+  });
+  const depts = Object.fromEntries(villes.map(p=>[p.code.slice(0,2), departements[p.dept]?.[0] || p.dept]));
+  return {communes:[...index.values()], cadres, zones, fiches, archives, depts};
+}
+
+export function scriptPoints(donnees) {
+  // Les noms et les titres sont des données. Ils ne doivent jamais pouvoir
+  // terminer le script ou insérer du balisage dans la page.
+  const index = JSON.stringify(donnees).replaceAll("<","\\u003c");
+  return '<script>(' + activerPoints.toString() + ')(document.currentScript.parentElement,' +
+    index + ',' + normaliserRecherche.toString() + ')</script>';
+}
+
 export async function genererApercus(sortie) {
   const json = async chemin => JSON.parse(await readFile(new URL(chemin, import.meta.url)));
-  const [campagnes, centres, fond, villes] = await Promise.all([
+  const [campagnes, centres, fond, villes, departements] = await Promise.all([
     json("../public/donnees/campagnes.json"), json("../data/centres-campagnes.json"),
     json("../public/donnees/carte/metropole.geojson"), json(new URL("donnees/carte/reperes-metropole.json",sortie)),
+    json("../data/departements.json"),
   ]);
   const {tab, vues} = registreInitial(0);
   const {f, affichage} = vues.campagnes;
@@ -199,11 +245,13 @@ export async function genererApercus(sortie) {
     if (!GlobalFonts.registerFromPath(fileURLToPath(police), alias)) throw Error("Police du fond absente");
   }
   await mkdir(new URL("visuels/",sortie),{recursive:true});
-  await Promise.all(formats.map(async format => {
-    const webp = await dessiner(vue, fond, villes, format);
+  const plans = formats.map(format=>disposer(vue, fond, format));
+  await Promise.all(formats.map(async (format,i) => {
+    const webp = await dessiner(vue, fond, villes, format, plans[i]);
     await writeFile(new URL("visuels/carte-"+format.nom+".webp", sortie), webp);
   }));
   const annees = [...new Set(campagnes.map(c=>String(c.year)))].filter(a=>/^\d{4}$/.test(a));
-  return '<script>if(location.search && (' + masqueApercu.toString() + ')(location.search,' +
+  const garde = '<script>if(location.search && (' + masqueApercu.toString() + ')(location.search,' +
     JSON.stringify(annees) + '))document.documentElement.setAttribute("data-criteres","")</script>';
+  return {garde, points:scriptPoints(indexApercus(vue, plans, departements))};
 }
