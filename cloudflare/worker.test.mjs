@@ -561,7 +561,7 @@ test("la réservation et les propositions indépendantes coexistent sans publica
 // File du robot. Les identifiants et les clés n’existent qu’en mémoire dans ce test.
 const nouvelle = {commune:"Brunoy",source:"https://mairie.example.org/sans-date.pdf"};
 function activer({local,env}) {
-  for (const nom of ["0005_automate","0015_reessais","0017_attente_documentaire","0018_relectures_documentaires"])
+  for (const nom of ["0005_automate","0015_reessais","0017_attente_documentaire","0018_relectures_documentaires","0019_suivi_complements"])
     local.exec(readFileSync(new URL("migrations/"+nom+".sql",import.meta.url),"utf8"));
   env.CLE_AUTOMATE=randomBytes(32).toString("hex");
 }

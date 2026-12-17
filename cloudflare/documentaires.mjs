@@ -2,13 +2,64 @@ import { empreinte } from "./reservations.mjs";
 
 // Les pièces du ticket collectif restent en D1, y compris les liens que le
 // lecteur isolé n'a pas admis. Une relecture ne constitue jamais une édition.
-const eligible = " FROM file_automate f JOIN tickets_documentaires t ON t.issue=f.issue "+
-  "JOIN propositions p ON p.id=f.proposition WHERE p.etat='a_verifier' AND p.minimise IS NULL "+
+const dossiers = " FROM file_automate f JOIN tickets_documentaires t ON t.issue=f.issue "+
+  "JOIN propositions p ON p.id=f.proposition ";
+const actif = "WHERE p.etat='a_verifier' AND p.minimise IS NULL "+
   "AND NOT EXISTS (SELECT 1 FROM correspondance_edition c WHERE c.proposition=p.id) "+
   "AND NOT EXISTS (SELECT 1 FROM retraits_edition r WHERE r.proposition=p.id)";
+const eligible = dossiers+actif;
 const disponible = eligible+
   " AND NOT EXISTS (SELECT 1 FROM relectures_documentaires d WHERE d.proposition=p.id)";
 export const signalDocumentaire = "EXISTS (SELECT 1"+disponible+" LIMIT 1)";
+
+// Le classement existant consulte le suivi. Aucune nouvelle activation du
+// signal à chaque passage pour un dossier dont la recherche a déjà eu lieu.
+const recherche = dossiers+"JOIN relectures_documentaires d ON d.proposition=f.proposition "+
+  "LEFT JOIN suivi_complements s ON s.proposition=d.proposition "+
+  actif+" AND d.statut='a_recouper'";
+
+export async function aRecouper(db) {
+  const [lot] = await db.batch([db.prepare(
+    "SELECT d.proposition AS id,d.issue,COALESCE(s.statut,'a_recouper') AS complement,"+
+    "CASE WHEN s.statut IN ('recherche','seconde_lecture') THEN p.source END AS a_comparer"+
+    recherche+" AND (s.statut IS NULL OR s.statut<>'publiee') "+
+    "ORDER BY (p.annee=2025) DESC,f.cree,d.issue"
+  )]);
+  // Le robot peut exclure la pièce initiale sans jamais en recevoir l'adresse.
+  const dossiers=[];
+  for (const {id,issue,complement,a_comparer} of lot.results) {
+    const empreinte_source=a_comparer===null ? null : await empreinte(a_comparer.split("#",1)[0]);
+    dossiers.push({id,issue,complement,empreinte_source});
+  }
+  return {dossiers,total:dossiers.length};
+}
+
+// L'état vide désigne le premier passage. La confirmation de publication
+// suppose la seconde lecture et le contrôle du registre par le robot privé.
+const depuis = new Map([
+  ["recherche",["","a_recouper"]],
+  ["a_recouper",["","recherche","seconde_lecture"]],
+  ["seconde_lecture",["recherche"]],
+  ["publiee",["seconde_lecture"]]
+]);
+export const complementValide = statut => depuis.has(statut);
+
+export async function enregistrerComplement(db,{id,issue,complement}) {
+  const precedents = depuis.get(complement);
+  const lien = recherche+" AND d.proposition=? AND d.issue=?";
+  // Refuser toute action tardive sur une pièce retirée ou déjà arbitrée.
+  // La décision de relecture, le ticket et les votes restent inchangés.
+  const [,lecture] = await db.batch([
+    db.prepare("INSERT INTO suivi_complements(proposition,statut,modifie) "+
+      "SELECT d.proposition,?,?"+lien+" AND COALESCE(s.statut,'') IN ("+
+      precedents.map(()=>"?").join(",")+") "+
+      "ON CONFLICT(proposition) DO UPDATE SET statut=excluded.statut,modifie=excluded.modifie")
+      .bind(complement,Date.now(),id,issue,...precedents),
+    db.prepare("SELECT EXISTS(SELECT 1"+lien+" AND s.statut=?) AS confirme "+
+      "FROM file_automate WHERE proposition=?").bind(id,issue,complement,id)
+  ]);
+  return lecture.results[0];
+}
 
 // Cet alphabet fermé ne décrit que des indices, jamais des faits établis.
 const lexique = [

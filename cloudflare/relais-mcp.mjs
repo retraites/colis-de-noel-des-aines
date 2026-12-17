@@ -48,10 +48,12 @@ async function suivre(db, cle) {
   if (!cleValide(cle)) return inconnu;
   const [lecture] = await db.batch([db.prepare(
     "SELECT p.etat, f.issue IS NOT NULL AS transmis, t.issue IS NOT NULL AS documentaire, "+
-    "d.statut AS relecture, e.statut AS edition FROM propositions p "+
+    "d.statut AS relecture, e.statut AS edition, s.statut AS complement FROM propositions p "+
     "LEFT JOIN file_automate f ON f.proposition=p.id "+
     "LEFT JOIN tickets_documentaires t ON t.issue=f.issue "+
     "LEFT JOIN relectures_documentaires d ON d.proposition=f.proposition "+
+    "LEFT JOIN suivi_complements s ON s.proposition=d.proposition AND d.statut='a_recouper' "+
+    "AND NOT EXISTS (SELECT 1 FROM retraits_edition r WHERE r.proposition=p.id) "+
     "LEFT JOIN correspondance_edition c ON c.proposition=p.id "+
     "LEFT JOIN file_edition e ON e.ref=c.ref WHERE p.id=? AND p.cree>? AND p.minimise IS NULL")
     .bind(await identifiant(cle),Date.now()-90*24*heure)]);
@@ -61,6 +63,8 @@ async function suivre(db, cle) {
     : r.etat==="classee" ? "classee"
     : r.edition==="conflit" ? "a_recouper"
     : r.etat==="retenue" || r.edition==="attente" ? "retenue"
+    : r.complement==="publiee" ? "publiee"
+    : r.complement==="recherche" || r.complement==="seconde_lecture" ? "en_relecture"
     : r.documentaire ? (r.relecture ?? "attente_documentaire") : r.transmis ? "en_relecture" : "recue";
   return {statut};
 }

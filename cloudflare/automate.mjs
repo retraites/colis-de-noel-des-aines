@@ -1,4 +1,4 @@
-import { aRelire, enregistrerRelecture, signalDocumentaire } from "./documentaires.mjs";
+import { aRelire, enregistrerRelecture, signalDocumentaire, aRecouper, complementValide, enregistrerComplement } from "./documentaires.mjs";
 
 // Ce point de terminaison n'est jamais utilisé dans le navigateur. Les nouvelles
 // propositions sont inscrites dans la file dans la transaction du dépôt.
@@ -41,6 +41,8 @@ export function demande(texte) {
 }
 
 async function liste(db, params) {
+  if (params.get("complements")==="1" && params.size===1)
+    return json(await aRecouper(db));
   if (params.get("documentaire")==="1" && params.size===1)
     return json(await aRelire(db,demande));
   if (params.get("signal")==="1" && params.size===1) {
@@ -111,13 +113,22 @@ async function reporter(db,p) {
 
 async function accuser(db, p) {
   const documentaire=p && Object.hasOwn(p,"documentaire");
+  const complement=p && Object.hasOwn(p,"complement");
+  const champ=complement ? "complement" : documentaire ? "documentaire" : "attente_documentaire";
   if (!p || typeof p!=="object" || typeof p.id!=="string" ||
       !/^[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$/.test(p.id) ||
       !Number.isSafeInteger(p.issue) || p.issue<1 ||
       (documentaire && (p.issue<=4 || !["en_relecture","a_recouper","classee"].includes(p.documentaire))) ||
       (Object.hasOwn(p,"attente_documentaire") && (p.attente_documentaire!==true || p.issue<=4)) ||
-      Object.keys(p).some(k=>k!=="id" && k!=="issue" && k!==(documentaire?"documentaire":"attente_documentaire"))) {
+      (complement && (p.issue<=4 || !complementValide(p.complement))) ||
+      Object.keys(p).some(k=>k!=="id" && k!=="issue" && k!==champ)) {
     return echec(400,"Identifiant ou numéro de suivi invalide.");
+  }
+  if (complement) {
+    const ligne=await enregistrerComplement(db,p);
+    if (!ligne) return echec(404,"Dossier absent de la file.");
+    if (ligne.confirme!==1) return echec(409,"Ce complément ne correspond pas au dossier ou à son état.");
+    return json({id:p.id,issue:p.issue,complement:p.complement});
   }
   if (documentaire) {
     const ligne=await enregistrerRelecture(db,p);
@@ -163,7 +174,10 @@ export async function automate(request,env,lire) {
     if (!(await env.LECTURES.limit({key:"automate"})).success) return echec(429,"Réessayez plus tard.");
     if (request.method==="HEAD") {
       // Vérifier le schéma sans renvoyer ni même sélectionner un dossier.
-      await env.DB.batch([env.DB.prepare("SELECT proposition,issue,prise_en_charge,cree,reessais,reprendre_apres FROM file_automate LIMIT 0")]);
+      await env.DB.batch([
+        env.DB.prepare("SELECT proposition,issue,prise_en_charge,cree,reessais,reprendre_apres FROM file_automate LIMIT 0"),
+        env.DB.prepare("SELECT proposition,statut,modifie FROM suivi_complements LIMIT 0")
+      ]);
       return new Response(null,{status:204,headers});
     }
     if (request.method==="GET") return await liste(env.DB,url.searchParams);
