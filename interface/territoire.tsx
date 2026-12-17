@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 import {
   amountNames,
+  contexteMarche,
   deptInfo,
   euros,
   fieldLabel,
@@ -217,7 +218,7 @@ export function Territoire({
                         <small>
                           {fieldLabel(m.stage, marketStages)}
                           {m.amount != null
-                            ? " · " + euros(m.amount) + " " + (m.tax || "")
+                            ? " · " + euros(m.amount) + " " + (m.tax || "fiscalité non précisée") + " · " + contexteMarche(m)
                             : ""}
                         </small>
                       </div>

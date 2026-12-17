@@ -62,6 +62,10 @@ export const marketStages: Record<string, string> = {
   consultation: "Consultation",
   execution: "Exécution",
 };
+// La date de publication du marché ne détermine pas sa durée ni l’année du paiement.
+export function contexteMarche(m: Market) {
+  return [m.amountKind || "Montant publié", m.period].filter(Boolean).join(" · ");
+}
 export const familyNames: Record<string, string> = {
   festif: "Colis de Noël",
   "festif-solidaire": "Colis de Noël solidaires",

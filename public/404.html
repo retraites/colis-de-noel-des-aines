@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <title>Page introuvable · Les colis de Noël des aînés</title>
+  <link rel="icon" href="/favicon.svg">
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100svh;display:grid;place-items:center;background:#f8f6ea;color:#193e35;font:1.0625rem/1.55 system-ui,sans-serif}
+    main{max-width:37rem;width:100%;padding:clamp(1.25rem,5vw,3rem)}
+    img{display:block;margin-bottom:1.25rem}
+    h1{margin:.5rem 0;font:700 clamp(2rem,7vw,3rem)/1.1 Georgia,serif;letter-spacing:-.03em}
+    strong{color:#982637}
+    form{margin:2rem 0 1.5rem;display:flex;flex-wrap:wrap;gap:.55rem}
+    label{width:100%;font-weight:650}
+    input,button{padding:.75rem 1rem;font:inherit;border:1px solid #386052;border-radius:.5rem}
+    input{flex:2 1 14rem;min-width:0;background:#fff;color:inherit}
+    button{flex:1;background:#095240;color:white;font-weight:650;cursor:pointer}
+    a{color:#075443;text-underline-offset:.2em}
+    :focus-visible{outline:3px solid #982637;outline-offset:3px}
+  </style>
+</head>
+<body>
+  <main>
+    <img alt="" src="/favicon.svg" width="56" height="56">
+    <strong>Les colis de Noël des aînés</strong>
+    <h1>Page introuvable</h1>
+    <p>Cette adresse ne mène à aucune page du registre. Vous pouvez retrouver une commune en tapant son nom ou son code postal.</p>
+    <form method="get" role="search" action="/seniors.html#recherche">
+      <label for="commune">Commune, code postal ou code Insee</label>
+      <input id="commune" type="search" name="q" placeholder="Par exemple, Limoges" maxlength="100" required>
+      <input type="hidden" name="saisie" value="1">
+      <button type="submit">Rechercher</button>
+    </form>
+    <a href="/#registre">Parcourir le registre des campagnes</a>
+  </main>
+</body>
+</html>

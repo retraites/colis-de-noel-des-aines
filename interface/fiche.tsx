@@ -33,6 +33,7 @@ import {
   where,
 } from "../lib/catalogue-format";
 import type { Campaign, Market, RecordBase } from "../lib/catalogue";
+import { donneesPartage, volumePartage } from "../lib/partage.mjs";
 import { Partage } from "./partage";
 import { ActionsCommune } from "./alertes";
 import { panierSenior } from "../lib/seniors.mjs";
@@ -67,6 +68,8 @@ export function Fiche({
   const href = r.code ? townLink(r.code) : null;
   const ratio = market ? null : depenseParHabitant65(c);
   const reglements = market ? paiements.marche(m) : [];
+  const partage = { record: donneesPartage(r), statut, market };
+  const volume = market ? null : volumePartage(partage.record, num);
   return (
     <main className="wrap sub-main" id="contenu">
       <div className="crumbs">
@@ -86,7 +89,9 @@ export function Fiche({
           </h1>
           <p className="record-title">{r.title}</p>
         </div>
-        <div data-partage={JSON.stringify({record:{id:r.id,city:r.city,year:r.year,title:r.title,q:r.q,amount:r.amount,amountKind:r.amountKind,tax:r.tax,org:r.org,sources:[{publisher:r.sources[0]?.publisher}]},statut,market})}><Partage record={r} statut={statut} market={market} /></div>
+        <div data-partage={JSON.stringify(partage)}>
+          <Partage {...partage} />
+        </div>
       </div>
       <div className="chips">
         <span>
@@ -124,13 +129,9 @@ export function Fiche({
               ) : (
                 <>
                   {fact(
-                    r.q == null
-                      ? "À documenter"
-                      : num(r.q) + (c.approx ? "*" : ""),
+                    volume?.valeur ?? "À documenter",
                     "Nombre de paniers",
-                    r.q == null
-                      ? "Volume à documenter"
-                      : detail + (c.approx ? " · borne ou arrondi" : ""),
+                    volume ? detail + volume.precision : "Volume à documenter",
                   )}
                   {fact(
                     r.amount == null ? "À documenter" : euros(r.amount),
