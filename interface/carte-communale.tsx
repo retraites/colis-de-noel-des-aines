@@ -3,7 +3,9 @@ import { chemin } from "../lib/chemins.mjs";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Scan } from "lucide-react";
 import * as L from "leaflet";
-import Supercluster from "supercluster";
+import { indexCommunes } from "../lib/carte-groupes.mjs";
+import { CommunesCarte } from "./communes-carte";
+import { nomsCarte } from "./noms-carte";
 import type { FeatureCollection } from "geojson";
 import {
   deptInfo,
@@ -13,31 +15,13 @@ import {
   stageNames,
 } from "../lib/catalogue-format";
 import type { PointCommune } from "../lib/carte-territoires.mjs";
-import type { Surface } from "../lib/carte-contours.mjs";
+import { cadreDuFond, type Surface } from "../lib/carte-contours.mjs";
 import { pageCommune } from "../lib/couverture";
 import "leaflet/dist/leaflet.css";
 
 const cadreMetropole: L.LatLngBoundsExpression = [
   [41.3, -5.15],
   [51.1, 9.56],
-];
-const reperes: [number, number, string, string][] = [
-  [50.3, -1.6, "La Manche", "mer"],
-  [45.55, -3.6, "Golfe de Gascogne", "mer"],
-  [42.25, 5.0, "Mer Méditerranée", "mer"],
-  [41.75, -0.75, "Espagne", "pays"],
-  [45.0, 9.75, "Italie", "pays"],
-  [46.73, 8.32, "Suisse", "pays"],
-  [49.25, 9.48, "Allemagne", "pays"],
-  [50.78, 4.77, "Belgique", "pays"],
-  [48.86, 2.35, "Paris", "ville"],
-  [45.76, 4.84, "Lyon", "ville"],
-  [44.84, -0.58, "Bordeaux", "ville"],
-  [47.22, -1.55, "Nantes", "ville"],
-  [43.6, 1.44, "Toulouse", "ville"],
-  [43.3, 5.37, "Marseille", "ville"],
-  [48.58, 7.75, "Strasbourg", "ville"],
-  [50.63, 3.06, "Lille", "ville"],
 ];
 
 function element<K extends keyof HTMLElementTagNameMap>(tag: K, texte: string) {
@@ -117,8 +101,9 @@ const styles: Record<string, L.PathOptions> = {
   eau: { color: "#a9c7cd", weight: 1.25, fill: false },
 };
 
-const ciblePx = 48;
-const espacement = ciblePx + 2;
+// La zone cliquable reste plus large que le cercle dessiné.
+const ciblePx = 32;
+const espacement = ciblePx + 3;
 type Obstacle = { gauche: number; haut: number; droite: number; bas: number };
 
 // Réserver aussi les commandes flottantes et les losanges des territoires.
@@ -127,7 +112,7 @@ function obstacles(carte: L.Map) {
   const cadre = carte.getContainer();
   const origine = cadre.getBoundingClientRect();
   const commandes = cadre.parentElement!.querySelectorAll(
-    ".leaflet-control-zoom, .atlas-recentrer, .atlas-encart",
+    ".leaflet-control-zoom, .atlas-recentrer, .leaflet-control-scale",
   );
   return Array.from(commandes, el => {
     const rect = el.getBoundingClientRect();
@@ -279,16 +264,12 @@ export function CarteCommunale({
   zone,
   points,
   surfaces,
-  cible,
-  encart,
   annee,
   cadrerResultats,
 }: {
   zone: string;
   points: PointCommune[];
   surfaces: Surface[];
-  cible: { lieu: Surface } | null;
-  encart: React.ReactNode;
   annee: string;
   cadrerResultats: boolean;
 }) {
@@ -307,7 +288,7 @@ export function CarteCommunale({
       scrollWheelZoom: false,
       minZoom: 3,
       maxZoom: 14,
-      zoomSnap: 0.25,
+      zoomSnap: 0.1,
       zoomDelta: 1,
       zoomAnimation: false,
       markerZoomAnimation: false,
@@ -335,20 +316,84 @@ export function CarteCommunale({
     };
   }, []);
 
+  const [emprise, setEmprise] = useState<L.LatLngBounds | null>(null);
+  const [liste, montrer] = useState<{ points: PointCommune[]; clavier: boolean } | null>(null);
+  const vueInitiale = useRef(true);
+
   const recadrer = useCallback(() => {
     if (!carte) return;
     carte.closePopup();
+    montrer(null);
     const cadre = L.latLngBounds(points.map((p): [number, number] => [p.lat, p.lon]));
     for (const t of surfaces) cadre.extend(limitesDe(t));
-    if (zone === "metropole" && !cadrerResultats && points.length) cadre.extend(cadreMetropole);
+    // Une seule commune documentée ne doit pas faire disparaître le reste
+    // d'un archipel. La métropole conserve le zoom sur les résultats filtrés.
+    if (zone !== "metropole" || !cadrerResultats) {
+      if (emprise) cadre.extend(emprise);
+      else if (zone === "metropole") cadre.extend(cadreMetropole);
+      else return;
+    }
     if (!cadre.isValid()) return;
+    const mobile = carte.getSize().x <= 520;
     carte.fitBounds(cadre, {
-      padding: [30, 30],
-      maxZoom: points.length === 1 && !surfaces.length ? 10 : 11,
-      animate: false,
+      paddingTopLeft: [mobile ? 14 : 32, 24],
+      paddingBottomRight: [zone !== "metropole" ? 70 : mobile ? 42 : 54, 28],
+      maxZoom: zone === "metropole" ? 11 : 14, animate: false,
     });
-  }, [carte, zone, points, surfaces, cadrerResultats]);
+    vueInitiale.current = true;
+  }, [carte, zone, points, surfaces, cadrerResultats, emprise]);
   useEffect(recadrer, [recadrer]);
+  useEffect(() => {
+    if (!carte) return;
+    function deplacer() { vueInitiale.current = false; }
+    function ajuster() { if (vueInitiale.current) recadrer(); }
+    function masquer() { montrer(null); }
+    carte.on("dragstart zoomstart", deplacer).on("resize", ajuster)
+      .on("popupopen click", masquer);
+    return () => {
+      carte.off("dragstart zoomstart", deplacer).off("resize", ajuster)
+        .off("popupopen click", masquer);
+    };
+  }, [carte, recadrer]);
+
+  useEffect(() => {
+    if (!carte) return;
+    return nomsCarte(carte, zone, points);
+  }, [carte, zone, points]);
+
+  useEffect(() => {
+    if (!carte || !liste) return;
+    const panneau = conteneur.current?.parentElement?.querySelector(".atlas-communes");
+    const petit = window.matchMedia("(max-width: 700px)").matches;
+    if (petit) panneau?.scrollIntoView({ block: "nearest", behavior: "instant" });
+    carte.closePopup();
+    const cadre = L.latLngBounds(liste.points.map((p): [number, number] => [p.lat, p.lon]));
+    vueInitiale.current = false;
+    carte.fitBounds(cadre, {
+      paddingTopLeft: [petit ? 20 : 292, 34],
+      paddingBottomRight: [75, 38],
+      maxZoom: Math.max(carte.getZoom(), 12), animate: false,
+    });
+  }, [carte, liste]);
+
+  function fermerListe() {
+    montrer(null);
+    conteneur.current?.focus({ preventScroll: true });
+  }
+  function situer(p: PointCommune) {
+    if (!carte) return;
+    fermerListe();
+    if (window.matchMedia("(max-width: 700px)").matches) {
+      conteneur.current?.scrollIntoView({ block: "center", behavior: "instant" });
+    }
+    const position: L.LatLngTuple = [p.lat, p.lon];
+    carte.setView(position, Math.max(12, carte.getZoom()), { animate: false });
+    const popup = L.popup({
+      maxWidth: Math.min(290, carte.getSize().x - 70), minWidth: 165,
+      maxHeight: Math.min(195, carte.getSize().y - 95), offset: [0,-5],
+    }).setLatLng(position).setContent(ficheCommune(p, annee)).openOn(carte);
+    popup.getElement()?.querySelector<HTMLElement>(".atlas-dossier")?.focus({ preventScroll: true });
+  }
 
   useEffect(() => {
     if (!carte) return;
@@ -356,7 +401,7 @@ export function CarteCommunale({
     const fond = L.layerGroup().addTo(carte);
     const details = L.layerGroup();
     const ajuster = () => {
-      if (carte.getZoom() >= 7) details.addTo(fond);
+      if (zone !== "metropole" || carte.getZoom() >= 6) details.addTo(fond);
       else fond.removeLayer(details);
     };
     setEtatFond("chargement");
@@ -367,38 +412,30 @@ export function CarteCommunale({
         if (annulation.signal.aborted) return;
         for (const f of geo.features) {
           const nature = f.properties?.nature;
-          L.geoJSON(f, { style: styles[nature], interactive: false }).addTo(
+          L.geoJSON(f, { style: styles[nature], smoothFactor: zone === "978" ? 0 : 1, interactive: false }).addTo(
             nature === "limite" ? details : fond,
           );
         }
-        if (zone === "metropole") {
-          for (const [lat, lon, texte, genre] of reperes) {
-            const icon = L.divIcon({
-              className: "atlas-label " + genre,
-              html: element("span", texte),
-              iconSize: [0, 0],
-            });
-            L.marker([lat, lon], {
-              icon,
-              interactive: false,
-              keyboard: false,
-              pane: "shadowPane",
-            }).addTo(genre === "ville" ? details : fond);
-          }
+        const emprise = cadreDuFond(geo, zone);
+        if (emprise) {
+          const [s, o, n, e] = emprise;
+          setEmprise(L.latLngBounds([s, o], [n, e]));
         }
         if (geo.bbox) {
           const [w, s, e, n] = geo.bbox;
           const limites = L.latLngBounds([s, w], [n, e]);
           carte.setMaxBounds(limites);
-          carte.setMinZoom(
-            Math.min(carte.getZoom(), carte.getBoundsZoom(limites, true)),
-          );
+          // Laisser assez de recul pour tout revoir après un filtre ou une rotation.
+          carte.setMinZoom(Math.max(2, carte.getBoundsZoom(limites) - 0.5));
         }
         ajuster();
         setEtatFond("pret");
       })
       .catch(() => {
-        if (!annulation.signal.aborted) setEtatFond("erreur");
+        if (annulation.signal.aborted) return;
+        // Même sans le fond, laisser accéder aux points et aux surfaces du registre.
+        setEmprise(L.latLngBounds([]));
+        setEtatFond("erreur");
       });
     carte.on("zoomend", ajuster);
     return () => {
@@ -428,7 +465,7 @@ export function CarteCommunale({
       const nom = t.nom + " · " + num(t.fiches.length) +
         (t.fiches.length === 1 ? " campagne" : " campagnes");
       const zoneGeo = L.geoJSON(t.geo, {
-        pane: "campagnes-territoriales",
+        pane: "campagnes-territoriales", smoothFactor: zone === "978" ? 0 : 1,
         style: {
           renderer: rendu, color: "#633993", weight: 2, opacity: 0.95,
           fillColor: "#9560cf", fillOpacity: 0.26, className: "atlas-perimetre",
@@ -449,9 +486,9 @@ export function CarteCommunale({
         if (!carte) return;
         carte.closePopup();
         const largeur = carte.getSize().x;
-        carte.fitBounds(limitesDe(t), {
-          paddingTopLeft: [28, 114], paddingBottomRight: [46, 26],
-          maxZoom: 11, animate: false,
+        carte.fitBounds(zone === "978" && emprise ? emprise : limitesDe(t), {
+          paddingTopLeft: [24, 114], paddingBottomRight: [68, 26],
+          maxZoom: zone === "978" ? 13 : 11, animate: false,
         });
         const popup = L.popup({
           minWidth: Math.min(185, largeur - 78),
@@ -466,11 +503,6 @@ export function CarteCommunale({
       zoneGeo.bindTooltip(element("span", nom), { sticky: true }).on("click", ouvrir);
       repere.bindTooltip(element("span", nom), { direction: "top", offset: [0, -8] })
         .on("click", ouvrir);
-      if (t === cible?.lieu) {
-        carte.getContainer().scrollIntoView({ block: "center", behavior: "instant" });
-        bouton?.focus({ preventScroll: true });
-        ouvrir();
-      }
     }
     placer();
     carte.on("moveend resize", placer);
@@ -479,63 +511,28 @@ export function CarteCommunale({
       couche.remove();
       rendu.remove();
     };
-  }, [carte, surfaces, cible, annee]);
+  }, [carte, surfaces, emprise, annee, zone]);
 
   useEffect(() => {
     if (!carte || !points.length) return;
-    const lieux = new Map(points.map((p) => [p.code, p]));
-    const index = new Supercluster<{ code: string }>({
-      // Leaflet projette une tuile sur 256 pixels. Les paires comptent aussi.
-      extent: 256, radius: espacement, minPoints: 2, maxZoom: 13,
-    });
-    index.load(points.map(p => ({
-      type: "Feature",
-      geometry: { type: "Point", coordinates: [p.lon, p.lat] },
-      properties: { code: p.code },
-    })));
+    const index = indexCommunes(points);
     const marques = new Map<string, L.Marker>();
     function afficher() {
       if (!carte) return;
       const taille = carte.getSize();
       const cadre = carte.getBounds();
-      const zoom = Math.floor(carte.getZoom());
       const interdits = obstacles(carte);
       for (const t of surfaces) positionTerritoire(carte, t, interdits);
-      const candidats = index.getClusters(
-        [cadre.getWest(), cadre.getSouth(), cadre.getEast(), cadre.getNorth()], zoom,
+      const groupes = index.groupes(
+        [cadre.getWest(), cadre.getSouth(), cadre.getEast(), cadre.getNorth()], carte.getZoom(),
+        (lat,lon) => positionLibre(carte.latLngToContainerPoint([lat,lon]), taille, interdits),
+        taille.x < 520 ? ciblePx : carte.getZoom() < 6 ? 40 : espacement,
       );
-      type Groupe = {
-        cle: string; pos: L.Point; point: L.LatLng; nombre: number;
-        expansion: number; communes: PointCommune[];
-      };
-      // Deux centroïdes voisins peuvent se recouvrir après la projection,
-      // même si le rayon de regroupement est suffisant. Les réunir sur écran.
-      const groupes: Groupe[] = [];
-      for (const f of candidats) {
-        const [lon, lat] = f.geometry.coordinates;
-        const point = L.latLng(lat, lon);
-        const pos = positionLibre(carte.latLngToContainerPoint(point), taille, interdits);
-        const prop = f.properties;
-        const groupe = "cluster" in prop && prop.cluster;
-        const cle = groupe ? "g" + prop.cluster_id : prop.code;
-        const voisin = groupes.find(g =>
-          Math.abs(g.pos.x - pos.x) < espacement && Math.abs(g.pos.y - pos.y) < espacement);
-        const courant: Groupe = voisin ?? {
-          cle: "", pos, point, nombre: 0, communes: [],
-          expansion: groupe ? index.getClusterExpansionZoom(prop.cluster_id) : zoom + 1,
-        };
-        if (voisin) courant.expansion = zoom + 1;
-        courant.cle += "/" + cle;
-        courant.nombre += groupe ? prop.point_count : 1;
-        if (!groupe) courant.communes.push(lieux.get(prop.code)!);
-        if (!voisin) groupes.push(courant);
-      }
       const visibles = new Set<string>();
       for (const g of groupes) {
         const groupe = g.nombre > 1;
-        const zoomer = groupe && zoom < carte.getMaxZoom();
-        const p = g.communes[0];
-        const cle = (zoomer ? "z" : "f") + g.cle;
+        const p = g.villes[0];
+        const cle = g.cle;
         visibles.add(cle);
         const position = carte.containerPointToLatLng(g.pos);
         const existante = marques.get(cle);
@@ -543,8 +540,7 @@ export function CarteCommunale({
           if (!existante.getLatLng().equals(position)) existante.setLatLng(position);
           continue;
         }
-        const titre = groupe
-          ? (zoomer ? "Agrandir le groupe de " : "Consulter les fiches de ") + num(g.nombre) + " communes"
+        const titre = groupe ? "Voir les " + num(g.nombre) + " communes du groupe"
           : p.nom + " · " + (p.remise ? "Remise attestée" : "Remise à établir");
         const signe = element("span", groupe ? num(g.nombre) : "");
         signe.className = groupe ? "atlas-cluster" : "atlas-dot " + (p.remise ? "remise" : "autre");
@@ -553,25 +549,17 @@ export function CarteCommunale({
           title: titre, riseOnHover: true, autoPanOnFocus: false,
         }).addTo(carte);
         marque.getElement()?.setAttribute("aria-label", titre);
-        if (zoomer) {
-          marque.on("click", () => {
-            carte.closePopup();
-            carte.setView(g.point, g.expansion, { animate: false });
-            carte.getContainer().focus({ preventScroll: true });
+        if (groupe) {
+          marque.on("click", e => {
+            montrer({ points: index.membres(g), clavier: e.originalEvent?.detail === 0 });
           });
         } else {
           marque.getElement()?.setAttribute("aria-haspopup", "dialog");
-          if (!groupe) marque.bindTooltip(element("span", p.nom), {
+          marque.bindTooltip(element("span", p.nom), {
             direction: "top", offset: [0, -6],
           });
-          // À l’échelle maximale, des points confondus restent tous consultables.
-          marque.bindPopup(() => {
-            if (!groupe) return ficheCommune(p, annee);
-            const liste = element("section", "");
-            for (const commune of g.communes) liste.appendChild(ficheCommune(commune, annee));
-            return liste;
-          }, {
-            maxWidth: Math.min(290, carte.getSize().x - 64),
+          marque.bindPopup(() => ficheCommune(p, annee), {
+            maxWidth: Math.min(290, carte.getSize().x - 70),
             minWidth: 165, maxHeight: 195, autoPanPadding: [16, 16],
             closeButton: true, offset: [0, -3],
           });
@@ -595,7 +583,7 @@ export function CarteCommunale({
 
   useEffect(() => {
     if (carte) return navigationClavier(carte);
-  }, [carte, points, surfaces, annee, cible]);
+  }, [carte, points, surfaces, annee, emprise]);
 
   return (
     <div className="atlas-frame">
@@ -605,7 +593,10 @@ export function CarteCommunale({
         role="region"
         aria-label="Carte interactive des communes et territoires"
       />
-      {encart}
+      {liste && (
+        <CommunesCarte points={liste.points} annee={annee} clavier={liste.clavier}
+          situer={situer} fermer={fermerListe} />
+      )}
       {carte && (
         <button
           className="atlas-recentrer"
