@@ -14,6 +14,14 @@ export function donneesPartage(r: Campaign | Market) {
 
 export type FichePartage = ReturnType<typeof donneesPartage>;
 
+// Construire le lien à partir de la fiche consultée. Les éventuels paramètres
+// ajoutés au lien d’arrivée restent dans le navigateur du lecteur.
+export function adressePartage(href: string, id: string, autonome: boolean) {
+  const source = new URL(href);
+  const chemin = source.origin + source.pathname;
+  return autonome ? chemin + "?id=" + encodeURIComponent(id) : chemin;
+}
+
 export function volumePartage(r: FichePartage, num: (n: number) => string) {
   if (r.q == null) return null;
   const nombre = num(r.q);

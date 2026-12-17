@@ -1,6 +1,17 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { donneesPartage, volumePartage } from "../lib/partage.mts";
+import { adressePartage, donneesPartage, volumePartage } from "../lib/partage.mts";
+
+test("Le lien partagé conserve le dossier, sans paramètres ajoutés ni fragment", () => {
+  for (const page of ["marche", "fiche"]) {
+    const chemin = "https://exemple.invalid/registre/" + page + ".html";
+    const entree = chemin + "?utm_source=lettre&id=test&note=personnelle&id=autre#prive";
+    assert.equal(adressePartage(entree,"test",true), chemin + "?id=test");
+    assert.equal(adressePartage(entree,"a&b",true), chemin + "?id=a%26b");
+  }
+  assert.equal(adressePartage("https://exemple.invalid/fiche/a?autre=1#test","a",false),
+    "https://exemple.invalid/fiche/a");
+});
 
 const num = new Intl.NumberFormat("fr-FR").format;
 const fiche = {

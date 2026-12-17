@@ -761,9 +761,10 @@ export default function Page() {
               ))}
             </div>
             <p>
-              Les contributions et corrections sont stockées dans une file
-              éditoriale. Une vérification du document, de la date, de la
-              fiscalité et des doublons précède chaque nouvelle publication. Les
+              Le collectif reçoit les contributions et les corrections en privé.
+              Dot, l’assistant IA du collectif, examine les sources publiques.
+              Après contrôle du document, de la date, de la fiscalité et des doublons,
+              les données vérifiées peuvent être publiées automatiquement. Les
               données publiées portent les références des producteurs.{" "}
               <a href="/contribuer">Proposer une pièce ou une correction</a>.
             </p>

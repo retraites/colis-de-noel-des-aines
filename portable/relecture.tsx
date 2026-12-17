@@ -383,8 +383,9 @@ export default function Relecture({ Acces }: Props = {}) {
       <div className="sub-title">
         <span className="eyebrow rule">Espace privé du collectif</span>
         <h1>Relire les <em>propositions.</em></h1>
-        <p>Chaque pièce est examinée par deux personnes. Si leurs avis divergent, une troisième personne tranche.</p>
-        <div className="rel-principe"><ShieldCheck size={23}/> Aucune décision ne publie automatiquement une fiche.</div>
+        <p>Dans cet espace, deux relecteurs examinent une pièce. En cas de désaccord, une troisième personne tranche. Leurs avis ne déclenchent aucune publication.</p>
+        <div className="rel-principe"><ShieldCheck size={23}/> Le circuit automatique de Dot vérifie séparément les sources avant publication.</div>
+        <p><a href="/contribuer">Proposer une source sans compte</a></p>
       </div>
       <section className="panel rel-identification" aria-labelledby="titre-acces">
         <LockKeyhole size={24} aria-hidden="true"/>

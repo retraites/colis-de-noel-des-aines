@@ -2,7 +2,7 @@
 import { useId, useEffect, useRef, useState } from "react";
 import { Check, Copy, Download, Share2, X } from "lucide-react";
 import { amountNames, fieldLabel, euros, num } from "../lib/catalogue-format";
-import { volumePartage, type FichePartage } from "../lib/partage.mjs";
+import { adressePartage, volumePartage, type FichePartage } from "../lib/partage.mjs";
 import { chemin, autonome } from "../lib/chemins.mjs";
 function lines(
   ctx: CanvasRenderingContext2D,
@@ -36,13 +36,13 @@ export function Partage({
     [address, setAddress] = useState(""),
     [message, setMessage] = useState(""),
     [nativeAvailable, setNativeAvailable] = useState(false);
-  const title = record.city + " · " + record.year + " | Panier public";
+  const title = (record.city || record.org) + " · " + record.year + " | Les colis de Noël des aînés";
   const volume = volumePartage(record, num);
   const summary = record.title + " · " + statut + (volume ? " · " + volume.texte : "");
   useEffect(() => {
-    setAddress(location.origin + location.pathname + (autonome ? location.search : ""));
+    setAddress(adressePartage(location.href, record.id, autonome));
     setNativeAvailable(typeof navigator.share === "function");
-  }, []);
+  }, [record.id]);
   const open = () => {
     setMessage("");
     mark(false);
@@ -85,7 +85,7 @@ export function Partage({
       ctx.restore();
       ctx.fillStyle = "#24513e";
       ctx.font = 'bold 26px "DM Sans", sans-serif';
-      ctx.fillText("PANIER PUBLIC", 65, 72);
+      ctx.fillText("LES COLIS DE NOËL DES AÎNÉS", 65, 72, 715);
       ctx.font = '58px "DM Serif Text", Georgia';
       const nameLines = lines(
         ctx,
@@ -139,7 +139,7 @@ export function Partage({
         const u = URL.createObjectURL(b),
           a = document.createElement("a");
         a.href = u;
-        a.download = "panier-public-" + record.id + ".png";
+        a.download = "colis-noel-" + record.id + ".png";
         a.click();
         setTimeout(() => URL.revokeObjectURL(u), 2000);
       }, "image/png");
@@ -198,8 +198,10 @@ export function Partage({
           )}
         </div>
         <p className="fineprint">
-          L’ouverture du lien dépend des droits d’accès au site. La carte PNG
-          peut être partagée directement.
+          {autonome
+            ? "Le lien ouvre la fiche publique et ses sources."
+            : "L’ouverture du lien dépend des droits d’accès au site."}
+          {!market && " Vous pouvez aussi télécharger la carte PNG."}
         </p>
         <div className="sharelinks">
           <a
