@@ -68,7 +68,9 @@ jobs:
           branch="paiements/lot-$tree"
           git config user.name "Collectif des colis de Noël"
           git config user.email collectif@colis.invalid
-          git commit -m "Intégrer les paiements attestés des colis de Noël"
+          # La PR du robot ne doit pas relancer les mêmes tests et attendre une approbation.
+          git commit -m "Intégrer les paiements attestés des colis de Noël [skip ci]"
+          env -u GH_TOKEN -u CLE_EDITION python3 -B scripts/continuite.py --lot
           if ! git ls-remote --exit-code origin "refs/heads/$branch" >/dev/null; then
             git -c credential.helper= -c "credential.helper=!gh auth git-credential" push origin "HEAD:refs/heads/$branch"
           fi
@@ -94,7 +96,7 @@ jobs:
           done
           test "$pret" = oui
           test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" -q .sha)" = "$GITHUB_SHA"
-          gh api --method PUT "repos/$GITHUB_REPOSITORY/pulls/$n/merge" -f sha="$head" -f merge_method=squash -f commit_title="Publier les paiements justifiés des colis de Noël (#$n)" --jq '.merged' | grep -qx true
+          gh api --method PUT "repos/$GITHUB_REPOSITORY/pulls/$n/merge" -f sha="$head" -f merge_method=squash -f commit_message="Lot contrôlé sur la révision de référence." -f commit_title="Publier les paiements justifiés des colis de Noël (#$n)" --jq '.merged' | grep -qx true
       - name: Lancer la publication sur GitHub Pages
         if: steps.lot.outputs.ajouts != '0'
         env:
