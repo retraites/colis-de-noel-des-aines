@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:,">
+<title>Fréquentation · Les colis de Noël des aînés</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--papier:#faf8f2;--vert:#0e4b40;--texte:#163d34;--fin:#d7ded4;--clair:#5b6b64;--rouge:#99283c}
+body{margin:0;color:var(--texte);background:var(--papier);font:1rem/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}
+main,header{width:min(94%,940px);margin:auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:24px 0;border-bottom:1px solid var(--fin)}
+header strong{font:600 1.15rem Georgia,serif}
+header span{font-size:.77rem;letter-spacing:.07em;color:var(--rouge);text-transform:uppercase;font-weight:700}
+main{padding:clamp(20px,5vw,46px) 0}
+h1,h2{font:normal clamp(2rem,5vw,3rem)/1.1 Georgia,serif;letter-spacing:-.03em;color:var(--vert);margin:0 0 .45rem}
+h2{font-size:1.55rem}
+p{margin:.5rem 0 1rem}
+button,input{font:inherit;border:1px solid #76968b;min-height:46px;padding:.6rem .9rem;border-radius:8px;color:inherit;background:white}
+button{color:var(--vert);cursor:pointer;font-weight:600}
+button:hover{background:#e5efeb}
+button:disabled{opacity:.6;cursor:wait}
+button[type=submit]{background:var(--vert);color:white;display:block;width:100%;margin-top:14px}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rouge);outline-offset:3px}
+input{width:100%;margin-top:7px;min-width:0}
+form,article,figure,details{margin:0;background:#fffefa;border:1px solid var(--fin);border-radius:14px;padding:clamp(15px,3vw,26px)}
+form{max-width:455px;margin:6vh auto 0}
+label{display:block;font-weight:600}
+small,figcaption,.note{font-size:.9rem;color:var(--clair)}
+small{display:block;margin-top:12px}
+#avis{color:var(--rouge);font-weight:600;text-align:center}
+#avis:empty{margin:0}
+#haut{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
+.actions{display:flex;gap:8px}
+.cartes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:24px 0 14px}
+article{display:flex;flex-direction:column;justify-content:space-between}
+article b{display:block;font:normal clamp(1.7rem,5vw,3.2rem) Georgia,serif;margin-top:6px;overflow-wrap:anywhere}
+article:first-child{background:var(--vert);color:white}
+figure{margin-bottom:14px}
+#barres{display:flex;gap:clamp(2px,1vw,8px);height:145px;border-bottom:1px solid #87a69a;align-items:end;margin:20px 0 8px}
+#barres i{flex:1;background:#488572;border-radius:4px 4px 0 0;max-height:100%}
+#barres i:last-child{background:var(--rouge)}
+#barres i[data-absent]{background:transparent}
+#dates{display:flex;justify-content:space-between;font-size:.81rem}
+figcaption{margin-top:1rem}
+summary{cursor:pointer;font-weight:650;color:var(--vert)}
+table{border-collapse:collapse;width:100%;margin-top:1rem}
+td,th{text-align:left;padding:.6rem .2rem;border-bottom:1px solid var(--fin)}
+td:last-child,th:last-child{text-align:right}
+@media(max-width:570px){header strong{font-size:1rem}header span{font-size:.68rem;white-space:nowrap}.cartes{gap:6px}article{padding:12px 8px;font-size:.78rem}article b{font-size:clamp(1rem,5.5vw,1.5rem)}}
+</style>
+</head>
+<body>
+<header><strong>Les colis de Noël des aînés</strong><span>Accès privé</span></header>
+<main>
+<form id="acces" method="post">
+<h1>Fréquentation</h1>
+<p>Consultez les visites estimées du site.</p>
+<label for="cle">Clé du tableau de bord</label>
+<input id="cle" type="password" maxlength="64" required autocomplete="off" spellcheck="false" autocapitalize="off">
+<button type="submit" id="ouvrir">Ouvrir mon tableau</button>
+<small>La clé reste en mémoire pendant la consultation. La fermeture du tableau efface cet accès.</small>
+</form>
+<p id="avis" role="alert"></p>
+<section hidden id="prive">
+<div id="haut"><div><h1 tabindex="-1" id="titre">Visites estimées</h1><div id="aujourdhui"></div></div>
+<div class="actions"><button id="actualiser">Actualiser</button><button id="fermer">Fermer</button></div></div>
+<div class="cartes"><article>Aujourd’hui<b></b></article><article>7 derniers jours<b></b></article><article>30 derniers jours<b></b></article></div>
+<figure><h2>Les 30 derniers jours</h2>
+<div id="barres" aria-hidden="true"></div><div id="dates" aria-hidden="true"></div>
+<figcaption id="legende"></figcaption></figure>
+<details open><summary>Détail par jour</summary><table><thead><tr><th scope="col">Date</th><th scope="col">Visites estimées</th></tr></thead><tbody></tbody></table></details>
+<p class="note">Les totaux incluent la journée en cours, à l’heure de Paris. Une même personne peut entrer plusieurs fois. Certaines arrivées échappent au compteur et des robots peuvent être comptés. Le plafond de protection est de 50 000 entrées par jour.</p>
+</section>
+</main>
+<script nonce="__NONCE__">
+"use strict";
+const $=id=>document.getElementById(id);
+const nombre=n=>n.toLocaleString("fr-FR");
+const date=(j,options={})=>new Date(j+"T12:00:00Z").toLocaleDateString("fr-FR",{timeZone:"Europe/Paris",...options});
+let cle="",delai,appel;
+function fermer(){
+  appel?.abort(); appel=null;
+  clearTimeout(delai);
+  cle=""; $("cle").value="";
+  $("avis").textContent="";
+  $("prive").hidden=true;
+  $("acces").hidden=false;
+  $("ouvrir").disabled=$("actualiser").disabled=false;
+  for(const n of document.querySelectorAll("article b,tbody,#barres,#dates,#aujourdhui,#legende")) n.replaceChildren();
+}
+function afficher({jour,jours}){
+  const debut="2026-12-17";
+  const chiffres=new Map(jours.map(j=>[j.jour,j.visites]));
+  const serie=Array.from({length:90},(_,i)=>new Date(Date.parse(jour)-i*86400000).toISOString().slice(0,10));
+  const presents=serie.filter(j=>j>=debut);
+  const total=n=>presents.slice(0,n).reduce((t,j)=>t+(chiffres.get(j)||0),0);
+  $("aujourdhui").textContent=date(jour,{dateStyle:"full"})+" · Heure de Paris";
+  document.querySelectorAll("article b").forEach((b,i)=>b.textContent=nombre(total([1,7,30][i])));
+  const periode=serie.slice(0,30).reverse();
+  const max=Math.max(1,...periode.map(j=>chiffres.get(j)||0));
+  $("barres").replaceChildren(...periode.map(j=>{
+    const b=document.createElement("i");
+    const n=chiffres.get(j)||0;
+    b.style.height=n?Math.max(3,100*n/max)+"%":"2px";
+    b.title=date(j)+" · "+(j<debut?"avant le lancement":nombre(n));
+    if(j<debut)b.dataset.absent="";
+    return b;
+  }));
+  $("dates").replaceChildren(...[0,14,29].map(i=>{
+    const s=document.createElement("span");
+    s.textContent=date(periode[i],{day:"numeric",month:"short"});
+    return s;
+  }));
+  $("legende").textContent="Aujourd’hui en rouge. "+(presents.length<90?"Comptage depuis le "+date(debut)+", première journée partielle. ":"")+
+    (total(30)===0?"Aucune arrivée comptée sur cette période.":"Les valeurs exactes figurent ci-dessous.");
+  document.querySelector("tbody").replaceChildren(...presents.map(j=>{
+    const ligne=document.createElement("tr");
+    ligne.insertCell().textContent=date(j,{dateStyle:"long"});
+    const n=chiffres.get(j)||0;
+    ligne.insertCell().textContent=nombre(n)+(n===50000?" (plafond)":"");
+    return ligne;
+  }));
+}
+async function charger(){
+  if(appel)return;
+  const controle=new AbortController();
+  appel=controle;
+  $("avis").textContent="";
+  $("ouvrir").disabled=$("actualiser").disabled=true;
+  try {
+    const rep=await fetch("/bilan",{method:"POST",credentials:"omit",mode:"same-origin",
+      referrerPolicy:"same-origin",redirect:"error",cache:"no-store",headers:{Authorization:"Bearer "+cle},signal:controle.signal});
+    if(!rep.ok)throw Error(String(rep.status));
+    const donnees=await rep.json();
+    if(controle.signal.aborted)return;
+    const premiere=$("prive").hidden;
+    afficher(donnees);
+    $("acces").hidden=true;
+    $("prive").hidden=false;
+    if(premiere)$("titre").focus({preventScroll:true});
+    clearTimeout(delai);delai=setTimeout(fermer,15*60*1000);
+  }catch(e){
+    if(controle.signal.aborted)return;
+    if(e.message==="401")fermer();
+    $("avis").textContent=e.message==="401"?"Clé incorrecte.":e.message==="429"?"Réessayez dans une minute.":"Lecture impossible. Réessayez.";
+    if($("prive").hidden)cle="";
+  }finally{
+    if(appel===controle){appel=null;$("ouvrir").disabled=$("actualiser").disabled=false;}
+  }
+}
+$("acces").onsubmit=e=>{
+  e.preventDefault();
+  cle=$("cle").value.trim();$("cle").value="";
+  if(!/^[a-f0-9]{64}$/.test(cle)){cle="";$("avis").textContent="La clé doit contenir 64 caractères.";return;}
+  charger();
+};
+$("fermer").onclick=()=>{fermer();$("cle").focus();};
+$("actualiser").onclick=charger;
+window.addEventListener("pagehide",fermer);
+</script>
+</body></html>

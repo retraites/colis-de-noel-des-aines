@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS frequentation (
+  jour TEXT PRIMARY KEY NOT NULL CHECK (jour GLOB '[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]'),
+  visites INTEGER NOT NULL CHECK (visites BETWEEN 0 AND 50000)
+) WITHOUT ROWID;
