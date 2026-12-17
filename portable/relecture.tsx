@@ -5,6 +5,7 @@ import {
 } from "lucide-react";
 import { sansCoordonnees, urlPublique } from "../lib/source-publique.mts";
 import { relatif, telechargerJSON } from "../lib/chemins.mts";
+import DemandesConfidentialite from "./demandes-confidentialite";
 import "./relecture.css";
 
 const vues = {
@@ -235,7 +236,9 @@ function Piece({ d, admin, envoyer, occupe, erreur }: {
 }
 
 const message = (e: unknown) => e instanceof ErreurService ? e.message : "Le service ne répond pas. Vérifiez la connexion et réessayez.";
-class ErreurService extends Error {}
+class ErreurService extends Error {
+  constructor(message: string, readonly statut?: number) { super(message); }
+}
 
 export default function Relecture({ Acces }: Props = {}) {
   const [service, setService] = useState<string | null>(null);
@@ -247,6 +250,7 @@ export default function Relecture({ Acces }: Props = {}) {
   const [etat, setEtat] = useState("");
   const [erreur, setErreur] = useState("");
   const [erreurPiece, setErreurPiece] = useState("");
+  const [confidentialite, ouvrirConfidentialite] = useState(false);
   const [occupe, setOccupe] = useState(false);
   const session = useRef<{ cle: string; controle: AbortController } | null>(null);
   const detail = useRef<HTMLDivElement>(null);
@@ -256,7 +260,7 @@ export default function Relecture({ Acces }: Props = {}) {
     session.current = null;
     if (champ.current) champ.current.value = "";
     setData(null); setId(""); setTexte(""); setFiltre(""); setEtat("");
-    setOccupe(false); setErreur(""); setErreurPiece("");
+    setOccupe(false); setErreur(""); setErreurPiece(""); ouvrirConfidentialite(false);
   }, []);
 
   useEffect(() => {
@@ -287,6 +291,13 @@ export default function Relecture({ Acces }: Props = {}) {
       throw new ErreurService(avis);
     }
     if (!rep.ok) {
+      if (suffixe === "/api/droits") {
+        if (rep.status === 403) {
+          ferme();
+          setErreur("Cet espace est réservé à l’administration. Reconnectez-vous.");
+        }
+        throw new ErreurService("Demande de confidentialité indisponible.", rep.status);
+      }
       const erreurs: Record<number, string> = {
         400: "Vérifiez les champs saisis et le motif de votre décision.",
         403: "Cet accès ne permet pas cette opération.",
@@ -372,10 +383,16 @@ export default function Relecture({ Acces }: Props = {}) {
 
   const actif = data?.dossiers.find(d => d.id === id);
   const admin = data?.moi.role === "admin";
+  const droits = admin && confidentialite;
   return <main className="wrap sub-main relecture" id="contenu">
     <div className="rel-ligne">
       <a className="crumb" href="/">Retour au registre</a>
       {data && <div className="rel-ligne"><span>{admin ? "Administration" : "Relecteur"}</span>
+        {admin && <button type="button" className="btn light" disabled={occupe}
+          onClick={() => ouvrirConfidentialite(!droits)}>
+          {droits ? <><ChevronLeft size={16}/> Retour aux propositions</>
+            : <><ShieldCheck size={16}/> Demandes de confidentialité</>}
+        </button>}
         <button type="button" className="btn light" onClick={ferme}><LogOut size={16}/> Déconnexion</button>
       </div>}
     </div>
@@ -410,8 +427,9 @@ export default function Relecture({ Acces }: Props = {}) {
     </div> : <>
       <div className="sub-title">
         <span className="eyebrow rule">Espace privé du collectif</span>
-        <h1>File de <em>relecture.</em></h1>
+        {droits ? <h1>Demandes de <em>confidentialité.</em></h1> : <h1>File de <em>relecture.</em></h1>}
       </div>
+      {droits ? <DemandesConfidentialite requete={requete}/> : <>
       {admin && Acces && <Acces requete={requete}/>}
       <nav className="rel-onglets" aria-label="État des propositions">
         {(Object.keys(vues) as Vue[]).map(v => <button key={v} type="button" aria-pressed={data.vue === v}
@@ -462,6 +480,7 @@ export default function Relecture({ Acces }: Props = {}) {
             envoyer={action => charger(data.vue, data.page, filtre, action)}/>}
         </div>
       </div>}
+      </>}
     </>}
   </main>;
 }

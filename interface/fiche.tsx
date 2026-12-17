@@ -11,6 +11,7 @@ import {
   MapPin,
   Plus,
   ShoppingBasket,
+  Share2,
 } from "lucide-react";
 import {
   amountNames,
@@ -35,6 +36,7 @@ import {
 import type { Campaign, Market, RecordBase } from "../lib/catalogue";
 import { donneesPartage, volumePartage } from "../lib/partage.mjs";
 import { Partage } from "./partage";
+import { autonome } from "../lib/chemins.mjs";
 import { ActionsCommune } from "./alertes";
 import { panierSenior } from "../lib/seniors.mjs";
 import { depenseParHabitant65, habitants65 } from "../lib/population-seniors.mjs";
@@ -89,9 +91,14 @@ export function Fiche({
           </h1>
           <p className="record-title">{r.title}</p>
         </div>
-        <div data-partage={JSON.stringify(partage)}>
-          <Partage {...partage} />
-        </div>
+        {autonome ? <button className="btn light" type="button" aria-haspopup="dialog"
+          data-diffuser={JSON.stringify({
+            id: r.id, titre: (r.city || r.org) + " · " + r.year,
+            etiquette: market ? "Marché public" : "Noël des aînés",
+            texte: [statut, volume?.texte, r.amount != null && r.amountKind
+              ? fieldLabel(r.amountKind, amountNames) + (market && m.period ? " · " + m.period : "") + " · " + euros(r.amount) + " " + (r.tax || "fiscalité non précisée")
+              : null].filter(Boolean).join(" · "),
+          })}><Share2 size={16} aria-hidden="true" />Partager</button> : <Partage {...partage} />}
       </div>
       <div className="chips">
         <span>

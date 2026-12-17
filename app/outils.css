@@ -9,11 +9,38 @@
   text-decoration: none; font-weight: 650; color: var(--forest); font-size: .94rem; gap: .42rem;
 }
 .outil-nav:hover { color: var(--rust); }
+.nav-outils .diffuser, .footer nav button { padding: 0; }
+.footer nav button:hover { color: var(--gold); text-decoration: underline; }
+@media (max-width: 760px) {
+  .nav-outils .diffuser { width: 40px; }
+  .nav-outils .diffuser span { display: none; }
+  .nav-outils { gap: .35rem; }
+}
+@media (max-width: 520px) {
+  .nav-outils .contrib-link span { display: none; }
+  .nav-outils .contrib-link { width: 42px; padding-inline: 0; }
+}
+@media (max-width: 355px) {
+  .mast .mast-in .brand span { font-size: 1.04rem; }
+  .mast .mast-in .brand { gap: .2rem; }
+}
 .outil-nav b {
   border-radius: 2rem; background: var(--rust); padding: .08rem .4rem; color: white; font-size: .78rem;
 }
 .actions-ville { margin: .35rem 0 1.15rem; flex-wrap: wrap; }
 .actions-ville [aria-pressed=true] { background: #e6efe2; }
+.vie-privee { max-width: 56rem; overflow-wrap: anywhere; }
+.vie-privee .method-section { margin: 1.4rem 0; scroll-margin-top: 1rem; }
+.vie-privee :is(form, label, #droit-recu) { margin-top: 1rem; }
+.vie-privee label { display: block; font-weight: 650; }
+.vie-privee .btn { white-space: normal; height: auto; margin-block: .4rem; text-align: center; }
+.vie-privee :is([role=status], #droit-recu) { color: var(--forest); font-weight: 650; }
+.vie-privee #droit-reponse { white-space: pre-wrap; }
+.vie-privee #droit-recu { padding: .85rem; background: #edf4eb; border-radius: .6rem; }
+.vie-privee [hidden] { display: none !important; }
+@media print {
+  .vie-privee :is(form, #droit-recu) { display:none !important; }
+}
 .lien-alerte, .reinitialiser, .incident-alerte button {
   text-decoration: underline; font-size: .94rem; font-weight: 650; text-underline-offset: 3px;
 }

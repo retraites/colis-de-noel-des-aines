@@ -21,6 +21,7 @@ export const fieldLabel = (
   dict: Record<string, string>,
 ) => (key ? dict[key] || key : "Non précisé");
 export const stages: Record<string, string> = {
+  indice: "Remise à vérifier",
   distribue: "Remis",
   annonce: "Annoncés",
   achete: "Commandés",
@@ -28,6 +29,7 @@ export const stages: Record<string, string> = {
   inconnu: "Volume non établi",
 };
 export const stageNames: Record<string, string> = {
+  indice: "Indice public daté · remise à vérifier",
   distribue: "Distribution constatée",
   annonce: "Distribution annoncée",
   achete: "Commande documentée",

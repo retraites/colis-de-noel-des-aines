@@ -16,6 +16,7 @@ async function contenu(page: string, query: URLSearchParams, apercu?:Apercu) {
     </main>;
   }
   switch (page) {
+    case "confidentialite": return (await import("./confidentialite")).default();
     case "missions": {
       const {default:Missions} = await import("./missions");
       const donnees=typeof document==="undefined" ? "" : document.getElementById("missions-initiales")?.textContent;

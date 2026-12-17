@@ -7,9 +7,10 @@ import { rectifications } from "./rectifications.mjs";
 import { chercherReference } from "./references.mjs";
 import { autorisee, transition } from "./origines.mjs";
 import { relecture, acces, authentifier } from "./relecture.mjs";
+import { confidentialite, droits } from "./droits.mjs";
 import { reservations, missionConnue } from "./reservations.mjs";
-import { empreinteDepot, validerFormulaire } from "./.gen/lib/depot.mts";
-import { sansCoordonnees } from "./.gen/lib/source-publique.mts";
+import { validerFormulaire } from "./.gen/lib/depot.mts";
+import { recevoir, verifierDepot } from "./depots.mjs";
 import fiches from "./.gen/fiches.json" with { type: "json" };
 import contrats from "./.gen/contrats.json" with { type: "json" };
 
@@ -48,38 +49,6 @@ async function lire(request, maximum=MAX_OCTETS) {
   }
 }
 
-function coordonnees(p) {
-  if ([p.organisme, p.observations].some(v => sansCoordonnees(v) !== v)) return true;
-  // Les références de documents et identifiants SIRET peuvent ressembler à des téléphones.
-  // Seules les adresses de messagerie sont donc recherchées dans les liens.
-  let lien;
-  try { lien = decodeURIComponent(p.source); } catch { return true; }
-  return /[\w.+-]+@[\w-]+(?:\.[\w-]+)+/i.test(lien);
-}
-
-async function recevoir(db, p, mission, relayer) {
-  // La contrainte UNIQUE et le lot transactionnel évitent une double inscription
-  // si deux envois identiques arrivent ensemble. Aucun identifiant de visiteur.
-  const hash = await empreinteDepot(p);
-  const id = crypto.randomUUID();
-  const [, lecture] = await db.batch([
-    db.prepare(
-      "INSERT INTO propositions (id,empreinte,code,commune,annee,organisme,source,observations,fiche,cree) " +
-      "VALUES (?,?,?,?,?,?,?,?,?,?) ON CONFLICT(empreinte) DO NOTHING"
-    ).bind(id,hash,p.code,p.commune,p.annee ?? 0,p.organisme,p.source,p.observations,p.fiche || null,Date.now()),
-    db.prepare("SELECT id FROM propositions WHERE empreinte = ?").bind(hash),
-    // Seul l'UUID nouvellement proposé peut entrer dans cette file. En cas de
-    // doublon, cet UUID n'existe pas, même si la proposition historique existe.
-    ...(relayer ? [db.prepare("INSERT INTO file_automate (proposition,cree) " +
-      "SELECT id,cree FROM propositions WHERE id=?").bind(id)] : []),
-    ...(mission ? [db.prepare("INSERT INTO missions_proposees (proposition,mission) SELECT id,? FROM propositions " +
-      "WHERE empreinte=? ON CONFLICT(proposition) DO NOTHING").bind(mission,hash)] : [])
-  ]);
-  const recu = lecture.results[0].id;
-  // Ne jamais divulguer les décisions internes ni le contenu d'un autre envoi.
-  return { id: recu, deja_recue: recu !== id, commune: p.commune, annee: p.annee, etat: "a_verifier" };
-}
-
 export default {
   async fetch(request, env) {
     const headers = new Headers({ "Cache-Control":"no-store", Vary:"Origin" });
@@ -93,14 +62,16 @@ export default {
     if (route==="/api/territoires") return territoires(request,env,lire);
     if (route==="/api/rectifications") return rectifications(request,env,lire);
     if (route==="/api/automate") return automate(request,env,lire);
-    const prive = route==="/api/relecture" || route==="/api/acces";
+    const boite = route==="/api/confidentialite", gestion = route==="/api/droits";
+    const prive = route==="/api/relecture" || route==="/api/acces" || gestion;
     const depot = route==="/api/propositions";
-    if ((!depot && !prive && route!=="/api/missions") || (url.search && route!=="/api/relecture")) {
+    if ((!depot && !boite && !prive && route!=="/api/missions") || (url.search && route!=="/api/relecture") ||
+        ((gestion || boite) && /[?#]/.test(request.url))) {
       return refus(404,"Adresse inconnue.");
     }
     const origine = request.headers.get("Origin");
     if (!autorisee(origine,env)) return refus(403,"Origine refusée.");
-    const methodes = depot ? ["POST"] : ["GET","POST"];
+    const methodes = depot || boite ? ["POST"] : ["GET","POST"];
     headers.set("Access-Control-Allow-Origin", origine);
     headers.set("Access-Control-Allow-Methods", [...methodes,"OPTIONS"].join(", "));
     headers.set("Access-Control-Allow-Headers", prive ? "Content-Type, Authorization" : "Content-Type");
@@ -112,6 +83,13 @@ export default {
       headers.set("Allow", headers.get("Access-Control-Allow-Methods"));
       return refus(405, "Méthode refusée.");
     }
+    if (boite && request.headers.has("Authorization")) return refus(403,"Aucune clé d’administration sur cette route.");
+    if (gestion || boite) {
+      headers.set("X-Content-Type-Options","nosniff");
+      if (gestion) headers.set("Vary","Origin, Authorization");
+      if (request.method==="POST" && !/^application\/json(?:\s*;\s*charset\s*=\s*(?:"utf-8"|utf-8))?$/i.test(request.headers.get("Content-Type") || ""))
+        return refus(415,"Envoyez la demande au format JSON.");
+    }
     if (request.method==="POST" && !/^application\/json(?:\s*;|$)/i.test(request.headers.get("Content-Type") || "")) {
       return refus(415, "Envoyez un formulaire au format JSON.");
     }
@@ -120,6 +98,7 @@ export default {
       return refus(429, temporaire);
     }
     try {
+      let hash;
       // Les limites de lecture sont distinctes des capacités de dépôt citoyen.
       if (depot) {
         if (!(await env.ENVOIS.limit({key:"propositions"})).success) return ralentir();
@@ -127,19 +106,25 @@ export default {
         if (!(await env.LECTURES.limit({key:route})).success) return ralentir();
         if (prive) {
           if (cleAutomate(request,env) || cleEdition(request,env)) return refus(403,"Cette clé ne donne aucun droit de relecture.");
-          const hash = await authentifier(request);
+          hash = await authentifier(request);
           if (!hash) return refus(401,"Clé de relecture requise.");
           const limite = route==="/api/acces" && request.method==="POST" ? env.CAMPAGNE : env.ENVOIS;
           if (!(await limite.limit({key:route+"/"+hash})).success) return ralentir();
-        } else if (request.method==="POST" && !(await env.ENVOIS.limit({key:route})).success) {
+        } else if (!boite && request.method==="POST" && !(await env.ENVOIS.limit({key:route})).success) {
           return ralentir();
         }
       }
       let data;
       if (request.method==="POST") {
-        const { contenu, erreur } = await lire(request);
+        const { contenu, erreur } = await lire(request,boite || gestion ? 8192 : MAX_OCTETS);
         if (erreur) return refus(erreur, erreur===413 ? tropLong : "Formulaire illisible.");
         data = contenu;
+      }
+      if (gestion || boite) {
+        const resultat = gestion ? await droits(env.DB,hash,request.method,data) : await confidentialite(data,env);
+        headers.forEach((v,k)=>resultat.headers.set(k,v));
+        if (resultat.status===429) resultat.headers.set("Retry-After","60");
+        return resultat;
       }
       if (!depot) {
         const action = route==="/api/relecture" ? relecture : route==="/api/acces" ? acces : reservations;
@@ -162,9 +147,14 @@ export default {
       const p = validerFormulaire(formulaire,id=>Object.hasOwn(fiches,id) ? fiches[id] :
         Object.hasOwn(contrats,id) ? contrats[id] : id===idSaisi ? nouvelle : undefined);
       if (typeof p === "string") return refus(400,p);
-      if (coordonnees(p)) return refus(400,"Retirez les coordonnées personnelles de votre proposition.");
+      const erreur = verifierDepot(p);
+      if (erreur) return refus(400,erreur);
       if (!(await env.CAMPAGNE.limit({key:(p.code || p.fiche)+"/"+p.annee})).success) return ralentir();
       const recu = await recevoir(env.DB,p,mission,automateActif(env));
+      if (!recu) {
+        headers.set("Retry-After","600");
+        return refus(429,"Capacité de relecture temporairement atteinte. Conservez votre brouillon et réessayez plus tard.");
+      }
       return repondre(recu.deja_recue ? 200 : 201,recu);
     } catch {
       return refus(503, "Opération non confirmée. Réessayez plus tard.");

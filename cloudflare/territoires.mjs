@@ -8,7 +8,7 @@ function conforme(lot) {
   for (const t of lot.territoires) {
     if (!exact(t,champs) || typeof t.code!=="string" || !/^(?:\d{5}|2[AB]\d{3})$/.test(t.code) ||
         !Number.isSafeInteger(t.annee) || t.annee<2004 || t.annee>2099 ||
-        !["annonce","remise","partielle"].includes(t.etat) ||
+        !["indice","annonce","remise","partielle"].includes(t.etat) ||
         !["commune","ccas","autre"].includes(t.organisme) || !Number.isSafeInteger(t.page)) return false;
     const exercice=t.code+"/"+t.annee;
     if (exercices.has(exercice)) return false;
@@ -26,7 +26,7 @@ function conforme(lot) {
 // paiement sans marché. Aucun état de distribution n'atteste une dépense.
 export async function exercicesTerritoriaux(db) {
   const lot=await lireInstantane(db,"territoires",conforme);
-  return new Set(lot.territoires.map(t=>t.code+"/"+t.annee));
+  return new Set(lot.territoires.filter(t=>t.etat!=="indice").map(t=>t.code+"/"+t.annee));
 }
 
 export const territoires = relais("territoires",conforme);
