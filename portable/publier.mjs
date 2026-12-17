@@ -21,7 +21,7 @@ const chunk=nom=>"./"+Object.values(manifest).find(t=>t.name===nom&&t.isEntry).f
 // précharger les imports dynamiques du catalogue, des cartes ou des exports.
 function modulesInitiaux(page){
   if(page==="missions")return '<link rel="modulepreload" href="'+clientMissions+'">';
-  if(page!=="relecture")return "";
+  if(page!=="relecture" && page!=="contribuer")return "";
   const modules=new Set();
   function visiter(entree){
     if(!entree||modules.has(entree.file))return;
@@ -29,7 +29,7 @@ function modulesInitiaux(page){
     for(const nom of entree.imports||[])visiter(manifest[nom]);
   }
   visiter(manifest["index.html"]);
-  visiter(manifest[page+".tsx"]);
+  visiter(manifest[(page==="contribuer" ? "proposer" : page)+".tsx"]);
   if(page==="relecture")visiter(manifest["acces.tsx"]);
   return [...modules].map(url=>'<link rel="modulepreload" href="./'+url+'">').join("");
 }
