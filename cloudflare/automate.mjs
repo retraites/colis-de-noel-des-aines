@@ -22,6 +22,9 @@ export function cleEdition(request,env) {
 export function cleAutomate(request,env) {
   return verifieCle(request,env.CLE_AUTOMATE) && !cleEdition(request,env);
 }
+export function cleVeille(request,env) {
+  return verifieCle(request,env.CLE_VEILLE_PUBLIQUE) && !cleEdition(request,env) && !cleAutomate(request,env);
+}
 
 const headers = { "Cache-Control":"private, no-store", Vary:"Authorization" };
 const json = (contenu, status=200) => Response.json(contenu,{status,headers});
@@ -36,6 +39,14 @@ export function demande(texte) {
 }
 
 async function liste(db, params) {
+  if (params.get("signal")==="1" && params.size===1) {
+    // Le détecteur n'a besoin ni du contenu, ni du nombre de dépôts.
+    const [lot]=await db.batch([db.prepare(
+      "SELECT (EXISTS(SELECT 1 FROM file_automate WHERE issue IS NULL AND reprendre_apres<=? LIMIT 1) "+
+      "OR EXISTS(SELECT 1 FROM file_edition WHERE statut='attente' LIMIT 1)) AS pret"
+    ).bind(Date.now())]);
+    return json({travail:lot.results[0].pret===1});
+  }
   if (params.get("suivi")==="1" && params.size===1) {
     const [lot] = await db.batch([db.prepare(
       "SELECT f.proposition AS id,f.issue,e.statut FROM file_automate f " +
