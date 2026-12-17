@@ -47,16 +47,19 @@ function recherche(){
  if(!champ)return;
  const liste=document.getElementById(champ.getAttribute('aria-controls'));
  if(!liste)return;
- let charge,actif=-1,code;
- const fermer=()=>{actif=-1;liste.hidden=true;champ.setAttribute("aria-expanded","false");champ.removeAttribute("aria-activedescendant")};
+ let charge,actif=-1,code,version=0;
+ // Une réponse tardive ne doit pas rouvrir une liste fermée ou remplacée.
+ const fermer=()=>{version++;actif=-1;liste.hidden=true;champ.setAttribute("aria-expanded","false");champ.removeAttribute("aria-activedescendant")};
  async function actualiser(){
+  fermer();
   if(code) {code.remove();code=null;const n=champ.form.elements.saisie;if(n)n.disabled=false}
-  const q=champ.value.trim();if(q.length<2)return fermer();
+  const demande=version,q=champ.value.trim();if(q.length<2)return;
   stylesComplets();charge??=import("__SUGGESTIONS__");
   try{
-   const agence=await charge;const rows=await agence.suggestions(q,champ.form.elements.departement?.value||"");
-   if(document.activeElement!==champ||q!==champ.value.trim())return;
-   fermer();liste.replaceChildren();
+   const agence=await charge;if(demande!==version)return;
+   const rows=await agence.suggestions(q,champ.form.elements.departement?.value||"");
+   if(demande!==version||document.activeElement!==champ||q!==champ.value.trim())return;
+   liste.replaceChildren();
    for(const [id,ville,info]of rows.slice(0,12)){
     const li=document.createElement("li");li.setAttribute("role","option");li.setAttribute("aria-selected","false");li.id=champ.id+'-'+liste.children.length;
     const fort=document.createElement("strong"),span=document.createElement("span");fort.textContent=ville;span.textContent=info;li.append(fort," ",span);
@@ -66,7 +69,7 @@ function recherche(){
     liste.append(li)
    }
    liste.hidden=!liste.children.length;champ.setAttribute("aria-expanded",String(!liste.hidden))
-  }catch{fermer()}
+  }catch{if(demande===version)fermer()}
  }
  champ.form.elements.departement?.addEventListener("change",()=>{
    fermer();if(code){code.remove();code=null;champ.value="";const saisie=champ.form.elements.saisie;if(saisie)saisie.disabled=false}
@@ -74,8 +77,9 @@ function recherche(){
  champ.addEventListener("input",actualiser);champ.addEventListener("blur",fermer);
  champ.addEventListener("focus",()=>{if(!code&&champ.value)actualiser()});
  champ.addEventListener("keydown",e=>{
+  if(e.isComposing)return;
   if(e.key==="Escape")return fermer();
-  if(liste.hidden||e.isComposing)return;
+  if(liste.hidden)return;
   if(e.key==="Enter"&&actif>=0){e.preventDefault();liste.children[actif].click();return}
   if(!["ArrowUp","ArrowDown"].includes(e.key))return;e.preventDefault();
   const n=liste.children.length;actif=e.key==="ArrowDown"?(actif+1)%n:actif<=0?n-1:actif-1;

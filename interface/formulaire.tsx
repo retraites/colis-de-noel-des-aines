@@ -1,5 +1,5 @@
 "use client";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Check, Download, FileText, LockKeyhole, Send } from "lucide-react";
 import { chemin, telechargerJSON, autonome } from "../lib/chemins.mjs";
 import { brouillonCompatible, cleBrouillon } from "../lib/brouillon-contribution.mjs";
@@ -107,8 +107,11 @@ export function Formulaire({
       .catch(() => {}); // Le serveur peut aussi reconnaître le nom saisi.
     return () => controller.abort();
   }, [ouvert, Boolean(form.commune),form.fiche,form.code_insee,communes.length]);
-  const suggestions = ouvert && !form.code_insee && form.commune.trim().length >= 2
-    ? suggestionsDepot(communes, form.commune) : [];
+  const candidats = useMemo(() =>
+    !form.fiche && !form.code_insee && form.commune.trim().length >= 2
+      ? suggestionsDepot(communes, form.commune) : [],
+    [communes, form.commune, form.code_insee, form.fiche]);
+  const suggestions = ouvert ? candidats : [];
   useEffect(() => {
     if (actif >= 0) choix.current?.children[actif]?.scrollIntoView({ block: "nearest", behavior: "instant" });
   }, [actif]);
@@ -121,6 +124,24 @@ export function Formulaire({
     modifier({ code_insee, commune });
     ouvrir(false);
     pointer(-1);
+  }
+  function naviguerCommunes(e: React.KeyboardEvent<HTMLInputElement>) {
+    if (e.nativeEvent.isComposing) return;
+    if (e.key === "Escape") {
+      ouvrir(false);
+      pointer(-1);
+      return;
+    }
+    if ((e.key === "ArrowDown" || e.key === "ArrowUp") && candidats.length) {
+      e.preventDefault();
+      ouvrir(true);
+      pointer(e.key === "ArrowDown" ? (actif + 1) % candidats.length
+        : actif <= 0 ? candidats.length - 1 : actif - 1);
+    }
+    if (e.key === "Enter" && suggestions[actif]) {
+      e.preventDefault();
+      choisir(suggestions[actif]);
+    }
   }
   function completer(d: Brouillon) {
     modifier(d);
@@ -254,15 +275,7 @@ export function Formulaire({
                       placeholder="Ex. Limoges ou 87085" value={form.commune}
                       onChange={e => { modifier({ commune: e.target.value, code_insee: "" }); pointer(-1); ouvrir(true); }}
                       onFocus={() => ouvrir(!form.fiche)} onBlur={() => { ouvrir(false); pointer(-1); }}
-                      onKeyDown={e => {
-                        if (e.key === "Escape") ouvrir(false);
-                        if (!suggestions.length) return;
-                        if (e.key === "ArrowDown" || e.key === "ArrowUp") {
-                          e.preventDefault();
-                          pointer(e.key === "ArrowDown" ? (actif+1)%suggestions.length : actif <= 0 ? suggestions.length-1 : actif-1);
-                        }
-                        if (e.key === "Enter" && suggestions[actif]) { e.preventDefault(); choisir(suggestions[actif]); }
-                      }} />
+                      onKeyDown={naviguerCommunes} />
                     <ul ref={choix} id="suggestions-proposition" role="listbox" aria-label="Communes proposées" hidden={!suggestions.length}>
                       {suggestions.map((c,i) => <li key={c[0]} id={"proposer-"+i} role="option"
                         aria-selected={actif === i} onMouseDown={e => e.preventDefault()} onClick={() => choisir(c)}>

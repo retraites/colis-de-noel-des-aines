@@ -2,7 +2,7 @@ import { build } from "vite";
 import { fileURLToPath } from "node:url";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { relative, resolve } from "node:path";
-import { pages } from "./pages.mjs";
+import { pages, descriptions } from "./pages.mjs";
 
 const dossier = fileURLToPath(new URL(".", import.meta.url));
 const racine = resolve(dossier, "..");
@@ -64,7 +64,11 @@ if (!rendu) {
   await mkdir(sortie, { recursive: true });
   const html = await readFile(resolve(sortie, "index.html"), "utf8");
   for (const [page, titre] of Object.entries(pages)) {
-    await writeFile(resolve(sortie, page + ".html"), html.replace(/<title>.*?<\/title>/, "<title>" + titre + " · Collectif citoyen</title>"));
+    const description = descriptions[page];
+    if (!description || /["<>&]/.test(description)) throw Error("Description invalide pour " + page);
+    await writeFile(resolve(sortie, page + ".html"), html
+      .replace(/<title>.*?<\/title>/, "<title>" + titre + " · Collectif citoyen</title>")
+      .replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + description + '">'));
   }
   await writeFile(resolve(sortie, ".nojekyll"), "");
   await writeFile(resolve(sortie, "configuration.json"), await readFile(resolve(dossier, "configuration.json")));
