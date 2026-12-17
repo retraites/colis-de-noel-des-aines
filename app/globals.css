@@ -445,6 +445,8 @@ em {
 }
 .stat:first-child { padding-left: 0; }
 .stat:last-child { padding-right: 0; }
+/* Stabiliser le libellé long sur deux lignes avant et après le chargement de DM Sans. */
+.stat:last-child div > span { max-width: 14em; }
 .stat + .stat { border-left: 1px solid #dbd7c6; }
 .stat:hover strong { color: var(--rust); }
 .stat:hover div > span { text-decoration: underline; }

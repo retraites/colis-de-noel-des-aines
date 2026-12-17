@@ -47,6 +47,14 @@ for (const fichier of readdirSync("out/assets").filter(n => n.endsWith(".js"))) 
   assert.doesNotMatch(js,/chatgpt\.site|signin-with-chatgpt|oai-authenticated|cloudflare:workers|\/api\/alertes|REDACTION_EMAIL/i);
 }
 const manifeste=JSON.parse(readFileSync("out/.vite/manifest.json","utf8"));
+const accueil=readFileSync("out/index.html","utf8");
+assert.match(accueil,/class="atlas-apercu"/);
+for(const format of ["mobile","moyenne","large"]){
+  assert.ok(accueil.includes("./visuels/carte-"+format+".webp"));
+  assert.ok(existsSync("out/visuels/carte-"+format+".webp"));
+}
+assert.ok(accueil.includes(manifeste["../interface/carte-communale.tsx"].file));
+assert.ok(!accueil.includes("/* CARTE_JS */"));
 const contribution = readFileSync("out/contribuer.html","utf8");
 assert.ok(contribution.includes('rel="modulepreload" href="./'+manifeste["proposer.tsx"].file+'"'));
 assert.doesNotMatch(contribution, /rel="modulepreload" href="[^"]*\/(catalogue|marches|carte-communale)-/);

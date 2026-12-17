@@ -4,6 +4,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { relative, resolve } from "node:path";
 import { pages, descriptions } from "./pages.mjs";
 import { noticeLicence } from "./licence.mjs";
+import { donneesRegistre } from "./catalogue-registre.mjs";
 
 const dossier = fileURLToPath(new URL(".", import.meta.url));
 const racine = resolve(dossier, "..");
@@ -20,7 +21,7 @@ await build({
     { find: "next/navigation", replacement: resolve(dossier, "adaptateurs.mjs") },
     { find: /^(?:\.\.\/)+lib\/enquetes-db$/, replacement: resolve(dossier, "adaptateurs.mjs") },
   ] },
-  plugins: [{
+  plugins: [!rendu && donneesRegistre(), {
     name: "inventaire-code-public",
     async generateBundle() {
       if (rendu) return;

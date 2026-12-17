@@ -20,14 +20,14 @@ import {
   ShoppingBasket,
   X,
 } from "lucide-react";
+import { campaigns, years } from "../lib/catalogue-registre";
+import edition from "../data/edition.json";
 import {
-  campaigns,
   contexteMarche,
   csvDownload,
   campaignFields,
   dateFr,
   deptInfo,
-  edition,
   estChiffree,
   euros,
   familyNames,
@@ -42,8 +42,7 @@ import {
   prixUnitaireMarche,
   stageNames,
   where,
-  years,
-} from "../lib/catalogue";
+} from "../lib/catalogue-format";
 import { analyserRecherche, correspondRecherche } from "../lib/recherche.mjs";
 import { recherchePaniers } from "../lib/seniors.mjs";
 import { depenseConstatee } from "../lib/dossier-communal.mjs";
@@ -293,7 +292,7 @@ export function Registre() {
     actual = Math.min(page, max),
     start = (actual - 1) * size;
   const pending = isMarket ? !markets : isTown ? !communes : false;
-  const carte = ready && tab === "campagnes" && affichage === "carte";
+  const carte = (autonome || ready) && tab === "campagnes" && affichage === "carte";
   const actifs = filtresAvances(f);
   const filteredAny = !!(f.q || (!isTown && f.year) || actifs.length);
   const bilan = couverture(f.year).bilan;
@@ -315,7 +314,11 @@ export function Registre() {
     ? localiser(communes, f.q, f.dept).filter(c =>
         (!f.region || deptInfo[c[2]]?.[1] === f.region) && (cp || !codePostal(f.q) || c[0] === f.q.trim()))
     : [];
-  const save = () => {
+  const [exportEnCours, exportation] = useState(false);
+  const [erreurExport, signalerExport] = useState(false);
+  const save = async () => {
+    if (exportEnCours) return;
+    signalerExport(false);
     if (isTown) {
       csvDownload(
         "panier-public-communes-" + (f.year || "tous-exercices") + ".csv",
@@ -324,11 +327,21 @@ export function Registre() {
       );
       return;
     }
-    csvDownload(
-      isMarket ? "panier-public-marches.csv" : "panier-public-campagnes.csv",
-      filtered as unknown as Record<string, unknown>[],
-      isMarket ? marketFields : campaignFields,
-    );
+    if (isMarket) {
+      csvDownload("panier-public-marches.csv", filtered as unknown as Record<string, unknown>[], marketFields);
+      return;
+    }
+    exportation(true);
+    try {
+      const { campaignsById } = await import("../lib/catalogue");
+      const selection = filtered.map(c => {
+        const fiche = campaignsById.get(c.id);
+        if (!fiche) throw Error("Fiche absente");
+        return fiche;
+      });
+      csvDownload("panier-public-campagnes.csv", selection as unknown as Record<string, unknown>[], campaignFields);
+    } catch { signalerExport(true); }
+    finally { exportation(false); }
   };
   const go = (next: number) => {
     modifier({ page: next });
@@ -336,7 +349,7 @@ export function Registre() {
       tableRef.current.scrollIntoView({ block: "start" });
   };
   return (
-    <section className="register">
+    <section className="register" data-initial={!ready ? "" : undefined}>
       <div className="reg-title">
         <div>
           <span className="eyebrow rule">
@@ -348,12 +361,14 @@ export function Registre() {
           type="button"
           className="btn light export"
           onClick={save}
-          disabled={pending || !n}
+          disabled={pending || !n || exportEnCours}
+          aria-busy={exportEnCours}
           title="Télécharger tous les résultats de la sélection au format CSV"
         >
-          <Download size={16} /> <span>Exporter <span className="export-format">CSV</span></span>
+          <Download size={16} /> <span>{exportEnCours ? "Préparation…" : <>Exporter <span className="export-format">CSV</span></>}</span>
         </button>
       </div>
+      {erreurExport && <p role="alert">Le téléchargement a échoué. Réessayez ou <a href={chemin("/export")}>consultez les fichiers complets</a>.</p>}
       <div className="panel data-panel" ref={tableRef}>
         <div className="tabs" aria-label="Jeu de données">
           {(
@@ -592,7 +607,7 @@ export function Registre() {
                 <RotateCcw size={13} /> Réinitialiser
               </button>
             )}
-            {tab === "campagnes" && ready && (
+            {tab === "campagnes" && (autonome || ready) && (
               <div
                 className="reg-display"
                 role="group"
