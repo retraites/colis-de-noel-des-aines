@@ -1,5 +1,6 @@
 import { automate, automateActif, cleAutomate, cleEdition } from "./automate.mjs";
 import { edition } from "./edition.mjs";
+import { veille } from "./veille.mjs";
 import { marches } from "./marches.mjs";
 import { paiements } from "./paiements.mjs";
 import { territoires } from "./territoires.mjs";
@@ -57,6 +58,7 @@ export default {
     const refus = (status, message) => repondre(status, { message });
     const url = new URL(request.url);
     const route = url.pathname;
+    if (route==="/api/veille-publique" || route==="/api/veille-interne") return veille(request,env,lire);
     if (route==="/api/edition") return edition(request,env,lire);
     if (route==="/api/marches") return marches(request,env,lire);
     if (route==="/api/paiements") return paiements(request,env,lire);

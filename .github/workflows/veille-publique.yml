@@ -1,0 +1,85 @@
+name: Veille nationale des documents publics
+on:
+  schedule:
+    - cron: '38 */2 * * *'
+  workflow_dispatch:
+    inputs:
+      controle_seul:
+        description: Tester la disponibilité du service sans consulter les sites ni renvoyer de résultats
+        type: boolean
+        default: true
+        required: true
+permissions:
+  contents: read
+concurrency:
+  group: veille-publique
+  cancel-in-progress: false
+
+jobs:
+  veille:
+    if: github.repository == 'retraites/colis-de-noel-des-aines' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 23
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Tester les lecteurs sur des documents fictifs
+        run: |
+          set -euo pipefail
+          python3 -B -m unittest discover -s tests -p 'test_veille_publique.py' >/dev/null 2>&1 || {
+            echo "Échec des contrôles hors ligne."
+            exit 1
+          }
+      - name: Consulter la disponibilité du lot
+        id: lot
+        env:
+          CLE_VEILLE_PUBLIQUE: ${{ secrets.CLE_VEILLE_PUBLIQUE }}
+          CONTROLE_SEUL: ${{ github.event_name == 'schedule' && 'false' || toJSON(inputs.controle_seul) }}
+        run: |
+          set -euo pipefail
+          umask 077
+          python3 -I -B scripts/veille_publique/client.py recevoir >/dev/null 2>&1 || {
+            echo "Disponibilité non confirmée."
+            exit 1
+          }
+      - name: Préparer les outils de lecture
+        if: steps.lot.outputs.lire == 'oui'
+        run: |
+          set -euo pipefail
+          sudo apt-get -qq update >/dev/null 2>&1
+          sudo apt-get -qq install -y --no-install-recommends poppler-utils tesseract-ocr tesseract-ocr-fra >/dev/null 2>&1
+      - name: Lire les documents dans un environnement sans identifiants
+        if: steps.lot.outputs.lire == 'oui'
+        run: |
+          set -euo pipefail
+          umask 077
+          # Compte distinct, sans droit de modifier les scripts de transmission.
+          # Les deux flux sont ouverts par le lanceur. Aucun fichier de pièce.
+          outils=$(mktemp -d /tmp/lecteurs.XXXXXXXX)
+          install -m 0444 scripts/veille_publique/*.py "$outils/"
+          chmod 0555 "$outils"
+          cd /
+          ulimit -c 0
+          ulimit -f 4096
+          sudo -n -u nobody -- /usr/bin/env -i LANG=C.UTF-8 PATH=/usr/bin:/bin HOME=/nonexistent \
+            /usr/bin/python3 -I -B "$outils/client.py" lire \
+            <"$RUNNER_TEMP/veille/entree" >"$RUNNER_TEMP/veille/sortie" 2>/dev/null || {
+            echo "Lecture non confirmée."
+            exit 1
+          }
+      - name: Vérifier et transmettre les seuls résultats attendus
+        if: success() && steps.lot.outputs.lire == 'oui'
+        env:
+          CLE_VEILLE_PUBLIQUE: ${{ secrets.CLE_VEILLE_PUBLIQUE }}
+        run: |
+          set -euo pipefail
+          python3 -I -B scripts/veille_publique/client.py transmettre >/dev/null 2>&1 || {
+            echo "Transmission non confirmée."
+            exit 1
+          }
+      - name: Effacer les fichiers temporaires du lot
+        if: always()
+        run: |
+          set -euo pipefail
+          rm -f -- "$RUNNER_TEMP/veille/lot" "$RUNNER_TEMP/veille/entree" "$RUNNER_TEMP/veille/sortie"
