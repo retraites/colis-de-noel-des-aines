@@ -192,6 +192,7 @@ export function Importer({ depot }: { depot: string }) {
           occupe ? <button className="btn light" type="button" disabled={pauseDemandee} onClick={() => { pause.current = true; demanderPause(true); }}>
             {pauseDemandee ? "Pause demandée…" : "Arrêter après cet envoi"}
           </button> : disponibles.length > 0 && <>
+            <p>Les propositions sont conservées en privé sur Cloudflare. Le collectif peut faire vérifier vos sources via GitHub et Dot. <a href="/confidentialite#contributions">Conservation et droits</a></p>
             <label className="lot-confirmation">
               <input type="checkbox" checked={confirme} onChange={e => confirmer(e.target.checked)}/>
               J’ai relu chaque proposition à envoyer, vérifié les documents publics et retiré les informations privées.

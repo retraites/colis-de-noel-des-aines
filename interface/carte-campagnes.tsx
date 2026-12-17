@@ -116,7 +116,7 @@ export default function CarteCampagnes({
               </span>
               <span>
                 <i className="atlas-dot autre" />
-                Remise à établir
+                Indice ou annonce · remise à établir
               </span>
               {vue.points.length > 8 && <span>
                 <i className="atlas-group-key">4</i>Communes regroupées

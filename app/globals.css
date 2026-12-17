@@ -1886,6 +1886,11 @@ textarea.field {
   }
 }
 @media (max-width: 400px) {
+  .register-layout { grid-template-columns: minmax(0, 1fr); }
+  .register-layout > div, .tabs button { min-width: 0; }
+  .register .tabs button { flex-wrap: wrap; justify-content: center; padding-inline: 3px; }
+  .register .reg-title { flex-wrap: wrap; }
+  .register .resultline { flex-wrap: wrap; }
   .tabs button svg { display: none; }
   .tabs button { white-space: normal; }
   .reg-title .eyebrow { letter-spacing: .08em; }

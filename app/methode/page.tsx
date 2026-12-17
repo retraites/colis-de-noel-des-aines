@@ -306,11 +306,17 @@ export default function Page() {
             </p>
             <h3>Comment les nouvelles campagnes sont-elles vérifiées ?</h3>
             <p>
-              Pour Noël 2025, Dot recherche les campagnes, puis une seconde tâche
-              relit la pièce originale. Avant la publication automatique, le registre
-              contrôle l’origine municipale du document, le public, la période et
-              l’étape de distribution. Chaque fiche cite sa source, avec la page
-              lorsqu’il s’agit d’un PDF.
+              Un point marron indique qu’une campagne a laissé une trace publique datée.
+              Un article de presse, une publication associative, une annonce ou un
+              document communal peuvent suffire. La source doit permettre de reconnaître
+              la commune, le Noël concerné et les colis destinés aux aînés.
+              Le vert est réservé à une remise attestée. Un indice ne permet de
+              déduire ni le nombre de colis remis ni une dépense.
+            </p>
+            <p>
+              Pour Noël 2025, Dot recherche les campagnes et une seconde tâche relit
+              la pièce. Les contrôles automatiques vérifient la source et le périmètre
+              avant publication. Chaque fiche cite sa source et, pour un PDF, la page concernée.
             </p>
             <p>
               Une annonce reste signalée comme telle jusqu’à ce qu’une nouvelle

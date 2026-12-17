@@ -144,7 +144,7 @@ async function demarrer(){
    if(main){
      const cible=main.querySelector(".actions-ville button");
      if(cible)cible.disabled=false;
-     const montage=e=>{const action=e.target.closest('.actions-ville button,[data-partage] button');if(!action||action.closest("[data-actif]"))return;e.preventDefault();const parent=action.closest('.actions-ville,[data-partage]');if(!parent||parent.dataset.actif)return;parent.dataset.actif="oui";action.setAttribute("aria-busy","true");donnerLaMain().then(m=>m.activer(parent)).catch(()=>{delete parent.dataset.actif;action.removeAttribute("aria-busy")})};
+     const montage=e=>{const action=e.target.closest('.actions-ville button');if(!action||action.closest("[data-actif]"))return;e.preventDefault();const parent=action.closest('.actions-ville');if(!parent||parent.dataset.actif)return;parent.dataset.actif="oui";action.setAttribute("aria-busy","true");donnerLaMain().then(m=>m.activer(parent)).catch(()=>{delete parent.dataset.actif;action.removeAttribute("aria-busy")})};
      main.addEventListener("click",montage);
      const mairie=main.querySelector("[data-mairie]");
      if(mairie)fetch("./donnees/sites-mairies/"+encodeURIComponent(mairie.dataset.dept)+".json").then(r=>r.ok?r.json():{}).then(d=>{

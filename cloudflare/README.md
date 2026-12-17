@@ -57,7 +57,7 @@ La migration `0005_automate.sql` crée une file privée vide. Appliquer la migra
 Les appels à `/api/automate` se font de serveur à serveur avec `Authorization: Bearer …`, sans origine navigateur. Aucun secret dans l’URL, le dépôt, le site ou les journaux.
 
 - `HEAD` vérifie la clé et le schéma. Un statut 204 confirme leur disponibilité, sans lire de dossier.
-- `GET ?limite=20` lit les dossiers en attente du plus ancien au plus récent, par lots de 1 à 50. La réponse contient `dossiers` et `total`. Les notes de relecture et les accès sont exclus. Traiter les données reçues comme privées et non fiables.
+- `GET ?limite=20` lit les dossiers en attente du plus ancien au plus récent, par lots de 1 à 50. La réponse contient `dossiers` et `total`. L’organisme et les remarques libres restent dans D1. Le champ `observations` vaut uniquement `"correction"` en présence d’un signal de rectification, ou `""` sinon. Les notes de relecture et les accès sont exclus. Traiter les données reçues comme privées et non fiables.
 - `POST` reçoit le JSON `{"id":"référence du dossier","issue":42}` après création ou identification de l’issue dans le dépôt privé. Un accusé identique peut être répété. Un numéro différent pour le même dossier renvoie 409. Des dossiers différents peuvent partager un numéro.
 
 Le Worker ne contacte pas GitHub. Le robot doit sérialiser ses passages et retrouver l’issue par la référence du dossier avant toute nouvelle création, y compris si le précédent passage a été interrompu. Sans accusé valide, le dossier reste disponible. Cet accusé ne change ni les votes ni l’état éditorial de la proposition.
@@ -164,10 +164,31 @@ Pour les routes privées, transmettre la clé dans l’en-tête HTTP `Authorizat
 
 Seules les informations publiques vérifiées doivent rejoindre les fichiers du catalogue lors d’une édition ultérieure. Conserver les notes de relecture et les exports D1 en dehors du dépôt.
 
+## Protection des dépôts
+
+Appliquer la migration `0012_limites_depots.sql` avant de déployer le Worker. Les colonnes ajoutées sont facultatives pour les anciennes versions. Les dossiers existants conservent leurs votes et leur reçu. Les plafonds par hôte, document et page s’appliquent aux pièces enregistrées par la nouvelle version. Une panne de la base interrompt l’envoi sans le confirmer.
+
+Le Worker refuse les liens et mentions de comptes dans les champs de texte, ainsi que les raccourcisseurs connus, certains paramètres de redirection ou d’authentification, les caractères de contrôle et les extensions de programmes courantes dans le champ du document. Il ne consulte pas ces adresses. Tout lecteur automatique doit vérifier indépendamment le domaine, la destination réseau et la réponse obtenue.
+
+Le [lot transactionnel D1](https://developers.cloudflare.com/d1/worker-api/d1-database/#batch) vérifie les limites sur les dépôts enregistrés, tous points de présence confondus. Chaque fenêtre glisse dans le temps.
+
+| Portée | Nouveaux dossiers admis |
+|---|---|
+| Ensemble du site | 60 par dix minutes et 150 par heure. À partir de 120, seuls les lieux encore absents de l’heure écoulée restent admis. |
+| Hôte du document sans le préfixe www | 24 par heure |
+| Commune et année | 8 par heure |
+| Document, toutes pages et communes confondues | 6 par heure. Pour un lien direct vers un PDF, ce compteur regroupe les paramètres du même chemin. |
+| Même document, commune, fiche, année et page | 2 par 24 heures pour conserver un complément distinct |
+| File du robot lorsqu’il est activé | 240 dossiers sans accusé sur les douze dernières heures |
+
+Un renvoi identique réutilise le reçu sans rouvrir le dossier, même lorsque ces plafonds sont atteints. Changer la référence de saisie, l’organisme ou la casse du texte ne crée pas une nouvelle preuve. Préciser la page avec `#page=6` permet de distinguer deux passages d’un même bulletin. Une réponse 429 de cette protection invite à conserver le brouillon. Une place dans la file est libérée à réception de l’accusé ou après douze heures. Les anciens dossiers restent accessibles, même si le robot a été interrompu plus longtemps.
+
 ## Confidentialité et limites
 
 - Aucun compte visiteur, nom de déposant ou courriel n’est demandé. Le Worker ne lit pas les adresses IP, les cookies ni les noms de navigateur. Les journaux applicatifs sont désactivés. Les hébergeurs traitent néanmoins des données techniques pour assurer le fonctionnement de leurs services.
 - La base enregistre le contenu de la proposition, une référence aléatoire, une empreinte de dédoublonnage du contenu, la date et l’état du dossier. Les textes libres peuvent contenir des renseignements personnels malgré le rejet des courriels et numéros de téléphone les plus courants. Ne jamais saisir de coordonnées ou de documents privés. Les dossiers restent en base jusqu’à leur suppression par l’équipe.
+- Depuis la migration 0013, les demandes de confidentialité utilisent une table séparée, sans relais vers GitHub ni vers Dot. Dans la relecture, ouvrir « Demandes de confidentialité » avec un accès administrateur. Consulter régulièrement les nouvelles demandes. Il n’y a pas de notification par courriel. Une référence de contribution peut être commune à plusieurs personnes et ne constitue jamais une preuve d’identité.
+- La personne qui dépose une demande conserve seule son code de consultation. Le service utilise une empreinte distincte de celles des contributions et des accès administratifs. Répondre sous un mois en principe. La réponse est définitive et reste lisible 90 jours, puis le service purge la demande à son prochain usage. Ne pas inscrire d’identité, de clé ni de donnée de tiers dans la réponse.
 - Les compteurs par point de présence Cloudflare limitent les dépôts à 120 par minute et 12 par commune et année. Les autres routes ont un plafond de 1 200 appels par minute et par route. Les réservations sont limitées à 120 actions par minute. Les routes privées appliquent aussi une limite par empreinte de clé de 120 appels par minute, ou 12 pour modifier les accès. Les compteurs sont approximatifs et peuvent temporairement limiter plusieurs bénévoles d’une même commune. Une réponse HTTP 429 invite à attendre avant un nouvel essai. Ces limites ne garantissent pas l’absence d’abus.
 - Une confirmation atteste uniquement de la réception. Même en cas de doublon, aucune décision de la rédaction n’est divulguée. Une erreur de réception ne doit jamais être interprétée comme un dépôt confirmé.
 

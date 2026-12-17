@@ -6,6 +6,7 @@ import {
   Landmark,
   MapPin,
   Plus,
+  Share2,
 } from "lucide-react";
 import {
   amountNames,
@@ -29,6 +30,7 @@ import {
   etatCommune,
 } from "../lib/couverture";
 import { ActionsCommune } from "./alertes";
+import { autonome } from "../lib/chemins.mjs";
 import { liensDossier } from "../lib/liens-contribution.mjs";
 import { habitants65, depenseParHabitant65 } from "../lib/population-seniors.mjs";
 import { paiements, type PaiementDossier } from "../lib/paiements.mjs";
@@ -128,7 +130,16 @@ export function Territoire({
           </p>
         )}
       </div>
-      {!collectivite && historique && <ActionsCommune code={code} />}
+      <div className="suivi-entete" style={{ flexWrap: "wrap", marginBottom: "1rem" }}>
+        {!collectivite && historique && <ActionsCommune code={code} />}
+        {autonome && <button type="button" className="btn light" aria-haspopup="dialog"
+          data-diffuser={JSON.stringify({ code, annee, titre: name, etiquette: collectivite ? "Dossier territorial" : "Dossier communal",
+            texte: rows.length || notices.length
+              ? "Colis de Noël des aînés · " + [rows.length && num(rows.length) + (rows.length === 1 ? " campagne" : " campagnes"),
+                notices.length && num(notices.length) + (notices.length === 1 ? " marché" : " marchés")].filter(Boolean).join(" et ") + (annee ? " en " + annee : "") + ". Consultez les sources."
+              : "Aidez-nous à retrouver une source sur les colis de Noël des aînés" + (annee ? " en " + annee : "") + "." })}>
+          <Share2 size={16} aria-hidden="true" />Partager ce dossier</button>}
+      </div>
       <div className="two-col">
         <div>
           {horsFiche.length > 0 && (

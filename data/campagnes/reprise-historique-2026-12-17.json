@@ -1,0 +1,1360 @@
+[
+  {
+    "city": "Oncy-sur-École",
+    "code": "91463",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune d’Oncy-sur-École",
+    "title": "Colis de Noël de produits gourmands remis aux aînés",
+    "year": 2026,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; seuil non indiqué.",
+    "note": "La commune rapporte que les élus sont allés remettre des colis garnis de produits gourmands aux aînés le lundi 14 décembre 2026, avec l’appui des agents techniques. Aucun décompte ni produit précis n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://www.oncy-sur-ecole.fr/des-colis-de-noel-pour-nos-anciens/",
+        "title": "Des colis de Noël pour nos anciens",
+        "publisher": "Commune d’Oncy-sur-École",
+        "date": "2026-12-15",
+        "locator": "Actualité municipale publiée le 15 décembre 2026."
+      }
+    ],
+    "id": "91463-2026-colis-de-noel-de-produits-gourmands-remis-aux-aines"
+  },
+  {
+    "city": "Sainte-Thérence",
+    "code": "03261",
+    "dept": "03",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Sainte-Thérence",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2025,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; âge minimal non indiqué.",
+    "note": "La municipalité a remis avant Noël un colis comprenant un coffret gourmand, un parapluie et un bon de repas. Les denrées et la quantité ne sont pas précisées. Le repas annuel est documenté séparément.",
+    "sources": [
+      {
+        "url": "https://www.sainte-therence.fr/userfile/fichier-telechargement/1769528593-Gazette-2025.pdf#page=18",
+        "title": "Gazette municipale 2025 de Sainte-Thérence",
+        "publisher": "Commune de Sainte-Thérence",
+        "date": null,
+        "locator": "Page PDF 18, « Colis des aînés »."
+      }
+    ],
+    "id": "03261-2025-colis-gourmands-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "D'Huison-Longueville",
+    "code": "91198",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "CCAS de D’Huison-Longueville",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "indice",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 70 ans empêchés pour raisons de santé d’assister au repas des seniors.",
+    "note": "Le panier gourmand du CCAS est lié à l’opération de décembre 2024 pour les plus de 70 ans empêchés pour raisons de santé. Le 15 décembre est la date du repas. Le jour de remise des colis, leur quantité et leur montant ne sont pas indiqués.",
+    "sources": [
+      {
+        "url": "https://www.dhuison-longueville.fr/wp-content/uploads/2025/02/BM-N%C2%B054-VF_compressed-1.pdf#page=19",
+        "title": "Bulletin municipal n° 54 de janvier 2025",
+        "publisher": "Commune de D’Huison-Longueville",
+        "date": null,
+        "locator": "Page 1 du PDF pour le millésime et page 19 pour le bilan du CCAS (page imprimée 17)."
+      },
+      {
+        "url": "https://www.dhuison-longueville.fr/ccas/",
+        "title": "Le colis de Noël",
+        "publisher": "Commune de D’Huison-Longueville",
+        "date": null,
+        "locator": "Rubrique Pour les seniors."
+      }
+    ],
+    "id": "91198-2024-colis-gourmands-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "Duclair",
+    "code": "76222",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune et CCAS de Duclair",
+    "title": "Colis de Noël des aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "indice",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de la résidence pour personnes âgées Germaine Coty.",
+    "note": "Des confitures sont mentionnées pour la résidence Germaine Coty. Le rattachement à Noël 2024 est à confirmer. L’opération de décembre 2025 en EHPAD est distincte.",
+    "sources": [
+      {
+        "url": "https://www.duclair.fr/actualites/distribution-colis-de-noel/",
+        "title": "Distribution colis de Noël",
+        "publisher": "Ville de Duclair",
+        "date": null,
+        "locator": "Article municipal : visite de remise du vendredi 3 janvier 2025."
+      },
+      {
+        "url": "https://www.duclair.fr/solidarite/residence-germaine-coty/",
+        "title": "Résidence Germaine Coty",
+        "publisher": "Ville de Duclair",
+        "date": null,
+        "locator": "La présentation précise qu’il s’agit d’une résidence pour personnes âgées gérée par le CCAS."
+      }
+    ],
+    "id": "76222-2024-confitures-locales-de-noel-remises-aux-aines-de-la-residence-germaine-coty"
+  },
+  {
+    "city": "Mazan",
+    "code": "84072",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Ville et CCAS de Mazan",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 353,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants inscrits âgés de 75 ans et plus.",
+    "note": "La Ville et le CCAS ont distribué 353 colis gourmands de Noël : nectar de fruits, foie gras, brandade, délice d’aubergine, sauté de dinde, financiers et vin rouge. Le bulletin ne précise pas le jour de remise.",
+    "sources": [
+      {
+        "url": "https://www.lacove.fr/fileadmin/mediatheque/mazan/documents/publications/bulletin_hiver_2024-2025_FINAL_web.pdf#page=34",
+        "title": "Mazan infos, hiver 2024–2025",
+        "publisher": "Ville de Mazan",
+        "date": null,
+        "locator": "Page 34, rubrique Solidarité."
+      }
+    ],
+    "id": "84072-2024-colis-gourmands-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "Saint-Gilles-de-Crétot",
+    "code": "76585",
+    "dept": "76",
+    "region": "Normandie",
+    "org": "Commune de Saint-Gilles-de-Crétot",
+    "title": "Paniers de Noël remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ayant choisi le colis plutôt que le repas ; âge minimal non indiqué pour le colis.",
+    "note": "Le 18 décembre 2024, la commune a remis les colis de Noël préparés par l’épicerie Le Panier du Chêne. La photographie de la remise montre un panier contenant une bouteille et des produits alimentaires emballés ; la composition détaillée et la quantité ne sont pas publiées. Les boissons et le cake de l’accueil sont distincts.",
+    "sources": [
+      {
+        "url": "https://www.saint-gilles-de-cretot.fr/actualites/18-decembre-Remise-des-colis-aux-aines-14/",
+        "title": "18 décembre : remise des colis aux aînés",
+        "publisher": "Commune de Saint-Gilles-de-Crétot",
+        "date": null,
+        "locator": "Texte et photographie du panier remis (en bas à droite du montage municipal)."
+      },
+      {
+        "url": "https://www.saint-gilles-de-cretot.fr/fichiers/comptesrendus/12-PV-DU-281124.pdf#page=7",
+        "title": "Procès-verbal du conseil municipal du 28 novembre 2024",
+        "publisher": "Commune de Saint-Gilles-de-Crétot",
+        "date": "2024-11-28",
+        "locator": "Page 7 : le calendrier fixe la remise au 18 décembre 2024."
+      }
+    ],
+    "id": "76585-2024-paniers-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "Villeneuve-du-Paréage",
+    "code": "09339",
+    "dept": "09",
+    "region": "Occitanie",
+    "org": "Commune de Villeneuve-du-Paréage",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2024,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 77,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 70 ans et plus.",
+    "note": "La commission municipale chargée des colis de Noël et des élus ont remis 77 colis le samedi 14 décembre 2024 dans la commune. Le coffret illustré contient notamment des biscuits, des bocaux alimentaires et une bouteille.",
+    "sources": [
+      {
+        "url": "https://www.villeneuvedupareage.fr/download/dl-7-fr-BROCHURE2024.pdf#page=4",
+        "title": "Magazine d’informations municipales, janvier 2025",
+        "publisher": "Mairie de Villeneuve-du-Paréage",
+        "date": null,
+        "locator": "Page 4 ; photographie du coffret ouvert contrôlée visuellement."
+      }
+    ],
+    "id": "09339-2024-colis-alimentaires-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "Cognin",
+    "code": "73087",
+    "dept": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Cognin",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 80 ans.",
+    "note": "La distribution a eu lieu le 9 décembre 2023. Environ 200 personnes sont venues retirer leur colis et plus de 380 bénéficiaires ont profité de l’opération ; aucun de ces nombres n’est un total de colis. Les entreprises locales J’aime Boch’O et Boc’Alpin, bocalerie alimentaire, ont confectionné les colis. Le menu exact n’est pas décrit.",
+    "sources": [
+      {
+        "url": "https://www.cognin.fr/fileadmin/mediatheque/cognin/commune/publication/WEB_BM_COGNIN_Janvier_2024.pdf#page=38",
+        "title": "Bulletin municipal de Cognin, janvier 2024",
+        "publisher": "Ville de Cognin",
+        "date": null,
+        "locator": "Page 38, rubrique « Les colis de Noël »."
+      }
+    ],
+    "id": "73087-2023-colis-gourmands-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "Hordain",
+    "code": "59313",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune d’Hordain",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2023,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 140,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de plus de 70 ans, selon le bilan municipal.",
+    "note": "Le bulletin confirme la remise de 140 colis de Noël les 15 et 16 décembre 2023. La photo des colis aux aînés montre notamment des bouteilles et des produits alimentaires emballés. Une jacinthe accompagnait les colis selon le bilan. Les friandises et brioches des écoles sont une opération distincte.",
+    "sources": [
+      {
+        "url": "https://hordain.fr/sites/default/files/pdf_Echo%202024/Echo%20JANVIER%202024%20i.pdf#page=12",
+        "title": "L’Écho hordinois n°1, janvier 2024",
+        "publisher": "Commune d’Hordain",
+        "date": null,
+        "locator": "Page 12 du PDF, photographie contrôlée visuellement ; bilan page 16."
+      }
+    ],
+    "id": "59313-2023-colis-alimentaires-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "Aubazines",
+    "code": "19013",
+    "dept": "19",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune d’Aubazines",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés âgés de 80 ans ou plus.",
+    "note": "L’équipe municipale a distribué par secteur les colis de Noël le 17 décembre 2022. Ils comprenaient notamment du confit de canard, des terrines et des chocolats. Le nombre de colis n’est pas publié.",
+    "sources": [
+      {
+        "url": "https://www.ville-aubazine.fr/wp-content/uploads/2023/02/Bulletin-municipal-02.23.pdf#page=17",
+        "title": "Aubazine Mag n°5, février 2023",
+        "publisher": "Commune d’Aubazines",
+        "date": null,
+        "locator": "Page 17, rubrique « Un présent pour nos anciens à Noël »."
+      }
+    ],
+    "id": "19013-2022-colis-alimentaires-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "Commelle-Vernay",
+    "code": "42069",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Commelle-Vernay",
+    "title": "Colis de Noël alimentaires remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 147,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui ne souhaitaient pas ou ne pouvaient pas participer au repas.",
+    "note": "Les élus ont distribué 147 colis de Noël (82 doubles, 65 individuels) à 229 aînés juste avant les fêtes de 2022. La photo de la rubrique montre le coffret ouvert et ses produits emballés. Les mets du repas du 10 décembre ne décrivent pas la composition des colis.",
+    "sources": [
+      {
+        "url": "https://www.mairie-commelle-vernay.fr/img/documents/2023/01/adfd31d37f334185aa611f66c74571d6d4f2979b.pdf#page=6",
+        "title": "Bulletin municipal de Commelle-Vernay, Distribution des colis de Noël",
+        "publisher": "Commune de Commelle-Vernay",
+        "date": null,
+        "locator": "Édition 2023, p. 6 ; texte original et photographie de la distribution."
+      }
+    ],
+    "id": "42069-2022-colis-de-noel-alimentaires-remis-aux-aines"
+  },
+  {
+    "city": "Heillecourt",
+    "code": "54257",
+    "dept": "54",
+    "region": "Grand Est",
+    "org": "Commune et CCAS de Heillecourt",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 578,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 70 ans et plus.",
+    "note": "La municipalité et le CCAS ont distribué 578 colis gourmands pour Noël 2022. Les élus et membres du CCAS les ont remis en mains propres aux personnes qui, pour des raisons de santé, n’avaient pas pu venir en mairie. Le bulletin ne détaille pas les denrées.",
+    "sources": [
+      {
+        "url": "https://www.heillecourt.fr/wp-content/uploads/2023/01/HEILLECOURT-HNV30-janvier2023.pdf#page=7",
+        "title": "Heillecourt Notre Ville n°30, janvier 2023",
+        "publisher": "Commune de Heillecourt",
+        "date": null,
+        "locator": "Page 7, « Le Père Noël n’a pas oublié les seniors ! »."
+      }
+    ],
+    "id": "54257-2022-colis-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "Lestrem",
+    "code": "62502",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Lestrem",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 680,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 67 ans ayant répondu à l’invitation.",
+    "note": "Les élus ont remis 680 colis de Noël les 20 et 21 décembre 2022. Le bulletin municipal mentionne des mets de fête et un set de table, sans détailler les aliments.",
+    "sources": [
+      {
+        "url": "https://www.ville-lestrem.fr/wp-content/uploads/2023/07/Info-LESTREM_Janvier-2023.pdf#page=6",
+        "title": "Info Lestrem, janvier 2023",
+        "publisher": "Commune de Lestrem",
+        "date": null,
+        "locator": "Page 6, « Un colis pour tous ! »."
+      }
+    ],
+    "id": "62502-2022-colis-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "Mortemart",
+    "code": "87101",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Mortemart",
+    "title": "Colis de Noël du terroir remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 70 ans et plus.",
+    "note": "Trente-huit personnes, dont cinq couples, ont bénéficié de colis de Noël comprenant des produits locaux et des chocolats bio. Le chiffre de 38 dénombre les bénéficiaires, pas les colis.",
+    "sources": [
+      {
+        "url": "https://mortemart.fr/wp-content/uploads/2023/04/pv-du-18-decembre-2022.pdf#page=3",
+        "title": "Procès-verbal du conseil municipal du 18 décembre 2022",
+        "publisher": "Commune de Mortemart",
+        "date": "2022-12-18",
+        "locator": "Page 3, rubrique « Cadeaux de Noël »."
+      },
+      {
+        "url": "https://mortemart.fr/wp-content/uploads/2024/03/BAT-BM-MORTEMART-2023.pdf#page=4",
+        "title": "Bulletin municipal de Mortemart n°6, février 2023",
+        "publisher": "Commune de Mortemart",
+        "date": null,
+        "locator": "Page 4, « Cadeaux de Noël 2022 »."
+      }
+    ],
+    "id": "87101-2022-colis-de-noel-du-terroir-remis-aux-aines"
+  },
+  {
+    "city": "Saint-Étienne-de-Maurs",
+    "code": "15184",
+    "dept": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Saint-Étienne-de-Maurs",
+    "title": "Coffrets gourmands de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune ; âge minimal non indiqué.",
+    "note": "Les membres du conseil municipal ont distribué le traditionnel coffret gourmand aux seniors pour Noël 2022. Le bulletin ne précise ni la composition, ni la quantité, ni le jour de remise.",
+    "sources": [
+      {
+        "url": "https://www.saint-etienne-de-maurs.fr/userfile/fichier-telechargement/1674735136-bulletin-municipal-N22.pdf#page=8",
+        "title": "Bulletin municipal de Saint-Étienne-de-Maurs n°22",
+        "publisher": "Commune de Saint-Étienne-de-Maurs",
+        "date": null,
+        "locator": "Page 8, rubrique « Colis de Noël » ; page 2 pour le millésime."
+      }
+    ],
+    "id": "15184-2022-coffrets-gourmands-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "Thumeries",
+    "code": "59592",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS de Thumeries",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2022,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; âge minimal non indiqué.",
+    "note": "La maire et les membres de la commission du CCAS ont remis à domicile des colis de Noël garnis de douceurs. La composition détaillée, la date exacte et le nombre de colis ne sont pas publiés.",
+    "sources": [
+      {
+        "url": "https://www.thumeries.fr/wp-content/uploads/2023/02/Thumeries-new-21x25-Janvier-2023-n%C2%B0138-40-pages-internet.pdf#page=30",
+        "title": "Bulletin municipal de Thumeries n°138, janvier 2023",
+        "publisher": "Commune de Thumeries",
+        "date": null,
+        "locator": "Page 30, « Colis des aînés »."
+      }
+    ],
+    "id": "59592-2022-colis-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "Commelle-Vernay",
+    "code": "42069",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Commelle-Vernay",
+    "title": "Colis de Noël alimentaires remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 118,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés qui ne souhaitaient pas ou ne pouvaient pas participer au repas.",
+    "note": "Le conseil municipal a distribué 118 colis de Noël (41 individuels et 77 doubles) à 195 aînés avant les fêtes de 2021. La photo de l’opération montre un coffret ouvert avec des produits alimentaires en bocaux et bouteilles. L’âge minimal et la date précise de remise ne sont pas établis pour cette distribution.",
+    "sources": [
+      {
+        "url": "https://www.mairie-commelle-vernay.fr/img/documents/2022/01/1ea2859dad959935c8c87b91cd9c79a329bd9173.pdf#page=8",
+        "title": "Bulletin municipal de Commelle-Vernay, Distribution des colis de Noël",
+        "publisher": "Commune de Commelle-Vernay",
+        "date": null,
+        "locator": "Édition 2022, p. 8 ; texte original et photographie du coffret ouvert."
+      }
+    ],
+    "id": "42069-2021-colis-de-noel-alimentaires-remis-aux-aines"
+  },
+  {
+    "city": "Doué-en-Anjou",
+    "code": "49125",
+    "dept": "49",
+    "region": "Pays de la Loire",
+    "org": "Commune et CCAS de Doué-en-Anjou",
+    "title": "Colis de Noël gourmands remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 1214,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés concernés par le remplacement de repas ou goûters annulés ; âge minimal non indiqué.",
+    "note": "Le CCAS et les élus ont confectionné et distribué à domicile 1 214 colis de Noël fin 2021. Le rapport d’activité décrit des paquets garnis de douceurs, sans préciser les denrées ou les dates de remise.",
+    "sources": [
+      {
+        "url": "https://www.doue-en-anjou.fr/wp-content/uploads/2022/03/le_mag_doue_en_anjou_19_mars_BD.pdf#page=4",
+        "title": "Doué-en-Anjou Le Mag n°19, mars 2022",
+        "publisher": "Commune de Doué-en-Anjou",
+        "date": null,
+        "locator": "Page 4, « Un colis de Noël pour les aînés »."
+      },
+      {
+        "url": "https://www.doue-en-anjou.fr/wp-content/uploads/2022/03/Rapport_activite_2021_VF_BD.pdf#page=49",
+        "title": "Rapport d’activité 2021 de Doué-en-Anjou",
+        "publisher": "Commune de Doué-en-Anjou",
+        "date": null,
+        "locator": "Page 49, distribution à domicile et colis garnis de douceurs."
+      }
+    ],
+    "id": "49125-2021-colis-de-noel-gourmands-remis-aux-aines"
+  },
+  {
+    "city": "Janville-sur-Juine",
+    "code": "91318",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune de Janville-sur-Juine",
+    "title": "Colis de Noël de gourmandises régionales remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune.",
+    "note": "La lettre municipale confirme la distribution de colis de Noël aux seniors le 11 décembre 2021, avec des gourmandises provenant exclusivement de producteurs de la région. Le bilan ne donne ni quantité ni composition détaillée.",
+    "sources": [
+      {
+        "url": "https://www.janville-sur-juine.fr/pdf/page/5-8.pdf#page=2",
+        "title": "Lettre municipale de Janville-sur-Juine, rétrospective",
+        "publisher": "Commune de Janville-sur-Juine",
+        "date": null,
+        "locator": "Janvier 2022, p. PDF 2, retour sur le 11 décembre 2021."
+      }
+    ],
+    "id": "91318-2021-colis-de-noel-de-gourmandises-regionales-remis-aux-aines"
+  },
+  {
+    "city": "Les Attaques",
+    "code": "62043",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune et CCAS des Attaques",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; âge minimal non indiqué pour cette édition.",
+    "note": "Deux cents bénéficiaires ont retiré leur colis de Noël en salle polyvalente. Le bulletin décrit des mets de fête achetés auprès de commerces locaux, sans les détailler. Les bons d’achat choisis par 175 autres personnes ne sont pas comptés comme colis.",
+    "sources": [
+      {
+        "url": "https://www.lesattaques.fr/application/files/6116/4666/9587/Les_Attaques_infos_n29_Web.pdf#page=8",
+        "title": "Les Attaques infos n°29, premier trimestre 2022",
+        "publisher": "Commune des Attaques",
+        "date": null,
+        "locator": "Page 8, retour sur les fêtes de Noël."
+      }
+    ],
+    "id": "62043-2021-colis-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "Nogentel",
+    "code": "02554",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "Commune de Nogentel",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 121,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune ; âge minimal non indiqué.",
+    "note": "L’équipe municipale a distribué 66 colis individuels et 55 colis pour deux personnes, accompagnés d’un ballotin de chocolats du chocolatier local. Les colis gourmands ont remplacé le repas des aînés annulé une deuxième année. Le bulletin ne précise pas le jour de remise.",
+    "sources": [
+      {
+        "url": "https://nogentel.fr/IMG/pdf/bulletin_2022_allege.pdf#page=9",
+        "title": "Bulletin municipal de Nogentel 2022",
+        "publisher": "Commune de Nogentel",
+        "date": null,
+        "locator": "Page 9, « Colis de Noël pour les aînés »."
+      }
+    ],
+    "id": "02554-2021-colis-gourmands-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "Riorges",
+    "code": "42184",
+    "dept": "42",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville de Riorges",
+    "title": "Boîtes de chocolats de Noël remises aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Riorgeois de plus de 80 ans.",
+    "note": "Le bulletin de janvier 2022 atteste que les boîtes de chocolats annoncées pour Noël ont bien été distribuées à domicile en décembre 2021. Le repas des aînés, qui a été reporté, est une action distincte. Le nombre de boîtes n’est pas précisé.",
+    "sources": [
+      {
+        "url": "https://www.riorges.fr/images/publications/Riorges-Magazine/2022/_N271_JANVIER_2022.pdf#page=14",
+        "title": "Riorges magazine n°271, janvier 2022",
+        "publisher": "Ville de Riorges",
+        "date": null,
+        "locator": "Page 14, rétrospective de décembre 2021."
+      },
+      {
+        "url": "https://www.riorges.fr/images/publications/Riorges-Magazine/2021/MD_N269_OCTOBRE_2021.pdf#page=7",
+        "title": "Riorges magazine n°269, octobre 2021",
+        "publisher": "Ville de Riorges",
+        "date": null,
+        "locator": "Page 7, programme de Noël : boîtes de chocolats offertes par la municipalité."
+      }
+    ],
+    "id": "42184-2021-boites-de-chocolats-de-noel-remises-aux-aines"
+  },
+  {
+    "city": "Saint-Prest",
+    "code": "28358",
+    "dept": "28",
+    "region": "Centre-Val de Loire",
+    "org": "CCAS de Saint-Prest",
+    "title": "Colis de Noël des aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "indice",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Plus de 70 ans, habitants de la commune inscrits sur les listes électorales.",
+    "note": "Le bulletin mentionne un repas à emporter et un almanach sous la rubrique des colis de Noël. La nature du colis alimentaire est à confirmer.",
+    "sources": [
+      {
+        "url": "https://www.ville-saintprest.fr/download/kiosque/aesp_n8_basse_definition.pdf#page=12",
+        "title": "À l’Eure de Saint-Prest n°8, janvier 2022",
+        "publisher": "Ville de Saint-Prest",
+        "date": null,
+        "locator": "Page 12, rubrique « CCAS : Colis de Noël »."
+      }
+    ],
+    "id": "28358-2021-colis-alimentaires-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "Saint-Sulpice-le-Dunois",
+    "code": "23244",
+    "dept": "23",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Saint-Sulpice-le-Dunois, commission sociale",
+    "title": "Colis de Noël alimentaires remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés ; seuil d’âge non indiqué.",
+    "note": "Le magazine local rapporte la remise de colis de Noël en 2021 à domicile et en maison de retraite. Les photos montrent des produits emballés et des bocaux. Le bilan compte 68 ayants droit, sans dénombrement distinct des colis.",
+    "sources": [
+      {
+        "url": "https://paysdunois.fr/IMG/pdf/v10_-_magazine_semestriel_no65_-_janvier_2022.pdf#page=14",
+        "title": "Magazine semestriel du Pays dunois n°65, janvier 2022",
+        "publisher": "Pays dunois",
+        "date": null,
+        "locator": "Page 14, « La distribution des colis de Noël »."
+      }
+    ],
+    "id": "23244-2021-colis-de-noel-alimentaires-remis-aux-aines"
+  },
+  {
+    "city": "Taulé",
+    "code": "29279",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "Commune et CCAS de Taulé",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2021,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de plus de 80 ans.",
+    "note": "Pour Noël 2021, les élus et bénévoles ont remis à domicile le colis offert par le CCAS. Il incluait une boîte de chocolats et un almanach de la Bretagne. Le bulletin ne précise pas le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://commune-taule.fr/wp-content/uploads/2022/02/bulletin_municipal_V0_2022-1.pdf#page=5",
+        "title": "Bulletin municipal de Taulé n°61, janvier 2022",
+        "publisher": "Commune de Taulé",
+        "date": null,
+        "locator": "Page 5, « Les colis de Noël »."
+      }
+    ],
+    "id": "29279-2021-colis-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "Bussy-Saint-Georges",
+    "code": "77058",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Bussy-Saint-Georges",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la ville ; âge minimal non indiqué.",
+    "note": "Le maire et les élus ont remis les colis de Noël préparés par le CCAS à 500 aînés. Ils comprenaient notamment du miel local et des gâteaux. Le bulletin indique 500 bénéficiaires, sans compter séparément les colis.",
+    "sources": [
+      {
+        "url": "https://www.bussysaintgeorges.fr/wp-content/uploads/2023/01/Bussy-Mag-N%C2%B0209-BD.pdf#page=27",
+        "title": "BussyMAG n°209, février–mars 2021",
+        "publisher": "Commune de Bussy-Saint-Georges",
+        "date": null,
+        "locator": "Page 27, « Un Noël magique et solidaire »."
+      }
+    ],
+    "id": "77058-2020-colis-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "Fontenay-Saint-Père",
+    "code": "78246",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune de Fontenay-Saint-Père",
+    "title": "92 paniers gourmands de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 92,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village ; âge minimal non indiqué.",
+    "note": "La municipalité a remis un panier gourmand à chacun des 92 aînés le 18 décembre 2020. Les enfants avaient préparé des cartes de Noël. Ce geste remplaçait le repas de Noël prévu en janvier 2021.",
+    "sources": [
+      {
+        "url": "https://www.fontenay-saint-pere.fr/wp-content/uploads/2024/11/Bulletin-municipal-2020-2021.pdf#page=12",
+        "title": "Au fil des jours, bulletin municipal 2020–2021",
+        "publisher": "Commune de Fontenay-Saint-Père",
+        "date": null,
+        "locator": "Page 12, rubrique « CCAS / Colis de Noël »."
+      }
+    ],
+    "id": "78246-2020-92-paniers-gourmands-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "Lezoux",
+    "code": "63195",
+    "dept": "63",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Ville de Lezoux",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Résidents de la Maison Saint-Joseph.",
+    "note": "L’établissement rapporte que des résidents ont reçu les colis de Noël de la Ville, contenant des chocolats et des financiers, ainsi que des produits de toilette. Aucun total ni date exacte de remise n’est donné.",
+    "sources": [
+      {
+        "url": "https://ehpadsaintjoseph-lezoux.com/wp-content/uploads/sites/75/2021/02/Bulletin-MSJ-01-2021_compressed.pdf#page=23",
+        "title": "Bulletin de la Maison Saint-Joseph du 28 janvier 2021",
+        "publisher": "Maison Saint-Joseph de Lezoux",
+        "date": "2021-01-28",
+        "locator": "Pages 23–24, section dédiée aux colis municipaux."
+      }
+    ],
+    "id": "63195-2020-colis-gourmands-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "Lucinges",
+    "code": "74153",
+    "dept": "74",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Lucinges",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "indice",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes nées avant 1940, selon le bulletin.",
+    "note": "Le bilan cite des colis de Noël et les commerces qui ont fourni des produits. La présence de denrées dans les colis reste à vérifier.",
+    "sources": [
+      {
+        "url": "https://lucinges.fr/wp-content/uploads/2021/01/lucinges-bulletin-2021.pdf#page=10",
+        "title": "Bulletin municipal 2021 de Lucinges, Bilan du CCAS",
+        "publisher": "Commune de Lucinges",
+        "date": null,
+        "locator": "Page PDF 10 : bilan de 2020."
+      }
+    ],
+    "id": "74153-2020-colis-de-noel-de-commerces-de-bouche-remis-aux-aines"
+  },
+  {
+    "city": "Roquefort",
+    "code": "47225",
+    "dept": "47",
+    "region": "Nouvelle-Aquitaine",
+    "org": "Commune de Roquefort (Lot-et-Garonne)",
+    "title": "Colis de Noël des aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "indice",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de plus de 70 ans.",
+    "note": "Le colis de Noël apparaît dans le bilan. Les retours au livre d’or sont un indice indirect et le déroulement de la remise reste à confirmer.",
+    "sources": [
+      {
+        "url": "https://roquefort47.fr/wp-content/uploads/2023/03/echo_roquefortais_janvier2021_web.pdf#page=8",
+        "title": "L’Écho Roquefortais n°1, janvier 2021",
+        "publisher": "Commune de Roquefort",
+        "date": null,
+        "locator": "Page 8, rubrique « Action municipale envers les séniors »."
+      }
+    ],
+    "id": "47225-2020-colis-de-noel-alimentaires-remis-aux-aines"
+  },
+  {
+    "city": "Vulaines-sur-Seine",
+    "code": "77533",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune et CCAS de Vulaines-sur-Seine",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 217,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 75 ans et plus.",
+    "note": "Les élus et les membres du CCAS ont apporté 217 colis gourmands à domicile du 11 au 14 décembre 2020. Des cartes de vœux réalisées au centre de loisirs accompagnaient les colis. Le bulletin ne détaille pas les aliments.",
+    "sources": [
+      {
+        "url": "https://www.vulaines-sur-seine.fr/wp-content/uploads/2021/01/trompette_mak_9.pdf#page=7",
+        "title": "La Trompette, journal communal 2020 n°1",
+        "publisher": "Commune de Vulaines-sur-Seine",
+        "date": null,
+        "locator": "Page 7, rubrique « La traditionnelle distribution des colis de Noël »."
+      }
+    ],
+    "id": "77533-2020-colis-gourmands-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "Waldolwisheim",
+    "code": "67515",
+    "dept": "67",
+    "region": "Grand Est",
+    "org": "Commission communale d’action sociale de Waldolwisheim",
+    "title": "Paniers garnis de Noël du terroir remis aux aînés",
+    "year": 2020,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de 75 ans et plus selon le bulletin rétrospectif.",
+    "note": "Le bulletin confirme le portage des paniers garnis de produits du terroir au domicile des aînés, en remplacement de la traditionnelle fête de Noël. La photo montre le panier avec notamment un bocal alimentaire et une décoration. Aucun nombre ni date de remise exacte n’est donné.",
+    "sources": [
+      {
+        "url": "https://www.waldolwisheim.fr/uploads/images/Mairie/Bulletin%20municipal/BMI%2070.pdf#page=3",
+        "title": "Bulletin municipal n°70 de Waldolwisheim, CCAS",
+        "publisher": "Commune de Waldolwisheim",
+        "date": null,
+        "locator": "Décembre 2020, p. 3 ; photographie du panier."
+      },
+      {
+        "url": "https://www.waldolwisheim.fr/uploads/images/Mairie/Conseil%20municipal/CM20201204.pdf#page=7",
+        "title": "Conseil municipal de Waldolwisheim, séance du 4 décembre 2020",
+        "publisher": "Commune de Waldolwisheim",
+        "date": "2020-12-04",
+        "locator": "Page 7, décision relative aux paniers des aînés."
+      }
+    ],
+    "id": "67515-2020-paniers-garnis-de-noel-du-terroir-remis-aux-aines"
+  },
+  {
+    "city": "Ensuès-la-Redonne",
+    "code": "13033",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune d’Ensuès-la-Redonne",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune, âge minimal non indiqué.",
+    "note": "La mairie rapporte avoir distribué aux aînés des colis de Noël composés de produits bio et locaux à l’issue du spectacle au Cadran. Aucun nombre ni date exacte n’est indiqué.",
+    "sources": [
+      {
+        "url": "https://mairie-ensues.fr/wp-content/uploads/2025/07/BM-46-Web.pdf#page=18",
+        "title": "Empreintes n° 46, octobre–décembre 2019",
+        "publisher": "Mairie d’Ensuès-la-Redonne",
+        "date": null,
+        "locator": "Page 18 du PDF, rubrique « Les séniors à la fête aussi »."
+      }
+    ],
+    "id": "13033-2019-colis-gourmands-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "Luçay-le-Mâle",
+    "code": "36103",
+    "dept": "36",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Luçay-le-Mâle",
+    "title": "Colis de Noël des aînés",
+    "year": 2019,
+    "family": "festif",
+    "stage": "annonce",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "Le retrait des colis de Noël était proposé le 3 décembre 2019. Le rappel aux personnes qui ne sont pas venues ne confirme pas la remise effective.",
+    "sources": [
+      {
+        "url": "https://lucaylemale.fr/wp-content/uploads/2020/06/Lanterne-1er-trimestre-2020.pdf#page=6",
+        "title": "La Lanterne, bulletin d’informations du premier trimestre 2020",
+        "publisher": "Commune de Luçay-le-Mâle",
+        "date": null,
+        "locator": "Page 4 imprimée, page 6 du PDF ; encadré « Colis de Noël » contrôlé visuellement."
+      }
+    ],
+    "id": "36103-2019-colis-gourmands-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "Chaulnes",
+    "code": "80186",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "CCAS et commune de Chaulnes",
+    "title": "Colis alimentaires de Noël remis aux aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 171,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Habitants âgés de 70 ans et plus selon la présentation du dispositif.",
+    "note": "Le CCAS et des élus ont distribué 171 colis de produits alimentaires festifs à 51 couples et 120 personnes seules. Le bulletin ne détaille ni les produits ni la date exacte.",
+    "sources": [
+      {
+        "url": "https://www.mairiechaulnes.fr/wp-content/uploads/2022/01/Numero-75-1.pdf#page=13",
+        "title": "Bulletin municipal de Chaulnes n°75, vœux 2018",
+        "publisher": "Commune de Chaulnes",
+        "date": null,
+        "locator": "Page 13, rubrique « Colis de Noël 2017 »."
+      }
+    ],
+    "id": "80186-2017-colis-alimentaires-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "Guilers",
+    "code": "29069",
+    "dept": "29",
+    "region": "Bretagne",
+    "org": "Commune et CCAS de Guilers",
+    "title": "Colis de Noël remis aux aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 83 ans n’ayant pas participé au repas du mois d’octobre.",
+    "note": "Le 6 décembre 2017, les élus et membres du CCAS ont apporté des colis de gâteaux et de confiseries à domicile à 85 aînés. Le nombre de bénéficiaires est distinct d’un nombre de colis ; le goûter du 13 décembre est une autre opération.",
+    "sources": [
+      {
+        "url": "https://www.mairie-guilers.fr/sites/default/files/public/guilersmag_29_hd.pdf#page=4",
+        "title": "GuilersMag n°29, février 2018",
+        "publisher": "Commune de Guilers",
+        "date": null,
+        "locator": "Page 4, rétrospective du 6 décembre 2017."
+      }
+    ],
+    "id": "29069-2017-colis-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "Parmain",
+    "code": "95480",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Commune de Parmain",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2017,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 230,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de plus de 65 ans ne participant pas au repas de l’Âge d’or.",
+    "note": "La municipalité a distribué 110 colis individuels et 120 colis pour couples, soit 230 colis gourmands de produits du terroir du Sud-Ouest. Le bulletin ne précise pas les aliments ni le jour de remise. Le repas de l’Âge d’or était une opération distincte.",
+    "sources": [
+      {
+        "url": "https://ville-parmain.fr/sites/parmain-resources/bulletins-municipaux/2018/bulletin_71_2018.pdf#page=8",
+        "title": "Bulletin municipal de Parmain n°71, 2018",
+        "publisher": "Commune de Parmain",
+        "date": null,
+        "locator": "Page 8, rubrique « Colis de Noël », bilan des fêtes de décembre 2017."
+      }
+    ],
+    "id": "95480-2017-colis-gourmands-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "Peyrieu",
+    "code": "01294",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Peyrieu et bénévoles",
+    "title": "64 colis de Noël remis aux aînés",
+    "year": 2016,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 64,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés du village, y compris ceux en maison de retraite. Âge minimal non précisé.",
+    "note": "Le journal rapporte la distribution effective de 64 colis à l’occasion de Noël 2016, par des bénévoles. Ils contenaient notamment des pâtes de fruits, des chocolats, du pain d’épices et des boissons.",
+    "sources": [
+      {
+        "url": "https://www.leprogres.fr/ain/2016/12/19/les-colis-des-aines-une-tradition-respectee-dans-le-village",
+        "title": "Peyrieu. Les colis des aînés : une tradition respectée dans le village",
+        "publisher": "Le Progrès",
+        "date": "2016-12-19",
+        "locator": "Article intégral en accès libre, paragraphe sur la distribution."
+      }
+    ],
+    "id": "01294-2016-64-colis-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "Drap",
+    "code": "06054",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Drap",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2015,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés présents à la fête du CCAS à l’Espace Jean-Ferrat.",
+    "note": "Le journal municipal confirme que chaque convive a reçu un colis de Noël contenant des gourmandises, distinct du goûter. Plus de 200 seniors avaient été invités, mais le nombre de colis remis et le jour exact ne sont pas indiqués.",
+    "sources": [
+      {
+        "url": "https://www.ville-drap.fr/wp-content/uploads/2016/02/jddn13-site-decembre-2015.pdf#page=5",
+        "title": "Journal de Drap n°13, décembre 2015",
+        "publisher": "Commune de Drap",
+        "date": null,
+        "locator": "Page 5 du PDF (pages imprimées 8–9), « Les festivités commencent pour nos seniors »."
+      }
+    ],
+    "id": "06054-2015-colis-gourmands-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "Saint-Rémy-lès-Chevreuse",
+    "code": "78575",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "CCAS de Saint-Rémy-lès-Chevreuse",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2014,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Seniors de la commune, âge minimal non indiqué.",
+    "note": "Le bulletin rapporte une remise de colis alimentaires à domicile par le CCAS. Il mentionne 46 personnes sans établir séparément le nombre de colis.",
+    "sources": [
+      {
+        "url": "https://www.ville-st-remy-chevreuse.fr/wp-content/uploads/2017/10/L_Actu_n_05-BD2.pdf#page=8",
+        "title": "L’Actu de Saint-Rémy-lès-Chevreuse, n° 5, décembre 2014",
+        "publisher": "Ville de Saint-Rémy-lès-Chevreuse",
+        "date": null,
+        "locator": "Page imprimée 14, page 8 du PDF ; encadré « Colis de Noël » contrôlé visuellement."
+      }
+    ],
+    "id": "78575-2014-colis-gourmands-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "Marchastel",
+    "code": "48091",
+    "dept": "48",
+    "region": "Occitanie",
+    "org": "Commune de Marchastel",
+    "title": "Colis gourmands de Noël remis aux aînés",
+    "year": 2008,
+    "family": "festif",
+    "stage": "distribue",
+    "q": null,
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de la commune ; âge minimal non indiqué.",
+    "note": "Le dimanche 21 décembre 2008, des colis gourmands ont été remis aux plus âgés dans la salle de la mairie. Les cadeaux et friandises donnés aux enfants lors de la même fête sont distincts. Aucune quantité ni composition précise n’est documentée.",
+    "sources": [
+      {
+        "url": "https://www.marchastel.com/documents/journal_communal_4.pdf#page=2",
+        "title": "Bulletin communal de Marchastel n°4",
+        "publisher": "Commune de Marchastel",
+        "date": null,
+        "locator": "Page PDF 2, « Passage du Père Noël à la mairie » ; page PDF 3 pour le millésime."
+      },
+      {
+        "url": "https://www.marchastel.com/documents/journal_communal_1.pdf#page=2",
+        "title": "Bulletin communal de Marchastel n°1",
+        "publisher": "Commune de Marchastel",
+        "date": null,
+        "locator": "Page PDF 2, « Un Noël de la mairie »."
+      }
+    ],
+    "id": "48091-2008-colis-gourmands-de-noel-remis-aux-aines"
+  },
+  {
+    "city": "Villieu-Loyes-Mollon",
+    "code": "01450",
+    "dept": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune et CCAS de Villieu-Loyes-Mollon",
+    "title": "Colis de Noël alimentaires remis aux aînés",
+    "year": 2008,
+    "family": "festif",
+    "stage": "distribue",
+    "q": 189,
+    "approx": true,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Personnes âgées de plus de 65 ans de la commune.",
+    "note": "Le bilan recense au moins 189 colis de Noël pour les aînés, dont 120 à Villieu, 43 à Loyes et 26 à Mollon. Il évoque aussi les résidents en établissement sans volume distinct. Les colis contenaient des produits salés et sucrés, du vin et des chocolats.",
+    "sources": [
+      {
+        "url": "https://www.mairievlm.fr/mod_turbolead/upload/file/ONGLETS_SITE_INTERNET/4-COMMUNICATIONS/02%20Tout%20en%20Ain/tout-en-ain-01.pdf#page=18",
+        "title": "Tout en Ain n°1, janvier 2009",
+        "publisher": "Commune de Villieu-Loyes-Mollon",
+        "date": null,
+        "locator": "Page 18, rubrique CCAS, distribution du traditionnel colis de Noël."
+      }
+    ],
+    "id": "01450-2008-colis-de-noel-alimentaires-remis-aux-aines"
+  }
+]

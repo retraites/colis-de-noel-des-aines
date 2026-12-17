@@ -9,6 +9,8 @@ import fiches from "./.gen/fiches.json" with { type: "json" };
 import contrats from "./.gen/contrats.json" with { type: "json" };
 import { URL_INDEX, lireIndex } from "./references.mjs";
 import { documentPublic } from "./instantane.mjs";
+import { demande } from "./automate.mjs";
+import { plafonds } from "./depots.mjs";
 
 const config = JSON.parse(readFileSync(new URL("wrangler.jsonc", import.meta.url), "utf8"));
 const origin = config.vars.ORIGINE;
@@ -20,12 +22,13 @@ const example = {
   source: "https://mairie.example.org/bilan.pdf?utm_source=bulletin#page=6",
   reference: "depot-documentaire-001"
 };
-function environnement(t) {
+function environnement(t,ancien=false) {
   const local = new DatabaseSync(":memory:");
   t.after(() => local.close());
   for (const nom of ["0001_propositions","0002_relecture","0003_reservations","0004_missions_proposees"]) {
     local.exec(readFileSync(new URL("migrations/" + nom + ".sql",import.meta.url),"utf8"));
   }
+  if (!ancien) local.exec(migrationDepots);
   const DB = {
     prepare(sql) {
       const statement = local.prepare(sql);
@@ -47,6 +50,7 @@ function environnement(t) {
   const compteur = { limit: async () => ({ success: true }) };
   return { local, env: { LECTURES: compteur, ...config.vars, DB, ENVOIS: compteur, CAMPAGNE: compteur } };
 }
+const migrationDepots = readFileSync(new URL("migrations/0012_limites_depots.sql",import.meta.url),"utf8");
 function envoi(env, p=example, opts={}) {
   const { method="POST", path="/api/propositions", headers={}, body=JSON.stringify(p) } = opts;
   return worker.fetch(new Request("https://collectif.example.org" + path, {
@@ -185,6 +189,28 @@ test("rejet des pièces non publiques et des données personnelles évidentes", 
   assert.equal(local.prepare("SELECT COUNT(*) AS n FROM propositions").get().n,0);
 });
 
+test("les URL dangereuses, mentions et liens dans les remarques restent hors de D1",async t=>{
+  const {env,local}=environnement(t);
+  const appels=t.mock.method(globalThis,"fetch",async()=>{throw Error("Aucun lien à ouvrir");});
+  for (const source of [
+    "https://bit.ly/rapport", "https://mairie.example.org/notice%2Eexe", "https://bilan.localtest.me/acte.pdf",
+    "https://mairie.example.org/document?next=/transfert",
+    "https://mairie.example.org/notice#access_token=prive",
+    "https://mairie.example.org/notice?cible=https%3A%2F%2Fexemple.org",
+    "https://mairie.example.org/%252Fdocument", "https://mairie.example.org/%E2%80%AEpdf",
+    "https://mairie.example.org/%0Adocument", "https://mairie.example.org/?sig=prive",
+  ]) assert.equal((await envoi(env,{...example,source})).status,400,source);
+  for (const texte of ["@equipe","＠equipe","www.example.org","Voir https://example.org",
+    "[lien](destination)","<a href='cible'>", "texte\u200binvisible"]) {
+    for (const champ of ["organisme","observations"])
+      assert.equal((await envoi(env,{...example,[champ]:texte})).status,400);
+  }
+  assert.equal(local.prepare("SELECT count(*) n FROM propositions").get().n,0);
+  const source="https://mairie.example.org/actualit%C3%A9s/bulletin%20hiver.pdf?id=9#page=5";
+  assert.equal((await envoi(env,{...example,source})).status,201);
+  assert.equal(appels.mock.callCount(),0);
+});
+
 test("limitation des envois et absence de faux accusé de réception en cas de panne", async t => {
   const { env, local } = environnement(t);
   for (const nom of ["ENVOIS","CAMPAGNE"]) {
@@ -204,6 +230,151 @@ function admin(local) {
     .run(createHash("sha256").update(cle).digest("hex"),Date.now());
   return {Authorization:"Bearer "+cle};
 }
+
+function boitePrivee(t) {
+  const {env,local}=environnement(t);
+  local.exec(readFileSync(new URL("migrations/0013_droits.sql",import.meta.url),"utf8"));
+  const headers=admin(local);
+  const secret=randomBytes(32).toString("hex");
+  const p={action:"deposer",motif:"acces",message:"Je voudrais connaître les données conservées.",secret};
+  const boite=(data,opts={})=>envoi(env,data,{path:"/api/confidentialite",...opts});
+  const gerer=(data,h=headers)=>envoi(env,data,{path:"/api/droits",method:data?"POST":"GET",headers:h});
+  const consulter=()=>boite({action:"consulter",secret});
+  return {env,local,p,headers,boite,gerer,consulter};
+}
+
+test("droits sans compte, dépôt idempotent sans coordonnées, aucun transfert au robot",async t=>{
+  const {env,local,p,boite,gerer,consulter}=boitePrivee(t);
+  activer({env,local});
+  const appels=t.mock.method(globalThis,"fetch",async()=>{throw Error("Accès extérieur inattendu");});
+  const reponses=await Promise.all([boite(p,{headers:{"CF-Connecting-IP":"192.0.2.6",Cookie:"nom=prive"}}),boite(p)]);
+  for (const r of reponses) {
+    assert.equal(r.status,200);
+    assert.equal(r.headers.get("Cache-Control"),"no-store");
+    assert.deepEqual(await r.json(),{ok:true});
+  }
+  const lignes=local.prepare("SELECT * FROM demandes_droits").all();
+  assert.equal(lignes.length,1);
+  const {cree,id,empreinte}=lignes[0];
+  assert.match(empreinte,/^[a-f0-9]{64}$/);
+  assert.doesNotMatch(JSON.stringify(lignes),new RegExp(p.secret+"|192\\.0\\.2\\.6|nom=prive"));
+  assert.deepEqual(await (await consulter()).json(),{cree,reponse:null,expiration:0});
+  const liste=await gerer();
+  assert.equal(liste.headers.get("Cache-Control"),"no-store");
+  assert.deepEqual(await liste.json(),{demandes:[{id,cree,reponse:null,expiration:0,message:p.message,motif:p.motif}]});
+  assert.equal((await boite({...p,message:"Un autre contenu privé."})).status,409);
+  assert.equal((await boite({...p,motif:"autre"})).status,409);
+  assert.equal((await boite({action:"consulter",secret:empreinte})).status,404);
+  assert.equal((await boite({action:"consulter",secret:id})).status,400);
+  assert.deepEqual(await (await robot(env)).json(),{dossiers:[],total:0});
+  assert.equal(local.prepare("SELECT count(*) n FROM propositions").get().n,0);
+  assert.equal(appels.mock.callCount(),0);
+});
+
+test("droits réservés à l’administration active, sans accès relecteur, robot ou publication",async t=>{
+  const {env,local,p,boite,gerer,headers}=boitePrivee(t);
+  env.CLE_AUTOMATE=randomBytes(32).toString("hex");
+  env.CLE_EDITION=randomBytes(32).toString("hex");
+  const cle=randomBytes(32).toString("hex");
+  local.prepare("INSERT INTO relecteurs VALUES('relecture',?,'relecteur',1,?)")
+    .run(createHash("sha256").update(cle).digest("hex"),Date.now());
+  await boite(p);
+  const {id}=(await (await gerer()).json()).demandes[0];
+  const reponse="Votre demande est bien enregistrée.";
+  for (const [valeur,statut] of [[null,401],[cle,403],[env.CLE_AUTOMATE,403],[env.CLE_EDITION,403],[p.secret,401]]) {
+    for (const corps of [null,{id,reponse}]) {
+      const r=await gerer(corps,valeur?{Authorization:"Bearer "+valeur}:{});
+      assert.equal(r.status,statut);
+      assert.equal(r.headers.get("Cache-Control"),"no-store");
+      assert.ok(!(await r.text()).includes(p.message));
+    }
+  }
+  assert.equal((await boite(p,{headers})).status,403);
+  local.exec("UPDATE relecteurs SET actif=0 WHERE role='admin'");
+  assert.equal((await gerer()).status,401);
+  assert.equal((await gerer({id,reponse})).status,401);
+  assert.equal(local.prepare("SELECT reponse FROM demandes_droits").get().reponse,null);
+});
+
+test("une seule réponse définitive et purge à 90 jours révolus, jamais avant la réponse",async t=>{
+  const {local,p,boite,gerer,consulter}=boitePrivee(t);
+  const jour=86_400_000,cree=Date.now();
+  let date=cree;
+  t.mock.method(Date,"now",()=>date);
+  await boite(p);
+  await boite({...p,secret:randomBytes(32).toString("hex")});
+  date+=200*jour;
+  const {demandes}=await (await gerer()).json();
+  assert.equal(demandes.length,2);
+  const id=local.prepare("SELECT id FROM demandes_droits ORDER BY rowid LIMIT 1").get().id;
+  const choix=["Réponse définitive A.","Réponse définitive B."];
+  const essais=await Promise.all(choix.map(reponse=>gerer({id,reponse})));
+  assert.deepEqual(essais.map(r=>r.status).sort(),[200,409]);
+  const reponse=choix[essais.findIndex(r=>r.status===200)],expiration=date+90*jour;
+  assert.deepEqual(await (await consulter()).json(),{cree,reponse,expiration});
+  date=expiration-1;
+  assert.deepEqual(await (await gerer({id,reponse})).json(),{ok:true});
+  assert.deepEqual(await (await boite(p)).json(),{ok:true});
+  assert.equal((await (await consulter()).json()).expiration,expiration);
+  assert.equal((await (await gerer()).json()).demandes[1].id,id);
+  date=expiration;
+  assert.equal((await consulter()).status,404);
+  assert.equal((await gerer({id,reponse})).status,404);
+  assert.equal(local.prepare("SELECT count(*) n FROM demandes_droits").get().n,1);
+  assert.equal(local.prepare("SELECT expiration FROM demandes_droits").get().expiration,0);
+});
+
+test("les deux routes des droits bornent le texte et les requêtes sans divulguer la clé",async t=>{
+  const {p,boite,gerer}=boitePrivee(t);
+  const alerte={...p,message:"Mise à jour de la référence "+crypto.randomUUID()+".\nMerci."};
+  assert.equal((await boite(alerte)).status,200);
+  const {id}=(await (await gerer()).json()).demandes[0];
+  for (const texte of ["123456789","a".repeat(1201),"Contact au 06 23 45 67 89","Contact nom@example.org",
+    "Consultez https://exemple.org","Consultez exemple.fr","Voici ma clé "+p.secret,
+    "<a href='test'>Lien</a>","[lien](destination)", "texte\u202emasqué",null,42]) {
+    assert.equal((await boite({...p,message:texte})).status,400);
+    assert.equal((await gerer({id,reponse:texte})).status,400);
+  }
+  for (const changement of [{secret:"a".repeat(63)},{secret:"A".repeat(64)},{motif:"inconnu"},
+    {id},{action:"consulter"},{action:"effacer"}]) {
+    const r=await boite({...p,...changement});
+    assert.equal(r.status,400);
+    assert.ok(!(await r.text()).includes(p.secret));
+  }
+  assert.equal((await boite(p,{headers:{Origin:"https://tiers.example.org"}})).status,403);
+  assert.equal((await boite(p,{method:"GET"})).status,405);
+  assert.equal((await boite(p,{body:"x".repeat(8193)})).status,413);
+  assert.equal((await boite(p,{headers:{"Content-Type":"text/plain"}})).status,415);
+  for (const path of ["/api/confidentialite","/api/droits"]) {
+    assert.equal((await boite(p,{path:path+"?secret=interdit"})).status,404);
+    const req=await boite(null,{path,method:"OPTIONS",headers:{"Access-Control-Request-Method":"POST"}});
+    assert.equal(req.status,204);
+    assert.equal(req.headers.get("Access-Control-Allow-Headers").includes("Authorization"),path==="/api/droits");
+  }
+  for (const motif of ["acces","rectification","effacement","opposition","limitation","autre"])
+    assert.equal((await boite({...p,motif,secret:randomBytes(32).toString("hex"),message:"é".repeat(1200)})).status,200);
+});
+
+test("boîte limitée aux 50 plus anciennes demandes et plafonds indépendants de la consultation",async t=>{
+  const {env,p,boite,gerer,consulter}=boitePrivee(t);
+  const cles=[];
+  env.CAMPAGNE={limit:async({key})=>{cles.push(key);return {success:true}}};
+  await boite(p);
+  const id=(await (await gerer()).json()).demandes[0].id;
+  for(let n=1;n<60;n++)
+    assert.equal((await boite({...p,secret:randomBytes(32).toString("hex")})).status,200);
+  assert.equal((await boite({...p,secret:randomBytes(32).toString("hex")})).status,429);
+  assert.equal((await boite(p)).status,200);
+  assert.equal((await gerer({id,reponse:"Réponse définitive."})).status,200);
+  const {demandes}=await (await gerer()).json();
+  assert.equal(demandes.length,50);
+  assert.ok(demandes.every((d,i)=>!d.reponse && (!i || d.cree>=demandes[i-1].cree)));
+  assert.deepEqual([...new Set(cles)],["confidentialite/deposer"]);
+  env.CAMPAGNE={limit:async()=>({success:false})};
+  assert.equal((await boite(p)).status,429);
+  assert.equal((await consulter()).status,200);
+  assert.equal((await envoi({...env,CAMPAGNE:{limit:async()=>({success:true})}},example)).status,201);
+});
 
 test("CORS, taille, limite privée et aucun secret dans les clés de comptage",async t=>{
   const {env,local}=environnement(t);
@@ -289,6 +460,148 @@ function robot(env,options={}) {
   }),env);
 }
 
+test("la migration conserve les reçus historiques sans alimenter la file ni empêcher un retour arrière",async t=>{
+  const {env,local}=environnement(t,true);
+  activer({local,env});
+  const insertion="INSERT INTO propositions (id,empreinte,code,commune,annee,organisme,source,observations,cree) "+
+    "VALUES (?,?,?,?,?,?,?,?,?)";
+  const historique=[example.code_insee,example.commune,2024,example.organisme,
+    "https://mairie.example.org/bilan.pdf#page=6",example.observations,Date.now()];
+  local.prepare(insertion).run("ancien","a",...historique);
+  local.exec(migrationDepots);
+  local.prepare(insertion).run("ancien-worker","b",...historique);
+  const rep=await envoi(env);
+  assert.equal(rep.status,200);
+  assert.equal((await rep.json()).id,"ancien");
+  assert.equal((await (await robot(env)).json()).total,0);
+  assert.equal(local.prepare("SELECT count(*) n FROM propositions WHERE preuve IS NULL").get().n,2);
+  assert.equal((await envoi(env,{...example,observations:"Le nombre est erroné."})).status,201);
+});
+
+test("le robot reçoit uniquement le signal de correction, la relecture conserve le texte original",async t=>{
+  for (const positif of ["À supprimer","A\u0300 SUPPRIMER","demande de retrait","Corrigé","CORRECTIONS",
+    "inexactes","erronés","contestez","rectifier","fausses","une erreur","L’année incorrecte."])
+    assert.ok(demande(positif),positif);
+  for (const negatif of ["","exemple","incorrigible","correctionnel","erreur_type","éperreur","字erreur",null,3])
+    assert.equal(demande(negatif),false);
+  const {env,local}=environnement(t);
+  activer({local,env});
+  const original=await (await envoi(env,example)).json();
+  const observations="Détail confidentiel. Le nombre est ERRONÉ.";
+  const rectification=await (await envoi(env,{...example,observations})).json();
+  const {dossiers}=await (await robot(env)).json();
+  assert.equal(dossiers.length,2);
+  assert.equal(dossiers.find(d=>d.id===original.id).observations,"");
+  assert.equal(dossiers.find(d=>d.id===rectification.id).observations,"correction");
+  assert.doesNotMatch(JSON.stringify(dossiers),/organisme|CCAS de Brunoy|confidentiel|904 colis/);
+  const prive=local.prepare("SELECT observations,organisme FROM propositions WHERE id=?").get(rectification.id);
+  assert.equal(prive.observations,observations);
+  assert.equal(prive.organisme,example.organisme);
+});
+
+test("un document équivalent garde son reçu et autorise une correction distincte par page",async t=>{
+  const {env,local}=environnement(t);
+  activer({local,env});
+  const variante={...example,source:"https://www.mairie.example.org/%62ilan.pdf#page=06&zoom=125",
+    organisme:"Service municipal",observations:"  LE bilan indique 904 colis de Noël distribués aux aînés! "};
+  const reponses=await Promise.all([envoi(env,example),envoi(env,variante)]);
+  assert.deepEqual(reponses.map(r=>r.status).sort(),[200,201]);
+  const [un,deux]=await Promise.all(reponses.map(r=>r.json()));
+  assert.equal(un.id,deux.id);
+  const sansTexte=await (await envoi(env,{...example,observations:""})).json();
+  assert.equal(sansTexte.id,un.id);
+  assert.equal((await envoi(env,{...example,observations:"Correction du montant."})).status,201);
+  assert.equal((await envoi(env,{...example,observations:"Autre remarque."})).status,429);
+  assert.equal((await envoi(env,{...example,source:"https://mairie.example.org/bilan.pdf#page=8"})).status,201);
+  assert.equal((await (await robot(env)).json()).total,3);
+  local.exec("UPDATE propositions SET cree=0");
+  assert.equal((await envoi(env,{...example,observations:"Autre remarque."})).status,201);
+});
+
+test("le plafond par document couvre les pages et les campagnes, celui par commune laisse ses voisines libres",async t=>{
+  const {env,local}=environnement(t);
+  for(let page=1;page<=plafonds.document;page++) {
+    assert.equal((await envoi(env,{...example,source:"https://mairie.example.org/bilan.pdf#page="+page})).status,201);
+  }
+  const voisine={...example,commune:"Paris",code_insee:"75056"};
+  assert.equal((await envoi(env,{...voisine,source:"https://mairie.example.org/bilan.pdf?format=pdf#page=15"})).status,429);
+  const piece=i=>({...example,source:"https://collectif.example.org/"+i+".pdf"});
+  const essais=await Promise.all(Array.from({length:plafonds.campagne-plafonds.document+1},(_,i)=>envoi(env,piece(i))));
+  assert.equal(essais.filter(r=>r.status===429).length,1);
+  assert.equal(local.prepare("SELECT count(*) n FROM propositions").get().n,plafonds.campagne);
+  assert.equal((await envoi(env,{...voisine,source:piece(0).source})).status,201);
+  assert.equal((await envoi(env,{...piece(42),annee:2025})).status,201);
+});
+
+// Amorcer les fenêtres glissantes sans simuler des centaines d'appels réseau.
+function remplir(base,n,age,automate=false) {
+  const ajout=base.prepare("INSERT INTO propositions "+
+    "(id,empreinte,code,commune,annee,organisme,source,observations,cree,hote_document) "+
+    "VALUES (?,?,?,'Paris',2025,'CCAS',?,'',?,'mairie.example.org')");
+  const file=automate && base.prepare("INSERT INTO file_automate(proposition,cree) VALUES(?,?)");
+  const date=Date.now()-age, depart=base.prepare("SELECT count(*) n FROM propositions").get().n;
+  for(let i=depart;i<depart+n;i++){
+    const id=crypto.randomUUID();
+    ajout.run(id,id,"75056","https://mairie.example.org/"+i+".pdf",date);
+    if(file) file.run(id,date);
+  }
+}
+
+test("les variantes www partagent la limite horaire de l’hôte sans bloquer les autres sources",async t=>{
+  const {env,local}=environnement(t);
+  remplir(local,plafonds.hote-1,20*60_000);
+  const piece={...example,source:"https://www.mairie.example.org/rapport.pdf"};
+  assert.equal((await envoi(env,piece)).status,201);
+  assert.equal((await envoi(env,example)).status,429);
+  assert.equal((await envoi(env,{...example,source:"https://autre.example.org/rapport.pdf"})).status,201);
+  local.exec("UPDATE propositions SET cree=0");
+  assert.equal((await envoi(env,example)).status,201);
+});
+
+test("la dernière place est attribuée atomiquement et un doublon reste confirmé à capacité atteinte",async t=>{
+  const {env,local}=environnement(t);
+  activer({local,env});
+  remplir(local,plafonds.dixMinutes-1,1000);
+  const essais=[1,2].map(n=>({...example,mission:missions[n],source:"https://autre.example.org/"+n+".pdf"}));
+  const reponses=await Promise.all(essais.map(p=>envoi(env,p)));
+  assert.deepEqual(reponses.map(r=>r.status).sort(),[201,429]);
+  const refus=reponses.find(r=>r.status===429);
+  assert.equal(refus.headers.get("Retry-After"),"600");
+  assert.equal((await refus.json()).id,undefined);
+  const i=reponses.findIndex(r=>r.status===201);
+  const recu=await reponses[i].json();
+  const bis=await envoi(env,essais[i]);
+  assert.equal(bis.status,200);
+  assert.equal((await bis.json()).id,recu.id);
+  assert.equal(local.prepare("SELECT count(*) n FROM propositions").get().n,plafonds.dixMinutes);
+  assert.equal(local.prepare("SELECT count(*) n FROM missions_proposees").get().n,1);
+  assert.equal((await (await robot(env)).json()).total,1);
+});
+
+test("l’heure glissante réserve les dernières places aux communes encore absentes",async t=>{
+  const {env,local}=environnement(t);
+  const autre={...example,source:"https://collectif.example.org/rapport.pdf"};
+  remplir(local,plafonds.heure-plafonds.reserve,20*60_000);
+  assert.equal((await envoi(env,{...autre,commune:"Paris",code_insee:"75056"})).status,429);
+  assert.equal((await envoi(env,autre)).status,201);
+  remplir(local,plafonds.reserve-1,20*60_000);
+  assert.equal((await envoi(env,{...autre,commune:"Limoges",code_insee:"87085"})).status,429);
+});
+
+test("une file saturée se libère sur accusé ou après douze heures, sans perdre les dossiers anciens",async t=>{
+  const {env,local}=environnement(t);
+  activer({local,env});
+  remplir(local,plafonds.fileDouzeHeures,2*3600_000,true);
+  assert.equal((await envoi(env,example)).status,429);
+  const {id}=local.prepare("SELECT proposition AS id FROM file_automate LIMIT 1").get();
+  assert.equal((await robot(env,{corps:{id,issue:17}})).status,200);
+  assert.equal((await envoi(env,example)).status,201);
+  assert.equal((await envoi(env,nouvelle)).status,429);
+  local.exec("UPDATE file_automate SET cree=0");
+  assert.equal((await envoi(env,nouvelle)).status,201);
+  assert.equal((await (await robot(env)).json()).total,plafonds.fileDouzeHeures+1);
+});
+
 test("un dépôt minimal reste disponible sans automate et conserve l’année inconnue en relecture",async t=>{
   const {local,env}=environnement(t);
   const recu=await envoi(env,nouvelle);
@@ -319,7 +632,7 @@ test("l’activation n’inscrit ni les anciens dossiers, ni leurs doublons mêm
   assert.equal(file.dossiers[0].id,recu.id);
   assert.equal(file.dossiers[0].annee,null);
   assert.deepEqual(Object.keys(file.dossiers[0]).sort(),
-    ["annee","code","commune","cree","fiche","id","observations","organisme","source"]);
+    ["annee","code","commune","cree","fiche","id","observations","source"]);
   assert.deepEqual(await (await robot(env)).json(),file);
   assert.equal(local.prepare("SELECT COUNT(*) AS n FROM propositions").get().n,2);
 });
@@ -1094,7 +1407,8 @@ test("les territoires distinguent la page d'un PDF et l'article public, sans tex
   const {env}=configPaiements(t);
   const article={...territoire,code:"2B042",etat:"annonce",organisme:"commune",annee:2004,
                  source:"https://mairie.example.org/actualites/colis-de-noel",page:0};
-  const valides={territoires:[territoire,article,{...territoire,annee:2099,organisme:"autre",etat:"partielle",page:9999}]};
+  const valides={territoires:[territoire,article,{...territoire,annee:2099,organisme:"autre",etat:"partielle",page:9999},
+    {...article,code:"12345",annee:2025,etat:"indice",source:"https://journal.example.org/ville/decembre-2025"}]};
   const rep=await territoires(env,{corps:valides});
   assert.equal(rep.status,204);
   assert.equal(await rep.text(),"");
