@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { DatabaseSync } from "node:sqlite";
-import { randomBytes } from "node:crypto";
+import { createHash, randomBytes } from "node:crypto";
 import { readFileSync,readdirSync } from "node:fs";
 import service from "./mcp/worker.mjs";
 import { traiter } from "./relais-mcp.mjs";
@@ -200,6 +200,153 @@ test("l'accusé technique distingue l'attente documentaire de la transmission à
   assert.equal((await accuser(12,true)).status,200);
   assert.equal((await accuser(13,true)).status,409);
   assert.equal(local.prepare("SELECT COUNT(*) AS n FROM tickets_documentaires").get().n,1);
+});
+
+function circuitDocumentaire(t) {
+  const contexteTest=contexte(t);
+  const {prive,local}=contexteTest;
+  const requete=(params="",p=null,headers={})=>automate(new Request("https://service.test/api/automate"+params,{
+    method:p ? "POST" : "GET",
+    headers:{Authorization:"Bearer "+prive.CLE_AUTOMATE,"Content-Type":"application/json",...headers},
+    body:p ? JSON.stringify(p) : undefined
+  }),prive,lire);
+  const lot=async()=> (await requete("?documentaire=1")).json();
+  const signal=async()=> (await requete("?signal=1")).json();
+  const suivi=(id,issue,documentaire="en_relecture")=>requete("",{id,issue,documentaire});
+  const creer=(annee=2025,issue=10)=>{
+    const id=crypto.randomUUID();
+    const date=Date.now()-100000+contexteTest.compter("propositions");
+    local.prepare("INSERT INTO propositions(id,empreinte,code,commune,annee,organisme,source,observations,cree) VALUES(?,?,?,?,?,?,?,?,?)")
+      .run(id,secret(),"62193","Commune masquée",annee,"Organisme masqué",
+        "https://exemple.org/d%C3%A9lib%C3%A9ration-no%C3%ABl-aines.pdf?paiement=1#page=5",
+        "Rectification. Montant du CCAS. Colis remis. Texte privé à ignorer.",date);
+    if(issue===10) local.exec("INSERT OR IGNORE INTO tickets_documentaires(issue) VALUES(10)");
+    local.prepare("INSERT INTO file_automate(proposition,cree,issue,prise_en_charge) VALUES(?,?,?,?)")
+      .run(id,date,issue,issue ? date+1 : null);
+    return id;
+  };
+  return {...contexteTest,requete,lot,signal,suivi,creer};
+}
+
+test("relecture documentaire sans lien, texte libre ni date de consultation, même pour les 54 antérieures",async t=>{
+  const {creer,lot,signal,suivi,local,compter,requete}=circuitDocumentaire(t);
+  t.mock.method(globalThis,"fetch",async()=>assert.fail("Le signalement ne déclenche aucune requête réseau"));
+  const autres=Array.from({length:28},(_,i)=>creer(i===0?0:2024));
+  const noel=Array.from({length:26},()=>creer());
+  const premier=await lot();
+  assert.deepEqual(await signal(),{travail:true});
+  assert.equal(premier.total,54);
+  assert.deepEqual(premier.dossiers.map(d=>d.id),
+    [noel[0],noel[1],noel[2],autres[0],noel[3],noel[4],noel[5],autres[1]]);
+  const source="https://exemple.org/d%C3%A9lib%C3%A9ration-no%C3%ABl-aines.pdf?paiement=1";
+  assert.deepEqual(premier.dossiers[3],{
+    id:autres[0], cree:local.prepare("SELECT cree FROM propositions WHERE id=?").get(autres[0]).cree,
+    code:"62193",annee:null,fiche:null,correction:true,support:"pdf",
+    indices:["colis","noel","aines","remise","montant","ccas","deliberation"],
+    empreinte_source:createHash("sha256").update(source).digest("hex")
+  });
+  assert.doesNotMatch(JSON.stringify(premier),/https|exemple\.org|paiement|Rectification|ignorer|masqu|page=5/i);
+  assert.deepEqual(await lot(),premier);
+  const vus=new Set();
+  for(let n=0;n<7;n++){
+    const {dossiers,total}=await lot();
+    assert.equal(total,54-vus.size);
+    assert.equal(dossiers.length,Math.min(8,total));
+    for (const {id} of dossiers){
+      assert.equal(vus.has(id),false);
+      vus.add(id);
+      const issue=100+vus.size;
+      const reponse=await suivi(id,issue);
+      assert.equal(reponse.status,200);
+      assert.deepEqual(await reponse.json(),{id,issue,documentaire:"en_relecture"});
+    }
+  }
+  assert.equal(vus.size,54);
+  assert.deepEqual(await lot(),{dossiers:[],total:0});
+  assert.deepEqual(await signal(),{travail:false});
+  assert.equal(compter("relectures_documentaires"),54);
+  assert.equal(compter("journal_relecture"),0);
+  assert.equal(compter("file_edition"),0);
+  const suivant=creer(2026,null);
+  assert.equal((await requete("",{id:suivant,issue:10,attente_documentaire:true})).status,200);
+  assert.deepEqual(await signal(),{travail:true});
+  assert.deepEqual((await lot()).dossiers.map(d=>d.id),[suivant]);
+});
+
+test("refuser les mélanges de numéros, les décisions concurrentes et les réouvertures",async t=>{
+  const {creer,lot,requete,suivi,local,compter}=circuitDocumentaire(t);
+  const id=creer(), autre=creer(), ordinaire=creer(2025,12), futur=creer(2025,null);
+  for(const param of ["?documentaire=0","?documentaire=1&signal=1","?documentaire=1&documentaire=1","?documentaire=1&limite=20"])
+    assert.equal((await requete(param)).status,400);
+  assert.equal((await requete("?documentaire=1",null,{Authorization:"Bearer "+secret()})).status,401);
+  assert.equal((await requete("?documentaire=1",null,{Origin:"https://site.test"})).status,403);
+  const corps={id,issue:15,documentaire:"en_relecture"};
+  for(const invalide of [{issue:4},{issue:"5"},{documentaire:"publiee"},{attente_documentaire:true},{reessai:1},{lien:"texte"}])
+    assert.equal((await requete("",{...corps,...invalide})).status,400);
+  assert.equal((await suivi(crypto.randomUUID(),16)).status,404);
+  for(const [dossier,issue] of [[id,10],[id,12],[ordinaire,15],[futur,15]])
+    assert.equal((await suivi(dossier,issue)).status,409);
+  assert.equal((await suivi(id,15,"classee")).status,409);
+  const duo=await Promise.all([suivi(id,15),suivi(autre,15)]);
+  assert.deepEqual(duo.map(r=>r.status).sort(),[200,409]);
+  const pris=duo[0].ok?id:autre;
+  assert.equal((await suivi(pris,15)).status,200);
+  assert.equal((await suivi(pris,16)).status,409);
+  for (const mauvaise of [{id:futur,issue:15},{id:futur,issue:15,attente_documentaire:true},
+      {id:futur,issue:10},{id:futur,issue:12,attente_documentaire:true},
+      {id:ordinaire,issue:12,attente_documentaire:true}])
+    assert.equal((await requete("",mauvaise)).status,409);
+  assert.equal(compter("tickets_documentaires"),1);
+  assert.equal(local.prepare("SELECT issue FROM file_automate WHERE proposition=?").get(futur).issue,null);
+  const fin=await Promise.all([suivi(pris,15,"classee"),suivi(pris,15,"a_recouper")]);
+  assert.deepEqual(fin.map(r=>r.status).sort(),[200,409]);
+  const decision=fin[0].ok?"classee":"a_recouper";
+  assert.equal((await suivi(pris,15,decision)).status,200);
+  assert.equal((await suivi(pris,15)).status,409);
+  assert.equal((await lot()).total,1);
+  assert.equal(local.prepare("SELECT issue FROM file_automate WHERE proposition=?").get(pris).issue,10);
+  assert.equal(local.prepare("SELECT etat FROM propositions WHERE id=?").get(pris).etat,"a_verifier");
+  assert.equal(compter("journal_relecture"),0);
+  assert.equal(compter("file_edition"),0);
+});
+
+test("la reprise exclut retraits, éditions, données minimisées et décisions éditoriales même en cours de lot",async t=>{
+  const {creer,lot,signal,suivi,local}=circuitDocumentaire(t);
+  const ids=Array.from({length:7},()=>creer());
+  assert.equal((await lot()).total,7);
+  const edit=crypto.randomUUID();
+  local.prepare("INSERT INTO file_edition(ref,empreinte,code,annee,fiche,centimes,taxe,source,page,cree) VALUES(?,?,?,?,?,?,?,?,?,?)")
+    .run(edit,secret(),"62193",2025,"exemple",2400,"TTC","https://exemple.org/bilan.pdf",1,1);
+  local.prepare("UPDATE file_edition SET statut='publie' WHERE ref=?").run(edit);
+  local.prepare("INSERT INTO correspondance_edition VALUES(?,?)").run(ids[0],edit);
+  local.prepare("INSERT INTO retraits_edition VALUES(?,NULL,?)").run(ids[1],Date.now());
+  local.prepare("UPDATE propositions SET minimise=? WHERE id=?").run(Date.now(),ids[2]);
+  for(const [i,etat] of ["retenue","classee","integree"].entries())
+    local.prepare("UPDATE propositions SET etat=? WHERE id=?").run(etat,ids[i+3]);
+  for(const id of ids.slice(0,6)) assert.equal((await suivi(id,40)).status,409);
+  assert.equal((await lot()).total,1);
+  assert.equal((await suivi(ids[6],40)).status,200);
+  local.prepare("INSERT INTO retraits_edition VALUES(?,NULL,?)").run(ids[6],Date.now());
+  assert.equal((await suivi(ids[6],40,"a_recouper")).status,409);
+  assert.deepEqual(await signal(),{travail:false});
+  assert.deepEqual(await lot(),{dossiers:[],total:0});
+});
+
+test("le reçu MCP distingue la décision documentaire des votes et de la publication",async t=>{
+  const {outil,local,requete,suivi}=circuitDocumentaire(t);
+  const {cle_suivi}=await outil("proposer_preuve",exemple);
+  const etat=async()=> (await outil("suivre_proposition",{cle_suivi})).statut;
+  const {id}=local.prepare("SELECT id FROM propositions").get();
+  assert.equal((await requete("",{id,issue:10,attente_documentaire:true})).status,200);
+  assert.equal(await etat(),"attente_documentaire");
+  assert.equal((await suivi(id,11)).status,200);
+  assert.equal(await etat(),"en_relecture");
+  assert.equal((await suivi(id,11,"a_recouper")).status,200);
+  assert.equal(await etat(),"a_recouper");
+  for (const [vote,statut] of [["retenue","retenue"],["classee","classee"],["integree","publiee"]]){
+    local.prepare("UPDATE propositions SET etat=? WHERE id=?").run(vote,id);
+    assert.equal(await etat(),statut);
+  }
 });
 
 test("Limites actives et aucune ouverture des liens proposés",async t=>{
