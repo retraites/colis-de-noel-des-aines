@@ -1,12 +1,14 @@
 {
   "name": "colis-contributions",
-  "main": "worker.mjs",
+  "main": "service.mjs",
   "compatibility_date": "2026-04-15",
   "workers_dev": true,
   "preview_urls": false,
   "send_metrics": false,
   "observability": {
-    "enabled": false
+    "enabled": false,
+    "logs": { "enabled": false, "invocation_logs": false },
+    "traces": { "enabled": false }
   },
   "vars": {
     "ORIGINE": "https://colisnoelretraites.fr"

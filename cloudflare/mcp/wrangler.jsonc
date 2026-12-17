@@ -1,0 +1,58 @@
+{
+  "name": "colis-mcp",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-04-15",
+  "workers_dev": true,
+  "preview_urls": false,
+  "send_metrics": false,
+  "observability": {
+    "enabled": false,
+    "logs": {
+      "enabled": false,
+      "invocation_logs": false
+    },
+    "traces": {
+      "enabled": false
+    }
+  },
+  "routes": [
+    {
+      "pattern": "mcp.colisnoelretraites.fr",
+      "zone_name": "colisnoelretraites.fr",
+      "custom_domain": true
+    }
+  ],
+  "services": [
+    {
+      "binding": "COLLECTIF",
+      "service": "colis-contributions",
+      "entrypoint": "RelaisAgents"
+    }
+  ],
+  "ratelimits": [
+    {
+      "name": "REQUETES",
+      "namespace_id": "872031",
+      "simple": {
+        "limit": 600,
+        "period": 60
+      }
+    },
+    {
+      "name": "OPERATIONS",
+      "namespace_id": "872032",
+      "simple": {
+        "limit": 30,
+        "period": 60
+      }
+    },
+    {
+      "name": "NOUVELLES",
+      "namespace_id": "872033",
+      "simple": {
+        "limit": 6,
+        "period": 60
+      }
+    }
+  ]
+}

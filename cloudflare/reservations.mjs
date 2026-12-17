@@ -7,11 +7,13 @@ const hex = octets => Array.from(octets,b => b.toString(16).padStart(2,"0")).joi
 const json = (contenu, status=200) => Response.json(contenu,{status,headers:{"Cache-Control":"no-store"}});
 const echec = (status,message) => json({message},status);
 
-async function empreinte(cle) {
+export async function empreinte(cle) {
   return hex(new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(cle))));
 }
 
-export async function reservations(request,env) {
+// Seule la liaison interne peut fournir une mission vérifiée dans l’édition
+// publiée après la construction de l’index statique du formulaire.
+export async function reservations(request,env,agent=false) {
   const url = new URL(request.url);
   if (url.pathname !== "/api/missions") return echec(404,"Adresse inconnue.");
   if (url.search) return echec(400,"Ne transmettez rien dans l’adresse de la requête.");
@@ -25,8 +27,8 @@ export async function reservations(request,env) {
       ]);
       // Les pièces retirées lors d’une nouvelle édition ne sont plus proposées.
       return json({
-        reservations:actives.results.filter(r => ids.has(r.id)),
-        proposees:proposees.results.map(r=>r.mission).filter(missionConnue)
+        reservations:actives.results.filter(r => agent || ids.has(r.id)),
+        proposees:proposees.results.map(r=>r.mission).filter(id => agent || missionConnue(id))
       });
     }
     if (request.method !== "POST") return echec(405,"Utilisez GET ou POST.");
@@ -34,7 +36,7 @@ export async function reservations(request,env) {
       return echec(415,"Envoyez une demande au format JSON.");
     }
     const p = await request.json().catch(() => null);
-    if (!p || !ids.has(p.id) || !["reserver","liberer"].includes(p.action) ||
+    if (!p || !(agent ? typeof p.id==="string" && /^m[a-f0-9]{16}$/.test(p.id) : ids.has(p.id)) || !["reserver","liberer"].includes(p.action) ||
         Object.keys(p).some(k => !["id","action","cle"].includes(k))) {
       return echec(400,"Mission ou action inconnue. Actualisez la liste des missions.");
     }
@@ -49,10 +51,13 @@ export async function reservations(request,env) {
       // ne peuvent donc pas recevoir toutes les deux une clé valide.
       const [, ajout] = await db.batch([
         db.prepare("DELETE FROM reservations WHERE expiration<=?").bind(maintenant),
-        db.prepare("INSERT INTO reservations(id,empreinte,expiration) VALUES(?,?,?) " +
+        db.prepare("INSERT INTO reservations(id,empreinte,expiration) SELECT ?1,?2,?3 WHERE NOT EXISTS (" +
+          "SELECT 1 FROM missions_proposees m JOIN propositions p ON p.id=m.proposition " +
+          "WHERE m.mission=?1 AND p.etat<>'classee') " +
+          (agent ? "AND NOT EXISTS (SELECT 1 FROM reservations LIMIT 1 OFFSET 199) " : "") +
           "ON CONFLICT(id) DO NOTHING RETURNING id").bind(id,hash,expiration)
       ]);
-      if (!ajout.results.length) return echec(409,"Cette mission vient d’être réservée par un autre bénévole.");
+      if (!ajout.results.length) return echec(409,"Mission indisponible ou limite de réservations atteinte.");
       return json({id,cle,expiration});
     }
     if (typeof p.cle!=="string" || !/^[0-9a-f]{64}$/.test(p.cle)) {
