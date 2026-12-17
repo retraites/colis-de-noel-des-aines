@@ -1,6 +1,6 @@
 // Ce module reste dans le Worker privé. La façade MCP n'a pas de liaison D1.
 import { automateActif } from "./automate.mjs";
-import { recevoir, verifierDepot } from "./depots.mjs";
+import { recevoir, verifierDepot, diagnostiquerRefus } from "./depots.mjs";
 import { empreinte, reservations } from "./reservations.mjs";
 import { codes, validerFormulaire } from "./.gen/lib/depot.mts";
 import { chercherReference } from "./references.mjs";
@@ -8,7 +8,28 @@ import fiches from "./.gen/fiches.json" with { type:"json" };
 
 const heure = 3600000;
 const erreur = message => ({erreur:message});
-const pause = erreur("Limite atteinte. Attendez avant de réessayer.");
+const pause = {erreur:"Trop d’appels rapprochés. Conservez votre brouillon.",motif:"debit",reessayer:true,delai_secondes:60};
+const reservationPerdue = {erreur:"Réservation absente ou expirée. Vérifiez la disponibilité avant de réserver à nouveau.",
+  motif:"reservation",reessayer:false};
+const raisons = Object.freeze({
+  capacite:"La file de contributions ou le quota commun est temporairement saturé.",
+  file:"La file de vérification est temporairement pleine.",
+  source:"Trop de dépôts récents proviennent du même site documentaire.",
+  piece:"La limite de dépôts ou de précisions pour ce document ou cette campagne est atteinte.",
+  campagne:"La limite de dépôts pour cette campagne est atteinte.",
+  indisponible:"Le service ne peut pas accepter ce dépôt pour le moment."
+});
+
+function refusTemporaire({motif,delai_secondes},expiration) {
+  if (motif==="reservation") return reservationPerdue;
+  if (!Object.hasOwn(raisons,motif) || !Number.isSafeInteger(delai_secondes) || delai_secondes<1 || delai_secondes>86400)
+    return erreur("Dépôt non enregistré. Gardez votre brouillon.");
+  const texte="Dépôt non enregistré. "+raisons[motif];
+  if (expiration!==null && expiration<=Date.now()+(delai_secondes+5)*1000)
+    return {erreur:texte+" La réservation expirera avant la reprise. Gardez la pièce et vérifiez la mission après le délai de "+delai_secondes+" s.",
+      motif,reessayer:false};
+  return {erreur:texte,motif,reessayer:true,delai_secondes};
+}
 const cleValide = v => typeof v==="string" && /^[a-f0-9]{64}$/.test(v);
 const idValide = v => typeof v==="string" && /^m[a-f0-9]{16}$/.test(v);
 const aleatoire = () => Array.from(crypto.getRandomValues(new Uint8Array(32)),n=>n.toString(16).padStart(2,"0")).join("");
@@ -26,8 +47,9 @@ async function suivre(db, cle) {
   const inconnu = erreur("Clé de suivi inconnue ou expirée.");
   if (!cleValide(cle)) return inconnu;
   const [lecture] = await db.batch([db.prepare(
-    "SELECT p.etat, f.issue IS NOT NULL AS transmis, e.statut AS edition FROM propositions p "+
+    "SELECT p.etat, f.issue IS NOT NULL AS transmis, t.issue IS NOT NULL AS documentaire, e.statut AS edition FROM propositions p "+
     "LEFT JOIN file_automate f ON f.proposition=p.id "+
+    "LEFT JOIN tickets_documentaires t ON t.issue=f.issue "+
     "LEFT JOIN correspondance_edition c ON c.proposition=p.id "+
     "LEFT JOIN file_edition e ON e.ref=c.ref WHERE p.id=? AND p.cree>? AND p.minimise IS NULL")
     .bind(await identifiant(cle),Date.now()-90*24*heure)]);
@@ -37,7 +59,7 @@ async function suivre(db, cle) {
     : r.etat==="classee" ? "classee"
     : r.edition==="conflit" ? "a_recouper"
     : r.etat==="retenue" || r.edition==="attente" ? "retenue"
-    : r.transmis ? "en_relecture" : "recue";
+    : r.documentaire ? "attente_documentaire" : r.transmis ? "en_relecture" : "recue";
   return {statut};
 }
 
@@ -80,17 +102,21 @@ async function deposer(env,{piece, mission}) {
         [p.observations,p.organisme,decodeURIComponent(p.source)].join(" ")))
     return erreur("Retirez les secrets et réduisez les précisions au fait vérifié.");
   const bail = id ? await empreinte(piece.cle) : null;
+  let expiration = null;
   if (id) {
     const [r] = await env.DB.batch([env.DB.prepare(
-      "SELECT 1 FROM reservations WHERE id=? AND empreinte=? AND expiration>?").bind(id,bail,Date.now())]);
-    if (!r.results.length) return erreur("Réservez la mission avec une clé valide avant de déposer.");
+      "SELECT expiration FROM reservations WHERE id=? AND empreinte=? AND expiration>?").bind(id,bail,Date.now())]);
+    if (!r.results.length) return reservationPerdue;
+    expiration=r.results[0].expiration;
   }
   if (piece.confirmer!==true)
     return {deposee:false,simulation:true,message:"Format accepté. Rien n’a été transmis à la relecture. Après autorisation, répétez avec confirmer à true."};
   if (!(await env.CAMPAGNE.limit({key:(p.code || p.fiche)+"/"+p.annee})).success) return pause;
   const cle = aleatoire();
   const recu = await recevoir(env.DB,p,id,true,{id:await identifiant(cle),bail});
-  if (!recu) return erreur("Dépôt non confirmé. Vérifiez la réservation ou attendez la prochaine disponibilité de la file.");
+  // Seul un refus certain, après la transaction, autorise une reprise.
+  // Une perte de réponse ne doit jamais provoquer un second envoi automatique.
+  if (!recu) return refusTemporaire(await diagnostiquerRefus(env.DB,p,id,bail),expiration);
   if (recu.deja_recue) return {deposee:false,message:"Aucun nouveau dépôt. Évitez les doublons. Libérez votre éventuelle réservation."};
   return {deposee:true,statut:"recue",cle_suivi:cle,duree_suivi_jours:90,
     message:"Preuve reçue pour relecture privée. Conservez la clé dans votre client. La publication dépend de la vérification."};

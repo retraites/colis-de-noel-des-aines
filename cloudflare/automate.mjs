@@ -109,14 +109,19 @@ async function accuser(db, p) {
   if (!p || typeof p!=="object" || typeof p.id!=="string" ||
       !/^[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$/.test(p.id) ||
       !Number.isSafeInteger(p.issue) || p.issue<1 ||
-      Object.keys(p).some(k=>k!=="id" && k!=="issue")) {
+      (Object.hasOwn(p,"attente_documentaire") && (p.attente_documentaire!==true || p.issue<=4)) ||
+      Object.keys(p).some(k=>k!=="id" && k!=="issue" && k!=="attente_documentaire")) {
     return echec(400,"Identifiant ou numéro de suivi invalide.");
   }
   // Un seul accusé par dossier. Des dossiers distincts peuvent compléter la même issue.
   const [,etabli] = await db.batch([
     db.prepare("UPDATE file_automate SET issue=?,prise_en_charge=? WHERE proposition=? AND issue IS NULL")
       .bind(p.issue,Date.now(),p.id),
-    db.prepare("SELECT issue FROM file_automate WHERE proposition=?").bind(p.id)
+    db.prepare("SELECT issue FROM file_automate WHERE proposition=?").bind(p.id),
+    ...(p.attente_documentaire===true ? [
+      db.prepare("INSERT OR IGNORE INTO tickets_documentaires(issue) SELECT issue FROM file_automate "+
+        "WHERE proposition=? AND issue=?").bind(p.id,p.issue)
+    ] : [])
   ]);
   const ligne = etabli.results[0];
   if (!ligne) return echec(404,"Dossier absent de la file.");
