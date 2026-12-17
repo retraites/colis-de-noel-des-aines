@@ -2,7 +2,7 @@
 import { useId, useEffect, useRef, useState } from "react";
 import { Check, Copy, Download, Share2, X } from "lucide-react";
 import { amountNames, fieldLabel, euros, num } from "../lib/catalogue-format";
-import type { RecordBase } from "../lib/catalogue";
+import { volumePartage, type FichePartage } from "../lib/partage.mjs";
 import { chemin, autonome } from "../lib/chemins.mjs";
 function lines(
   ctx: CanvasRenderingContext2D,
@@ -26,7 +26,7 @@ export function Partage({
   statut,
   market = false,
 }: {
-  record: RecordBase;
+  record: FichePartage;
   statut: string;
   market?: boolean;
 }) {
@@ -37,11 +37,8 @@ export function Partage({
     [message, setMessage] = useState(""),
     [nativeAvailable, setNativeAvailable] = useState(false);
   const title = record.city + " · " + record.year + " | Panier public";
-  const summary =
-    record.title +
-    " · " +
-    statut +
-    (record.q != null ? " · " + num(record.q) + " unités" : "");
+  const volume = volumePartage(record, num);
+  const summary = record.title + " · " + statut + (volume ? " · " + volume.texte : "");
   useEffect(() => {
     setAddress(location.origin + location.pathname + (autonome ? location.search : ""));
     setNativeAvailable(typeof navigator.share === "function");
@@ -104,10 +101,8 @@ export function Partage({
       ctx.fillStyle = "#ad4e29";
       ctx.font = 'bold 36px "DM Sans", sans-serif';
       ctx.fillText(
-        record.q != null
-          ? num(record.q) +
-              ((record as { approx?: boolean }).approx ? "*" : "") +
-              " paniers"
+        volume
+          ? volume.valeur + " paniers"
           : record.amount != null
             ? euros(record.amount)
             : "Campagne documentée",
@@ -117,11 +112,8 @@ export function Partage({
       ctx.fillStyle = "#294a3d";
       ctx.font = '25px "DM Sans", sans-serif';
       const precision =
-        record.q != null
-          ? statut +
-            ((record as { approx?: boolean }).approx
-              ? " · volume arrondi ou borne"
-              : "")
+        volume
+          ? statut + volume.precision
           : record.amount != null
             ? fieldLabel(record.amountKind, amountNames) +
               " · " +

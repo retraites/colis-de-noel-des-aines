@@ -22,6 +22,7 @@ import {
 } from "lucide-react";
 import {
   campaigns,
+  contexteMarche,
   csvDownload,
   campaignFields,
   dateFr,
@@ -625,8 +626,8 @@ export function Registre() {
         )}
         {isMarket && (
           <p className="context-line">
-            Montants des contrats sur leur durée. Chaque fiche précise la nature
-            du montant publié.
+            Un plafond ou une estimation peut couvrir plusieurs années.
+            Seul un justificatif de paiement permet de connaître la dépense réelle.
           </p>
         )}
         {loadError && (
@@ -661,7 +662,7 @@ export function Registre() {
                     <th>{isMarket ? "Territoire / acheteur" : "Territoire"}</th>
                     <th>Année</th>
                     <th>{isMarket ? "Procédure" : "Paniers"}</th>
-                    <th>{isMarket ? "Montant du lot" : "Montant"}</th>
+                    <th>{isMarket ? "Montant publié" : "Montant"}</th>
                   </tr>
                 )}
               </thead>
@@ -742,13 +743,13 @@ export function Registre() {
                           )}
                         </td>
                         <td role="cell">
-                          <span className="mobile-field" aria-hidden="true">{isMarket ? "Montant du lot" : "Montant"}</span>
+                          <span className="mobile-field" aria-hidden="true">{isMarket ? "Montant publié" : "Montant"}</span>
                           {r.amount != null ? (
                             <>
                               <b className="tab-num">{euros(r.amount)}</b>
                               <small>
                                 {r.tax || "Fiscalité n. p."}
-                                {!isMarket &&
+                                {isMarket ? " · " + contexteMarche(r as Market) :
                                   " · " +
                                     ({
                                       budget: "budget",

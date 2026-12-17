@@ -238,13 +238,18 @@ function navigationClavier(carte: L.Map) {
     fermer?.setAttribute("aria-label", "Fermer la fiche");
     fermer?.setAttribute("title", "Fermer la fiche");
     const focus = document.activeElement;
-    if (focus instanceof HTMLElement && focus.matches(selecteur)) {
+    // « Situer » ferme la liste et rend le focus au cadre avant d’ouvrir la fiche.
+    if (focus === cadre) retour = cadre;
+    else if (focus instanceof HTMLElement && focus.matches(selecteur)) {
       retour = focus;
       (popup.querySelector<HTMLElement>(".atlas-popup a") ?? fermer)?.focus({ preventScroll: true });
     }
   }
-  function fermer() {
-    if (retour) (retour.isConnected ? retour : cadre).focus({ preventScroll: true });
+  function fermer(e: L.PopupEvent) {
+    const focus = document.activeElement;
+    if (retour && (focus === document.body || e.popup.getElement()?.contains(focus))) {
+      (retour.isConnected && !retour.hidden ? retour : cadre).focus({ preventScroll: true });
+    }
     retour = null;
   }
   cadre.addEventListener("keydown", naviguer, true);

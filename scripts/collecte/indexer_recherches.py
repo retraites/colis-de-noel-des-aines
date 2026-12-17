@@ -17,11 +17,11 @@ DATA, PUBLIC = ROOT / "data", ROOT / "public/donnees"
 
 
 def lire(p):
-    return json.loads(p.read_text())
+    return json.loads(p.read_text(encoding="utf-8"))
 
 
 def ecrire(p, v):
-    p.write_text(json.dumps(v, ensure_ascii=False, separators=(",", ":")) + "\n")
+    p.write_text(json.dumps(v, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
 
 
 INDICE_REMISE = re.compile(
