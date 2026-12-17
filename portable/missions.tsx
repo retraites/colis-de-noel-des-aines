@@ -172,6 +172,7 @@ export default function Missions({apercu, filtres}:{apercu?:Apercu; filtres?:{q:
   const [incident, erreur] = useState(false);
   const [lecture, relire] = useState(0);
   const [tout, ouvrirListe] = useState(!apercu || !!(filtres?.q || filtres?.annee || filtres?.statut));
+  const [premiereRangee, montrerSuite] = useState(!!apercu);
   const [id, cibler] = useState("");
   const [texte, saisir] = useState(filtres?.q || "");
   const [annee, choisir] = useState(filtres?.annee || "");
@@ -209,6 +210,12 @@ export default function Missions({apercu, filtres}:{apercu?:Apercu; filtres?:{q:
   }, []);
 
   // Les huit premières pièces, les années et le total sont dans le HTML.
+  // Rendre la première rangée en priorité, puis compléter la page avec les
+  // données déjà reçues. La navigation et les filtres gardent huit résultats.
+  useEffect(() => {
+    if (apercu) montrerSuite(false);
+  }, [apercu]);
+
   // Seule une recherche, une autre page ou un lien ciblé exige tout le fichier.
   useEffect(()=>{
     if(!tout || missions)return;
@@ -326,7 +333,7 @@ export default function Missions({apercu, filtres}:{apercu?:Apercu; filtres?:{q:
   }, [missions, id, annee, statut, recherche, suivi, reservations]);
   const initial = page===1 && !missions && !id && !annee && !statut && !recherche && !suivi ? apercu : undefined;
   const total = initial?.total ?? resultats.length;
-  const visibles = initial?.pieces ?? resultats;
+  const visibles = initial ? (premiereRangee ? initial.pieces.slice(0,2) : initial.pieces) : resultats;
   const pages = Math.ceil(total / taille);
   const position = Math.min(page,pages || 1);
   function effacer() {

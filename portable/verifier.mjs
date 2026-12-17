@@ -65,6 +65,15 @@ const apercu=JSON.parse(entreeMissions.match(/<script id="missions-initiales" ty
 const {missions}=JSON.parse(readFileSync("out/donnees/missions.json","utf8"));
 assert.equal(apercu.total,missions.length);
 assert.deepEqual(apercu.pieces,missions.slice(0,8));
+assert.equal((entreeMissions.match(/<article class="panel mi-carte"/g)||[]).length,Math.min(2,missions.length));
+const exportsPublics=readFileSync("out/export.html","utf8");
+for (const fichier of ["preuves.json","missions.json","licence.txt"]) {
+  assert.ok(exportsPublics.includes("donnees/"+fichier), "Lien manquant dans les exports "+fichier);
+  assert.ok(existsSync(resolve("out/donnees",fichier)), "Export manquant "+fichier);
+}
+const catalogue=JSON.parse(readFileSync("out/donnees/preuves.json","utf8"));
+assert.equal(catalogue.preuves.filter(p=>p.nature==="campagne").length,annonces.length);
+assert.equal(catalogue.preuves.filter(p=>p.nature==="marche").length,marches.length);
 assert.deepEqual(apercu.annees,[...new Set(missions.map(m=>m.annee).filter(Boolean))].sort((a,b)=>b-a));
 const total = Object.create(null);
 for (const fichier of readdirSync("out/fiches")) {
