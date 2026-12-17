@@ -18,7 +18,7 @@ const lire=(p)=>readFile(new URL(p,sortie),'utf8');
 const cssURL=(await readdir(new URL('assets/',sortie))).find(t=>t.endsWith('.css'));
 const css=(await lire('assets/'+cssURL)).replaceAll('../visuels/','./visuels/').replaceAll('../fonts/','./fonts/').replaceAll('../carte/','./carte/').replaceAll('../favicon','./favicon');
 const [{classes}]=await Promise.all([genererFragments(sortie,missions),genererReperes(sortie),genererQR(sortie)]);
-const gardeApercu=await genererApercus(sortie);
+const {garde:gardeApercu,points}=await genererApercus(sortie);
 const neige=await lire("visuels/neige.svg");
 const motif="data:image/svg+xml,"+encodeURIComponent(neige.replace(/>\s+</g,"><").trim()).replaceAll("'","%27");
 const fichier=async p=>readFile(new URL(p,import.meta.url),"utf8");
@@ -63,7 +63,10 @@ for(const page of facades) {
  const bloc=donnees ? '<script id="missions-initiales" type="application/json">'+JSON.stringify(donnees).replaceAll("<","\\u003c")+'</script>' : "";
  const model=await rendre(page,"",donnees);
  const apercu=model.match(/^(?:<link\b[^>]+>)+/)?.[0] || '';
- const corps=model.slice(apercu.length);
+ const brut=model.slice(apercu.length);
+ const corps=page==="index" ? brut.replace('<div class="atlas-direct"></div>',
+   ()=>'<div class="atlas-direct">'+points+'</div>') : brut;
+ if(page==="index" && corps===brut)throw Error("Emplacement des points absent");
  const initial=stylesInitiaux(css,corps,classes.get(page),page).replaceAll("url(./visuels/neige.svg)",'url("'+motif+'")');
  const html=source.replace(/<script type="module"[^>]+><\/script>/g,"").replace(/<link rel="modulepreload"[^>]*>/g,"").replace('</body>',()=>bloc+'<script type="module">'+code+'</script></body>').replace('<link rel="icon"',()=> (page==='index'||page==='seniors'?'<link rel="preload" as="image" type="image/avif" media="(max-width: 700px)" href="./visuels/noel-mobile.avif" fetchpriority="high"><link rel="preload" as="image" type="image/avif" media="(min-width: 701px)" href="./visuels/noel-large.avif" fetchpriority="high">':'')+'<link rel="icon"').replace(/<link rel="stylesheet".+?>/,()=>apercu+modulesInitiaux(page)+'\n    <style>'+initial+'</style>')
  .replace('<div id="panier"><p role="status">Ouverture du registre…</p></div>',()=>'<div id="panier" data-prerendu="1">'+corps+'</div>')
