@@ -49,6 +49,9 @@ for (const fichier of readdirSync("out/assets").filter(n => n.endsWith(".js"))) 
 const manifeste=JSON.parse(readFileSync("out/.vite/manifest.json","utf8"));
 const accueil=readFileSync("out/index.html","utf8");
 assert.match(accueil,/class="atlas-apercu"/);
+assert.match(accueil,/class="atlas-direct"><script>\(function activerPoints\(/);
+assert.ok(accueil.indexOf('class="atlas-direct"') < accueil.indexOf('./visuels/carte-mobile.webp'));
+assert.ok(accueil.includes("[data-panneau-direct]"));
 for(const format of ["mobile","moyenne","large"]){
   assert.ok(accueil.includes("./visuels/carte-"+format+".webp"));
   assert.ok(existsSync("out/visuels/carte-"+format+".webp"));
