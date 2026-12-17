@@ -170,9 +170,20 @@ def verifier_sortie(tete):
                "L’export prêt à publier diffère de la révision vérifiée.")
 
 
+def verifier_lot(base):
+    """Vérifier le commit local du robot avant de l'envoyer sur sa branche."""
+    tete = revision(git("rev-parse", "HEAD").decode().strip())
+    parents = git("show", "-s", "--format=%P", "HEAD").decode().split()
+    exiger(parents == [revision(base)], "La base du lot automatique a changé.")
+    verifier(dict(GITHUB_SHA=tete, GITHUB_EVENT_NAME="pull_request", BASE_CONTINUITE=base))
+    verifier_sortie(tete)
+
+
 if __name__ == "__main__":
     try:
-        if sys.argv[1:] == ["--sortie"]:
+        if sys.argv[1:] == ["--lot"]:
+            verifier_lot(os.environ["GITHUB_SHA"])
+        elif sys.argv[1:] == ["--sortie"]:
             verifier_sortie(os.environ["GITHUB_SHA"])
         else:
             verifier(os.environ)
