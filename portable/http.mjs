@@ -3,6 +3,7 @@ import { resolve, sep, extname } from "node:path";
 import { deposer, repertoire } from "./redaction.mjs";
 
 const types = { ".html":"text/html; charset=utf-8", ".css":"text/css; charset=utf-8", ".webmanifest":"application/manifest+json",
+  ".jpg":"image/jpeg", ".xml":"application/xml; charset=utf-8", ".txt":"text/plain; charset=utf-8",
   ".js":"text/javascript; charset=utf-8", ".mjs":"text/javascript; charset=utf-8", ".json":"application/json", ".geojson":"application/geo+json",
   ".svg":"image/svg+xml", ".avif":"image/avif", ".webp":"image/webp", ".png":"image/png", ".woff2":"font/woff2",
   ".csv":"text/csv; charset=utf-8", ".zip":"application/zip", ".md":"text/plain; charset=utf-8" };

@@ -154,7 +154,8 @@
       await sw.register("./sw.js", {scope: "./", updateViaCache: "none"});
       // À la première ouverture directe d’un dossier, le fragment peut avoir
       // été demandé avant l’activation du worker. Ne transmettre aucune URL.
-      if (premiereVisite && /\/(commune|fiche|marche)\.html$/.test(location.pathname)) {
+      if ((premiereVisite && /\/(commune|fiche|marche)\.html$/.test(location.pathname)) ||
+          /\/commune-(?:\d{5}|2[AB]\d{3})\.html$/.test(location.pathname)) {
         await actionLocale;
         const inscription = await sw.ready;
         inscription.active?.postMessage("dossier-consulte");

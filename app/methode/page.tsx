@@ -726,6 +726,14 @@ export default function Page() {
               résultats de la recherche en cours. Dans un tableur, importer le
               code INSEE en texte conserve ses zéros initiaux.
             </p>
+            <p>
+              Le fichier des preuves rassemble les références publiques des campagnes,
+              marchés, paiements et vérifications. Il distingue les dépenses constatées
+              des autres montants et signale les corrections documentées.{" "}
+              <a href="./donnees/preuves.json" download>Télécharger les preuves (JSON)</a>
+              {" · "}<a href="https://github.com/retraites/colis-de-noel-des-aines/blob/main/PREUVES.md"
+                rel="noreferrer">Lire le format et la méthode de recherche</a>
+            </p>
             <div className="filelinks">
               {[
                 ["campagnes.csv", "Campagnes · CSV"],

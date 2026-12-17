@@ -82,6 +82,14 @@ self.addEventListener("activate", e => e.waitUntil((async () => {
 function route(url) {
   if (!url.href.startsWith(racine)) return null;
   const nom = url.pathname.slice(new URL(racine).pathname.length) || accueil;
+  const communeLocale = nom.match(/^commune-(\d{5}|2[AB]\d{3})\.html$/);
+  if(communeLocale) {
+    if(url.search && !/^\?annee=20\d\d$/.test(url.search)) return null;
+    const alias = new URL("commune.html",racine);
+    alias.searchParams.set("code",communeLocale[1]);
+    if(url.search)alias.searchParams.set("annee",url.searchParams.get("annee"));
+    return route(alias);
+  }
   if (!url.search && (ressources.has(nom) || /^fiches\/(?:annuel|commune|fiche|marche)-[0-9]{1,3}\.json$/.test(nom))) {
     return {nom};
   }

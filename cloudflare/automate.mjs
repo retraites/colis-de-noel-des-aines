@@ -54,15 +54,18 @@ async function liste(db, params) {
     return json({suivis,attentes});
   }
   const limite=params.get("limite") ?? "20";
-  if ([...params.keys()].some(k=>k!=="limite") || params.getAll("limite").length>1 ||
+  const reessais=params.get("reessais")==="1";
+  if ([...params.keys()].some(k=>k!=="limite" && !(k==="reessais" && reessais)) ||
+      params.getAll("reessais").length>1 || params.getAll("limite").length>1 ||
       !/^(?:[1-9]|[1-4][0-9]|50)$/.test(limite)) return echec(400,"Limite de 1 à 50 dossiers.");
   // Lecture sans consommation. Une interruption avant l'accusé laisse le dossier
   // disponible au prochain passage. Aucun journal, vote ou accès de relecteur.
   const [compte,lot] = await db.batch([
     db.prepare("SELECT COUNT(*) AS total FROM file_automate WHERE issue IS NULL"),
-    db.prepare("SELECT p.id,p.commune,p.code,NULLIF(p.annee,0) AS annee,p.source," +
+    db.prepare("SELECT "+(reessais ? "f.reessais," : "")+"p.id,p.commune,p.code,NULLIF(p.annee,0) AS annee,p.source," +
       "p.observations,p.fiche,p.cree FROM file_automate f JOIN propositions p ON f.proposition=p.id " +
-      "WHERE f.issue IS NULL ORDER BY f.cree,f.proposition LIMIT ?").bind(Number(limite))
+      "WHERE f.issue IS NULL AND f.reprendre_apres<=? ORDER BY MAX(f.cree,f.reprendre_apres),f.proposition LIMIT ?")
+      .bind(Date.now(),Number(limite))
   ]);
   // Ne jamais transférer le texte libre au robot, même pour les dossiers
   // antérieurs. La clé observations reste lisible par les anciens clients.
@@ -70,6 +73,25 @@ async function liste(db, params) {
     ...p, observations:demande(observations) ? "correction" : "",
   }));
   return json({dossiers,total:compte.results[0].total});
+}
+
+async function reporter(db,p) {
+  if (!p || typeof p.id!=="string" || !/^[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$/.test(p.id) ||
+      ![1,2].includes(p.reessai) || Object.keys(p).length!==2)
+    return echec(400,"Report non conforme.");
+  const maintenant=Date.now(), reprise=maintenant+(p.reessai===1 ? 1 : 3)*3_600_000;
+  // Un renvoi après perte d'accusé ne repousse jamais l'échéance. Deux
+  // passages qui se chevauchent ne peuvent consommer deux réessais d'un coup.
+  const [,lecture]=await db.batch([
+    db.prepare("UPDATE file_automate SET reessais=?,reprendre_apres=? WHERE proposition=? " +
+      "AND issue IS NULL AND reessais=? AND reprendre_apres<=?")
+      .bind(p.reessai,reprise,p.id,p.reessai-1,maintenant),
+    db.prepare("SELECT issue,reessais FROM file_automate WHERE proposition=?").bind(p.id)
+  ]);
+  const recu=lecture.results[0];
+  if (!recu) return echec(404,"Dossier absent de la file.");
+  if (recu.issue!==null || recu.reessais!==p.reessai) return echec(409,"Ce report ne correspond plus au dossier.");
+  return json({id:p.id,reessai:p.reessai});
 }
 
 async function accuser(db, p) {
@@ -104,7 +126,7 @@ export async function automate(request,env,lire) {
     if (!(await env.LECTURES.limit({key:"automate"})).success) return echec(429,"Réessayez plus tard.");
     if (request.method==="HEAD") {
       // Vérifier le schéma sans renvoyer ni même sélectionner un dossier.
-      await env.DB.batch([env.DB.prepare("SELECT proposition,issue,prise_en_charge,cree FROM file_automate LIMIT 0")]);
+      await env.DB.batch([env.DB.prepare("SELECT proposition,issue,prise_en_charge,cree,reessais,reprendre_apres FROM file_automate LIMIT 0")]);
       return new Response(null,{status:204,headers});
     }
     if (request.method==="GET") return await liste(env.DB,url.searchParams);
@@ -114,6 +136,7 @@ export async function automate(request,env,lire) {
     }
     const {contenu,erreur}=await lire(request);
     if (erreur) return echec(erreur,"Accusé de réception illisible ou trop volumineux.");
+    if (contenu && Object.hasOwn(contenu,"reessai")) return await reporter(env.DB,contenu);
     return await accuser(env.DB,contenu);
   } catch {
     return echec(503,"Synchronisation momentanément indisponible.");

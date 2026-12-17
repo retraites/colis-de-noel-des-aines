@@ -47,11 +47,13 @@ export function Footer() {
         <nav aria-label="Pied de page">
           {autonome && <button type="button" data-installer="">Installer l’application</button>}
           {autonome && <button type="button" data-diffuser="" aria-haspopup="dialog">Partager</button>}
+          {autonome && <a href="/kit">Kit de communication</a>}
           <a href="/missions">Participer aux recherches</a>
           <a href="/relecture">Relecture</a>
           <a href="/base#sources-pistes">Sources et pistes</a>
           <a href="/couverture">Couverture territoriale</a>
           <a href="/methode">Méthodologie</a>
+          {autonome && <a href="/charte">Charte et corrections</a>}
           {autonome && <a href="/confidentialite">Mentions légales et confidentialité</a>}
           <a href="/contribuer">Proposer une source</a>
         </nav>

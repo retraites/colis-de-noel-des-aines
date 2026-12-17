@@ -38,7 +38,9 @@ export async function proposer(p: Record<string, string>) {
   if(!fiche && p.fiche) {
     fiche=estMarche?(await import("../lib/marches")).markets.find(m=>m.id===p.fiche):(await import("../lib/catalogue")).campaignsById.get(p.fiche);
   }
-  const prefill = /^m[a-f0-9]{16}$/.test(p.mission || "") ? {mission:p.mission,source:urlPublique(p.source) || ""} : {};
+  const prefill = /^m[a-f0-9]{16}$/.test(p.mission || "")
+    ? {mission:p.mission,source:urlPublique(p.source) || ""}
+    : {correction:p.correction === "1"};
   const initial = {
     commune: fiche?.city ?? (p.commune || "").slice(0, 180),
     code_insee: fiche ? (fiche.code && isCommune(fiche.code) ? fiche.code : "")
