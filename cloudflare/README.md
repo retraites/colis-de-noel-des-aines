@@ -74,6 +74,14 @@ Le service extrait des mots d’une liste fermée et calcule une empreinte de ra
 
 Le robot confirme la prise en charge par `POST /api/automate` avec les seuls champs `id`, `issue` et `documentaire`. Le dernier champ vaut d’abord `en_relecture`, puis `a_recouper` ou `classee`. Une demande identique est sans effet. Un numéro concurrent, une réouverture ou un résultat contradictoire provoque un conflit. Aucun avis documentaire ne suffit à publier une mesure.
 
+### Recherche de pièces complémentaires
+
+Appliquer `0019_suivi_complements.sql` avant la mise à jour du service privé et du classement. Les anciennes relectures `a_recouper` sont visibles dès le premier passage sans recopier les dépôts. Cette liste ne déclenche aucun nouveau passage du robot.
+
+Le robot privé consulte `GET /api/automate?complements=1`. Il reçoit le total et les dossiers actifs, en priorité pour Noël 2025, puis par ancienneté. Chaque dossier contient uniquement les champs `id`, `issue`, `complement` et `empreinte_source`. Les pièces retirées, minimisées, traitées par la rédaction ou envoyées en édition sont exclues. Pour une recherche ou une seconde lecture en cours, l’empreinte SHA-256 de l’adresse sans ancre permet au robot d’écarter un lien identique. Elle reste interne et vaut `null` pour les dossiers en attente.
+
+Le robot transmet à `POST /api/automate` les trois champs `id`, `issue` et `complement`. Il démarre avec `recherche` ou conserve `a_recouper`. Une preuve complémentaire passe en `seconde_lecture`. En cas de doute, le dossier revient à `a_recouper`. Seul le robot ayant vérifié la publication dans le registre après seconde lecture doit confirmer `publiee`. Cette confirmation est définitive pour ce suivi. Un renvoi identique est sans effet. Une transition incompatible ou un autre numéro de dossier entraîne un conflit. Ce canal ne modifie ni les votes, ni l’état éditorial, ni les contenus publiés.
+
 ## Passerelle d’édition
 
 La migration `0006_edition.sql` sépare les montants publiables de la correspondance avec les dossiers privés. La référence d’édition est un UUID aléatoire. Le service ne rend public aucun dossier et ne publie rien lui-même. Les deux clés doivent être indépendantes et conservées exclusivement dans les gestionnaires de secrets des services habilités. Les appels se font en HTTPS sans origine navigateur, avec une clé dans `Authorization` au format `Bearer`.
