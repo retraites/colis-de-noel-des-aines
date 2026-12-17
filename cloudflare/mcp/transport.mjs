@@ -4,7 +4,7 @@ const moderne = "2026-07-28";
 const anciennes = ["2025-11-25", "2025-06-18", "2025-03-26"];
 const versions = [moderne, ...anciennes];
 const serveur = {
-  name: "colis-noel-retraites", version: "1.0.0", title: "Les colis de Noël des aînés",
+  name: "colis-noel-retraites", version: "1.1.0", title: "Les colis de Noël des aînés",
   websiteUrl: "https://colisnoelretraites.fr/missions.html",
 };
 const versionMeta = "io.modelcontextprotocol/protocolVersion";
@@ -58,6 +58,29 @@ function accepteJSON(accept) {
     return ["*/*", "application/*", "application/json"].includes(type.trim()) &&
       !parametres.some(p => /^\s*q\s*=\s*0(?:\.0*)?\s*$/.test(p));
   });
+}
+
+// Une erreur de l’outil peut contenir des détails privés. Seules les
+// indications de reprise prévues par le contrat sont transmises au client.
+const motifs = new Set(["capacite","source","piece","campagne","reservation","indisponible","debit","file","mission"]);
+function refus({erreur,motif,reessayer,delai_secondes}) {
+  if (typeof erreur !== "string" || !erreur || erreur.length > 512 ||
+      /[\x00-\x1f\x7f<>@]|https?:\/\/|[a-f0-9]{64}/i.test(erreur)) throw new Error();
+  const sortie = {content:[{type:"text",text:erreur}],isError:true};
+  if (motif === undefined && reessayer === undefined && delai_secondes === undefined) return sortie;
+  if (!motifs.has(motif) || typeof reessayer !== "boolean") throw new Error();
+  sortie.structuredContent = {erreur,motif,reessayer};
+  if (reessayer) {
+    if (motif === "reservation" || motif === "mission" || !Number.isSafeInteger(delai_secondes) ||
+        delai_secondes < 1 || delai_secondes > 86400) throw new Error();
+    sortie.structuredContent.delai_secondes = delai_secondes;
+    // Certaines applications ne montrent que content au modèle.
+    const unite = delai_secondes === 1 ? "seconde" : "secondes";
+    sortie.content[0].text += " Attendez au moins " + delai_secondes + " " + unite + " avant une reprise (reessayer=true).";
+  } else {
+    sortie.content[0].text += " Ne relancez pas automatiquement.";
+  }
+  return sortie;
 }
 
 export async function transporter(request, {outils, appeler, instructions, lire}) {
@@ -129,18 +152,14 @@ export async function transporter(request, {outils, appeler, instructions, lire}
         !seulement(p, ["name","arguments","_meta"])) return parametres();
     const outil = outils.find(outil => outil.name === name);
     if (!outil) return erreur(-32602, "Outil inconnu.");
-    const refus = texte => resultat({content:[{type:"text", text:texte}], isError:true});
     const message = verifier(outil.inputSchema, args);
-    if (message) return refus(message);
+    if (message) return resultat(refus({erreur:message}));
     const valeur = await appeler(name, args);
     if (!objet(valeur)) throw new Error();
-    if (Object.hasOwn(valeur,"erreur")) {
-      if (typeof valeur.erreur !== "string") throw new Error();
-      return refus(valeur.erreur);
-    }
+    if (Object.hasOwn(valeur,"erreur")) return resultat(refus(valeur));
     return resultat({content:[{type:"text", text:JSON.stringify(valeur)}], structuredContent:valeur, isError:false});
   } catch {
     // Les erreurs internes peuvent contenir des détails du stockage ou du réseau.
-    return erreur(-32603, "Opération non confirmée. Réessayez plus tard.");
+    return erreur(-32603, "Résultat incertain. Conservez le brouillon. Ne relancez pas automatiquement.");
   }
 }

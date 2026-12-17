@@ -5,7 +5,10 @@ import { randomBytes } from "node:crypto";
 import { readFileSync,readdirSync } from "node:fs";
 import service from "./mcp/worker.mjs";
 import { traiter } from "./relais-mcp.mjs";
-import { appeler } from "./mcp/outils.mjs";
+import { recevoir, plafonds } from "./depots.mjs";
+import { proposerAvecReprises } from "../scripts/proposer-preuve.mjs";
+import { appeler, outils, instructions } from "./mcp/outils.mjs";
+import { transporter } from "./mcp/transport.mjs";
 import { reservations } from "./reservations.mjs";
 import { automate } from "./automate.mjs";
 import { lire } from "./lire-corps.mjs";
@@ -144,6 +147,59 @@ test("Dépôt privé unique, suivi sans pièce, même file Dot et aucune transmi
   assert.deepEqual(await etat(),{statut:"publiee"});
   local.prepare("UPDATE propositions SET cree=0").run();
   assert.ok((await suivre(r.cle_suivi)).isError);
+});
+
+test("saturation de la source, reprise à échéance, même bail et un seul accusé",async t=>{
+  const {env,prive,outil,compter}=contexte(t);
+  t.mock.method(globalThis,"fetch",async()=>assert.fail("aucune pièce distante"));
+  let date=Date.now();
+  t.mock.method(Date,"now",()=>date);
+  for(let i=0;i<plafonds.mcp.hote;i++){
+    const p={commune:"Ville "+i,code:String(10001+i),annee:2025,
+      source:"https://mairie.example.org/bulletin-"+i+".pdf",observations:"",organisme:"",fiche:null};
+    assert.ok(await recevoir(prive.DB,p,"",true));
+  }
+  const r=await outil("reserver_mission",{id});
+  let appels=0;
+  const client={callTool:async ({name,arguments:p})=>{
+    appels++;
+    const req=new Request(url,{method:"POST",headers:{"Content-Type":"application/json"},body:corps(name,p)});
+    const reponse=(await (await transporter(req,{outils,instructions,lire,appeler:outil})).json()).result;
+    if(appels===1){
+      assert.equal(reponse.isError,true);
+      assert.equal(reponse.structuredContent.motif,"source");
+      assert.equal(reponse.structuredContent.delai_secondes,3600);
+      assert.equal(compter("reservations"),1);
+      assert.equal(compter("propositions"),plafonds.mcp.hote);
+      assert.ok(!JSON.stringify(reponse).includes(r.cle));
+    }
+    return reponse;
+  }};
+  const reponse=await proposerAvecReprises(client,{...exemple,mission:id,cle:r.cle},
+    {autorise:()=>true,expiration:r.expiration,attendre:async ms=>{date+=ms;}});
+  assert.equal(appels,2);
+  assert.equal(reponse.structuredContent.statut,"recue");
+  assert.equal(compter("reservations"),0);
+  for(const table of ["propositions","file_automate"]) assert.equal(compter(table),plafonds.mcp.hote+1);
+});
+
+test("l'accusé technique distingue l'attente documentaire de la transmission à Dot",async t=>{
+  const {local,outil,prive}=contexte(t);
+  const {cle_suivi}=await outil("proposer_preuve",exemple);
+  const suivi=()=>outil("suivre_proposition",{cle_suivi});
+  const {id}=local.prepare("SELECT id FROM propositions").get();
+  const accuser=(issue,attente_documentaire)=>automate(new Request("https://service.test/api/automate",{
+    method:"POST",headers:{Authorization:"Bearer "+prive.CLE_AUTOMATE,"Content-Type":"application/json"},
+    body:JSON.stringify({id,issue,attente_documentaire})
+  }),prive,lire);
+  assert.deepEqual(await suivi(),{statut:"recue"});
+  assert.equal((await accuser(12,"oui")).status,400);
+  assert.equal((await accuser(2,true)).status,400);
+  assert.equal((await accuser(12,true)).status,200);
+  assert.deepEqual(await suivi(),{statut:"attente_documentaire"});
+  assert.equal((await accuser(12,true)).status,200);
+  assert.equal((await accuser(13,true)).status,409);
+  assert.equal(local.prepare("SELECT COUNT(*) AS n FROM tickets_documentaires").get().n,1);
 });
 
 test("Limites actives et aucune ouverture des liens proposés",async t=>{
