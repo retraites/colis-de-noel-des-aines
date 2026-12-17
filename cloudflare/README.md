@@ -66,6 +66,14 @@ Le Worker ne contacte pas GitHub. Le robot doit sérialiser ses passages et retr
 
 La migration `0017_attente_documentaire.sql` ajoute uniquement les numéros des tickets communs. Le robot authentifié envoie `attente_documentaire: true` pour ces accusés. Le suivi MCP distingue ainsi les pièces à vérifier des dossiers individuels. L’association vaut également pour les anciens accusés du même ticket.
 
+### Relecture documentaire des anciennes et nouvelles propositions
+
+Après la migration additive `0018_relectures_documentaires.sql`, le robot privé peut consulter `GET /api/automate?documentaire=1` avec sa clé habituelle. Le signal de travail inclut ces propositions. La requête sélectionne au plus huit dossiers sans prise en charge individuelle, des plus anciens aux plus récents pour chaque groupe. Elle donne trois places sur quatre à Noël 2025 si les deux groupes sont disponibles. Les pièces minimisées, retirées, déjà traitées ou déjà envoyées en édition sont exclues.
+
+Le service extrait des mots d’une liste fermée et calcule une empreinte de rapprochement à partir de l’adresse sans ancre. Aucun lien soumis, nom de déposant ou texte libre ne figure dans cette liste. Le robot compare l’empreinte au registre avant de construire une fiche privée. Le numéro du ticket commun et les votes restent inchangés.
+
+Le robot confirme la prise en charge par `POST /api/automate` avec les seuls champs `id`, `issue` et `documentaire`. Le dernier champ vaut d’abord `en_relecture`, puis `a_recouper` ou `classee`. Une demande identique est sans effet. Un numéro concurrent, une réouverture ou un résultat contradictoire provoque un conflit. Aucun avis documentaire ne suffit à publier une mesure.
+
 ## Passerelle d’édition
 
 La migration `0006_edition.sql` sépare les montants publiables de la correspondance avec les dossiers privés. La référence d’édition est un UUID aléatoire. Le service ne rend public aucun dossier et ne publie rien lui-même. Les deux clés doivent être indépendantes et conservées exclusivement dans les gestionnaires de secrets des services habilités. Les appels se font en HTTPS sans origine navigateur, avec une clé dans `Authorization` au format `Bearer`.
