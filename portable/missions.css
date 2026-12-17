@@ -12,6 +12,19 @@
 .mi-ligne { font-size: .9rem; color: var(--muted); }
 .mi-ligne > a, .mi-pieces a { padding-block: .35rem; min-height: 32px; }
 .mi-guide { padding: .8rem 1rem; border-left: 3px solid var(--forest); background: #eaf1e6; font-size: .95rem; }
+.mi-mcp { scroll-margin-block-start: 1rem; }
+.mi-mcp summary { cursor: pointer; min-height: 44px; padding-block: .55rem; font-size: 1.08rem; font-weight: 700; color: var(--forest); }
+.mi-mcp[open] { border-bottom: 1px solid #bdd0bb; margin-bottom: .85rem; padding-bottom: .85rem; }
+.mi-mcp p, .mi-mcp li { max-width: 80ch; }
+.mi-mcp ol { margin: 1rem 0; padding-left: 1.3rem; }
+.mi-mcp li + li { margin-top: 1rem; }
+.mi-mcp p + p { margin-top: .55rem; }
+.mi-mcp li::marker { font-weight: 700; color: var(--forest); }
+.mi-mcp blockquote, .mi-adresse { background: var(--white); border: 1px solid #ccd9ca; border-radius: .6rem; padding: .75rem; margin: .55rem 0; user-select: all; }
+.mi-adresse { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; user-select: auto; }
+.mi-adresse code { font-size: .94rem; min-width: 0; user-select: all; }
+.mi-mcp .mi-ligne { gap: .4rem .75rem; }
+.mi-mcp [role=status]:empty { display: none; }
 .mi-filtres { display: grid; grid-template-columns: minmax(0,1.3fr) repeat(3,minmax(0,1fr)) auto; align-items: end; gap: .9rem; padding: 1rem; }
 .mi-filtres label { font-size: .9rem; font-weight: 650; }
 .mi-filtres label svg { vertical-align: middle; }
