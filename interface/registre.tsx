@@ -46,6 +46,7 @@ import {
 } from "../lib/catalogue";
 import { analyserRecherche, correspondRecherche } from "../lib/recherche.mjs";
 import { recherchePaniers } from "../lib/seniors.mjs";
+import { depenseConstatee } from "../lib/dossier-communal.mjs";
 import { correspondFamille, libelleNoel } from "../lib/noel.mjs";
 import { codePostal, codesDuPostal, localiser, postalRegistre } from "../lib/postal.mjs";
 import { annuaireActuel } from "../lib/annuaire-client";
@@ -109,7 +110,7 @@ function libelleFiltre(cle: ReturnType<typeof filtresAvances>[number], f: Filter
     case "dept": return Object.hasOwn(deptInfo, f.dept) ? deptInfo[f.dept][0] + " (" + f.dept + ")" : f.dept;
     case "stage": return libelle(marche ? marketStages : stageNames, f.stage);
     case "family": return f.family === "noel" ? libelleNoel : libelle(familyNames, f.family);
-    case "money": return "Avec montant ou prix";
+    case "money": return f.money === "depense" ? "Dépenses constatées" : "Avec montant ou prix";
     case "coverage": return libelle(documentation, f.coverage);
     case "sort": return "Tri · " + libelle(tris, f.sort);
   }
@@ -224,10 +225,10 @@ export function Registre() {
         (!f.dept || r.dept === f.dept) &&
         (!f.stage || r.stage === f.stage) &&
         ((tab === "campagnes" && f.family === "noel") || correspondFamille(r as Campaign, f.family)) &&
-        (!f.money ||
-          r.amount != null ||
-          (tab === "marches"
-            ? (r as Market).unitPrice != null ||
+        (!f.money || (f.money === "depense"
+          ? tab === "campagnes" && depenseConstatee(r)
+          : tab === "marches"
+            ? r.amount != null || (r as Market).unitPrice != null ||
               (r as Market).unitPriceMin != null ||
               (r as Market).unitPriceMax != null
             : estChiffree(r as Campaign))) &&
@@ -501,14 +502,24 @@ export function Registre() {
                     {Object.entries(tris).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
                   </Select>
                 </label>
-                <label className="check">
-                  <input
-                    type="checkbox"
-                    checked={f.money}
-                    onChange={(e) => set("money", e.target.checked)}
-                  />{" "}
-                  Avec montant ou prix publié
-                </label>
+                {isMarket ? (
+                  <label className="check">
+                    <input type="checkbox" checked={f.money === true}
+                      onChange={(e) => set("money", e.target.checked)} />{" "}
+                    Avec montant ou prix publié
+                  </label>
+                ) : (
+                  <label>
+                    Montant
+                    <Select label="Filtrer par montant"
+                      value={f.money === "depense" ? "depense" : f.money ? "1" : ""}
+                      change={v => set("money", v === "depense" ? "depense" : v === "1")}>
+                      <option value="">Tous les dossiers</option>
+                      <option value="1">Avec montant ou prix publié</option>
+                      <option value="depense">Dépenses constatées</option>
+                    </Select>
+                  </label>
+                )}
               </>
             ) : (
               <label>
@@ -769,7 +780,8 @@ export function Registre() {
                             <>
                               <b className="tab-num">{euros(r.unit)}</b>
                               <small>
-                                par panier {(r as Campaign).unitTax || ""}
+                                {(r as Campaign).unitKind === "estime" ? "Estimation par panier" :
+                                  (r as Campaign).unitKind === "valeur" ? "Valeur par panier" : "Prix par panier"} {(r as Campaign).unitTax || ""}
                               </small>
                             </>
                           ) : !isMarket && (r as Campaign).tarifs?.length ? (

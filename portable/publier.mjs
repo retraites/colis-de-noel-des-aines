@@ -8,12 +8,15 @@ import {genererMissions} from '../scripts/missions.mjs';
 import {stylesInitiaux} from "./styles.mjs";
 import {genererFragments} from "./fragments.mjs";
 import {genererReperes} from "./reperes-carte.mjs";
+import {genererQR} from "./generer-qr.mjs";
+import {publierDossiers} from "./dossiers-publics.mjs";
+import {publierPreuves} from "./preuves.mjs";
 const {missions}=genererMissions();
 const sortie=new URL('../out/',import.meta.url);
 const lire=(p)=>readFile(new URL(p,sortie),'utf8');
 const cssURL=(await readdir(new URL('assets/',sortie))).find(t=>t.endsWith('.css'));
 const css=(await lire('assets/'+cssURL)).replaceAll('../visuels/','./visuels/').replaceAll('../fonts/','./fonts/').replaceAll('../carte/','./carte/').replaceAll('../favicon','./favicon');
-const [{classes}]=await Promise.all([genererFragments(sortie,missions),genererReperes(sortie)]);
+const [{classes}]=await Promise.all([genererFragments(sortie,missions),genererReperes(sortie),genererQR(sortie)]);
 const neige=await lire("visuels/neige.svg");
 const motif="data:image/svg+xml,"+encodeURIComponent(neige.replace(/>\s+</g,"><").trim()).replaceAll("'","%27");
 const fichier=async p=>readFile(new URL(p,import.meta.url),"utf8");
@@ -54,5 +57,5 @@ for(const page of facades) {
  if(!html.includes('id="contenu"')) throw Error(page+' sans contenu');
  await writeFile(new URL(page+'.html',sortie),html);
 }
-await preparerPWA(sortie);
+await Promise.all([preparerPWA(sortie),publierDossiers(sortie,cssURL,code),publierPreuves(sortie)]);
 console.log(facades.length+' pages pré-rendues.');

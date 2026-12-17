@@ -16,7 +16,7 @@ RUN = dict(event="push", head_branch="main", head_sha=SHA, head_repository={"ful
 
 class Coherence(TestCase):
     def setUp(self):
-        for nom in ("api", "lire", "time.sleep", "subprocess.run"):
+        for nom in ("api", "lire", "donnees_conformes", "time.sleep", "subprocess.run"):
             self.__dict__["commande" if nom == "subprocess.run" else nom.split(".")[-1]] = self.enterContext(patch("scripts.verifier_pages." + nom))
         self.lire.return_value = False
 
@@ -28,7 +28,19 @@ class Coherence(TestCase):
         self.lire.side_effect = [False, False, True]
         self.assertIn(SHA, v.verifier(SHA, HEURE))
         self.assertEqual(self.api.call_count, 1)
+        self.donnees_conformes.assert_called_once_with()
         self.commande.assert_not_called()
+
+    def test_bon_marqueur_catalogue_divergent_reprise_unique(self):
+        self.lire.return_value = True
+        self.donnees_conformes.return_value = False
+        self.historique(RUN)
+        self.assertIn("demandée", v.verifier(SHA, HEURE))
+        self.assertEqual(self.donnees_conformes.call_count, 3)
+        self.historique(dict(RUN, display_title=v.REPRISE + SHA, event="workflow_dispatch"))
+        with self.assertRaises(RuntimeError):
+            v.verifier(SHA, HEURE)
+        self.assertEqual(self.commande.call_count, 1)
 
     def test_publication_manquante_ou_version_absente(self):
         for passages in [[], [RUN]]:
@@ -64,6 +76,33 @@ class Coherence(TestCase):
 
 
 class Site(TestCase):
+    @patch.object(v, "HTTPSConnection")
+    def test_catalogue_identique_meme_apres_bascule(self, https):
+        fichier = "donnees/campagnes.json"
+        avant, apres = self.simuler((301, "https://" + v.SITE + "/" + fichier), (200, None))
+        https.side_effect = [avant, apres]
+        apres.getresponse.return_value.read.return_value = b"[]"
+        self.assertTrue(v._catalogue(v.ANCIEN_SITE, fichier, b"[]"))
+        apres.getresponse.return_value.read.assert_called_once_with(3)
+        for client in (avant, apres):
+            self.assertNotIn("Authorization", client.request.call_args.kwargs["headers"])
+            self.assertIn(fichier + "?controle=", client.request.call_args.args[1])
+
+    @patch.object(v, "HTTPSConnection")
+    def test_donnees_differentes_incompletes_et_hote_inattendu(self, https):
+        fichier = "donnees/paiements.json"
+        rep = https.return_value.getresponse.return_value
+        rep.status = 200
+        for contenu in (b"{}", b"[", b"[]X"):
+            rep.read.return_value = contenu
+            self.assertFalse(v._catalogue(v.SITE, fichier, b"[]"))
+        rep.status = 404
+        self.assertFalse(v._catalogue(v.SITE, fichier, b"[]"))
+        rep.status = 302
+        rep.getheader.return_value = "https://tiers.fr/" + fichier
+        with self.assertRaises(RuntimeError):
+            v._catalogue(v.ANCIEN_SITE, fichier, b"[]")
+
     @patch.object(v, "site_actif", return_value=v.SITE)
     @patch.object(v, "HTTPSConnection")
     def test_reponse_sans_redirection(self, https, site):

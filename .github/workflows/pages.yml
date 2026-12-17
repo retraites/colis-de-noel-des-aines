@@ -5,8 +5,8 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
-    # Les circuits automatiques vérifient l'arbre exact avant chaque fusion.
-    # Le déploiement sur main conserve tous les tests, quelle que soit la source.
+    # Les catalogues JSON des campagnes et paiements déclenchent toujours
+    # le contrôle de continuité, même pour une PR limitée aux données.
     paths-ignore:
       - 'data/marches-valides/*.json'
       - 'data/paiements-valides/*.json'
@@ -15,9 +15,7 @@ on:
       - 'data/centres-campagnes.json'
       - 'public/donnees/territoires.json'
       - 'public/donnees/territoires.csv'
-      - 'public/donnees/paiements.json'
       - 'public/donnees/paiements.csv'
-      - 'public/donnees/campagnes.json'
       - 'public/donnees/campagnes.csv'
       - 'data/edition.json'
       - 'data/index-marches.json'
@@ -52,10 +50,30 @@ jobs:
   verification:
     runs-on: ubuntu-latest
     timeout-minutes: 12
+    permissions:
+      contents: read
+      actions: read
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+          fetch-depth: 2
+      - name: Retrouver la dernière publication réussie sur main
+        id: precedente
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          sha=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/pages.yml/runs?branch=main&status=success&per_page=100" \
+            --jq '[.workflow_runs[] | select((.event == "push" or .event == "workflow_dispatch") and .head_branch == "main" and .conclusion == "success")] | .[0].head_sha // ""')
+          [[ -z "$sha" || "$sha" =~ ^[0-9a-f]{40}$ ]]
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+      - name: Contrôler les campagnes, les dépenses de Noël 2025 et leurs identifiants
+        env:
+          BASE_CONTINUITE: ${{ github.event.pull_request.base.sha || github.event.before }}
+          DERNIERE_PUBLICATION: ${{ steps.precedente.outputs.sha }}
+        run: python3 -B scripts/continuite.py
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '24'
@@ -70,6 +88,8 @@ jobs:
           node --test *.test.mjs
       - name: Vérifier les pages et les liens
         run: npm test
+      - name: Vérifier les catalogues construits avant publication
+        run: python3 -B scripts/continuite.py --sortie
       - name: Configurer le dépôt des contributions
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         env:

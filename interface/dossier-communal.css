@@ -1,0 +1,86 @@
+.dc-bilan, .dc-archives {
+  overflow-wrap: anywhere;
+}
+.dc-bilan h2 {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  color: var(--forest);
+  margin: 0 0 .85rem;
+}
+.dc-bilan h2 svg { color: var(--rust); flex: none; }
+.dc-campagne + .dc-campagne, .dc-paiement + .dc-campagne {
+  border-top: 1px solid var(--line);
+  padding-top: 1.15rem;
+  margin-top: 1.15rem;
+}
+.dc-campagne h3, .dc-manque h3 {
+  font: 700 1.08rem/1.35 var(--sans);
+  color: var(--ink);
+  margin: 0;
+}
+.dc-org, .dc-info, .dc-public, .dc-prev, .dc-manque p, .dc-paiement {
+  color: var(--muted);
+  font-size: .94rem;
+  line-height: 1.5;
+}
+.dc-org { margin: .15rem 0 1rem; }
+.dc-info, .dc-public, .dc-prev, .dc-manque p { margin: .55rem 0; }
+.dc-public strong { color: var(--ink); margin-right: .25rem; }
+.dc-faits {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: .65rem;
+  margin: .9rem 0;
+}
+.dc-faits > div {
+  padding: .8rem 1rem;
+  background: #fcf4e3;
+  color: #704020;
+  border-radius: .6rem;
+}
+.dc-faits > [data-confirme] { background: #e8f2e9; color: var(--forest); }
+.dc-faits dt { font: 650 .89rem/1.4 var(--sans); }
+.dc-faits dd {
+  margin: .22rem 0 0;
+  font: 400 clamp(1.35rem,2.1vw,1.8rem)/1.16 var(--serif);
+  font-variant-numeric: tabular-nums;
+}
+.dc-faits .dc-complement { font: 400 .86rem/1.5 var(--sans); }
+.dc-prev {
+  padding-left: .72rem;
+  border-left: .22rem solid var(--gold);
+  color: #704020;
+}
+.dc-liens { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin: .6rem 0; }
+.dc-liens a, .dc-sources a {
+  font-weight: 650;
+  color: var(--forest);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.dc-liens a { padding-block: .4rem; font-size: .92rem; }
+.dc-liens a:hover, .dc-sources a:hover { color: var(--rust); }
+.dc-campagne .dc-sources, .dc-archives .dc-annee {
+  border-top: 1px solid var(--line);
+  margin: 0;
+  padding: 0;
+}
+.dc-sources summary, .dc-annee > summary {
+  padding: .8rem 0;
+  line-height: 1.5;
+  color: var(--forest);
+  cursor: pointer;
+}
+.dc-campagne .dc-sources summary { font-size: .91rem; padding-bottom: .35rem; }
+.dc-sources ul { padding-left: 1.25rem; margin: .45rem 0; }
+.dc-sources li { font-size: .94rem; margin-bottom: .65rem; }
+.dc-sources small { display: block; font-size: .86rem; color: var(--muted); margin-top: .2rem; }
+.dc-annee[open] { padding-bottom: .65rem; }
+.dc-annee > summary strong { color: var(--rust); font-size: 1.05rem; margin-right: .45rem; }
+.dc-manque .btn { margin-top: .4rem; white-space: normal; }
+@media (max-width: 550px) {
+  .dc-faits { grid-template-columns: 1fr; }
+  .dc-liens { gap: .15rem 1rem; }
+  .dc-liens a { padding-block: .6rem; }
+}

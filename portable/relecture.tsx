@@ -5,7 +5,7 @@ import {
 } from "lucide-react";
 import { sansCoordonnees, urlPublique } from "../lib/source-publique.mts";
 import { relatif, telechargerJSON } from "../lib/chemins.mts";
-import DemandesConfidentialite from "./demandes-confidentialite";
+import DemandesConfidentialite, { RappelConfidentialite } from "./demandes-confidentialite";
 import "./relecture.css";
 
 const vues = {
@@ -251,6 +251,8 @@ export default function Relecture({ Acces }: Props = {}) {
   const [erreur, setErreur] = useState("");
   const [erreurPiece, setErreurPiece] = useState("");
   const [confidentialite, ouvrirConfidentialite] = useState(false);
+  const [revisionDroits, actualiserDroits] = useState(0);
+  const [entretien, signalerEntretien] = useState(false);
   const [occupe, setOccupe] = useState(false);
   const session = useRef<{ cle: string; controle: AbortController } | null>(null);
   const detail = useRef<HTMLDivElement>(null);
@@ -261,6 +263,7 @@ export default function Relecture({ Acces }: Props = {}) {
     if (champ.current) champ.current.value = "";
     setData(null); setId(""); setTexte(""); setFiltre(""); setEtat("");
     setOccupe(false); setErreur(""); setErreurPiece(""); ouvrirConfidentialite(false);
+    signalerEntretien(false);
   }, []);
 
   useEffect(() => {
@@ -291,7 +294,7 @@ export default function Relecture({ Acces }: Props = {}) {
       throw new ErreurService(avis);
     }
     if (!rep.ok) {
-      if (suffixe === "/api/droits") {
+      if (suffixe === "/api/droits" || suffixe === "/api/droits/resume") {
         if (rep.status === 403) {
           ferme();
           setErreur("Cet espace est réservé à l’administration. Reconnectez-vous.");
@@ -312,6 +315,7 @@ export default function Relecture({ Acces }: Props = {}) {
     }
     const resultat = await rep.json();
     if (s !== session.current) throw new ErreurService("Session fermée.");
+    if (suffixe === "/api/droits/resume") signalerEntretien(rep.headers.get("X-Entretien") === "a-reprendre");
     return resultat as T;
   }, [service, ferme]);
 
@@ -389,7 +393,7 @@ export default function Relecture({ Acces }: Props = {}) {
       <a className="crumb" href="/">Retour au registre</a>
       {data && <div className="rel-ligne"><span>{admin ? "Administration" : "Relecteur"}</span>
         {admin && <button type="button" className="btn light" disabled={occupe}
-          onClick={() => ouvrirConfidentialite(!droits)}>
+          onClick={() => { ouvrirConfidentialite(!droits); actualiserDroits(n => n + 1); }}>
           {droits ? <><ChevronLeft size={16}/> Retour aux propositions</>
             : <><ShieldCheck size={16}/> Demandes de confidentialité</>}
         </button>}
@@ -429,7 +433,9 @@ export default function Relecture({ Acces }: Props = {}) {
         <span className="eyebrow rule">Espace privé du collectif</span>
         {droits ? <h1>Demandes de <em>confidentialité.</em></h1> : <h1>File de <em>relecture.</em></h1>}
       </div>
-      {droits ? <DemandesConfidentialite requete={requete}/> : <>
+      {admin && <RappelConfidentialite requete={requete} revision={revisionDroits}/>}
+      {admin && entretien && <p className="rel-erreur" role="alert">Le retrait des anciens textes libres a échoué. Un nouvel essai aura lieu au prochain contrôle.</p>}
+      {droits ? <DemandesConfidentialite requete={requete} actualiser={() => actualiserDroits(n => n + 1)}/> : <>
       {admin && Acces && <Acces requete={requete}/>}
       <nav className="rel-onglets" aria-label="État des propositions">
         {(Object.keys(vues) as Vue[]).map(v => <button key={v} type="button" aria-pressed={data.vue === v}

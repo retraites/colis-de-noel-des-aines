@@ -18,9 +18,12 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-          sparse-checkout: scripts/verifier_pages.py
+          sparse-checkout: |
+            scripts/verifier_pages.py
+            public/donnees/campagnes.json
+            public/donnees/paiements.json
           sparse-checkout-cone-mode: false
-      - name: Comparer main au site publié et reprendre une seule fois
+      - name: Comparer la révision, les campagnes et les paiements, puis reprendre une seule fois
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 -B scripts/verifier_pages.py

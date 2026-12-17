@@ -6,7 +6,7 @@ export type Filters = {
   dept: string;
   stage: string;
   family: string;
-  money: boolean;
+  money: boolean | "depense";
   sort: string;
   coverage: string;
 };
@@ -73,7 +73,8 @@ export function lireVue(
     stage: annuaire ? "" : valeur("statut"),
     family: tab === "campagnes" && ["noel", "festif", "festif-solidaire"].includes(valeur("famille")) ? valeur("famille") : "",
     coverage: annuaire ? valeur("couverture") : "",
-    money: !annuaire && valeur("montant") === "1",
+    money: tab === "campagnes" && valeur("montant") === "depense"
+      ? "depense" : !annuaire && valeur("montant") === "1",
     sort: annuaire ? "selection" : valeur("tri") || "selection",
   };
   const n = Number(u.get("page"));
@@ -95,7 +96,8 @@ export function urlRegistre(href: string, tab: Vue, { f, page, affichage }: Etat
   const fields = {
     q: f.q, annee: f.year || (tab === "communes" ? "toutes" : ""),
     region: f.region, departement: f.dept, statut: f.stage, famille: f.family,
-    couverture: f.coverage, montant: f.money ? "1" : "",
+    couverture: f.coverage, montant: f.money === "depense"
+      ? (tab === "campagnes" ? "depense" : "") : f.money && tab !== "communes" ? "1" : "",
     tri: f.sort === "selection" ? "" : f.sort, page: page > 1 ? String(page) : "",
   };
   Object.entries(fields).forEach(([k, v]) => {

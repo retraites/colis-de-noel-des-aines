@@ -12,8 +12,8 @@ const modules = [
   "lib/recherche.mts", "lib/source-publique.mts", "data/lexique-seniors.json",
   "public/donnees/communes.json"
 ];
-const [campagnes, marches, pieces, brut] = await Promise.all([
-  donnees("campagnes"), donnees("marches"), donnees("collecte/file-documentaire"),
+const [campagnes, marches, pieces, paiements, brut] = await Promise.all([
+  donnees("campagnes"), donnees("marches"), donnees("collecte/file-documentaire"), donnees("paiements"),
   readFile(resolve(racine, "data/contrats.json"), "utf8").then(JSON.parse),
   ...modules.map(async path => {
     const destination = resolve(cible, path);
@@ -40,7 +40,7 @@ for (const { id, city, code, year, dept } of brut) {
   contrats[id] = { city, code: code || null, year, dept };
 }
 // Même filtre et même clé que l'édition publique, y compris sans dossier out/.
-const ids = construireMissions(pieces,campagnes).missions.map(m => m.id);
+const ids = construireMissions(pieces,campagnes,paiements).missions.map(m => m.id);
 if (ids.some(id => !/^m[0-9a-f]{16}$/.test(id)) || new Set(ids).size !== ids.length) {
   throw new Error("Liste de missions incohérente.");
 }

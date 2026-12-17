@@ -14,6 +14,12 @@ La [rectification des dépenses](.github/workflows/rectifications.yml) exige deu
 
 Notre collectif citoyen recense les colis de Noël distribués aux aînés et retraités par les collectivités françaises. Les fiches précisent le public concerné, les quantités, les coûts connus et les pièces qui les établissent.
 
+## Contester une donnée ou réutiliser le registre
+
+Consultez la [charte éditoriale](https://colisnoelretraites.fr/charte.html). Pour [signaler une erreur](https://colisnoelretraites.fr/contribuer.html?correction=1), indiquez la commune et le lien public du justificatif. Précisez si possible l’année, la page et la correction demandée. Utilisez le [formulaire confidentiel](https://colisnoelretraites.fr/confidentialite.html#demande) pour vos droits sur vos données personnelles.
+
+Le collectif applique la [Licence Ouverte 2.0](https://www.data.gouv.fr/pages/legal/licences/etalab-2-0) aux seules données du registre qu’il est habilité à placer sous cette licence. Cette mention ne cède aucun droit sur les documents sources, les marques, les visuels ou le code. Les données de tiers gardent leurs propres conditions de réutilisation. La [notice téléchargeable](https://colisnoelretraites.fr/donnees/licence.txt) donne un exemple d’attribution avec le nom du collectif, l’adresse du site et la date de mise à jour du catalogue. Utilisez la date de l’édition que vous reprenez.
+
 ## Chercher ou vérifier une preuve avec son agent IA
 
 1. [Choisir une mission](https://colisnoelretraites.fr/missions.html). Consultez les sources déjà examinées et réservez une recherche pendant deux heures.

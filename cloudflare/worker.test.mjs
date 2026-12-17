@@ -234,14 +234,126 @@ function admin(local) {
 function boitePrivee(t) {
   const {env,local}=environnement(t);
   local.exec(readFileSync(new URL("migrations/0013_droits.sql",import.meta.url),"utf8"));
+  local.exec(readFileSync(new URL("migrations/0014_minimisation.sql",import.meta.url),"utf8"));
   const headers=admin(local);
   const secret=randomBytes(32).toString("hex");
   const p={action:"deposer",motif:"acces",message:"Je voudrais connaître les données conservées.",secret};
   const boite=(data,opts={})=>envoi(env,data,{path:"/api/confidentialite",...opts});
   const gerer=(data,h=headers)=>envoi(env,data,{path:"/api/droits",method:data?"POST":"GET",headers:h});
   const consulter=()=>boite({action:"consulter",secret});
-  return {env,local,p,headers,boite,gerer,consulter};
+  const resume=(h=headers)=>envoi(env,null,{path:"/api/droits/resume",method:"GET",headers:h});
+  return {env,local,p,headers,boite,gerer,consulter,resume};
 }
+
+test("le rappel ne communique que les deux agrégats à un administrateur actif",async t=>{
+  const {env,local,p,boite,gerer,resume,headers}=boitePrivee(t);
+  const jour=86_400_000;
+  let date=Date.now();
+  t.mock.method(Date,"now",()=>date);
+  assert.deepEqual(await (await resume()).json(),{enAttente:0,ancienneteJours:null});
+  await boite(p);
+  const {id}=(await (await gerer()).json()).demandes[0];
+  date+=5*jour+1000;
+  for(let n=0;n<51;n++) await boite({...p,secret:randomBytes(32).toString("hex")});
+  const bilan=await resume();
+  assert.equal(bilan.headers.get("Cache-Control"),"no-store");
+  assert.equal(bilan.headers.get("Vary"),"Origin, Authorization");
+  assert.equal(bilan.headers.has("X-Entretien"),false);
+  assert.deepEqual(await bilan.json(),{enAttente:52,ancienneteJours:5});
+  await gerer({id,reponse:"La demande a été examinée."});
+  assert.deepEqual(await (await resume()).json(),{enAttente:51,ancienneteJours:0});
+  const cle=randomBytes(32).toString("hex");
+  local.prepare("INSERT INTO relecteurs VALUES('relecture',?,'relecteur',1,?)")
+    .run(createHash("sha256").update(cle).digest("hex"),date);
+  assert.equal((await resume({})).status,401);
+  assert.equal((await resume({Authorization:"Bearer "+cle})).status,403);
+  env.CLE_AUTOMATE=randomBytes(32).toString("hex");
+  assert.equal((await resume({Authorization:"Bearer "+env.CLE_AUTOMATE})).status,403);
+  assert.equal((await envoi(env,{}, {path:"/api/droits/resume",headers})).status,405);
+  assert.equal((await envoi(env,null,{path:"/api/droits/resume?vue=complete",method:"GET",headers})).status,404);
+  local.exec("UPDATE relecteurs SET actif=0");
+  assert.equal((await resume()).status,401);
+});
+
+test("à 90 jours de la clôture tracée, seuls les textes du dépôt sont retirés",async t=>{
+  const {env,local,resume}=boitePrivee(t);
+  const jour=86_400_000;
+  let date=Date.now();
+  t.mock.method(Date,"now",()=>date);
+  const depot=local.prepare("INSERT INTO propositions (id,empreinte,commune,annee,organisme,observations,source,etat,cree) "+
+    "VALUES(?,?,'Brunoy',2025,'Texte organisme','Texte observations','https://mairie.example.org/preuve.pdf',?,?)");
+  const vote=local.prepare("INSERT INTO journal_relecture(id,proposition,tour,relecteur,decision,motif,avant,fiche,cree) "+
+    "VALUES(?,?,1,'administration',?,?,'a_verifier',?,?)");
+  for(const [id,etat,decision] of [["c","classee","ecarter"],["i","integree","integrer"],["o","a_verifier","rouvrir"],
+      ["s","classee",null],["r","retenue","retenir"]]) {
+    depot.run(id,"hash-"+id,etat,date-180*jour);
+    if (decision) vote.run("vote-"+id,id,decision,id==="i"?null:"Justification de l’avis",id==="i"?"fiche":null,date);
+  }
+  const journal=local.prepare("SELECT * FROM journal_relecture ORDER BY id").all();
+  const fiches=local.prepare("SELECT * FROM propositions ORDER BY id");
+  const depart=fiches.all();
+  date+=90*jour-1;
+  await resume();
+  assert.deepEqual(fiches.all(),depart);
+  date++;
+  await resume();
+  for (const [i,p] of fiches.all().entries()) {
+    const attendu={...depart[i]};
+    if (p.id==="c" || p.id==="i")
+      Object.assign(attendu,{organisme:"Organisme non précisé",observations:"",minimise:date});
+    assert.deepEqual({...p},attendu);
+  }
+  assert.deepEqual(local.prepare("SELECT * FROM journal_relecture ORDER BY id").all(),journal);
+});
+
+test("après un an le reçu, le signal de correction et les contrôles du robot restent identiques",async t=>{
+  const {env,local,resume}=boitePrivee(t);
+  activer({env,local});
+  const jour=86_400_000;
+  let date=Date.now();
+  t.mock.method(Date,"now",()=>date);
+  const depot={...example,observations:"Ce montant est à corriger selon la page 6."};
+  const {id}=await (await envoi(env,depot)).json();
+  const {id:second}=await (await envoi(env,{...example,source:"https://mairie.example.org/avis.pdf"})).json();
+  const avant=await (await robot(env)).json();
+  const lire=local.prepare("SELECT * FROM propositions WHERE id=?");
+  const initial=lire.get(id);
+  date+=365*jour-1;
+  local.prepare("INSERT INTO journal_relecture(id,proposition,tour,relecteur,decision,motif,avant,cree) "+
+    "VALUES('vote',?,1,'administration','rouvrir','Vérification complémentaire','classee',?)").run(second,date);
+  await resume();
+  assert.deepEqual(lire.get(id),initial);
+  date++;
+  assert.deepEqual(await (await robot(env)).json(),avant);
+  assert.deepEqual({...lire.get(id)},{...initial,minimise:date,organisme:"Organisme non précisé",observations:"correction"});
+  assert.equal(lire.get(second).minimise,null);
+  assert.deepEqual(await (await robot(env)).json(),avant);
+  const recu=await (await envoi(env,depot)).json();
+  assert.equal(recu.id,id);
+  assert.equal(recu.deja_recue,true);
+  date+=90*jour;
+  await resume();
+  assert.equal(lire.get(second).observations,"");
+  assert.equal(lire.get(id).minimise,date-90*jour);
+});
+
+test("la minimisation reste bornée et se reprend sur incident sans perturber la boîte",async t=>{
+  const {local,resume}=boitePrivee(t);
+  remplir(local,41,366*86_400_000);
+  const restants=()=>local.prepare("SELECT count(*) n FROM propositions WHERE minimise IS NULL").get().n;
+  assert.equal((await resume({})).status,401);
+  assert.equal(restants(),41);
+  local.exec("CREATE TRIGGER panne BEFORE UPDATE ON propositions BEGIN SELECT RAISE(ABORT,'incident'); END;");
+  const reponse=await resume();
+  assert.equal(reponse.headers.get("X-Entretien"),"a-reprendre");
+  assert.deepEqual(await reponse.json(),{enAttente:0,ancienneteJours:null});
+  assert.equal(restants(),41);
+  local.exec("DROP TRIGGER panne");
+  await resume();
+  assert.equal(restants(),1);
+  await resume();
+  assert.equal(restants(),0);
+});
 
 test("droits sans compte, dépôt idempotent sans coordonnées, aucun transfert au robot",async t=>{
   const {env,local,p,boite,gerer,consulter}=boitePrivee(t);
@@ -450,6 +562,7 @@ test("la réservation et les propositions indépendantes coexistent sans publica
 const nouvelle = {commune:"Brunoy",source:"https://mairie.example.org/sans-date.pdf"};
 function activer({local,env}) {
   local.exec(readFileSync(new URL("migrations/0005_automate.sql",import.meta.url),"utf8"));
+  local.exec(readFileSync(new URL("migrations/0015_reessais.sql",import.meta.url),"utf8"));
   env.CLE_AUTOMATE=randomBytes(32).toString("hex");
 }
 function robot(env,options={}) {
@@ -459,6 +572,60 @@ function robot(env,options={}) {
     body:corps ? JSON.stringify(corps) : undefined
   }),env);
 }
+
+test("deux reports durables sans double comptage, sans bloquer la file ni transmettre de motif",async t=>{
+  const {env,local}=environnement(t);
+  activer({env,local});
+  const heure=3_600_000;
+  let date=Date.now();
+  t.mock.method(Date,"now",()=>date);
+  const {id}=await (await envoi(env,example)).json();
+  const liste=async()=>await (await robot(env,{params:"?limite=1&reessais=1"})).json();
+  const reporter=reessai=>robot(env,{corps:{id,reessai}});
+  const initial=(await liste()).dossiers[0];
+  assert.equal(initial.reessais,0);
+  assert.ok(!Object.hasOwn((await (await robot(env)).json()).dossiers[0],"reessais"));
+  assert.equal((await reporter(2)).status,409);
+  const duo=await Promise.all([reporter(1),reporter(1)]);
+  for (const r of duo) assert.deepEqual(await r.json(),{id,reessai:1});
+  assert.deepEqual(await liste(),{dossiers:[],total:1});
+  date+=heure-1;
+  assert.equal((await reporter(1)).status,200);
+  assert.equal((await reporter(2)).status,409);
+  const autre=await (await envoi(env,nouvelle)).json();
+  assert.equal((await liste()).dossiers[0].id,autre.id);
+  date++;
+  assert.equal((await liste()).dossiers[0].id,autre.id);
+  assert.equal((await robot(env,{corps:{id:autre.id,issue:25}})).status,200);
+  assert.deepEqual((await liste()).dossiers[0],{...initial,reessais:1});
+  assert.equal((await reporter(2)).status,200);
+  assert.equal((await reporter(1)).status,409);
+  date+=3*heure-1;
+  assert.deepEqual(await liste(),{dossiers:[],total:1});
+  date++;
+  assert.deepEqual((await liste()).dossiers[0],{...initial,reessais:2});
+  assert.equal((await reporter(3)).status,400);
+  assert.equal((await robot(env,{corps:{id,issue:88}})).status,200);
+  assert.equal((await reporter(2)).status,409);
+  assert.deepEqual(await liste(),{dossiers:[],total:0});
+});
+
+test("les reports exigent la clé automate et le rang exact, sans altérer la file sur erreur",async t=>{
+  const {env,local}=environnement(t);
+  activer({env,local});
+  const {id}=await (await envoi(env,example)).json();
+  const corps={id,reessai:1};
+  for(const invalide of [{...corps,issue:4},{...corps,details:"note"},{...corps,id:"inconnu"},
+    {id,reessai:true},{id,reessai:"1"},{id,reessai:0}])
+    assert.equal((await robot(env,{corps:invalide})).status,400);
+  for(const params of ["?reessais=2","?reessais=1&reessais=1","?suivi=1&reessais=1"])
+    assert.equal((await robot(env,{params})).status,400);
+  assert.equal((await robot(env,{cle:"",corps})).status,401);
+  assert.equal((await robot(env,{corps,headers:{Origin:origin}})).status,403);
+  local.exec("CREATE TRIGGER panne BEFORE UPDATE ON file_automate BEGIN SELECT RAISE(ABORT,'incident'); END;");
+  assert.equal((await robot(env,{corps})).status,503);
+  assert.equal((await (await robot(env,{params:"?reessais=1"})).json()).dossiers[0].reessais,0);
+});
 
 test("la migration conserve les reçus historiques sans alimenter la file ni empêcher un retour arrière",async t=>{
   const {env,local}=environnement(t,true);

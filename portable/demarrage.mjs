@@ -1,6 +1,13 @@
 // Les liens et formulaires GET du HTML pré-rendu fonctionnent sans charger le catalogue.
-const page=location.pathname.split("/").pop()?.replace(/\.html$/,"")||"index";
+const local=location.pathname.match(/\/commune-([0-9]{5}|2[AB][0-9]{3})\.html$/);
+const page=local?"commune":location.pathname.split("/").pop()?.replace(/\.html$/,"")||"index";
 const query=new URLSearchParams(location.search), racine=document.getElementById("panier");
+if(local)query.set("code",local[1]);
+if(!local && page==="commune" && query.size===1 && /^(?:[0-9]{5}|2[AB]\d{3})$/.test(query.get("code"))){
+ const lien=document.createElement("link"); lien.rel="canonical";
+ lien.href="https://colisnoelretraites.fr/commune-"+query.get("code")+".html";
+ document.head.append(lien);
+}
 let feuille;
 function stylesComplets(){
   if(feuille)return;
@@ -97,7 +104,7 @@ async function demarrer(){
    } catch {return application()}
    requestAnimationFrame(neige);ancre();return;
  }
- if(detail && query.size){
+ if(detail && query.size && !(local && racine.dataset.dossier && !query.has("annee"))){
    const chargement=racine.querySelector("[data-attente]");
    if(chargement){chargement.setAttribute("role","status");chargement.textContent="Ouverture du dossier…"}
    const fragment=await lireFragment(page,query);

@@ -6,6 +6,7 @@ import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { cleDocument, rapprocherFile } from "../lib/file-recherche.mts";
 import { classerPistes } from "../lib/seniors.mts";
+import { missionDepense } from "../lib/dossier-communal.mts";
 
 const donnees = new URL("../public/donnees/", import.meta.url);
 const sortie = new URL("../out/donnees/", import.meta.url);
@@ -13,6 +14,37 @@ const lire = nom => JSON.parse(readFileSync(new URL(nom + ".json", donnees), "ut
 
 export function idMission(url) {
   return "m" + createHash("sha256").update(cleDocument(url)).digest("hex").slice(0, 16);
+}
+
+// Un même bulletin peut attester plusieurs distributions. La mission financière
+// suit l'identifiant de la campagne, même si sa première source est remplacée.
+export function idMissionDepense(fiche) {
+  return "m" + createHash("sha256").update("depense:" + fiche).digest("hex").slice(0, 16);
+}
+
+function missionsDepenses(campagnes, paiements) {
+  const payees = new Set(paiements.filter(p => Number.isSafeInteger(p.centimes) && p.centimes > 0)
+    .map(p => p.code + "/" + p.annee));
+  // Commencer par les dossiers où il existe déjà une piste chiffrée.
+  const rang = c => c.amount != null ? 0 : c.unit != null || c.tarifs?.length ? 1 : 2;
+  return campagnes.filter(c => missionDepense(c, payees.has(c.code + "/" + c.year)))
+    .sort((a, b) => rang(a) - rang(b) || a.city.localeCompare(b.city, "fr") || a.id.localeCompare(b.id))
+    .map(c => {
+      if (!c.id || !c.code || !c.city || !c.sources.length) throw Error("Campagne financière incomplète.");
+      const [piece, ...suite] = c.sources;
+      for (const s of c.sources) verifierLien(s.url);
+      const indice = c.amountKind === "budget" ? "Le budget est connu. "
+        : c.amountKind === "commande" ? "La commande est connue. "
+        : c.unit != null || c.tarifs?.length ? "Un tarif est connu. " : "";
+      return {
+        id: idMissionDepense(c.id), fiche: c.id, code: c.code, commune: c.city, annee: c.year,
+        statut: "depense", titre: c.title, url: piece.url,
+        motif: indice + "Cherchez un justificatif public du total réellement payé pour les seuls colis de Noël des aînés.",
+        canal: "registre", priorite: 0, editeur: c.org, date: null,
+        rattachement: "relu", manque: "depense", indiceRemise: false,
+        ...(suite.length ? { complements: suite.map(({ url, title }) => ({ url, title })) } : {}),
+      };
+    });
 }
 
 function verifierLien(url) {
@@ -24,7 +56,7 @@ function verifierLien(url) {
 }
 
 // Même classement que lib/documents.ts, y compris les citations ajoutées après la collecte.
-export function construireMissions(pieces, campagnes) {
+export function construireMissions(pieces, campagnes, paiements = []) {
   const citations = new Map();
   for (const c of campagnes) for (const s of c.sources) {
     const cle = cleDocument(s.url);
@@ -55,11 +87,23 @@ export function construireMissions(pieces, campagnes) {
     if (citations.has(cle)) m.fiches = [...citations.get(cle)].sort();
     docs.set(id, m);
   }
-  return { version: 1, missions: [...docs.values()] };
+  // Une place sur trois pour les pièces déjà en attente. Conserver intégralement
+  // leur ordre, leurs identifiants, leurs réservations et leurs liens profonds.
+  const depenses = missionsDepenses(campagnes, paiements);
+  const autres = [...docs.values()];
+  const missions = [];
+  for (let d = 0, p = 0; d < depenses.length || p < autres.length;) {
+    if (d < depenses.length) missions.push(depenses[d++]);
+    if (d < depenses.length) missions.push(depenses[d++]);
+    if (p < autres.length) missions.push(autres[p++]);
+  }
+  if (new Set(missions.map(m => m.id)).size !== missions.length)
+    throw Error("Collision de deux identifiants de mission.");
+  return { version: 1, missions };
 }
 
 export function genererMissions() {
-  const resultat = construireMissions(lire("collecte/file-documentaire"), lire("campagnes"));
+  const resultat = construireMissions(lire("collecte/file-documentaire"), lire("campagnes"), lire("paiements"));
   mkdirSync(sortie, { recursive: true });
   writeFileSync(new URL("missions.json", sortie), JSON.stringify(resultat) + "\n");
   console.log(resultat.missions.length + " missions dans out/donnees/missions.json");
@@ -69,6 +113,8 @@ export function genererMissions() {
 const aide = [
   "node scripts/missions.mjs                    Générer le fichier public hors ligne",
   "node scripts/missions.mjs --code 29108 --annee 2026",
+  "node scripts/missions.mjs --statut depense --annee 2025 --limite 10",
+  "node scripts/missions.mjs --code CD-13 --annee 2025",
   "node scripts/missions.mjs --statut a_recouper --limite 10",
   "node scripts/missions.mjs --id IDENTIFIANT",
   'node scripts/missions.mjs --url "https://exemple.fr/bilan.pdf#page=5"',
@@ -79,9 +125,9 @@ const aide = [
 
 export function rechercher(opts) {
   const code = opts.code?.toUpperCase();
-  if (code !== undefined && !/^(?:\d{5}|2[AB]\d{3})$/.test(code)) throw Error("Code INSEE invalide.");
+  if (code !== undefined && !/^(?:\d{5}|2[AB]\d{3}|CD-(?:\d{2,3}|2[AB]))$/.test(code)) throw Error("Code territorial invalide.");
   if (opts.annee !== undefined && !/^\d{4}$/.test(opts.annee)) throw Error("Année invalide.");
-  if (opts.statut !== undefined && !["a_lire", "a_recouper"].includes(opts.statut)) throw Error("Statut invalide.");
+  if (opts.statut !== undefined && !["depense", "a_lire", "a_recouper"].includes(opts.statut)) throw Error("Statut invalide.");
   if (opts.id !== undefined && !/^m[0-9a-f]{16}$/.test(opts.id)) throw Error("Identifiant de mission invalide.");
   if (opts.limite !== undefined && !/^[1-9]\d{0,5}$/.test(opts.limite)) throw Error("Limite invalide.");
   if (opts.url !== undefined) verifierLien(opts.url);
@@ -90,7 +136,8 @@ export function rechercher(opts) {
   const territoire = (c, a) => (!code || c === code) && (!opts.annee || a === Number(opts.annee));
   const pieces = lire("collecte/file-documentaire");
   const campagnes = lire("campagnes");
-  const resultat = construireMissions(pieces, campagnes);
+  const paiements = lire("paiements");
+  const resultat = construireMissions(pieces, campagnes, paiements);
   const filtrees = resultat.missions.filter(m =>
     territoire(m.code, m.annee) && (!opts.id || opts.id === m.id) &&
     (!opts.statut || opts.statut === m.statut) &&
@@ -102,6 +149,7 @@ export function rechercher(opts) {
     res.dossier = {
       campagnes: campagnes.filter(retenu),
       marches: lire("marches").filter(retenu),
+      paiements: paiements.filter(p => territoire(p.code, p.annee) && urlPresente(p.source)),
       verifications: lire("journal-verifications").filter(v =>
         territoire(v.code, v.year) && urlPresente(v.source?.url)),
       historique: rapprocherFile(pieces, campagnes).filter(p =>

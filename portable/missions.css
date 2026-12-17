@@ -28,6 +28,10 @@
 .mi-carte h3 { font-size: clamp(1.6rem,2.5vw,2rem); }
 .mi-type { border-radius: 2rem; background: #e5efe5; font-weight: 700; color: var(--forest); padding: .2rem .65rem; }
 .mi-type[data-statut=a_recouper] { background: var(--cream); color: #784116; }
+.mi-type[data-statut=depense] { background: #fae8e4; color: #8e1930; }
+.mi-preuve { background: var(--paper); border-radius: .5rem; padding: .35rem .75rem; }
+.mi-preuve summary { color: var(--forest); font-size: .94rem; font-weight: 650; cursor: pointer; padding: .4rem 0; }
+.mi-carte .mi-preuve p { font-size: .9rem; margin-block: .4rem .75rem; }
 .mi-carte strong { display: inline-flex; gap: .3rem; align-items: center; color: var(--forest); }
 .mi-carte p { font-size: .96rem; }
 .mi-carte small, .mi-carte .mi-editeur { font-size: .88rem; color: var(--muted); }
