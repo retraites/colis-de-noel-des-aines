@@ -21,7 +21,8 @@ function Index() {
       <p>Les fichiers CSV s’ouvrent dans un tableur. Conservez les codes INSEE au format texte.</p>
       <div className="base-links">
         {sources.map(([nom, titre]) =>
-          <a className="btn light" key={nom} href={"/donnees/" + nom} download>{titre} · CSV</a>)}
+          <a className="btn light" key={nom} href={"/donnees/" + nom} download
+            style={{whiteSpace:"normal", maxWidth:"100%", minHeight:"44px", textAlign:"center"}}>{titre} · CSV</a>)}
       </div>
     </section>
     <section className="panel detailpanel">
@@ -42,7 +43,11 @@ function Index() {
     </section>
     <section className="panel detailpanel">
       <h2>Données et sources</h2>
+      <p>Pour suivre une enquête, le fichier des preuves rassemble les références des documents, les montants et les corrections du registre. Plusieurs fiches peuvent concerner une même dépense. Vérifiez le périmètre avant d’additionner les montants.</p>
       <nav className="base-links" aria-label="Fichiers JSON">
+        <a href="/donnees/preuves.json" download>Preuves et historique des corrections · JSON</a>
+        <a href="https://github.com/retraites/colis-de-noel-des-aines/blob/main/PREUVES.md" rel="noreferrer">Lire le guide des preuves</a>
+        <a href="/donnees/missions.json" download>Missions de recherche · JSON</a>
         <a href="/donnees/campagnes.json" download>Campagnes · JSON</a>
         <a href="/donnees/territoires.json" download>Nouvelles campagnes vérifiées · JSON</a>
         <a href="/donnees/marches.json" download>Marchés · JSON</a>
@@ -100,7 +105,7 @@ function Preparation({ fichier }: { fichier: string }) {
 }
 
 export function Export({ fichier }: { fichier: string }) {
-  return <main className="wrap sub-main" id="contenu">
+  return <main className="wrap sub-main" id="contenu" style={{overflowWrap:"anywhere"}}>
     <a className="crumb" href="/methode#donnees">Retour aux données</a>
     <div className="sub-title"><h1>Télécharger <em>les données.</em></h1></div>
     <p style={{marginBottom:"1.25rem"}}>{perimetre} <a href="/charte#licence">Périmètre et attribution</a> · <a href="/donnees/licence.txt" download>Télécharger la notice (TXT)</a></p>
