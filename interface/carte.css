@@ -71,6 +71,46 @@
 .atlas-frame .atlas-loading {
   height: clamp(25rem, 46vw, 36rem);
 }
+/* L’aperçu occupe la place exacte du fond Leaflet, sans dimensionner son parent. */
+.atlas-apercu {
+  position: relative;
+  isolation: isolate;
+  background: #e0edef;
+}
+.atlas-apercu > .atlas-frame > :not([role="alert"]) {
+  visibility: hidden;
+}
+.atlas-apercu picture { z-index: -1; }
+.atlas-apercu .atlas-status { flex-wrap: wrap; }
+.atlas-activation {
+  display: none;
+  position: absolute;
+  top: .55rem;
+  left: .55rem;
+  color: var(--forest);
+  background: #fffdf6f5;
+  border: 1px solid #bdcfc2;
+  padding: .25rem .55rem;
+  border-radius: 6px;
+  font-size: .82rem;
+  font-weight: 600;
+  pointer-events: none;
+}
+html[data-carte-demandee] .atlas-apercu:not(:has([role="alert"])) .atlas-activation {
+  display: block;
+}
+.atlas-apercu picture,
+.atlas-apercu img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* Les URL filtrées doivent attendre leur propre décompte. */
+html[data-criteres] .register[data-initial] :is(.resultline, .atlas) {
+  visibility: hidden;
+}
 .atlas-map.leaflet-container {
   width: 100%;
   background: #e0edef;

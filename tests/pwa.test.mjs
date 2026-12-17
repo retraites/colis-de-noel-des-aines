@@ -17,12 +17,14 @@ async function edition(t) {
   const manifeste = {
     "registre.tsx":{file:"assets/registre-abc.js", imports:["commun"], dynamicImports:["proposer"]},
     commun:{file:"assets/public-123.js"}, proposer:{file:"assets/proposer-prive.js"},
+    "../interface/carte-communale.tsx":{file:"assets/carte-communale-abc.js", name:"carte-communale"},
     "style.css":{file:"assets/style-ab.css"},
   };
   const fichiers = {
     ".vite/manifest.json":JSON.stringify(manifeste), "fiches/commune-1.json":"{}",
     "index.html":"Accueil", "commune.html":"Commune", "fiche.html":"Campagne", "marche.html":"Marché",
     "visuels/noel-mobile.avif":"mobile", "visuels/noel-large.avif":"bureau",
+    "visuels/carte-mobile.webp":"mobile", "visuels/carte-moyenne.webp":"tablette", "visuels/carte-large.webp":"bureau",
     "partager.js":"partager", "visuel-partage.mjs":"visuel", "partage.css":"styles",
     "qr-partage.js":"qr", "visuels/qr-accueil.png":"affiche",
     "visuels/panier.webp":"panier", "visuels/houx.svg":"houx",
@@ -195,6 +197,19 @@ test("Les actions privées, jetons, recherches libres, autres sites et autres pr
   await Promise.all(partage.map(chemin => app.requete(chemin)));
   app.enLigne = false;
   for (const chemin of partage) assert.equal(await (await app.requete(chemin)).text(), chemin);
+});
+
+test("L’aperçu reste visible hors connexion et la carte interactive revient après consultation", async t => {
+  const app = await worker(await edition(t), "https://exemple.fr/site/");
+  const carte = ["assets/carte-communale-abc.js", "donnees/carte/metropole.geojson", "donnees/carte/reperes-metropole.json"];
+  assert.ok(carte.every(chemin => !app.requetes.includes(chemin)));
+  await Promise.all(carte.map(chemin => app.requete(chemin)));
+  app.enLigne = false;
+  for (const taille of ["mobile", "moyenne", "large"]) {
+    const chemin = "visuels/carte-" + taille + ".webp";
+    assert.equal(await (await app.requete(chemin)).text(), chemin);
+  }
+  for (const chemin of carte) assert.equal(await (await app.requete(chemin)).text(), chemin);
 });
 
 test("Limite des fragments, exclusions des réponses privées et invalidation à chaque changement de données", async t => {

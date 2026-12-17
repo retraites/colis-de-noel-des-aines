@@ -10,7 +10,7 @@ const page = local ? "commune" : location.pathname.split("/").pop()?.replace(/\.
 const params = new URLSearchParams(location.search);
 if (local) params.set("code",local[1]);
 chargerPage(page, params).then(element => {
-  if ((!location.search || racine.dataset.fragment) && racine.dataset.prerendu && page !== "contribuer") hydrateRoot(racine,element);
+  if ((!location.search || page === "index" || racine.dataset.fragment) && racine.dataset.prerendu && page !== "contribuer") hydrateRoot(racine,element);
   else createRoot(racine).render(element);
   if (location.hash) requestAnimationFrame(() => requestAnimationFrame(() => {
     document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
