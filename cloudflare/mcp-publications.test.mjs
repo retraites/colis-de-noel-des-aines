@@ -34,7 +34,7 @@ test("Lecture sans identifiants, cache public et champs strictement limités",as
   t.mock.method(globalThis,"fetch",async (url,options)=>{
     urls.push(url);
     assert.equal(options.credentials,"omit");
-    assert.equal(options.redirect,"error");
+    assert.equal(options.redirect,"manual");
     assert.ok(options.signal);
     assert.equal(options.headers,undefined);
     return json({version:1,missions:[mission]});

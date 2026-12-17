@@ -27,7 +27,9 @@ const cache = new Map();
 async function lire(url,max,decoder) {
   const precedent = cache.get(url);
   if (precedent?.fin>Date.now()) return precedent.donnees;
-  const rep = await fetch(url,{method:"GET",credentials:"omit",redirect:"error",signal:AbortSignal.timeout(6000)});
+  // Le moteur Workers utilisé ici sait arrêter une redirection en mode
+  // manuel. Seule la réponse 200 du chemin demandé est ensuite acceptée.
+  const rep = await fetch(url,{method:"GET",credentials:"omit",redirect:"manual",signal:AbortSignal.timeout(6000)});
   if (rep.status===404 && url===urlMissions) {
     await rep.body?.cancel().catch(()=>{});
     return lire(SITE+"/donnees/missions.json",max,decoder);
