@@ -2,6 +2,8 @@
 
 Le [site du collectif](https://colisnoelretraites.fr/) hébergé sur GitHub Pages reste en lecture seule. Le formulaire envoie une source au Worker `colis-contributions` par HTTPS. Le Worker contrôle la commune, la source, l’année si elle est renseignée et le rattachement éventuel à une fiche. Il n’ouvre aucun lien transmis. La base D1 privée contient une seule entrée par proposition identique. La réception ne modifie pas les fiches publiques. Les nouveaux envois alimentent la file privée dédiée à Dot.
 
+GitHub Pages redirige l’ancienne adresse du projet et le sous-domaine `www` vers `https://colisnoelretraites.fr`. Pour les dépôts et les réservations, le Worker accepte uniquement cette origine HTTPS. La configuration de production ne définit plus `ORIGINE_TRANSITOIRE`.
+
 ## Vérifier hors ligne
 
 Depuis le répertoire `cloudflare` du projet, avec Node.js 24 ou supérieur, lancer les deux commandes suivantes. Les tests utilisent SQLite en mémoire et des clés éphémères.
