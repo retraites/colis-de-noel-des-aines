@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { transporter } from "./mcp/transport.mjs";
+import { appeler, instructions, outils as outilsMcp } from "./mcp/outils.mjs";
 
 const aujourdHui = "2026-07-28";
 const anciennes = ["2025-11-25","2025-06-18","2025-03-26"];
@@ -66,7 +67,7 @@ test("Initialisation, liste des outils et appel sans session sur les trois versi
 test("Découverte, métadonnées et en-têtes de la version 2026-07-28",async()=>{
   const decouverte=await essai(rpc("server/discover",{_meta:meta}),entetes("server/discover"));
   assert.deepEqual(decouverte.body.result.supportedVersions,[aujourdHui,...anciennes]);
-  assert.equal(decouverte.body.result._meta["io.modelcontextprotocol/serverInfo"].version,"1.0.0");
+  assert.equal(decouverte.body.result._meta["io.modelcontextprotocol/serverInfo"].version,"1.1.0");
   assert.deepEqual((await essai(rpc("tools/list",{_meta:meta}),entetes("tools/list"))).body.result.tools,outils);
   const appel=rpc("tools/call",{...envoi,_meta:meta});
   const h=entetes("tools/call","deposer");
@@ -144,5 +145,72 @@ test("Les erreurs destinées à l’agent ne contiennent ni données privées ni
   assert.deepEqual(refus.body.result,{content:[{type:"text",text:"Mission déjà réservée."}],isError:true});
   const panne=await essai(appel,{},"POST",()=>{throw new Error("SECRET");});
   assert.equal(panne.body.error.code,-32603);
+  assert.match(panne.body.error.message,/Ne relancez pas automatiquement/);
   assert.equal(panne.appels.length,1);
+});
+
+test("Les deux transports permettent une reprise bornée sans transmettre la clé ni provoquer de nouvel appel",async()=>{
+  for (const actuel of [false,true]) {
+    const h=actuel ? entetes("tools/call","deposer") : {};
+    const appel=rpc("tools/call",actuel ? {...envoi,_meta:meta} : envoi);
+    for (const motif of ["capacite","source","piece","campagne","indisponible","debit","file"]) {
+      const indication={erreur:"Limite temporaire.",motif,reessayer:true,delai_secondes:86400};
+      const r=await essai(appel,h,"POST",()=>({...indication,cle:"SECRET",detail:args,piece:args}));
+      assert.equal(r.appels.length,1);
+      assert.equal(r.body.result.isError,true);
+      assert.deepEqual(r.body.result.structuredContent,indication);
+      assert.match(r.body.result.content[0].text,/86400 secondes.+reessayer=true/);
+    }
+    for (const motif of ["reservation","mission","indisponible"]) {
+      const indication={erreur:"Vérifiez votre demande.",motif,reessayer:false};
+      const r=await essai(appel,h,"POST",()=>({...indication,delai_secondes:0,cle:"SECRET"}));
+      assert.equal(r.body.result.isError,true);
+      assert.deepEqual(r.body.result.structuredContent,indication);
+      assert.match(r.body.result.content[0].text,/Ne relancez pas automatiquement/);
+    }
+  }
+});
+
+test("Les motifs inconnus, les consignes invalides et les données confidentielles n’autorisent aucune reprise",async()=>{
+  const indication={erreur:"Limite temporaire.",motif:"debit",reessayer:true,delai_secondes:60};
+  for (const invalide of [
+    {motif:"SECRET"},{motif:"__proto__"},{motif:"reservation"},{motif:"mission"},{motif:undefined},
+    {reessayer:"true"},{reessayer:undefined},{erreur:args.preuve},{erreur:"SECRET "+"a".repeat(64)},
+    ...[undefined,null,"60",1.3,0,-1,86401].map(delai_secondes=>({delai_secondes})),
+  ]) {
+    const r=await essai(rpc("tools/call",envoi),{},"POST",()=>({...indication,...invalide}));
+    assert.equal(r.appels.length,1);
+    assert.equal(r.body.error.code,-32603);
+    assert.equal(r.body.result,undefined);
+  }
+});
+
+test("Les refus antérieurs au dépôt indiquent le délai, une panne après envoi reste incertaine",async()=>{
+  const sature={limit:async()=>({success:false})},ok={limit:async()=>({success:true})};
+  let tentatives=0;
+  const env={OPERATIONS:sature,NOUVELLES:sature,COLLECTIF:{executer:async()=>{tentatives++;throw Error("SECRET");}}};
+  const piece={source:args.preuve,mission:"m"+"1".repeat(16),cle:"a".repeat(64),confirmer:true};
+  const proposer=(p,missionsPubliques)=>appeler(env,"proposer_preuve",p,{missionsPubliques});
+  for (const confirmer of [false,true]) {
+    const r=await proposer({...piece,confirmer});
+    assert.equal(r.motif,"debit");
+    assert.equal(r.reessayer,true);
+    assert.equal(r.delai_secondes,60);
+  }
+  env.NOUVELLES=ok;
+  const indisponible=await proposer(piece,async()=>{throw Error("SECRET");});
+  assert.equal(indisponible.motif,"indisponible");
+  assert.equal(indisponible.reessayer,true);
+  assert.equal(indisponible.delai_secondes,60);
+  assert.equal((await proposer(piece,()=>[])).reessayer,false);
+  assert.equal((await proposer({...piece,cle:undefined})).reessayer,false);
+  assert.equal(tentatives,0);
+  const panne=await essai(rpc("tools/call",envoi),{},"POST",()=>proposer(piece,()=>[{id:piece.mission}]));
+  assert.equal(panne.body.error.code,-32603);
+  assert.equal(tentatives,1);
+  for (const texte of [instructions,outilsMcp.find(o=>o.name==="proposer_preuve").description]) {
+    assert.match(texte,/Trois reprises au plus/);
+    assert.match(texte,/delai_secondes/);
+    assert.match(texte,/succès, doublon ou résultat incertain/);
+  }
 });

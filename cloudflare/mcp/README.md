@@ -12,11 +12,29 @@ L’agent de l’utilisateur effectue les recherches avec ses propres outils. Ne
 - `proposer_preuve` vérifie le format et le rattachement, sans ouvrir l’URL. Renseigner `source`, puis `mission` et `cle` si la mission a été réservée. Compléter `code_insee` et `annee` quand ils manquent. Hors mission, préciser le code et l’année. Les champs `observations` et `organisme` sont facultatifs. Sans `confirmer: true`, la vérification est une simulation. Un nouveau dépôt accepté libère la mission.
 - `suivre_proposition` reçoit uniquement `cle_suivi` et renvoie un statut synthétique, pendant 90 jours. Aucun statut détaillé sur les travaux de Dot. Un accusé ne garantit ni validation ni publication. Ne jamais transmettre de clé dans une URL, une preuve ou un compte rendu.
 
+## Reprendre un envoi refusé
+
+L’outil renvoie un texte et, pour les refus identifiés, un objet dans `result.structuredContent`. Seul `isError: true` avec `reessayer: true` et un `delai_secondes` valide autorise la reprise d’une tentative déjà approuvée. Le délai est un minimum, sans garantie de place. Garder le même brouillon et le même bail. Ne pas interroger le serveur pendant la pause. Arrêter après trois reprises, un dépôt accepté, un doublon, une perte de réponse, une réservation expirée ou le retrait de l’autorisation. Conserver le brouillon si le client ne sait pas attendre.
+
+Les agents Node.js peuvent importer le module du dépôt. Le client est déjà connecté au serveur et la fonction `mandatValide` doit vérifier que l’utilisateur autorise toujours cet envoi. Le brouillon ne quitte pas le client pendant l’attente.
+
+```js
+import { proposerAvecReprises } from "./scripts/proposer-preuve.mjs";
+
+const resultat = await proposerAvecReprises(client, pieceConfirmee, {
+  autorise: mandatValide,
+  expiration: reservation.expiration,
+  signal: controleur.signal
+});
+```
+
+Le reçu `recue` confirme l’enregistrement. Le statut `attente_documentaire` signale une pièce conservée en privé pour vérification documentaire. Le statut `en_relecture` signale une transmission pour examen individuel. Les pièces ne sont jamais validées par leur simple réception.
+
 ## Exploitation
 
 Le site sur GitHub Pages génère les index publics dans `donnees/mcp/` à chaque édition. Les lectures utilisent un cache mémoire de deux minutes sans adresse de client. Le Worker public `colis-mcp` ne possède ni liaison D1 ni clé d’administration. Les réservations, les dépôts et le suivi passent par une liaison Cloudflare de service nommée `RelaisAgents` du Worker des contributions. Les routes HTTP de modération restent séparées.
 
-La relecture emprunte la file privée existante. Il n’y a aucun nouvel appel à une IA, aucune nouvelle tâche Dot, aucun déclenchement GitHub Actions par appel MCP. Les quotas de dépôt habituels s’appliquent aux agents. Le serveur réserve aussi de la capacité au formulaire en suspendant les dépôts MCP à 40 envois tous canaux confondus en dix minutes, 100 en une heure ou 180 entrées récentes en attente de transmission sur douze heures. Les limites réseau par usage s’ajoutent aux contrôles transactionnels. Aucun compteur applicatif par adresse IP.
+La relecture emprunte la file privée existante, sans appel à une IA ou à GitHub Actions par dépôt. Le MCP laisse une réserve au formulaire. Les plafonds partagés sont de 60 envois en dix minutes, 150 en une heure, 48 par site documentaire en une heure et 360 entrées récentes sans accusé en douze heures. Le MCP s’arrête aussi à 480 dossiers sans accusé toutes dates confondues. Les limites par campagne, document et précision restent applicables. Les limites réseau par usage s’ajoutent aux contrôles transactionnels. Aucun compteur applicatif par adresse IP.
 
 Pour publier une nouvelle version, depuis le dossier `cloudflare`, contrôler la configuration locale du service des contributions et lancer les tests. Déployer d’abord le relais interne, puis la façade publique. Ne jamais inclure les identifiants locaux, les journaux ou les secrets dans Git.
 
@@ -27,4 +45,4 @@ npx wrangler deploy --config wrangler.local.jsonc --keep-vars
 npx wrangler deploy --config mcp/wrangler.jsonc --keep-vars
 ```
 
-Le contrôle en production peut se faire avec une recherche publique et une simulation de dépôt. Pour revenir en arrière, retirer d’abord la liaison publique ou rétablir les versions compatibles avant de retirer le relais interne. Aucun changement de schéma D1 n’est requis.
+Appliquer la migration additive `0017_attente_documentaire.sql` avant la mise à jour des Workers et du robot de classement. Le contrôle en production peut se faire avec une recherche publique et une simulation de dépôt. En cas de retour en arrière, rétablir le robot avant les Workers et conserver la table technique.
