@@ -64,6 +64,8 @@ Pour les réessais techniques, appliquer `0015_reessais.sql` puis mettre à jour
 
 Le Worker ne contacte pas GitHub. Le robot doit sérialiser ses passages et retrouver l’issue par la référence du dossier avant toute nouvelle création, y compris si le précédent passage a été interrompu. Sans accusé valide, le dossier reste disponible. Cet accusé ne change ni les votes ni l’état éditorial de la proposition.
 
+La migration `0017_attente_documentaire.sql` ajoute uniquement les numéros des tickets communs. Le robot authentifié envoie `attente_documentaire: true` pour ces accusés. Le suivi MCP distingue ainsi les pièces à vérifier des dossiers individuels. L’association vaut également pour les anciens accusés du même ticket.
+
 ## Passerelle d’édition
 
 La migration `0006_edition.sql` sépare les montants publiables de la correspondance avec les dossiers privés. La référence d’édition est un UUID aléatoire. Le service ne rend public aucun dossier et ne publie rien lui-même. Les deux clés doivent être indépendantes et conservées exclusivement dans les gestionnaires de secrets des services habilités. Les appels se font en HTTPS sans origine navigateur, avec une clé dans `Authorization` au format `Bearer`.
@@ -176,14 +178,14 @@ Le [lot transactionnel D1](https://developers.cloudflare.com/d1/worker-api/d1-da
 
 | Portée | Nouveaux dossiers admis |
 |---|---|
-| Ensemble du site | 60 par dix minutes et 150 par heure. À partir de 120, seuls les lieux encore absents de l’heure écoulée restent admis. |
-| Hôte du document sans le préfixe www | 24 par heure |
+| Ensemble du site | 90 par dix minutes et 210 par heure. À partir de 180, seuls les lieux encore absents de l’heure écoulée restent admis. |
+| Hôte du document sans le préfixe www | 60 par heure |
 | Commune et année | 8 par heure |
 | Document, toutes pages et communes confondues | 6 par heure. Pour un lien direct vers un PDF, ce compteur regroupe les paramètres du même chemin. |
 | Même document, commune, fiche, année et page | 2 par 24 heures pour conserver un complément distinct |
-| File du robot lorsqu’il est activé | 240 dossiers sans accusé sur les douze dernières heures |
+| File du robot lorsqu’il est activé | 480 dossiers sans accusé sur les douze dernières heures et 600 au total |
 
-Un renvoi identique réutilise le reçu sans rouvrir le dossier, même lorsque ces plafonds sont atteints. Changer la référence de saisie, l’organisme ou la casse du texte ne crée pas une nouvelle preuve. Préciser la page avec `#page=6` permet de distinguer deux passages d’un même bulletin. Une réponse 429 de cette protection invite à conserver le brouillon. Une place dans la file est libérée à réception de l’accusé ou après douze heures. Les anciens dossiers restent accessibles, même si le robot a été interrompu plus longtemps.
+Un renvoi identique ne rouvre aucun dossier. Changer la référence de saisie, l’organisme ou la casse du texte ne crée pas une nouvelle preuve. Préciser la page avec `#page=6` permet de distinguer deux passages d’un même bulletin. Une réponse 429 de cette protection invite à conserver le brouillon. Un accusé libère une place. Les anciens dossiers sortent du compteur glissant après douze heures mais restent soumis au plafond total jusqu’à leur prise en charge. Des [seuils inférieurs pour le MCP](mcp/README.md) réservent de la capacité au formulaire.
 
 ## Confidentialité et limites
 

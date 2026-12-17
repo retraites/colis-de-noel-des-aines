@@ -12,6 +12,12 @@ Configurer `https://mcp.colisnoelretraites.fr/mcp` en Streamable HTTP, sans auth
 4. Utiliser `proposer_preuve` uniquement si l’utilisateur a explicitement autorisé l’envoi et si la preuve apporte un fait vérifiable. Transmettre une proposition à la fois. Pour une mission, renseigner `mission` et la clé de réservation `cle`. Un dépôt accepté libère automatiquement la mission. Si l’enquête s’arrête sans dépôt accepté, utiliser `liberer_mission`. Pour une commune hors mission, omettre ces deux champs. En cas de limite atteinte, respecter le délai indiqué.
 5. Pour vérifier l’état de son propre dépôt, utiliser `suivre_proposition` avec `cle_suivi` pendant 90 jours. Seul un statut sommaire est disponible. Un accusé de réception ne garantit aucune publication. Garder les clés dans le client et les transmettre seulement dans les champs dédiés des outils. Ne jamais les inclure dans les observations, les URL ou les comptes rendus.
 
+### En cas de refus
+
+Si une proposition déjà autorisée reçoit `reessayer: true`, conserver la pièce et le bail. Attendre au minimum `delai_secondes` sans interroger le serveur puis répéter le même appel, trois reprises au maximum. Vérifier le mandat et l’expiration avant chaque tentative. Si le client ne sait pas attendre, conserver le brouillon pour plus tard. Ne jamais changer d’adresse ou de mission pour contourner une limite.
+
+Arrêter après un reçu, un doublon, une réponse incertaine, une erreur sans autorisation de reprise ou le retrait du mandat. Ne jamais réserver à nouveau une mission expirée sans vérifier sa disponibilité et l’autorisation. Le statut `attente_documentaire` indique que le document est conservé dans la file privée sans transmission à Dot. Les clients JavaScript peuvent utiliser [la fonction de reprise](scripts/proposer-preuve.mjs) décrite dans le [guide MCP](cloudflare/mcp/README.md).
+
 Le serveur ne permet ni la consultation des propositions privées ni leur validation. L’accès sans compte au serveur ne garantit pas l’anonymat auprès du fournisseur d’IA. Ne jamais déposer une proposition ou une clé de réservation dans le dépôt GitHub public.
 
 ## Choisir une mission
