@@ -573,6 +573,83 @@ function robot(env,options={}) {
   }),env);
 }
 
+function relaisVeille(t) {
+  const {env,local}=environnement(t);
+  activer({env,local});
+  env.CLE_VEILLE_PUBLIQUE=randomBytes(32).toString("hex");
+  env.CLE_EDITION=randomBytes(32).toString("hex");
+  local.exec("PRAGMA foreign_keys=ON");
+  local.exec(readFileSync(new URL("migrations/0016_veille.sql",import.meta.url),"utf8"));
+  const soumettre=(interne,contenu,cle=interne?env.CLE_AUTOMATE:env.CLE_VEILLE_PUBLIQUE,entetes={})=>
+    worker.fetch(new Request("https://collectif.example.org/api/veille-"+(interne?"interne":"publique"),{
+      method:contenu?"POST":"GET",
+      headers:{"Content-Type":"application/json",Authorization:"Bearer "+cle,...entetes},
+      body:contenu?JSON.stringify(contenu):undefined
+    }),env);
+  const lot="a".repeat(64),sites={"91114":"https://mairie.example.org/"},pdf=[{code:"91114",url:nouvelle.source,pages:[2]}];
+  return {env,local,lire:(...args)=>soumettre(false,...args),plan:(...args)=>soumettre(true,...args),
+    commande:{lot,jour:"2025-12-01",serie:"a".repeat(32),sites,pdf,remplace:null},
+    attendu:{lot,sites,pdf},retour:{lot,releves:{"91114":["lu"]},resultats:[]}};
+}
+test("la clé de veille est isolée des contributions, du planificateur et des résultats",async t=>{
+  const {env,lire,plan,commande,attendu,retour}=relaisVeille(t);
+  const cle=env.CLE_VEILLE_PUBLIQUE;
+  assert.equal((await robot(env,{cle})).status,401);
+  assert.equal((await robot(env,{cle,params:"?signal=1"})).status,401);
+  assert.equal((await plan(null,cle)).status,401);
+  assert.equal((await lire(null,env.CLE_EDITION)).status,401);
+  assert.equal((await lire(null,env.CLE_AUTOMATE)).status,401);
+  assert.equal((await lire(null,cle,{Origin:origin})).status,403);
+  assert.deepEqual(await (await lire()).json(),{lot:null});
+  assert.equal((await lire(commande)).status,400);
+  assert.equal((await plan({...commande,remarque:"exclue"})).status,400);
+  assert.equal((await plan({...commande,sites:{"91114":"https://exemple.fr/?token=prive"}})).status,400);
+  assert.equal((await plan({...commande,pdf:[{code:"91114",url:"https://exemple.fr/test.pdf",id:2}]})).status,400);
+  assert.equal((await plan(commande)).status,204);
+  assert.deepEqual(await (await lire()).json(),attendu);
+  assert.equal((await lire({...retour,lot:"b".repeat(64)})).status,409);
+  assert.equal((await lire(retour)).status,204);
+  assert.equal((await lire(retour)).status,409);
+  assert.deepEqual(await (await lire()).json(),{lot:null});
+  assert.deepEqual((await (await plan()).json()).retour,retour);
+});
+
+test("veille bornée, fragmentée, résistante aux écritures concurrentes et aux lots périmés",async t=>{
+  const {local,lire,plan,commande,retour}=relaisVeille(t);
+  let date=Date.now();
+  t.mock.method(Date,"now",()=>date);
+  assert.equal((await plan(commande)).status,204);
+  assert.equal((await plan({...commande,lot:"b".repeat(64)})).status,409);
+  const long={...retour,releves:Object.fromEntries(Array.from({length:1600},(_,i)=>
+    [String(i+10000),["lu",["pv","https://exemple.fr/"+"a".repeat(220)]]]))};
+  assert.equal((await lire(long)).status,204);
+  assert.equal(local.prepare("SELECT count(*) n FROM veille_fragments").get().n,2);
+  assert.deepEqual((await (await plan()).json()).retour,long);
+  assert.equal((await plan({...commande,lot:"b".repeat(64),remplace:commande.lot})).status,204);
+  assert.equal(local.prepare("SELECT count(*) n FROM veille_fragments").get().n,0);
+  assert.equal((await lire(retour)).status,409);
+  date+=31*3600*1000;
+  assert.deepEqual(await (await lire()).json(),{lot:null});
+  assert.deepEqual(await (await plan()).json(),{lot:null});
+});
+
+test("le signal privé ignore les dépôts différés, préserve les reprises et ne renvoie aucun détail",async t=>{
+  const {env,local}=environnement(t);
+  activer({env,local});
+  local.exec(readFileSync(new URL("migrations/0006_edition.sql",import.meta.url),"utf8"));
+  const lire=()=>robot(env,{params:"?signal=1"});
+  assert.equal((await robot(env,{cle:null,params:"?signal=1"})).status,401);
+  assert.deepEqual(await (await lire()).json(),{travail:false});
+  assert.equal((await envoi(env,nouvelle)).status,201);
+  assert.deepEqual(await (await lire()).json(),{travail:true});
+  local.prepare("UPDATE file_automate SET reprendre_apres=?").run(Date.now()+300000);
+  assert.deepEqual(await (await lire()).json(),{travail:false});
+  local.prepare("INSERT INTO file_edition(ref,empreinte,code,annee,fiche,centimes,taxe,source,page,cree) VALUES(?,?,?,?,?,?,?,?,?,?)")
+    .run(crypto.randomUUID(),"a".repeat(64),"91114",2025,"exemple",2400,"TTC",nouvelle.source,1,1);
+  assert.deepEqual(await (await lire()).json(),{travail:true});
+  assert.equal((await robot(env,{params:"?signal=1&suivi=1"})).status,400);
+});
+
 test("deux reports durables sans double comptage, sans bloquer la file ni transmettre de motif",async t=>{
   const {env,local}=environnement(t);
   activer({env,local});

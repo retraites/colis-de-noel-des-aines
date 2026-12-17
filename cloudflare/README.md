@@ -200,3 +200,11 @@ Un renvoi identique réutilise le reçu sans rouvrir le dossier, même lorsque c
 - Une confirmation atteste uniquement de la réception. Même en cas de doublon, aucune décision de la rédaction n’est divulguée. Une erreur de réception ne doit jamais être interprétée comme un dépôt confirmé.
 
 Voir les références Cloudflare sur [la limitation des requêtes](https://developers.cloudflare.com/workers/runtime-apis/bindings/rate-limit/) et [les commandes D1](https://developers.cloudflare.com/d1/wrangler-commands/).
+
+## Veille des documents publics
+
+Appliquer la migration additive `0016_veille.sql` avant activation. La clé indépendante `CLE_VEILLE_PUBLIQUE` est réservée au lecteur de la branche principale. La créer avec 32 octets aléatoires encodés en hexadécimal. Ne jamais y recopier une clé de relecture, d’édition ou d’administration.
+
+Le lecteur ne reçoit que des codes de communes, des liens institutionnels ou des documents déjà publics, et les pages à examiner. La consultation de la liste ne consomme pas le lot. Un seul retour par lot est accepté. Le lecteur ne peut pas consulter les résultats, choisir les missions suivantes ni accéder aux contributions. Le service interne vérifie séparément le rattachement et la cohérence des résultats. Aucune découverte ne vaut autorisation de publier.
+
+Le remplacement du lot supprime les fragments associés. Un lot de plus de 30 heures cesse d’être servi et est purgé à la prochaine relève interne. Les fichiers de travail du lecteur sont éphémères. La commande manuelle « contrôle seul » valide le canal sans contacter de site municipal. Le détecteur des contributions consulte un signal authentifié indépendant, sans contenu de dossier.
