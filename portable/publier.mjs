@@ -9,6 +9,7 @@ import {stylesInitiaux} from "./styles.mjs";
 import {genererFragments} from "./fragments.mjs";
 import {genererReperes} from "./reperes-carte.mjs";
 import {genererApercus} from "./apercu-carte.mjs";
+import {compterEntree} from "./frequentation.mjs";
 import {genererQR} from "./generer-qr.mjs";
 import {publierDossiers} from "./dossiers-publics.mjs";
 import {publierPreuves} from "./preuves.mjs";
@@ -54,7 +55,8 @@ function modulesInitiaux(page){
   return [...modules].map(url=>'<link rel="modulepreload" href="./'+url+'">').join("");
 }
 const clientMissions="./"+JSON.parse(await lire(".vite/participation.json"))["participer.tsx"].file;
-const lecteur=(await fichier('lire-fragment.mjs')).replaceAll("export ","");
+const lecteur=(await fichier('lire-fragment.mjs')).replaceAll("export ","")+
+  "\ntry { ("+compterEntree.toString()+")(); } catch {}";
 const code=lecteur+'\n'+(await fichier('demarrage.mjs')).replace("__REGISTRE__",chunk("registre")).replace("__SUGGESTIONS__",chunk("suggestions")).replace("__FICHE__",chunk("details")).replace("__APPLICATION__",chunk("index")).replace("__PARTICIPATION__",clientMissions).replace("__STYLES__","./assets/"+cssURL).replace("/* CARTE_JS */ []",JSON.stringify(carteJS));
 const facades=Object.keys(pages);
 for(const page of facades) {
