@@ -47,6 +47,9 @@ for (const fichier of readdirSync("out/assets").filter(n => n.endsWith(".js"))) 
   assert.doesNotMatch(js,/chatgpt\.site|signin-with-chatgpt|oai-authenticated|cloudflare:workers|\/api\/alertes|REDACTION_EMAIL/i);
 }
 const manifeste=JSON.parse(readFileSync("out/.vite/manifest.json","utf8"));
+const contribution = readFileSync("out/contribuer.html","utf8");
+assert.ok(contribution.includes('rel="modulepreload" href="./'+manifeste["proposer.tsx"].file+'"'));
+assert.doesNotMatch(contribution, /rel="modulepreload" href="[^"]*\/(catalogue|marches|carte-communale)-/);
 for (const [module,nom] of [["details","activer"],["suggestions","suggestions"]]) {
   const cible=Object.values(manifeste).find(entree=>entree.name===module&&entree.isEntry);
   const produit=readFileSync("out/"+cible.file,"utf8");
