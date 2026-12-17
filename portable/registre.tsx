@@ -14,7 +14,7 @@ const observer=new MutationObserver(()=>{
  const commande=cible.dataset.commande;
  delete cible.dataset.commande;
  if(commande!==undefined){
-   const bouton=cible.querySelectorAll<HTMLButtonElement>(".register button")[Number(commande)];
+   const bouton=cible.querySelectorAll<HTMLButtonElement>(".register button:not(.atlas-direct button)")[Number(commande)];
    if(bouton)requestAnimationFrame(()=>{bouton.focus();bouton.click()});
    return;
  }

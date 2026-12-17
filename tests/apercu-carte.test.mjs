@@ -11,7 +11,7 @@ import { classerCampagnes } from "../lib/carte-territoires.mts";
 import { vuesCarte } from "../lib/carte-contours.mts";
 import { etiquettes } from "../lib/carte-libelles.mts";
 import { genererReperes } from "../portable/reperes-carte.mjs";
-import { disposer, formats, genererApercus, masqueApercu } from "../portable/apercu-carte.mjs";
+import { disposer, formats, genererApercus, masqueApercu, indexApercus, scriptPoints } from "../portable/apercu-carte.mjs";
 import { lireVue } from "../lib/navigation-registre.mts";
 
 test("Les paramètres de partage conservent l’aperçu, les vrais filtres attendent leurs propres points", () => {
@@ -30,8 +30,26 @@ test("Chaque format de l’aperçu conserve exactement les communes et territoir
   const geo = JSON.parse(await readFile(new URL("../public/donnees/carte/metropole.geojson",import.meta.url)));
   const {territoires, collectivites} = classerCampagnes(campagnes, centres, "");
   const vue = vuesCarte(territoires, collectivites).get("metropole");
-  for (const taille of formats) {
-    const plan = disposer(vue, geo, taille);
+  const plans = formats.map(taille=>disposer(vue,geo,taille));
+  const index = indexApercus(vue, plans, {});
+  assert.equal(index.communes.length, vue.points.length);
+  for (const [i, taille] of formats.entries()) {
+    const plan = plans[i];
+    const cadre = index.cadres[i];
+    assert.equal(cadre.largeur, taille.largeur);
+    assert.equal(cadre.hauteur, taille.y);
+    for (const [n,{pos,villes,nombre}] of plan.groupes.entries()) {
+      const presents = index.communes.filter(ligne=>ligne[3+i]===n);
+      assert.equal(presents.length,nombre);
+      assert.deepEqual(presents.map(ligne=>ligne[0]).sort(),villes.map(v=>v.code).sort());
+      assert.deepEqual(cadre.groupes[n],[pos.x-taille.x/2,pos.y-taille.y/2]);
+      if (nombre===1) assert.deepEqual(index.fiches[villes[0].code].map(f=>f[1]),villes[0].fiches.map(f=>f.id));
+    }
+    for (const [n,{pos,surface}] of plan.territoires.entries()) {
+      assert.equal(index.zones[n][0],surface.code);
+      assert.deepEqual(cadre.territoires[n],[pos.x-taille.x/2,pos.y-taille.y/2]);
+      assert.deepEqual(index.fiches[surface.code].map(f=>f[1]),surface.fiches.map(f=>f.id));
+    }
     const codes = plan.groupes.flatMap(g => g.villes.map(p => p.code));
     assert.deepEqual(codes.sort(), vue.points.map(p => p.code).sort());
     assert.deepEqual(plan.territoires.map(t=>t.surface.code), vue.surfaces.map(t=>t.code));
@@ -41,6 +59,14 @@ test("Chaque format de l’aperçu conserve exactement les communes et territoir
     assert.ok(plan.projeter(50,2).y < plan.projeter(43,2).y);
     assert.ok(plan.projeter(48,-4).x < plan.projeter(48,7).x);
   }
+});
+
+test("Un nom ou un titre ne peut pas interrompre le script des repères", () => {
+  const script=scriptPoints({nom:"</script><img src=x>",titre:"'&<b>\n\u2028"});
+  assert.equal(script.match(/<\/script>/gi).length,1);
+  assert.ok(!script.includes("<img"));
+  assert.ok(!script.includes("<b>"));
+  assert.doesNotThrow(()=>new Function(script.slice(8,-9)));
 });
 
 test("Les villes ne masquent ni un repère de campagne ni un autre libellé", () => {
