@@ -25,7 +25,7 @@ test("Chaque clic restitue toutes les communes annoncées, indépendamment du tr
     });
     const groupes = index.groupes(monde, zoom, projeter, 34);
     const liste = groupes.flatMap(g => {
-      const membres = index.membres(g);
+      const membres = g.villes;
       assert.equal(membres.length, g.nombre);
       return membres.map(p => p.code);
     });
@@ -40,7 +40,34 @@ test("Au dernier zoom, deux points confondus restent accessibles dans une seule 
   const index = indexCommunes(points);
   const groupes = index.groupes(monde, 14, () => ({ x: 300, y: 120 }), 34);
   assert.equal(groupes.length, 1);
-  assert.deepEqual(index.membres(groupes[0]).map(p => p.code).sort(), ["37001","37002"]);
+  assert.deepEqual(groupes[0].villes.map(p => p.code).sort(), ["37001","37002"]);
+});
+
+test("En bord de carte, le groupe contient exactement les communes à l'écran", () => {
+  const points = Object.entries(centres).map(([code, [lon,lat]]) => ({ code, lon, lat }));
+  const index = indexCommunes(points);
+  for (const cadre of [
+    [-2.48291015625,42.68243539838622,4.98779296875,48.80686346108517],
+    [2.28,48.83,2.50,48.97], [165.76,-21.89,166.1,-21.64], [-61.7,16,-61.44,16.3],
+  ]) {
+    const [o,s,e,n] = cadre;
+    const prevus = points.filter(p => p.lon >= o && p.lon <= e && p.lat >= s && p.lat <= n);
+    for (const z of [4,6,9,13,14]) {
+      const groupes = index.groupes(cadre,z,(lat,lon) => ({x:lon*100,y:lat*100}),34);
+      assert.deepEqual(groupes.flatMap(g => g.villes.map(p => p.code)).sort(), prevus.map(p => p.code).sort());
+    }
+  }
+});
+
+test("Chaque commune des petites sélections ultramarines a son repère même à faible zoom", () => {
+  for (const zone of ["971","972","973","987","988"]) {
+    const points = Object.entries(centres).filter(([code]) => code.startsWith(zone))
+      .map(([code, [lon,lat]]) => ({ code, lon, lat }));
+    const index = indexCommunes(points);
+    const groupes = index.groupes(monde, 4, () => ({ x: 90, y: 80 }), 0);
+    assert.equal(groupes.length, points.length);
+    assert.ok(groupes.every(g => g.nombre === 1));
+  }
 });
 
 test("Le cadrage inclut chaque île et exclut les marges et les pays voisins", async () => {

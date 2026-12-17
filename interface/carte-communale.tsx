@@ -47,7 +47,6 @@ function ficheCommune(p: PointCommune, annee: string) {
     ligne.appendChild(element("small", fieldLabel(r.stage, stageNames)));
     fiches.appendChild(ligne);
   }
-  contenu.appendChild(fiches);
   const dossiers = new Set<string>();
   for (const r of p.fiches) {
     if (!r.code) continue;
@@ -57,10 +56,11 @@ function ficheCommune(p: PointCommune, annee: string) {
     dossiers.add(url);
     const dossier = element("a", actuel ? "Ouvrir le dossier communal" :
       "Dossier de " + r.city + " en " + r.year);
-    dossier.className = "atlas-dossier";
+    dossier.className = actuel ? "atlas-dossier atlas-dossier-principal" : "atlas-dossier";
     dossier.href = chemin(url);
     contenu.appendChild(dossier);
   }
+  contenu.appendChild(fiches);
   return contenu;
 }
 
@@ -346,7 +346,9 @@ export function CarteCommunale({
   useEffect(() => {
     if (!carte) return;
     function deplacer() { vueInitiale.current = false; }
-    function ajuster() { if (vueInitiale.current) recadrer(); }
+    function ajuster() {
+      if (vueInitiale.current && !carte?.getContainer().querySelector(".leaflet-popup")) recadrer();
+    }
     function masquer() { montrer(null); }
     carte.on("dragstart zoomstart", deplacer).on("resize", ajuster)
       .on("popupopen click", masquer);
@@ -517,16 +519,36 @@ export function CarteCommunale({
     if (!carte || !points.length) return;
     const index = indexCommunes(points);
     const marques = new Map<string, L.Marker>();
+    const traits = L.layerGroup().addTo(carte);
+    // Quand il y a peu de points, garder chaque commune directement accessible.
+    // Un trait indique la position réelle si deux pastilles devraient se couvrir.
+    const separer = points.length <= 8;
     function afficher() {
       if (!carte) return;
       const taille = carte.getSize();
       const cadre = carte.getBounds();
       const interdits = obstacles(carte);
+      traits.clearLayers();
       for (const t of surfaces) positionTerritoire(carte, t, interdits);
       const groupes = index.groupes(
         [cadre.getWest(), cadre.getSouth(), cadre.getEast(), cadre.getNorth()], carte.getZoom(),
-        (lat,lon) => positionLibre(carte.latLngToContainerPoint([lat,lon]), taille, interdits),
-        taille.x < 520 ? ciblePx : carte.getZoom() < 6 ? 40 : espacement,
+        (lat,lon) => {
+          const point = carte.latLngToContainerPoint([lat,lon]);
+          const pos = positionLibre(point, taille, interdits);
+          if (separer) {
+            interdits.push({
+              gauche: pos.x - ciblePx, haut: pos.y - ciblePx,
+              droite: pos.x + ciblePx, bas: pos.y + ciblePx,
+            });
+            if (point.distanceTo(pos) > 5) {
+              const style = { color: "#486959", weight: 1.3, opacity: 0.85, interactive: false };
+              L.polyline([[lat,lon], carte.containerPointToLatLng(pos)], style).addTo(traits);
+              L.circleMarker([lat,lon], { ...style, radius: 1.7, fillOpacity: 1 }).addTo(traits);
+            }
+          }
+          return pos;
+        },
+        separer ? 0 : taille.x < 520 ? ciblePx : carte.getZoom() < 6 ? 40 : espacement,
       );
       const visibles = new Set<string>();
       for (const g of groupes) {
@@ -551,7 +573,7 @@ export function CarteCommunale({
         marque.getElement()?.setAttribute("aria-label", titre);
         if (groupe) {
           marque.on("click", e => {
-            montrer({ points: index.membres(g), clavier: e.originalEvent?.detail === 0 });
+            montrer({ points: g.villes, clavier: e.originalEvent?.detail === 0 });
           });
         } else {
           marque.getElement()?.setAttribute("aria-haspopup", "dialog");
@@ -577,6 +599,7 @@ export function CarteCommunale({
     carte.on("moveend resize", afficher);
     return () => {
       carte.off("moveend resize", afficher);
+      traits.remove();
       for (const marque of marques.values()) marque.remove();
     };
   }, [carte, points, surfaces, annee]);
