@@ -104,6 +104,29 @@ const Carte = memo(function Carte({ m, place, action, indisponible }: {
 function stockage(id: string) {
   return "missions-noel:" + location.pathname + ":" + id;
 }
+
+function retirerTicketsExpires(tickets: Map<string, Ticket>) {
+  const maintenant = Date.now();
+  for (const [id, ticket] of tickets) {
+    if (ticket.expiration <= maintenant) tickets.delete(id);
+  }
+  const prefixe = stockage("");
+  try {
+    for (const nom of Object.keys(localStorage)) {
+      if (!nom.startsWith(prefixe) || !/^m[0-9a-f]{16}$/.test(nom.slice(prefixe.length))) continue;
+      try {
+        const brut = localStorage.getItem(nom);
+        if (!brut) continue;
+        const ticket = JSON.parse(brut);
+        if (typeof ticket?.cle === "string" && /^[0-9a-f]{64}$/.test(ticket.cle)
+            && Number.isSafeInteger(ticket.expiration) && ticket.expiration > 0
+            && ticket.expiration <= maintenant && Object.keys(ticket).length === 2
+            && localStorage.getItem(nom) === brut) localStorage.removeItem(nom);
+      } catch { /* Ne pas supprimer une valeur inconnue ou illisible. */ }
+    }
+  } catch { /* Le navigateur peut interdire l'accès au stockage local. */ }
+}
+
 function depotValide(valeur: unknown) {
   if (typeof valeur !== "string" || !/^(?:https:\/\/|\.\/)/.test(valeur)) return "";
   const u = new URL(valeur, location.href);
@@ -133,6 +156,7 @@ export default function Missions({apercu, filtres}:{apercu?:Apercu; filtres?:{q:
   const api = depot.replace(/\/api\/propositions$/, "/api/missions");
 
   useEffect(() => {
+    retirerTicketsExpires(tickets.current);
     const ctrl = new AbortController();
     const options = { ...requete, signal: ctrl.signal };
     const q = new URLSearchParams(location.search);
@@ -168,6 +192,7 @@ export default function Missions({apercu, filtres}:{apercu?:Apercu; filtres?:{q:
     let charge = false;
     async function synchroniser() {
       if (charge || document.hidden) return;
+      retirerTicketsExpires(tickets.current);
       charge = true;
       try {
         const rep = await fetch(api, { ...requete, signal: ctrl.signal });

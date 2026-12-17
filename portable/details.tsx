@@ -1,6 +1,5 @@
 import {useEffect, useRef} from "react";
 import {createRoot} from "react-dom/client";
-import {Partage} from "../interface/partage";
 import {ActionsCommune, SuiviProvider} from "../interface/alertes";
 function Initialiser({el}:{el:HTMLElement}){
  const lance=useRef(false);
@@ -13,7 +12,6 @@ function Initialiser({el}:{el:HTMLElement}){
  },[]);return null
 }
 export function activer(parent:HTMLElement){
- const params=parent.dataset.partage && JSON.parse(parent.dataset.partage);
- if(!params)parent.classList.remove("actions-ville");
- createRoot(parent).render(<SuiviProvider>{params?<Partage {...params}/>:<ActionsCommune code={parent.dataset.code!}/>}<Initialiser el={parent}/></SuiviProvider>);
+ parent.classList.remove("actions-ville");
+ createRoot(parent).render(<SuiviProvider><ActionsCommune code={parent.dataset.code!}/><Initialiser el={parent}/></SuiviProvider>);
 }

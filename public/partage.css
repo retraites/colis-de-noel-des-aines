@@ -1,0 +1,58 @@
+#diffusion {
+  --pin: #074c3f;
+  box-sizing: border-box;
+  width: min(33rem, calc(100vw - 1.4rem));
+  max-width: none;
+  max-height: 90vh;
+  max-height: 90dvh;
+  border: 0;
+  border-radius: 20px;
+  padding: 0;
+  color: #173c32;
+  background: #fffdf6;
+  box-shadow: 0 24px 70px #07191540;
+  font: 1rem/1.45 "DM Sans",system-ui,sans-serif;
+  overscroll-behavior: contain;
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+#diffusion::backdrop { background: #08251ed1; }
+#diffusion [hidden] { display: none !important; }
+#diffusion header, #diffusion .diff-corps { padding-inline: clamp(1rem, 5vw, 1.65rem); }
+#diffusion header {
+  display: flex; align-items: center; justify-content: space-between;
+  position: sticky; top: 0; z-index: 1;
+  background: #fffdf6; border-bottom: 1px solid #e6e2d6; padding-block: .7rem;
+}
+#diffusion h2, #diffusion h3 { font: 400 2rem/1.18 "DM Serif Text", Georgia, serif; color: var(--pin); margin: 0; }
+#diffusion h3 { font-size: 1.45rem; }
+#diffusion .diff-corps { padding-block: 1rem 1.25rem; }
+#diffusion .diff-nom { font-weight: 750; font-size: 1.1rem; }
+#diffusion p { font: inherit; margin: .25rem 0 .85rem; color: #40564f; }
+#diffusion section { border-top: 1px solid #ddd7c8; padding-top: 1rem; margin-top: 1rem; }
+#diffusion section p { font-size: .92rem; }
+#diffusion .diff-liens { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .45rem; }
+#diffusion .diff-ligne { display: flex; flex-wrap: wrap; gap: .45rem; }
+#diffusion .diff-ligne button { flex: 1 1 auto; }
+#diffusion :is(a, button) {
+  display: inline-flex; align-items: center; justify-content: center;
+  font-size: .9rem; font-weight: 680; text-align: center; line-height: 1.25;
+  border: 1px solid #b7c9bd; text-decoration: none; background: white;
+  color: var(--pin); border-radius: .65rem; min-height: 44px; padding: .5rem .65rem;
+}
+#diffusion header button { font: 1.65rem/1 system-ui; width: 44px; padding: 0; border: 0; border-radius: 50%; background: #eaf0e8; }
+#diffusion :is(a, button):hover { background: #e6efe2; border-color: var(--pin); }
+#diffusion :is(.fort,[aria-pressed=true]) { background: var(--pin); color: white; border-color: var(--pin); }
+#diffusion .fort:hover { background: #10392f; }
+#diffusion :focus-visible { outline: 3px solid #ad2f34; outline-offset: 2px; }
+#diffusion textarea { width: 100%; margin-top: .6rem; padding: .4rem; border: 1px solid var(--pin); }
+#diffusion p[role=status] { font-size: .88rem; font-weight: 650; color: var(--pin); margin: .65rem 0; }
+#diffusion .diff-image-etat:empty { margin: 0; }
+#diffusion .diff-sortie { display: flex; gap: .7rem; align-items: center; }
+#diffusion .diff-sortie div { display: grid; gap: .45rem; flex: 1; }
+#diffusion img { width: 40%; height: auto; max-height: 11rem; object-fit: contain; border-radius: .65rem; }
+@media (max-width: 375px) {
+  #diffusion .diff-liens { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  #diffusion .diff-sortie { gap: .4rem; }
+}
+@media print { #diffusion { display: none; } }

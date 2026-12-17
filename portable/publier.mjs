@@ -1,5 +1,7 @@
 import {readFile, writeFile, readdir} from 'node:fs/promises';
 import {pages} from './pages.mjs';
+import {preparerPWA} from './pwa.mjs';
+import {metadonnees} from './reseaux.mjs';
 import {rendre} from '../work/rendu-autonome/rendu.js';
 import {genererMissions} from '../scripts/missions.mjs';
 
@@ -47,8 +49,10 @@ for(const page of facades) {
  const initial=stylesInitiaux(css,corps,classes.get(page),page).replaceAll("url(./visuels/neige.svg)",'url("'+motif+'")');
  const html=source.replace(/<script type="module"[^>]+><\/script>/g,"").replace(/<link rel="modulepreload"[^>]*>/g,"").replace('</body>',()=>bloc+'<script type="module">'+code+'</script></body>').replace('<link rel="icon"',()=> (page==='index'||page==='seniors'?'<link rel="preload" as="image" type="image/avif" media="(max-width: 700px)" href="./visuels/noel-mobile.avif" fetchpriority="high"><link rel="preload" as="image" type="image/avif" media="(min-width: 701px)" href="./visuels/noel-large.avif" fetchpriority="high">':'')+'<link rel="icon"').replace(/<link rel="stylesheet".+?>/,()=>apercu+modulesInitiaux(page)+'\n    <style>'+initial+'</style>')
  .replace('<div id="panier"><p role="status">Ouverture du registre…</p></div>',()=>'<div id="panier" data-prerendu="1">'+corps+'</div>')
- .replace(/<noscript>.*?<\/noscript>/,'');
+ .replace(/<noscript>.*?<\/noscript>/,'')
+ .replace('</head>',()=>metadonnees(page)+'</head>');
  if(!html.includes('id="contenu"')) throw Error(page+' sans contenu');
  await writeFile(new URL(page+'.html',sortie),html);
 }
+await preparerPWA(sortie);
 console.log(facades.length+' pages pré-rendues.');

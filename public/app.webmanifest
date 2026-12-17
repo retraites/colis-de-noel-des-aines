@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Les colis de Noël des aînés",
+  "short_name": "Colis de Noël",
+  "description": "Retrouvez les colis de Noël des aînés, les dépenses de votre commune et leurs sources.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fffdf6",
+  "theme_color": "#074c3f",
+  "icons": [
+    { "src": "./icones/192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icones/512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icones/maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
