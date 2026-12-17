@@ -46,6 +46,10 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: 18px;
 }
+/* L’ancre doit être stabilisée dès que les points deviennent tactiles. */
+html:has(#registre:target) {
+  scroll-behavior: auto;
+}
 body {
   margin: 0;
   color: var(--ink);
