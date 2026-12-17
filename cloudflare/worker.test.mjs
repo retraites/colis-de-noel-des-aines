@@ -71,7 +71,7 @@ test("CORS limité au site et aucun point d’accès public à la file", async t
 
 test("les deux origines exactes partagent les dépôts et les réservations pendant la bascule",async t=>{
   assert.equal(origin,"https://colisnoelretraites.fr");
-  assert.ok([ancienSite,undefined].includes(config.vars.ORIGINE_TRANSITOIRE));
+  assert.equal(config.vars.ORIGINE_TRANSITOIRE,undefined,"Le domaine historique est retiré de la configuration de production");
   const {env}=environnement(t);
   env.ORIGINE_TRANSITOIRE=ancienSite;
   const acces=t.mock.method(globalThis,"fetch",async()=>{ throw Error("Aucun accès extérieur attendu"); });
