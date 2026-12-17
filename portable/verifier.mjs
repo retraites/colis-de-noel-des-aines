@@ -3,21 +3,35 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { rendre } from "../work/rendu-autonome/rendu.js";
 import { fichierFragment, contenuValide } from "./lire-fragment.mjs";
-import { pages } from "./pages.mjs";
+import { pages, descriptions } from "./pages.mjs";
 import { application } from "./http.mjs";
 import { ouvrir } from "./redaction.mjs";
 import annonces from "../public/donnees/campagnes.json" with {type:"json"};
 import marches from "../public/donnees/marches.json" with {type:"json"};
 const liens = new Set(), p = "https://exemple.invalid/projet/";
+const erreur = readFileSync("out/404.html", "utf8");
+assert.match(erreur, /name="robots" content="noindex"/);
+assert.match(erreur, /action="\/seniors\.html#recherche"/);
+assert.match(erreur, /href="\/#registre"/);
+assert.match(erreur, /name="saisie" value="1"/);
+assert.doesNotMatch(erreur, /<script\b/i);
+const plafond = marches.find(m => m.id === "boamp-25-3529");
+if (plafond?.amount != null && plafond.code) {
+  const commune = await rendre("commune", new URLSearchParams({code:plafond.code,annee:String(plafond.year)}).toString());
+  assert.ok(commune.includes(plafond.amountKind) && (!plafond.period || commune.includes(plafond.period)),
+    "La nature et la période du plafond de Clamart doivent accompagner son montant.");
+}
 const cas = { commune:"code=62099&annee=2024", fiche:"id="+annonces[0].id,
   marche:"id="+marches[0].id, seniors:"q=78000&saisie=1", export:"fichier=%2Fapi%2Fannuaire%2F2025" };
 const controles = { missions:"Missions de", relecture:"Clé personnelle", index:"Rechercher", commune:"Beaurains", alertes:"Importer un fichier",
   seniors:"Versailles", contribuer:"Télécharger la proposition", methode:"tarifs.csv", fiche:"Voir", couverture:"Couverture" };
+assert.equal(new Set(Object.values(descriptions)).size, Object.keys(pages).length);
 for(const nom of Object.keys(pages)) {
   const h=await rendre(nom,cas[nom]);
   assert.ok(h.includes('id="contenu"') && !h.includes("Fiche introuvable"),nom);
   if(controles[nom]) assert.ok(h.includes(controles[nom]),nom);
   const html=readFileSync("out/"+nom+".html","utf8");
+  assert.ok(html.includes('<meta name="description" content="'+descriptions[nom]+'">'),nom+" sans description propre");
   for (const [,lien] of (h+html).matchAll(/(?:href|src|action)="([^"]+)"/g)) {
     if (/^(https?:|#|mailto:|data:)/.test(lien)) continue;
     const url=new URL(lien.replaceAll("&amp;","&"),p+nom+".html");
