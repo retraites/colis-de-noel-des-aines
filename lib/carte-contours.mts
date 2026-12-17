@@ -1,4 +1,4 @@
-import type { MultiPolygon, Polygon, Position } from "geojson";
+import type { FeatureCollection, MultiPolygon, Polygon } from "geojson";
 import type { PointCommune, Territoire } from "./carte-territoires.mts";
 import donnees from "../public/donnees/carte/territoires.json" with { type: "json" };
 
@@ -56,12 +56,28 @@ export function vuesCarte(points: Map<string, PointCommune[]>, lieux: Territoire
   return vues;
 }
 
-// Miniature de la collectivité ultramarine, tirée du même contour que la carte.
-export function miniature({ geo, cadre: [s, o, n, e] }: Surface) {
-  const cos = Math.cos((s + n) * Math.PI / 360);
-  const k = Math.min(72 / ((e - o) * cos), 36 / (n - s));
-  const position = ([x, y]: Position) =>
-    (40 + (x - (o + e) / 2) * k * cos).toFixed(2) + "," +
-    (21 - (y - (s + n) / 2) * k).toFixed(2);
-  return polygones(geo).flatMap(p => p.map(a => "M" + a.map(position).join("L") + "Z")).join("");
+// Les cartes sans fiche restent consultables, y compris les collectivités
+// dont le référentiel des communes ne donne pas le nom (Wallis-et-Futuna).
+export const zonesCarte = [
+  "metropole", "971", "972", "973", "974", "975", "976", "977", "978", "986", "987", "988",
+];
+
+// Le bbox du fichier englobe les pays voisins. Seule la partie néerlandaise
+// de Saint-Martin est nécessaire pour voir l’île entière.
+export function cadreDuFond(fond: FeatureCollection, zone: string): Cadre | null {
+  let total: Cadre | null = null;
+  for (const { properties, geometry } of fond.features) {
+    if (properties?.nature !== "territoire" &&
+        !(zone === "978" && properties?.nom === "Sint Maarten")) continue;
+    if (geometry.type !== "Polygon" && geometry.type !== "MultiPolygon") continue;
+    const c = emprise(geometry);
+    if (!total) total = c;
+    else {
+      total[0] = Math.min(total[0], c[0]);
+      total[1] = Math.min(total[1], c[1]);
+      total[2] = Math.max(total[2], c[2]);
+      total[3] = Math.max(total[3], c[3]);
+    }
+  }
+  return total;
 }
