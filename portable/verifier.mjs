@@ -52,6 +52,7 @@ assert.match(accueil,/class="atlas-apercu"/);
 assert.match(accueil,/class="atlas-direct"><script>\(function activerPoints\(/);
 assert.ok(accueil.indexOf('class="atlas-direct"') < accueil.indexOf('./visuels/carte-mobile.webp'));
 assert.ok(accueil.includes("[data-panneau-direct]"));
+assert.match(accueil, /html:has\(#registre:target\)\s*\{\s*scroll-behavior:\s*auto/);
 for(const format of ["mobile","moyenne","large"]){
   assert.ok(accueil.includes("./visuels/carte-"+format+".webp"));
   assert.ok(existsSync("out/visuels/carte-"+format+".webp"));
