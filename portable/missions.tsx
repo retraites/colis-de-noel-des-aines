@@ -2,6 +2,7 @@ import { memo, startTransition, useCallback, useDeferredValue, useEffect, useMem
 import { Bookmark, Check, ChevronLeft, ChevronRight, Copy, ExternalLink, RefreshCw, Search } from "lucide-react";
 import { relatif } from "../lib/chemins.mts";
 import { normaliserRecherche } from "../lib/recherche.mts";
+import { lienDepot } from "../lib/liens-contribution.mts";
 import { urlPublique } from "../lib/source-publique.mts";
 import { Importer } from "./importer";
 import "./missions.css";
@@ -40,15 +41,6 @@ function reference(url: string) {
     const u = new URL(url);
     return /^https?:$/.test(u.protocol) && !u.username && !u.password ? u.href : "";
   } catch { return ""; }
-}
-
-function lienDepot(m: Mission) {
-  const champs = new URLSearchParams({ mission: m.id });
-  if (m.commune) champs.set("commune", m.commune);
-  if (m.annee) champs.set("annee", String(m.annee));
-  const lien = urlPublique(m.url);
-  if (lien) champs.set("source", lien);
-  return "./contribuer.html?" + champs;
 }
 
 function consigne(m: Mission) {

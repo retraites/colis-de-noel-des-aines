@@ -28,6 +28,7 @@ import {
   etatCommune,
 } from "../lib/couverture";
 import { ActionsCommune } from "./alertes";
+import { liensDossier } from "../lib/liens-contribution.mjs";
 import { habitants65, depenseParHabitant65 } from "../lib/population-seniors.mjs";
 import { paiements, type PaiementDossier } from "../lib/paiements.mjs";
 type Props = {
@@ -38,7 +39,7 @@ type Props = {
   notices: Market[];
   total: number;
   annee: string;
-  historique: boolean;
+  nomActuel?: string;
   collectivite: boolean;
   children?: React.ReactNode;
 };
@@ -83,18 +84,15 @@ export function Territoire({
   notices,
   total,
   annee,
-  historique,
+  nomActuel,
   collectivite,
   children,
 }: Props) {
+  const historique = !!nomActuel;
   const seniors = collectivite ? null : habitants65(code, name);
   const reglements = !collectivite && historique ? paiements.dossier(code, name, annee, rows) : [];
   const horsFiche = reglements.filter((p): p is PaiementDossier & { montant: number } => p.montant != null);
-  const proposer =
-    "/contribuer?commune=" +
-    encodeURIComponent(name) +
-    (!collectivite ? "&code_insee=" + encodeURIComponent(code) : "") +
-    (annee ? "&annee=" + annee : "");
+  const liens = liensDossier(code, name, nomActuel, annee, rows.length ? rows : notices);
   return (
     <main className="wrap sub-main" id="contenu">
       <div className="crumbs">
@@ -191,9 +189,11 @@ export function Territoire({
                 <p>
                   Aucune fiche de campagne dans le registre pour cette sélection. Les observations et pistes disponibles figurent dans les sources du dossier.
                 </p>
-                <a className="btn light" href={proposer}>
-                  <Plus size={15} /> Proposer une première pièce
-                </a>
+                {liens.length === 1 && (
+                  <a className="btn light" href={liens[0].href}>
+                    <Plus size={15} /> Proposer une première pièce
+                  </a>
+                )}
               </div>
             )}
           </section>
@@ -301,9 +301,28 @@ export function Territoire({
                 </a>
               </p>
             )}
-            <a href={proposer} className="btn green">
-              <Plus size={16} /> Ajouter une source
-            </a>
+            {liens.length === 1 ? (
+              <a href={liens[0].href} className="btn green">
+                <Plus size={16} /> Ajouter une source
+              </a>
+            ) : liens.length > 1 ? (
+              <details>
+                <summary>Ajouter une source</summary>
+                <p>Choisissez la fiche à compléter.</p>
+                <div className="other-list">
+                  {liens.map(lien => <a key={lien.href} href={lien.href}>{lien.titre}</a>)}
+                </div>
+              </details>
+            ) : collectivite ? (
+              <a className="btn light" href={pageCommune(code, "")}>Voir les campagnes du territoire</a>
+            ) : (
+              <>
+                <p>Indiquez la commune actuelle et précisez l’ancien nom dans la remarque.</p>
+                <a className="btn green" href={"/contribuer" + (annee ? "?annee=" + annee : "")}>
+                  <Plus size={16} /> Ajouter une source
+                </a>
+              </>
+            )}
           </section>
         </aside>
       </div>
