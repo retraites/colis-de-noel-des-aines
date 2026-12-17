@@ -19,6 +19,32 @@ AVANT = c.indicateurs([ANCIEN, CAMPAGNE, DEPENSE], [PAIEMENT])
 
 
 class Continuité(TestCase):
+    @patch.object(c, "verifier_sortie")
+    @patch.object(c, "verifier")
+    @patch.object(c, "git")
+    def test_lot_automatique(self, git, verifier, sortie):
+        git.side_effect = [(TETE + "\n").encode(), (BASE + "\n").encode()]
+        c.verifier_lot(BASE)
+        verifier.assert_called_once_with(dict(GITHUB_SHA=TETE, GITHUB_EVENT_NAME="pull_request",
+                                              BASE_CONTINUITE=BASE))
+        sortie.assert_called_once_with(TETE)
+        for parent in (PUBLIE, "", BASE + " " + PUBLIE):
+            git.side_effect = [TETE.encode(), parent.encode()]
+            with self.assertRaises(c.Ecart):
+                c.verifier_lot(BASE)
+        verifier.assert_called_once()
+        sortie.assert_called_once()
+
+    def test_lots_verifies_avant_envoi(self):
+        for nom in ("territoires", "editions", "paiements", "rectifications"):
+            flux = (c.RACINE / ".github/workflows" / (nom + ".yml")).read_text(encoding="utf-8")
+            etapes = ["unittest discover", "node --test", "npm test", "git commit -m", "[skip ci]",
+                      "scripts/continuite.py --lot", "push origin", "--etat-pr", "merge_method=squash",
+                      "gh workflow run pages.yml --ref main"]
+            positions = [flux.index(e) for e in etapes]
+            self.assertEqual(positions, sorted(positions), nom)
+            self.assertEqual(flux.count("[skip ci]"), 1)
+
     def pertes(self, lignes, paiements=None, anciens=None):
         return c.pertes(AVANT, c.indicateurs(lignes, paiements if paiements is not None else [PAIEMENT]),
                         anciens or {})
