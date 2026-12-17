@@ -3,6 +3,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { Check, Download, FileText, LockKeyhole, Send } from "lucide-react";
 import { chemin, telechargerJSON, autonome } from "../lib/chemins.mjs";
 import { brouillonCompatible, cleBrouillon } from "../lib/brouillon-contribution.mjs";
+import { anneeDuDepot, suggestionsDepot } from "../lib/liens-contribution.mjs";
 import { ContributionIA } from "./contribution-ia";
 import { trouverCommunes } from "../lib/seniors.mjs";
 import { anneeCourante } from "../lib/contribution-ia.mjs";
@@ -93,6 +94,7 @@ export function Formulaire({
   const [communes, setCommunes] = useState<Commune[]>([]);
   const [ouvert, ouvrir] = useState(false);
   const [actif, pointer] = useState(-1);
+  const choix = useRef<HTMLUListElement>(null);
   const source = useRef<HTMLInputElement>(null);
   const precisions = useRef<HTMLDetailsElement>(null);
   const anneeMax = anneeCourante();
@@ -106,7 +108,10 @@ export function Formulaire({
     return () => controller.abort();
   }, [ouvert, Boolean(form.commune),form.fiche,form.code_insee,communes.length]);
   const suggestions = ouvert && !form.code_insee && form.commune.trim().length >= 2
-    ? trouverCommunes(communes, form.commune, "", true) : [];
+    ? suggestionsDepot(communes, form.commune) : [];
+  useEffect(() => {
+    if (actif >= 0) choix.current?.children[actif]?.scrollIntoView({ block: "nearest", behavior: "instant" });
+  }, [actif]);
   function modifier(champs: Partial<Brouillon>) {
     setError("");
     confirmerExport(false);
@@ -146,7 +151,7 @@ export function Formulaire({
     if (!form.fiche && !form.code_insee && !lieux.length)
       return setError("Choisissez une commune de l’annuaire pour identifier le territoire.");
     const proposition = {
-      ...form, source: lien, annee: form.annee ? Number(form.annee) : null,
+      ...form, source: lien, annee: anneeDuDepot(form, initial),
       commune: lieux[0]?.[1] ?? form.commune, code_insee: lieux[0]?.[0] ?? form.code_insee,
     };
     if (fichier) {
@@ -258,7 +263,7 @@ export function Formulaire({
                         }
                         if (e.key === "Enter" && suggestions[actif]) { e.preventDefault(); choisir(suggestions[actif]); }
                       }} />
-                    <ul id="suggestions-proposition" role="listbox" aria-label="Communes proposées" hidden={!suggestions.length}>
+                    <ul ref={choix} id="suggestions-proposition" role="listbox" aria-label="Communes proposées" hidden={!suggestions.length}>
                       {suggestions.map((c,i) => <li key={c[0]} id={"proposer-"+i} role="option"
                         aria-selected={actif === i} onMouseDown={e => e.preventDefault()} onClick={() => choisir(c)}>
                         <strong>{c[1]} ({c[2]})</strong> · {c[0]}

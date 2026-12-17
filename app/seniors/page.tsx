@@ -4,6 +4,7 @@ import {
   type Campaign, type Commune,
 } from "../../lib/catalogue";
 import { dernierCOG } from "../../lib/couverture";
+import { parametresContribution } from "../../lib/liens-contribution.mjs";
 import { ActionsCommune } from "../../interface/alertes";
 import { pistesSeniors } from "../../lib/documents";
 import { annuaireAnnuel } from "../../lib/geographie-serveur";
@@ -115,9 +116,9 @@ export default async function Page({ searchParams }: { searchParams: Promise<Par
   sansDate.delete("statut");
   const nombrePistes = pistesSeniors.filter(p => !lieu || p.code === lieu[0]).length;
   const enquete = "/recherches?vue=pistes&public=seniors" + (lieu ? "&q=" + lieu[0] : "") + "#resultats";
-  const proposition = new URLSearchParams();
-  if (lieu) proposition.set("commune", lieu[1]);
-  if (annee) proposition.set("annee", annee);
+  const proposition = parametresContribution({
+    commune: lieu?.[1] ?? null, code: lieu?.[0] ?? null, annee,
+  });
   return (
     <main id="contenu" className="seniors">
       <section className="hero">

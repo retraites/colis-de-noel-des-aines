@@ -2,6 +2,7 @@ import { campaigns, isCommune, num, townLink } from "../lib/catalogue";
 import { markets } from "../lib/marches";
 import { anneeValide, dernierCOG } from "../lib/couverture";
 import { annuaireAnnuel } from "../lib/geographie-serveur";
+import { dossierDisponible } from "../lib/liens-contribution.mts";
 import { verifications } from "../lib/enquetes-sources";
 import { Territoire } from "../interface/territoire";
 import { AutresCollectivites } from "../interface/autres-collectivites";
@@ -32,7 +33,7 @@ export function dossier({ code = "", annee = "" }: Params) {
   const notices = markets.filter(m => m.code === code && (!annee || m.year === Number(annee))).sort((a,b) => b.year - a.year);
   const controles = verifications.filter(v => v.code === code && (!annee || v.year === Number(annee)));
   return <Territoire code={code} name={nom} dept={dept} rows={rows} notices={notices.slice(0, 5)}
-    total={notices.length} annee={annee} historique={historique} collectivite={collectivite}>
+    total={notices.length} annee={annee} nomActuel={actuelles.get(code)?.[1]} collectivite={collectivite}>
     <section className="panel detailpanel" id="base">
       <h2 id="enquete">Sources et vérifications</h2>
       {historique && <div data-mairie={code} data-dept={dept}><SiteMairie code={code} dept={dept} /></div>}
@@ -101,7 +102,10 @@ export function carnet({ q = "", page = "1" }: Params) {
       {lignes.length === 0 ? <p>Aucune vérification trouvée. Essayez un autre mot-clé ou un code INSEE.</p> : <>
       {pages > 1 && <p>Résultats {num(debut + 1)} à {num(Math.min(debut + taille, lignes.length))} sur {num(lignes.length)}.</p>}
       <ul className="audit-list">{lignes.slice(debut, debut + taille).map((v, i) => <li key={debut + i}>
-        <a href={townLink(v.code)}>{v.org} · {v.year}</a><p>{v.conclusion}</p><a href={v.source.url}>{v.source.title}</a>
+        {dossierDisponible(v.code, annuaireIndexe(dernierCOG), campaigns)
+          ? <a href={townLink(v.code)}>{v.org} · {v.year}</a>
+          : <strong>{v.org} · {v.year}</strong>}
+        <p>{v.conclusion}</p><a href={v.source.url}>{v.source.title}</a>
       </li>)}</ul>
       </>}
       {pages > 1 && <nav className="audit-pager" aria-label="Pages du journal des vérifications">
