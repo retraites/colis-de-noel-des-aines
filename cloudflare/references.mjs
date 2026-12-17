@@ -30,7 +30,7 @@ export function lireIndex(doc) {
 }
 
 async function charger(url,delai) {
-  const rep=await fetch(url,{redirect:"error",credentials:"omit",signal:AbortSignal.timeout(delai)});
+  const rep=await fetch(url,{redirect:"manual",credentials:"omit",signal:AbortSignal.timeout(delai)});
   // Une page de parking peut répondre 200. N'accepter que l'index JSON exact,
   // jamais le contenu d'une redirection ni l'adresse indiquée par celle-ci.
   if(rep.status!==200 || rep.redirected || (rep.url && rep.url!==url) ||
