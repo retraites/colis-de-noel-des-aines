@@ -15,9 +15,10 @@ DOSSIER = ROOT / "data" / "territoires-valides"
 PUBLIC = ROOT / "public" / "donnees"
 CHAMPS = ("code", "annee", "etat", "organisme", "source", "page")
 ANNEE = 2025
-LIBELLES = {"annonce": "Distribution annoncée", "partielle": "Remise partielle attestée",
+LIBELLES = {"indice": "Indice public daté", "annonce": "Distribution annoncée", "partielle": "Remise partielle attestée",
             "remise": "Remise documentée"}
 NOTES = {
+    "indice": "Une source publique datée mentionne les colis de Noël des aînés. La remise et la dépense restent à vérifier.",
     "annonce": "La distribution de Noël est annoncée. Cette pièce ne confirme pas la remise des colis.",
     "partielle": "Le document atteste la remise d’une partie des colis de Noël. Le bilan complet reste à établir.",
     "remise": "La pièce citée atteste la remise de colis alimentaires aux aînés pour Noël.",
@@ -44,7 +45,7 @@ def communes(public):
 
 
 def nom(d):
-    phase = "annonce" if d["etat"] == "annonce" else "remise"
+    phase = d["etat"] if d["etat"] in {"annonce", "indice"} else "remise"
     return f'{d["code"]}-{d["annee"]}-{phase}.json'
 
 
@@ -52,14 +53,19 @@ def lien(d):
     return d["source"] + (f'#page={d["page"]}' if d["page"] else "")
 
 
-def _piece(url, page, code, public, organisme=None):
+def _piece(url, page, code, public, organisme=None, indice=False):
     if (type(page) is not int or not isinstance(url, str) or len(url) > 2048
             or not re.fullmatch(r"https://[a-z0-9.-]+/[A-Za-z0-9_.%/-]+", url)):
         return False
     site = urlsplit(url)
     if site.hostname == "data.megalis.bretagne.bzh":
         return 1 <= page <= 9999 and depenses.megalis(url, code, ANNEE, organisme, public)
-    if depenses._sites(public).get(site.hostname) != code:
+    if not site.hostname or not re.fullmatch(r"(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}",site.hostname):
+        return False
+    if site.hostname.split(".")[-1] in {"home", "lan", "local", "onion", "arpa", "internal", "invalid", "localhost", "test", "private", "intranet"}:
+        return False
+    commune = depenses._sites(public).get(site.hostname)
+    if commune != code and (not indice or commune is not None):
         return False
     if url.lower().endswith(".pdf"):
         if not 1 <= page <= 9999:
@@ -75,6 +81,15 @@ def _piece(url, page, code, public, organisme=None):
         return False
     # Une page HTML doit être dédiée à cette opération. Les PDF sont relus
     # sur la page exacte, dont le numéro n'est jamais fourni en texte libre.
+    if indice:
+        # Le lecteur privé relit la pièce elle-même. Le journal public ne reçoit
+        # que son adresse, jamais le texte fourni par le visiteur ou le modèle.
+        if (site.hostname.endswith((".example", ".private")) and commune != code
+                or site.hostname in {"bit.ly", "t.co", "tinyurl.com", "goo.gl", "is.gd"}
+                or len(site.hostname) > 253 or re.search(r"[\x00-\x1f\x7f<>|]|[a-f0-9]{32}|/s/|sharepoint|sessionid|bearer", clair, re.I)):
+            return False
+        return bool(page or not re.search(r"\.[a-z0-9]{1,6}/?$", clair, re.I)
+                    or re.search(r"\.(?:html?|php|aspx?)/?$", clair, re.I))
     return bool(page or re.search(r"colis|panier|coffret|noel|noël|fin-d-annee", clair, re.I))
 
 
@@ -105,7 +120,7 @@ def valider(d, campagnes, public=PUBLIC):
     code, annee, etat, org, source, page = (d[k] for k in CHAMPS)
     if (not depenses._code_valide(code) or type(annee) is not int or annee != ANNEE
             or not isinstance(etat, str) or etat not in LIBELLES or org not in ("commune", "ccas", "autre")
-            or code not in communes(Path(public)) or not _piece(source, page, code, Path(public), org)):
+            or code not in communes(Path(public)) or not _piece(source, page, code, Path(public), org, etat=="indice")):
         raise ValueError("Commune, année, état ou source non admissible.")
     fiches = _fiches(campagnes, d)
     if len(fiches) > 1:
@@ -113,7 +128,7 @@ def valider(d, campagnes, public=PUBLIC):
     if fiches and not _deja(fiches[0], d):
         c = fiches[0]
         # Ne pas transformer le volume commandé ou annoncé en quantité remise.
-        if (etat == "annonce" or c["stage"] != "annonce" or c.get("q") is not None
+        if (etat not in {"remise","partielle"} or c["stage"] not in {"annonce","indice"} or c.get("q") is not None
                 or c.get("family") != "festif" or _organisme(c) != org
                 or any(s["url"].partition("#")[0] == source for s in c["sources"])
                 or "plusieurs saisons" in (c.get("note") or "")):
@@ -124,11 +139,14 @@ def valider(d, campagnes, public=PUBLIC):
 def _ajouter(campagnes, d, public, depts):
     code, ville, dept = communes(public)[d["code"]][:3]
     etat = d["etat"]
-    stage = "annonce" if etat == "annonce" else "distribue"
+    stage = etat if etat in {"annonce","indice"} else "distribue"
     org = {"commune": "Ville de " + ville, "ccas": "CCAS de " + ville,
            "autre": "Organisme local à " + ville}[d["organisme"]]
     repere = f'Page {d["page"]}.' if d["page"] else "Publication municipale."
     editeur = org if depenses.MEGALIS.fullmatch(d["source"]) else "Ville de " + ville
+    if etat == "indice":
+        editeur = urlsplit(d["source"]).hostname
+        repere = f'Page {d["page"]}.' if d["page"] else "Publication en ligne."
     source = dict(url=lien(d), title=LIBELLES[etat] + " · Noël 2025",
                   publisher=editeur, date=None, locator=repere)
     existantes = _fiches(campagnes, d)
@@ -140,7 +158,7 @@ def _ajouter(campagnes, d, public, depts):
         fiche["stage"] = stage
         initiale = fiche.get("note")
         fiche["note"] = NOTES[etat]
-        if initiale and initiale != NOTES["annonce"]:
+        if initiale and initiale not in {NOTES["annonce"], NOTES["indice"]}:
             fiche["note"] += " Lors de l’annonce initiale, le dossier indiquait « " + initiale + " »"
         if etat == "partielle":
             fiche["title"] += " · remise partielle"
@@ -154,7 +172,7 @@ def _ajouter(campagnes, d, public, depts):
 
 
 def progression(avant, apres):
-    return (avant["etat"] == "annonce" and apres["etat"] in ("remise", "partielle")
+    return (avant["etat"] in {"annonce","indice"} and apres["etat"] in ("remise", "partielle")
             and avant["organisme"] == apres["organisme"] and avant["source"] != apres["source"])
 
 

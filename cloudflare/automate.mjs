@@ -27,6 +27,14 @@ const headers = { "Cache-Control":"private, no-store", Vary:"Authorization" };
 const json = (contenu, status=200) => Response.json(contenu,{status,headers});
 const echec = (status,message) => json({message},status);
 
+// Même signal que demande() dans le robot de synchronisation. Les limites
+// de mots Python incluent les lettres Unicode, les nombres et le souligné.
+export function demande(texte) {
+  if (typeof texte!=="string") return false;
+  const normalise = texte.toLowerCase().normalize("NFD").replace(/\p{M}/gu,"");
+  return /(?:^|[^\p{L}\p{N}_])(?:(?:corrig|erron|inexact|rectifi|conteste|incorrect)[\p{L}\p{N}_]*|corrections?|erreurs?|fausse?s?|demande de retrait|a supprimer)(?![\p{L}\p{N}_])/u.test(normalise);
+}
+
 async function liste(db, params) {
   if (params.get("suivi")==="1" && params.size===1) {
     const [lot] = await db.batch([db.prepare(
@@ -52,11 +60,16 @@ async function liste(db, params) {
   // disponible au prochain passage. Aucun journal, vote ou accès de relecteur.
   const [compte,lot] = await db.batch([
     db.prepare("SELECT COUNT(*) AS total FROM file_automate WHERE issue IS NULL"),
-    db.prepare("SELECT p.id,p.commune,p.code,NULLIF(p.annee,0) AS annee,p.source,p.organisme," +
+    db.prepare("SELECT p.id,p.commune,p.code,NULLIF(p.annee,0) AS annee,p.source," +
       "p.observations,p.fiche,p.cree FROM file_automate f JOIN propositions p ON f.proposition=p.id " +
       "WHERE f.issue IS NULL ORDER BY f.cree,f.proposition LIMIT ?").bind(Number(limite))
   ]);
-  return json({dossiers:lot.results,total:compte.results[0].total});
+  // Ne jamais transférer le texte libre au robot, même pour les dossiers
+  // antérieurs. La clé observations reste lisible par les anciens clients.
+  const dossiers = lot.results.map(({observations,...p}) => ({
+    ...p, observations:demande(observations) ? "correction" : "",
+  }));
+  return json({dossiers,total:compte.results[0].total});
 }
 
 async function accuser(db, p) {

@@ -26,8 +26,12 @@ export async function lireFragment(page,query) {
   const id = annee ? ids[0]+"_"+annee : ids[0];
   const nom = fichierFragment(annee?"annuel":page,id);
   if (!nom) return null;
+  // Avant la prise en charge par le worker, ne pas laisser de seconde
+  // copie dans le cache HTTP. Le lecteur hors ligne applique ensuite le choix local.
+  let cache = "no-store";
+  try { if (globalThis.navigator?.serviceWorker?.controller) cache = "default"; } catch {}
   try {
-    const reponse = await fetch("./fiches/" + nom, { mode:"same-origin", credentials:"omit", redirect:"error" });
+    const reponse = await fetch("./fiches/" + nom, { mode:"same-origin", credentials:"omit", redirect:"error", cache });
     if (!reponse.ok) return null;
     const {debut,fin,corps} = await reponse.json();
     if (typeof debut!=="string" || typeof fin!=="string" || !corps ||

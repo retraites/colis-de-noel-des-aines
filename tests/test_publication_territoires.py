@@ -64,6 +64,24 @@ class PublicationTerritoriale(unittest.TestCase):
         self.assertEqual(edition.selection([self.bilan], nouveaux, actuelles, self.public), [])
         self.assertEqual(tv.valider(self.bilan, actuelles, self.public), self.bilan)
 
+    def test_indice_public_non_municipal_puis_remise(self):
+        piste = dict(self.avis, etat="indice", source="https://presse-regionale.fr/reportages/decembre-2025")
+        c = []
+        avant = tv.integrer([piste], [], c, self.public)
+        self.assertEqual(c[0]["stage"], "indice")
+        self.assertEqual(c[0]["sources"][0]["publisher"], "presse-regionale.fr")
+        self.assertIsNone(c[0]["amount"])
+        self.assertIsNone(c[0]["q"])
+        self.assertEqual(edition.selection([dict(piste,etat="remise")], [], [], self.public), [])
+        self.assertEqual(edition.selection([piste], avant, c, self.public), [])
+        for lien in ["https://127.0.0.1/indice", "https://service.local/indice",
+                     "https://bit.ly/serie", "https://exemple.fr/archive.zip", "https://exemple.fr/secret",
+                     "https://journal.fr/avis?contact=1", "https://journal.fr/"]:
+            self.assertEqual(edition.selection([dict(piste,source=lien)], [], [], self.public), [])
+        apres = tv.integrer([self.bilan], avant, c, self.public)
+        self.assertEqual((len(c), c[0]["stage"], len(c[0]["sources"])), (1, "distribue", 2))
+        self.assertEqual(edition.selection([piste], apres, c, self.public), [])
+
     def test_proteger_le_budget_et_les_quantites_annoncees(self):
         c = []
         tv.integrer([self.avis], [], c, self.public)

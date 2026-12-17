@@ -1,4 +1,5 @@
 export const pages = {
+  confidentialite: "Mentions légales et confidentialité",
   missions: "Recherches à mener", relecture: "Espace des relecteurs",
   index: "Les colis de Noël des aînés", seniors: "Trouver un panier",
   alertes: "Mes alertes", couverture: "Couverture territoriale",
@@ -9,6 +10,7 @@ export const pages = {
 };
 
 export const descriptions = {
+  confidentialite: "Consultez les règles de confidentialité du collectif, gérez les copies hors ligne et adressez une demande privée aux responsables du site.",
   index: "Votre commune propose-t-elle des colis de Noël aux aînés ? Retrouvez les distributions, les montants documentés et leurs sources sur la carte du collectif.",
   missions: "Trouvez une pièce à vérifier pour documenter les colis de Noël des aînés. Consultez les recherches déjà menées et réservez une mission.",
   relecture: "Espace du collectif réservé à la vérification des sources proposées pour le registre des colis de Noël des aînés.",

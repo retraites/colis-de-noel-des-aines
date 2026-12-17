@@ -312,6 +312,7 @@ export function Formulaire({
                   ? enLigne ? "Envoi sans compte. Ne joignez aucune information personnelle." :
                     "L’envoi en ligne est temporairement indisponible. Vous pouvez préparer votre proposition et la télécharger pour la conserver."
                   : "Le collectif vérifie les sources avec l’aide de l’IA. Ne saisissez aucune information personnelle."}</p>
+                {autonome && enLigne && <p className="formnotice">Le collectif conserve votre proposition en privé sur Cloudflare. La vérification du document peut faire intervenir GitHub et Dot. Seuls les faits vérifiés et leurs sources sont publiés. <a href="/confidentialite#contributions">Conservation et droits</a></p>}
                 {relire && <label className="validation-ia"><input key={form.reference} type="checkbox" required /> J’ai relu le brouillon et vérifié la source.</label>}
                 {error && <p className="error" role="alert">{error}</p>}
                 {enLigne ? (
