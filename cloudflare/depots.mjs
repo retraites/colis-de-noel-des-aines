@@ -62,9 +62,9 @@ async function identifiants(p) {
   return {hash,hote,document,preuve,precision};
 }
 
-export async function recevoir(db,p,mission,relayer) {
+export async function recevoir(db,p,mission,relayer,agent=null) {
   const {hash,hote,document,preuve,precision} = await identifiants(p);
-  const id = crypto.randomUUID(), maintenant = Date.now(), debut = maintenant - heure;
+  const id = agent?.id ?? crypto.randomUUID(), maintenant = Date.now(), debut = maintenant - heure;
   const lieu = p.code || p.fiche, annee = p.annee ?? 0;
   // Une proposition sans précision peut réutiliser le premier reçu. Une
   // correction différente garde son propre dossier, dans la limite prévue.
@@ -86,12 +86,19 @@ export async function recevoir(db,p,mission,relayer) {
   plafond("document=? AND cree>?",[document,debut],plafonds.document);
   plafond("COALESCE(code,fiche)=? AND annee=? AND cree>?",[lieu,annee,debut],plafonds.campagne);
   plafond("hote_document=? AND cree>?",[hote,debut],plafonds.hote);
-  plafond("cree>?",[maintenant-600_000],plafonds.dixMinutes);
+  // Les agents passent aussi par tous les compteurs communs. Conserver de
+  // la marge pour le formulaire si de nombreux clients se connectent ensemble.
+  plafond("cree>?",[maintenant-600_000],agent ? 40 : plafonds.dixMinutes);
+  if (agent) plafond("cree>?",[debut],100);
+  if (agent && mission) {
+    limites.push("EXISTS (SELECT 1 FROM reservations WHERE id=? AND empreinte=? AND expiration>?)");
+    valeurs.push(mission,agent.bail,maintenant);
+  }
   // En fin de capacité, donner une chance aux lieux encore sans dépôt récent.
   limites.push("NOT EXISTS (SELECT 1 FROM propositions WHERE cree>? LIMIT 1 OFFSET " +
     "(CASE WHEN EXISTS (SELECT 1 FROM propositions WHERE COALESCE(code,fiche)=? AND cree>?) THEN ? ELSE ? END))");
   valeurs.push(debut,lieu,debut,plafonds.heure-plafonds.reserve-1,plafonds.heure-1);
-  if (relayer) plafond("issue IS NULL AND cree>?",[maintenant-12*heure],plafonds.fileDouzeHeures,"file_automate");
+  if (relayer) plafond("issue IS NULL AND cree>?",[maintenant-12*heure],agent ? 180 : plafonds.fileDouzeHeures,"file_automate");
 
   const [, lecture] = await db.batch([
     db.prepare("INSERT INTO propositions " +
@@ -104,7 +111,11 @@ export async function recevoir(db,p,mission,relayer) {
     // Un ancien reçu et un refus ne doivent jamais alimenter la file.
     ...(relayer ? [db.prepare("INSERT INTO file_automate (proposition,cree) " +
       "SELECT id,cree FROM propositions WHERE id=?").bind(id)] : []),
-    ...(mission ? [db.prepare("INSERT INTO missions_proposees (proposition,mission) SELECT id,? FROM propositions " +
+    ...(agent && mission ? [
+      db.prepare("INSERT INTO missions_proposees (proposition,mission) SELECT id,? FROM propositions WHERE id=?").bind(mission,id),
+      db.prepare("DELETE FROM reservations WHERE id=? AND empreinte=? AND EXISTS (SELECT 1 FROM propositions WHERE id=?)")
+        .bind(mission,agent.bail,id),
+    ] : mission ? [db.prepare("INSERT INTO missions_proposees (proposition,mission) SELECT id,? FROM propositions " +
       "WHERE empreinte=? ON CONFLICT(proposition) DO NOTHING").bind(mission,hash)] : []),
   ]);
   const recu = lecture.results[0]?.id;

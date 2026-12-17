@@ -4,6 +4,7 @@ import {preparerPWA} from './pwa.mjs';
 import {metadonnees} from './reseaux.mjs';
 import {rendre} from '../work/rendu-autonome/rendu.js';
 import {genererMissions} from '../scripts/missions.mjs';
+import {publierIndexMCP} from './index-mcp.mjs';
 
 import {stylesInitiaux} from "./styles.mjs";
 import {genererFragments} from "./fragments.mjs";
@@ -18,7 +19,7 @@ const sortie=new URL('../out/',import.meta.url);
 const lire=(p)=>readFile(new URL(p,sortie),'utf8');
 const cssURL=(await readdir(new URL('assets/',sortie))).find(t=>t.endsWith('.css'));
 const css=(await lire('assets/'+cssURL)).replaceAll('../visuels/','./visuels/').replaceAll('../fonts/','./fonts/').replaceAll('../carte/','./carte/').replaceAll('../favicon','./favicon');
-const [{classes}]=await Promise.all([genererFragments(sortie,missions),genererReperes(sortie),genererQR(sortie)]);
+const [{classes}]=await Promise.all([genererFragments(sortie,missions),genererReperes(sortie),genererQR(sortie),publierIndexMCP(sortie,missions)]);
 const {garde:gardeApercu,points}=await genererApercus(sortie);
 const neige=await lire("visuels/neige.svg");
 const motif="data:image/svg+xml,"+encodeURIComponent(neige.replace(/>\s+</g,"><").trim()).replaceAll("'","%27");
