@@ -130,6 +130,37 @@ class Insee(unittest.TestCase):
 
 
 class Perimetre(unittest.TestCase):
+    def test_erreurs_qualifiees_sans_texte_de_la_reponse(self):
+        for erreur, attendu in [
+                (b'urllib.error.HTTPError: HTTP Error 503: secret', 'HTTP 503'),
+                (b'urllib.error.HTTPError: HTTP Error 429: token', 'HTTP 429'),
+                (b'urllib.error.URLError: inaccessible https://prive.invalid', 'URLError'),
+                (b'json.decoder.JSONDecodeError: secret', 'JSONDecodeError'),
+                (b'ValueError: variable confidentielle', 'ValueError'),
+                (b'secret.Error: inconnu', 'erreur non classée')]:
+            self.assertEqual(collecte.motif(b'File "/home/user/scripts/abc.py", line 7\n'+erreur),attendu)
+
+    def test_reprises_apres_les_familles_disponibles_sans_troisieme_essai(self):
+        with patch.object(collecte,"COMMANDES",dict.fromkeys(("boamp","actes","dila"))), \
+                patch.object(collecte,"relever",side_effect=[False,True,False,True,False]) as lire, \
+                patch.object(collecte.time,"monotonic",side_effect=[10,40,41,108]), \
+                patch.object(collecte.time,"sleep") as pause:
+            self.assertEqual(collecte.deux_passages(),["dila"])
+            self.assertEqual([x.args[0] for x in lire.call_args_list],["boamp","actes","dila","boamp","dila"])
+            pause.assert_called_once_with(29)
+
+    def test_echec_restaure_immediatement_et_filtre_la_sortie(self):
+        with patch.object(collecte,"sauvegarde",return_value={"fichier":b"ancien"}), \
+                patch.object(collecte,"restaurer") as retablir, \
+                patch.object(collecte.subprocess,"run") as commande, redirect_stdout(StringIO()) as sortie:
+            commande.return_value.returncode=1
+            commande.return_value.stderr=b'urllib.error.HTTPError: HTTP Error 502: secret'
+            self.assertFalse(collecte.relever("dila"))
+            retablir.assert_called_once_with({"fichier":b"ancien"})
+            self.assertIn("HTTP 502",sortie.getvalue())
+            self.assertNotIn("secret",sortie.getvalue())
+            self.assertFalse(set(commande.call_args.kwargs["env"])-{"PATH","LANG","HOME"})
+
     def test_entretiens_limites_aux_exports_attendus(self):
         for chemin in ("data/marches-a-relire.json", "public/donnees/pistes-scdl-2025.json",
                        "public/donnees/contexte-ccas-2025.json", "public/donnees/sites-mairies/2A.json",
