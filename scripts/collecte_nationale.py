@@ -96,29 +96,57 @@ def controler():
     return noms
 
 
+def motif(erreur):
+    """Ne laisser sortir ni trace brute, ni chemin local, ni réponse distante."""
+    erreurs = re.findall(rb"^(?:[a-zA-Z_][\w.]*\.)?(HTTPError|URLError|TimeoutError|"
+                         rb"ConnectionResetError|JSONDecodeError|UnicodeDecodeError|SSLError|"
+                         rb"ValueError|KeyError|TypeError|OSError|AssertionError|SystemExit)"
+                         rb"(?:: HTTP Error ([1-5][0-9]{2})\b|:|$)", erreur, re.M)
+    if not erreurs:
+        return "erreur non classée"
+    nom, code = erreurs[-1]
+    return "HTTP "+code.decode("ascii") if code else nom.decode("ascii")
+
+
+def relever(nom):
+    # Chaque tentative repart des sorties déjà contrôlées, y compris si
+    # deux familles complètent le même fichier entre les deux passages.
+    cmd = COMMANDES[nom]
+    avant = sauvegarde()
+    try:
+        r = subprocess.run([sys.executable,"-B","scripts/"+cmd[0],*cmd[1:]],timeout=600,
+                           capture_output=True,env={k:os.environ[k] for k in ("PATH","LANG","HOME") if k in os.environ})
+        if r.returncode == 0:
+            print(nom, "contrôle réussi", flush=True)
+            return True
+        print(nom, "échec de lecture", motif(r.stderr), flush=True)
+    except subprocess.TimeoutExpired:
+        print(nom, "délai dépassé", flush=True)
+    restaurer(avant)
+    return False
+
+
+def deux_passages():
+    # Laisser avancer les autres familles avant de reprendre une indisponibilité.
+    # Toujours deux essais au maximum, sans nouvelle exécution Actions.
+    attente = {}
+    for nom in COMMANDES:
+        if not relever(nom):
+            attente[nom] = time.monotonic() + 60
+    echecs = []
+    for nom, debut in attente.items():
+        delai = debut - time.monotonic()
+        if delai > 0:
+            time.sleep(delai)
+        if not relever(nom):
+            echecs.append(nom)
+    return echecs
+
+
 def collecter():
     if fichiers("diff","--name-only","HEAD") or fichiers("ls-files","--others","--exclude-standard"):
         raise ValueError("Révision de départ modifiée")
-    echecs = []
-    for nom, cmd in COMMANDES.items():
-        avant = sauvegarde()
-        # Aucune clé d'édition ni identité Git lors des lectures distantes.
-        for i in range(2):
-            try:
-                r = subprocess.run([sys.executable,"-B","scripts/"+cmd[0],*cmd[1:]],timeout=600,
-                                   capture_output=True,env={k:os.environ[k] for k in ("PATH","LANG","HOME") if k in os.environ})
-                if r.returncode == 0:
-                    print(nom, "contrôle réussi", flush=True)
-                    break
-                print(nom, "échec de lecture", re.findall(rb'File "scripts/[a-z_./]+", line (\d+)',r.stderr)[-1:],
-                      re.findall(rb"^([A-Za-z]+(?:Error|Exit)):", r.stderr, re.M)[-1:], flush=True)
-            except subprocess.TimeoutExpired:
-                print(nom, "délai dépassé", flush=True)
-            restaurer(avant)
-            if i == 0:
-                time.sleep(8)
-        else:
-            echecs.append(nom)
+    echecs = deux_passages()
     changements = fichiers("diff","--name-only") | fichiers("ls-files","--others","--exclude-standard")
     if changements:
         if not all(AUTORISE.fullmatch(n) for n in changements):
