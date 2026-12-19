@@ -80,7 +80,7 @@ jobs:
           test "$(git show -s --format=%P "$head")" = "$GITHUB_SHA"
           n=$(gh pr list --state open --base main --head "$branch" --json number --jq '.[0].number // empty')
           if [ -z "$n" ]; then
-            n=$(gh api --method POST "repos/$GITHUB_REPOSITORY/pulls" -f base=main -f head="$branch" -f title="Ajouter les découvertes territoriales de Noël" -f body="Seconde lecture par Dot et contrôle de la pièce municipale. Les annonces, remises partielles et remises constatées restent distinctes. Les montants et quantités sont préservés." -q .number)
+            n=$(gh api --method POST "repos/$GITHUB_REPOSITORY/pulls" -f base=main -f head="$branch" -f title="Ajouter les découvertes territoriales de Noël" -f body="Chaque pièce citée a été ouverte et contrôlée. Les indices, annonces, remises partielles et remises constatées restent distincts. Les montants et quantités sont préservés." -q .number)
           fi
           # GitHub calcule la possibilité de fusion en arrière-plan.
           # Si la PR ou la base change, un prochain passage doit reprendre les tests.

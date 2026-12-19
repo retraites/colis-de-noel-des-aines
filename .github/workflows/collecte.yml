@@ -1,0 +1,134 @@
+name: Relever les sites des mairies et la presse
+on:
+  schedule:
+    - cron: '27 1,9,17 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: collecte-publique
+  cancel-in-progress: false
+
+jobs:
+  relever:
+    if: github.repository == 'retraites/colis-de-noel-des-aines' && github.ref == 'refs/heads/main' && vars.EDITION_AUTOMATIQUE == 'oui'
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      # Aucun identifiant n'est présent pendant la lecture des sites.
+      - name: Relever les actualités publiques
+        run: |
+          python3 -B scripts/collecte/passage.py --mairies 2700 \
+            --canal mairies --canal flux --canal archives --canal videos --canal citations
+      - name: Conserver les relevés pour leur intégration
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: releves
+          path: |
+            data/suivi-collecte.json
+            public/donnees/collecte/*.json
+          if-no-files-found: error
+          retention-days: 1
+
+  integrer:
+    needs: relever
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    # Même file d'attente que les autres lots, le temps de l'intégration seulement.
+    concurrency:
+      group: lots-depenses
+      cancel-in-progress: false
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    env:
+      RELEVES: public/donnees/collecte/mairies.json public/donnees/collecte/flux-presse.json public/donnees/collecte/presse.json public/donnees/collecte/videos.json public/donnees/collecte/veille-ouverte.json
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: releves
+          path: ${{ runner.temp }}/releves
+      - name: Reconstruire la file de lecture sur le registre du moment
+        id: lot
+        run: |
+          set -euo pipefail
+          # Un relevé modifié entre-temps ne doit jamais être écrasé.
+          git fetch --no-tags --depth=1 origin "$GITHUB_SHA"
+          git diff --quiet "$GITHUB_SHA" HEAD -- $RELEVES
+          for f in $RELEVES data/suivi-collecte.json; do
+            test -f "$RUNNER_TEMP/releves/$f" -a ! -L "$RUNNER_TEMP/releves/$f"
+            cp -- "$RUNNER_TEMP/releves/$f" "$f"
+          done
+          python3 -B scripts/collecte/passage.py --hors-ligne
+          git add -- $RELEVES data/suivi-collecte.json data/recherche-bilan.json public/donnees/collecte/file-documentaire.json
+          git diff --quiet
+          test -z "$(git ls-files --others --exclude-standard)"
+          echo "base=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          echo "arbre=$(git write-tree)" >> "$GITHUB_OUTPUT"
+          if git diff --cached --quiet; then echo "ajouts=0"; else echo "ajouts=1"; fi >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        if: steps.lot.outputs.ajouts != '0'
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Contrôler les pistes et le site
+        if: steps.lot.outputs.ajouts != '0'
+        run: |
+          set -euo pipefail
+          npm ci --ignore-scripts --no-fund --no-audit
+          python3 -B -m unittest discover -s tests -p 'test_*.py'
+          (cd cloudflare && node preparer.mjs && node --test *.test.mjs)
+          npm test
+      - name: Proposer puis fusionner uniquement le lot contrôlé
+        if: steps.lot.outputs.ajouts != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE: ${{ steps.lot.outputs.base }}
+          ARBRE_VERIFIE: ${{ steps.lot.outputs.arbre }}
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" -q .sha)" = "$BASE"
+          tree=$(git write-tree)
+          test "$tree" = "$ARBRE_VERIFIE"
+          git diff --quiet
+          branch="collecte/lot-$tree"
+          git config user.name "Collectif des colis de Noël"
+          git config user.email collectif@colis.invalid
+          git commit -m "Actualiser les pistes documentaires [skip ci]"
+          if ! git ls-remote --exit-code origin "refs/heads/$branch" >/dev/null; then
+            git -c credential.helper= -c "credential.helper=!gh auth git-credential" push origin "HEAD:refs/heads/$branch"
+          fi
+          git fetch --no-tags --depth=2 origin "refs/heads/$branch"
+          head=$(git rev-parse FETCH_HEAD)
+          test "$(git rev-parse "$head^{tree}")" = "$tree"
+          test "$(git show -s --format=%P "$head")" = "$BASE"
+          n=$(gh pr list --state open --base main --head "$branch" --json number --jq '.[0].number // empty')
+          if [ -z "$n" ]; then
+            n=$(gh api --method POST "repos/$GITHUB_REPOSITORY/pulls" -f base=main -f head="$branch" -f title="Actualiser les pistes documentaires" -f body="Publications repérées sur les sites des mairies et dans la presse ouverte. Aucune campagne, remise ou dépense ajoutée par ce relevé." -q .number)
+          fi
+          pret=non
+          for essai in $(seq 1 36); do
+            pr=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$n")
+            etat=$(python3 -B scripts/controle_lot.py --etat-pr "$GITHUB_REPOSITORY" "$BASE" "$head" "$branch" <<<"$pr")
+            if [ "$etat" = pret ]; then
+              pret=oui
+              break
+            fi
+            sleep 5
+          done
+          test "$pret" = oui
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" -q .sha)" = "$BASE"
+          gh api --method PUT "repos/$GITHUB_REPOSITORY/pulls/$n/merge" -f sha="$head" -f merge_method=squash -f commit_message="Lot contrôlé sur la révision de référence." -f commit_title="Actualiser les pistes documentaires (#$n)" --jq '.merged' | grep -qx true
+      - name: Lancer la publication sur GitHub Pages
+        if: steps.lot.outputs.ajouts != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref main

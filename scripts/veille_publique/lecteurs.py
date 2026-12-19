@@ -1,6 +1,12 @@
-"""Sérialiser les appels par domaine, ne conserver que des repères de lecture."""
+"""Sérialiser les appels par domaine, ne conserver que des repères de lecture.
+
+Chaque site est visité une fois par tour. Ses bulletins et ses comptes rendus
+sont lus aussitôt. Seules sortent l'adresse d'une page dédiée aux colis et la
+page d'un PDF où un même passage réunit le colis, Noël et les aînés.
+"""
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
+import json
 import re
 import tempfile
 import time
@@ -15,8 +21,10 @@ else:
 
 TAILLE = 1792
 LECTEURS = 32
-BUDGET = 540  # secondes, attente de fin des lecteurs comprise
-ETATS = ("lu", "robots", "indisponible", "a_confirmer")
+BUDGET = 90 * 60  # secondes, attente de fin des lecteurs comprise
+PAR_SITE = 4 * 60  # lecture des PDF d'un même site
+LIENS = lecture_actes.COLIS_MAX + lecture_actes.PDF_MAX
+ETATS = ("lu", "robots", "indisponible")
 URL = re.compile(r"https://[a-z0-9.-]+/[-a-zA-Z0-9._~/%]*")
 CODE = re.compile(r"(?:[0-9]{2}|2[AB])[0-9]{3}")
 
@@ -35,14 +43,18 @@ def verifier_entree(sites, pdf):
 
 
 def valide(code, ligne, bases):
-    if (code not in bases or not isinstance(ligne, list) or not 1 <= len(ligne) <= 5
+    if (code not in bases or not isinstance(ligne, list) or not 1 <= len(ligne) <= 1 + LIENS
             or not isinstance(ligne[0], str) or ligne[0] not in ETATS
             or (ligne[0] != "lu" and len(ligne) != 1)):
         return False
     for lien in ligne[1:]:
-        if (not isinstance(lien, list) or len(lien) != 2 or lien[0] not in lecture_actes.TYPES
-                or not isinstance(lien[1], str) or len(lien[1]) > 330 or not URL.fullmatch(lien[1])
+        if (not isinstance(lien, list) or not 2 <= len(lien) <= 3 or not isinstance(lien[1], str)
+                or len(lien[1]) > 330 or not URL.fullmatch(lien[1])
                 or not lecture_actes.autorise(bases[code], lien[1])):
+            return False
+        pdf = lien[1].lower().endswith(".pdf")
+        if not (lien[0] == "colis" and len(lien) == 2 and not pdf or lien[0] == "page" and len(lien) == 3
+                and pdf and type(lien[2]) is int and 1 <= lien[2] <= lecture_pdfs.MAX_PAGES):
             return False
     return True
 
@@ -55,8 +67,23 @@ def verifier(releves, prevus):
             raise ValueError("Résultat de veille non conforme")
 
 
+def _lire_documents(liens, delai):
+    """Pages des PDF d'un site qui parlent du colis. Une absence ne prouve rien."""
+    ligne, echecs, fin = ["lu"], 0, time.monotonic() + PAR_SITE
+    for nature, url in liens:
+        if nature == "colis":
+            ligne.append(["colis", url])
+        elif echecs < 3 and time.monotonic() < fin:
+            time.sleep(delai)
+            page = lecture_pdfs.reperer(url)
+            echecs = echecs + 1 if page is None else 0
+            if page:
+                ligne.append(["page", url, page])
+    return ligne
+
+
 def consulter(bases):
-    depart_limite = time.monotonic() + BUDGET - lecture_actes.DELAI
+    depart_limite = time.monotonic() + BUDGET - lecture_actes.DELAI - PAR_SITE - lecture_pdfs.DELAI
     resultats = {code: ["differe"] for code in bases}
 
     def famille(codes):
@@ -67,11 +94,8 @@ def consulter(bases):
                 r = lecture_actes.lire(bases[code], verrous=verrous)
                 if r["etat"] == "differe":
                     continue
-                ligne = [r["etat"]]
-                for nature, url in r["liens"]:
-                    entree = [nature, url]
-                    if valide(code, ["lu", entree], bases) and entree not in ligne:
-                        ligne.append(entree)
+                ligne = _lire_documents(r["liens"], r["delai"]) if r["etat"] == "lu" else [r["etat"]]
+                ligne[1:] = [lien for lien in ligne[1:] if valide(code, ["lu", lien], bases)]
                 resultats[code] = ligne if valide(code, ligne, bases) else ["indisponible"]
             except (OSError, ValueError, KeyError, TypeError):
                 resultats[code] = ["indisponible"]
@@ -79,14 +103,22 @@ def consulter(bases):
     with tempfile.TemporaryDirectory() as verrous, ThreadPoolExecutor(max_workers=LECTEURS) as pool:
         # Sérialiser les sous-domaines apparentés. Le lecteur isolé vérifie en
         # plus l'IP effective pour les hébergements mutualisés entre domaines.
-        for _ in range(2):
+        # Chaque tour libère au moins un site par hébergement.
+        restants = len(bases) + 1
+        while time.monotonic() < depart_limite:
             groupes = defaultdict(list)
             for code, url in bases.items():
                 if resultats[code] == ["differe"]:
                     groupes[tuple(urlsplit(url).hostname.split(".")[-2:])].append(code)
-            if not groupes or time.monotonic() >= depart_limite:
+            if not 0 < sum(map(len, groupes.values())) < restants:
                 break
+            restants = sum(map(len, groupes.values()))
             list(pool.map(famille, sorted(groupes.values(), key=len, reverse=True)))
+    # Le relais refuse un envoi trop lourd. Garder alors les premières pages de chaque site.
+    for garde in (16, 8, 4):
+        if len(json.dumps(resultats)) < 3_500_000:
+            break
+        resultats = {code: ligne[:1 + garde] for code, ligne in resultats.items()}
     verifier(resultats, bases)
     return resultats
 

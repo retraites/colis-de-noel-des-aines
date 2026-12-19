@@ -57,18 +57,22 @@ class Veille(TestCase):
 
     def test_aller_retour_sans_reseau(self):
         self.service.getresponse.side_effect = [Reponse(200, client._encoder(LOT)), Reponse(204, b"")]
-        lien = BASE + "colis-noel-2025.pdf"
-        fake = {"etat":"lu", "liens":[("colis", lien), ("pv", "https://tiers.example.org/pv.pdf")]}
+        page, bulletin, vide = BASE + "colis-des-aines-2019/", BASE + "bulletin-janvier-2012.pdf", BASE + "bm-45.pdf"
+        fake = {"etat":"lu", "delai":0, "liens":[("colis", page), ("colis", "https://tiers.example.org/colis/"),
+                                      ("pdf", bulletin), ("pdf", vide), ("pdf", "https://tiers.example.org/pv.pdf")]}
         pdf = {"statut":"indice", "page":2, "indices":["colis", "Noël"], "texte":"hors protocole"}
+        lues = {bulletin: 7, vide: 0, "https://tiers.example.org/pv.pdf": 3}
         traces = StringIO()
         with redirect_stdout(traces), redirect_stderr(traces):
             self.assertTrue(client.recevoir(CLE, self.dossier, controle=False))
             entree = json.loads((self.dossier / "entree").read_bytes())
             self.assertEqual(entree, {"sites":LOT["sites"], "pdf":LOT["pdf"]})
             with patch.object(lecture_actes, "lire", return_value=fake), \
-                    patch.object(lecture_pdfs, "_lire", return_value=pdf) as lire:
+                    patch.object(
+                        lecture_pdfs, "_lire", side_effect=lambda u, pages=(), mode="": lues.get(u, pdf)) as lire:
                 sortie = lecteurs.examiner(entree)
-                lire.assert_called_once_with(PDF, (2,))
+                self.assertEqual(lire.call_args.args, (PDF, (2,)))
+                self.assertEqual([a.kwargs.get("mode") for a in lire.call_args_list], ["--bulletin"] * 3 + [None])
             (self.dossier / "sortie").write_bytes(client._encoder(sortie))
             client.transmettre(CLE, self.dossier)
         self.assertEqual(traces.getvalue(), "")
@@ -80,7 +84,7 @@ class Veille(TestCase):
         for appel in (get, post):
             self.assertEqual(appel.kwargs["headers"]["Authorization"], "Bearer " + CLE)
         self.assertEqual(json.loads(post.kwargs["body"]), {
-            "lot": LOT["lot"], "releves":{"01001":["lu", ["colis", lien]]},
+            "lot": LOT["lot"], "releves":{"01001":["lu", ["colis", page], ["page", bulletin, 7]]},
             "resultats":[{"code":"01001", "url":PDF, "page":2, "statut":"indice", "indices":["colis","Noël"]}],
         })
 
@@ -149,7 +153,9 @@ class Veille(TestCase):
         base = {"releves":{"01001":["lu"]}, "resultats":[]}
         ligne = {"code":"01001", "url":PDF, "page":1, "statut":"indice", "indices":["colis"]}
         for sortie in (dict(base, releves={}), dict(base, texte="hors protocole"),
-                       dict(base, releves={"01001":["lu", ["pv", "https://tiers.example.org/pv.pdf"]]}),
+                       *(dict(base, releves={"01001":["lu", lien]}) for lien in (
+                         ["page", "https://tiers.example.org/pv.pdf", 1], ["page", PDF], ["page", PDF, 0],
+                         ["page", BASE + "actualite/", 1], ["colis", PDF], ["pv", PDF])),
                        *(dict(base, resultats=[doc]) for doc in (dict(ligne, code="01002"),
                          dict(ligne, url=BASE+"autre.pdf"), dict(ligne, texte="interdit"),
                          dict(ligne, indices=["hors lexique"]), dict(ligne, page=251)))):
@@ -157,3 +163,115 @@ class Veille(TestCase):
             with self.assertRaises(ValueError):
                 client.transmettre(CLE, self.dossier)
         self.assertEqual(self.service.request.call_count, 1)
+
+
+class Visites(TestCase):
+    """Sites fictifs. Le réseau est remplacé par une table d'adresses."""
+    WWW = "https://www.bourg.example.org"
+
+    def visiter(self, site, base=BASE):
+        self.demandes = []
+
+        def http(url, cible, contexte, genre="page"):
+            self.demandes.append(url)
+            return site.get(url, (404, ""))
+        with patch.object(lecture_actes, "PLATEFORMES", ()), patch.object(lecture_actes, "_http", side_effect=http), \
+                patch.object(lecture_actes, "_destination", return_value=(2, 1, 6, "", ("192.0.2.1", 443))), \
+                patch("time.sleep"):
+            lu = lecture_actes._visiter(base)
+            for _, lien in lu["liens"]:
+                self.assertTrue(lecture_actes.autorise(base, lien))
+        return lu["etat"], lu["liens"]
+
+    @staticmethod
+    def page(*liens, texte=""):
+        return 200, texte + "".join(f'<a href="{u}">{titre}</a>' for u, titre in liens)
+
+    def test_bulletins_de_toutes_les_annees(self):
+        w = self.WWW
+        bulletins = [(f"/medias/bm-{mois}-{an}.pdf", "Télécharger") for an in range(2003, 2027) for mois in ("janvier", "juin")]
+        etat, liens = self.visiter({
+            BASE + "robots.txt": (301, w + "/"), w + "/robots.txt": (200, "<html>Page introuvable</html>"),
+            w + "/": self.page((w.replace("https", "http") + "/bulletins-municipaux/", "Bulletins"), ("/ccas/", "CCAS"),
+                               ("/contact/", "Contact"), ("https://tiers.example.org/bulletin.pdf", "Bulletin"),
+                               ("/actualites/colis-de-noel-des-aines-2014/", "Colis"), ("/menu-cantine.pdf", "Menu")),
+            w + "/bulletins-municipaux/": self.page(*bulletins, ("/medias/n%C2%B045.pdf", "Hiver 2009-2010"),
+                                                    ("/medias/journal-1998.pdf", "1998"), ("/medias/arrete.pdf", "Arrêté")),
+            w + "/ccas/": self.page(texte="Chaque année, un colis de Noël est offert aux personnes de plus de 75 ans."),
+        })
+        self.assertEqual(etat, "lu")
+        self.assertEqual(liens[:2], [("colis", w + "/actualites/colis-de-noel-des-aines-2014/"), ("colis", w + "/ccas/")])
+        lus = [u.rsplit("/", 1)[1] for _, u in liens[2:]]
+        # Un numéro de janvier par Noël, du plus récent au plus ancien. Juin passe après.
+        self.assertEqual(lus, [f"bm-janvier-{an}.pdf" for an in range(2026, 2010, -1)])
+        self.assertEqual(len(lus), lecture_actes.PDF_MAX)
+        self.assertFalse([u for u in self.demandes if "contact" in u or u.endswith(".pdf") or "tiers" in u])
+
+    def test_mediatheque_wordpress(self):
+        def media(nom, date, titre=""):
+            return {"source_url": BASE + "wp-content/uploads/" + date[:7].replace("-", "/") + "/" + nom,
+                    "date": date + "T10:00:00", "title": {"rendered": titre or nom}}
+        lot = [media("Amilly-edition.pdf", "2019-01-08"), media("a-l-essentiel-avril-2012.pdf", "2021-05-03"),
+               media("Arrete-circulation.pdf", "2019-01-09"), media("menus-janvier.pdf", "2020-01-02"),
+               media("plan-des-rues.pdf", "2018-07-01"), media("CR-conseil-du-12-novembre-2015.pdf", "2015-11-20"),
+               media("12.pdf", "2023-01-10", "Bulletin municipal 2022"), {"date": "", "source_url": "", "title": {"rendered": ""}}]
+        liste = BASE + ("wp-json/wp/v2/media?media_type=application&mime_type=application/pdf"
+                        "&per_page=100&_fields=source_url,title,date&page=1")
+        site = {BASE: (200, '<img src="/wp-content/blason.png">'), liste: (200, json.dumps(lot)),
+                BASE + "robots.txt": (200, "User-agent: *\nDisallow: /wp-admin/")}
+        etat, liens = self.visiter(site)
+        self.assertEqual([u.rsplit("/", 1)[1] for _, u in liens], [
+            "Amilly-edition.pdf", "12.pdf", "a-l-essentiel-avril-2012.pdf", "CR-conseil-du-12-novembre-2015.pdf"])
+        self.assertEqual(self.demandes, [BASE + "robots.txt", BASE, liste])
+        site[BASE + "robots.txt"] = 200, "User-agent: *\nDisallow: /wp-json/"
+        self.assertEqual(self.visiter(site), ("lu", []))
+
+    def test_hebergement_partage(self):
+        # Un site au moins par hébergement et par tour. Sans progrès, le lot suivant prendra le relais.
+        bases = {f"0100{n}": f"https://bourg{n}.example.org/" for n in range(1, 6)}
+        ouverts = []
+
+        def lire(url, verrous=None):
+            ouverts.append(url)
+            libre = len(ouverts) in (1, 6, 10, 13, 15)
+            return {"etat": "lu", "liens": [], "delai": 0} if libre else {"etat": "differe", "liens": []}
+        with patch.object(lecture_actes, "PLATEFORMES", ()), patch.object(lecture_actes, "lire", side_effect=lire):
+            self.assertEqual(lecteurs.consulter(bases), dict.fromkeys(bases, ["lu"]))
+        self.assertEqual(len(ouverts), 15)
+        with patch.object(lecture_actes, "PLATEFORMES", ()), patch.object(
+                lecture_actes, "lire", return_value={"etat": "differe", "liens": []}) as bloque:
+            self.assertEqual(lecteurs.consulter(bases), dict.fromkeys(bases, ["differe"]))
+            self.assertEqual(bloque.call_count, 5)
+
+    def test_rythme_du_site(self):
+        texte = "User-agent: *\nCrawl-delay: 5\nDisallow: /prive/\nDisallow: /*.pdf?telecharger\n"
+        with patch.object(lecture_actes, "PLATEFORMES", ()), patch.object(
+                lecture_actes, "_http", side_effect=lambda u, *_: (200, texte if u.endswith("robots.txt") else "<p>Mairie</p>")), \
+                patch.object(lecture_actes, "_destination", return_value=(2, 1, 6, "", ("192.0.2.1", 443))), \
+                patch("time.sleep") as pause:
+            self.assertEqual(lecture_actes._visiter(BASE), {"etat": "lu", "liens": [], "delai": 5.0})
+            self.assertEqual([p.args for p in pause.call_args_list], [(5.0,)])
+        regles = lecture_actes._Robots(texte)
+        self.assertEqual([regles.accepte(BASE + u) for u in ("prive/a", "a.pdf", "a.pdf?telecharger", "a?b")],
+                         [False, True, False, True])
+        with self.assertRaises(ValueError):
+            lecture_actes._Robots("User-agent: *\nCrawl-delay: 60")
+
+    def test_refus_du_site(self):
+        self.assertEqual(self.visiter({BASE + "robots.txt": (403, "")}), ("robots", []))
+        self.assertEqual(self.visiter({BASE + "robots.txt": (200, "User-agent: *\nDisallow: /")}), ("robots", []))
+        self.assertEqual(self.visiter({BASE + "robots.txt": (301, "https://tiers.example.org/")}), ("indisponible", []))
+        self.assertEqual(self.visiter({}), ("indisponible", []))
+
+    def test_passage_qui_parle_du_colis(self):
+        for texte in ("Le CCAS a remis 230 colis\n de Noël aux an-\nciens du village.",
+                      "Fêtes de fin d'année. Un panier garni attend chaque habitant de 75 ans et plus."):
+            self.assertTrue(lecture_pdfs.parle_du_colis(texte))
+        for texte in ("Colis de Noël du personnel communal.", "Repas de Noël des aînés.",
+                      "Un colis suspect. " + "Le conseil délibère. " * 60 + "Le Noël des aînés."):
+            self.assertFalse(lecture_pdfs.parle_du_colis(texte))
+        article, muet = b"Sommaire\fColis de No\xc3\xabl des seniors\f", b"Colis\fSeniors\f"
+        for textes, page in (([article], 2), ([muet, article], 2), ([muet, muet], 0), ([b"Voirie\f"], 0), ([b""], None)):
+            with patch.object(lecture_pdfs, "_texte", side_effect=textes) as lire:
+                self.assertEqual(lecture_pdfs._reperer(b"%PDF-"), page)
+                self.assertEqual(lire.call_count, len(textes))

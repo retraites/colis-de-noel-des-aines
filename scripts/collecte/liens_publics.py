@@ -24,6 +24,12 @@ RESEAUX = {
 }
 
 
+# Journaux laissés hors des relevés automatiques. Le fonds « quotidiens » ne
+# s'ouvre que sur demande.
+RESERVES = ("leprogres.fr", "ledauphine.com", "estrepublicain.fr", "dna.fr", "lalsace.fr",
+            "bienpublic.com", "lejsl.com", "vosgesmatin.fr", "republicain-lorrain.fr")
+
+
 def adresse_publique(url):
     try:
         p = urlsplit(url)
@@ -42,6 +48,10 @@ def adresse_publique(url):
 
 def domaine(hote, racine):
     return hote == racine or hote.endswith("." + racine)
+
+
+def reservee(url):
+    return any(domaine(urlsplit(url).hostname or "", r) for r in RESERVES)
 
 
 def publication(url, indice=None):

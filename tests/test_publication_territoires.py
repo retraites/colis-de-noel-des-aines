@@ -1,5 +1,6 @@
-"""Découverte, seconde lecture et changements admissibles du catalogue."""
+"""Découverte, lecture de la pièce et changements admissibles du catalogue."""
 from copy import deepcopy
+from datetime import datetime, timezone
 import json
 from pathlib import Path
 import tempfile
@@ -17,7 +18,8 @@ class PublicationTerritoriale(unittest.TestCase):
         self.public = Path(rep.name)
         self.dossier = self.public / "territoires-valides"
         (self.public / "sites-mairies").mkdir()
-        self.ecrire("sites-mairies/01", {"01001": ["https://mairie.example/"]})
+        self.ecrire("sites-mairies/01", {"01001": ["https://mairie.example/"],
+                                         "01002": ["https://commune-nouvelle.example/"]})
         self.ecrire("millesimes-communes", {"2025":{"total":1}, "2026":{"total":1}})
         self.ecrire("communes", [["01002", "Commune nouvelle", "01"]])
         self.ecrire("variations-communes", {"2025":{"supprimer":["01002"], "inscrire":[["01001","Village","01"]]}})
@@ -26,6 +28,9 @@ class PublicationTerritoriale(unittest.TestCase):
         self.avis = dict(code="01001", annee=2025, etat="annonce", organisme="ccas",
                          source="https://mairie.example/actualites/colis-de-noel/", page=0)
         self.bilan = dict(self.avis, source="https://mairie.example/medias/MM19.pdf", page=8, etat="remise")
+        # Au 1er janvier 2026, le village a laissé place à la commune nouvelle.
+        self.nouvelle = dict(self.bilan, code="01002", annee=2026,
+                             source="https://commune-nouvelle.example/medias/B1.pdf")
 
     def ecrire(self, nom, contenu):
         (self.public / (nom + ".json")).write_text(json.dumps(contenu))
@@ -40,6 +45,7 @@ class PublicationTerritoriale(unittest.TestCase):
             self.assertEqual(c[0]["city"], "Village")
             self.assertEqual(c[0]["sources"][0]["url"], self.bilan["source"] + "#page=8")
             self.assertEqual("partielle" in c[0]["title"], etat == "partielle")
+            self.assertNotIn("alimentaire", c[0]["note"])
             for champ in ("amount", "unit", "tax", "q"):
                 self.assertIsNone(c[0][champ])
 
@@ -72,7 +78,6 @@ class PublicationTerritoriale(unittest.TestCase):
         self.assertEqual(c[0]["sources"][0]["publisher"], "presse-regionale.fr")
         self.assertIsNone(c[0]["amount"])
         self.assertIsNone(c[0]["q"])
-        self.assertEqual(edition.selection([dict(piste,etat="remise")], [], [], self.public), [])
         self.assertEqual(edition.selection([piste], avant, c, self.public), [])
         for lien in ["https://127.0.0.1/indice", "https://service.local/indice",
                      "https://bit.ly/serie", "https://exemple.fr/archive.zip", "https://exemple.fr/secret",
@@ -82,11 +87,58 @@ class PublicationTerritoriale(unittest.TestCase):
         self.assertEqual((len(c), c[0]["stage"], len(c[0]["sources"])), (1, "distribue", 2))
         self.assertEqual(edition.selection([piste], apres, c, self.public), [])
 
+    def test_presse_et_tiers_pour_tous_les_etats(self):
+        presse = dict(self.avis, source="https://presse-regionale.fr/village/les-aines-recoivent-leur-colis_1234")
+        for etat, stage in (("annonce", "annonce"), ("partielle", "distribue"), ("remise", "distribue")):
+            for d in (dict(presse, etat=etat),
+                      dict(presse, etat=etat, source="https://presse-regionale.fr/pdf/edition-locale.pdf", page=12)):
+                c = []
+                with self.subTest(d=d):
+                    self.assertEqual(tv.integrer([d], [], c, self.public), [d])
+                    source = c[0]["sources"][0]
+                    self.assertEqual((c[0]["stage"], source["publisher"]), (stage, "presse-regionale.fr"))
+                    self.assertEqual(source["locator"], "Page 12." if d["page"] else "Publication en ligne.")
+        # Le site de la commune garde son nom. Celui d'une autre commune reste écarté.
+        c = []
+        tv.integrer([dict(self.avis, etat="remise")], [], c, self.public)
+        self.assertEqual([c[0]["sources"][0][k] for k in ("publisher", "locator")],
+                         ["Ville de Village", "Publication municipale."])
+        for lien in ("https://commune-nouvelle.example/actualites/colis/", "https://bit.ly/serie",
+                     "https://journal.fr/archive.zip", "https://journal.fr/fiche.json", "https://journal.fr/",
+                     "https://journal.fr/s/partage", "https://journal.fr/" + "a1" * 16,
+                     "https://journal.fr/session/bearer-1", "https://journal.fr/01%2023%2045%2067%2089",
+                     "https://journal.fr/colis%E2%80%8Dde-noel", "https://journal.fr/colis%EF%BC%9Fde-noel"):
+            for etat in ("annonce", "remise"):
+                with self.subTest(lien=lien), self.assertRaises(ValueError):
+                    tv.valider(dict(presse, etat=etat, source=lien), [], self.public)
+
+    def test_une_campagne_preparee_ou_commune_au_ccas_devient_une_remise(self):
+        for stage in ("indice", "annonce", "prepare", "achete", "inconnu"):
+            for org in ("Ville de Village", "CCAS de Village", "Ville et CCAS de Village",
+                        "Commission d’action sociale de Village", "Conseil municipal de Village"):
+                c = []
+                tv.integrer([self.avis], [], c, self.public)
+                c[0].update(stage=stage, org=org, note="Délibération de décembre.")
+                with self.subTest(stage=stage, org=org):
+                    self.assertEqual(tv.integrer([self.bilan], [], c, self.public), [self.bilan])
+                    self.assertEqual((len(c), c[0]["stage"], c[0]["org"]), (1, "distribue", org))
+                    self.assertIn("Délibération de décembre.", c[0]["note"])
+        for modification in (dict(stage="distribue"), dict(org="Amicale de Village"), dict(org=None),
+                             dict(family="solidaire"), dict(note="Total sur plusieurs saisons")):
+            c = []
+            tv.integrer([self.avis], [], c, self.public)
+            c[0].update(modification)
+            with self.subTest(modification=modification), self.assertRaises(ValueError):
+                tv.valider(self.bilan, c, self.public)
+        # Une annonce du CCAS, puis une remise relatée par la mairie.
+        self.assertTrue(tv.progression(self.avis, dict(self.bilan, organisme="commune")))
+        self.assertFalse(tv.progression(self.avis, dict(self.bilan, organisme="autre")))
+
     def test_proteger_le_budget_et_les_quantites_annoncees(self):
         c = []
         tv.integrer([self.avis], [], c, self.public)
         c[0].update(amount=3500, amountKind="budget", tax="HT")
-        for autre in ([dict(c[0], q=100)], [dict(c[0], org="Ville de Village")], c * 2):
+        for autre in ([dict(c[0], q=100)], [dict(c[0], org="Comité des fêtes de Village")], c * 2):
             avant = deepcopy(autre)
             self.assertEqual(edition.selection([self.bilan], [], autre, self.public), [])
             self.assertEqual(autre, avant)
@@ -95,7 +147,7 @@ class PublicationTerritoriale(unittest.TestCase):
 
     def test_ambiguite_et_liens_non_admissibles(self):
         self.assertEqual(edition.selection([self.bilan, self.avis], [], [], self.public), [])
-        for delta in (dict(code="01002"), dict(annee=2026), dict(annee=2025.0), dict(page=True),
+        for delta in (dict(code="01002"), dict(annee=2003), dict(annee=2025.0), dict(page=True),
                       dict(page=0), dict(page=10000), dict(etat="absence"), dict(etat="attendre"),
                       dict(montant=150), dict(auteur="privé"), dict(organisme="association"),
                       dict(source="https://tiers.example/bulletin.pdf"), dict(source="https://127.0.0.1/p.pdf"),
@@ -105,6 +157,128 @@ class PublicationTerritoriale(unittest.TestCase):
                       dict(source="https://mairie.example/0601020304.pdf")):
             with self.subTest(delta=delta), self.assertRaises(ValueError):
                 tv.valider(dict(self.bilan, **delta), [], self.public)
+
+    def test_toutes_les_annees_de_noel(self):
+        for d in (dict(self.bilan, annee=2004), dict(self.bilan, annee=2023), self.nouvelle):
+            self.assertEqual(tv.valider(d, [], self.public), d)
+        prochaine = datetime.now(timezone.utc).year + 1
+        for d in (dict(self.bilan, annee=2003), dict(self.nouvelle, annee=prochaine)):
+            with self.subTest(d=d), self.assertRaises(ValueError):
+                tv.valider(d, [], self.public)
+        # La borne suit l'horloge UTC, sans millésime figé dans le code.
+        with patch.object(tv, "datetime") as horloge:
+            horloge.now.return_value = datetime(2025, 12, 31, tzinfo=timezone.utc)
+            with self.assertRaises(ValueError):
+                tv.valider(self.nouvelle, [], self.public)
+            self.assertEqual(tv.valider(self.bilan, [], self.public), self.bilan)
+            horloge.now.assert_called_with(timezone.utc)
+
+    def test_commune_au_millesime_de_son_noel(self):
+        for annee, codes in ((2004, ["01001"]), (2025, ["01001"]), (2026, ["01002"]), (2099, ["01002"])):
+            self.assertEqual(list(tv.communes(self.public, annee)), codes)
+        for d in (dict(self.bilan, annee=2026), dict(self.nouvelle, annee=2025)):
+            with self.subTest(d=d), self.assertRaises(ValueError):
+                tv.valider(d, [], self.public)
+        c = []
+        self.assertEqual(tv.integrer([self.nouvelle, self.bilan], [], c, self.public), [self.bilan, self.nouvelle])
+        self.assertEqual([(f["id"], f["city"], f["year"]) for f in c],
+                         [("01002-2026-colis-de-noel-des-aines", "Commune nouvelle", 2026),
+                          ("01001-2025-colis-de-noel-des-aines", "Village", 2025)])
+
+    def test_millesime_incomplet(self):
+        self.ecrire("millesimes-communes", {"2025":{"total":2}, "2026":{"total":1}})
+        for annee in (2004, 2025):
+            with self.subTest(annee=annee), self.assertRaisesRegex(ValueError, "Millésime communal incomplet"):
+                tv.valider(dict(self.bilan, annee=annee), [], self.public)
+        self.assertEqual(tv.valider(self.nouvelle, [], self.public), self.nouvelle)
+        # Au-delà du dernier millésime, son total reste contrôlé.
+        self.ecrire("millesimes-communes", {"2025":{"total":1}, "2026":{"total":2}})
+        with self.assertRaisesRegex(ValueError, "Millésime communal incomplet"):
+            tv.communes(self.public, 2099)
+
+    def test_deux_noels_d_une_meme_commune_coexistent(self):
+        ancien = dict(self.bilan, annee=2023, source="https://mairie.example/medias/MM11.pdf")
+        avis = dict(self.avis, annee=2024)
+        self.assertEqual(edition.selection([self.bilan, avis, ancien], [], [], self.public), [ancien, avis, self.bilan])
+        c = []
+        connus = tv.integrer([self.bilan, avis, ancien], [], c, self.public)
+        self.assertEqual(connus, [ancien, avis, self.bilan])
+        self.assertEqual([tv.valider(d, c, self.public) for d in connus], connus)
+        self.assertEqual([(f["id"], f["year"], f["stage"], f["sources"][0]["title"]) for f in c],
+                         [("01001-2025-colis-de-noel-des-aines", 2025, "distribue", "Remise documentée · Noël 2025"),
+                          ("01001-2024-colis-de-noel-des-aines", 2024, "annonce", "Distribution annoncée · Noël 2024"),
+                          ("01001-2023-colis-de-noel-des-aines", 2023, "distribue", "Remise documentée · Noël 2023")])
+        # Une remise ne prolonge que l'annonce du même Noël.
+        suite = dict(self.bilan, annee=2024, source="https://mairie.example/medias/MM15.pdf")
+        self.assertTrue(tv.progression(avis, suite))
+        self.assertFalse(tv.progression(avis, self.bilan))
+        self.assertEqual(edition.selection([suite, self.bilan, ancien], connus, c, self.public), [suite])
+        self.assertEqual(tv.integrer([suite], connus, c, self.public), [ancien, suite, self.bilan])
+        self.assertEqual([(f["year"], f["stage"], len(f["sources"])) for f in c],
+                         [(2025, "distribue", 1), (2024, "distribue", 2), (2023, "distribue", 1)])
+
+    def test_un_seul_constat_par_noel(self):
+        autre = dict(self.bilan, source="https://mairie.example/medias/MM20.pdf")
+        for lignes, connus in (([self.bilan, autre], []), ([autre], [self.bilan]), ([self.bilan], [self.bilan])):
+            with self.subTest(lignes=lignes, connus=connus), self.assertRaises(ValueError):
+                tv.integrer(lignes, connus, [], self.public)
+        with self.assertRaisesRegex(ValueError, "Plusieurs constats pour le même Noël"):
+            tv.integrer([], [self.bilan, autre], [], self.public)
+        with self.assertRaises(ValueError):
+            edition.selection([], [self.bilan, autre], [], self.public)
+        self.assertEqual(edition.selection([self.bilan, autre], [], [], self.public), [])
+        self.assertEqual(edition.selection([self.bilan, dict(autre, annee=2024)], [], [], self.public),
+                         [dict(autre, annee=2024), self.bilan])
+        illisibles = [None, [], "01001", {"code": "01001"}, dict(self.bilan, annee=[2025]),
+                      dict(self.bilan, annee="2025")]
+        self.assertEqual(edition.selection(illisibles, [], [], self.public), [])
+
+    def test_page_officielle_sans_mot_cle_dans_l_adresse(self):
+        page = dict(self.bilan, source="https://mairie.example/actualites/vie-locale/", page=0)
+        for etat in ("remise", "partielle", "annonce"):
+            self.assertEqual(tv.valider(dict(page, etat=etat), [], self.public), dict(page, etat=etat))
+        c = []
+        self.assertEqual(tv.integrer([page], [], c, self.public), [page])
+        self.assertEqual((c[0]["stage"], c[0]["sources"][0]["url"]), ("distribue", page["source"]))
+        # L'hygiène de l'adresse et l'appartenance de l'hôte restent exigées.
+        for lien in ("https://mairie.example/", "https://tiers.example/actualites/colis-de-noel/",
+                     "https://mairie.example/actualites/vie-locale.zip", "https://mairie.example/actualites/secret/",
+                     "https://mairie.example/actualites//vie-locale/", "https://mairie.example/actualites/0601020304/",
+                     "https://mairie.example/actualites/vie-locale/?page=2"):
+            with self.subTest(lien=lien), self.assertRaises(ValueError):
+                tv.valider(dict(page, source=lien), [], self.public)
+
+    def test_lot_de_deux_cents_ajouts(self):
+        codes = [f"01{i}" for i in range(101, 111)]
+        self.ecrire("communes", [[code, "Bourg " + code, "01"] for code in codes])
+        self.ecrire("millesimes-communes", {"2026":{"total":len(codes)}})
+        self.ecrire("variations-communes", {})
+        self.ecrire("sites-mairies/01", {code: [f"https://mairie-{code}.example/"] for code in codes})
+        decisions = [dict(code=code, annee=annee, etat="remise", organisme="commune",
+                          source=f"https://mairie-{code}.example/bulletins/{annee}.pdf", page=2)
+                     for code in codes for annee in range(2004, 2027)]
+        self.assertEqual(edition.TAILLE, 200)
+        self.assertEqual(edition.preparer(decisions[:150], self.dossier, self.public), 150)
+        c = []
+        self.assertEqual(tv.appliquer(c, self.dossier, self.public), decisions[:150])
+        self.assertEqual(len({f["id"] for f in c}), 150)
+        reste = self.public / "suite"
+        self.assertEqual(edition.preparer(decisions, reste, self.public), 200)
+        self.assertEqual(sorted(f.name for f in reste.iterdir()), [tv.nom(d) for d in decisions[:200]])
+
+        def depot(lot):
+            fichiers = {"data/territoires-valides/" + tv.nom(d): d for d in lot}
+            def git(*args):
+                if args[0] == "show":
+                    return json.dumps(fichiers[args[1][1:]]).encode()
+                noms = fichiers if "--diff-filter=A" in args else [*fichiers, *edition.EXPORTS]
+                return "".join(n + "\0" for n in noms).encode()
+            return patch.object(edition, "git", side_effect=git)
+        for n in (150, 200):
+            with depot(decisions[:n]):
+                self.assertEqual(edition.lire_ajouts(), decisions[:n])
+        with depot(decisions[:201]), self.assertRaises(ValueError):
+            edition.lire_ajouts()
 
     def test_retrait_et_changement_hors_perimetre(self):
         with patch.object(edition, "recevoir", return_value=[]), patch.object(edition, "export", return_value=[]), \

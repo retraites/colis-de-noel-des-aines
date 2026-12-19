@@ -2,7 +2,7 @@ name: Reprendre une publication ou une collecte interrompue
 on:
   workflow_run:
     workflows:
-      - Actualiser les sources nationales de Noël 2025
+      - Actualiser les sources nationales
       - Intégrer les dépenses attestées
       - Publier les marchés réexaminés
       - Publier les paiements justifiés

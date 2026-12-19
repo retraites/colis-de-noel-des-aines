@@ -13,7 +13,7 @@ from html import unescape
 from html.parser import HTMLParser
 from urllib.parse import urljoin, urlsplit
 
-from liens_publics import adresse_publique
+from liens_publics import adresse_publique, reservee
 from presse import AGENT, PUBLIC, ROOT, articles_xml, lire, piste_article, politique, sauvegarder
 from verrou import reserver_sortie
 
@@ -169,12 +169,13 @@ def collecter_flux(date, communes, budget, lots, medias=(), sortie=SORTIE):
                 annuaire = {"source": CPPAP, "credit": "Ministère de la Culture · CPPAP · Licence Ouverte 2.0", "date": jour, "titres": titres, "imprimes": imprimes}
             except (OSError, EOFError, ValueError) as exc:
                 annuaire = {**annuaire, "erreur": str(exc)[:160], "tentative": jour}
-        catalogue = {url: {"accueil": url, "editeur": nom} for url, nom in annuaire.get("titres", {}).items()}
+        catalogue = {url: {"accueil": url, "editeur": nom}
+                     for url, nom in annuaire.get("titres", {}).items() if not reservee(url)}
         ajouts = dict(etat.get("ajouts", {}))
         veille = PUBLIC / "collecte/veille-ouverte.json"
         if veille.exists():
             for p in json.loads(veille.read_text())["pistes"]:
-                if p["canal"] == "presse" and p["lecture"] == "publication":
+                if p["canal"] == "presse" and p["lecture"] == "publication" and not reservee(p["url"]):
                     adresse = urlsplit(p["url"])
                     ajouts.setdefault(f"{adresse.scheme}://{adresse.netloc}", p["editeur"])
         for nom, adresse in medias:

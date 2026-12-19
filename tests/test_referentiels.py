@@ -162,7 +162,7 @@ class Perimetre(unittest.TestCase):
             self.assertFalse(set(commande.call_args.kwargs["env"])-{"PATH","LANG","HOME"})
 
     def test_entretiens_limites_aux_exports_attendus(self):
-        for chemin in ("data/marches-a-relire.json", "public/donnees/pistes-scdl-2025.json",
+        for chemin in ("data/marches-a-relire.json", "data/actes-a-lire.json", "public/donnees/pistes-scdl-2025.json",
                        "public/donnees/contexte-ccas-2025.json", "public/donnees/sites-mairies/2A.json",
                        "public/donnees/sites-mairies/974.json", "public/donnees/population-65-plus.csv",
                        "public/donnees/population-65-plus-source.json", "public/donnees/population-65-plus.json",

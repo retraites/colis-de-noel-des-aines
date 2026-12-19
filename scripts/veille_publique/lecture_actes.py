@@ -1,8 +1,11 @@
-"""Repérage de liens municipaux sur une base HTTPS de l'annuaire DILA.
+"""Repérer, sur le site d'une mairie, les pages et les PDF qui peuvent parler des colis.
 
-L'appelant sélectionne les hôtes rattachés à une seule commune. Le lecteur
-n'ouvre ni formulaire ni PDF. Il ne restitue que des types fermés et des URL.
+Les bulletins municipaux racontent la plupart des distributions, souvent en
+janvier. Toutes les années comptent. L'appelant sélectionne les hôtes rattachés
+à une seule commune. Ce lecteur n'ouvre ni formulaire ni PDF. Il ne restitue
+que des types fermés et des URL.
 """
+from collections import defaultdict
 from contextlib import contextmanager
 import errno
 import fnmatch
@@ -26,15 +29,19 @@ from urllib.parse import quote, unquote, urljoin, urlsplit
 if __name__ == "__main__" and sys.flags.isolated:
     sys.path.insert(0, str(Path(__file__).resolve().parent))
 if __package__:
-    from . import controle_piece as piece
+    from . import controle_piece as piece, lecture_pdfs
 else:
     import controle_piece as piece
+    import lecture_pdfs
 
 
 AGENT = "Collectif-colis"
-DELAI = 26
-REQUETES = 5
-TYPES = ("colis", "pv", "registre")
+DELAI = 100
+REQUETES = 20
+PAGES = 9
+MEDIAS = 4
+COLIS_MAX, PDF_MAX = 8, 16
+TYPES = ("colis", "pdf")
 PLATEFORMES = (
     "intramuros.org", "lapagelocale.fr", "panneaupocket.com", "illiwap.com",
     "google.com", "google.fr", "facebook.com", "instagram.com", "x.com", "twitter.com",
@@ -54,28 +61,46 @@ INTERDIT = re.compile(
     r"trombinoscope|annuaire|organigramme|elus?|elections?|candidats?|personnel|etat-civil|recrutement|videos?)"
     r"(?![a-z0-9])|github_pat_|gh[pousr]_|[a-f0-9]{28}|[a-z0-9]{45}|"
     r"(?<!\d)(?:\+33[ .-]?(?:\(0\))?|0)[1-9](?:[ .-]?\d{2}){4}(?!\d)", re.I)
-COLIS = re.compile(r"\b(?:colis|paniers?|coffrets?|corbeilles?|ballotins?)\b")
-SENIORS = re.compile(r"\b(?:noel|fin d annee|aines?|seniors?|retraites?|personnes agees|gourmands?|ccas)\b")
-ACTE = re.compile(r"\b(?:deliberations?|delibs?|actes(?: administratifs)?|conseils? municipaux|"
-                  r"conseil municipal|conseil d administration|conseil du ccas|seances?|"
-                  r"proces verb(?:al|aux)|comptes? rendus?|pv(?:cm|ca)?|crcm|dccas|decisions du maire|"
-                  r"publicite des actes|recueil des actes|rapports? d activite|bilan du ccas|cm)\b")
-SOCIAL = re.compile(r"\b(?:ccas|centre communal d action sociale|action sociale|vie municipale|"
-                    r"vie democratique|vie du conseil|assemblees|ma mairie|la mairie|municipalite|solidarites?)\b")
-COMPTES = re.compile(
-    r"\b(?:c ?f ?u|comptes? financiers? uniques?|comptes? administratifs?|comptes? de gestion|"
-    r"grands? ?livres?|execution (?:du budget|budgetaire)|depenses? (?:reelles?|executees?|payees?|reglees?)|"
-    r"(?:listes?|etats?|bordereaux?) (?:des? )?mandats?)\b")
-FINANCES = re.compile(
-    r"\b(?:finances|budgets?|comptabilite|(?:documents?|informations?|donnees?|annexes?) "
-    r"(?:budgetaires?|financieres?|financiers?)|comptes? (?:de la commune|de la ville|communaux|municipaux))\b")
-PREVISION = re.compile(
-    r"\b(?:budgets? (?:primitifs?|previsionnels?|supplementaires?|initiaux?)|previsions?|"
-    r"orientations? budgetaires?|projets? de budget|debats? budgetaires?|dob|rob|bp)\b")
-BILAN = re.compile(r"\b(?:(?:rapports?|bilans?) (?:d |des? )?activites?|bilans? (?:financiers?|"
-                   r"municipaux|municipal|du ccas|de la commune|de la ville)|rapports? financiers?)\b")
+COLIS = re.compile(r"\b(?:colis|paniers?|coffrets?|corbeilles?|ballotins?|valisettes?|mallettes?)\b")
+SENIORS = re.compile(r"\b(?:noel|fin d annee|aines?|anciens|seniors?|retraites?|personnes agees|gourmands?|ccas)\b")
 CCAS = re.compile(r"\b(?:ccas|centre communal d action sociale)\b")
+# Rubriques à parcourir, puis noms usuels d'un bulletin. Un titre propre à la
+# commune est admis dans sa rubrique ou s'il date de l'hiver.
+BULLETINS = re.compile(
+    r"\b(?:bulletins?|magazines?|mag|gazettes?|kiosque|publications?|parutions?|echos?|"
+    r"journa(?:l|ux) (?:municipa(?:l|ux)|communa(?:l|ux)|d informations?|de la (?:ville|commune))|"
+    r"lettres? (?:d infos?|d informations?|municipales?|communales?|du maire)|"
+    r"(?:infos?|informations?|feuilles?|revues?) (?:municipales?|communales?))\b")
+TITRE = re.compile(
+    BULLETINS.pattern + r"|\b(?:journal|lemag|[a-z]+mag|infos?|lettre|flash|feuille|revue|bm|bmi?m?|trait d union|"
+    r"vivre|petite?|ptit|lien|edition|actu(?:alite)?s?|contact|municipal|communal)\b")
+NUMERO = re.compile(r"\bn(?:o|um|umero)? ?[0-9]{1,3}\b")
+POSTE = re.compile(r"\b(?:colissimo|poste|courrier)\b")
+AINES = re.compile(
+    r"\b(?:ccas|centre communal|action sociale|affaires sociales|solidarites?|social|aines?|seniors?|"
+    r"personnes agees|troisieme age|noel)\b")
+MENU = re.compile(
+    r"\b(?:(?:la |ma |votre )?(?:mairie|commune|municipalite)|vie (?:municipale|communale|pratique|locale)|"
+    r"documents?|archives?|documentation|telechargements?|mediatheque|communication|actualites?)\b")
+SEANCE = re.compile(
+    r"\b(?:deliberations?|delibs?|conseils? municipa(?:l|ux)|seances?|proces verb(?:al|aux)|"
+    r"comptes? rendus?|pv(?:cm)?|cr(?:cm)?|cm)\b")
+BILAN = re.compile(r"\b(?:rapports?|bilans?) (?:d |des? )?activites?\b")
+HORS_SUJET = re.compile(
+    r"\b(?:colissimo|courrier|poste|recrutement|menus?|cantine|restauration|arretes?|reglements?|formulaires?|"
+    r"plui?|zonage|enquete|permis|urbanisme|tarifs?|appels? d offres|marches? publics?|dicrim|conventions?|"
+    r"budgets?|comptes? (?:administratifs?|de gestion|financiers?)|cfu|cerfa|autorisations?|calendriers?|dechets|"
+    r"affiches?|devis|attestations?|ordre du jour|convocations?|statuts|assainissement|demande|dossier)\b")
 AN = re.compile(r"(?<!\d)(?:\d{4})?(20[0-9]{2})(?:\d{4})?(?!\d)")
+CHIFFRES = re.compile(r"(?<!\d)(?:(20[0-2]\d) ?(0[1-9]|1[0-2])(?: ?[0-3]\d)?|(?:[0-3]\d ?)?(0[1-9]|1[0-2]) ?(20[0-2]\d))(?!\d)")
+MOIS = {m: n for n, noms in enumerate((
+    "janvier janv jan", "fevrier fevr fev", "mars", "avril avr", "mai", "juin", "juillet juil", "aout",
+    "septembre sept", "octobre oct", "novembre nov", "decembre dec"), 1) for m in noms.split()}
+# Un bulletin de janvier raconte Noël, ceux des mois voisins l'annoncent ou y
+# reviennent. Le conseil décide plutôt du colis à l'automne. Zéro, mois inconnu.
+PARUTION = {1: 0, 12: 1, 2: 1, 0: 2, 3: 2, 11: 2, 4: 3, 10: 3}
+DECISION = {10: 0, 11: 0, 12: 0, 9: 1, 1: 1, 0: 2}
+PREMIER_NOEL = 2004
 
 
 def _net(texte):
@@ -95,7 +120,7 @@ def _url(lien):
     chemin = unicodedata.normalize("NFKC", unquote(u.path, errors="strict"))
     if ("//" in chemin or any(s.startswith(".") for s in chemin.split("/"))
             or any(unicodedata.category(c).startswith("C") for c in chemin)
-            or re.search(r"[^a-zA-Z0-9éèêëÉÈÊËàâäÀÂÄïîÏÎôöÔÖçÇùûüÙÛÜœŒ._ /~-]", chemin)
+            or re.search(r"[^a-zA-Z0-9éèêëÉÈÊËàâäÀÂÄïîÏÎôöÔÖçÇùûüÙÛÜœŒ._ /~°'’()+,&-]", chemin)
             or INTERDIT.search(piece._normaliser(lien.split("://")[1].split("/")[0] + chemin))):
         return None
     fin = chemin.rstrip("/").rsplit("/", 1)[-1]
@@ -111,8 +136,8 @@ def autorise(base, url):
     try:
         origine = _url(base)
         cible = _url(url)
-        return bool(origine and cible and cible.hostname == origine.hostname
-                    and ACCUEIL.fullmatch(origine.path or "/"))
+        return bool(origine and cible and ACCUEIL.fullmatch(origine.path or "/")
+                    and cible.hostname.removeprefix("www.") == origine.hostname.removeprefix("www."))
     except (ValueError, UnicodeError):
         return False
 
@@ -123,6 +148,8 @@ def _resoudre(base, depuis, brut):
         return None
     try:
         cible = urljoin(depuis, quote(brut.partition("#")[0], safe=":/%._~-"))
+        # D'anciens menus gardent des adresses HTTP sur un site servi en HTTPS.
+        cible = re.sub("^http://", "https://", cible)
         return cible if autorise(base, cible) else None
     except (UnicodeError, ValueError):
         return None
@@ -137,6 +164,7 @@ class _Liens(HTMLParser):
         self.liens = []
         self.lien = None
         self.texte = ""
+        self.corps = []
 
     def handle_starttag(self, tag, attrs):
         if tag in self.ignores:
@@ -148,7 +176,10 @@ class _Liens(HTMLParser):
         self.texte = ((a.get("title") or "") + " " + (a.get("aria-label") or ""))[:220]
 
     def handle_data(self, contenu):
-        if not self.bloc and self.lien and len(self.texte) < 280:
+        if self.bloc:
+            return
+        self.corps.append(contenu)
+        if self.lien and len(self.texte) < 280:
             self.texte += " " + contenu[:280]
 
     def handle_endtag(self, tag):
@@ -160,81 +191,78 @@ class _Liens(HTMLParser):
             self.lien = None
 
 
-def _classer(url, titre, contexte=False):
+def _periode(texte, depot=""):
+    """Noël dont un document daté peut parler et mois de cette date. Zéro s'ils sont inconnus."""
+    annees = sorted({int(a) for a in AN.findall(texte)})
+    mois = [MOIS[mot] for mot in texte.split() if mot in MOIS]
+    chiffres = CHIFFRES.search(texte)
+    if not annees and mois and depot:
+        annees = [int(depot[:4])]
+    if annees and mois:
+        m = min(mois, key=lambda n: PARUTION.get(n, 5))
+        an = annees[0] if m > 8 else annees[-1]
+    elif chiffres:
+        an, m = int(chiffres[1] or chiffres[4]), int(chiffres[2] or chiffres[3])
+    elif annees:
+        # « Hiver 2022-2023 » ou « Bulletin 2022 ». Le lecteur privé tranchera.
+        return annees[0], 12 if len(annees) == 2 or re.search(r"\b(?:hiver|noel)\b", texte) else 0
+    elif depot:
+        an, m = int(depot[:4]), int(depot[5:7])
+    else:
+        return 0, 0
+    return an - (m <= 8), m
+
+
+def _classer(url, titre, rubrique=False, date=""):
+    """Nature et rang d'un lien, le plus petit d'abord. None s'il ne peut pas servir."""
     brut = unquote(urlsplit(url).path)
-    chemin = _net(brut)
-    texte = _net(titre)
-    ensemble = chemin + " " + texte
-    pdf = url.lower().endswith(".pdf")
-    # Le millésime d'un fichier est plus utile que le mois du répertoire
-    # d'import, par exemple /uploads/2025/06/CFU-2024.pdf.
-    nom = _net(brut.rstrip("/").rsplit("/", 1)[-1])
-    libelle = re.sub(r"\b(cfu|bp)(?=20[0-9]{2}\b)", r"\1 ", nom + " " + texte)
-    dates = set(AN.findall(texte)) or set(AN.findall(nom)) or set(AN.findall(chemin))
-    if dates and not {"2025", "2026"}.intersection(dates):
+    chemin, titre = _net(brut), _net(titre)
+    texte = _net(brut.rstrip("/").rsplit("/", 1)[-1]).removesuffix(" pdf") + " " + titre
+    ensemble = chemin + " " + titre
+    depot = re.search(r"/(20[0-2][0-9])/(0[1-9]|1[0-2])/", brut)
+    noel, mois = _periode(texte, date or (depot[1] + "-" + depot[2] if depot else ""))
+    if noel and noel < PREMIER_NOEL - 1:
         return None
-    if re.search(r"\b(?:enfants|ecoles?|colissimo|courrier|poste|recrutement|elections?|trombinoscope|elus?|annuaire|videos?)\b", ensemble):
-        return None
-    colis = COLIS.search(ensemble) and SENIORS.search(ensemble)
-    acte = ACTE.search(ensemble)
-    social = SOCIAL.search(ensemble)
-    # L'intitulé de la pièce ou de la rubrique doit être explicite. La simple
-    # présence du répertoire /finances/ ne qualifie pas tous ses descendants.
-    compte = COMPTES.search(libelle)
-    finances = FINANCES.search(libelle)
-    prevision = PREVISION.search(libelle)
-    bilan = BILAN.search(libelle) or (re.search(r"\b(?:bilans?|rapports?)\b", libelle)
-                                      and (CCAS.search(ensemble) or FINANCES.search(chemin)))
-    if contexte == "finances" and "2026" in dates:
-        # Le lien « Bilan 2026 » n'est exploitable seul que sous une rubrique
-        # financière ou sociale, jamais depuis un menu sans contexte.
-        bilan = bilan or re.fullmatch(r"bilans? (?:annuels? )?2026(?: pdf)?", texte or nom)
-    if re.search(r"\b(?:budgets? (?:participatifs?|de poche)|payer|regler|(?:paiement|reglement) en ligne|"
-                 r"formulaires?|teleservices?|connexion|demande de subvention|mes factures|"
-                 r"espace (?:usager|personnel|famille))\b", libelle):
-        return None
-    # Les comptes de l'exercice sont souvent mis en ligne l'année suivante.
-    # Une rubrique budgétaire seule est une piste de navigation, pas une dépense.
-    financier = (compte or bilan or finances or prevision) and (not pdf or "2025" in dates or bilan)
-    if pdf and dates == {"2026"} and (compte or prevision) and not colis:
-        return None
-    # Pour 2026, préférer les bilans et les séances de début d'année.
-    if dates == {"2026"} and not bilan and not re.search(r"\b(?:bilan|rapport|retour|compte administratif)\b", ensemble):
-        debut = r"\b(?:janvier|fevrier|mars|avril|mai|juin|2026 0?[1-6]|0?[1-6] 2026)\b"
-        if (pdf or colis) and not re.search(debut, ensemble):
+    interet = PARUTION.get(mois, 5) if noel else 3
+    colis = COLIS.search(ensemble) and SENIORS.search(ensemble) and not POSTE.search(ensemble)
+    if not url.lower().endswith(".pdf"):
+        if colis:
+            return "colis", (-noel,)
+        if HORS_SUJET.search(texte):
             return None
-    date_seule = re.fullmatch(r"(?:[0-9]+ )?(?:janvier|fevrier|mars|avril|mai|juin|juillet|aout|"
-                              r"septembre|octobre|novembre|decembre|[0-9]+)(?: [0-9]+){0,2}", texte)
+        if BULLETINS.search(ensemble):
+            return "rubrique", (0, interet if rubrique else 0, -noel)
+        if rubrique and (noel or NUMERO.search(texte)):
+            return "rubrique", (1, interet, -noel)
+        return ("rubrique", (2,)) if AINES.search(texte) else ("rubrique", (3,)) if MENU.search(texte) else None
     if colis:
-        nature = "colis"
-    elif pdf and (acte or financier or contexte and date_seule and dates or social and dates):
-        nature = "pv"
-    elif not pdf and (acte or financier or social or contexte and date_seule and dates):
-        nature = "registre"
+        nature = 0
+    elif CCAS.search(texte) or BILAN.search(texte):
+        nature = 2
+    elif SEANCE.search(texte):
+        # Un village sans bulletin parle souvent du colis dans ses comptes rendus.
+        nature, interet = 4, DECISION.get(mois, 3)
+    elif HORS_SUJET.search(texte):
+        return None
+    elif TITRE.search(texte) or NUMERO.search(texte) or rubrique:
+        nature = 1
+    elif noel and (interet < 2 or MOIS.keys() & set(texte.split())):
+        # Un nom propre à la commune, daté d'un mois ou déposé en plein hiver.
+        nature = 3
     else:
         return None
-    rubrique = re.search(r"\b(?:deliberations?|documents?|archives?|actes|proces|comptes? rendus?)\b", ensemble)
-    priorite = 0 if "ccas" in ensemble else 1 if rubrique or finances else 2 if acte else 3
-    if re.search(r"\b(?:decembre|12 2025|2025 12)\b", ensemble):
-        saison = 0
-    elif re.search(r"\b(?:novembre|octobre|septembre|(?:09|10|11) 2025|2025 (?:09|10|11))\b", ensemble):
-        saison = 1
-    else:
-        saison = 2
-    # Les quatre places vont d'abord aux colis, puis aux comptes d'exécution
-    # et bilans. Un budget voté ne vaut pas preuve d'un montant effectivement payé.
-    niveau = 2
-    if compte:
-        niveau = 0
-    elif prevision:
-        niveau = 3
-    elif bilan:
-        niveau = 1
-    elif finances and pdf:
-        niveau = 3
-    rang = (TYPES.index(nature), niveau, 0 if "2025" in dates else 1 if "2026" in dates else 2,
-            priorite, saison, len(url), url)
-    return rang, nature
+    return "pdf", (nature, interet, noel)
+
+
+def _choisir(documents):
+    """Le meilleur document de chaque Noël d'abord, puis le deuxième de chacun."""
+    noels = defaultdict(list)
+    for url, (nature, interet, noel) in documents.items():
+        noels[noel].append((nature, interet, url))
+    ordre = [(tour, nature, interet, -noel, url) for noel, lignes in noels.items()
+             for tour, (nature, interet, url) in enumerate(sorted(lignes))]
+    return [ligne[-1] for ligne in sorted(ordre)][:PDF_MAX]
+
 
 class _Robots:
     """Groupes explicites prioritaires, règles les plus précises, jokers et délais."""
@@ -267,7 +295,7 @@ class _Robots:
                         delai = float(secondes) / int(nb)
                     else:
                         delai = float(valeur)
-                    if not 0 <= delai <= 4:
+                    if not 0 <= delai <= 10:
                         raise ValueError()
                     self.delai = max(self.delai, delai)
                     continue
@@ -282,7 +310,8 @@ class _Robots:
                                     re.compile(fnmatch.translate(motif))))
 
     def accepte(self, url):
-        chemin = unquote(urlsplit(url).path or "/", errors="strict")
+        u = urlsplit(url)
+        chemin = unquote((u.path or "/") + ("?" + u.query if u.query else ""), errors="strict")
         return max(((taille, oui) for taille, oui, regle in self.regles if regle.match(chemin)),
                    default=(-1, True))[1]
 
@@ -294,30 +323,38 @@ def _destination(hote):
     return min(adresses, key=lambda a: a[0] != socket.AF_INET)
 
 
-def _http(url, cible, contexte, robots=False):
+FORMATS = {
+    "robots": (("text/plain", "text/html"), 256 * 1024),
+    "page": (("text/html", "application/xhtml+xml"), 2 * 1024**2),
+    "liste": (("application/json",), 1024**2),
+}
+RENVOIS = (301, 302, 303, 307, 308)
+
+
+def _http(url, cible, contexte, genre="page"):
     """Une seule résolution par domaine. Aucun proxy, cookie, secret ou suivi implicite."""
     u = urlsplit(url)
+    types, plafond = FORMATS[genre]
     famille, _, _, _, adresse = cible
     with socket.socket(famille, socket.SOCK_STREAM) as tcp:
-        tcp.settimeout(4)
+        tcp.settimeout(6)
         tcp.connect(adresse)
         with contexte.wrap_socket(tcp, server_hostname=u.hostname) as tls:
-            accepte = "text/plain" if robots else "text/html, application/xhtml+xml"
-            tls.sendall((f"GET {u.path or '/'} HTTP/1.1\r\nHost: {u.hostname}\r\n"
-                         f"User-Agent: {AGENT}/1\r\nAccept: {accepte}\r\n"
+            chemin = (u.path or "/") + ("?" + u.query if u.query else "")
+            tls.sendall((f"GET {chemin} HTTP/1.1\r\nHost: {u.hostname}\r\n"
+                         f"User-Agent: {AGENT}/1\r\nAccept: {', '.join(types)}\r\n"
                          "Accept-Encoding: identity\r\nConnection: close\r\n\r\n").encode("ascii"))
             with http.client.HTTPResponse(tls) as rep:
                 rep.begin()
-                if rep.status in (301,302,303,307,308):
+                if rep.status in RENVOIS:
                     return rep.status, rep.getheader("Location", "")
                 if rep.status != 200:
                     return rep.status, ""
-                types = ("text/plain",) if robots else ("text/html", "application/xhtml+xml")
-                if (rep.headers.get_content_type() not in types or rep.getheader("Content-Encoding","identity") != "identity"
-                        or rep.getheader("Content-Disposition") or "Content-Type" not in rep.headers):
+                if rep.getheader("Content-Encoding", "identity") != "identity" or genre != "robots" and (
+                        rep.headers.get_content_type() not in types or rep.getheader("Content-Disposition")
+                        or "Content-Type" not in rep.headers):
                     raise ValueError()
                 taille = rep.getheader("Content-Length")
-                plafond = 256 * 1024 if robots else 2 * 1024**2
                 if taille is not None and (not re.fullmatch(r"[0-9]{1,9}",taille) or int(taille)>plafond):
                     raise ValueError()
                 brut = rep.read(plafond+1)
@@ -325,9 +362,44 @@ def _http(url, cible, contexte, robots=False):
                         or b"\x00" in brut or brut.lstrip().startswith(b"%PDF-")):
                     raise ValueError()
                 encodage = rep.headers.get_content_charset("utf-8")
-                if encodage not in {"utf-8","iso-8859-1","windows-1252","us-ascii"}:
+                if encodage not in {"utf-8","iso-8859-1","iso-8859-15","windows-1252","us-ascii"}:
                     raise ValueError()
-                return 200, brut.decode(encodage, "strict" if robots else "replace")
+                return 200, brut.decode(encodage, "replace")
+
+
+class _Visite:
+    """Requêtes successives vers un seul site, au rythme qu'il demande."""
+    def __init__(self, hote, cible, fin):
+        self.hote, self.cibles, self.fin = hote, {hote: cible}, fin
+        self.tls = ssl.create_default_context()
+        self.reste, self.politique = REQUETES, None
+
+    def possible(self):
+        return self.reste > 0 and time.monotonic() + (self.politique.delai if self.politique else 0) + 6 < self.fin
+
+    def demander(self, url, genre="page"):
+        self.reste -= 1
+        if self.politique:
+            time.sleep(self.politique.delai)
+        hote = urlsplit(url).hostname
+        if hote not in self.cibles:
+            self.cibles[hote] = _destination(hote)
+        return _http(url, self.cibles[hote], self.tls, genre)
+
+    def regles(self):
+        """Règles du site. Rend un état de refus, ou None si la visite peut continuer."""
+        for _ in range(2):
+            statut, texte = self.demander(f"https://{self.hote}/robots.txt", "robots")
+            suite = urlsplit(texte).hostname if statut in RENVOIS else None
+            if not suite or suite == self.hote or suite.removeprefix("www.") != self.hote.removeprefix("www."):
+                break
+            self.hote = suite
+        if statut not in (200, 404, 410):
+            return "robots" if statut in (401,403) else "indisponible"
+        try:
+            self.politique = _Robots(texte if statut==200 else "")
+        except (ValueError, ArithmeticError):
+            return "robots"
 
 
 def _vide(etat="indisponible"):
@@ -381,96 +453,98 @@ def _verrou_ip(verrous, cible):
         os.close(fd)
 
 
-def _visiter(base, verrous=None, identite=None):
+def _visiter(base, verrous=None):
     if not autorise(base, base):
         return _vide()
-    fin = time.monotonic() + DELAI - 2
     origine = urlsplit(base)
     cible = _destination(origine.hostname)
     with _verrou_ip(verrous, cible) as disponible:
         if not disponible:
             return _vide("differe")
-        return _parcourir(base, origine, cible, fin, identite)
+        visite = _Visite(origine.hostname, cible, time.monotonic() + DELAI - 4)
+        refus = visite.regles()
+        if refus:
+            return _vide(refus)
+        accueil = f"https://{visite.hote}{origine.path or '/'}"
+        if not visite.politique.accepte(accueil):
+            return _vide("robots")
+        return _parcourir(base, accueil, visite)
 
 
-def _parcourir(base, origine, cible, fin, identite=None):
-    contexte = ssl.create_default_context()
-    statut, texte = _http(f"https://{origine.hostname}/robots.txt", cible, contexte, True)
-    if statut not in (200, 404, 410):
-        return _vide("robots" if statut in (401,403) else "indisponible")
-    try:
-        politique = _Robots(texte if statut==200 else "")
-    except (ValueError, ArithmeticError):
-        return _vide("robots")
-    if not politique.accepte(base):
-        return _vide("robots")
+def _medias(base, visite, noter):
+    """PDF publiés par un site WordPress : les plus récents, puis les bulletins et les colis."""
+    adresse = (f"https://{visite.hote}/wp-json/wp/v2/media?media_type=application&mime_type=application/pdf"
+               "&per_page=100&_fields=source_url,title,date&")
+    pages = [f"page={n}" for n in range(1, MEDIAS + 1)]
+    for suite in pages + ["search=" + mot for mot in ("bulletin", "magazine", "colis")]:
+        if not visite.possible() or not visite.politique.accepte(adresse + suite):
+            return
+        try:
+            statut, corps = visite.demander(adresse + suite, "liste")
+            lignes = json.loads(corps) if statut == 200 else []
+            for ligne in lignes:
+                date = re.match(r"20[0-9]{2}-(?:0[1-9]|1[0-2])", str(ligne["date"]))
+                noter(_resoudre(base, f"https://{visite.hote}/", str(ligne["source_url"])),
+                      str(ligne["title"]["rendered"]), False, date[0] if date else "")
+        except (ValueError, KeyError, TypeError, OSError, http.client.HTTPException):
+            return
+        if suite in pages and len(lignes) < 100:
+            # Toute la médiathèque a été vue, une recherche n'ajouterait rien.
+            return
 
-    accueil = base if origine.path else base + "/"
-    attente = {accueil: (0,)}
-    trouves, visites = {}, set()
-    finances = set()
-    pages, reste = 0, REQUETES - 1
-    while attente and reste and pages < 4:
-        if pages and time.monotonic() + politique.delai + 4 >= fin:
-            break
+
+def _parcourir(base, accueil, visite):
+    attente, rubriques = {accueil: (-2,)}, set()
+    pages, documents, visites = {}, {}, set()
+    lues = 0
+
+    def noter(url, titre, rubrique, date=""):
+        if not url or url in visites or not visite.politique.accepte(url):
+            return
+        nature, rang = _classer(url, titre, rubrique, date) or (None, None)
+        trouves = {"colis": pages, "pdf": documents, "rubrique": attente}.get(nature)
+        if trouves is not None and (url not in trouves or rang < trouves[url]):
+            trouves[url] = rang
+            if nature == "rubrique" and rang[0] < 2:
+                rubriques.add(url)
+
+    while attente and lues < PAGES and visite.possible():
         actuel = min(attente, key=attente.get)
         attente.pop(actuel)
-        if actuel in visites or not politique.accepte(actuel) or actuel.lower().endswith(".pdf"):
+        if actuel in visites:
             continue
         visites.add(actuel)
-        reste -= 1
-        time.sleep(politique.delai)
         try:
-            statut, corps = _http(actuel, cible, contexte)
-            if statut in (301,302,303,307,308):
+            statut, corps = visite.demander(actuel)
+            if statut in RENVOIS:
                 suite = _resoudre(base, actuel, corps)
-                if suite and suite not in visites and not suite.lower().endswith(".pdf") and politique.accepte(suite):
+                if suite and suite not in visites and not suite.lower().endswith(".pdf") and visite.politique.accepte(suite):
                     attente[suite] = (-1,)
-                if actuel != accueil:
-                    trouves.pop(actuel, None)
+                    if actuel in rubriques:
+                        rubriques.add(suite)
                 continue
             if statut != 200:
-                trouves.pop(actuel, None)
                 continue
-            if not pages and identite is not None:
-                if __package__:
-                    from .identite_mairie import correspond
-                else:
-                    from identite_mairie import correspond
-                if not correspond(corps, *identite):
-                    return _vide("a_confirmer")
             lecteur = _Liens()
             lecteur.feed(corps)
             lecteur.close()
         except (ValueError, OSError, http.client.HTTPException):
-            trouves.pop(actuel, None)
             continue
-        pages += 1
-        chemin = _net(unquote(urlsplit(actuel).path))
-        rubrique = "finances" if actuel in finances else bool(ACTE.search(chemin))
+        lues += 1
+        # Une page du CCAS ou des aînés décrit parfois le colis sans l'annoncer dans son titre.
+        if actuel not in rubriques and lues > 1 and lecture_pdfs.parle_du_colis(" ".join(lecteur.corps)):
+            pages.setdefault(actuel, (0,))
         for href, titre in lecteur.liens:
-            url = _resoudre(base, actuel, href)
-            if not url or url in visites or not politique.accepte(url):
-                continue
-            valeur = _classer(url, titre, rubrique)
-            if valeur is None:
-                continue
-            rang, nature = valeur
-            if url not in trouves or rang < trouves[url][0]:
-                trouves[url] = rang, nature
-                if not url.lower().endswith(".pdf"):
-                    attente[url] = rang
-                    libelle = _net(unquote(urlsplit(url).path) + " " + titre)
-                    if FINANCES.search(libelle) or COMPTES.search(libelle) or CCAS.search(libelle):
-                        finances.add(url)
-    if not pages:
+            noter(_resoudre(base, actuel, href), titre, actuel in rubriques)
+        if lues == 1 and "/wp-content/" in corps:
+            _medias(base, visite, noter)
+    if not lues:
         return _vide()
-    liens = [(nature, url) for url, (_, nature) in sorted(trouves.items(), key=lambda item:item[1][0])
-             if politique.accepte(url)]
-    return {"etat":"lu", "liens":liens[:4]}
+    liens = [("colis", u) for u in sorted(pages, key=pages.get)][:COLIS_MAX]
+    return {"etat":"lu", "liens":liens + [("pdf", u) for u in _choisir(documents)], "delai":visite.politique.delai}
 
 
-def lire(url, verrous=None, identite=None):
+def lire(url, verrous=None):
     """Bornes par domaine, y compris DNS, TLS et serveurs qui répondent au compte-gouttes."""
     if not autorise(url,url):
         return _vide()
@@ -482,24 +556,25 @@ def lire(url, verrous=None, identite=None):
         if verrous is not None:
             commande.append(str(Path(verrous).absolute()))
         enfant = subprocess.run(
-            commande, input=(url if identite is None else json.dumps([url, identite], ensure_ascii=True)).encode("ascii"),
+            commande, input=url.encode("ascii"),
             stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, env=environnement, cwd="/",
             timeout=DELAI, check=False, shell=False)
-        if enfant.returncode or len(enfant.stdout)>8192:
+        if enfant.returncode or len(enfant.stdout)>32768:
             return _vide()
         valeurs = json.loads(enfant.stdout)
         etat = valeurs["etat"]
         if etat == "differe" and verrous is not None:
             return _vide("differe")
-        if etat not in ("robots","indisponible","lu","a_confirmer") or type(valeurs["liens"]) is not list:
+        if etat not in ("robots","indisponible","lu") or type(valeurs["liens"]) is not list:
             return _vide()
         if etat != "lu":
             return _vide(etat)
         liens = []
-        for nature, lien in valeurs["liens"][:4]:
+        for nature, lien in valeurs["liens"][:COLIS_MAX + PDF_MAX]:
             if nature in TYPES and autorise(url,lien) and lien not in {l for _,l in liens}:
                 liens.append((nature,lien))
-        return {"etat":etat, "liens":liens}
+        # Le rythme demandé par le site vaut aussi pour la lecture de ses PDF.
+        return {"etat":etat, "liens":liens, "delai":min(10.0, max(1.0, float(valeurs["delai"])))}
     except (ValueError, KeyError, TypeError, OSError, subprocess.TimeoutExpired):
         return _vide()
 
@@ -508,14 +583,13 @@ if __name__ == "__main__":
     try:
         if sys.platform.startswith("linux"):
             import resource
-            for limite, valeur in ((resource.RLIMIT_AS, 256*1024**2), (resource.RLIMIT_CPU, 6),
+            for limite, valeur in ((resource.RLIMIT_AS, 384*1024**2), (resource.RLIMIT_CPU, 15),
                                    (resource.RLIMIT_CORE, 0), (resource.RLIMIT_FSIZE, 0)):
                 resource.setrlimit(limite, (valeur, valeur))
-        brut = sys.stdin.buffer.read(4096).decode("ascii")
-        entree, identite = json.loads(brut) if brut.startswith("[") else (brut, None)
+        entree = sys.stdin.buffer.read(4096).decode("ascii")
         if len(sys.argv) > 2:
             raise ValueError()
         verrous = sys.argv[1] if len(sys.argv) == 2 else None
-        sys.stdout.buffer.write(json.dumps(_visiter(entree, verrous, identite)).encode("ascii"))
+        sys.stdout.buffer.write(json.dumps(_visiter(entree, verrous)).encode("ascii"))
     except Exception:
         sys.exit(1)

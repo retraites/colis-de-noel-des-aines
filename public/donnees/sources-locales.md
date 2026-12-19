@@ -1,4 +1,4 @@
-# Délibérations locales et comptes des CCAS pour Noël 2025
+# Délibérations locales et comptes des CCAS
 
 Deux ressources aident à chercher les justificatifs. Aucune ne crédite automatiquement une commune d’une distribution ou d’un paiement.
 
@@ -8,7 +8,7 @@ Les [pistes SCDL](pistes-scdl-2025.json) proviennent du [catalogue national au s
 
 La couverture reste très inégale. Les [délibérations des organismes adhérents de Mégalis Bretagne](https://www.data.gouv.fr/datasets/60645c94e2bfd21cdc16c0be) fournissent l’essentiel des pistes. En Centre-Val de Loire, le [fichier régional du GIP RECIA](https://www.data.gouv.fr/datasets/deliberations-des-organismes-adherents-du-gip-recia) disponible pour 2025 lors du relevé de décembre 2026 date du 27 août 2025. Les décisions ultérieures de l’année peuvent manquer. Une délibération de juin consacrée au repas des aînés et à la distribution de colis au Malesherbois est une piste mixte. L’objet seul n’établit aucun rattachement à Noël.
 
-Le traitement examine l’objet des actes selon les [champs du SCDL](https://schema.data.gouv.fr/scdl/deliberations/). Il recherche une mention de Noël, de la fin de l’année ou des aînés à proximité d’un colis ou d’un cadeau pertinent. Une délibération prise en 2025 peut concerner un autre Noël. Les actes de 2026 doivent mentionner explicitement 2025. Les objets citant une autre année sans mention de 2025 sont écartés. La lecture de la pièce reste indispensable dans tous les cas.
+Le traitement examine l’objet des actes selon les [champs du SCDL](https://schema.data.gouv.fr/scdl/deliberations/). Il recherche une mention de Noël, de la fin de l’année ou des aînés à proximité d’un colis ou d’un cadeau pertinent. L’acte est rattaché au Noël cité dans son objet, sinon à celui de l’année de la séance. Les PDF de Mégalis que le registre ne cite pas encore rejoignent la [liste des actes à lire](https://github.com/retraites/colis-de-noel-des-aines/blob/main/data/actes-a-lire.json), toutes années confondues. Les pistes SCDL ne conservent que Noël 2025, seul exercice ouvert aux paiements. La lecture de la pièce reste indispensable dans tous les cas.
 
 Chaque piste contient son identifiant stable, le code INSEE, la date de l’acte, la campagne recherchée, le type d’organisme émetteur et des indices lexicaux. L’indice `perimetreMixte` avertit que l’objet mentionne aussi une autre prestation. Ne pas attribuer aux colis un total qui comprendrait des repas, bons ou chèques.
 

@@ -1,4 +1,4 @@
-name: Actualiser les sources nationales de Noël 2025
+name: Actualiser les sources nationales
 on:
   schedule:
     - cron: '17 3 * * *'
@@ -66,7 +66,7 @@ jobs:
           test "$(git show -s --format=%P "$head")" = "$GITHUB_SHA"
           n=$(gh pr list --state open --base main --head "$branch" --json number --jq '.[0].number // empty')
           if [ -z "$n" ]; then
-            n=$(gh api --method POST "repos/$GITHUB_REPOSITORY/pulls" -f base=main -f head="$branch" -f title="Actualiser les sources nationales pour Noël 2025" -f body="Données institutionnelles et pistes pour la relecture. Aucune campagne, remise ou dépense ajoutée par cet import." -q .number)
+            n=$(gh api --method POST "repos/$GITHUB_REPOSITORY/pulls" -f base=main -f head="$branch" -f title="Actualiser les sources nationales" -f body="Données institutionnelles et pistes pour la relecture. Aucune campagne, remise ou dépense ajoutée par cet import." -q .number)
           fi
           # GitHub calcule la possibilité de fusion en arrière-plan.
           # Si la PR ou la base change, un prochain passage doit reprendre les tests.

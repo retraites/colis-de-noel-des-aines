@@ -1,8 +1,9 @@
-"""Import national pour la seule recherche documentaire de Noël 2025."""
+"""Import national des comptes des CCAS et des délibérations sur les colis de Noël."""
 import argparse
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 import csv
+from datetime import date as Jour
 from decimal import Decimal
 import hashlib
 import json
@@ -24,7 +25,9 @@ RACINE = Path(__file__).resolve().parents[1]
 PUBLIC = RACINE / "public" / "donnees"
 ACTES = PUBLIC / "pistes-scdl-2025.json"
 COMPTES = PUBLIC / "contexte-ccas-2025.json"
-AN = 2025
+# Actes de toutes les années à lire. La liste ne fait que s'allonger.
+RELEVE = RACINE / "data" / "actes-a-lire.json"
+AN = 2025  # exercice des comptes et des paiements
 BANATIC = ("https://static.data.gouv.fr/resources/base-nationale-sur-les-intercommunalites/"
            "20250312-083024/correspondance-code-commune-siren.csv")
 AGREGAT = "Achats et charges externes"
@@ -54,11 +57,11 @@ HOTES = {
 LIMITE = 58 * 1024**2
 CODE = re.compile(r"(?:[0-9]{2}|2[AB])[0-9]{3}")
 PIECE = re.compile(r"https://data\.megalis\.bretagne\.bzh/OpenData/([0-9]{9})/Deliberation/"
-                   r"(?:2025|2026)/[0-9]{1,10}/[a-f0-9]{64}\.pdf")
+                   r"20[0-9]{2}/[0-9]{1,10}/[a-f0-9]{64}\.pdf")
 RECIA = "6613f3093bc928f205e87a83"
 PDF_RECIA = re.compile(r"https://publication-actes\.fr/OpenData/([0-9]{9})/Deliberation/"
-                       r"(?:2025|2026)/[0-9]{1,10}/[a-f0-9]{64}\.pdf")
-SCHEMA = "scdl-noel-2025-v3"
+                       r"20[0-9]{2}/[0-9]{1,10}/[a-f0-9]{64}\.pdf")
+SCHEMA = "scdl-noel-v4"
 
 
 def brut(d):
@@ -207,7 +210,17 @@ def catalogue():
     return fichiers, requetes
 
 
-def indices(titre, annee):
+def noel_vise(titre, annee):
+    """Noël d'un acte : l'année citée dans son objet, sinon celle de la séance."""
+    cites = {int(a) for a in re.findall(r"\b20[0-9]{2}\b", scdl.normaliser(titre[:1600]))}
+    if AN in cites and annee in (AN, AN + 1):
+        return AN
+    if annee in cites or not cites:
+        return annee
+    return max((a for a in cites if a < annee), default=None)
+
+
+def indices(titre, noel):
     texte = scdl.normaliser(titre[:1600])
     if re.search(r"\b(?:paques|printemps|personnel|agents|enfants|scolaires?|11 novembre)\b", texte):
         return []
@@ -216,10 +229,7 @@ def indices(titre, annee):
     mixte = re.search(r"\b(?:repas|banquet|bons? d achat|cheques? cadeaux?|gouter)\b", texte)
     if not scdl.piste(titre) and not (mixte and scdl.SUPPORT.search(texte) and len(texte) <= 180):
         return []
-    if not (fete or ages) or annee not in (2025, 2026):
-        return []
-    annees = set(re.findall(r"\b20[0-9]{2}\b", texte))
-    if (annee != AN or annees) and "2025" not in annees:
+    if not (fete or ages) or not noel:
         return []
     return [k for k, condition in (
         ("colis", scdl.SUPPORT.search(texte)), ("noel", fete), ("aines", ages),
@@ -227,7 +237,7 @@ def indices(titre, annee):
         ("achat", re.search(r"\b(?:prix|prestataire|marche|cout|attribution|achat|commande|fourniture)\b", texte)),
         ("bilan", re.search(r"\b(?:bilan|execution|paiement|facture|depenses?)\b", texte)),
         ("perimetreMixte", mixte),
-        ("anneeExplicite", "2025" in annees),
+        ("anneeExplicite", re.search(rf"\b{noel}\b", texte)),
     ) if condition]
 
 
@@ -257,7 +267,8 @@ def extraire(data, jeu, rattachements, siren_jeu=None):
         identifiant = (ligne.get(numero) or "").strip()
         if not jour and re.match(r"^2025[./_-][0-9]", identifiant):
             stats["anneeIdentifiant"] += 1
-        elif not jour or jour[:4] not in ("2025", "2026"):
+        elif not jour or not AN <= int(jour[:4]) <= Jour.today().year:
+            # Les séances antérieures viennent du relevé historique.
             continue
         stats["periode"] += 1
         siren = re.sub(r"\s+", "", ligne.get(org) or "")
@@ -277,7 +288,8 @@ def extraire(data, jeu, rattachements, siren_jeu=None):
         code, entite = rattachements[siren[:9]]
         stats["rattachees"] += 1
         titre = ligne.get(objet) or ""
-        signaux = indices(titre, int(jour[:4]) if jour else AN)
+        noel = noel_vise(titre, int(jour[:4]) if jour else AN)
+        signaux = indices(titre, noel)
         if not signaux:
             continue
         if not jour:
@@ -288,7 +300,7 @@ def extraire(data, jeu, rattachements, siren_jeu=None):
         piece = ((ligne.get(doc) or "").split("|")[0]).strip()
         lien = PDF_RECIA.fullmatch(piece) if jeu == RECIA else PIECE.fullmatch(piece)
         url = piece if lien and lien[1] == siren[:9] else source
-        pistes.append(dict(id=ident, code=code, annee=AN, date=jour, organisme=entite,
+        pistes.append(dict(id=ident, code=code, annee=noel, date=jour, organisme=entite,
                            indices=signaux, url=url, source=source))
     return {"etat": "lu", **stats}, pistes
 
@@ -354,9 +366,12 @@ def importer(fichiers, rattachements, historique, force=False):
                 else:
                     vus[p["id"]] = p
             data.append(info)
-    principaux = [r for r in data if r["jeu"] == scdl.MEGALIS]
-    verifier(principaux and all((r["etat"] == "lu" or r.get("reemploi") == "indisponibiliteTemporaire")
-                               and r.get("rattachees", 0) > 10000 for r in principaux))
+    # L'export d'une année qui commence est court. Un export déjà relevé en
+    # entier ne peut en revanche ni disparaître ni fondre.
+    complets = {r["id"] for r in data if r["jeu"] == scdl.MEGALIS and r.get("rattachees", 0) > 10000
+                and (r["etat"] == "lu" or r.get("reemploi") == "indisponibiliteTemporaire")}
+    verifier(complets and complets >= {i for i, r in precedents.items() if r.get("jeu") == scdl.MEGALIS
+                                       and r.get("rattachees", 0) > 10000})
     return dict(version=1, annee=AN, ressources=data, pistes=sorted(vus.values(), key=lambda p: (p["code"], p["id"])),
                 usage="Pistes lexicales sans valeur de preuve. Vérifier la campagne, les bénéficiaires et le document.")
 
@@ -388,6 +403,30 @@ def archiver(actes, precedent, dossier=RACINE / "data", public=PUBLIC):
     actes["archivesValidees"] = [archive[url] for url in sorted(archive)]
 
 
+def completer(releve, pistes, campagnes):
+    """Ajouter à la liste de lecture les actes que le registre ne cite pas encore."""
+    connus = {a["url"] for a in releve} | {s["url"].partition("#")[0] for c in campagnes for s in c["sources"]}
+    suite = list(releve)
+    for p in sorted(pistes, key=lambda p: (p["date"] or "", p["id"])):
+        if p["date"] and PIECE.fullmatch(p["url"]) and p["url"] not in connus:
+            connus.add(p["url"])
+            # L'objet de l'acte peut nommer quelqu'un. Il n'est pas repris.
+            suite.append(dict(code=p["code"], year=p["annee"], organisme=p["organisme"].upper(),
+                              titre="Délibération sur les colis de Noël ou des aînés",
+                              url=p["url"], date=p["date"], numero=""))
+    return suite
+
+
+def verifier_releve(avant, apres):
+    """Seuls des ajouts à la fin sont admis, sous une forme qui ne reprend aucun texte libre."""
+    verifier(apres[:len(avant)] == avant and len({a["url"] for a in apres}) == len(apres))
+    for a in apres[len(avant):]:
+        piste = dict(a, annee=a["year"], id="")
+        verifier(CODE.fullmatch(a["code"]) and type(a["year"]) is int and scdl.date_iso(a["date"]) == a["date"]
+                 and 0 <= int(a["date"][:4]) - a["year"] <= 20 and a["organisme"] in ("COMMUNE", "CCAS")
+                 and completer([], [piste], []) == [a])
+
+
 def run(ancien=None, complet=False, actes_seuls=False):
     csv.field_size_limit(8 * 1024**2)
     codes = communes()
@@ -413,15 +452,22 @@ def run(ancien=None, complet=False, actes_seuls=False):
     archiver(actes, historique)
     actes["catalogues"] = requetes
     actes["referentiels"] = [dict(url=url, sha256=sha(b)) for url, b in ((BANATIC, banatic), (DILA, dila))]
-    for fichier, rapport in ((ACTES, actes), (COMPTES, contexte)):
+    releve = json.loads(RELEVE.read_bytes())
+    suite = completer(releve, actes["pistes"], json.loads((PUBLIC / "campagnes.json").read_bytes()))
+    # L'index public ne sert qu'aux paiements. Il garde le seul exercice des comptes.
+    actes["pistes"] = [p for p in actes["pistes"] if p["annee"] == AN]
+    sorties = {ACTES: brut(actes), COMPTES: brut(contexte),
+               RELEVE: json.dumps(suite, ensure_ascii=False, separators=(",", ":")).encode()}
+    for fichier, contenu in sorties.items():
         if actes_seuls and fichier == COMPTES:
             continue
-        contenu = brut(rapport) + b"\n"
+        contenu += b"\n"
         if not fichier.exists() or fichier.read_bytes() != contenu:
             copie = fichier.with_suffix(".json.tmp")
             copie.write_bytes(contenu)
             copie.replace(fichier)
-    print(len(actes["pistes"]), "pistes, états des CSV", dict(Counter(x["etat"] for x in actes["ressources"])))
+    print(len(suite) - len(releve), "actes ajoutés à la lecture, états des CSV",
+          dict(Counter(x["etat"] for x in actes["ressources"])))
     print(len(contexte["communes"]), "CCAS avec un agrégat annuel unique, hors dépenses de colis")
 
 

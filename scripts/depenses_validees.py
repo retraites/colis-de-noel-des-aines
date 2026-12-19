@@ -20,6 +20,10 @@ LIMITE = 8192
 MEGALIS = re.compile(r"https://data\.megalis\.bretagne\.bzh/OpenData/([0-9]{9})/Deliberation/"
                      r"(2025|2026)/[1-9][0-9]{0,9}/[a-f0-9]{64}\.pdf")
 JEU_MEGALIS = "https://www.data.gouv.fr/datasets/60645c94e2bfd21cdc16c0be"
+ACTE = re.compile(r"https://data\.megalis\.bretagne\.bzh/OpenData/([0-9]{9})/Deliberation/"
+                  r"(20[0-9]{2})/[1-9][0-9]{0,9}/[a-f0-9]{64}\.pdf")
+# Même motif que le relais des constats.
+TELEPHONE = re.compile(r"(?:^|[^0-9])(?:\+33\s?(?:\(0\))?|0)[1-9](?:[ .-]?[0-9]{2}){4}(?![0-9])")
 
 
 class Refus(ValueError):
@@ -168,6 +172,32 @@ def megalis(source, code, annee, organisme, public=PUBLIC):
     comptes = json.loads(centres.read_bytes(), object_pairs_hook=_objet)
     return (comptes.get("annee") == 2025 and
             [c["siren"] for c in comptes["communes"] if c.get("code") == code] == [m[1]])
+
+
+def organisme_acte(source):
+    """Émetteur d'un acte publié, d'après son SIREN : 26 pour un CCAS, sinon la commune."""
+    m = ACTE.fullmatch(source) if isinstance(source, str) else None
+    return None if not m else "ccas" if m[1].startswith("26") else "commune"
+
+
+def acte(source, code, annee, organisme, public=PUBLIC):
+    """Délibération relevée par le registre, pour tous les Noëls.
+
+    Elle peut étayer une campagne après lecture. Elle n'est jamais admise
+    comme justificatif de paiement.
+    """
+    emetteur = organisme_acte(source)
+    if emetteur is None or emetteur != organisme or not _code_valide(code) or type(annee) is not int:
+        return False
+    # Hors 2025 et 2026, le relais prend certaines empreintes pour un numéro
+    # de téléphone. Une seule adresse refusée bloquerait tout le lot.
+    if not re.search(r"/Deliberation/202[56]/", source) and TELEPHONE.search(source):
+        return False
+    chemin = Path(public).parents[1] / "data" / "actes-a-lire.json"
+    if not chemin.is_file() or chemin.is_symlink():
+        return False
+    return any(a.get("url") == source and a.get("code") == code and a.get("year") == annee
+               for a in json.loads(chemin.read_bytes(), object_pairs_hook=_objet))
 
 
 def valider_source(source, code, campagnes, public=PUBLIC, page=None, *, annee=None, organisme=None):

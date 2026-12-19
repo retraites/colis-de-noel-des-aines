@@ -14,7 +14,7 @@ from functools import lru_cache
 from pathlib import Path
 from urllib.parse import parse_qs, urlencode, urlsplit
 
-from liens_publics import RESEAUX, adresse_publique, cle_url, domaine, publication
+from liens_publics import RESEAUX, adresse_publique, cle_url, domaine, publication, reservee
 from presse import AGENT, PUBLIC, lire, piste_article, politique, sauvegarder
 from verrou import reserver_sortie
 
@@ -159,7 +159,7 @@ def sources_citations(pistes):
             sources.setdefault(p["reference"], p["titre"])
         if p["canal"] in ("presse", "publication-municipale"):
             sources[p["url"]] = p["titre"]
-    return sources
+    return {url: titre for url, titre in sources.items() if not reservee(url)}
 
 
 def citations(url, titre):
@@ -223,8 +223,9 @@ def mastodon(url):
             continue
         indice = piste_article(adresse, None, {}, extrait=contenu)
         if indice:
+            # Ne pas recopier le nom du compte, souvent celui d'un particulier.
             resultats.append({"plateforme": "mastodon", "url": adresse, "date": date,
-                              "editeur": r["account"]["acct"], "titre": "Publication publique sur les colis ou paniers · " + r["account"]["acct"],
+                              "editeur": "Auteur à vérifier", "titre": "Publication publique sur les colis ou paniers",
                               "lecture": "publication", "signalExtrait": indice["signalExtrait"]})
     return resultats, len(donnees)
 

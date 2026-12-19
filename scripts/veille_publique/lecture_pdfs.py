@@ -1,4 +1,4 @@
-"""Repérer les pages à relire parmi les pièces publiques de 2025.
+"""Repérer les pages à relire parmi les pièces publiques.
 
 Nécessite poppler-utils, tesseract-ocr et tesseract-ocr-fra. À lancer dans
 une étape sans secrets. Aucun texte lu n'est consigné, même en cas d'erreur.
@@ -45,9 +45,11 @@ DELAI = 45
 ENV = {**piece.ENV, "OMP_THREAD_LIMIT": "1", "OMP_NUM_THREADS": "1"}
 STATUTS = ("indice", "texte", "ocr", "illisible", "indisponible")
 MOTS = {
-    "colis": r"colis|paniers?|coffrets?|corbeilles?|ballotins?|valisettes?",
+    "colis": r"colis|paniers?|coffrets?|corbeilles?|ballotins?|valisettes?|mallettes?|cabas"
+             r"|(?:sacs?|boites?|pochettes?|cadeaux?) (?:garnie?s?|gourmande?s?|de (?:noel|chocolats?|friandises|douceurs))",
     "Noël": r"noel|fin d[' ]annee|fetes de fin d[' ]annee",
-    "aînés": r"aines?|seniors?|retraites?|anciens|personnes agees|troisieme age",
+    "aînés": r"aine(?:e|s|es)?|seniors?|retraites?|anciens|personnes? agees?|(?:troisieme|3e|3eme) age|octogenaires?"
+             r"|(?:plus de|a partir de|des|au moins|ages? de) [6-9][0-9] ans|[6-9][0-9] ans (?:et|ou) plus",
     "dépense": r"depenses?|depensees?|couts?|montants?",
     "paiement": r"paiements?|payees?|payes?|reglees?|regles?|acquittees?|acquittes?",
     "facture": r"factures?",
@@ -112,10 +114,22 @@ def _bonus_paiement(texte):
     return 0
 
 
+def _plat(texte):
+    texte = piece._normaliser(texte)
+    return " ".join(re.sub(r"(?<=[a-z])-\s*\n\s*(?=[a-z])", "", texte).split())
+
+
+def parle_du_colis(texte):
+    """Un colis, les aînés et Noël dans un même passage. L'année et le niveau s'établissent ailleurs."""
+    texte = _plat(texte)
+    return any(LEXIQUE["aînés"].search(texte, max(0, c.start() - 400), c.end() + 400)
+               and LEXIQUE["Noël"].search(texte, max(0, c.start() - 830), c.end() + 410)
+               for c in LEXIQUE["colis"].finditer(texte))
+
+
 def _evaluer(texte):
     """Privilégier les mentions réunies sur une page, sans extraire de sommes."""
-    texte = piece._normaliser(texte[:65536])
-    texte = " ".join(re.sub(r"(?<=[a-z])-\s*\n\s*(?=[a-z])", "", texte).split())
+    texte = _plat(texte[:65536])
     indices = [mot for mot, motif in LEXIQUE.items() if motif.search(texte)]
     saison, public = "Noël" in indices, "aînés" in indices
     finances = len(FINANCES.intersection(indices))
@@ -172,9 +186,9 @@ def _pages_ocr(pages, citations=()):
     return debut + [pages[round(i * (len(pages) - 1) / (places - 1))] for i in range(places)]
 
 
-def _texte(pdf, debut, fin):
-    return _outil(["/usr/bin/pdftotext", "-layout", "-f", str(debut), "-l", str(fin),
-                   "-enc", "UTF-8", "-", "-"], pdf, 7)
+def _texte(pdf, debut, fin, colonnes=True, secondes=7):
+    return _outil(["/usr/bin/pdftotext", *(["-layout"] if colonnes else []), "-f", str(debut), "-l", str(fin),
+                   "-enc", "UTF-8", "-", "-"], pdf, secondes)
 
 
 def _analyser(pdf, limite, citations=()):
@@ -221,7 +235,24 @@ def _analyser(pdf, limite, citations=()):
     return resultat
 
 
-def _isole():
+def _reperer(pdf):
+    """Première page qui parle du colis, zéro si aucune. Les images numérisées ne sont pas lues ici."""
+    # L'ordre de lecture garde entières les colonnes d'un bulletin. La mise en
+    # page rattrape ensuite un titre ou un encadré séparé de son article.
+    for colonnes in (False, True):
+        brut = _texte(pdf, 1, MAX_PAGES, colonnes, 20)
+        if not brut:
+            return None
+        pages = [p[:131072].decode("utf-8", "replace") for p in brut.split(b"\f")[:MAX_PAGES]]
+        for n, page in enumerate(pages, 1):
+            if parle_du_colis(page):
+                return n
+        if not any(LEXIQUE["colis"].search(_plat(page)) for page in pages):
+            break
+    return 0
+
+
+def _isole(bulletin=False):
     """Un processus par document, y compris pour le DNS et les transferts lents."""
     import resource
     for cle, valeur in ((resource.RLIMIT_AS, 768 * 1024**2), (resource.RLIMIT_CPU, 16),
@@ -230,20 +261,20 @@ def _isole():
     fin = time.monotonic() + DELAI - 2
     entree = json.loads(sys.stdin.buffer.read(2150))
     adresse, citations = _adresse(entree["url"]), _citations(entree)
-    resultat = _resultat("indisponible")
+    resultat = None if bulletin else _resultat("indisponible")
     if adresse:
         # Relèvement propre à ce processus éphémère pour les bulletins illustrés.
         piece.MAX_PDF = MAX_PDF
         pdf = piece._telecharger(adresse)
         if pdf:
-            resultat = _analyser(pdf, fin, citations)
+            resultat = _reperer(pdf) if bulletin else _analyser(pdf, fin, citations)
     sys.stdout.buffer.write(json.dumps(resultat, ensure_ascii=True).encode("ascii"))
 
 
-def _lire(source, pages=()):
+def _lire(source, pages=(), mode="--document"):
     # L'enfant reçoit un environnement minimal, sans variable d'authentification.
     enfant = subprocess.Popen(
-        [sys.executable, "-I", "-B", str(Path(__file__).resolve()), "--document"],
+        [sys.executable, "-I", "-B", str(Path(__file__).resolve()), mode],
         stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,
         env=ENV, cwd="/", start_new_session=True, shell=False,
     )
@@ -265,6 +296,16 @@ def _lire(source, pages=()):
     if enfant.returncode or len(brut) > 1024:
         return _resultat("indisponible")
     return json.loads(brut)
+
+
+def reperer(source):
+    """Page d'un bulletin qui parle du colis, zéro si aucune, None s'il n'a pas pu être lu."""
+    try:
+        page = _lire(source, mode="--bulletin") if _adresse(source) else None
+        return page if type(page) is int and 0 <= page <= MAX_PAGES else None
+    except Exception:
+        # Un échec du DNS, de TLS ou d'un outil ne doit pas annuler le lot.
+        return None
 
 
 def _traiter(entree):
@@ -338,9 +379,9 @@ def lire_lot(entrees):
 
 
 if __name__ == "__main__":
-    if sys.argv[1:] != ["--document"] or not sys.flags.isolated:
+    if sys.argv[1:] not in (["--document"], ["--bulletin"]) or not sys.flags.isolated:
         sys.exit(2)
     try:
-        _isole()
+        _isole(sys.argv[1] == "--bulletin")
     except Exception:
         sys.exit(1)

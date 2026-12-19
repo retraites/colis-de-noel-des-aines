@@ -1,11 +1,11 @@
 {
   "date_arret": "2026-12-16",
   "fichier": "marches.json",
-  "empreinte_sha256": "0fd2a100da335d2acfa553c955a1201843cc98260315564520f996b8a001cce6",
-  "notices_ou_lots": 932,
-  "attributions": 641,
-  "consultations": 291,
-  "communes": 249,
+  "empreinte_sha256": "8075d40517f4ef1c65a59412c4c43297af072e710e3eb80d953957a410e02989",
+  "notices_ou_lots": 1067,
+  "attributions": 646,
+  "consultations": 421,
+  "communes": 259,
   "autres_territoires_ou_organismes": 1,
   "exercices": [
     2015,
@@ -75,5 +75,5 @@
     },
     "depenses_executees_ajoutees": 0
   },
-  "marches_reintegres_sur_pieces": 69
+  "marches_reintegres_sur_pieces": 116
 }

@@ -50,7 +50,7 @@ def articles_municipaux(passages, communes):
                 "url": article["url"], "titre": article["titre"],
                 "signalExtrait": article.get("signalExtrait", False),
                 "editeur": urlsplit(passage["site"]).hostname,
-                "annee": int(article["date"][:4]), "code": code,
+                "annee": int(article["date"][:4]) if article["date"] else article.get("annee"), "code": code,
                 "commune": communes.get(code), "date": article["date"],
                 "canal": "publication-municipale", "origine": "collecte-mairies",
                 "statut": "a_lire", "motif": None, "documents": [],

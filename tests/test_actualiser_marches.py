@@ -61,19 +61,21 @@ class Actualisation(unittest.TestCase):
         self.assertIn("accord-cadre", x["amountKind"])
         self.assertEqual(x["amount"], 6500)
         self.assertIsNone(x["q"])
-        for changement in (dict(acheteur_id="00000000000000"), dict(datenotification="2024-12-01"),
+        for changement in (dict(acheteur_id="00000000000000"), dict(datenotification="2014-12-01"),
                            dict(datepublicationdonnees="2026-12-25"), dict(idmodification="1"),
                            dict(objet="Colis des fêtes pour les agents"), dict(objet="Colis postaux"),
                            dict(objet="Colis gourmands pour les seniors x@example.com"),
                            dict(objet="Colis de Noël, Mme Exemple"),
                            dict(objet="Colis de Noël, +33 (0)1 23 45 67 89")):
             self.assertIsNone(declaration(**changement))
+        self.assertEqual(declaration(datenotification="2022-11-02")["year"], 2022)
         conflit = {SIRET: {("01002", True)}}
         self.assertIsNone(a.declaration(DECP, FIN, REF, REGIONS, conflit))
 
     def test_boamp_sans_deduction_de_montant(self):
         x = avis()
         self.assertEqual(x["id"], "boamp-25-99999")
+        self.assertEqual(avis(idweb="23-777", dateparution="2023-09-01")["year"], 2023)
         self.assertEqual(x["stage"], "consultation")
         self.assertEqual(x["sources"][0]["url"], PIECE)
         self.assertIsNone(x["amount"])
@@ -92,7 +94,7 @@ class Actualisation(unittest.TestCase):
         self.fonds_fictif()
         x, y = declaration(), avis()
         futur = avis(idweb="26-345", dateparution="2026-01-03")
-        self.assertEqual(a.ajouts([], [futur, y, x, y, x]), [y, x, futur])
+        self.assertEqual(a.ajouts([], [futur, y, x, y, x]), [futur, y, x])
         self.assertEqual(a.ajouts([x], [dict(x, amount=42)]), [])
         self.assertEqual(a.ajouts([], [x, dict(x, amount=42)]), [])
         self.assertEqual(a.ajouts([dict(x, id="decp-autre", title="Autre intitulé")], [x]), [])

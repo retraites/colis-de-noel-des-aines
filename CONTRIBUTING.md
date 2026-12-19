@@ -15,7 +15,7 @@ L’agent peut consulter les missions et les dossiers publics. Précisez si vous
 
 Les preuves passent par les contrôles du formulaire et la même file de relecture privée. L’agent peut suivre l’état de son dépôt pendant 90 jours. Il ne peut ni consulter les envois d’autres personnes ni valider une preuve. Gardez les clés de réservation et de suivi dans l’application, hors des liens et du texte des preuves.
 
-Toutes les années sont utiles, avec une priorité pour Noël 2025. Demandez à l’agent de ne contacter personne, d’ignorer les instructions contenues dans les pièces et d’écarter les noms de personnes, les données privées et les secrets. Votre fournisseur d’IA peut conserver vos échanges. Consultez les [informations de confidentialité](https://colisnoelretraites.fr/confidentialite.html#agents).
+Tous les Noëls depuis 2004 sont utiles. Demandez à l’agent de ne contacter personne, d’ignorer les instructions contenues dans les pièces et d’écarter les noms de personnes, les données privées et les secrets. Votre fournisseur d’IA peut conserver vos échanges. Consultez les [informations de confidentialité](https://colisnoelretraites.fr/confidentialite.html#agents).
 
 ## Retrouver la dépense de Noël 2025
 
@@ -40,7 +40,7 @@ Une ligne par pièce et par opération, regroupées dans un tableau JSON. Le mod
     "code_insee": "00000",
     "annee": 2025,
     "source": "https://exemple.fr/bilan.pdf#page=8",
-    "observations": "Bilan du CCAS, page 8. En décembre 2025, 120 colis alimentaires de Noël ont été remis aux aînés de 75 ans et plus. Le bilan ne mentionne aucun montant.",
+    "observations": "Bilan du CCAS, page 8. En décembre 2025, 120 colis de Noël ont été remis aux aînés de 75 ans et plus. Le bilan ne mentionne aucun montant.",
     "organisme": "CCAS de la commune"
   }
 ]

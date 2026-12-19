@@ -19,7 +19,8 @@ jobs:
   veille:
     if: github.repository == 'retraites/colis-de-noel-des-aines' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 23
+    # Jusqu'à 1 792 sites et leurs bulletins. Les sites non vus reviennent au lot suivant.
+    timeout-minutes: 115
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:

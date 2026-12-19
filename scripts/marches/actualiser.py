@@ -23,7 +23,7 @@ else:
     from collecte import boamp
 
 
-PRIORITE = 2025
+DEBUT = 2015  # premières attributions du fonds
 MAX_OCTETS = 48 * 1024**2
 FICHIER_DECP = "decp-2022-marches-valides.json"
 HOTES = {"data.economie.gouv.fr", "boamp-datadila.opendatasoft.com", "www.data.gouv.fr",
@@ -118,7 +118,7 @@ def declaration(r, fin, ref, regions, acheteurs):
     titre = titre_sur(r.get("objet"))
     jour, publie = _date(r.get("datenotification")), _date(r.get("datepublicationdonnees"))
     siret, numero, cpv = (r.get(k) for k in ("acheteur_id", "id", "codecpv"))
-    if (not jour or not publie or jour.year < PRIORITE or not jour <= publie <= fin
+    if (not jour or not publie or jour.year < DEBUT or not jour <= publie <= fin
             or not interessant(titre) or not all(isinstance(k, str) for k in (siret, numero, cpv))
             or not re.fullmatch(r"\d{14}", siret) or not re.fullmatch(r"[a-zA-Z0-9_./ -]{1,100}", numero)
             or not re.fullmatch(r"\d{8}(?:-\d)?", cpv) or r.get("idmodification") not in (None, "", "CDL")):
@@ -164,7 +164,7 @@ def avis(r, fin, ref, regions, assoc, connus):
     numero, nature = r.get("idweb"), r.get("nature_libelle")
     jour = _date(r.get("dateparution"))
     titre = titre_sur(r.get("objet"))
-    if (not jour or jour.year < PRIORITE or jour > fin or not titre or not isinstance(numero, str)
+    if (not jour or jour > fin or not titre or not isinstance(numero, str)
             or not re.fullmatch(f"{jour.year % 100:02d}-[0-9]{{1,7}}", numero) or numero in connus
             or nature not in {"Avis de marché", "Résultat de marché"}):
         return None
@@ -190,7 +190,7 @@ def avis(r, fin, ref, regions, assoc, connus):
 
 
 def cle(m):
-    return m["year"] != PRIORITE, -m["year"], m["code"], m["id"]
+    return -m["year"], m["code"], m["id"]
 
 
 def _rapprochements(m):
@@ -307,7 +307,7 @@ def main():
         verifier(avant, mv.charger(mv.PISTES), mv.charger(mv.FONDS))
         return
     nouveaux = actualiser(args.source, args.jusquau, args.cache, simuler=args.simuler)
-    print("Pistes inédites", len(nouveaux), "dont 2025", sum(m["year"] == PRIORITE for m in nouveaux))
+    print("Pistes inédites", len(nouveaux))
 
 
 if __name__ == "__main__":

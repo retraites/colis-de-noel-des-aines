@@ -1,4 +1,4 @@
-"""Tests hors réseau des traitements 2025, sur données synthétiques."""
+"""Tests hors réseau des comptes et des délibérations, sur données synthétiques."""
 import unittest
 from unittest.mock import patch
 
@@ -101,10 +101,29 @@ class Actes(unittest.TestCase):
     def test_perimetre(self):
         texte = "Choix du prestataire pour les colis de Noël des aînés"
         self.assertIn("achat", s.indices(texte, 2025))
-        self.assertTrue(s.indices(texte + " 2025", 2026))
-        for objet in (texte + " 2024", texte + " du personnel", "Repas des aînés", "Colis de Pâques aux aînés"):
+        for objet in (texte + " du personnel", "Repas des aînés", "Colis de Pâques aux aînés"):
             self.assertFalse(s.indices(objet, 2025))
-        self.assertFalse(s.indices(texte, 2026))
+        for seance, objet, noel in ((2026, texte, 2026), (2026, texte + " 2025", 2025), (2026, texte + " 2025-2026", 2025),
+                                    (2025, texte + " 2024", 2024), (2027, texte + " 2026", 2026), (2025, texte, 2025)):
+            self.assertEqual(s.noel_vise(objet, seance), noel)
+            self.assertEqual("anneeExplicite" in s.indices(objet, noel), objet != texte)
+        self.assertFalse(s.indices(texte + " 2027", s.noel_vise(texte + " 2027", 2026)))
+
+    def test_actes_de_toute_annee_sans_texte_libre(self):
+        def acte(n, an=2026, **champs):
+            url = f"https://data.megalis.bretagne.bzh/OpenData/260000001/Deliberation/{an}/{n}/" + "a" * 64 + ".pdf"
+            return dict(dict(id=str(n), code="22001", annee=an, date=f"{an}-11-0{n}", organisme="ccas", url=url), **champs)
+        ancien = dict(code="22001", year=2021, organisme="CCAS", titre="Colis", url=acte(1, 2021)["url"], date="2021-10-01", numero="4")
+        cite = [dict(sources=[dict(url=acte(5)["url"] + "#page=2")])]
+        suite = s.completer([ancien], [acte(3), acte(2, titre="prénom confidentiel"), acte(1, 2021), acte(5), acte(3),
+                                       acte(4, date=None), acte(6, url="https://www.data.gouv.fr/datasets/essai")], cite)
+        self.assertEqual([(a["year"], a["date"]) for a in suite], [(2021, "2021-10-01"), (2026, "2026-11-02"), (2026, "2026-11-03")])
+        self.assertNotIn("confidentiel", str(suite))
+        s.verifier_releve([ancien], suite)
+        for apres in (suite[1:], [ancien, dict(suite[1], titre="Autre")], [ancien, suite[1], suite[1]],
+                      [ancien, dict(suite[1], year=2027)], [ancien, dict(suite[1], note="libre")]):
+            with self.assertRaises((ValueError, KeyError)):
+                s.verifier_releve([ancien], apres)
 
     def test_limitation_des_champs_et_des_liens(self):
         piece = "https://data.megalis.bretagne.bzh/OpenData/260000001/Deliberation/2025/77/" + "a" * 64 + ".pdf"
@@ -182,6 +201,17 @@ class Actes(unittest.TestCase):
             with patch.object(s, "lire", side_effect=s.HTTPError("url", 404, "absent", None, None)):
                 with self.assertRaises(ValueError):
                     s.importer(ressources, {}, initial)
+
+    def test_export_d_une_annee_qui_commence(self):
+        ressources = {k: (s.scdl.MEGALIS, dict(url="https://static.data.gouv.fr/" + k, last_modified="v1")) for k in "ab"}
+        tailles = {b"a": 13000, b"b": 12}
+        with patch.object(s, "lire", side_effect=lambda url: url[-1].encode()), patch.object(
+                s, "extraire", side_effect=lambda data, *_: ({"etat": "lu", "rattachees": tailles[data]}, [])):
+            initial = s.importer(ressources, {}, {})
+            self.assertEqual([r["rattachees"] for r in initial["ressources"]], [13000, 12])
+            tailles[b"a"] = 12
+            with self.assertRaises(ValueError):
+                s.importer(ressources, {}, initial, force=True)
 
 
 if __name__ == "__main__":

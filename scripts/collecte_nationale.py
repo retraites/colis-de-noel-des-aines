@@ -1,4 +1,4 @@
-"""Actualiser indépendamment chaque famille de sources pour Noël 2025."""
+"""Actualiser indépendamment chaque famille de sources nationales."""
 from pathlib import Path
 from collections import defaultdict
 from urllib.parse import urlsplit
@@ -10,9 +10,10 @@ import sys
 import time
 
 if __package__:
-    from . import referentiels
+    from . import referentiels, sources_locales
 else:
     import referentiels
+    import sources_locales
 
 COMMANDES = {
     "decp": ["marches/actualiser.py","--telecharger","--source","decp"],
@@ -21,7 +22,7 @@ COMMANDES = {
     "dila": ["referentiels.py","dila"],
     "insee": ["referentiels.py","insee"],
 }
-AUTORISE = re.compile(r"(?:data/marches-a-relire\.json|public/donnees/(?:pistes-scdl-2025\.json|"
+AUTORISE = re.compile(r"(?:data/(?:marches-a-relire|actes-a-lire)\.json|public/donnees/(?:pistes-scdl-2025\.json|"
                       r"contexte-ccas-2025\.json|population-65-plus(?:-source\.json|\.csv|\.json)|"
                       r"source-sites-mairies\.json|sites-mairies/[0-9AB]{2,3}\.json))")
 
@@ -92,6 +93,9 @@ def controler():
         for f in sites:
             verifier_sites(json.loads(git("show", "HEAD:"+f)), json.loads(Path(f).read_bytes()),
                            Path(f).stem, communes, domaines)
+    releve = "data/actes-a-lire.json"
+    if releve in noms:
+        sources_locales.verifier_releve(json.loads(git("show", "HEAD:"+releve)), json.loads(Path(releve).read_bytes()))
     subprocess.run([sys.executable,"-B","scripts/marches/actualiser.py","--verifier"],check=True)
     return noms
 

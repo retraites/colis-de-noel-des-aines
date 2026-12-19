@@ -1,12 +1,16 @@
 # Les colis de Noël des aînés
 
-## Veille automatisée pour Noël 2025
+## Collecte et publication automatisées
 
 Chaque heure, le [contrôle de publication](.github/workflows/coherence-pages.yml) compare la révision de `main` à celle servie par GitHub Pages. Après le délai de propagation et trois lectures infructueuses du marqueur, il peut demander une seule republication par révision. La publication repasse tous les tests. Un écart persistant déclenche une erreur visible dans GitHub Actions.
 
 Chaque jour à 03 h 17 UTC, la [collecte nationale](.github/workflows/sources.yml) relève les déclarations DECP et les avis BOAMP, les [délibérations et les comptes de CCAS](public/donnees/sources-locales.md), les compléments à l’annuaire DILA et les révisions du recensement Insee de 2023. Les rapprochements se font par identifiants institutionnels. Les différents millésimes géographiques restent distincts. Un changement de série ou de périmètre suspend l’import concerné.
 
-Les [avis à relire](data/marches-a-relire.json) et les [pistes de délibérations](public/donnees/pistes-scdl-2025.json) orientent les recherches. Seule la relecture documentaire peut conduire à une nouvelle fiche ou à une dépense attestée. Les totaux annuels des CCAS ne sont jamais imputés aux colis. Une source inaccessible est réessayée séparément. Le registre conserve ses dernières données vérifiées.
+Trois fois par jour, la [collecte des mairies et de la presse](.github/workflows/collecte.yml) relève les actualités des sites municipaux, par rotation, et les publications en accès ouvert. Elle n’ajoute aucune campagne. Elle alimente la [file de lecture](public/donnees/collecte/file-documentaire.json), pour toutes les années.
+
+La [veille des mairies](.github/workflows/veille-publique.yml) ouvre par lots tous les sites officiels, puis leurs bulletins et leurs comptes rendus. Elle cherche un document par Noël avant d’en lire un second. Elle ne relève que l’adresse et la page où un même passage réunit le colis, Noël et les aînés.
+
+Les [avis à relire](data/marches-a-relire.json) et les [délibérations à lire](data/actes-a-lire.json) orientent les recherches. Seule la lecture d’une pièce peut conduire à une nouvelle fiche ou à une dépense attestée. Un doute abaisse le niveau affiché, « indice » ou « annonce ». Les totaux annuels des CCAS ne sont jamais imputés aux colis. Une source inaccessible est réessayée séparément. Le registre conserve ses dernières données vérifiées.
 
 La [rectification des dépenses](.github/workflows/rectifications.yml) exige deux avis concordants, un nouveau justificatif officiel et une fiche de départ inchangée. Elle conserve le montant antérieur dans la trace de correction. Les cas ambigus restent hors publication.
 
@@ -34,7 +38,7 @@ Le [répertoire de liens pour les agents](https://colisnoelretraites.fr/llms.txt
 
 Cherchez votre commune. Sur une fiche existante, choisissez « Soumettre une source ». Indiquez l’adresse publique du document. Si vous les connaissez, précisez l’année et la page. Pour un prix, précisez le format, la fiscalité quand elle est connue et la différence entre budget, commande et dépense.
 
-La relecture assistée par Dot se fait en privé. Seule une dépense absente d’une campagne existante peut être ajoutée automatiquement, après contrôle de la page du PDF et des données de la commune. Une incertitude laisse le dossier en attente. Ne joignez aucun renseignement privé. Lorsque la réception en ligne est indisponible, le bouton de téléchargement conserve la proposition sur votre appareil. Seul un accusé de réception confirme un envoi.
+La lecture se fait en privé, avec l’aide de Dot. Une page publique qui atteste les colis suffit pour une campagne, quelle que soit l’année. Une dépense n’est ajoutée que si un PDF officiel en donne le total payé, après contrôle de la page et des données de la commune. Ne joignez aucun renseignement privé. Lorsque la réception en ligne est indisponible, le bouton de téléchargement conserve la proposition sur votre appareil. Seul un accusé de réception confirme un envoi.
 
 ## Données
 

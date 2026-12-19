@@ -114,7 +114,7 @@ export default function Page() {
             </span>
             <h2>Ce que le registre couvre</h2>
             <p>
-              Notre collectif citoyen indépendant recense les colis alimentaires offerts pour Noël aux personnes âgées ou retraitées.
+              Notre collectif citoyen indépendant recense les colis de Noël offerts aux personnes âgées ou retraitées.
               Les sources les appellent parfois « paniers garnis », « coffrets gourmands »
               ou « colis de fin d’année ». Nous vérifions qu’il s’agit bien d’une distribution de Noël. Les communes, les centres
               communaux et intercommunaux d’action sociale (CCAS et CIAS),
@@ -172,10 +172,10 @@ export default function Page() {
               période.
             </p>
             <p>
-              Les repas servis sur place, les cartes cadeaux et les cadeaux
-              exclusivement non alimentaires sortent du décompte des paniers.
-              Les boîtes mixtes contenant des denrées sont décrites avec leur
-              composition et leur périmètre lorsque la source les précise.
+              Les repas servis sur place, les bons d’achat et les cartes cadeaux
+              sortent du décompte. Une source n’a pas à détailler le contenu des
+              colis pour être retenue. La composition est décrite lorsqu’elle
+              la précise.
             </p>
             <p>
               Nous retenons les opérations que les pièces rattachent à Noël ou
@@ -314,15 +314,16 @@ export default function Page() {
               déduire ni le nombre de colis remis ni une dépense.
             </p>
             <p>
-              Pour Noël 2025, Dot recherche les campagnes et une seconde tâche relit
-              la pièce. Les contrôles automatiques vérifient la source et le périmètre
-              avant publication. Chaque fiche cite sa source et, pour un PDF, la page concernée.
+              Pour chaque Noël depuis 2004, un programme ouvre la pièce repérée. Il y
+              cherche la commune, l’année, les aînés et la remise des colis avant
+              publication. Un doute abaisse le niveau affiché, de la remise à l’annonce
+              ou au simple indice. Chaque fiche cite sa source et, pour un PDF, la page concernée.
             </p>
             <p>
               Une annonce reste signalée comme telle jusqu’à ce qu’une nouvelle
               pièce atteste une remise. Une distribution partielle compte parmi les
-              remises documentées et porte une mention explicite. Les résultats
-              incertains restent en attente. L’absence de pièce ne permet pas de
+              remises documentées et porte une mention explicite. Une pièce muette
+              ou contraire n’est pas publiée. L’absence de pièce ne permet pas de
               conclure à l’absence de colis.
             </p>
             <h3>Comment vérifions-nous le total payé ?</h3>
@@ -344,7 +345,7 @@ export default function Page() {
               Le registre réutilise la consolidation des données essentielles de
               la commande publique de Colibre, l’identification des acheteurs et
               titulaires et les numéros d’avis du BOAMP. Les intitulés de colis,
-              paniers et cadeaux alimentaires servent à repérer les pièces.
+              paniers et coffrets servent à repérer les pièces.
               Le registre conserve les lots que leur objet ou leur description
               relie aux fêtes de fin d’année. Les doublons entre déclarations et modifications font
               l’objet de rapprochements. Les notices et lots restent
@@ -465,8 +466,8 @@ export default function Page() {
               liées aux paniers, colis et publics. Le fichier par émetteur et
               par année indique les intitulés parcourus et les correspondances à
               vérifier. Des emplois comme « panier de basket » peuvent aussi
-              ressortir. Une campagne entre dans le registre après lecture d’une
-              pièce qui précise le public visé par les paniers alimentaires.{" "}
+              ressortir. Une délibération dont l’objet nomme les colis de Noël et
+              les aînés atteste une préparation. La remise demande une autre pièce.{" "}
               <a href="/donnees/reproduire-enquete.zip">
                 Télécharger le protocole, les résultats et les scripts
               </a>

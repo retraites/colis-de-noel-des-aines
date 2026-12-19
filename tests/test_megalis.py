@@ -53,9 +53,41 @@ class Megalis(unittest.TestCase):
             with self.assertRaises(ValueError):
                 p.valider(dict(self.paiement, **modification), [], [self.campagne], self.public)
         for modification in (dict(organisme="autre"), dict(organisme="commune"), dict(page=0),
+                             dict(annee=2024), dict(annee=2026),
                              dict(source=URL.replace("817485", "817484"))):
             with self.assertRaises(ValueError):
                 t.valider(dict(self.avis, **modification), [], self.public)
+
+    def test_acte_releve_de_toute_annee_jamais_un_paiement(self):
+        (self.racine / "site" / "public" / "donnees").mkdir(parents=True)
+        (self.racine / "site" / "data").mkdir()
+        for nom in self.public.iterdir():
+            (self.racine / "site" / "public" / "donnees" / nom.name).write_bytes(nom.read_bytes())
+        self.public = self.racine / "site" / "public" / "donnees"
+        ancien = URL.replace("/2025/", "/2021/")
+        mairie = ancien.replace("262202716", "212202147")
+        chiffres = ancien.replace("a" * 64, "ab0123456789" + "c" * 52)
+        actes = [dict(code="22214", year=2021, organisme="CCAS", titre="Colis des aînés", url=u, date="2021-11-03",
+                      numero="1") for u in (ancien, mairie, chiffres)]
+        fichier = self.racine / "site" / "data" / "actes-a-lire.json"
+        fichier.write_text(json.dumps(actes), encoding="utf-8")
+        avis = dict(self.avis, annee=2021, source=ancien)
+        c = []
+        self.assertEqual(t.integrer([avis], [], c, self.public), [avis])
+        self.assertEqual((c[0]["year"], c[0]["sources"][0]["publisher"]), (2021, "CCAS de Village"))
+        commune = dict(avis, source=mairie, organisme="commune")
+        self.assertEqual(t.valider(commune, [], self.public), commune)
+        for modification in (dict(annee=2022), dict(organisme="commune"), dict(organisme="autre"), dict(page=0),
+                             dict(source=mairie), dict(source=chiffres), dict(source=ancien.replace("817485", "1"))):
+            with self.subTest(modification=modification), self.assertRaises(ValueError):
+                t.valider(dict(avis, **modification), [], self.public)
+        # La liste ne sert jamais à justifier une dépense.
+        with self.assertRaises(ValueError):
+            p.valider(dict(self.paiement, annee=2021, source=ancien), [], [dict(self.campagne, year=2021)], self.public)
+        self.assertFalse(d.megalis(ancien, "22214", 2021, "ccas", self.public))
+        fichier.unlink()
+        with self.assertRaises(ValueError):
+            t.valider(avis, [], self.public)
 
     def test_une_piste_exacte_sans_perimetre_mixte(self):
         for pistes in ([], [PISTE, PISTE], [dict(PISTE, indices=["colis", "perimetreMixte"])],

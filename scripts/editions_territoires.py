@@ -1,4 +1,4 @@
-"""Publier les constats de campagne après deux lectures, par ajouts uniquement."""
+"""Publier les constats de campagne après lecture de la pièce, par ajouts uniquement."""
 from collections import Counter
 from http.client import HTTPSConnection
 import json
@@ -16,7 +16,7 @@ else:
     from editions_automatiques import SERVICE, _objet
 
 MAX = 8 * 1024 * 1024
-TAILLE = 20
+TAILLE = 200
 EXPORTS = ("data/edition.json", "data/centres-campagnes.json", "data/couverture-communes.json",
            "public/donnees/territoires.json", "public/donnees/territoires.csv",
            "public/donnees/campagnes.json", "public/donnees/campagnes.csv",
@@ -48,18 +48,20 @@ def recevoir():
 
 
 def selection(decisions, connus, campagnes, public=pv.PUBLIC):
-    anciens = {d["code"]: d for d in connus}
+    anciens = {(d["code"], d["annee"]): d for d in connus}
     if len(anciens) != len(connus):
         raise ValueError()
-    groupes = Counter(d.get("code") for d in decisions if isinstance(d, dict) and isinstance(d.get("code"), str))
+    groupes = Counter((d["code"], d["annee"]) for d in decisions if isinstance(d, dict)
+                      and isinstance(d.get("code"), str) and type(d.get("annee")) is int)
     admissibles = []
     for d in decisions:
         try:
             d = pv.valider(d, campagnes, public)
         except ValueError:
             continue
-        precedent = anciens.get(d["code"])
-        if groupes[d["code"]] == 1 and (not precedent or pv.progression(precedent, d)):
+        noel = d["code"], d["annee"]
+        precedent = anciens.get(noel)
+        if groupes[noel] == 1 and (not precedent or pv.progression(precedent, d)):
             admissibles.append(d)
     return sorted(admissibles, key=pv.nom)
 

@@ -55,11 +55,11 @@ def preparer(root, dossier):
             shutil.copyfile(source, cible)
 
 
-def executer(dossier, script, arguments):
+def executer(dossier, script, arguments, delai=300):
     # Chaque famille a son propre délai. Une page inaccessible ne bloque pas la suivante.
     subprocess.run([sys.executable, "-B", str(SCRIPTS / (script + ".py")), *arguments],
                    env={**os.environ, "TZ": "Europe/Paris"}, cwd=dossier,
-                   check=True, timeout=300, stdout=sys.stderr)
+                   check=True, timeout=delai, stdout=sys.stderr)
 
 
 def mesurer(nom, ancien, nouveau):
@@ -97,16 +97,20 @@ def mesurer(nom, ancien, nouveau):
             "lectures": lus, "incidents": echecs}
 
 
-def traiter(dossier, nom, jour):
+def traiter(dossier, nom, jour, duree=0):
     fichier, script, options = CANAUX[nom]
     chemin = dossier / COLLECTE / (fichier + ".json")
     sauvegarde = chemin.read_bytes()
     ancien = json.loads(sauvegarde)
-    arguments = options.split()
+    arguments, suite = options.split(), {}
     if nom != "mairies":
         arguments += ["--date", jour]
+    elif duree:
+        # Passage étendu : autant de sites que la durée le permet, un seul appel à la fois par hôte.
+        arguments = ["--limite", "25000", "--parallele", "40", "--duree", str(duree)]
+        suite = {"delai": duree + 600}
     try:
-        executer(dossier, script, arguments)
+        executer(dossier, script, arguments, **suite)
         nouveau = lire(chemin)
         resultat = mesurer(nom, ancien, nouveau)
         if resultat["etat"] == "a_jour":
@@ -142,7 +146,7 @@ def installer(root, dossier, chemins):
             source.replace(cible)
 
 
-def passage(root, jour, canaux, hors_ligne=False):
+def passage(root, jour, canaux, hors_ligne=False, mairies=0):
     historique = lire(root / SUIVI) if (root / SUIVI).exists() else {}
     recents = historique.get("canaux", {}) if historique.get("date") == jour else {}
     bilan = {"date": jour, "mode": "hors_ligne" if hors_ligne else "collecte", "canaux": {}}
@@ -152,9 +156,11 @@ def passage(root, jour, canaux, hors_ligne=False):
         sorties = []
         if not hors_ligne:
             for nom in dict.fromkeys(canaux):
-                if recents.get(nom, {}).get("etat") in {"lu", "partiel", "a_jour"}:
+                duree = mairies if nom == "mairies" else 0
+                # Un passage étendu avance à chaque exécution. Les autres familles attendent le lendemain.
+                if not duree and recents.get(nom, {}).get("etat") in {"lu", "partiel", "a_jour"}:
                     continue
-                resultat = traiter(dossier, nom, jour)
+                resultat = traiter(dossier, nom, jour, duree)
                 bilan["canaux"][nom] = resultat
                 sorties.append(COLLECTE / (CANAUX[nom][0] + ".json"))
             resultats = list(bilan["canaux"].values())
@@ -177,12 +183,16 @@ def main():
     groupe = p.add_mutually_exclusive_group()
     groupe.add_argument("--hors-ligne", action="store_true", help="Reconstruire la file avec les seuls relevés enregistrés")
     groupe.add_argument("--canal", action="append", choices=CANAUX, help="Choisir une ou plusieurs familles")
+    p.add_argument("--mairies", type=int, default=0, metavar="SECONDES",
+                   help="Durée d'un passage étendu sur les sites des mairies, 3 600 au plus")
     args = p.parse_args()
+    if not 0 <= args.mairies <= 3600:
+        p.error("La durée du passage étendu va de 0 à 3 600 secondes.")
     jour = dt.datetime.now(ZoneInfo("Europe/Paris")).date().isoformat()
     (ROOT / "work").mkdir(exist_ok=True)
     with reserver_sortie(ROOT / FILE):
         try:
-            bilan = passage(ROOT, jour, args.canal or CANAUX, args.hors_ligne)
+            bilan = passage(ROOT, jour, args.canal or CANAUX, args.hors_ligne, args.mairies)
         except (OSError, ValueError, KeyError, TypeError, subprocess.SubprocessError) as exc:
             bilan = {"date": jour, "etat": "echec", "erreur": type(exc).__name__}
             print(str(exc)[:300], file=sys.stderr)

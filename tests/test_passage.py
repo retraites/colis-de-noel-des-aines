@@ -106,6 +106,41 @@ class PassageTest(unittest.TestCase):
             self.assertEqual(p.passage(self.root, self.date, ["mairies"])["etat"], "deja_effectue")
         self.assertEqual(avant, registre.read_bytes())
 
+    def test_passage_etendu_des_mairies_plusieurs_fois_par_jour(self):
+        appels = []
+
+        def simuler(dossier, script, arguments, delai=300):
+            if script == "mairies":
+                appels.append((arguments, delai))
+                chemin = dossier / p.COLLECTE / "mairies.json"
+                p.enregistrer(chemin, [*p.lire(chemin), {
+                    "code": f"9999{len(appels)}", "date": self.date, "site": f"https://mairie-{len(appels)}.example.fr",
+                    "etat": "parcouru", "examines": 0, "pistes": []}])
+            else:
+                self.original(dossier, script, arguments)
+        with patch("passage.executer", side_effect=simuler):
+            for _ in range(2):
+                self.assertEqual(p.passage(self.root, self.date, ["mairies"], mairies=2700)["canaux"]["mairies"]["lectures"], 1)
+            self.assertEqual(p.passage(self.root, self.date, ["mairies"])["etat"], "deja_effectue")
+        self.assertEqual([(a[-1], delai) for a, delai in appels], [("2700", 3300)] * 2)
+
+    def test_automatisation_sans_identifiant_pendant_la_lecture(self):
+        flux = (ROOT / ".github/workflows/collecte.yml").read_text(encoding="utf-8")
+        lecture, integration = flux.split("  integrer:\n")
+        self.assertIn("retraites/colis-de-noel-des-aines", lecture)
+        self.assertIn("EDITION_AUTOMATIQUE", lecture)
+        for mot in ("secrets.", "github.token", "GH_TOKEN", "contents: write"):
+            self.assertNotIn(mot, lecture)
+        etapes = ["group: lots-depenses", 'git diff --quiet "$GITHUB_SHA" HEAD -- $RELEVES', "--hors-ligne",
+                  "unittest discover", "node --test", "npm test", "[skip ci]", "push origin", "--etat-pr",
+                  "merge_method=squash", "gh workflow run pages.yml --ref main"]
+        positions = [integration.index(e) for e in etapes]
+        self.assertEqual(positions, sorted(positions))
+        # Chaque relevé écrit par un canal automatisé est repris, rien de plus.
+        canaux = {m.split()[0] for m in lecture.split("--canal ")[1:]}
+        relus = {Path(c).stem for c in integration.split("RELEVES: ")[1].splitlines()[0].split()}
+        self.assertEqual(relus, {p.CANAUX[c][0] for c in canaux})
+
     def test_erreur_signalee_par_un_collecteur_sans_exception(self):
         chemin = self.root / p.COLLECTE / "mairies.json"
         avant = chemin.read_bytes()
