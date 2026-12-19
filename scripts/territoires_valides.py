@@ -39,6 +39,29 @@ _SENSIBLE = re.compile(r"[?#@\\%<>|]|//|token|secret|signature|password|authoriz
 _CONTROLE = re.compile(r"(?:^|&)cHash=[a-f0-9]{32}(?=&|$)")
 
 
+# Copie d'une page disparue, gardée par Internet Archive. L'adresse d'origine y
+# figure en clair et suit les mêmes règles. D'autres archives la masquent.
+COPIE = re.compile(r"https://web\.archive\.org/web/([0-9]{14})(?:if_)?/"
+                   r"(https://(?!web\.archive\.org/|data\.megalis\.bretagne\.bzh/).+)")
+ARCHIVES = re.compile(r"(?:^|\.)(?:web\.archive\.org|archive\.(?:ph|is|today|li|vn|fo|md))$")
+MOIS = "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
+
+
+def originale(url):
+    """Adresse d'origine d'une copie archivée, sinon l'adresse elle-même."""
+    copie = COPIE.fullmatch(url)
+    return copie[2] if copie else url
+
+
+def capture(url):
+    """Jour où la copie a été prise. Aucun pour une page en ligne ou une date impossible."""
+    copie = COPIE.fullmatch(url)
+    try:
+        return datetime.strptime(copie[1], "%Y%m%d%H%M%S").date() if copie else None
+    except ValueError:
+        return None
+
+
 def parametres(suite):
     """Paramètres qui désignent une page publique, sans accès réservé ni coordonnées."""
     if not _PARAMETRES.fullmatch(suite) or _LISTE.search(suite):
@@ -90,6 +113,8 @@ def lien(d):
 def _piece(url, page, code, public, organisme=None, indice=False, annee=None):
     if not isinstance(url, str) or len(url) > 2048:
         return False
+    if COPIE.fullmatch(url):
+        return bool(capture(url)) and _piece(originale(url), page, code, public, organisme, indice, annee)
     url, question, suite = url.partition("?")
     if question and (page != 0 or url.lower().endswith(".pdf") or not parametres(suite)):
         return False
@@ -102,7 +127,8 @@ def _piece(url, page, code, public, organisme=None, indice=False, annee=None):
                                       or depenses.acte(url, code, annee, organisme, public))
     if not site.hostname or not re.fullmatch(r"(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}",site.hostname):
         return False
-    if site.hostname.split(".")[-1] in {"home", "lan", "local", "onion", "arpa", "internal", "invalid", "localhost", "test", "private", "intranet"}:
+    if (site.hostname.split(".")[-1] in {"home", "lan", "local", "onion", "arpa", "internal", "invalid", "localhost", "test", "private", "intranet"}
+            or ARCHIVES.search(site.hostname)):
         return False
     # Toute publication peut étayer un constat : mairie, presse, association.
     # Seul le site d'une autre commune est écarté. Le lecteur exige ensuite que
@@ -176,6 +202,8 @@ def valider(d, campagnes, public=PUBLIC):
             or code not in communes(Path(public), annee)
             or not _piece(source, page, code, Path(public), org, etat=="indice", annee)):
         raise ValueError("Commune, année, état ou source non admissible.")
+    if capture(source) and annee > capture(source).year:
+        raise ValueError("Copie antérieure au Noël.")
     fiches = _fiches(campagnes, d)
     if len(fiches) > 1:
         raise ValueError("Plusieurs campagnes possibles.")
@@ -198,11 +226,13 @@ def _ajouter(campagnes, d, public, depts):
     stage = etat if etat in {"annonce","indice"} else "distribue"
     org = {"commune": "Ville de " + ville, "ccas": "CCAS de " + ville,
            "autre": "Organisme local à " + ville}[d["organisme"]]
-    hote = urlsplit(d["source"]).hostname
+    hote = urlsplit(originale(d["source"])).hostname
     municipal = etat != "indice" and depenses._sites(public).get(hote) == d["code"]
     editeur = org if depenses.ACTE.fullmatch(d["source"]) else "Ville de " + ville if municipal else hote
     repere = (f'Page {d["page"]}.' if d["page"]
               else "Publication municipale." if municipal else "Publication en ligne.")
+    if jour := capture(d["source"]):
+        repere += f" Copie archivée du {'1er' if jour.day == 1 else jour.day} {MOIS[jour.month - 1]} {jour.year}."
     source = dict(url=lien(d), title=LIBELLES[etat] + f" · Noël {annee}",
                   publisher=editeur, date=None, locator=repere)
     existantes = _fiches(campagnes, d)

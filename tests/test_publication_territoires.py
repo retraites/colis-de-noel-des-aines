@@ -113,6 +113,33 @@ class PublicationTerritoriale(unittest.TestCase):
                 with self.subTest(lien=lien), self.assertRaises(ValueError):
                     tv.valider(dict(presse, etat=etat, source=lien), [], self.public)
 
+    def test_copie_archivee_d_une_page_disparue(self):
+        """L'adresse d'origine suit les règles habituelles. La fiche donne la date de la copie."""
+        archive, page = "https://web.archive.org/web/20260114093000", self.avis["source"]
+        for d, source, editeur, repere in (
+                (self.avis, archive + "/" + page, "Ville de Village",
+                 "Publication municipale. Copie archivée du 14 janvier 2026."),
+                (self.bilan, archive + "if_/" + self.bilan["source"], "Ville de Village",
+                 "Page 8. Copie archivée du 14 janvier 2026."),
+                (dict(self.avis, etat="indice"), "https://web.archive.org/web/20251201000000/https://presse-regionale.fr/colis?id=12",
+                 "presse-regionale.fr", "Publication en ligne. Copie archivée du 1er décembre 2025.")):
+            d, c = dict(d, source=source), []
+            with self.subTest(source=source):
+                self.assertEqual(tv.integrer([d], [], c, self.public), [d])
+                self.assertEqual([c[0]["sources"][0][k] for k in ("url", "publisher", "locator")],
+                                 [tv.lien(d), editeur, repere])
+        # Ni le site d'une autre commune, ni une date approchée, ni une archive qui cache l'adresse d'origine.
+        for source in (archive + "/https://commune-nouvelle.example/actualites/colis/", archive + "/https://mairie.example/",
+                       archive + "/https://mairie.example/secret/colis/", archive + "/mairie.example/actualites/colis/",
+                       archive + "/http://mairie.example/actualites/colis/", archive + "/" + archive + "/" + page,
+                       archive + "id_/" + page, "https://web.archive.org/web/2026/" + page,
+                       "https://web.archive.org/web/20261301093000/" + page, "https://web.archive.org/web/20241231235959/" + page,
+                       "https://web.archive.org/save/mairie.example/actualites/colis/", "https://archive.ph/AbCd1",
+                       archive + "/https://data.megalis.bretagne.bzh/OpenData/210100019/Deliberation/2025/1/" + "a" * 64 + ".pdf"):
+            for d in (self.avis, dict(self.avis, etat="indice"), self.bilan):
+                with self.subTest(source=source), self.assertRaises(ValueError):
+                    tv.valider(dict(d, source=source), [], self.public)
+
     def test_page_designee_par_un_parametre(self):
         for lien in ("https://panneaux.fr/ville/1234-village?panneau=56789", "https://mairie.example/spip.php?article123",
                      "https://mairie.example/?p=123", "https://mairie.example/lire?file=files/vie-locale/colis",

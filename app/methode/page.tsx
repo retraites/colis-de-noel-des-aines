@@ -318,6 +318,7 @@ export default function Page() {
               cherche la commune, l’année, les aînés et la remise des colis avant
               publication. Un doute abaisse le niveau affiché, de la remise à l’annonce
               ou au simple indice. Chaque fiche cite sa source et, pour un PDF, la page concernée.
+              Si la page a disparu, la fiche cite la copie gardée par Internet Archive et en donne la date.
             </p>
             <p>
               Une annonce reste signalée comme telle jusqu’à ce qu’une nouvelle

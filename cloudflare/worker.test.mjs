@@ -1684,7 +1684,9 @@ test("les territoires distinguent la page d'un PDF et l'article public, sans tex
     {...article,code:"12346",source:"https://panneaux.example.org/ville/1234-village?panneau=56789"},
     {...article,code:"12347",source:"https://mairie.example.org/spip.php?article123"},
     {...article,code:"12348",source:"https://mairie.example.org/index.php?option=com_content&view=article&id=12%3Acolis"},
-    {...article,code:"12349",source:"https://mairie.example.org/?uid=12&cHash="+"a1".repeat(16)+"&file=files/colis.pdf"}]};
+    {...article,code:"12349",source:"https://mairie.example.org/?uid=12&cHash="+"a1".repeat(16)+"&file=files/colis.pdf"},
+    {...article,code:"12350",source:"https://web.archive.org/web/20260114093000/https://mairie.example.org/spip.php?article123"},
+    {...territoire,code:"12351",source:"https://web.archive.org/web/20260114093000if_/https://mairie.example.org/bulletin.pdf"}]};
   const rep=await territoires(env,{corps:valides});
   assert.equal(rep.status,204);
   assert.equal(await rep.text(),"");
