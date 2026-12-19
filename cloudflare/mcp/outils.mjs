@@ -75,6 +75,12 @@ export async function appeler(env,nom,p,publications={missionsPubliques,chercher
   catch { return horsService; }
   if (!Array.isArray(missions)) return horsService;
   const m = nom==="lister_missions" ? null : missions.find(m=>m.id===(p.id ?? p.mission));
+  if (!m && nom==="proposer_preuve") {
+    // Une autre pièce a pu clore la mission pendant la recherche. La preuve reste utile.
+    const {mission,cle,...piece} = p;
+    if (piece.code_insee && piece.annee) return relais("proposer",{piece,mission:null});
+    return {erreur:"Cette mission est close. Déposez la même pièce sans mission ni cle, avec code_insee et annee.",motif:"mission",reessayer:false};
+  }
   if (!m && nom!=="lister_missions") return {erreur:"Mission absente de l’édition publique. Actualisez la liste.",motif:"mission",reessayer:false};
   if (nom==="proposer_preuve") {
     const {id,code,annee,fiche} = m;

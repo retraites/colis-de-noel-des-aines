@@ -12,6 +12,18 @@ const disponible = eligible+
   " AND NOT EXISTS (SELECT 1 FROM relectures_documentaires d WHERE d.proposition=p.id)";
 export const signalDocumentaire = "EXISTS (SELECT 1"+disponible+" LIMIT 1)";
 
+// Un lien écarté par une règle ancienne peut être admis aujourd'hui. Le robot
+// réexamine à chaque passage ceux du ticket commun, dans l'ordre de réception.
+const PAGE = 200;
+export async function misDeCote(db,page) {
+  const [compte,lot] = await db.batch([
+    db.prepare("SELECT COUNT(*) AS total"+eligible),
+    db.prepare("SELECT p.id,p.commune,p.code,NULLIF(p.annee,0) AS annee,p.source,p.observations,p.fiche,p.cree"+
+      eligible+" ORDER BY f.cree,f.proposition LIMIT ? OFFSET ?").bind(PAGE,(page-1)*PAGE)
+  ]);
+  return {lignes:lot.results,total:compte.results[0].total};
+}
+
 // Le classement existant consulte le suivi. Aucune nouvelle activation du
 // signal à chaque passage pour un dossier dont la recherche a déjà eu lieu.
 const recherche = dossiers+"JOIN relectures_documentaires d ON d.proposition=f.proposition "+

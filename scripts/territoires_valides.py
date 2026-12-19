@@ -26,6 +26,34 @@ NOTES = {
 }
 
 
+# Un panneau numérique ou un article de petit site n'a parfois d'adresse qu'avec
+# un paramètre, sans pagination ni suivi publicitaire. Le relais
+# (cloudflare/territoires.mjs) refuse tout un lot pour une adresse plus libre.
+_MOT = r"[A-Za-z][A-Za-z0-9_-]{0,40}(?:=(?:[A-Za-z0-9_.:,~+/-]|%[0-9A-Fa-f]{2}){0,200})?"
+_PARAMETRES = re.compile(rf"{_MOT}(?:&{_MOT}){{0,7}}")
+_LISTE = re.compile(r"(?:^|&)(?:(?:page|paged|start|offset|limitstart)=[0-9]+(?=&|$)"
+                    r"|utm_|(?:fbclid|gclid|msclkid)(?:[=&]|$))", re.I)
+_SENSIBLE = re.compile(r"[?#@\\%<>|]|//|token|secret|signature|password|authorization|bearer|session"
+                       r"|api[_-]?key|github_pat_|gh[pousr]_|[a-f0-9]{32}", re.I)
+# Somme de contrôle publique des sites TYPO3.
+_CONTROLE = re.compile(r"(?:^|&)cHash=[a-f0-9]{32}(?=&|$)")
+
+
+def parametres(suite):
+    """Paramètres qui désignent une page publique, sans accès réservé ni coordonnées."""
+    if not _PARAMETRES.fullmatch(suite) or _LISTE.search(suite):
+        return False
+    suite = _CONTROLE.sub("", suite)
+    try:
+        clair = unicodedata.normalize("NFKC", unquote(suite, errors="strict"))
+    except UnicodeError:
+        return False
+    return not (_SENSIBLE.search(clair) or re.search("[a-f0-9]{32}", suite, re.I) or any(unicodedata.category(s) in ("Cc", "Cf") for s in clair)
+                or any(s in (".", "..") for s in re.split("[/=&]", clair))
+                or depenses.TELEPHONE.search(clair)
+                or re.search(r"(?<!\d)(?:0|33)[ ._:+-]?[1-9](?:[ ._:+-]?[0-9]{2}){4}(?!\d)", clair))
+
+
 def lire(fichier):
     return json.loads(fichier.read_bytes(), object_pairs_hook=depenses._objet)
 
@@ -60,8 +88,13 @@ def lien(d):
 
 
 def _piece(url, page, code, public, organisme=None, indice=False, annee=None):
-    if (type(page) is not int or not isinstance(url, str) or len(url) > 2048
-            or not re.fullmatch(r"https://[a-z0-9.-]+/[A-Za-z0-9_.%/-]+", url)):
+    if not isinstance(url, str) or len(url) > 2048:
+        return False
+    url, question, suite = url.partition("?")
+    if question and (page != 0 or url.lower().endswith(".pdf") or not parametres(suite)):
+        return False
+    if (type(page) is not int
+            or not re.fullmatch(r"https://[a-z0-9.-]+/[A-Za-z0-9_.%/-]*", url)):
         return False
     site = urlsplit(url)
     if site.hostname == "data.megalis.bretagne.bzh":
@@ -80,13 +113,13 @@ def _piece(url, page, code, public, organisme=None, indice=False, annee=None):
     if url.lower().endswith(".pdf"):
         if not 1 <= page <= 9999:
             return False
-    elif page != 0 or site.path == "/" or re.search(r"\.(?:zip|docx?|xlsx?|js|exe|png|jpe?g)$", url, re.I):
+    elif page != 0 or site.path == "/" and not question or re.search(r"\.(?:zip|docx?|xlsx?|js|exe|png|jpe?g)$", url, re.I):
         return False
     if re.search(r"%(?![0-9a-fA-F]{2})|%(?:0.|1.|2[eEfF]|5[cC]|7[fF])", url):
         return False
     # Le relais refuse tout un lot pour une seule adresse contenant un caractère invisible.
     clair = unicodedata.normalize("NFKC", unquote(site.path, errors="strict"))
-    if (any(s in ("", ".", "..") for s in clair.strip("/").split("/"))
+    if (site.path != "/" and any(s in ("", ".", "..") for s in clair.strip("/").split("/"))
             or any(unicodedata.category(s) in ("Cc", "Cf") for s in clair)
             or re.search(r"[?#@\\%]|token|secret|signature|password|authorization|bearer|sessionid"
                          r"|api[_-]?key|github_pat_|gh[pousr]_", clair, re.I)
@@ -104,7 +137,7 @@ def _piece(url, page, code, public, organisme=None, indice=False, annee=None):
                 or len(site.hostname) > 253 or re.search(r"[\x00-\x1f\x7f<>|]|[a-f0-9]{32}|/s/|sharepoint", clair, re.I)):
             return False
         return bool(page or not re.search(r"\.[a-z0-9]{1,6}/?$", clair, re.I)
-                    or re.search(r"\.(?:html?|php|aspx?)/?$", clair, re.I))
+                    or re.search(r"\.(?:html?|php|aspx?|jsp)/?$", clair, re.I))
     return True
 
 

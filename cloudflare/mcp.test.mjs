@@ -349,6 +349,71 @@ test("le reçu MCP distingue la décision documentaire des votes et de la public
   }
 });
 
+test("une mission close pendant la recherche, ou sa fiche inconnue, ne fait pas perdre la preuve",async t=>{
+  const {env,prive,local,compter}=contexte(t);
+  t.mock.method(globalThis,"fetch",async()=>Response.json({version:1,lignes:[]}));
+  const deposer=(p,missions)=>appeler(env,"proposer_preuve",p,{missionsPubliques:async()=>missions});
+  const reserver=async()=> (await traiter(prive,"reserver",{id})).cle;
+  const sansLieu={source:exemple.source,confirmer:true};
+  const refus=await deposer({...sansLieu,mission:id,cle:await reserver()},[]);
+  assert.equal(refus.motif,"mission");
+  assert.match(refus.erreur,/sans mission ni cle, avec code_insee et annee/);
+  assert.equal(compter("propositions"),0);
+  assert.equal((await deposer({...exemple,mission:id,cle:secret()},[])).deposee,true);
+  assert.equal(compter("missions_proposees"),0);
+  // La réservation a expiré : le message indique comment déposer quand même.
+  const perdue=await deposer({...exemple,mission:id,cle:secret()},[calais]);
+  assert.equal(perdue.motif,"reservation");
+  assert.match(perdue.erreur,/sans mission ni cle, avec code_insee et annee/);
+  local.exec("DELETE FROM reservations");
+  const recente={...calais,fiche:"62193-2025-fiche-publiee-depuis"};
+  const r=await deposer({...sansLieu,source:"https://mairie.example.org/autre.pdf",mission:id,cle:await reserver()},[recente]);
+  assert.equal(r.deposee,true);
+  const depot=local.prepare("SELECT code,annee,fiche FROM propositions ORDER BY cree DESC,rowid DESC LIMIT 1").get();
+  assert.deepEqual({...depot},{code:"62193",annee:2025,fiche:null});
+  assert.equal(compter("missions_proposees"),1);
+});
+
+test("un lien mis de côté est réexaminé, puis quitte le ticket commun pour son propre dossier",async t=>{
+  const {creer,requete,suivi,signal,local,outil,compter}=circuitDocumentaire(t);
+  t.mock.method(globalThis,"fetch",async()=>assert.fail("aucune pièce distante"));
+  const lire=async(page=1)=> (await requete("?masques="+page)).json();
+  const {cle_suivi}=await outil("proposer_preuve",exemple);
+  const recente=local.prepare("SELECT id FROM propositions").get().id;
+  const statut=async()=> (await outil("suivre_proposition",{cle_suivi})).statut;
+  assert.deepEqual(await lire(),{dossiers:[],total:0});
+  assert.equal((await requete("",{id:recente,issue:10,attente_documentaire:true})).status,200);
+  const ancienne=creer(0), directe=creer(2025,12), attente=creer(2025,null);
+  const lot=await lire();
+  assert.equal(lot.total,2);
+  assert.deepEqual(lot.dossiers.map(d=>d.id).sort(),[recente,ancienne].sort());
+  const recu=lot.dossiers.find(d=>d.id===ancienne);
+  assert.deepEqual({...recu,cree:0},{id:ancienne,commune:"Commune masquée",code:"62193",annee:null,fiche:null,cree:0,
+    source:"https://exemple.org/d%C3%A9lib%C3%A9ration-no%C3%ABl-aines.pdf?paiement=1#page=5",observations:"correction"});
+  assert.doesNotMatch(JSON.stringify(lot),/Montant du CCAS|Organisme masqué|atteste la distribution/);
+  assert.deepEqual(await lire(2),{dossiers:[],total:2});
+  // Un dossier documentaire individuel n'empêche pas la reprise du lien.
+  assert.ok((await suivi(recente,20)).ok);
+  assert.ok((await suivi(recente,20,"a_recouper")).ok);
+  assert.equal(await statut(),"a_recouper");
+  for (const p of [{id:recente,issue:10},{id:recente,issue:20},{id:recente,issue:30,attente_documentaire:true},{id:directe,issue:30}])
+    assert.equal((await requete("",p)).status,409);
+  for (let n=0;n<2;n++) assert.equal((await requete("",{id:recente,issue:30})).status,200);
+  assert.equal((await requete("",{id:recente,issue:31})).status,409);
+  assert.equal(await statut(),"en_relecture");
+  assert.deepEqual((await lire()).dossiers.map(d=>d.id),[ancienne]);
+  assert.deepEqual(await (await requete("?complements=1")).json(),{dossiers:[],total:0});
+  assert.equal(local.prepare("SELECT issue FROM file_automate WHERE proposition=?").get(attente).issue,null);
+  assert.equal(compter("propositions"),4);
+  assert.deepEqual(await signal(),{travail:true});
+  local.prepare("INSERT INTO retraits_edition VALUES(?,NULL,?)").run(ancienne,Date.now());
+  assert.deepEqual(await lire(),{dossiers:[],total:0});
+  for (const params of ["?masques=0","?masques=100","?masques=x","?masques=1&limite=2","?masques=1&masques=2"])
+    assert.equal((await requete(params)).status,400);
+  assert.equal((await requete("?masques=1",null,{Authorization:"Bearer "+secret()})).status,401);
+  assert.equal((await requete("?masques=1",null,{Origin:"https://site.test"})).status,403);
+});
+
 test("les compléments reprennent les anciens dossiers puis les suivants sans divulguer les pièces",async t=>{
   const {creer,requete,suivi,signal,local,compter}=circuitDocumentaire(t);
   t.mock.method(globalThis,"fetch",async()=>assert.fail("aucune pièce distante"));

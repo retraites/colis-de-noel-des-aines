@@ -172,6 +172,29 @@ test("contrôle du rattachement à une fiche existante", async t => {
   assert.equal((await envoi(env,{...ajout,code_insee:"75056"})).status,400);
 });
 
+test("une mission close ou une fiche inconnue du service ne fait perdre aucune pièce",async t=>{
+  const {env,local}=environnement(t);
+  // L’index public peut être hors ligne au moment du dépôt.
+  t.mock.method(globalThis,"fetch",async()=>{ throw Error("Site indisponible"); });
+  const {code,city}=Object.values(fiches).find(c=>/^\d{5}$/.test(c.code) &&
+    !Object.hasOwn(fiches,c.code+"-2025-colis-de-noel-des-aines"));
+  for (const [n,champs] of [
+    {mission:"m0000000000000000"},
+    {fiche:"91114-2024-fiche-renommee"},
+    {fiche:code+"-2025-colis-de-noel-des-aines",annee:2025,code_insee:code,commune:city},
+  ].entries()) {
+    const p={...example,source:"https://mairie.example.org/bilan-"+n+".pdf",...champs};
+    const r=await envoi(env,p);
+    assert.equal(r.status,201);
+    const {id}=await r.json();
+    const recu=local.prepare("SELECT code,annee,fiche FROM propositions WHERE id=?").get(id);
+    assert.deepEqual({...recu},{code:p.code_insee,annee:Number(p.annee),fiche:null});
+  }
+  assert.equal(local.prepare("SELECT mission FROM missions_proposees").get().mission,"m0000000000000000");
+  // Sans commune reconnue, la pièce ne peut pas être rattachée.
+  assert.equal((await envoi(env,{...example,fiche:"inconnue",commune:"Lieu inconnu",code_insee:""})).status,400);
+});
+
 test("rejet des pièces non publiques et des données personnelles évidentes", async t => {
   const { env, local } = environnement(t);
   for (const champs of [
@@ -181,7 +204,7 @@ test("rejet des pièces non publiques et des données personnelles évidentes", 
     {organisme:"Contact nom@example.org"},
     {observations:example.observations+" 06 00 00 00 00"},
     {observations:"x".repeat(3501)},
-    {nom:"Une personne"}, {annee:2050}, {fiche:"inconnue"},
+    {nom:"Une personne"}, {annee:2050},
     {code_insee:"99999"}
   ]) assert.equal((await envoi(env,{...example,...champs})).status,400);
   assert.equal((await envoi(env,null,{body:"{"})).status,400);
@@ -546,7 +569,8 @@ test("la réservation et les propositions indépendantes coexistent sans publica
   assert.equal((await envoi(env,{id,action:"reserver"},{path})).status,200);
   const lire=async()=>await (await envoi(env,null,{method:"GET",path})).json();
   assert.deepEqual((await lire()).proposees,[]);
-  assert.equal((await envoi(env,{...example,mission:"non-publique"})).status,400);
+  for (const mission of ["non-publique",12,null,["m0000000000000000"]])
+    assert.equal((await envoi(env,{...example,mission})).status,400);
   assert.equal((await envoi(env,{...example,mission:""})).status,201);
   assert.equal((await envoi(env,{...example,mission:id})).status,200);
   assert.equal((await envoi(env,{...example,mission:id,observations:example.observations+" En page 4."})).status,201);
@@ -1336,7 +1360,10 @@ test("le registre brut valide un dépôt anonyme sans étendre les fiches de dé
   assert.equal(local.prepare("SELECT fiche FROM propositions WHERE id=?").get(id).fiche,fiche);
   assert.equal((await envoi(env,{...p,annee:year-1})).status,400);
   assert.equal((await envoi(env,{...p,commune:"Commune erronée"})).status,400);
-  assert.equal((await envoi(env,{...p,fiche:"decp-inconnu"})).status,400);
+  // Un marché que le service ne connaît pas ne fait pas perdre la pièce.
+  const autre=await envoi(env,{...p,fiche:"decp-inconnu"});
+  assert.equal(autre.status,201);
+  assert.equal(local.prepare("SELECT fiche FROM propositions WHERE id=?").get((await autre.json()).id).fiche,null);
   assert.equal((await approuver(env,id,{...budget,code,annee,fiche})).status,400);
   assert.deepEqual(await (await relais(env)).json(),{marches:[]});
 });
@@ -1653,7 +1680,11 @@ test("les territoires distinguent la page d'un PDF et l'article public, sans tex
   const article={...territoire,code:"2B042",etat:"annonce",organisme:"commune",annee:2004,
                  source:"https://mairie.example.org/actualites/colis-de-noel",page:0};
   const valides={territoires:[territoire,article,{...territoire,annee:2099,organisme:"autre",etat:"partielle",page:9999},
-    {...article,code:"12345",annee:2025,etat:"indice",source:"https://journal.example.org/ville/decembre-2025"}]};
+    {...article,code:"12345",annee:2025,etat:"indice",source:"https://journal.example.org/ville/decembre-2025"},
+    {...article,code:"12346",source:"https://panneaux.example.org/ville/1234-village?panneau=56789"},
+    {...article,code:"12347",source:"https://mairie.example.org/spip.php?article123"},
+    {...article,code:"12348",source:"https://mairie.example.org/index.php?option=com_content&view=article&id=12%3Acolis"},
+    {...article,code:"12349",source:"https://mairie.example.org/?uid=12&cHash="+"a1".repeat(16)+"&file=files/colis.pdf"}]};
   const rep=await territoires(env,{corps:valides});
   assert.equal(rep.status,204);
   assert.equal(await rep.text(),"");
@@ -1666,7 +1697,10 @@ test("les territoires distinguent la page d'un PDF et l'article public, sans tex
     {etat:"verse"},{etat:null},{organisme:"CCAS"},{organisme:"autres"},{organisme:undefined},
     {page:0},{page:1.5},{page:"1"},{page:10000},{page:undefined},{source:article.source},
     {centimes:123},{observations:"privé"},{fiche:"inconnue"},{paiements:[]},{id:"visiteur"},
-    ...[null,1,"",avis,achat,territoire.source+"#page=1",article.source+"?doc=1",article.source+"?",
+    ...[null,1,"",territoire.source+"#page=1",article.source+"?",article.source+"?doc=../b",
+      article.source+"?doc=1&",article.source+"?token=1",article.source+"?utm_source=lettre",article.source+"?doc=a%40b",
+      article.source+"?tel=0612345678",article.source+"?mail=a@exemple.org",article.source+"?cle="+"a1".repeat(16),
+      article.source+".pdf?doc=1",article.source+"?doc=1#page",
       article.source+"#",article.source+"%3Fid=1",article.source+"%23page",article.source+"%40exemple.org",
       article.source+"/06-12-34-56-78",article.source+"/github_pat_prive",article.source+"/token/secret",
       article.source+"%0D",article.source+"a".repeat(2048),"http://mairie.example.org/bilan",

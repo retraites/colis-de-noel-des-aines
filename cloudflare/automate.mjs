@@ -1,4 +1,4 @@
-import { aRelire, enregistrerRelecture, signalDocumentaire, aRecouper, complementValide, enregistrerComplement } from "./documentaires.mjs";
+import { aRelire, enregistrerRelecture, signalDocumentaire, misDeCote, aRecouper, complementValide, enregistrerComplement } from "./documentaires.mjs";
 
 // Ce point de terminaison n'est jamais utilisé dans le navigateur. Les nouvelles
 // propositions sont inscrites dans la file dans la transaction du dépôt.
@@ -40,7 +40,19 @@ export function demande(texte) {
   return /(?:^|[^\p{L}\p{N}_])(?:(?:corrig|erron|inexact|rectifi|conteste|incorrect)[\p{L}\p{N}_]*|corrections?|erreurs?|fausse?s?|demande de retrait|a supprimer)(?![\p{L}\p{N}_])/u.test(normalise);
 }
 
+// Ne jamais transférer le texte libre au robot, même pour les dossiers
+// antérieurs. La clé observations reste lisible par les anciens clients.
+const transmettre = lignes => lignes.map(({observations,...p}) => ({
+  ...p, observations:demande(observations) ? "correction" : "",
+}));
+
 async function liste(db, params) {
+  const masques=params.get("masques");
+  if (masques!==null && params.size===1) {
+    if (!/^[1-9][0-9]?$/.test(masques)) return echec(400,"Page de 1 à 99.");
+    const {lignes,total}=await misDeCote(db,Number(masques));
+    return json({dossiers:transmettre(lignes),total});
+  }
   if (params.get("complements")==="1" && params.size===1)
     return json(await aRecouper(db));
   if (params.get("documentaire")==="1" && params.size===1)
@@ -84,12 +96,7 @@ async function liste(db, params) {
       "WHERE f.issue IS NULL AND f.reprendre_apres<=? ORDER BY MAX(f.cree,f.reprendre_apres),f.proposition LIMIT ?")
       .bind(Date.now(),Number(limite))
   ]);
-  // Ne jamais transférer le texte libre au robot, même pour les dossiers
-  // antérieurs. La clé observations reste lisible par les anciens clients.
-  const dossiers = lot.results.map(({observations,...p}) => ({
-    ...p, observations:demande(observations) ? "correction" : "",
-  }));
-  return json({dossiers,total:compte.results[0].total});
+  return json({dossiers:transmettre(lot.results),total:compte.results[0].total});
 }
 
 async function reporter(db,p) {
@@ -139,6 +146,7 @@ async function accuser(db, p) {
   }
   // Un seul accusé par dossier. Des dossiers distincts peuvent compléter la même issue.
   // Ne jamais requalifier un ticket individuel ou réutiliser un ticket de relecture.
+  // Un lien redevenu lisible quitte le ticket commun pour son propre dossier.
   const attente=p.attente_documentaire===true;
   const lot = await db.batch([
     ...(attente ? [
@@ -147,7 +155,8 @@ async function accuser(db, p) {
         "AND NOT EXISTS (SELECT 1 FROM relectures_documentaires WHERE issue=?)")
         .bind(p.issue,p.id,p.issue,p.issue)
     ] : []),
-    db.prepare("UPDATE file_automate SET issue=?,prise_en_charge=? WHERE proposition=? AND issue IS NULL "+
+    db.prepare("UPDATE file_automate SET issue=?,prise_en_charge=? WHERE proposition=? AND "+
+      (attente ? "issue IS NULL " : "(issue IS NULL OR issue IN (SELECT issue FROM tickets_documentaires)) ")+
       "AND NOT EXISTS (SELECT 1 FROM relectures_documentaires WHERE issue=?) "+
       "AND EXISTS (SELECT 1 FROM tickets_documentaires WHERE issue=?)=?")
       .bind(p.issue,Date.now(),p.id,p.issue,p.issue,Number(attente)),

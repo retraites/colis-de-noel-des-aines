@@ -81,7 +81,7 @@ class PublicationTerritoriale(unittest.TestCase):
         self.assertEqual(edition.selection([piste], avant, c, self.public), [])
         for lien in ["https://127.0.0.1/indice", "https://service.local/indice",
                      "https://bit.ly/serie", "https://exemple.fr/archive.zip", "https://exemple.fr/secret",
-                     "https://journal.fr/avis?contact=1", "https://journal.fr/"]:
+                     "https://journal.fr/avis?contact=a@b.fr", "https://journal.fr/"]:
             self.assertEqual(edition.selection([dict(piste,source=lien)], [], [], self.public), [])
         apres = tv.integrer([self.bilan], avant, c, self.public)
         self.assertEqual((len(c), c[0]["stage"], len(c[0]["sources"])), (1, "distribue", 2))
@@ -111,6 +111,25 @@ class PublicationTerritoriale(unittest.TestCase):
             for etat in ("annonce", "remise"):
                 with self.subTest(lien=lien), self.assertRaises(ValueError):
                     tv.valider(dict(presse, etat=etat, source=lien), [], self.public)
+
+    def test_page_designee_par_un_parametre(self):
+        for lien in ("https://panneaux.fr/ville/1234-village?panneau=56789", "https://mairie.example/spip.php?article123",
+                     "https://mairie.example/?p=123", "https://mairie.example/lire?file=files/vie-locale/colis",
+                     "https://mairie.example/index.php?option=com_content&view=article&id=12%3Acolis-des-a%C3%AEn%C3%A9s",
+                     "https://mairie.example/actualites?uid=12&cHash=" + "a1" * 16):
+            d, c = dict(self.avis, source=lien, etat="remise"), []
+            with self.subTest(lien=lien):
+                self.assertEqual(tv.integrer([d], [], c, self.public), [d])
+                self.assertEqual(c[0]["sources"][0]["url"], lien)
+        for suite in ("", "page=2", "a=1&start=20", "utm_source=lettre", "fbclid=1", "token=1", "cle=" + "a1" * 16,
+                      "mail=a@b.fr", "mail=a%40b.fr", "tel=0601020304", "tel=06.01.02%2003%2004", "url=https://a.fr",
+                      "url=https%3A%2F%2Fa.fr", "a=<b>", "a=%3Cb%3E", "a=../b", "a=%2e%2e", "a=%0A", "a=%25C3", "a=%E9",
+                      "1=a", "a=1&&b=2", "session=1", "%61=1", "a=" + "b" * 201):
+            with self.subTest(suite=suite), self.assertRaises(ValueError):
+                tv.valider(dict(self.avis, source="https://panneaux.fr/ville/village?" + suite), [], self.public)
+        # Un fichier se cite sans paramètre.
+        with self.assertRaises(ValueError):
+            tv.valider(dict(self.bilan, source=self.bilan["source"] + "?v=2"), [], self.public)
 
     def test_une_campagne_preparee_ou_commune_au_ccas_devient_une_remise(self):
         for stage in ("indice", "annonce", "prepare", "achete", "inconnu"):

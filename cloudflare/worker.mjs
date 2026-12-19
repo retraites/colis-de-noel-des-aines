@@ -10,7 +10,7 @@ import { autorisee, transition } from "./origines.mjs";
 import { relecture, acces, authentifier } from "./relecture.mjs";
 import { confidentialite, droits } from "./droits.mjs";
 import { minimiser } from "./minimisation.mjs";
-import { reservations, missionConnue } from "./reservations.mjs";
+import { reservations, formatMission } from "./reservations.mjs";
 import { validerFormulaire } from "./.gen/lib/depot.mts";
 import { recevoir, verifierDepot } from "./depots.mjs";
 import { lire } from "./lire-corps.mjs";
@@ -126,12 +126,14 @@ export default {
       }
       if (!data || typeof data!=="object" || Array.isArray(data)) return refus(400,"Formulaire invalide.");
       const { mission="", ...formulaire } = data;
-      if (mission!=="" && !missionConnue(mission)) return refus(400,"Mission inconnue. Actualisez la liste des missions.");
+      // Les missions et les fiches changent entre deux déploiements. Une référence
+      // disparue ou trop récente ne fait jamais perdre une pièce.
+      if (mission!=="" && !formatMission(mission)) return refus(400,"Mission inconnue. Actualisez la liste des missions.");
       const idSaisi=typeof formulaire.fiche==="string" ? formulaire.fiche.trim() : "";
-      const nouvelle=idSaisi && !Object.hasOwn(fiches,idSaisi) && !Object.hasOwn(contrats,idSaisi)
-        ? await chercherReference(idSaisi,transition(env)) : undefined;
-      const p = validerFormulaire(formulaire,id=>Object.hasOwn(fiches,id) ? fiches[id] :
-        Object.hasOwn(contrats,id) ? contrats[id] : id===idSaisi ? nouvelle : undefined);
+      const cible=!idSaisi ? undefined : Object.hasOwn(fiches,idSaisi) ? fiches[idSaisi] :
+        Object.hasOwn(contrats,idSaisi) ? contrats[idSaisi] : await chercherReference(idSaisi,transition(env)).catch(()=>undefined);
+      if (idSaisi && !cible) delete formulaire.fiche;
+      const p = validerFormulaire(formulaire,()=>cible);
       if (typeof p === "string") return refus(400,p);
       const erreur = verifierDepot(p);
       if (erreur) return refus(400,erreur);

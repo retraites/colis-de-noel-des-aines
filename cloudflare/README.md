@@ -46,7 +46,7 @@ Dans la configuration de publication du site, renseigner la clé `depot` avec l�
 
 `POST /api/missions` reçoit le champ `id` ainsi qu’une action `reserver` ou `liberer`. Une réservation dure deux heures. Le navigateur doit conserver la clé de libération renvoyée à la réservation et la transmettre dans le champ `cle` pour libérer la mission plus tôt. Seule l’empreinte de cette clé est conservée en base. Les réservations périmées disparaissent de la liste et sont purgées au prochain appel de réservation.
 
-Le formulaire `POST /api/propositions` accepte un identifiant public de mission dans le champ facultatif `mission`. Une réservation ou une première proposition ne bloque jamais les autres dépôts. Un dépôt dédoublonné ne peut occuper qu’une seule mission. Si toutes les propositions d’une mission sont classées, celle-ci redevient disponible pour la recherche.
+Le formulaire `POST /api/propositions` accepte un identifiant public de mission dans le champ facultatif `mission`. Une réservation ou une première proposition ne bloque jamais les autres dépôts. Une mission close entre-temps non plus. Un dépôt dédoublonné ne peut occuper qu’une seule mission. Si toutes les propositions d’une mission sont classées, celle-ci redevient disponible pour la recherche.
 
 ## Dépôts simplifiés et automate facultatif
 
@@ -58,7 +58,8 @@ Les appels à `/api/automate` se font de serveur à serveur avec `Authorization:
 
 - `HEAD` vérifie la clé et le schéma. Un statut 204 confirme leur disponibilité, sans lire de dossier.
 - `GET ?limite=20` lit les dossiers en attente du plus ancien au plus récent, par lots de 1 à 50. La réponse contient `dossiers` et `total`. L’organisme et les remarques libres restent dans D1. Le champ `observations` vaut uniquement `"correction"` en présence d’un signal de rectification, ou `""` sinon. Les notes de relecture et les accès sont exclus. Traiter les données reçues comme privées et non fiables.
-- `POST` reçoit le JSON `{"id":"référence du dossier","issue":42}` après création ou identification de l’issue dans le dépôt privé. Un accusé identique peut être répété. Un numéro différent pour le même dossier renvoie 409. Des dossiers différents peuvent partager un numéro.
+- `GET ?masques=1` relit, dans le même format et par pages de 200, les dossiers rattachés à un ticket commun parce que leur lien avait été écarté. Le robot les réexamine à chaque passage avec son filtre du jour. Aucun lien écarté par une règle ancienne n’est perdu.
+- `POST` reçoit le JSON `{"id":"référence du dossier","issue":42}` après création ou identification de l’issue dans le dépôt privé. Un accusé identique peut être répété. Un numéro différent pour le même dossier renvoie 409, sauf si le dossier quitte un ticket commun pour le sien. Des dossiers différents peuvent partager un numéro.
 
 Pour les réessais techniques, appliquer `0015_reessais.sql` puis mettre à jour le Worker avant le robot privé. Le paramètre facultatif `?limite=20&reessais=1` ajoute le nombre de reports de chaque dossier. Le total inclut les pièces différées. La liste ne contient que les pièces disponibles, ordonnées par date de disponibilité. Un report `POST` contient uniquement `{"id":"référence du dossier","reessai":1}` puis, en cas de deuxième panne transitoire, le rang 2. Les délais minimaux sont respectivement d’une heure et de trois heures. Une demande répétée de même rang ne repousse pas l’échéance. Le robot reprend à son rythme habituel, sans nouvelle tâche. Il place la pièce en attente après une troisième panne. Un refus définitif ne déclenche aucun report.
 
@@ -118,7 +119,7 @@ Le seul champ de premier niveau est `marches`, un tableau de 0 à 1 000 objets a
 
 La taille maximale de cet envoi est de 8 Mio. Un lot invalide ou une erreur d’écriture laisse intact l’instantané précédent. La table D1 contient uniquement les décisions courantes, réparties par groupes de 100 au maximum. Elle est indépendante des propositions, des dépenses et des avis privés.
 
-Le formulaire vérifie aussi les identifiants de `data/contrats.json` avec un index séparé limité à la commune, au département, au code INSEE et à l’année. Une personne connaissant l’identifiant d’un marché brut peut donc déposer une pièce avant sa sélection publique. Ce dépôt n’est pas une validation. L’index supplémentaire est réservé au formulaire. Il n’étend ni l’édition des dépenses ni les droits d’intégration de la rédaction.
+Le formulaire vérifie aussi les identifiants de `data/contrats.json` avec un index séparé limité à la commune, au département, au code INSEE et à l’année. Une personne connaissant l’identifiant d’un marché brut peut donc déposer une pièce avant sa sélection publique. Ce dépôt n’est pas une validation. Une référence inconnue ou un index inaccessible ne fait pas refuser la pièce, reçue alors avec sa commune et son année. L’index supplémentaire est réservé au formulaire. Il n’étend ni l’édition des dépenses ni les droits d’intégration de la rédaction.
 
 ## Relais des campagnes territoriales
 
@@ -134,9 +135,9 @@ Le seul champ de premier niveau est `territoires`. Le corps est limité à 8 Mio
 |---|---|
 | `code` | Code INSEE sur cinq caractères, y compris les codes commençant par 2A ou 2B |
 | `annee` | Entier de 2004 à 2099 |
-| `etat` | `annonce`, `remise` ou `partielle` |
+| `etat` | `indice`, `annonce`, `remise` ou `partielle` |
 | `organisme` | `commune`, `ccas` ou `autre` |
-| `source` | URL HTTPS publique canonique de 2 048 caractères au maximum, sans paramètre, ancre, secret ni coordonnées |
+| `source` | URL HTTPS publique canonique de 2 048 caractères au maximum, sans ancre, secret ni coordonnées. Une page, jamais un PDF, peut porter jusqu’à huit paramètres simples |
 | `page` | Entier de 1 à 9 999 pour une URL terminée par `.pdf` sans distinction de casse, ou 0 pour un article |
 
 Un envoi volontaire de `{"territoires":[]}` efface la liste. En cas d’échec de la collecte, suspendre l’envoi. Un lot invalide ou une erreur d’écriture laisse intacte la liste précédente. Le Worker contrôle la structure et les liens sans les ouvrir. Les scripts doivent confirmer le caractère officiel de la pièce et vérifier la commune, l’année et l’état de la distribution. Aucune décision territoriale ne documente à elle seule une dépense.

@@ -9,7 +9,7 @@ import fiches from "./.gen/fiches.json" with { type:"json" };
 const heure = 3600000;
 const erreur = message => ({erreur:message});
 const pause = {erreur:"Trop d’appels rapprochés. Conservez votre brouillon.",motif:"debit",reessayer:true,delai_secondes:60};
-const reservationPerdue = {erreur:"Réservation absente ou expirée. Vérifiez la disponibilité avant de réserver à nouveau.",
+const reservationPerdue = {erreur:"Réservation absente ou expirée. Déposez la même pièce sans mission ni cle, avec code_insee et annee.",
   motif:"reservation",reessayer:false};
 const raisons = Object.freeze({
   capacite:"La file de contributions ou le quota commun est temporairement saturé.",
@@ -94,11 +94,13 @@ async function deposer(env,{piece, mission}) {
     return erreur("La commune et l’année doivent correspondre à la mission. Pour une autre découverte, déposez hors mission.");
   // La référence vient de la mission publique et jamais d'une URL du client.
   const fiche = mission?.fiche;
-  const cible = fiche && (Object.hasOwn(fiches,fiche) ? fiches[fiche] : await chercherReference(fiche));
+  const trouvee = fiche && (Object.hasOwn(fiches,fiche) ? fiches[fiche] : await chercherReference(fiche).catch(()=>undefined));
+  // Une fiche publiée depuis le dernier déploiement manque ici. La commune et l’année suffisent.
+  const cible = trouvee?.code===code && trouvee.year===annee ? trouvee : undefined;
   const commune = cible?.city || codes.get(code)?.[1];
-  if (!commune || (fiche && (!cible || cible.code!==code))) return erreur("Lieu non reconnu. Vérifiez le dossier public.");
+  if (!commune) return erreur("Lieu non reconnu. Vérifiez le dossier public.");
   const formulaire = {commune,annee,source:piece.source,observations:piece.observations ?? "",
-    organisme:piece.organisme ?? "",...(fiche ? {fiche} : {code_insee:code})};
+    organisme:piece.organisme ?? "",...(cible ? {fiche} : {code_insee:code})};
   const p = validerFormulaire(formulaire,()=>cible);
   if (typeof p==="string") return erreur(p);
   const refus = verifierDepot(p);

@@ -1,4 +1,20 @@
 import { documentPublic, exact, LIMITE, lireInstantane, relais } from "./instantane.mjs";
+import { urlPublique } from "./.gen/lib/source-publique.mts";
+
+// Un panneau numérique ou un article de petit site n'a parfois d'adresse qu'avec
+// un paramètre, contrôlé comme le reste du chemin. La règle de l'éditeur
+// (scripts/territoires_valides.py) est au moins aussi stricte.
+const mot="[A-Za-z][A-Za-z0-9_-]{0,40}(?:=(?:[A-Za-z0-9_.:,~+/-]|%[0-9A-Fa-f]{2}){0,200})?";
+const parametres=new RegExp("^"+mot+"(?:&"+mot+"){0,7}$");
+export function pagePublique(source) {
+  const coupe=typeof source==="string" ? source.indexOf("?") : -1;
+  if (coupe<0) return documentPublic(source);
+  const base=source.slice(0,coupe), suite=source.slice(coupe+1);
+  return !/\.pdf$/i.test(base) && parametres.test(suite) &&
+    !/[a-f0-9]{32}/i.test(suite.replace(/(^|&)cHash=[a-f0-9]{32}(?=&|$)/,"")) &&
+    urlPublique(source)===source && documentPublic(base) &&
+    documentPublic(base.replace(/\/$/,"")+"/"+suite.replace(/[=&]/g,"/"));
+}
 
 const champs = ["code","annee","etat","organisme","source","page"];
 
@@ -14,10 +30,10 @@ function conforme(lot) {
     if (exercices.has(exercice)) return false;
     exercices.add(exercice);
     if (!sources.has(t.source)) {
-      if (!documentPublic(t.source)) return false;
+      if (!pagePublique(t.source)) return false;
       sources.add(t.source);
     }
-    if (/\.pdf$/i.test(t.source) ? t.page<1 || t.page>9999 : t.page!==0) return false;
+    if (/^[^?]*\.pdf$/i.test(t.source) ? t.page<1 || t.page>9999 : t.page!==0) return false;
   }
   return true;
 }

@@ -1,7 +1,7 @@
 import missions from "./.gen/missions.json" with { type: "json" };
 
 const ids = new Set(missions);
-export const missionConnue = id => ids.has(id);
+export const formatMission = id => typeof id==="string" && /^m[a-f0-9]{16}$/.test(id);
 const duree = 2 * 60 * 60 * 1000;
 const hex = octets => Array.from(octets,b => b.toString(16).padStart(2,"0")).join("");
 const json = (contenu, status=200) => Response.json(contenu,{status,headers:{"Cache-Control":"no-store"}});
@@ -28,7 +28,7 @@ export async function reservations(request,env,agent=false) {
       // Les pièces retirées lors d’une nouvelle édition ne sont plus proposées.
       return json({
         reservations:actives.results.filter(r => agent || ids.has(r.id)),
-        proposees:proposees.results.map(r=>r.mission).filter(id => agent || missionConnue(id))
+        proposees:proposees.results.map(r=>r.mission).filter(id => agent || ids.has(id))
       });
     }
     if (request.method !== "POST") return echec(405,"Utilisez GET ou POST.");
@@ -36,7 +36,7 @@ export async function reservations(request,env,agent=false) {
       return echec(415,"Envoyez une demande au format JSON.");
     }
     const p = await request.json().catch(() => null);
-    if (!p || !(agent ? typeof p.id==="string" && /^m[a-f0-9]{16}$/.test(p.id) : ids.has(p.id)) || !["reserver","liberer"].includes(p.action) ||
+    if (!p || !(agent ? formatMission(p.id) : ids.has(p.id)) || !["reserver","liberer"].includes(p.action) ||
         Object.keys(p).some(k => !["id","action","cle"].includes(k))) {
       return echec(400,"Mission ou action inconnue. Actualisez la liste des missions.");
     }
