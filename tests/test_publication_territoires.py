@@ -3,6 +3,7 @@ from copy import deepcopy
 from datetime import datetime, timezone
 import json
 from pathlib import Path
+import re
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -298,6 +299,15 @@ class PublicationTerritoriale(unittest.TestCase):
                 self.assertEqual(edition.lire_ajouts(), decisions[:n])
         with depot(decisions[:201]), self.assertRaises(ValueError):
             edition.lire_ajouts()
+
+    def test_l_action_verse_tous_les_exports_que_le_catalogue_regenere(self):
+        # Une annonce de Noël 2026 change aussi le suivi des marchés de la commune.
+        self.assertIn("public/donnees/controle-marches-2026.csv", edition.EXPORTS)
+        action = (tv.ROOT / ".github/workflows/territoires.yml").read_text(encoding="utf-8")
+        verses, = re.findall(r"git add -- (.+)", action)
+        dossier, noms = re.search(r"(\S+)\{(.+)\}", verses).groups()
+        self.assertEqual({*verses.split()[:-1], *(dossier + n for n in noms.split(","))},
+                         {"data/territoires-valides/*.json", *edition.EXPORTS})
 
     def test_retrait_et_changement_hors_perimetre(self):
         with patch.object(edition, "recevoir", return_value=[]), patch.object(edition, "export", return_value=[]), \

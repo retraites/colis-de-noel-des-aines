@@ -20,7 +20,7 @@ TAILLE = 200
 EXPORTS = ("data/edition.json", "data/centres-campagnes.json", "data/couverture-communes.json",
            "public/donnees/territoires.json", "public/donnees/territoires.csv",
            "public/donnees/campagnes.json", "public/donnees/campagnes.csv",
-           "public/donnees/couverture-communes.csv")
+           "public/donnees/controle-marches-2026.csv", "public/donnees/couverture-communes.csv")
 
 
 def recevoir():

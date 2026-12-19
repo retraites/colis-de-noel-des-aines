@@ -41,7 +41,7 @@ jobs:
           set -euo pipefail
           npm ci --ignore-scripts --no-fund --no-audit
           python3 -B scripts/catalogue.py
-          git add -- data/territoires-valides/*.json data/edition.json data/centres-campagnes.json data/couverture-communes.json public/donnees/{territoires.json,territoires.csv,campagnes.json,campagnes.csv,couverture-communes.csv}
+          git add -- data/territoires-valides/*.json data/edition.json data/centres-campagnes.json data/couverture-communes.json public/donnees/{territoires.json,territoires.csv,campagnes.json,campagnes.csv,controle-marches-2026.csv,couverture-communes.csv}
           git diff --quiet
           python3 -B scripts/editions_territoires.py --verifier
           echo "arbre=$(git write-tree)" >> "$GITHUB_OUTPUT"
