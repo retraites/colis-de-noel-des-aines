@@ -33,6 +33,8 @@ ANNONCE = re.compile(
     r"\b(?:inscriptions?|inscri(?:re|vez)|ser(?:a|ont)|a retirer|seraient|"
     r"prochainement|vont etre|va etre|recherche de benevoles)\b"
 )
+# Balises, adresses électroniques et signes invisibles. Le relais public refuse la file entière pour un seul.
+INTERDITS = re.compile("\\s*[\x00-\x1f\x7f<>@\u202a-\u202e\u2066-\u2069]+\\s*")
 
 
 def articles_municipaux(passages, communes):
@@ -156,6 +158,7 @@ def construire(carnet=None):
             ident = publication(ligne["url"])
             if ident:
                 ligne["plateforme"] = ident[0]
+        ligne["titre"] = INTERDITS.sub(" ", ligne["titre"]).strip()
         titre = simple(ligne["titre"])
         ligne["indiceRemise"] = bool(INDICE_REMISE.search(titre) and not ANNONCE.search(titre))
         ligne["indiceSenior"] = mention_senior(titre) or bool(ligne.get("signalExtrait"))

@@ -70,7 +70,7 @@ class PassageTest(unittest.TestCase):
             visites.append({"code": "45191", "date": self.date, "site": "https://mairie.example.fr",
                             "etat": "parcouru", "examines": 1, "pistes": [
                                 {"url": "https://mairie.example.fr/nouvelle", "date": self.date,
-                                 "titre": "Colis des aînés distribués ce week-end"}]})
+                                 "titre": "Accueil > Colis des aînés distribués @ la mairie\u2069"}]})
             p.enregistrer(chemin, visites)
         else:
             raise subprocess.TimeoutExpired(script, 300)
@@ -96,6 +96,9 @@ class PassageTest(unittest.TestCase):
         with patch("passage.executer", side_effect=self.simuler) as appels:
             rapport = p.passage(self.root, self.date, ["mairies", "videos"])
             self.assertEqual(rapport["nouvelles_urls"], 1)
+            # Un signe interdit par le relais public ne fait plus refuser toute la file.
+            titres = {r["url"]: r["titre"] for r in p.lire(self.root / p.FILE)}
+            self.assertEqual(titres["https://mairie.example.fr/nouvelle"], "Accueil Colis des aînés distribués la mairie")
             self.assertEqual(rapport["etat"], "partiel")
             self.assertEqual(rapport["canaux"]["videos"]["etat"], "echec")
             appels.reset_mock()
