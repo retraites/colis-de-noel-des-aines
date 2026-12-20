@@ -177,7 +177,7 @@ def build():
     rectifications_valides.appliquer(campaigns, paiements)
     dump(PUBLIC/"paiements.json", paiements)
     csv_table(PUBLIC/"paiements.csv", paiements, paiements_valides.CHAMPS)
-    campaigns.sort(key=lambda r:(-r["year"],r["city"],r["title"]))
+    campaigns.sort(key=territoires_valides.ordre)
     dump(PUBLIC/"campagnes.json",campaigns)
     with gzip.open(DATA/"centres-communes.json.gz", "rt") as flux:
         centres = json.load(flux)

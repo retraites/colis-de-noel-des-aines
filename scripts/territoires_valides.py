@@ -263,6 +263,11 @@ def progression(avant, apres):
             and _meme_organisme(avant["organisme"], apres["organisme"]) and avant["source"] != apres["source"])
 
 
+def ordre(c):
+    """Ordre unique du registre. L'identifiant départage les communes homonymes."""
+    return -c["year"], c["city"], c["title"], c["id"]
+
+
 def integrer(lignes, connus, campagnes, public=PUBLIC, departements=None):
     if departements is None:
         departements = lire(ROOT / "data" / "departements.json")
@@ -278,7 +283,7 @@ def integrer(lignes, connus, campagnes, public=PUBLIC, departements=None):
         courants[d["code"], d["annee"]] = d
     if len({c["id"] for c in campagnes}) != len(campagnes):
         raise ValueError("Identifiant de campagne répété.")
-    campagnes.sort(key=lambda c: (-c["year"], c["city"], c["title"]))
+    campagnes.sort(key=ordre)
     return [courants[k] for k in sorted(courants)]
 
 

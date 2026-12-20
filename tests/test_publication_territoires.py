@@ -264,6 +264,17 @@ class PublicationTerritoriale(unittest.TestCase):
         self.assertEqual([(f["year"], f["stage"], len(f["sources"])) for f in c],
                          [(2025, "distribue", 1), (2024, "distribue", 2), (2023, "distribue", 1)])
 
+    def test_homonymes_dans_un_ordre_unique(self):
+        """Le registre ne dépend pas du lot où deux communes de même nom sont arrivées."""
+        self.ecrire("communes", [["01002", "Commune nouvelle", "01"], ["01003", "Village", "01"]])
+        self.ecrire("millesimes-communes", {"2025":{"total":2}, "2026":{"total":2}})
+        homonyme = dict(self.avis, code="01003", source="https://journal-local.fr/colis")
+        ensemble, par_lots = [], []
+        connus = tv.integrer([self.avis, homonyme], [], ensemble, self.public)
+        self.assertEqual([f["code"] for f in ensemble], ["01001", "01003"])
+        self.assertEqual(tv.integrer([self.avis], tv.integrer([homonyme], [], par_lots, self.public), par_lots, self.public), connus)
+        self.assertEqual(par_lots, ensemble)
+
     def test_un_seul_constat_par_noel(self):
         autre = dict(self.bilan, source="https://mairie.example/medias/MM20.pdf")
         for lignes, connus in (([self.bilan, autre], []), ([autre], [self.bilan]), ([self.bilan], [self.bilan])):
