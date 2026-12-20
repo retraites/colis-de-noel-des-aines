@@ -322,13 +322,14 @@ class Fouille(unittest.TestCase):
     def test_connexion_gardee_et_reprise(self):
         prise = "20190110000000", COLIS, "text/html", "A", "900"
         liste = json.dumps([["timestamp", "original", "mimetype", "digest", "length"], prise]).encode()
-        with patch.object(pa.http.client, "HTTPSConnection") as https, patch.object(pa.time, "sleep"), \
+        with patch.object(pa.http.client, "HTTPSConnection") as https, patch.object(pa.time, "sleep") as attentes, \
                 patch.object(pa, "PARALLELE", 1):
             connexion = https.return_value
             connexion.getresponse.side_effect = [
                 Reponse(503), Reponse(corps=b"2\n"), Reponse(corps=gzip.compress(liste)), Reponse(corps=b"[]"),
                 Reponse(403), Reponse(corps=b"1"), Reponse(corps=page("Remis.")), Reponse(404),
-                ConnectionResetError, Reponse(429), Reponse(corps=b"tronqu"), TimeoutError, Reponse(corps=b"900")]
+                ConnectionResetError, *(Reponse(429) for _ in range(5)), Reponse(corps=b"tronqu"), Reponse(504), TimeoutError,
+                Reponse(500), ConnectionResetError, Reponse(corps=b"900")]
             archive = pa.Archive()
             # La liste d'un site se demande par morceaux.
             morceaux = archive.questions("village.fr", pa.MOTIF)
@@ -343,15 +344,45 @@ class Fouille(unittest.TestCase):
             self.assertEqual(archive.questions("retire.fr", pa.MOTIF), [])
             self.assertEqual([q["matchType"] for q in archive.questions(DOCS, pa.FICHIERS)], ["prefix"])
             self.assertIn("remis", archive.page("20190110000000", COLIS).texte)
-            self.assertEqual(https.call_count, 2)
+            # Un refus ne coûte pas une nouvelle connexion.
+            self.assertEqual(https.call_count, 1)
             self.assertIsNone(archive.page("20190110000000", COLIS))
             # Une page se demande en une fois. Une question trop lourde n'est pas répétée.
             (question,) = archive.questions(COLIS)
-            for motif in ("erreur 429", "liste illisible", "délai"):
+            for motif in ("erreur 429", "liste illisible", "délai", "délai", "ConnectionResetError"):
                 with self.assertRaisesRegex(pa.Muette, motif):
                     archive.prises(question)
+            self.assertEqual([a.args[0] for a in attentes.call_args_list if a.args[0] != pa.PAUSE], [10, 10, 10, 30, 120, 600, 10])
+            self.assertEqual(https.call_count, 5)
             self.assertIn("matchType=exact", connexion.request.call_args.args[1])
             self.assertEqual(len(archive.questions("immense.fr", pa.MOTIF)), pa.MORCEAUX)
+
+    def test_archive_surchargee(self):
+        """Attendre son tour ne prend pas sur le temps de la visite et ne prolonge pas le passage."""
+        heure, duree = [0], sum(pa.ATTENTES)
+
+        def dormir(secondes):
+            heure[0] += secondes
+
+        with patch.object(pa.http.client, "HTTPSConnection") as https, patch.object(pa.time, "sleep", dormir), \
+                patch.object(pa.time, "monotonic", lambda: heure[0]):
+            https.return_value.getresponse.side_effect = lambda: Reponse(503)
+            archive = pa.Archive(duree + 200)
+            for fin in (duree, duree + sum(pa.ATTENTES[:-1])):
+                with self.assertRaisesRegex(pa.Arretee, "503"):
+                    archive.demander("/web/1", 10)
+                self.assertEqual((heure[0], archive.horloge()), (fin, 0))
+            heure[0] = archive.fin + pa.MAX_VISITE + 1
+            with self.assertRaisesRegex(pa.Muette, pa.DUREE):
+                archive.demander("/web/1", 10)
+            self.assertEqual(archive.refus, {"erreur 503": 2 * len(pa.ATTENTES) + 1})
+            # Après une si longue attente, la visite ne passe pas à la question suivante.
+            demandes = https.return_value.request
+            demandes.reset_mock()
+            heure[0] = 0
+            with patch.object(archive, "questions", return_value=[{}, {}]):
+                self.assertEqual(pa.fouiller(archive, (DOCS, pa.FICHIERS), TOUS), ([], "erreur 503"))
+            self.assertEqual(demandes.call_count, len(pa.ATTENTES) + 1)
 
 
 class Releve(unittest.TestCase):

@@ -21,6 +21,7 @@ from pathlib import Path
 from queue import Queue
 import re
 import sys
+import threading
 import time
 from urllib.parse import quote, unquote, urlencode, urlsplit
 
@@ -41,7 +42,10 @@ ARCHIVE = "web.archive.org"
 PREMIER_NOEL = 2004
 # L'archive répond lentement et refuse les connexions nombreuses. Trois suffisent, gardées ouvertes et
 # partagées entre les visites, dont une partie du temps se passe sur les sites des mairies.
-PARALLELE, VISITES, ESSAIS, DELAI, PAUSE = 3, 6, 2, 90, 1
+PARALLELE, VISITES, DELAI, PAUSE = 3, 6, 90, 1
+# Surchargée, elle refuse tout pendant quelques secondes ou quelques minutes. Une demande refusée garde
+# donc sa place et attend de plus en plus longtemps. Toute autre erreur ne vaut qu'une nouvelle demande.
+SATUREE, ATTENTES = {"erreur 429", "erreur 503", "ConnectionRefusedError"}, (10, 30, 120, 600)
 MAX_LISTE, LIGNES, MAX_PAGE = 12_000_000, 3000, 2_000_000
 # Elle abandonne aussi toute question qui dépasse une minute. La liste d'un grand site se demande
 # donc par morceaux de tant de blocs, et pas au-delà de tant de morceaux.
@@ -55,7 +59,7 @@ TRONQUE = range(900_000, 1_060_000)
 # L'archive ne reçoit presque rien de neuf sur les années passées.
 REPRISE, RETOUR = 2, 180
 # Après tant d'échecs de suite, elle est sans doute arrêtée.
-PANNE, DUREE = 12, "durée"
+PANNE, DUREE = 15, "durée"
 
 _BOITE, _POUR = "(panier|coffret|cabas|ballotin)", "(noel|aine|senior|ancien|fetes)"
 # Adresses qui parlent d'un colis. Le « Colisée » est souvent un cinéma.
@@ -78,6 +82,10 @@ DEPOT = re.compile(r"/(20[0-2][0-9])/(0[1-9]|1[0-2])/")
 
 class Muette(Exception):
     """L'archive n'a pas répondu."""
+
+
+class Arretee(Muette):
+    """Elle refuse encore après une longue attente. La visite s'arrête là."""
 
 
 def hiver(an, mois):
@@ -284,12 +292,26 @@ def fermer(connexion):
 
 
 class Archive:
-    """Connexions gardées ouvertes et partagées, pour ne pas en demander une par question."""
+    """Connexions gardées ouvertes et partagées, pour ne pas en demander une par question.
 
-    def __init__(self):
+    À la fin du passage, les visites en cours s'achèvent sans plus attendre.
+    """
+
+    def __init__(self, fin=math.inf):
+        self.fin, self.visite, self.refus = fin, threading.local(), collections.Counter()
         self.connexions = Queue()
         for _ in range(PARALLELE):
             self.connexions.put(None)
+
+    def horloge(self):
+        """Temps de la visite, sans les attentes que l'archive lui impose."""
+        return time.monotonic() - getattr(self.visite, "attente", 0)
+
+    def attendre(self, action, *options):
+        debut = time.monotonic()
+        resultat = action(*options)
+        self.visite.attente = getattr(self.visite, "attente", 0) + time.monotonic() - debut
+        return resultat
 
     @staticmethod
     def recevoir(reponse, maximum):
@@ -304,9 +326,12 @@ class Archive:
         return bytes(corps)
 
     def demander(self, chemin, maximum):
-        connexion, motif = self.connexions.get(), None
+        connexion = self.attendre(self.connexions.get)
+        reprises = {True: iter(ATTENTES), False: iter(ATTENTES[:1])}
         try:
-            for essai in range(ESSAIS):
+            if time.monotonic() > self.fin + MAX_VISITE:
+                raise Muette(DUREE)
+            while True:
                 try:
                     connexion = connexion or http.client.HTTPSConnection(ARCHIVE, timeout=DELAI)
                     connexion.request("GET", chemin, headers={"User-Agent": AGENT, "Accept-Encoding": "gzip"})
@@ -321,16 +346,19 @@ class Archive:
                     if reponse.status != 429 and reponse.status < 500:
                         time.sleep(PAUSE)
                         return reponse, corps
-                    motif = f"erreur {reponse.status}"
-                except TimeoutError:
-                    # Une question trop lourde le reste. La commune reviendra un autre jour.
-                    connexion = fermer(connexion)
-                    raise Muette("délai") from None
+                    motif = "délai" if reponse.status == 504 else f"erreur {reponse.status}"
                 except (OSError, EOFError, http.client.HTTPException) as erreur:
-                    motif = type(erreur).__name__
-                connexion = fermer(connexion)
-                time.sleep(10 * PAUSE * (essai + 1))
-            raise Muette(motif)
+                    motif = "délai" if isinstance(erreur, TimeoutError) else type(erreur).__name__
+                    connexion = fermer(connexion)
+                self.refus[motif] += 1
+                # Une question trop lourde le reste. Elle reviendra un autre jour.
+                attente = None if motif == "délai" else next(reprises[motif in SATUREE], None)
+                if attente is None or time.monotonic() + attente > self.fin:
+                    raise (Arretee if motif in SATUREE else Muette)(motif)
+                if attente > 60:
+                    # La connexion se fermerait d'elle-même.
+                    connexion = fermer(connexion)
+                self.attendre(time.sleep, attente)
         finally:
             self.connexions.put(connexion)
 
@@ -407,14 +435,14 @@ def fouiller(archive, question, manquants, connues=(), connus=()):
 
     Les pages connues se cherchent à part. Les bulletins connus servent à reconnaître leurs autres numéros.
     """
-    mairie, fin, reste, vaines = Mairie(), time.monotonic() + MAX_VISITE, MAX_COPIES, 0
+    mairie, fin, reste, vaines = Mairie(), archive.horloge() + MAX_VISITE, MAX_COPIES, 0
     pistes, vus, parus, prises, arret = [], set(), collections.Counter(), [], None
 
     def ouvrir(copie):
         """Passages utiles de cette copie. Elle est signalée si elle montre un Noël absent."""
         nonlocal reste
         horodatage, lien, fichier, vise = copie
-        if parus[vise] >= PAR_NOEL or not reste or time.monotonic() > fin:
+        if parus[vise] >= PAR_NOEL or not reste or archive.horloge() > fin:
             return None
         extraits, montres = None, {vise}
         if not fichier:
@@ -435,9 +463,11 @@ def fouiller(archive, question, manquants, connues=(), connus=()):
     try:
         for morceau in archive.questions(*question):
             try:
-                if time.monotonic() > fin:
+                if archive.horloge() > fin:
                     raise Muette(DUREE)
                 prises += archive.prises(morceau)
+            except Arretee:
+                raise
             except Muette as muette:
                 # Les autres morceaux servent déjà. Le site entier reviendra plus tard.
                 arret = str(muette)
@@ -447,12 +477,14 @@ def fouiller(archive, question, manquants, connues=(), connus=()):
             if parus[annee]:
                 continue
             try:
-                if time.monotonic() > fin:
+                if archive.horloge() > fin:
                     raise Muette(DUREE)
                 page, source = mairie.bulletin(lien) if en_ligne else None, lien
                 if page is None and horodatage and vaines < VAINES:
                     page, source = archive.bulletin(horodatage, lien), f"https://{ARCHIVE}/web/{horodatage}/{lien}"
                     vaines = 0 if page else vaines + 1
+            except Arretee:
+                raise
             except Muette as muette:
                 arret = str(muette)
                 continue
@@ -545,7 +577,8 @@ def collecter(jour, duree, limite):
     pieces = [(f.get("code"), piece["url"]) for f in fiches for piece in f["sources"]]
     pages = pages_connues(pieces + [(p.get("code"), p["url"]) for p in file], hotes)
     dossiers, connus = dossiers_connus(pieces, hotes)
-    fin, archive, arrets = time.monotonic() + duree, Archive(), []
+    fin = time.monotonic() + duree
+    archive, arrets = Archive(fin), []
 
     def visiter(recherche):
         # À l'échéance, ou si l'archive ne répond plus, les recherches restantes gardent leur tour.
@@ -586,8 +619,8 @@ def collecter(jour, duree, limite):
                                  for cible, code, _, _ in visites)
     signalees = [p["url"] for v in visites for p in v[2]]
     print("Recherches dans l'archive", dict(genres), "· sans réponse", dict(collections.Counter(filter(None, arrets))),
-          "·", len(signalees), "pièces signalées, dont", sum("#page=" in url for url in signalees), "bulletins ·",
-          len(releve["pistes"]), "à lire.")
+          "· refus reçus", dict(archive.refus), "·", len(signalees), "pièces signalées, dont",
+          sum("#page=" in url for url in signalees), "bulletins ·", len(releve["pistes"]), "à lire.")
 
 
 def main():
