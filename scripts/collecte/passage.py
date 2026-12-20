@@ -28,6 +28,7 @@ CANAUX = {
     "archives": ("presse", "presse", "--fonds plans --lots-par-fonds 2"),
     "videos": ("videos", "videos", "--pages 6"),
     "citations": ("veille-ouverte", "veille_ouverte", "--citations 10 --mastodon"),
+    "copies": ("pages-archivees", "pages_archivees", "--limite 6"),
 }
 
 
@@ -73,6 +74,9 @@ def mesurer(nom, ancien, nouveau):
         if nom == "citations":
             return {(r["date"], r["mode"], r.get("plateforme"), r["requete"], r.get("page")): r
                     for r in donnees["journal"]}
+        if nom == "copies":
+            return {code: {"etat": etat} for etat, jours in (("lu", "visites"), ("indisponible", "echecs"))
+                    for codes in donnees[jours].values() for code in codes}
         return {r["url"]: r for r in donnees["archives"]}
 
     avant, apres = lignes(ancien), lignes(nouveau)
@@ -103,12 +107,12 @@ def traiter(dossier, nom, jour, duree=0):
     sauvegarde = chemin.read_bytes()
     ancien = json.loads(sauvegarde)
     arguments, suite = options.split(), {}
+    if duree:
+        # Passage étendu : autant de communes que la durée le permet, un seul appel à la fois par hôte.
+        arguments = ["--limite", "25000"] + ["--parallele", "40"] * (nom == "mairies") + ["--duree", str(duree)]
+        suite = {"delai": duree + 600}
     if nom != "mairies":
         arguments += ["--date", jour]
-    elif duree:
-        # Passage étendu : autant de sites que la durée le permet, un seul appel à la fois par hôte.
-        arguments = ["--limite", "25000", "--parallele", "40", "--duree", str(duree)]
-        suite = {"delai": duree + 600}
     try:
         executer(dossier, script, arguments, **suite)
         nouveau = lire(chemin)
@@ -146,7 +150,7 @@ def installer(root, dossier, chemins):
             source.replace(cible)
 
 
-def passage(root, jour, canaux, hors_ligne=False, mairies=0):
+def passage(root, jour, canaux, hors_ligne=False, mairies=0, copies=0):
     historique = lire(root / SUIVI) if (root / SUIVI).exists() else {}
     recents = historique.get("canaux", {}) if historique.get("date") == jour else {}
     bilan = {"date": jour, "mode": "hors_ligne" if hors_ligne else "collecte", "canaux": {}}
@@ -156,7 +160,7 @@ def passage(root, jour, canaux, hors_ligne=False, mairies=0):
         sorties = []
         if not hors_ligne:
             for nom in dict.fromkeys(canaux):
-                duree = mairies if nom == "mairies" else 0
+                duree = {"mairies": mairies, "copies": copies}.get(nom, 0)
                 # Un passage étendu avance à chaque exécution. Les autres familles attendent le lendemain.
                 if not duree and recents.get(nom, {}).get("etat") in {"lu", "partiel", "a_jour"}:
                     continue
@@ -185,14 +189,16 @@ def main():
     groupe.add_argument("--canal", action="append", choices=CANAUX, help="Choisir une ou plusieurs familles")
     p.add_argument("--mairies", type=int, default=0, metavar="SECONDES",
                    help="Durée d'un passage étendu sur les sites des mairies, 3 600 au plus")
+    p.add_argument("--copies", type=int, default=0, metavar="SECONDES",
+                   help="Durée d'un passage étendu dans les copies archivées de ces sites, 3 600 au plus")
     args = p.parse_args()
-    if not 0 <= args.mairies <= 3600:
+    if not (0 <= args.mairies <= 3600 and 0 <= args.copies <= 3600):
         p.error("La durée du passage étendu va de 0 à 3 600 secondes.")
     jour = dt.datetime.now(ZoneInfo("Europe/Paris")).date().isoformat()
     (ROOT / "work").mkdir(exist_ok=True)
     with reserver_sortie(ROOT / FILE):
         try:
-            bilan = passage(ROOT, jour, args.canal or CANAUX, args.hors_ligne, args.mairies)
+            bilan = passage(ROOT, jour, args.canal or CANAUX, args.hors_ligne, args.mairies, args.copies)
         except (OSError, ValueError, KeyError, TypeError, subprocess.SubprocessError) as exc:
             bilan = {"date": jour, "etat": "echec", "erreur": type(exc).__name__}
             print(str(exc)[:300], file=sys.stderr)

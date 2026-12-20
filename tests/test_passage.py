@@ -127,6 +127,29 @@ class PassageTest(unittest.TestCase):
             self.assertEqual(p.passage(self.root, self.date, ["mairies"])["etat"], "deja_effectue")
         self.assertEqual([(a[-1], delai) for a, delai in appels], [("2700", 3300)] * 2)
 
+    def test_copies_archivees_a_chaque_passage(self):
+        appels = []
+        suites = [("visites", "01001"), ("echecs", "01002"), ("visites", "01002"), None]
+
+        def simuler(dossier, script, arguments, delai=300):
+            if script != "pages_archivees":
+                return self.original(dossier, script, arguments)
+            chemin = dossier / p.COLLECTE / "pages-archivees.json"
+            suite = suites[len(appels)]
+            appels.append((arguments, delai))
+            releve = p.lire(chemin)
+            if suite:
+                releve["echecs"] = {}
+                releve[suite[0]].setdefault(self.date, []).append(suite[1])
+            p.enregistrer(chemin, {**releve, "date": self.date})
+
+        with patch("passage.executer", side_effect=simuler):
+            bilans = [p.passage(self.root, self.date, ["copies"], copies=2700) for _ in suites]
+        self.assertEqual([b["etat"] for b in bilans], ["ok", "echec", "ok", "ok"])
+        self.assertEqual([b["canaux"]["copies"]["lectures"] for b in bilans], [1, 0, 1, 0])
+        self.assertEqual(appels, [(["--limite", "25000", "--duree", "2700", "--date", self.date], 3300)] * 4)
+        self.assertIn("01002", p.lire(self.root / p.COLLECTE / "pages-archivees.json")["visites"][self.date])
+
     def test_automatisation_sans_identifiant_pendant_la_lecture(self):
         flux = (ROOT / ".github/workflows/collecte.yml").read_text(encoding="utf-8")
         lecture, integration = flux.split("  integrer:\n")

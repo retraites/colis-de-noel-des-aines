@@ -1,0 +1,425 @@
+"""Retrouve dans Internet Archive les anciennes pages des mairies sur le colis des aînés.
+
+L'archive liste ses copies, y compris celles des pages disparues. Une copie n'est
+signalée que si elle montre un colis pour les aînés et un Noël encore absent du
+registre. La lecture vient ensuite et établit elle-même l'année et le niveau.
+"""
+
+import argparse
+import collections
+from concurrent.futures import ThreadPoolExecutor
+import datetime as dt
+import gzip
+import hashlib
+from html.parser import HTMLParser
+import http.client
+import io
+import json
+from pathlib import Path
+import re
+import threading
+import time
+from urllib.parse import quote, unquote, urlencode, urlsplit
+
+from lexique import HORS_SUJET, PANIER, mention_senior, piste_municipale, piste_senior
+from liens_publics import RESEAUX, adresse_publique, cle_url, domaine
+from mairies import AGENT
+from presse import simple
+from verrou import reserver_sortie
+
+ROOT = Path(__file__).resolve().parents[2]
+PUBLIC = ROOT / "public/donnees"
+RESULTAT = PUBLIC / "collecte/pages-archivees.json"
+ARCHIVE = "web.archive.org"
+PREMIER_NOEL = 2004
+# L'archive répond lentement et refuse les connexions nombreuses. Trois suffisent, gardées ouvertes.
+PARALLELE, ESSAIS, DELAI, PAUSE = 3, 2, 90, 1
+MAX_LISTE, LIGNES, MAX_PAGE = 4_000_000, 3000, 2_000_000
+# Temps, copies ouvertes et copies signalées par Noël, au plus, pour une visite.
+MAX_VISITE, MAX_COPIES, PAR_NOEL = 300, 24, 2
+# L'archive ne reçoit presque rien de neuf sur les années passées.
+REPRISE, RETOUR = 2, 180
+# Après tant d'échecs de suite, elle est sans doute arrêtée.
+PANNE = 12
+
+_BOITE, _POUR = "(panier|coffret|cabas|ballotin)", "(noel|aine|senior|ancien|fetes)"
+# Adresses qui parlent d'un colis. Le « Colisée » est souvent un cinéma.
+MOTIF = f"urlkey:.*(colis(?!ee|eum)|{_BOITE}.*{_POUR}|{_POUR}.*{_BOITE}).*"
+ANNEXES = re.compile(r"/(?:feed|amp|embed|print|tag|category|author|page/[0-9]+)(?:/|$)"
+                     r"|[?&](?:share|replytocom|print|format|tmpl|lang)=", re.I)
+VOISINAGE = 260
+NOEL = re.compile(r"\b(?:noel|fetes|fin d annee|decembre)\b")
+ANNEE = re.compile(r"\b(?:(janvier|fevrier|mars|avril|mai|juin|juillet|aout|0?[1-8]) )?(20[0-2][0-9])\b")
+JOURS = "lundi mardi mercredi jeudi vendredi samedi dimanche".split()
+MOIS = {"janvier": 1, "fevrier": 2, "novembre": 11, "decembre": 12}
+JOUR = re.compile(rf"\b({'|'.join(JOURS)}) ([0-3]?[0-9])(?:er)? ({'|'.join(MOIS)})\b")
+DATE = r"(20[0-2][0-9])-(0[1-9]|1[0-2])-"
+
+
+class Muette(Exception):
+    """L'archive n'a pas répondu."""
+
+
+def hiver(an, mois):
+    """Un article de janvier raconte le Noël précédent."""
+    return an if mois >= 9 else an - 1
+
+
+def noels_dits(texte):
+    """Noëls que désignent les années d'un texte simplifié."""
+    return {int(an) - bool(mois) for mois, an in ANNEE.findall(texte)}
+
+
+def noels_du_jour(texte, dernier):
+    """Noëls que désignent les jours cités : « samedi 14 décembre » convient à 2019, pas à 2020."""
+    noels = set()
+    for nom, quantieme, mois in JOUR.findall(texte):
+        for an in range(dernier, dernier - 7, -1):
+            try:
+                if dt.date(an + (MOIS[mois] < 3), MOIS[mois], int(quantieme)).weekday() == JOURS.index(nom):
+                    noels.add(an)
+                    break
+            except ValueError:
+                pass
+    return noels
+
+
+def noel(lien):
+    """Noël que l'adresse désigne elle-même, sinon None."""
+    chemin = unquote(urlsplit(lien).path)
+    dits = noels_dits(simple(chemin.rstrip("/").rsplit("/", 1)[-1]))
+    if dits and max(dits) - min(dits) <= 1:
+        # « 2018-2019 » désigne l'hiver qui commence en 2018.
+        return min(dits)
+    date = re.search(r"/(20[0-2][0-9])/(0[1-9]|1[0-2])/", chemin)
+    return hiver(int(date[1]), int(date[2])) if date and not dits else None
+
+
+def adresse(originale):
+    """Adresse de la page d'origine, telle que le registre la cite. None pour une page annexe."""
+    try:
+        p = urlsplit(originale)
+        if p.scheme not in ("http", "https") or p.port not in (None, 80, 443):
+            return None
+    except ValueError:
+        return None
+    lien = (f"https://{p.hostname}{quote(p.path or '/', safe='/%:@!$&()*+,;=~')}"
+            + (f"?{quote(p.query, safe='/%:@!$&()*+,;=~?')}" if p.query else ""))
+    return lien if adresse_publique(lien) and not ANNEXES.search(lien) else None
+
+
+def cle(lien):
+    return cle_url(lien).replace("://www.", "://", 1)
+
+
+def dernier_noel(horodatage):
+    """Dernier Noël dont une copie peut parler. Les inscriptions s'ouvrent dès l'été."""
+    return int(horodatage[:4]) - (int(horodatage[4:6]) < 6)
+
+
+def choisir(prises, manquants, connues=()):
+    """Copies à ouvrir, page par page : [[(horodatage, adresse, fichier, Noël visé), …], …].
+
+    Une adresse datée n'en demande qu'une. Sinon la page a pu changer d'un hiver à
+    l'autre : sa première copie, puis une par Noël absent, au plus près de la mi-janvier.
+    """
+    pages, choix = collections.defaultdict(dict), []
+    for horodatage, originale, nature, empreinte in sorted(prises):
+        lien = adresse(originale)
+        fichier = nature == "application/pdf"
+        if (not lien or not re.fullmatch("20[0-9]{12}", horodatage) or not (fichier or nature == "text/html")
+                or fichier != urlsplit(lien).path.lower().endswith(".pdf")):
+            continue
+        titre = simple(unquote(urlsplit(lien).path))
+        # Un fichier ne s'ouvre pas ici. Son adresse doit parler du colis à elle seule.
+        if HORS_SUJET.search(titre) or fichier and not piste_municipale(titre):
+            continue
+        pages[cle(lien)].setdefault(empreinte, (horodatage, lien, fichier))
+    for page in pages.keys() - set(connues):
+        versions = list(pages[page].values())
+        dit = noel(versions[0][1])
+        hivers = collections.defaultdict(list)
+        for version in versions:
+            dernier = dernier_noel(version[0])
+            if dit is None or dit <= dernier:
+                hivers[dernier if dit is None else dit].append(version)
+
+        def ecart(version, vise):
+            an, mois, jour = int(version[0][:4]), int(version[0][4:6]), int(version[0][6:8])
+            return abs((dt.date(an, mois, min(jour, 28)) - dt.date(vise + 1, 1, 15)).days)
+
+        retenues = {min(lot, key=lambda v: ecart(v, vise)): vise for vise, lot in hivers.items() if vise in manquants}
+        if dit is None and any(an <= min(hivers) for an in manquants):
+            # La plus ancienne raconte parfois des Noëls antérieurs.
+            retenues.setdefault(versions[0], min(hivers))
+        if retenues:
+            titre = simple(unquote(urlsplit(versions[0][1]).path))
+            choix.append((dit is None, not piste_senior(titre), sorted((*v, vise) for v, vise in retenues.items())))
+    return [copies for _, _, copies in sorted(choix)]
+
+
+def parcourir(copies, ouvrir):
+    """Ouvrir la première et la dernière copies, puis celles du milieu tant que le texte change entre deux."""
+    lues = {rang: ouvrir(copies[rang]) for rang in sorted({0, len(copies) - 1})}
+    suites = [(0, len(copies) - 1)]
+    while suites:
+        debut, fin = suites.pop()
+        if fin - debut > 1 and (lues[debut] is None or lues[debut] != lues[fin]):
+            milieu = (debut + fin) // 2
+            lues[milieu] = ouvrir(copies[milieu])
+            suites += (milieu, fin), (debut, milieu)
+
+
+class Page(HTMLParser):
+    """Texte visible d'une page et dates qu'elle déclare."""
+
+    def __init__(self, brut):
+        super().__init__()
+        self.morceaux, self.hivers = [], set()
+        self.feed(brut)
+        self.close()
+        self.texte = simple(" ".join(self.morceaux))
+
+    def dater(self, dates):
+        self.hivers |= {hiver(int(an), int(mois)) for an, mois in dates}
+
+    def handle_starttag(self, balise, attributs):
+        if balise in ("meta", "time"):
+            self.dater(d.groups() for _, valeur in attributs if (d := re.match(DATE, valeur or "")))
+
+    def handle_data(self, texte):
+        if self.cdata_elem in ("script", "style"):
+            self.dater(re.findall(r'"datePublished"\s*:\s*"' + DATE, texte))
+        else:
+            self.morceaux.append(texte)
+
+
+def passages(texte):
+    """Passages d'un texte simplifié où un colis est destiné aux aînés pour Noël."""
+    for m in PANIER.finditer(texte):
+        autour = texte[max(0, m.start() - VOISINAGE):m.end() + VOISINAGE]
+        if mention_senior(autour) and NOEL.search(autour) and not HORS_SUJET.search(autour):
+            yield autour
+
+
+def noels_montres(page, dernier, lien, extraits):
+    """Noëls que la page peut établir : celui de l'adresse, ceux des passages, sinon ceux de ses dates."""
+    dit = noel(lien)
+    if dit is not None:
+        return {dit}
+    dits = set()
+    for extrait in extraits:
+        dits |= noels_dits(extrait) or noels_du_jour(extrait, dernier)
+    return {an for an in dits or page.hivers if an <= dernier}
+
+
+class Archive:
+    """Une connexion gardée ouverte, pour ne pas en demander une par question."""
+
+    def __init__(self):
+        self.connexion = None
+
+    def demander(self, chemin, maximum):
+        motif = None
+        for essai in range(ESSAIS):
+            try:
+                if not self.connexion:
+                    self.connexion = http.client.HTTPSConnection(ARCHIVE, timeout=DELAI)
+                self.connexion.request("GET", chemin, headers={"User-Agent": AGENT, "Accept-Encoding": "gzip"})
+                reponse = self.connexion.getresponse()
+                corps = reponse.read(maximum + 1)
+                if len(corps) > maximum:
+                    self.fermer()
+                    return None, b""
+                if corps[:2] == b"\x1f\x8b":
+                    with gzip.GzipFile(fileobj=io.BytesIO(corps)) as flux:
+                        corps = flux.read(maximum)
+                if reponse.status != 429 and reponse.status < 500:
+                    time.sleep(PAUSE)
+                    return reponse, corps
+                motif = f"erreur {reponse.status}"
+            except TimeoutError:
+                # Une question trop lourde le reste. La commune reviendra un autre jour.
+                self.fermer()
+                raise Muette("délai") from None
+            except (OSError, EOFError, http.client.HTTPException) as erreur:
+                motif = type(erreur).__name__
+            self.fermer()
+            time.sleep(10 * PAUSE * (essai + 1))
+        raise Muette(motif)
+
+    def fermer(self):
+        if self.connexion:
+            self.connexion.close()
+        self.connexion = None
+
+    def prises(self, url, *motif):
+        """Copies d'une page, ou d'un site pour les adresses de ce motif. Aucune si l'éditeur s'y oppose."""
+        question = dict(url=url, matchType="host" if motif else "exact", output="json",
+                        fl="timestamp,original,mimetype,digest", filter=["statuscode:200", *motif],
+                        collapse="digest", limit=LIGNES)
+        reponse, corps = self.demander("/cdx/search/cdx?" + urlencode(question, doseq=True), MAX_LISTE)
+        if not reponse or reponse.status != 200:
+            return []
+        try:
+            return [tuple(ligne) for ligne in json.loads(corps or b"[]")[1:] if len(ligne) == 4]
+        except ValueError:
+            raise Muette("liste illisible") from None
+
+    def page(self, horodatage, lien):
+        """Page telle qu'elle était ce jour-là, sans le bandeau de l'archive. None si elle est illisible."""
+        reponse, corps = self.demander(f"/web/{horodatage}id_/{lien}", MAX_PAGE)
+        if not reponse or reponse.status != 200 or reponse.headers.get_content_type() != "text/html":
+            return None
+        declare = re.search(rb"charset\s*=\s*[\"']?([a-z0-9_-]+)", corps[:4000].lower())
+        encodage = reponse.headers.get_content_charset() or (declare[1].decode() if declare else "utf-8")
+        try:
+            return Page(corps.decode(encodage, "replace"))
+        except (AssertionError, LookupError, ValueError):
+            return None
+
+
+def fouiller(archive, question, manquants, connues=()):
+    """Copies à lire d'une page ou d'un site, et raison de l'arrêt si l'archive n'a pas répondu jusqu'au bout."""
+    fin, reste = time.monotonic() + MAX_VISITE, MAX_COPIES
+    pistes, vus, parus = [], set(), collections.Counter()
+
+    def ouvrir(copie):
+        """Passages utiles de cette copie. Elle est signalée si elle montre un Noël absent."""
+        nonlocal reste
+        horodatage, lien, fichier, vise = copie
+        if parus[vise] >= PAR_NOEL or not reste or time.monotonic() > fin:
+            return None
+        extraits, montres = None, {vise}
+        if not fichier:
+            reste -= 1
+            page = archive.page(horodatage, lien)
+            extraits = page and frozenset(passages(page.texte))
+            # Le même texte, repris d'une copie à l'autre, ne dit rien de plus.
+            if not extraits or extraits in vus:
+                return extraits
+            vus.add(extraits)
+            montres = noels_montres(page, dernier_noel(horodatage), lien, extraits)
+        if montres := {an for an in montres & manquants if parus[an] < PAR_NOEL}:
+            annee = min(montres, key=lambda an: (abs(an - vise), an))
+            parus[annee] += 1
+            pistes.append({"annee": annee, "url": f"https://{ARCHIVE}/web/{horodatage}/{lien}"})
+        return extraits
+
+    try:
+        for copies in choisir(archive.prises(*question), manquants, connues):
+            parcourir(copies, ouvrir)
+    except Muette as arret:
+        return pistes, str(arret)
+    return pistes, None
+
+
+def sites():
+    """Site propre à chaque commune. Un réseau social, un hébergeur ou un site partagés n'en sont pas un."""
+    adresses, partage = {}, collections.Counter()
+    for f in sorted((PUBLIC / "sites-mairies").glob("*.json")):
+        for code, (site, *_) in json.loads(f.read_text(encoding="utf-8")).items():
+            p = urlsplit(site or "")
+            if p.scheme not in ("http", "https") or not adresse_publique(site):
+                continue
+            hote = p.hostname.removeprefix("www.")
+            partage[hote] += 1
+            # Un dossier « communes » appartient au site d'une intercommunalité.
+            if (not re.search(r"/(?:les-)?communes?(?:/|$)", p.path, re.I)
+                    and not any(domaine(hote, d) for _, domaines in RESEAUX.values() for d in domaines)):
+                adresses[code] = hote
+    return {code: hote for code, hote in adresses.items() if partage[hote] == 1}
+
+
+def pages_connues(pieces, hotes):
+    """Pages déjà repérées sur le site de chaque commune, quand leur adresse ne dit pas l'année."""
+    pages = collections.defaultdict(set)
+    for code, url in pieces:
+        lien = adresse(url.partition("#")[0])
+        p = urlsplit(lien or "")
+        if (lien and p.hostname.removeprefix("www.") == hotes.get(code) and p.path.strip("/")
+                and not p.path.lower().endswith(".pdf") and noel(lien) is None):
+            pages[code].add(cle(lien))
+    return pages
+
+
+def recherches(hotes, noels, pages, releve, jour):
+    """Recherches à faire, (cible, commune) : les pages connues, puis les sites entiers. Le registre d'abord."""
+    recentes = {cible for nom, delai in (("visites", RETOUR), ("echecs", REPRISE))
+                for date, cibles in releve[nom].items() if (jour - dt.date.fromisoformat(date)).days < delai
+                for cible in cibles}
+
+    def rang(recherche):
+        cible, code = recherche
+        return code not in noels, hashlib.sha256(cible.encode()).digest()
+
+    lots = [(page, code) for code, liens in pages.items() for page in liens], [(code, code) for code in hotes]
+    return [r for lot in lots for r in sorted(lot, key=rang) if r[0] not in recentes]
+
+
+def noter(releve, nom, cibles, date):
+    """Inscrire des recherches à cette date, et nulle part ailleurs."""
+    for rubrique in ("visites", "echecs"):
+        restes = {d: [c for c in liste if c not in cibles] for d, liste in releve[rubrique].items()}
+        releve[rubrique] = {d: liste for d, liste in restes.items() if liste}
+    if cibles:
+        releve[nom][date] = sorted({*releve[nom].get(date, ()), *cibles})
+
+
+def collecter(jour, duree, limite):
+    releve = json.loads(RESULTAT.read_text(encoding="utf-8"))
+    fiches = json.loads((PUBLIC / "campagnes.json").read_text(encoding="utf-8"))
+    file = json.loads((PUBLIC / "collecte/file-documentaire.json").read_text(encoding="utf-8"))
+    noels = collections.defaultdict(set)
+    for f in fiches:
+        noels[f.get("code")].add(f["year"])
+    hotes = sites()
+    pages = pages_connues([(f.get("code"), piece["url"]) for f in fiches for piece in f["sources"]]
+                          + [(p.get("code"), p["url"]) for p in file], hotes)
+    fin, local, arrets = time.monotonic() + duree, threading.local(), []
+
+    def visiter(recherche):
+        # À l'échéance, ou si l'archive ne répond plus, les recherches restantes gardent leur tour.
+        if time.monotonic() >= fin or len(arrets) >= PANNE and all(arrets[-PANNE:]):
+            return None
+        local.archive = getattr(local, "archive", None) or Archive()
+        cible, code = recherche
+        manquants = set(range(PREMIER_NOEL, jour.year + 1)) - noels.get(code, set())
+        # Un site entier se cherche sans ses pages connues, déjà suivies une à une.
+        question, connues = ((hotes[code], MOTIF), pages.get(code, ())) if cible == code else ((cible,), ())
+        pistes, arret = fouiller(local.archive, question, manquants, connues)
+        arrets.append(arret)
+        return cible, code, pistes, arret
+
+    with ThreadPoolExecutor(max_workers=PARALLELE) as pool:
+        visites = list(filter(None, pool.map(visiter, recherches(hotes, noels, pages, releve, jour)[:limite])))
+    date = jour.isoformat()
+    noter(releve, "visites", {cible for cible, _, _, arret in visites if not arret}, date)
+    noter(releve, "echecs", {cible for cible, _, _, arret in visites if arret}, date)
+    pistes = {(p["code"], p["url"]): p for p in releve["pistes"]}
+    pistes.update({(code, p["url"]): {"code": code, **p} for _, code, lot, _ in visites for p in lot})
+    # Un Noël entré au registre depuis n'a plus besoin de sa copie.
+    releve.update(date=date, pistes=[p for _, p in sorted(pistes.items())
+                                     if p["annee"] not in noels.get(p["code"], ())])
+    temp = RESULTAT.with_suffix(".tmp")
+    temp.write_text(json.dumps(releve, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
+    temp.replace(RESULTAT)
+    print(len(visites), "recherches dans l'archive, dont", sum(v[0] != v[1] for v in visites), "de pages connues.",
+          "Sans réponse :", dict(collections.Counter(filter(None, arrets))), "·", sum(len(v[2]) for v in visites),
+          "copies signalées,", len(releve["pistes"]), "à lire.")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--duree", type=int, default=240, help="Arrêt des nouvelles recherches après ce nombre de secondes")
+    parser.add_argument("--limite", type=int, default=25000, help="Nombre de recherches")
+    parser.add_argument("--date", type=dt.date.fromisoformat, default=dt.date.today())
+    args = parser.parse_args()
+    if min(args.duree, args.limite) < 1:
+        parser.error("Indiquer une durée et un nombre de recherches positifs.")
+    with reserver_sortie(RESULTAT):
+        collecter(args.date, args.duree, args.limite)
+
+
+if __name__ == "__main__":
+    main()
