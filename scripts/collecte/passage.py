@@ -1,5 +1,6 @@
 """Actualise les pistes par lots indépendants, sans écrire dans le registre des remises."""
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 import datetime as dt
 import json
 import os
@@ -110,7 +111,7 @@ def traiter(dossier, nom, jour, duree=0):
     if duree:
         # Passage étendu : autant de communes que la durée le permet, un seul appel à la fois par hôte.
         arguments = ["--limite", "25000"] + ["--parallele", "40"] * (nom == "mairies") + ["--duree", str(duree)]
-        suite = {"delai": duree + 600}
+        suite = {"delai": duree + 900}
     if nom != "mairies":
         arguments += ["--date", jour]
     try:
@@ -159,14 +160,16 @@ def passage(root, jour, canaux, hors_ligne=False, mairies=0, copies=0):
         preparer(root, dossier)
         sorties = []
         if not hors_ligne:
-            for nom in dict.fromkeys(canaux):
-                duree = {"mairies": mairies, "copies": copies}.get(nom, 0)
-                # Un passage étendu avance à chaque exécution. Les autres familles attendent le lendemain.
-                if not duree and recents.get(nom, {}).get("etat") in {"lu", "partiel", "a_jour"}:
-                    continue
-                resultat = traiter(dossier, nom, jour, duree)
-                bilan["canaux"][nom] = resultat
-                sorties.append(COLLECTE / (CANAUX[nom][0] + ".json"))
+            durees = {nom: {"mairies": mairies, "copies": copies}.get(nom, 0) for nom in canaux}
+            # Un passage étendu avance à chaque exécution. Les autres familles attendent le lendemain.
+            a_faire = [nom for nom, duree in durees.items()
+                       if duree or recents.get(nom, {}).get("etat") not in {"lu", "partiel", "a_jour"}]
+            # Aucune autre famille n'interroge Internet Archive. Sa longue recherche avance en même temps qu'elles.
+            files = [nom for nom in a_faire if nom != "copies"], [nom for nom in a_faire if nom == "copies"]
+            with ThreadPoolExecutor(max_workers=len(files)) as pool:
+                for lot in pool.map(lambda noms: {nom: traiter(dossier, nom, jour, durees[nom]) for nom in noms}, files):
+                    bilan["canaux"].update(lot)
+            sorties += [COLLECTE / (CANAUX[nom][0] + ".json") for nom in a_faire]
             resultats = list(bilan["canaux"].values())
             if not resultats:
                 return {**bilan, "etat": "deja_effectue"}
@@ -190,10 +193,10 @@ def main():
     p.add_argument("--mairies", type=int, default=0, metavar="SECONDES",
                    help="Durée d'un passage étendu sur les sites des mairies, 3 600 au plus")
     p.add_argument("--copies", type=int, default=0, metavar="SECONDES",
-                   help="Durée d'un passage étendu dans les copies archivées de ces sites, 3 600 au plus")
+                   help="Durée d'un passage étendu dans les copies archivées de ces sites, 5 400 au plus")
     args = p.parse_args()
-    if not (0 <= args.mairies <= 3600 and 0 <= args.copies <= 3600):
-        p.error("La durée du passage étendu va de 0 à 3 600 secondes.")
+    if not (0 <= args.mairies <= 3600 and 0 <= args.copies <= 5400):
+        p.error("La durée d'un passage étendu dépasse la limite.")
     jour = dt.datetime.now(ZoneInfo("Europe/Paris")).date().isoformat()
     (ROOT / "work").mkdir(exist_ok=True)
     with reserver_sortie(ROOT / FILE):
