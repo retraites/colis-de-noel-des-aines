@@ -67,7 +67,8 @@ export async function genererFragments(destination=defaut,missions=[]) {
     if (!lot.debut) continue;
     const json=JSON.stringify(lot);
     octets+=Buffer.byteLength(json);
-    if (octets>260_000_000) throw Error("Les fiches pré-rendues dépassent 260 Mo.");
+    // GitHub Pages n'accepte pas plus de 1 Go. La place se partage avec les dossiers communaux et leurs images.
+    if (octets>400_000_000) throw Error("Les fiches pré-rendues dépassent 400 Mo.");
     await writeFile(join(dossier,nom),json);
   }
   console.log(nombre+" pages détaillées dans "+groupes.size+" lots, "+(octets/1e6).toFixed(1)+" Mo.");

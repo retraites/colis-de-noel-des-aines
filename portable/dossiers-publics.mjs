@@ -82,7 +82,7 @@ export async function publierDossiers(sortie, css, demarrage) {
   const ecrire=async(d,corps)=>{
     const texte=pageLocale(d,css,corps);
     octets+=Buffer.byteLength(texte);
-    if(octets>380_000_000) throw Error("Dossiers communaux trop volumineux");
+    if(octets>240_000_000) throw Error("Dossiers communaux trop volumineux");
     await writeFile(new URL(fichier(d.code),sortie),texte);
   };
   const stockes=new Set();
