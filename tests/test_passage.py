@@ -131,6 +131,8 @@ class PassageTest(unittest.TestCase):
     def test_copies_archivees_a_chaque_passage(self):
         appels = []
         suites = [("visites", "01001"), ("echecs", "01002"), ("visites", "01002"), None]
+        # Le relevé réel a déjà ses propres échecs.
+        p.enregistrer(self.root / p.COLLECTE / "pages-archivees.json", dict(date="2026-12-01", visites={}, echecs={}, pistes=[]))
 
         def simuler(dossier, script, arguments, delai=300):
             if script != "pages_archivees":
