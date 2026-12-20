@@ -32,17 +32,19 @@ class Reponse:
 
 
 class Fausse(pa.Archive):
-    """Archive en mémoire : copies par page ou par site, textes par année et adresse."""
+    """Archive en mémoire : copies par page ou par site, en morceaux, et textes par année et adresse."""
 
     def __init__(self, listes, pages=()):
         super().__init__()
         self.listes, self.pages, self.vues = listes, dict(pages), []
 
-    def prises(self, url, *motif):
-        liste = self.listes[url]
-        if liste is None:
+    def questions(self, url, *motif):
+        return self.listes[url]
+
+    def prises(self, morceau):
+        if morceau is None:
             raise pa.Muette("délai")
-        return list(liste)
+        return morceau
 
     def demander(self, chemin, maximum):
         horodatage, _, lien = chemin.removeprefix("/web/").partition("id_/")
@@ -138,7 +140,7 @@ class Fouille(unittest.TestCase):
         prises = [(f"{an + 1}0110000000", COLIS, "text/html", str(an)) for an in range(2012, 2021)]
         pages = {(str(an + 1), COLIS): page(f"Colis remis en décembre {min(an, 2014)} à tous les aînés.") for an in range(2012, 2021)}
         pages["2015", COLIS] = b"<p>Erreur 404</p>"
-        archive = Fausse({COLIS: prises}, pages)
+        archive = Fausse({COLIS: [prises]}, pages)
         pistes, arret = pa.fouiller(archive, (COLIS,), TOUS - {2013})
         self.assertIsNone(arret)
         # Le Noël 2013 est déjà publié. Le texte ne change plus après celui de 2014.
@@ -148,7 +150,7 @@ class Fouille(unittest.TestCase):
         self.assertEqual(archive.vues, ["2013", "2021", "2017", "2015", "2016"])
         # Deux copies au plus par Noël, et un nombre de lectures borné.
         prises = [("20190110000000", f"{SITE}/2018/12/colis-{i}/", "text/html", str(i)) for i in range(5)]
-        archive = Fausse({"village.fr": prises}, {lien: page(f"Colis {i} des aînés") for i, (_, lien, *_) in enumerate(prises)})
+        archive = Fausse({"village.fr": [prises]}, {lien: page(f"Colis {i} des aînés") for i, (_, lien, *_) in enumerate(prises)})
         self.assertEqual(len(pa.fouiller(archive, ("village.fr", pa.MOTIF), TOUS)[0]), pa.PAR_NOEL)
         with patch.object(pa, "MAX_COPIES", 1):
             self.assertEqual(len(pa.fouiller(archive, ("village.fr", pa.MOTIF), TOUS)[0]), 1)
@@ -156,34 +158,49 @@ class Fouille(unittest.TestCase):
     def test_panne_sans_perdre_les_copies_trouvees(self):
         prises = [("20190110000000", f"{SITE}/2018/12/colis/", "text/html", "A"),
                   ("20200110000000", f"{SITE}/2019/12/colis/", "text/html", "B")]
-        archive = Fausse({"village.fr": prises, "muet.fr": None}, {prises[0][1]: page("Remis aux aînés.")})
+        textes = {prises[0][1]: page("Remis aux aînés.")}
+        archive = Fausse({"village.fr": [prises], "muet.fr": [None], "grand.fr": [prises[:1], None, prises[1:]]}, textes)
         pistes, arret = pa.fouiller(archive, ("village.fr", pa.MOTIF), TOUS)
         self.assertEqual(([p["annee"] for p in pistes], arret), ([2018], "délai"))
         self.assertEqual(pa.fouiller(archive, ("muet.fr", pa.MOTIF), TOUS), ([], "délai"))
+        # Un morceau sans réponse n'empêche pas de lire les autres. Le site reviendra.
+        textes[prises[1][1]] = page("Remis aux anciens.")
+        archive = Fausse(archive.listes, textes)
+        pistes, arret = pa.fouiller(archive, ("grand.fr", pa.MOTIF), TOUS)
+        self.assertEqual(([p["annee"] for p in pistes], arret), ([2018, 2019], "délai"))
+        with patch.object(pa, "MAX_VISITE", -1):
+            self.assertEqual(pa.fouiller(archive, ("grand.fr", pa.MOTIF), TOUS), ([], "durée"))
 
     def test_connexion_gardee_et_reprise(self):
         liste = json.dumps([["timestamp", "original", "mimetype", "digest"], ["20190110000000", COLIS, "text/html", "A"]]).encode()
         with patch.object(pa.http.client, "HTTPSConnection") as https, patch.object(pa.time, "sleep"):
             connexion = https.return_value
             connexion.getresponse.side_effect = [
-                Reponse(503), Reponse(corps=gzip.compress(liste)), Reponse(403), Reponse(corps=page("Remis.")), Reponse(404),
-                ConnectionResetError, Reponse(429), Reponse(corps=b"tronqu"), TimeoutError, Reponse(corps=b"[]")]
+                Reponse(503), Reponse(corps=b"2\n"), Reponse(corps=gzip.compress(liste)), Reponse(corps=b"[]"),
+                Reponse(403), Reponse(corps=page("Remis.")), Reponse(404),
+                ConnectionResetError, Reponse(429), Reponse(corps=b"tronqu"), TimeoutError, Reponse(corps=b"900")]
             archive = pa.Archive()
-            self.assertEqual(archive.prises("village.fr", pa.MOTIF), [("20190110000000", COLIS, "text/html", "A")])
-            self.assertEqual(archive.prises("retire.fr"), [])
+            # La liste d'un site se demande par morceaux.
+            morceaux = archive.questions("village.fr", pa.MOTIF)
+            self.assertEqual([archive.prises(m) for m in morceaux], [[("20190110000000", COLIS, "text/html", "A")], []])
+            compte, *listes = [a.args[1] for a in connexion.request.call_args_list[1:]]
+            self.assertIn("showNumPages=true", compte)
+            self.assertNotIn("filter", compte)
+            for rang, demande in enumerate(listes):
+                self.assertIn("filter=statuscode%3A200&filter=urlkey%3A", demande)
+                self.assertTrue(demande.endswith(f"matchType=host&pageSize={pa.BLOCS}&page={rang}"))
+            self.assertEqual(connexion.request.call_args.kwargs["headers"]["User-Agent"], pa.AGENT)
+            self.assertEqual(archive.questions("retire.fr", pa.MOTIF), [])
             self.assertIn("remis", archive.page("20190110000000", COLIS).texte)
             self.assertEqual(https.call_count, 2)
             self.assertIsNone(archive.page("20190110000000", COLIS))
-            # Une demande trop lourde n'est pas répétée.
+            # Une page se demande en une fois. Une question trop lourde n'est pas répétée.
+            (question,) = archive.questions(COLIS)
             for motif in ("erreur 429", "liste illisible", "délai"):
                 with self.assertRaisesRegex(pa.Muette, motif):
-                    archive.prises("village.fr", pa.MOTIF)
-            self.assertEqual(archive.prises(COLIS), [])
-            demande = connexion.request.call_args_list[0]
-            self.assertIn("matchType=host", demande.args[1])
-            self.assertIn("filter=statuscode%3A200&filter=urlkey%3A", demande.args[1])
-            self.assertEqual(demande.kwargs["headers"]["User-Agent"], pa.AGENT)
+                    archive.prises(question)
             self.assertIn("matchType=exact", connexion.request.call_args.args[1])
+            self.assertEqual(len(archive.questions("immense.fr", pa.MOTIF)), pa.MORCEAUX)
 
 
 class Releve(unittest.TestCase):
@@ -245,11 +262,12 @@ class Releve(unittest.TestCase):
         # Un site muet se reprend deux jours plus tard. Un Noël publié depuis n'attend plus de lecture.
         self.assertEqual(self.passer("2026-12-21", fouiller)[0], [])
         self.ecrire("campagnes", self.fiches + [dict(code="01002", year=2016, sources=[dict(url="https://bourg.fr/ccas/")])])
+        self.ecrire("sites-mairies/02", {"02001": ["https://neuf.fr", "fiche"]})
         vues, releve = self.passer("2026-12-22", lambda *_: ([], None))
-        # Une page connue depuis se cherche à son tour.
-        self.assertEqual((vues, releve["echecs"]), (["https://bourg.fr/ccas", "muet.fr"], {}))
+        # Une page connue depuis se cherche à son tour. Le site muet passe après ceux qui attendent encore.
+        self.assertEqual((vues, releve["echecs"]), (["https://bourg.fr/ccas", "neuf.fr", "muet.fr"], {}))
         self.assertEqual([p["code"] for p in releve["pistes"]], ["01001"] * 2)
-        self.assertEqual(len(self.passer("2027-07-01", lambda *_: ([], None))[0]), 6)
+        self.assertEqual(len(self.passer("2027-07-01", lambda *_: ([], None))[0]), 7)
 
     def test_ordre_echeance_et_archive_arretee(self):
         self.assertEqual(self.passer("2026-12-20", lambda *_: ([], None), limite=1)[0], ["https://bourg.fr/seniors"])

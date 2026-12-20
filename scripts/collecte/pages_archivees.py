@@ -35,8 +35,11 @@ PREMIER_NOEL = 2004
 # L'archive répond lentement et refuse les connexions nombreuses. Trois suffisent, gardées ouvertes.
 PARALLELE, ESSAIS, DELAI, PAUSE = 3, 2, 90, 1
 MAX_LISTE, LIGNES, MAX_PAGE = 4_000_000, 3000, 2_000_000
+# Elle abandonne aussi toute question qui dépasse une minute. La liste d'un grand site se demande
+# donc par morceaux de tant de blocs, et pas au-delà de tant de morceaux.
+BLOCS, MORCEAUX = 20, 8
 # Temps, copies ouvertes et copies signalées par Noël, au plus, pour une visite.
-MAX_VISITE, MAX_COPIES, PAR_NOEL = 300, 24, 2
+MAX_VISITE, MAX_COPIES, PAR_NOEL = 420, 24, 2
 # L'archive ne reçoit presque rien de neuf sur les années passées.
 REPRISE, RETOUR = 2, 180
 # Après tant d'échecs de suite, elle est sans doute arrêtée.
@@ -253,18 +256,28 @@ class Archive:
             self.connexion.close()
         self.connexion = None
 
-    def prises(self, url, *motif):
-        """Copies d'une page, ou d'un site pour les adresses de ce motif. Aucune si l'éditeur s'y oppose."""
-        question = dict(url=url, matchType="host" if motif else "exact", output="json",
-                        fl="timestamp,original,mimetype,digest", filter=["statuscode:200", *motif],
-                        collapse="digest", limit=LIGNES)
+    def lister(self, **question):
+        """Réponse de l'index des copies. None si l'éditeur s'oppose à leur lecture."""
         reponse, corps = self.demander("/cdx/search/cdx?" + urlencode(question, doseq=True), MAX_LISTE)
         if not reponse or reponse.status != 200:
-            return []
+            return None
         try:
-            return [tuple(ligne) for ligne in json.loads(corps or b"[]")[1:] if len(ligne) == 4]
+            return json.loads(corps or b"null")
         except ValueError:
             raise Muette("liste illisible") from None
+
+    def questions(self, url, *motif):
+        """Questions à poser pour une page, ou pour les adresses d'un site qui suivent ce motif."""
+        question = dict(url=url, output="json", fl="timestamp,original,mimetype,digest",
+                        filter=["statuscode:200", *motif], collapse="digest")
+        if not motif:
+            return [question | dict(matchType="exact", limit=LIGNES)]
+        site = dict(matchType="host", pageSize=BLOCS)
+        morceaux = self.lister(url=url, showNumPages="true", **site) or 0
+        return [question | site | dict(page=rang) for rang in range(min(morceaux, MORCEAUX))]
+
+    def prises(self, question):
+        return [tuple(ligne) for ligne in (self.lister(**question) or [])[1:] if len(ligne) == 4]
 
     def page(self, horodatage, lien):
         """Page telle qu'elle était ce jour-là, sans le bandeau de l'archive. None si elle est illisible."""
@@ -282,7 +295,7 @@ class Archive:
 def fouiller(archive, question, manquants, connues=()):
     """Copies à lire d'une page ou d'un site, et raison de l'arrêt si l'archive n'a pas répondu jusqu'au bout."""
     fin, reste = time.monotonic() + MAX_VISITE, MAX_COPIES
-    pistes, vus, parus = [], set(), collections.Counter()
+    pistes, vus, parus, prises, arret = [], set(), collections.Counter(), [], None
 
     def ouvrir(copie):
         """Passages utiles de cette copie. Elle est signalée si elle montre un Noël absent."""
@@ -307,11 +320,19 @@ def fouiller(archive, question, manquants, connues=()):
         return extraits
 
     try:
-        for copies in choisir(archive.prises(*question), manquants, connues):
+        for morceau in archive.questions(*question):
+            try:
+                if time.monotonic() > fin:
+                    raise Muette("durée")
+                prises += archive.prises(morceau)
+            except Muette as muette:
+                # Les autres morceaux servent déjà. Le site entier reviendra plus tard.
+                arret = str(muette)
+        for copies in choisir(prises, manquants, connues):
             parcourir(copies, ouvrir)
-    except Muette as arret:
-        return pistes, str(arret)
-    return pistes, None
+    except Muette as muette:
+        arret = str(muette)
+    return pistes, arret
 
 
 def sites():
@@ -344,14 +365,18 @@ def pages_connues(pieces, hotes):
 
 
 def recherches(hotes, noels, pages, releve, jour):
-    """Recherches à faire, (cible, commune) : les pages connues, puis les sites entiers. Le registre d'abord."""
+    """Recherches à faire, (cible, commune) : les pages connues, puis les sites entiers.
+
+    Les communes du registre passent d'abord, les questions restées sans réponse à la fin.
+    """
     recentes = {cible for nom, delai in (("visites", RETOUR), ("echecs", REPRISE))
                 for date, cibles in releve[nom].items() if (jour - dt.date.fromisoformat(date)).days < delai
                 for cible in cibles}
+    muettes = {cible for cibles in releve["echecs"].values() for cible in cibles}
 
     def rang(recherche):
         cible, code = recherche
-        return code not in noels, hashlib.sha256(cible.encode()).digest()
+        return cible in muettes, code not in noels, hashlib.sha256(cible.encode()).digest()
 
     lots = [(page, code) for code, liens in pages.items() for page in liens], [(code, code) for code in hotes]
     return [r for lot in lots for r in sorted(lot, key=rang) if r[0] not in recentes]
