@@ -194,7 +194,8 @@ class Releve(unittest.TestCase):
         for dossier in ("sites-mairies", "collecte"):
             (self.public / dossier).mkdir()
         self.sortie = self.public / "collecte/pages-archivees.json"
-        for nom, valeur in (("PUBLIC", self.public), ("RESULTAT", self.sortie)):
+        # Une seule recherche à la fois, pour que leur ordre se vérifie.
+        for nom, valeur in (("PUBLIC", self.public), ("RESULTAT", self.sortie), ("PARALLELE", 1)):
             remplace = patch.object(pa, nom, valeur)
             remplace.start()
             self.addCleanup(remplace.stop)
@@ -236,8 +237,8 @@ class Releve(unittest.TestCase):
 
         vues, releve = self.passer("2026-12-20", fouiller)
         # Les pages connues d'abord, celles du registre en tête, puis les sites entiers.
-        self.assertEqual(sorted(vues[:2]), ["https://bourg.fr/seniors", "https://village.fr/ccas"])
-        self.assertEqual(sorted(vues[2:]), ["bourg.fr", "muet.fr", "village.fr"])
+        self.assertEqual(vues[:2], ["https://bourg.fr/seniors", "https://village.fr/ccas"])
+        self.assertEqual((sorted(vues[2:4]), vues[4:]), (["bourg.fr", "muet.fr"], ["village.fr"]))
         self.assertEqual((releve["date"], releve["visites"], releve["echecs"]), ("2026-12-20", {
             "2026-12-20": ["01001", "01002", "https://bourg.fr/seniors", "https://village.fr/ccas"]}, {"2026-12-20": ["01008"]}))
         self.assertEqual([(p["code"], p["annee"]) for p in releve["pistes"]], [("01001", 2016)] * 2 + [("01002", 2016)] * 2)
@@ -253,7 +254,7 @@ class Releve(unittest.TestCase):
     def test_ordre_echeance_et_archive_arretee(self):
         self.assertEqual(self.passer("2026-12-20", lambda *_: ([], None), limite=1)[0], ["https://bourg.fr/seniors"])
         self.assertEqual(self.passer("2026-12-20", lambda *_: ([], None), duree=-1)[0], [])
-        with patch.object(pa, "PANNE", 1), patch.object(pa, "PARALLELE", 1):
+        with patch.object(pa, "PANNE", 1):
             vues, releve = self.passer("2026-12-20", lambda *_: ([], "délai"))
         self.assertEqual((vues, releve["echecs"]), (["https://village.fr/ccas"], {"2026-12-20": ["https://village.fr/ccas"]}))
         self.assertEqual(releve["visites"], {"2026-12-20": ["https://bourg.fr/seniors"]})
