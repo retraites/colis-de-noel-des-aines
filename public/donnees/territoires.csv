@@ -170,6 +170,7 @@
 06091;2026;annonce;commune;https://www.peille.fr/a-mon-service/ccas/;0
 06108;2025;annonce;ccas;https://www.laroquettesursiagne.com/wp-content/uploads/2025/10/Magazine_La_Roquette_N22_octobre_2025.pdf;7
 06121;2020;indice;ccas;https://www.saint-jean-cap-ferrat.fr/action-municipale/social-et-sante/seniors/;0
+06130;2020;annonce;ccas;https://udaf06.fr/wp-content/uploads/2021/10/UDAF06-RAPPORT-ACTIVITE-2020.pdf;17
 06134;2020;remise;commune;https://mairiedeseranon.fr/wp-content/uploads/2023/03/Bulletin-Municipal-Janvier-2021.pdf;18
 06136;2020;remise;ccas;https://www.sospel.fr/wp-content/uploads/2021/01/Le-mag-de-Sospel-1.pdf;5
 06136;2026;indice;ccas;https://www.sospel.fr/ccas-repas-ou-colis-de-noel/;0
@@ -2851,6 +2852,8 @@
 71040;2020;annonce;autre;https://montceau-news.com/montceau_et_sa_region/blanzy/631033-blanzy-344.html;0
 71064;2021;remise;ccas;https://www.bruailles.fr/static/5221f29d2e3f684de15ff927b2af5f5e/4-decembre--21-vf.pdf;5
 71079;2026;annonce;ccas;https://www.mairiechampagnat71.fr/mairie/presentation-ccas-champagnat/;0
+71081;2021;indice;ccas;https://www.champforgeuil.fr/wp-content/uploads/2022/02/bulletin-champforgeuil_janv-2022-final_compressed.pdf;9
+71081;2024;indice;ccas;https://www.champforgeuil.fr/wp-content/uploads/2024/07/Champfo-Mag-Juillet-Decembre-2024_compressed.pdf;20
 71082;2021;annonce;ccas;https://www.champlecy.fr/wp-content/uploads/2022/08/Compte-Rendu-22-09-2021.pdf;4
 71093;2021;indice;ccas;https://lachapellesaintsauveur.fr/vie-municipale/action-sociale/;0
 71154;2023;indice;ccas;https://mairie-crissey.fr/wp-content/uploads/2024/04/Note-de-Presentation-breve-et-synthetique-sur-les-informations-financieres-essentielles-CA-2023.pdf;1
@@ -3428,8 +3431,10 @@
 83009;2026;annonce;commune;https://www.bandol.fr/wp-content/uploads/2026/05/Mag-nov-dec.pdf;2
 83012;2017;annonce;ccas;https://barjols.fr/wp-content/uploads/2021/10/2017_BM_DECEMBRE-1.pdf;12
 83012;2018;annonce;ccas;https://barjols.fr/wp-content/uploads/2021/10/2018_BM_DECEMBRE-1.pdf;12
+83019;2024;annonce;commune;https://www.varactu.fr/noel-a-bormes-des-surprises-pour-les-aines-des-heros-celebres-et-une-immersion-culturelle-inedite/;0
 83031;2026;annonce;ccas;https://www.lecannetdesmaures.com/app/uploads/1/2026/11/2026_11_CannetPassion_n%C2%B048.pdf;8
 83032;2026;annonce;ccas;https://villedecarces.fr/mairie-de-carces/demarches-services/colis-noel-ccas/;0
+83034;2025;indice;ccas;https://www.carqueiranne.fr/fileadmin/DOCUMENTS_BUDGETAIRE/2025/CCAS/ROB_2025_CCAS.pdf;21
 83036;2021;remise;ccas;https://www.cavalaire.fr/sites/default/files/cavalaire_mag_janv_2022_planche_web.pdf;8
 83036;2024;annonce;ccas;https://www.cavalaire.fr/sites/default/files/mag_decembre_2024.pdf;12
 83036;2025;annonce;ccas;https://www.cavalaire.fr/sites/default/files/mag_dec_2025_compressed_1.pdf;9
@@ -3464,6 +3469,8 @@
 83092;2019;annonce;ccas;https://www.pignans.fr/ccas-colis-de-noel/;0
 83092;2021;annonce;ccas;https://www.pignans.fr/colis-de-noel-2021/;0
 83098;2016;annonce;ccas;https://www.le-pradet.fr/wp-content/uploads/2016/11/Inscription-colis-de-N%C3%B6el-2016.pdf;1
+83098;2022;annonce;ccas;https://www.le-pradet.fr/wp-content/uploads/2022/09/34-MAG-AUTOMNE-2022-BAT-WEB.pdf;7
+83098;2024;annonce;ccas;https://www.le-pradet.fr/wp-content/uploads/2024/09/PRADET-MAG-AUTOMNE-2024-web-par-pages.pdf;13
 83106;2020;indice;commune;https://mairie-rocbaron.fr/fileadmin/user_upload/Rocbaron/Bulletin_municipal/BM_2020_12.pdf;15
 83106;2021;annonce;ccas;https://mairie-rocbaron.fr/fileadmin/user_upload/Rocbaron/Bulletin_municipal/BM-2022-01.pdf;8
 83106;2025;annonce;ccas;https://mairie-rocbaron.fr/fileadmin/user_upload/Rocbaron/Bulletin_municipal/BM_Automne_2025_site_internet.pdf;6
