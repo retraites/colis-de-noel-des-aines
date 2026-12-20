@@ -45,7 +45,7 @@ def enregistrer(f, objet):
 
 
 def preparer(root, dossier):
-    for chemin in [SCRIPTS, COLLECTE, PUBLIC / "sites-mairies",
+    for chemin in [SCRIPTS, Path("scripts/veille_publique"), COLLECTE, PUBLIC / "sites-mairies",
                    *[PUBLIC / (s + ".json") for s in ("communes", "millesimes-communes",
                       "variations-communes", "campagnes", "marches")],
                    *[Path("data", s + ".json") for s in ("lexique-seniors", "flux-presse", "examens-recherche")]]:
@@ -111,7 +111,7 @@ def traiter(dossier, nom, jour, duree=0):
     if duree:
         # Passage étendu : autant de communes que la durée le permet, un seul appel à la fois par hôte.
         arguments = ["--limite", "25000"] + ["--parallele", "40"] * (nom == "mairies") + ["--duree", str(duree)]
-        suite = {"delai": duree + 900}
+        suite = {"delai": duree + 1200}
     if nom != "mairies":
         arguments += ["--date", jour]
     try:
@@ -193,9 +193,9 @@ def main():
     p.add_argument("--mairies", type=int, default=0, metavar="SECONDES",
                    help="Durée d'un passage étendu sur les sites des mairies, 3 600 au plus")
     p.add_argument("--copies", type=int, default=0, metavar="SECONDES",
-                   help="Durée d'un passage étendu dans les copies archivées de ces sites, 5 400 au plus")
+                   help="Durée d'un passage étendu dans les copies archivées de ces sites, 10 800 au plus")
     args = p.parse_args()
-    if not (0 <= args.mairies <= 3600 and 0 <= args.copies <= 5400):
+    if not (0 <= args.mairies <= 3600 and 0 <= args.copies <= 10800):
         p.error("La durée d'un passage étendu dépasse la limite.")
     jour = dt.datetime.now(ZoneInfo("Europe/Paris")).date().isoformat()
     (ROOT / "work").mkdir(exist_ok=True)

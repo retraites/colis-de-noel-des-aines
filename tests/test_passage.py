@@ -126,7 +126,7 @@ class PassageTest(unittest.TestCase):
             for _ in range(2):
                 self.assertEqual(p.passage(self.root, self.date, ["mairies"], mairies=2700)["canaux"]["mairies"]["lectures"], 1)
             self.assertEqual(p.passage(self.root, self.date, ["mairies"])["etat"], "deja_effectue")
-        self.assertEqual([(a[-1], delai) for a, delai in appels], [("2700", 3600)] * 2)
+        self.assertEqual([(a[-1], delai) for a, delai in appels], [("2700", 3900)] * 2)
 
     def test_copies_archivees_a_chaque_passage(self):
         appels = []
@@ -150,8 +150,10 @@ class PassageTest(unittest.TestCase):
             bilans = [p.passage(self.root, self.date, ["copies"], copies=2700) for _ in suites]
         self.assertEqual([b["etat"] for b in bilans], ["ok", "echec", "ok", "ok"])
         self.assertEqual([b["canaux"]["copies"]["lectures"] for b in bilans], [1, 0, 1, 0])
-        self.assertEqual(appels, [(["--limite", "25000", "--duree", "2700", "--date", self.date], 3600)] * 4)
+        self.assertEqual(appels, [(["--limite", "25000", "--duree", "2700", "--date", self.date], 3900)] * 4)
         self.assertIn("01002", p.lire(self.root / p.COLLECTE / "pages-archivees.json")["visites"][self.date])
+        # La copie de travail emporte aussi la lecture des bulletins.
+        subprocess.run([sys.executable, "-B", "-c", "import pages_archivees"], cwd=self.root / p.SCRIPTS, check=True)
 
     def test_archive_interrogee_pendant_la_visite_des_mairies(self):
         ensemble, ordre = threading.Barrier(2, timeout=30), []
@@ -179,6 +181,7 @@ class PassageTest(unittest.TestCase):
         # Un passage qui a attendu part du registre du moment, pas de celui de sa demande.
         self.assertEqual(flux.count("ref: main"), 2)
         self.assertNotIn("GITHUB_SHA", flux)
+        self.assertLess(lecture.index("poppler-utils"), lecture.index("scripts/collecte/passage.py"))
         etapes = ["group: lots-depenses", 'git diff --quiet "$DEPART" HEAD -- $RELEVES', "--hors-ligne",
                   "unittest discover", "node --test", "npm test", "[skip ci]", "push origin", "--etat-pr",
                   "merge_method=squash", "gh workflow run pages.yml --ref main"]

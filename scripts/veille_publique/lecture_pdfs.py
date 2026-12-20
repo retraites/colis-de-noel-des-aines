@@ -252,26 +252,29 @@ def _reperer(pdf):
     return 0
 
 
-def _isole(bulletin=False):
+def _isole(mode="--document"):
     """Un processus par document, y compris pour le DNS et les transferts lents."""
     import resource
     for cle, valeur in ((resource.RLIMIT_AS, 768 * 1024**2), (resource.RLIMIT_CPU, 16),
                         (resource.RLIMIT_CORE, 0), (resource.RLIMIT_FSIZE, MAX_SORTIE)):
         resource.setrlimit(cle, (valeur, valeur))
     fin = time.monotonic() + DELAI - 2
-    entree = json.loads(sys.stdin.buffer.read(2150))
-    adresse, citations = _adresse(entree["url"]), _citations(entree)
-    resultat = None if bulletin else _resultat("indisponible")
-    if adresse:
+    resultat, citations = _resultat("indisponible") if mode == "--document" else None, ()
+    if mode == "--recu":
+        pdf = sys.stdin.buffer.read(MAX_PDF + 1)
+        pdf = pdf if len(pdf) <= MAX_PDF and pdf.startswith(b"%PDF-") else None
+    else:
+        entree = json.loads(sys.stdin.buffer.read(2150))
+        adresse, citations = _adresse(entree["url"]), _citations(entree)
         # Relèvement propre à ce processus éphémère pour les bulletins illustrés.
         piece.MAX_PDF = MAX_PDF
-        pdf = piece._telecharger(adresse)
-        if pdf:
-            resultat = _reperer(pdf) if bulletin else _analyser(pdf, fin, citations)
+        pdf = piece._telecharger(adresse) if adresse else None
+    if pdf:
+        resultat = _analyser(pdf, fin, citations) if mode == "--document" else _reperer(pdf)
     sys.stdout.buffer.write(json.dumps(resultat, ensure_ascii=True).encode("ascii"))
 
 
-def _lire(source, pages=(), mode="--document"):
+def _lancer(entree, mode):
     # L'enfant reçoit un environnement minimal, sans variable d'authentification.
     enfant = subprocess.Popen(
         [sys.executable, "-I", "-B", str(Path(__file__).resolve()), mode],
@@ -279,10 +282,7 @@ def _lire(source, pages=(), mode="--document"):
         env=ENV, cwd="/", start_new_session=True, shell=False,
     )
     try:
-        entree = {"url": source}
-        if pages:
-            entree["pages"] = pages
-        brut, _ = enfant.communicate(json.dumps(entree).encode("ascii"), timeout=DELAI)
+        brut, _ = enfant.communicate(entree, timeout=DELAI)
     except subprocess.TimeoutExpired:
         # Le groupe englobe aussi le lecteur PDF ou l'OCR éventuellement en cours.
         try:
@@ -298,14 +298,30 @@ def _lire(source, pages=(), mode="--document"):
     return json.loads(brut)
 
 
-def reperer(source):
-    """Page d'un bulletin qui parle du colis, zéro si aucune, None s'il n'a pas pu être lu."""
+def _lire(source, pages=(), mode="--document"):
+    entree = {"url": source}
+    if pages:
+        entree["pages"] = pages
+    return _lancer(json.dumps(entree).encode("ascii"), mode)
+
+
+def _page(lire):
     try:
-        page = _lire(source, mode="--bulletin") if _adresse(source) else None
+        page = lire()
         return page if type(page) is int and 0 <= page <= MAX_PAGES else None
     except Exception:
         # Un échec du DNS, de TLS ou d'un outil ne doit pas annuler le lot.
         return None
+
+
+def reperer(source):
+    """Page d'un bulletin qui parle du colis, zéro si aucune, None s'il n'a pas pu être lu."""
+    return _page(lambda: _lire(source, mode="--bulletin") if _adresse(source) else None)
+
+
+def reperer_recu(pdf):
+    """Même lecture d'un bulletin déjà téléchargé."""
+    return _page(lambda: _lancer(pdf, "--recu"))
 
 
 def _traiter(entree):
@@ -379,9 +395,9 @@ def lire_lot(entrees):
 
 
 if __name__ == "__main__":
-    if sys.argv[1:] not in (["--document"], ["--bulletin"]) or not sys.flags.isolated:
+    if sys.argv[1:] not in (["--document"], ["--bulletin"], ["--recu"]) or not sys.flags.isolated:
         sys.exit(2)
     try:
-        _isole(sys.argv[1] == "--bulletin")
+        _isole(sys.argv[1])
     except Exception:
         sys.exit(1)

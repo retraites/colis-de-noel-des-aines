@@ -13,7 +13,7 @@ jobs:
   relever:
     if: github.repository == 'retraites/colis-de-noel-des-aines' && github.ref == 'refs/heads/main' && vars.EDITION_AUTOMATIQUE == 'oui'
     runs-on: ubuntu-latest
-    timeout-minutes: 140
+    timeout-minutes: 190
     outputs:
       base: ${{ steps.base.outputs.base }}
     steps:
@@ -24,10 +24,12 @@ jobs:
           persist-credentials: false
       - id: base
         run: echo "base=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Préparer la lecture des bulletins archivés
+        run: command -v pdftotext >/dev/null || (sudo apt-get -qq update && sudo apt-get -qq install -y --no-install-recommends poppler-utils)
       # Aucun identifiant n'est présent pendant la lecture des sites.
       - name: Relever les actualités publiques
         run: |
-          python3 -B scripts/collecte/passage.py --mairies 2700 --copies 5400 \
+          python3 -B scripts/collecte/passage.py --mairies 2700 --copies 9000 \
             --canal mairies --canal flux --canal archives --canal videos --canal citations --canal copies
       - name: Conserver les relevés pour leur intégration
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9

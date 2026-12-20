@@ -214,16 +214,16 @@ export function SourcesBase({
             Relevé initial des sites municipaux
           </a>
           <a href="/donnees/collecte/pages-archivees.json">
-            Anciennes pages municipales repérées dans Internet Archive
+            Anciennes pages et anciens bulletins repérés dans Internet Archive
           </a>
         </div>
         <p>
           La recherche automatique sur les sites municipaux porte sur les
           articles WordPress. Les nouveaux passages cherchent « colis », «
-          panier » et « coffret ». Les pages disparues ou modifiées depuis sont
-          cherchées dans les copies d’Internet Archive. Les PDF scannés, les sites
-          d’un autre format et les documents conservés en mairie demandent un
-          autre passage.
+          panier » et « coffret ». Les pages disparues ou modifiées depuis et les
+          anciens bulletins sont cherchés dans les copies d’Internet Archive. Les
+          PDF scannés, les sites d’un autre format et les documents conservés en
+          mairie demandent un autre passage.
         </p>
       </details>
     </section>

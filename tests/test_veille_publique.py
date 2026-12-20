@@ -263,6 +263,14 @@ class Visites(TestCase):
         self.assertEqual(self.visiter({BASE + "robots.txt": (301, "https://tiers.example.org/")}), ("indisponible", []))
         self.assertEqual(self.visiter({}), ("indisponible", []))
 
+    def test_bulletin_deja_recu(self):
+        for lecture, page in ((7, 7), (0, 0), (None, None), (lecture_pdfs._resultat("indisponible"), None), (True, None), (900, None)):
+            with patch.object(lecture_pdfs, "_lancer", return_value=lecture) as lancer:
+                self.assertEqual(lecture_pdfs.reperer_recu(b"%PDF-"), page)
+                lancer.assert_called_once_with(b"%PDF-", "--recu")
+        with patch.object(lecture_pdfs, "_lancer", side_effect=OSError):
+            self.assertIsNone(lecture_pdfs.reperer_recu(b"%PDF-"))
+
     def test_passage_qui_parle_du_colis(self):
         for texte in ("Le CCAS a remis 230 colis\n de Noël aux an-\nciens du village.",
                       "Fêtes de fin d'année. Un panier garni attend chaque habitant de 75 ans et plus."):

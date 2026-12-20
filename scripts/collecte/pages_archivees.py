@@ -1,6 +1,6 @@
-"""Retrouve dans Internet Archive les anciennes pages des mairies sur le colis des aînés.
+"""Retrouve dans Internet Archive les anciennes pages et les bulletins des mairies sur le colis des aînés.
 
-L'archive liste ses copies, y compris celles des pages disparues. Une copie n'est
+L'archive liste ses copies, y compris celles des documents disparus. Une copie n'est
 signalée que si elle montre un colis pour les aînés et un Noël encore absent du
 registre. La lecture vient ensuite et établit elle-même l'année et le niveau.
 """
@@ -14,10 +14,13 @@ import hashlib
 from html.parser import HTMLParser
 import http.client
 import io
+import itertools
 import json
+import math
 from pathlib import Path
+from queue import Queue
 import re
-import threading
+import sys
 import time
 from urllib.parse import quote, unquote, urlencode, urlsplit
 
@@ -28,26 +31,39 @@ from presse import simple
 from verrou import reserver_sortie
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "scripts"))
+# La veille des sites reconnaît déjà un bulletin à son nom, le Noël qu'il raconte et la page du colis.
+from veille_publique import lecture_actes, lecture_pdfs
+
 PUBLIC = ROOT / "public/donnees"
 RESULTAT = PUBLIC / "collecte/pages-archivees.json"
 ARCHIVE = "web.archive.org"
 PREMIER_NOEL = 2004
-# L'archive répond lentement et refuse les connexions nombreuses. Trois suffisent, gardées ouvertes.
-PARALLELE, ESSAIS, DELAI, PAUSE = 3, 2, 90, 1
-MAX_LISTE, LIGNES, MAX_PAGE = 4_000_000, 3000, 2_000_000
+# L'archive répond lentement et refuse les connexions nombreuses. Trois suffisent, gardées ouvertes et
+# partagées entre les visites, dont une partie du temps se passe sur les sites des mairies.
+PARALLELE, VISITES, ESSAIS, DELAI, PAUSE = 3, 6, 2, 90, 1
+MAX_LISTE, LIGNES, MAX_PAGE = 12_000_000, 3000, 2_000_000
 # Elle abandonne aussi toute question qui dépasse une minute. La liste d'un grand site se demande
 # donc par morceaux de tant de blocs, et pas au-delà de tant de morceaux.
 BLOCS, MORCEAUX = 20, 8
 # Temps, copies ouvertes et copies signalées par Noël, au plus, pour une visite.
-MAX_VISITE, MAX_COPIES, PAR_NOEL = 420, 24, 2
+MAX_VISITE, MAX_COPIES, PAR_NOEL = 600, 24, 2
+# Un bulletin qui ne dit rien du colis dans tant de copies de suite n'en parle sans doute jamais.
+VAINES = 5
+# L'archive n'a souvent gardé que le premier mégaoctet d'un fichier, qui ne s'ouvre plus. Taille compressée.
+TRONQUE = range(900_000, 1_060_000)
 # L'archive ne reçoit presque rien de neuf sur les années passées.
 REPRISE, RETOUR = 2, 180
 # Après tant d'échecs de suite, elle est sans doute arrêtée.
-PANNE = 12
+PANNE, DUREE = 12, "durée"
 
 _BOITE, _POUR = "(panier|coffret|cabas|ballotin)", "(noel|aine|senior|ancien|fetes)"
 # Adresses qui parlent d'un colis. Le « Colisée » est souvent un cinéma.
 MOTIF = f"urlkey:.*(colis(?!ee|eum)|{_BOITE}.*{_POUR}|{_POUR}.*{_BOITE}).*"
+FICHIERS = "urlkey:.*[.]pdf.*"
+# Mots qui varient d'un numéro à l'autre d'un même bulletin, en plus des mois.
+VARIABLES = set("hiver printemps ete automne trimestre semestre no num numero page pages web bd hd def version "
+                "compresse compressed de du des la le les et".split())
 ANNEXES = re.compile(r"/(?:feed|amp|embed|print|tag|category|author|page/[0-9]+)(?:/|$)"
                      r"|[?&](?:share|replytocom|print|format|tmpl|lang)=", re.I)
 VOISINAGE = 260
@@ -57,6 +73,7 @@ JOURS = "lundi mardi mercredi jeudi vendredi samedi dimanche".split()
 MOIS = {"janvier": 1, "fevrier": 2, "novembre": 11, "decembre": 12}
 JOUR = re.compile(rf"\b({'|'.join(JOURS)}) ([0-3]?[0-9])(?:er)? ({'|'.join(MOIS)})\b")
 DATE = r"(20[0-2][0-9])-(0[1-9]|1[0-2])-"
+DEPOT = re.compile(r"/(20[0-2][0-9])/(0[1-9]|1[0-2])/")
 
 
 class Muette(Exception):
@@ -94,7 +111,7 @@ def noel(lien):
     if dits and max(dits) - min(dits) <= 1:
         # « 2018-2019 » désigne l'hiver qui commence en 2018.
         return min(dits)
-    date = re.search(r"/(20[0-2][0-9])/(0[1-9]|1[0-2])/", chemin)
+    date = DEPOT.search(chemin)
     return hiver(int(date[1]), int(date[2])) if date and not dits else None
 
 
@@ -127,7 +144,7 @@ def choisir(prises, manquants, connues=()):
     l'autre : sa première copie, puis une par Noël absent, au plus près de la mi-janvier.
     """
     pages, choix = collections.defaultdict(dict), []
-    for horodatage, originale, nature, empreinte in sorted(prises):
+    for horodatage, originale, nature, empreinte, _ in sorted(prises):
         lien = adresse(originale)
         fichier = nature == "application/pdf"
         if (not lien or not re.fullmatch("20[0-9]{12}", horodatage) or not (fichier or nature == "text/html")
@@ -159,6 +176,50 @@ def choisir(prises, manquants, connues=()):
             titre = simple(unquote(urlsplit(versions[0][1]).path))
             choix.append((dit is None, not piste_senior(titre), sorted((*v, vise) for v, vise in retenues.items())))
     return [copies for _, _, copies in sorted(choix)]
+
+
+def publication(lien):
+    """Mots qui nomment un bulletin, sans ses dates ni ses numéros."""
+    nom = lecture_actes._net(unquote(urlsplit(lien).path).rsplit("/", 1)[-1][:-4])
+    return frozenset(m for m in re.sub("[0-9]+", " ", nom).split()
+                     if len(m) > 1 and m not in lecture_actes.MOIS and m not in VARIABLES)
+
+
+def bulletins(prises, manquants, connus):
+    """Autres numéros des bulletins connus, (adresse, Noël, à chercher en ligne, date de la copie à ouvrir).
+
+    Le meilleur de chaque Noël absent vient d'abord, puis le deuxième de chacun.
+    """
+    fichiers, rangs, noms = collections.defaultdict(dict), {}, set(connus.values())
+    for horodatage, originale, nature, empreinte, taille in sorted(prises):
+        lien = adresse(originale)
+        if (nature == "application/pdf" and re.fullmatch("20[0-9]{12}", horodatage) and lien
+                and lien.lower().endswith(".pdf") and cle(lien) not in connus):
+            entier = not (taille.isdigit() and int(taille) in TRONQUE)
+            fichiers[cle(lien)].setdefault(empreinte, (horodatage, lien, entier))
+    for versions in fichiers.values():
+        versions = list(versions.values())
+        premiere, lien, _ = versions[0]
+        chemin, mots = unquote(urlsplit(lien).path), publication(lien)
+        # La moitié des mots suffit. Un fichier dont l'adresse parle du colis est déjà choisi.
+        if piste_municipale(simple(chemin)) or not any(2 * len(mots & m) >= len(mots | m) for m in noms):
+            continue
+        copies = [horodatage for horodatage, _, entier in versions if entier]
+        nom, depot = lecture_actes._net(chemin.rsplit("/", 1)[-1][:-4]), DEPOT.search(chemin)
+        an, mois = lecture_actes._periode(nom, f"{depot[1]}-{depot[2]}" if depot else "")
+        if an:
+            seance = lecture_actes.SEANCE.search(nom)
+            interet = lecture_actes.DECISION.get(mois, 3) if seance else lecture_actes.PARUTION.get(mois, 5)
+            # Un numéro d'été ne parle guère du colis. Un « Bulletin 2019 » raconte plus souvent le Noël 2018.
+            if interet <= 3 and (vises := [n for n in ((an,) if mois else (an - 1, an)) if n in manquants]):
+                rangs[lien, vises[0], True, (copies or [""])[0]] = 0, interet, vises[0]
+            continue
+        # Sans date dans son adresse, un bulletin précède sa copie. Une telle adresse en porte parfois plusieurs.
+        for horodatage in copies if len(copies) > 1 else [(copies or [""])[0]]:
+            vise = int((horodatage or premiere)[:4]) - 1
+            if vise in manquants:
+                rangs[lien, vise, len(copies) < 2, horodatage] = 0, 3, vise
+    return lecture_actes._choisir(rangs)
 
 
 def parcourir(copies, ouvrir):
@@ -216,45 +277,62 @@ def noels_montres(page, dernier, lien, extraits):
     return {an for an in dits or page.hivers if an <= dernier}
 
 
+def fermer(connexion):
+    """Une connexion fermée se remplace à la demande suivante."""
+    if connexion:
+        connexion.close()
+
+
 class Archive:
-    """Une connexion gardée ouverte, pour ne pas en demander une par question."""
+    """Connexions gardées ouvertes et partagées, pour ne pas en demander une par question."""
 
     def __init__(self):
-        self.connexion = None
+        self.connexions = Queue()
+        for _ in range(PARALLELE):
+            self.connexions.put(None)
+
+    @staticmethod
+    def recevoir(reponse, maximum):
+        """Corps d'une réponse, None s'il est trop gros ou trop long à venir."""
+        corps, fin = bytearray(), time.monotonic() + DELAI
+        if (reponse.length or 0) > maximum:
+            return None
+        while bloc := reponse.read(1 << 18):
+            corps += bloc
+            if len(corps) > maximum or time.monotonic() > fin:
+                return None
+        return bytes(corps)
 
     def demander(self, chemin, maximum):
-        motif = None
-        for essai in range(ESSAIS):
-            try:
-                if not self.connexion:
-                    self.connexion = http.client.HTTPSConnection(ARCHIVE, timeout=DELAI)
-                self.connexion.request("GET", chemin, headers={"User-Agent": AGENT, "Accept-Encoding": "gzip"})
-                reponse = self.connexion.getresponse()
-                corps = reponse.read(maximum + 1)
-                if len(corps) > maximum:
-                    self.fermer()
-                    return None, b""
-                if corps[:2] == b"\x1f\x8b":
-                    with gzip.GzipFile(fileobj=io.BytesIO(corps)) as flux:
-                        corps = flux.read(maximum)
-                if reponse.status != 429 and reponse.status < 500:
-                    time.sleep(PAUSE)
-                    return reponse, corps
-                motif = f"erreur {reponse.status}"
-            except TimeoutError:
-                # Une question trop lourde le reste. La commune reviendra un autre jour.
-                self.fermer()
-                raise Muette("délai") from None
-            except (OSError, EOFError, http.client.HTTPException) as erreur:
-                motif = type(erreur).__name__
-            self.fermer()
-            time.sleep(10 * PAUSE * (essai + 1))
-        raise Muette(motif)
-
-    def fermer(self):
-        if self.connexion:
-            self.connexion.close()
-        self.connexion = None
+        connexion, motif = self.connexions.get(), None
+        try:
+            for essai in range(ESSAIS):
+                try:
+                    connexion = connexion or http.client.HTTPSConnection(ARCHIVE, timeout=DELAI)
+                    connexion.request("GET", chemin, headers={"User-Agent": AGENT, "Accept-Encoding": "gzip"})
+                    reponse = connexion.getresponse()
+                    corps = self.recevoir(reponse, maximum)
+                    if corps is None:
+                        connexion = fermer(connexion)
+                        return None, b""
+                    if corps[:2] == b"\x1f\x8b":
+                        with gzip.GzipFile(fileobj=io.BytesIO(corps)) as flux:
+                            corps = flux.read(maximum)
+                    if reponse.status != 429 and reponse.status < 500:
+                        time.sleep(PAUSE)
+                        return reponse, corps
+                    motif = f"erreur {reponse.status}"
+                except TimeoutError:
+                    # Une question trop lourde le reste. La commune reviendra un autre jour.
+                    connexion = fermer(connexion)
+                    raise Muette("délai") from None
+                except (OSError, EOFError, http.client.HTTPException) as erreur:
+                    motif = type(erreur).__name__
+                connexion = fermer(connexion)
+                time.sleep(10 * PAUSE * (essai + 1))
+            raise Muette(motif)
+        finally:
+            self.connexions.put(connexion)
 
     def lister(self, **question):
         """Réponse de l'index des copies. None si l'éditeur s'oppose à leur lecture."""
@@ -267,17 +345,17 @@ class Archive:
             raise Muette("liste illisible") from None
 
     def questions(self, url, *motif):
-        """Questions à poser pour une page, ou pour les adresses d'un site qui suivent ce motif."""
-        question = dict(url=url, output="json", fl="timestamp,original,mimetype,digest",
+        """Questions à poser pour une page, ou pour les adresses d'un dossier ou d'un site qui suivent ce motif."""
+        question = dict(url=url, output="json", fl="timestamp,original,mimetype,digest,length",
                         filter=["statuscode:200", *motif], collapse="digest")
         if not motif:
             return [question | dict(matchType="exact", limit=LIGNES)]
-        site = dict(matchType="host", pageSize=BLOCS)
+        site = dict(matchType="prefix" if url.endswith("/") else "host", pageSize=BLOCS)
         morceaux = self.lister(url=url, showNumPages="true", **site) or 0
         return [question | site | dict(page=rang) for rang in range(min(morceaux, MORCEAUX))]
 
     def prises(self, question):
-        return [tuple(ligne) for ligne in (self.lister(**question) or [])[1:] if len(ligne) == 4]
+        return [tuple(ligne) for ligne in (self.lister(**question) or [])[1:] if len(ligne) == 5]
 
     def page(self, horodatage, lien):
         """Page telle qu'elle était ce jour-là, sans le bandeau de l'archive. None si elle est illisible."""
@@ -291,10 +369,45 @@ class Archive:
         except (AssertionError, LookupError, ValueError):
             return None
 
+    def bulletin(self, horodatage, lien):
+        """Page d'un bulletin qui parle du colis des aînés, zéro si aucune, None s'il est illisible."""
+        reponse, corps = self.demander(f"/web/{horodatage}id_/{lien}", lecture_pdfs.MAX_PDF)
+        return lecture_pdfs.reperer_recu(corps) if reponse and reponse.status == 200 else None
 
-def fouiller(archive, question, manquants, connues=()):
-    """Copies à lire d'une page ou d'un site, et raison de l'arrêt si l'archive n'a pas répondu jusqu'au bout."""
-    fin, reste = time.monotonic() + MAX_VISITE, MAX_COPIES
+
+class Mairie:
+    """Site actuel d'une mairie, interrogé selon ses règles. Un bulletin resté en ligne s'y lit bien plus vite."""
+
+    def __init__(self):
+        self.politiques = {}
+
+    def politique(self, hote):
+        if hote not in self.politiques:
+            try:
+                visite = lecture_actes._Visite(hote, lecture_actes._destination(hote), math.inf)
+                self.politiques[hote] = None if visite.regles() else visite.politique
+            except (OSError, ValueError, http.client.HTTPException):
+                self.politiques[hote] = None
+        return self.politiques[hote]
+
+    def bulletin(self, lien):
+        """Même résultat que dans l'archive, None si le bulletin n'est plus en ligne ou si le site est fermé."""
+        politique = self.politique(urlsplit(lien).hostname)
+        try:
+            if not politique or not politique.accepte(lien):
+                return None
+        except ValueError:
+            return None
+        time.sleep(politique.delai)
+        return lecture_pdfs.reperer(lien)
+
+
+def fouiller(archive, question, manquants, connues=(), connus=()):
+    """Copies à lire d'une page, d'un dossier ou d'un site, et raison de l'arrêt si l'archive n'a pas répondu jusqu'au bout.
+
+    Les pages connues se cherchent à part. Les bulletins connus servent à reconnaître leurs autres numéros.
+    """
+    mairie, fin, reste, vaines = Mairie(), time.monotonic() + MAX_VISITE, MAX_COPIES, 0
     pistes, vus, parus, prises, arret = [], set(), collections.Counter(), [], None
 
     def ouvrir(copie):
@@ -323,13 +436,29 @@ def fouiller(archive, question, manquants, connues=()):
         for morceau in archive.questions(*question):
             try:
                 if time.monotonic() > fin:
-                    raise Muette("durée")
+                    raise Muette(DUREE)
                 prises += archive.prises(morceau)
             except Muette as muette:
                 # Les autres morceaux servent déjà. Le site entier reviendra plus tard.
                 arret = str(muette)
         for copies in choisir(prises, manquants, connues):
             parcourir(copies, ouvrir)
+        for lien, annee, en_ligne, horodatage in bulletins(prises, manquants, connus) if connus else ():
+            if parus[annee]:
+                continue
+            try:
+                if time.monotonic() > fin:
+                    raise Muette(DUREE)
+                page, source = mairie.bulletin(lien) if en_ligne else None, lien
+                if page is None and horodatage and vaines < VAINES:
+                    page, source = archive.bulletin(horodatage, lien), f"https://{ARCHIVE}/web/{horodatage}/{lien}"
+                    vaines = 0 if page else vaines + 1
+            except Muette as muette:
+                arret = str(muette)
+                continue
+            if page:
+                parus[annee] += 1
+                pistes.append({"annee": annee, "url": f"{source}#page={page}"})
     except Muette as muette:
         arret = str(muette)
     return pistes, arret
@@ -364,8 +493,21 @@ def pages_connues(pieces, hotes):
     return pages
 
 
-def recherches(hotes, noels, pages, releve, jour):
-    """Recherches à faire, (cible, commune) : les pages connues, puis les sites entiers.
+def dossiers_connus(pieces, hotes):
+    """Dossiers du site de chaque commune où se trouvent les bulletins déjà repérés, sans leur année, et noms de ces bulletins."""
+    dossiers, connus = collections.defaultdict(set), collections.defaultdict(dict)
+    for code, url in pieces:
+        lien = adresse(url.partition("#")[0])
+        p = urlsplit(lien or "")
+        if lien and p.hostname.removeprefix("www.") == hotes.get(code) and p.path.lower().endswith(".pdf"):
+            parents = itertools.takewhile(lambda dossier: not re.search("(19|20)[0-9]{2}", dossier), p.path.split("/")[:-1])
+            dossiers[code].add(f"https://{hotes[code]}{'/'.join(parents)}/")
+            connus[code][cle(lien)] = publication(lien)
+    return dossiers, connus
+
+
+def recherches(hotes, noels, pages, dossiers, releve, jour):
+    """Recherches à faire, (cible, commune) : les pages et les dossiers de bulletins connus, puis les sites entiers.
 
     Les communes du registre passent d'abord, les questions restées sans réponse à la fin.
     """
@@ -378,7 +520,8 @@ def recherches(hotes, noels, pages, releve, jour):
         cible, code = recherche
         return cible in muettes, code not in noels, hashlib.sha256(cible.encode()).digest()
 
-    lots = [(page, code) for code, liens in pages.items() for page in liens], [(code, code) for code in hotes]
+    lots = ([(cible, code) for groupe in (pages, dossiers) for code, cibles in groupe.items() for cible in cibles],
+            [(code, code) for code in hotes])
     return [r for lot in lots for r in sorted(lot, key=rang) if r[0] not in recentes]
 
 
@@ -399,25 +542,35 @@ def collecter(jour, duree, limite):
     for f in fiches:
         noels[f.get("code")].add(f["year"])
     hotes = sites()
-    pages = pages_connues([(f.get("code"), piece["url"]) for f in fiches for piece in f["sources"]]
-                          + [(p.get("code"), p["url"]) for p in file], hotes)
-    fin, local, arrets = time.monotonic() + duree, threading.local(), []
+    pieces = [(f.get("code"), piece["url"]) for f in fiches for piece in f["sources"]]
+    pages = pages_connues(pieces + [(p.get("code"), p["url"]) for p in file], hotes)
+    dossiers, connus = dossiers_connus(pieces, hotes)
+    fin, archive, arrets = time.monotonic() + duree, Archive(), []
 
     def visiter(recherche):
         # À l'échéance, ou si l'archive ne répond plus, les recherches restantes gardent leur tour.
-        if time.monotonic() >= fin or len(arrets) >= PANNE and all(arrets[-PANNE:]):
+        if time.monotonic() >= fin or len(arrets) >= PANNE and all(a and a != DUREE for a in arrets[-PANNE:]):
             return None
-        local.archive = getattr(local, "archive", None) or Archive()
         cible, code = recherche
         manquants = set(range(PREMIER_NOEL, jour.year + 1)) - noels.get(code, set())
-        # Un site entier se cherche sans ses pages connues, déjà suivies une à une.
-        question, connues = ((hotes[code], MOTIF), pages.get(code, ())) if cible == code else ((cible,), ())
-        pistes, arret = fouiller(local.archive, question, manquants, connues)
+        if cible == code:
+            # Un site entier se cherche sans ses pages connues, déjà suivies une à une.
+            demande = (hotes[code], MOTIF), manquants, pages.get(code, ())
+        elif cible.endswith("/"):
+            demande = (cible, FICHIERS), manquants, (), connus[code]
+        else:
+            demande = (cible,), manquants
+        try:
+            pistes, arret = fouiller(archive, *demande)
+        except Exception as erreur:
+            # Une réponse aberrante ne doit pas perdre tout le passage.
+            pistes, arret = [], type(erreur).__name__
         arrets.append(arret)
         return cible, code, pistes, arret
 
-    with ThreadPoolExecutor(max_workers=PARALLELE) as pool:
-        visites = list(filter(None, pool.map(visiter, recherches(hotes, noels, pages, releve, jour)[:limite])))
+    with ThreadPoolExecutor(max_workers=VISITES) as pool:
+        suite = recherches(hotes, noels, pages, dossiers, releve, jour)[:limite]
+        visites = list(filter(None, pool.map(visiter, suite)))
     date = jour.isoformat()
     noter(releve, "visites", {cible for cible, _, _, arret in visites if not arret}, date)
     noter(releve, "echecs", {cible for cible, _, _, arret in visites if arret}, date)
@@ -429,9 +582,12 @@ def collecter(jour, duree, limite):
     temp = RESULTAT.with_suffix(".tmp")
     temp.write_text(json.dumps(releve, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
     temp.replace(RESULTAT)
-    print(len(visites), "recherches dans l'archive, dont", sum(v[0] != v[1] for v in visites), "de pages connues.",
-          "Sans réponse :", dict(collections.Counter(filter(None, arrets))), "·", sum(len(v[2]) for v in visites),
-          "copies signalées,", len(releve["pistes"]), "à lire.")
+    genres = collections.Counter("sites" if cible == code else "dossiers" if cible.endswith("/") else "pages"
+                                 for cible, code, _, _ in visites)
+    signalees = [p["url"] for v in visites for p in v[2]]
+    print("Recherches dans l'archive", dict(genres), "· sans réponse", dict(collections.Counter(filter(None, arrets))),
+          "·", len(signalees), "pièces signalées, dont", sum("#page=" in url for url in signalees), "bulletins ·",
+          len(releve["pistes"]), "à lire.")
 
 
 def main():
