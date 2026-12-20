@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-20",
+  "canaux": {
+    "mairies": {
+      "etat": "partiel",
+      "lectures": 9183,
+      "incidents": 11154
+    },
+    "flux": {
+      "etat": "partiel",
+      "lectures": 4,
+      "incidents": 3
+    },
+    "archives": {
+      "etat": "partiel",
+      "lectures": 8,
+      "incidents": 2
+    },
+    "videos": {
+      "etat": "lu",
+      "lectures": 6,
+      "incidents": 0
+    },
+    "citations": {
+      "etat": "lu",
+      "lectures": 13,
+      "incidents": 0
+    },
+    "copies": {
+      "etat": "partiel",
+      "lectures": 415,
+      "incidents": 27
+    }
+  }
+}
