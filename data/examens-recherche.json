@@ -2661,5 +2661,61 @@
     "motif": "Aînés de La Salvetat-sur-Agout. La condition de plus de 65 ans et de résidence à l’année est précisée pour le repas. Le compte rendu du repas des aînés confirme une distribution de colis de gourmandises avant Noël, sans indiquer l’année de cette remise.",
     "canal": "publication-municipale",
     "complements": []
+  },
+  {
+    "code": "57433",
+    "commune": "Maizières-lès-Metz",
+    "annee": null,
+    "titre": "Colis de Noël des aînés",
+    "url": "https://www.ville-maizieres-les-metz.fr/mon-quotidien/solidarite/",
+    "editeur": "Ville de Maizières-lès-Metz",
+    "date": null,
+    "statut": "a_recouper",
+    "signalExtrait": false,
+    "motif": "Pièce d’une fiche du Noël 2024 retirée le 19 décembre 2026 : elle n’établit pas l’année de la distribution. À relire pour dater l’opération avant toute nouvelle fiche.",
+    "canal": "publication-municipale",
+    "complements": []
+  },
+  {
+    "code": "59232",
+    "commune": "La Flamengrie",
+    "annee": null,
+    "titre": "Colis de Noël des aînés",
+    "url": "https://app.panneaupocket.com/ville/152284235-la-flamengrie-59570?panneau=1601039238",
+    "editeur": "app.panneaupocket.com",
+    "date": null,
+    "statut": "a_recouper",
+    "signalExtrait": false,
+    "motif": "Pièce d’une fiche du Noël 2026 retirée le 19 décembre 2026 : elle n’établit pas l’année de la distribution. À relire pour dater l’opération avant toute nouvelle fiche.",
+    "canal": "publication-municipale",
+    "complements": []
+  },
+  {
+    "code": "60379",
+    "commune": "Mareuil-la-Motte",
+    "annee": null,
+    "titre": "Colis de Noël des aînés",
+    "url": "https://www.mareuil-la-motte.fr/wp-content/uploads/2026/03/PV-22.09.2025.pdf#page=2",
+    "editeur": "Commune de Mareuil-la-Motte",
+    "date": null,
+    "statut": "a_recouper",
+    "signalExtrait": false,
+    "motif": "Page 2 du PDF. Pièce d’une fiche du Noël 2026 retirée le 19 décembre 2026 : elle n’établit pas l’année de la distribution. À relire pour dater l’opération avant toute nouvelle fiche.",
+    "canal": "publication-municipale",
+    "complements": []
+  },
+  {
+    "code": "76231",
+    "commune": "Elbeuf",
+    "annee": null,
+    "titre": "Colis de Noël des aînés",
+    "url": "https://www.mairie-elbeuf.fr/le-bien-vieillir-recompense-par-un-label-or-a-elbeuf-sur-seine/",
+    "editeur": "Ville d’Elbeuf",
+    "date": null,
+    "statut": "a_recouper",
+    "signalExtrait": false,
+    "motif": "Pièce d’une fiche du Noël 2024 retirée le 19 décembre 2026 : elle n’établit pas l’année de la distribution. À relire pour dater l’opération avant toute nouvelle fiche.",
+    "canal": "publication-municipale",
+    "complements": []
   }
 ]
