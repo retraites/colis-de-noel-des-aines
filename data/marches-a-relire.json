@@ -2666,5 +2666,2122 @@
         "locator": "Avis de marché"
       }
     ]
+  },
+  {
+    "id": "decp-218400877000132024071V01_15897300",
+    "city": "Orange",
+    "code": "84087",
+    "dept": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Orange",
+    "title": "FOURNITURE ET LIVRAISON DE COLIS SIMPLES 3E AGE",
+    "year": 2024,
+    "date": "2024-11-07",
+    "stage": "attribution",
+    "amount": 40000.0,
+    "amountKind": "Montant déclaré de l’accord-cadre",
+    "tax": "HT",
+    "q": null,
+    "unit": null,
+    "period": "3 mois",
+    "supplier": "SIRET 39562010700015",
+    "note": "Date de notification du contrat. La déclaration ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2221840087700013%22+and+id%3D%222024071V01%22+and+datenotification%3Ddate%272024-11-07%27&limit=10",
+        "title": "Enregistrement ministériel · DECP",
+        "publisher": "Ministères économiques et financiers",
+        "date": "2025-01-09",
+        "locator": "2024071V01 · SIRET 21840087700013"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-51833",
+    "city": "Tergnier",
+    "code": "02738",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "Commune de Tergnier",
+    "title": "Fourniture et livraison de colis festifs pour les fêtes de fin d'année 2024-.",
+    "year": 2024,
+    "date": "2024-04-30",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-51833",
+        "title": "Avis BOAMP n° 24-51833",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-04-30",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-80278",
+    "city": "Tergnier",
+    "code": "02738",
+    "dept": "02",
+    "region": "Hauts-de-France",
+    "org": "Commune de Tergnier",
+    "title": "Fourniture et livraison de colis festifs pour les fêtes de fin d'année 2024-.",
+    "year": 2024,
+    "date": "2024-07-09",
+    "stage": "attribution",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-80278",
+        "title": "Avis BOAMP n° 24-80278",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-07-09",
+        "locator": "Résultat de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-110610",
+    "city": "Antibes",
+    "code": "06004",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Antibes",
+    "title": "CONFECTION ET LIVRAISON DE COLIS ALIMENTAIRES FESTIFS ET CHOCOLATS DESTINÉS AUX PERSONNES ÂGÉES OU ISOLÉES DE LA COMMUNE D’ANTIBES JUAN-LES-PINS POUR L’ANNÉE 2025",
+    "year": 2024,
+    "date": "2024-09-30",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-110610",
+        "title": "Avis BOAMP n° 24-110610",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-09-30",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-97439",
+    "city": "Nice",
+    "code": "06088",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Nice",
+    "title": "Fourniture et livraison de colis festifs pour les personnes relevant du service d'information et d'accompagnement des Séniors du CCAS de Nice.",
+    "year": 2024,
+    "date": "2024-08-26",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-97439",
+        "title": "Avis BOAMP n° 24-97439",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-08-26",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-108969",
+    "city": "Troyes",
+    "code": "10387",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "Commune de Troyes",
+    "title": "Fourniture et livraison de colis de noël et de boites de chocolats pour les aînés de la ville de Troyes - Relance du lot n°2 : Fourniture et livraison de boîtes de chocolats-.",
+    "year": 2024,
+    "date": "2024-09-25",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-108969",
+        "title": "Avis BOAMP n° 24-108969",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-09-25",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-92852",
+    "city": "Troyes",
+    "code": "10387",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "Commune de Troyes",
+    "title": "Fourniture et la livraison de colis de noël et de boîtes de chocolats pour les ainés de la ville de Troyes.-.",
+    "year": 2024,
+    "date": "2024-08-07",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-92852",
+        "title": "Avis BOAMP n° 24-92852",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-08-07",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-28189",
+    "city": "Rodez",
+    "code": "12202",
+    "dept": "12",
+    "region": "Occitanie",
+    "org": "Commune de Rodez",
+    "title": "La présente consultation concerne la fourniture de denrées alimentaires et d'emballages pour la constitution de paniers gourmands à destination des aînés de la ville de Rodez.",
+    "year": 2024,
+    "date": "2024-03-07",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-28189",
+        "title": "Avis BOAMP n° 24-28189",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-03-07",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-105008",
+    "city": "Marseille",
+    "code": "13055",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Marseille",
+    "title": "Ballotins de Noël pour les séniors de la Mairie des 13ème et 14ème arrondissements.",
+    "year": 2024,
+    "date": "2024-09-16",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-105008",
+        "title": "Avis BOAMP n° 24-105008",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-09-16",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-71269",
+    "city": "Vitrolles",
+    "code": "13117",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Vitrolles",
+    "title": "FOURNITURE DE COLIS DE FIN D'ANNEE POUR LES SENIORS.",
+    "year": 2024,
+    "date": "2024-06-19",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-71269",
+        "title": "Avis BOAMP n° 24-71269",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-06-19",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-23625",
+    "city": "Dijon",
+    "code": "21231",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Dijon",
+    "title": "Ccas - Fourniture de colis de produits du terroir et de chocolats pour les festivités de fin d'année 2023 pour les personnes âgées",
+    "year": 2024,
+    "date": "2024-02-26",
+    "stage": "attribution",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-23625",
+        "title": "Avis BOAMP n° 24-23625",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-02-26",
+        "locator": "Résultat de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-74732",
+    "city": "Dijon",
+    "code": "21231",
+    "dept": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "CCAS de Dijon",
+    "title": "Ccas de la Ville de Dijon - Fourniture de colis de produits du terroir et de chocolats pour les festivités de fin d'année 2024 pour les personnes âgées",
+    "year": 2024,
+    "date": "2024-06-26",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-74732",
+        "title": "Avis BOAMP n° 24-74732",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-06-26",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-73267",
+    "city": "Bourg-de-Péage",
+    "code": "26057",
+    "dept": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Bourg-de-Péage",
+    "title": "Fourniture et livraison de colis de Noël pour les personnes âgées de Bourg de Péage",
+    "year": 2024,
+    "date": "2024-06-24",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-73267",
+        "title": "Avis BOAMP n° 24-73267",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-06-24",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-61087",
+    "city": "Blagnac",
+    "code": "31069",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Blagnac",
+    "title": "Fourniture de colis de dégustation à destination des aînés pour la Ville de Blagnac",
+    "year": 2024,
+    "date": "2024-05-27",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-61087",
+        "title": "Avis BOAMP n° 24-61087",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-05-27",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-83520",
+    "city": "Cestas",
+    "code": "33122",
+    "dept": "33",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Cestas",
+    "title": "Fourniture de colis de noël pour les seniors de la ville de Cestas",
+    "year": 2024,
+    "date": "2024-07-17",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-83520",
+        "title": "Avis BOAMP n° 24-83520",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-07-17",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-74255",
+    "city": "Montpellier",
+    "code": "34172",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "CCAS de Montpellier",
+    "title": "Fourniture de colis de fin d'année pour les séniors",
+    "year": 2024,
+    "date": "2024-06-25",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-74255",
+        "title": "Avis BOAMP n° 24-74255",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-06-25",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-55918",
+    "city": "Thionville",
+    "code": "57672",
+    "dept": "57",
+    "region": "Grand Est",
+    "org": "Commune de Thionville",
+    "title": "Conception et fourniture de colis-cadeaux pour les seniors de Thionville",
+    "year": 2024,
+    "date": "2024-05-14",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-55918",
+        "title": "Avis BOAMP n° 24-55918",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-05-14",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-21226",
+    "city": "Grande-Synthe",
+    "code": "59271",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Grande-Synthe",
+    "title": "Prestation de fourniture de colis de noël pour les ainés",
+    "year": 2024,
+    "date": "2024-02-20",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-21226",
+        "title": "Avis BOAMP n° 24-21226",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-02-20",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-26498",
+    "city": "Berck",
+    "code": "62108",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Berck",
+    "title": "Fourniture de denrées alimentaires pour les colis individuels de fin d'année pour les ainés",
+    "year": 2024,
+    "date": "2024-03-04",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-26498",
+        "title": "Avis BOAMP n° 24-26498",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-03-04",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-60486",
+    "city": "Calais",
+    "code": "62193",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Calais",
+    "title": "Colis de fêtes de fin d'année 2024 pour les aînés de la Ville de Calais - RELANCE LOT 9 LEGUMES",
+    "year": 2024,
+    "date": "2024-05-24",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-60486",
+        "title": "Avis BOAMP n° 24-60486",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-05-24",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-123325",
+    "city": "Outreau",
+    "code": "62643",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Outreau",
+    "title": "Colis de Noel 2024",
+    "year": 2024,
+    "date": "2024-10-29",
+    "stage": "attribution",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-123325",
+        "title": "Avis BOAMP n° 24-123325",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-10-29",
+        "locator": "Résultat de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-62597",
+    "city": "Outreau",
+    "code": "62643",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Outreau",
+    "title": "Achat de chocolats pour le colis de Noel des Séniors",
+    "year": 2024,
+    "date": "2024-05-30",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-62597",
+        "title": "Avis BOAMP n° 24-62597",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-05-30",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-68116",
+    "city": "Outreau",
+    "code": "62643",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Outreau",
+    "title": "Colis de Noel- Fourniture de poulets",
+    "year": 2024,
+    "date": "2024-06-12",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-68116",
+        "title": "Avis BOAMP n° 24-68116",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-06-12",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-99619",
+    "city": "Outreau",
+    "code": "62643",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Outreau",
+    "title": "Colis de Noel 2024",
+    "year": 2024,
+    "date": "2024-09-02",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-99619",
+        "title": "Avis BOAMP n° 24-99619",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-09-02",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-60062",
+    "city": "Saint-Omer",
+    "code": "62765",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Saint-Omer",
+    "title": "CONFECTION FOURNITURE ET LIVRAISON DE COLIS POUR LES PERSONNES AGEES DE 67 ANS ET PLUS DE LA VILLE DE SAINT-OMER - ANNEE 2024",
+    "year": 2024,
+    "date": "2024-05-24",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-60062",
+        "title": "Avis BOAMP n° 24-60062",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-05-24",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-99426",
+    "city": "Saint-Omer",
+    "code": "62765",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Saint-Omer",
+    "title": "CONFECTION FOURNITURE ET LIVRAISON DE COLIS POUR LES PERSONNES AGEES DE 67 ANS ET PLUS DE LA VILLE DE SAINT-OMER - ANNEE 2024",
+    "year": 2024,
+    "date": "2024-08-30",
+    "stage": "attribution",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-99426",
+        "title": "Avis BOAMP n° 24-99426",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-08-30",
+        "locator": "Résultat de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-62318",
+    "city": "Perpignan",
+    "code": "66136",
+    "dept": "66",
+    "region": "Occitanie",
+    "org": "Commune de Perpignan",
+    "title": "Accord-cadre à bons de commande relatif à l'acquisition de paniers garnis pour les fêtes de fin d'année",
+    "year": 2024,
+    "date": "2024-05-29",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-62318",
+        "title": "Avis BOAMP n° 24-62318",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-05-29",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-68097",
+    "city": "Vénissieux",
+    "code": "69259",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "CCAS de Vénissieux",
+    "title": "Confection Et Fourniture De Colis De Fin D'Année 2024 Destinés Aux Personnes âgées De La Ville De Vénissieux",
+    "year": 2024,
+    "date": "2024-06-12",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-68097",
+        "title": "Avis BOAMP n° 24-68097",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-06-12",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-53946",
+    "city": "Chelles",
+    "code": "77108",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Chelles",
+    "title": "FOURNITURE DE COLIS DE NOEL POUR LES SENIORS DE LA VILLE DE CHELLES",
+    "year": 2024,
+    "date": "2024-05-06",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-53946",
+        "title": "Avis BOAMP n° 24-53946",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-05-06",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-67675",
+    "city": "Pontault-Combault",
+    "code": "77373",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Pontault-Combault",
+    "title": "Fourniture de colis de fin d'année à destination des seniors de la ville de Pontault-Combault",
+    "year": 2024,
+    "date": "2024-06-11",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-67675",
+        "title": "Avis BOAMP n° 24-67675",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-06-11",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-90931",
+    "city": "Chatou",
+    "code": "78146",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune de Chatou",
+    "title": "RÉALISATION DE COLIS ALIMENTAIRES POUR LES SENIORS DE LA VILLE DE CHATOU",
+    "year": 2024,
+    "date": "2024-08-01",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-90931",
+        "title": "Avis BOAMP n° 24-90931",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-08-01",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-64264",
+    "city": "Sartrouville",
+    "code": "78586",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune de Sartrouville",
+    "title": "Réalisation D'Un Colis Alimentaire Pour Les Seniors De La Ville De Sartrouville",
+    "year": 2024,
+    "date": "2024-06-03",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-64264",
+        "title": "Avis BOAMP n° 24-64264",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-06-03",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-58313",
+    "city": "Abbeville",
+    "code": "80001",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "Commune de Abbeville",
+    "title": "Fourniture et livraison de colis festifs pour l'année 2024 destinés aux aînés et aux personnes en difficultés résidant à Abbeville",
+    "year": 2024,
+    "date": "2024-05-21",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-58313",
+        "title": "Avis BOAMP n° 24-58313",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-05-21",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-130722",
+    "city": "Amiens",
+    "code": "80021",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "Commune de Amiens",
+    "title": "Achat de paniers de Noël pour les Amiénois de plus de 75 ans",
+    "year": 2024,
+    "date": "2024-11-19",
+    "stage": "attribution",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-130722",
+        "title": "Avis BOAMP n° 24-130722",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-11-19",
+        "locator": "Résultat de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-30969",
+    "city": "Amiens",
+    "code": "80021",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "Commune de Amiens",
+    "title": "Achat de paniers de Noël pour les Amiénois de plus de 75 ans",
+    "year": 2024,
+    "date": "2024-03-14",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-30969",
+        "title": "Avis BOAMP n° 24-30969",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-03-14",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-25959",
+    "city": "Sainte-Maxime",
+    "code": "83115",
+    "dept": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Sainte-Maxime",
+    "title": "FOURNITURE ET LIVRAISON DE COLIS DE NOEL",
+    "year": 2024,
+    "date": "2024-03-03",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-25959",
+        "title": "Avis BOAMP n° 24-25959",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-03-03",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-44832",
+    "city": "Limoges",
+    "code": "87085",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Limoges",
+    "title": "fourniture de colis de Noël : Lot n°1 : Colis \"traditionnels\" pour les personnes résidant à leur domicile",
+    "year": 2024,
+    "date": "2024-04-17",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-44832",
+        "title": "Avis BOAMP n° 24-44832",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-04-17",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-44835",
+    "city": "Limoges",
+    "code": "87085",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Limoges",
+    "title": "Fourniture de colis de Noël : Lot 2 : Colis \"confiseries\" pour les personnes résidant en établissement médicalisé",
+    "year": 2024,
+    "date": "2024-04-16",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-44835",
+        "title": "Avis BOAMP n° 24-44835",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-04-16",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-93335",
+    "city": "Limoges",
+    "code": "87085",
+    "dept": "87",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Limoges",
+    "title": "Fourniture de colis de Noël : Lot 2 : Colis \"confiseries\" pour les personnes résidant en établissement médicalisé",
+    "year": 2024,
+    "date": "2024-08-08",
+    "stage": "attribution",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-93335",
+        "title": "Avis BOAMP n° 24-93335",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-08-08",
+        "locator": "Résultat de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-59466",
+    "city": "Belfort",
+    "code": "90010",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Belfort",
+    "title": "Fourniture de colis de Noël pour les aînés belfortains",
+    "year": 2024,
+    "date": "2024-05-23",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-59466",
+        "title": "Avis BOAMP n° 24-59466",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-05-23",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-89100",
+    "city": "Brunoy",
+    "code": "91114",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune de Brunoy",
+    "title": "FOURNITURE DE COLIS CADEAUX GOURMANDS DE NOEL POUR LES PERSONNES AGEES DE LA VILLE DE BRUNOY",
+    "year": 2024,
+    "date": "2024-07-29",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-89100",
+        "title": "Avis BOAMP n° 24-89100",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-07-29",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-40252",
+    "city": "Massy",
+    "code": "91377",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune de Massy",
+    "title": "Fourniture de Colis de fin d'année pour les Séniors pour l'année 2024",
+    "year": 2024,
+    "date": "2024-04-05",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-40252",
+        "title": "Avis BOAMP n° 24-40252",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-04-05",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-74290",
+    "city": "La Garenne-Colombes",
+    "code": "92035",
+    "dept": "92",
+    "region": "Île-de-France",
+    "org": "CCAS de La Garenne-Colombes",
+    "title": "Fourniture de colis festifs pour les séniors de la Ville durant la semaine bleue",
+    "year": 2024,
+    "date": "2024-06-25",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-74290",
+        "title": "Avis BOAMP n° 24-74290",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-06-25",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-47397",
+    "city": "Épinay-sur-Seine",
+    "code": "93031",
+    "dept": "93",
+    "region": "Île-de-France",
+    "org": "CCAS de Épinay-sur-Seine",
+    "title": "Accord-cadre relatif à la fourniture et la livraison de colis festifs à destination des seniors de la commune d'Epinay-sur-Seine",
+    "year": 2024,
+    "date": "2024-04-22",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-47397",
+        "title": "Avis BOAMP n° 24-47397",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-04-22",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-24-75185",
+    "city": "Saint-Maur-des-Fossés",
+    "code": "94068",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "Commune de Saint-Maur-des-Fossés",
+    "title": "Fourniture de colis gastronomiques",
+    "year": 2024,
+    "date": "2024-06-28",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:24-75185",
+        "title": "Avis BOAMP n° 24-75185",
+        "publisher": "DILA · BOAMP",
+        "date": "2024-06-28",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-23-136584",
+    "city": "Antibes",
+    "code": "06004",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Antibes",
+    "title": "CONFECTION ET LIVRAISON DE COLIS ALIMENTAIRES FESTIFS ET CHOCOLATS DESTINÉS AUX PERSONNES ÂGÉES OU ISOLÉES DE LA COMMUNE D'ANTIBES JUAN-LES-PINS POUR L'ANNÉE 2024",
+    "year": 2023,
+    "date": "2023-10-02",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-136584",
+        "title": "Avis BOAMP n° 23-136584",
+        "publisher": "DILA · BOAMP",
+        "date": "2023-10-02",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-23-119055",
+    "city": "Carros",
+    "code": "06033",
+    "dept": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Carros",
+    "title": "Confection et livraison de colis de fin d'année pour les ainés de la commune de Carros",
+    "year": 2023,
+    "date": "2023-08-25",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-119055",
+        "title": "Avis BOAMP n° 23-119055",
+        "publisher": "DILA · BOAMP",
+        "date": "2023-08-25",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-23-95418",
+    "city": "Troyes",
+    "code": "10387",
+    "dept": "10",
+    "region": "Grand Est",
+    "org": "Commune de Troyes",
+    "title": "accord-cadre mono-attributaire a bons de commande relatif a la fourniture et a la livraison des colis de noel et de boites de chocolats pour les aines de la ville de troyes",
+    "year": 2023,
+    "date": "2023-07-20",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-95418",
+        "title": "Avis BOAMP n° 23-95418",
+        "publisher": "DILA · BOAMP",
+        "date": "2023-07-20",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-23-65833",
+    "city": "Rodez",
+    "code": "12202",
+    "dept": "12",
+    "region": "Occitanie",
+    "org": "Commune de Rodez",
+    "title": "Paniers gourmands à destination des aînés",
+    "year": 2023,
+    "date": "2023-05-15",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-65833",
+        "title": "Avis BOAMP n° 23-65833",
+        "publisher": "DILA · BOAMP",
+        "date": "2023-05-15",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-23-61780",
+    "city": "Aix-en-Provence",
+    "code": "13001",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Aix-en-Provence",
+    "title": "Fourniture Et Livraison Des Colis De Noel Pour Les Seniors",
+    "year": 2023,
+    "date": "2023-05-05",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-61780",
+        "title": "Avis BOAMP n° 23-61780",
+        "publisher": "DILA · BOAMP",
+        "date": "2023-05-05",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-23-74639",
+    "city": "Marseille",
+    "code": "13055",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "CCAS de Marseille",
+    "title": "Achat de colis de Noël destinés aux seniors de la Ville de Marseille",
+    "year": 2023,
+    "date": "2023-06-01",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-74639",
+        "title": "Avis BOAMP n° 23-74639",
+        "publisher": "DILA · BOAMP",
+        "date": "2023-06-01",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-23-85032",
+    "city": "Vitrolles",
+    "code": "13117",
+    "dept": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "org": "Commune de Vitrolles",
+    "title": "FOURNITURE DE COLIS DE FIN D ANNÉE POUR LES SENIORS",
+    "year": 2023,
+    "date": "2023-06-20",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-85032",
+        "title": "Avis BOAMP n° 23-85032",
+        "publisher": "DILA · BOAMP",
+        "date": "2023-06-20",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-23-87153",
+    "city": "Blagnac",
+    "code": "31069",
+    "dept": "31",
+    "region": "Occitanie",
+    "org": "Commune de Blagnac",
+    "title": "Fourniture de colis de dégustation à destination des aînés pour la Ville de Blagnac",
+    "year": 2023,
+    "date": "2023-06-22",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-87153",
+        "title": "Avis BOAMP n° 23-87153",
+        "publisher": "DILA · BOAMP",
+        "date": "2023-06-22",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-23-47140",
+    "city": "Montpellier",
+    "code": "34172",
+    "dept": "34",
+    "region": "Occitanie",
+    "org": "CCAS de Montpellier",
+    "title": "fourniture de colis de fin d'année pour les séniors",
+    "year": 2023,
+    "date": "2023-04-25",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-47140",
+        "title": "Avis BOAMP n° 23-47140",
+        "publisher": "DILA · BOAMP",
+        "date": "2023-04-25",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-23-66029",
+    "city": "Chambray-lès-Tours",
+    "code": "37050",
+    "dept": "37",
+    "region": "Centre-Val de Loire",
+    "org": "Commune de Chambray-lès-Tours",
+    "title": "Fourniture de colis de Noël destinés aux personnes âgées de 74 ans et plus pour le ccas de chambray les tours",
+    "year": 2023,
+    "date": "2023-05-15",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-66029",
+        "title": "Avis BOAMP n° 23-66029",
+        "publisher": "DILA · BOAMP",
+        "date": "2023-05-15",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-23-12710",
+    "city": "Orvault",
+    "code": "44114",
+    "dept": "44",
+    "region": "Pays de la Loire",
+    "org": "Commune de Orvault",
+    "title": "Fourniture de colis de Noël pour les séniors de la ville d'Orvault.",
+    "year": 2023,
+    "date": "2023-01-26",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-12710",
+        "title": "Avis BOAMP n° 23-12710",
+        "publisher": "DILA · BOAMP",
+        "date": "2023-01-26",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-23-69643",
+    "city": "Douai",
+    "code": "59178",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Douai",
+    "title": "confection et livraison de colis de fin d'année pour les personnes du troisième âge et les bénéficiaires du r.s.a.",
+    "year": 2023,
+    "date": "2023-05-23",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-69643",
+        "title": "Avis BOAMP n° 23-69643",
+        "publisher": "DILA · BOAMP",
+        "date": "2023-05-23",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-23-142451",
+    "city": "Louvroil",
+    "code": "59365",
+    "dept": "59",
+    "region": "Hauts-de-France",
+    "org": "Commune de Louvroil",
+    "title": "accord cadre mono attributaire à bons de commande pour la fourniture de colis de noël 2023 destinés aux personnes âgées de la ville de louvroil",
+    "year": 2023,
+    "date": "2023-10-12",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-142451",
+        "title": "Avis BOAMP n° 23-142451",
+        "publisher": "DILA · BOAMP",
+        "date": "2023-10-12",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-23-85524",
+    "city": "Noyon",
+    "code": "60471",
+    "dept": "60",
+    "region": "Hauts-de-France",
+    "org": "CCAS de Noyon",
+    "title": "Fourniture de colis de Noël pour les ainés",
+    "year": 2023,
+    "date": "2023-06-20",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-85524",
+        "title": "Avis BOAMP n° 23-85524",
+        "publisher": "DILA · BOAMP",
+        "date": "2023-06-20",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-23-56657",
+    "city": "Boulogne-sur-Mer",
+    "code": "62160",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Boulogne-sur-Mer",
+    "title": "Confection de colis de fin d'année pour les personnes âgées et livraison sur les sites de distribution",
+    "year": 2023,
+    "date": "2023-04-25",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-56657",
+        "title": "Avis BOAMP n° 23-56657",
+        "publisher": "DILA · BOAMP",
+        "date": "2023-04-25",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-23-95317",
+    "city": "Calais",
+    "code": "62193",
+    "dept": "62",
+    "region": "Hauts-de-France",
+    "org": "Commune de Calais",
+    "title": "Insertion professionnelle par le biais de prestations de confection et de livraison des colis de fêtes de fin d'année",
+    "year": 2023,
+    "date": "2023-07-06",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-95317",
+        "title": "Avis BOAMP n° 23-95317",
+        "publisher": "DILA · BOAMP",
+        "date": "2023-07-06",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-23-67100",
+    "city": "Pau",
+    "code": "64445",
+    "dept": "64",
+    "region": "Nouvelle-Aquitaine",
+    "org": "CCAS de Pau",
+    "title": "Fourniture de produits alimentaires pour la confection d'un colis de Noël offert aux personnes âgées",
+    "year": 2023,
+    "date": "2023-05-16",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-67100",
+        "title": "Avis BOAMP n° 23-67100",
+        "publisher": "DILA · BOAMP",
+        "date": "2023-05-16",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-23-44157",
+    "city": "Vaulx-en-Velin",
+    "code": "69256",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Vaulx-en-Velin",
+    "title": "COLIS SENIORS 2023",
+    "year": 2023,
+    "date": "2023-04-03",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-44157",
+        "title": "Avis BOAMP n° 23-44157",
+        "publisher": "DILA · BOAMP",
+        "date": "2023-04-03",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-23-72460",
+    "city": "Genas",
+    "code": "69277",
+    "dept": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "org": "Commune de Genas",
+    "title": "Fourniture de colis de Noël pour les seniors de la Ville de Genas",
+    "year": 2023,
+    "date": "2023-05-26",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-72460",
+        "title": "Avis BOAMP n° 23-72460",
+        "publisher": "DILA · BOAMP",
+        "date": "2023-05-26",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-23-62867",
+    "city": "Chelles",
+    "code": "77108",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "Commune de Chelles",
+    "title": "FOURNITURE DE COLIS DE NOEL POUR LES SENIORS DE LA VILLE DE CHELLES",
+    "year": 2023,
+    "date": "2023-05-09",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-62867",
+        "title": "Avis BOAMP n° 23-62867",
+        "publisher": "DILA · BOAMP",
+        "date": "2023-05-09",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-23-17367",
+    "city": "Mantes-la-Jolie",
+    "code": "78361",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune de Mantes-la-Jolie",
+    "title": "Prestations de fourniture de colis, service de traiteur, animation et besoins techniques à destination des séniors",
+    "year": 2023,
+    "date": "2023-02-08",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-17367",
+        "title": "Avis BOAMP n° 23-17367",
+        "publisher": "DILA · BOAMP",
+        "date": "2023-02-08",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-23-109700",
+    "city": "Sartrouville",
+    "code": "78586",
+    "dept": "78",
+    "region": "Île-de-France",
+    "org": "Commune de Sartrouville",
+    "title": "Réalisation d'un colis alimentaire pour les séniors de la ville de Sartrouville",
+    "year": 2023,
+    "date": "2023-08-01",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-109700",
+        "title": "Avis BOAMP n° 23-109700",
+        "publisher": "DILA · BOAMP",
+        "date": "2023-08-01",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-23-62799",
+    "city": "Abbeville",
+    "code": "80001",
+    "dept": "80",
+    "region": "Hauts-de-France",
+    "org": "Commune de Abbeville",
+    "title": "Fourniture et livraison de colis festifs pour l'année 2023 destinés aux aînés et aux personnes en difficultés résidant à Abbeville",
+    "year": 2023,
+    "date": "2023-05-09",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-62799",
+        "title": "Avis BOAMP n° 23-62799",
+        "publisher": "DILA · BOAMP",
+        "date": "2023-05-09",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-23-113670",
+    "city": "Belfort",
+    "code": "90010",
+    "dept": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "org": "Commune de Belfort",
+    "title": "Fourniture de colis de Noël pour les aînés belfortains",
+    "year": 2023,
+    "date": "2023-08-10",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-113670",
+        "title": "Avis BOAMP n° 23-113670",
+        "publisher": "DILA · BOAMP",
+        "date": "2023-08-10",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-23-102700",
+    "city": "Évry-Courcouronnes",
+    "code": "91228",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "Commune de Évry-Courcouronnes",
+    "title": "Accord-cadre relatif à la fourniture et à la livraison de colis festifs pour les seniors",
+    "year": 2023,
+    "date": "2023-07-19",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-102700",
+        "title": "Avis BOAMP n° 23-102700",
+        "publisher": "DILA · BOAMP",
+        "date": "2023-07-19",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-23-38148",
+    "city": "Massy",
+    "code": "91377",
+    "dept": "91",
+    "region": "Île-de-France",
+    "org": "CCAS de Massy",
+    "title": "Fourniture de Colis de fin d'année pour les Séniors pour l'année 2023",
+    "year": 2023,
+    "date": "2023-03-21",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-38148",
+        "title": "Avis BOAMP n° 23-38148",
+        "publisher": "DILA · BOAMP",
+        "date": "2023-03-21",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-23-49095",
+    "city": "Vincennes",
+    "code": "94080",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "Commune de Vincennes",
+    "title": "Acquisition de coffrets-cadeaux pour les retraités vincennois",
+    "year": 2023,
+    "date": "2023-04-12",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-49095",
+        "title": "Avis BOAMP n° 23-49095",
+        "publisher": "DILA · BOAMP",
+        "date": "2023-04-12",
+        "locator": "Avis de marché"
+      }
+    ]
+  },
+  {
+    "id": "boamp-23-47813",
+    "city": "Argenteuil",
+    "code": "95018",
+    "dept": "95",
+    "region": "Île-de-France",
+    "org": "Commune de Argenteuil",
+    "title": "FOURNITURE DE COLIS GOURMANDS ET DE CONFISERIES POUR LE CCAS D'ARGENTEUIL 2023",
+    "year": 2023,
+    "date": "2023-04-09",
+    "stage": "consultation",
+    "amount": null,
+    "amountKind": null,
+    "tax": null,
+    "q": null,
+    "unit": null,
+    "period": null,
+    "supplier": null,
+    "note": "Date de parution au BOAMP. Cet avis ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://www.boamp.fr/pages/avis/?q=idweb:23-47813",
+        "title": "Avis BOAMP n° 23-47813",
+        "publisher": "DILA · BOAMP",
+        "date": "2023-04-09",
+        "locator": "Avis de marché"
+      }
+    ]
   }
 ]
