@@ -10,13 +10,20 @@ import subprocess
 import sys
 
 RACINE = Path(__file__).resolve().parents[1]
+sys.path.append(str(RACINE / "scripts/collecte"))
+from liens_publics import adresse_publique, cle_url
+
 CAMPAGNES = "public/donnees/campagnes.json"
 PAIEMENTS = "public/donnees/paiements.json"
 JOURNAL = "data/retraits-campagnes.json"
 ALIAS = "data/anciennes-fiches.json"
+EXAMENS = "data/examens-recherche.json"
+FILE = "public/donnees/collecte/file-documentaire.json"
 INDICATEURS = ("campagnes", "campagnes_2025", "depenses_2025", "paiements_2025")
 MOTIFS = {"doublon", "hors_perimetre", "erreur_millesime", "erreur_rattachement",
           "depense_non_etablie", "confidentialite"}
+# Une année ou une commune mal établie n'invalide pas la pièce : elle reste à recouper.
+RECOUPEMENT = {"erreur_millesime", "erreur_rattachement"}
 
 
 class Ecart(ValueError):
@@ -99,6 +106,33 @@ def comparer(avant, apres, anciens, precedent, retraits):
     return absents
 
 
+def pieces_gardees(campagnes, file, examens):
+    """Pièces encore citées par une fiche, à lire dans la file documentaire ou à recouper."""
+    exiger(all(isinstance(x, list) and all(isinstance(e, dict) for e in x) for x in (campagnes, file, examens)),
+           "Pièces conservées illisibles.")
+    adresses = [s.get("url") for c in campagnes for s in c.get("sources") or [] if isinstance(s, dict)]
+    adresses += [e.get("url") for e in [*file, *examens]]
+    adresses += [s.get("url") for e in examens for s in e.get("complements") or [] if isinstance(s, dict)]
+    return {cle_url(url) for url in adresses if isinstance(url, str)}
+
+
+def pieces_perdues(fiches_avant, fiches_apres, nouveaux, gardees):
+    """Empreintes des fiches retirées pour une année ou une commune non établie
+    dont une pièce publique n'est plus gardée nulle part."""
+    concernees = {r["empreinte"] for r in nouveaux if r["motif"] in RECOUPEMENT}
+    restantes = {f["id"] for f in fiches_apres}
+    perdues = set()
+    for f in fiches_avant:
+        empreinte = hashlib.sha256(("campagne:" + f["id"]).encode()).hexdigest()
+        if f["id"] in restantes or empreinte not in concernees:
+            continue
+        for s in f.get("sources") or []:
+            url = s.get("url") if isinstance(s, dict) else None
+            if isinstance(url, str) and adresse_publique(url) and cle_url(url) not in gardees:
+                perdues.add(empreinte)
+    return perdues
+
+
 def git(*args):
     return subprocess.run(["git", *args], cwd=RACINE, check=True, capture_output=True, timeout=60).stdout
 
@@ -143,24 +177,36 @@ def verifier(env):
     references = bases(env["GITHUB_EVENT_NAME"], tete, env.get("BASE_CONTINUITE"), env.get("DERNIERE_PUBLICATION"))
     def lire(sha, chemin):
         return json.loads(git("show", sha + ":" + chemin))
-    actuel = indicateurs(lire(tete, CAMPAGNES), lire(tete, PAIEMENTS))
+    fiches = lire(tete, CAMPAGNES)
+    actuel = indicateurs(fiches, lire(tete, PAIEMENTS))
     retraits = journal(lire(tete, JOURNAL))
     anciens = lire(tete, ALIAS)
     print("Indicateurs de continuité · " + " · ".join(f"{nom} = {len(actuel[nom])}" for nom in INDICATEURS))
-    non_justifies = set()
+    non_justifies, sans_piece, gardees = set(), set(), None
     for sha in references:
         fichiers = fournir(sha)
         exiger(CAMPAGNES in fichiers, "Catalogue absent de la révision de référence.")
-        avant = indicateurs(lire(sha, CAMPAGNES), lire(sha, PAIEMENTS) if PAIEMENTS in fichiers else [])
+        fiches_avant = lire(sha, CAMPAGNES)
+        avant = indicateurs(fiches_avant, lire(sha, PAIEMENTS) if PAIEMENTS in fichiers else [])
         precedent = lire(sha, JOURNAL) if JOURNAL in fichiers else []
         problemes = comparer(avant, actuel, anciens, precedent, retraits)
         print("Référence " + sha + " · " + " · ".join(f"{nom} = {len(avant[nom])}" for nom in INDICATEURS))
         for h, noms in sorted(problemes.items())[:25]:
             print("Retrait à vérifier · " + h + " · " + ", ".join(noms))
         non_justifies.update(problemes)
+        nouveaux = retraits[len(precedent):]
+        if any(r["motif"] in RECOUPEMENT for r in nouveaux):
+            if gardees is None:
+                gardees = pieces_gardees(fiches, lire(tete, FILE), lire(tete, EXAMENS))
+            perdues = pieces_perdues(fiches_avant, fiches, nouveaux, gardees)
+            for h in sorted(perdues)[:25]:
+                print("Pièce à recouper absente · " + h)
+            sans_piece.update(perdues)
         if not problemes and len(retraits) > len(precedent):
             print("::notice::Retraits documentés dans data/retraits-campagnes.json. Voir la révision de référence.")
     exiger(not non_justifies, f"{len(non_justifies)} retrait(s) à vérifier dans le registre. Consulter PREUVES.md.")
+    exiger(not sans_piece, f"{len(sans_piece)} fiche(s) retirée(s) sans garder leur pièce à recouper. "
+           "Consulter PREUVES.md.")
 
 
 def verifier_sortie(tete):

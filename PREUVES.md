@@ -71,6 +71,8 @@ Pour un retrait confirmé, conserver la justification détaillée dans le circui
 
 Le journal ne couvre que les indicateurs explicitement désignés. Une ligne déjà présente dans la révision de référence ne peut servir à autoriser une nouvelle suppression.
 
+Un retrait pour `erreur_millesime` ou `erreur_rattachement` met en cause l’année ou la commune, pas la pièce. Chaque source publique de la fiche retirée reste donc citée par une autre fiche, présente dans la [file documentaire](public/donnees/collecte/file-documentaire.json) ou inscrite au statut `a_recouper` dans [examens-recherche.json](data/examens-recherche.json), avec une année `null` tant qu’elle n’est pas établie. Sinon, le contrôle de continuité suspend la publication et n’affiche que l’empreinte de la fiche.
+
 ## Adapter le format à une autre prestation
 
 Le [noyau](lib/preuves.mjs) s’exécute avec Node.js 24 ou plus récent. La fonction `normaliserPreuves(prestation, fiches)` reçoit les champs de la table, hormis `id` et les montants de sortie. L’adaptateur choisit un identifiant de prestation stable et fournit des fiches publiques relues. Chacune peut porter un `montant` de nature `depense` ou d’une nature indicative, des références publiques et des traces structurées. Un renvoi facultatif `paiement` reçoit le nom de la fiche de paiement. Le noyau vérifie les états, l’unicité, les centimes, la fiscalité et les renvois.

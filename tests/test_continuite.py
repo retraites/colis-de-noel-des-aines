@@ -1,5 +1,6 @@
 """Contrôle du catalogue sans dépôt Git, réseau, variable secrète ni compilation."""
 from contextlib import redirect_stdout
+import hashlib
 from io import StringIO
 import json
 from pathlib import Path
@@ -135,6 +136,62 @@ class Continuité(TestCase):
                             DERNIERE_PUBLICATION=PUBLIE))
         self.assertNotIn(DEPENSE["id"], sortie.getvalue())
         self.assertIn("depenses_2025", sortie.getvalue())
+
+    def test_retrait_d_annee_ou_de_commune_garde_sa_piece(self):
+        source = "https://mairie.example.fr/bulletin.pdf"
+        fiche = dict(ANCIEN, sources=[dict(url=source + "#page=2"), dict(url="http://127.0.0.1/interne")])
+        h = hashlib.sha256(b"campagne:" + ANCIEN["id"].encode()).hexdigest()
+        retrait = dict(empreinte=h, indicateurs=["campagnes"], date="2026-12-19", motif="erreur_millesime")
+        self.assertEqual(c.pieces_perdues([fiche, CAMPAGNE], [CAMPAGNE], [retrait], set()), {h})
+        for gardees in (
+            c.pieces_gardees([dict(CAMPAGNE, sources=[dict(url=source + "?utm_source=lettre")])], [], []),
+            c.pieces_gardees([CAMPAGNE], [dict(url=source, statut="a_lire")], []),
+            c.pieces_gardees([CAMPAGNE], [], [dict(url=source + "#page=2", statut="a_recouper", annee=None)]),
+            c.pieces_gardees([CAMPAGNE], [], [dict(url="https://autre.example.fr", complements=[dict(url=source)])]),
+        ):
+            self.assertEqual(c.pieces_perdues([fiche, CAMPAGNE], [CAMPAGNE], [retrait], gardees), set())
+        # Commune erronée : même exigence. Doublon, hors-périmètre ou confidentialité : la pièce peut partir.
+        self.assertEqual(c.pieces_perdues([fiche], [], [dict(retrait, motif="erreur_rattachement")], set()), {h})
+        for motif in ("doublon", "hors_perimetre", "confidentialite"):
+            self.assertEqual(c.pieces_perdues([fiche], [], [dict(retrait, motif=motif)], set()), set())
+        # Une fiche toujours présente ou une ligne déjà publiée ne déclenchent rien.
+        self.assertEqual(c.pieces_perdues([fiche], [fiche], [retrait], set()), set())
+        self.assertEqual(c.pieces_perdues([fiche], [], [], set()), set())
+        with self.assertRaises(c.Ecart):
+            c.pieces_gardees([CAMPAGNE], {}, [])
+
+    @patch.object(c, "git")
+    def test_publication_suspendue_tant_que_la_piece_n_est_pas_gardee(self, git):
+        source = "https://mairie.example.fr/colis-des-aines/"
+        retiree = dict(ANCIEN, sources=[dict(url=source)])
+        h = hashlib.sha256(b"campagne:" + ANCIEN["id"].encode()).hexdigest()
+        retrait = dict(empreinte=h, indicateurs=["campagnes"], date="2026-12-19", motif="erreur_millesime")
+        examens = []
+
+        def simuler(action, *args):
+            if action == "rev-parse":
+                return TETE.encode()
+            if action == "ls-tree":
+                return "\n".join([c.CAMPAGNES, c.JOURNAL]).encode()
+            if action == "cat-file":
+                return b""
+            self.assertEqual(action, "show")
+            sha, chemin = args[0].split(":")
+            contenus = {c.CAMPAGNES: [CAMPAGNE] if sha == TETE else [retiree, CAMPAGNE],
+                        c.JOURNAL: [retrait] if sha == TETE else [], c.ALIAS: {}, c.EXAMENS: examens}
+            return json.dumps(contenus.get(chemin, [])).encode()
+
+        git.side_effect = simuler
+        env = dict(GITHUB_SHA=TETE, GITHUB_EVENT_NAME="pull_request", BASE_CONTINUITE=BASE)
+        sortie = StringIO()
+        with redirect_stdout(sortie), self.assertRaises(c.Ecart):
+            c.verifier(env)
+        self.assertIn("Pièce à recouper absente · " + h, sortie.getvalue())
+        for texte in ("mairie.example.fr", ANCIEN["id"]):
+            self.assertNotIn(texte, sortie.getvalue())
+        examens.append(dict(url=source, statut="a_recouper", annee=None))
+        with redirect_stdout(StringIO()):
+            c.verifier(env)
 
     @patch.object(c, "git", return_value=b"[]")
     def test_sortie_meme_revision(self, git):
