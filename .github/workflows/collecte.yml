@@ -10,8 +10,54 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  relever:
+  # Un relevé que l'intégration n'a pas publié reste une piste. Ce job retrouve
+  # ceux des passages en échec depuis la dernière intégration réussie. Il ne lit
+  # aucun site, n'écrit rien et ne bloque jamais la collecte.
+  reprendre:
     if: github.repository == 'retraites/colis-de-noel-des-aines' && github.ref == 'refs/heads/main' && vars.EDITION_AUTOMATIQUE == 'oui'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    continue-on-error: true
+    permissions:
+      actions: read
+    outputs:
+      lots: ${{ steps.lots.outputs.lots }}
+    steps:
+      - name: Retrouver les relevés non intégrés
+        id: lots
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          dossier="$RUNNER_TEMP/a-reprendre"
+          mkdir -p "$dossier"
+          gh api "repos/$GITHUB_REPOSITORY/actions/workflows/collecte.yml/runs?branch=main&status=completed&per_page=100" \
+            --jq '.workflow_runs[] | "\(.id) \(.conclusion)"' > "$RUNNER_TEMP/passages"
+          n=0
+          # Du plus récent au plus ancien, jusqu'au dernier passage intégré. Chaque relevé
+          # contient déjà ce qu'il a lui-même repris : vingt suffisent à borner la durée.
+          while read -r id conclusion; do
+            [[ "$id" =~ ^[0-9]+$ ]] && [ "$id" != "$GITHUB_RUN_ID" ] || continue
+            [ "$conclusion" = success ] && break
+            if gh run download "$id" -R "$GITHUB_REPOSITORY" -n releves -D "$dossier/$id" </dev/null >/dev/null 2>&1; then
+              n=$((n + 1))
+            fi
+            [ "$n" -lt 20 ] || break
+          done < "$RUNNER_TEMP/passages"
+          echo "$n relevé(s) non intégré(s) à reprendre."
+          echo "lots=$n" >> "$GITHUB_OUTPUT"
+      - name: Les transmettre au passage
+        if: steps.lots.outputs.lots != '0'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: releves-a-reprendre
+          path: ${{ runner.temp }}/a-reprendre
+          if-no-files-found: error
+          retention-days: 1
+
+  relever:
+    needs: reprendre
+    if: ${{ !cancelled() && github.repository == 'retraites/colis-de-noel-des-aines' && github.ref == 'refs/heads/main' && vars.EDITION_AUTOMATIQUE == 'oui' }}
     runs-on: ubuntu-latest
     timeout-minutes: 190
     outputs:
@@ -24,6 +70,19 @@ jobs:
           persist-credentials: false
       - id: base
         run: echo "base=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      # Les pistes des passages non intégrés s'ajoutent au relevé du moment.
+      # Une reprise impossible laisse le passage partir du seul registre.
+      - name: Recevoir les relevés non intégrés
+        if: needs.reprendre.outputs.lots != '' && needs.reprendre.outputs.lots != '0'
+        continue-on-error: true
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: releves-a-reprendre
+          path: ${{ runner.temp }}/a-reprendre
+      - name: Reprendre leurs pistes
+        if: needs.reprendre.outputs.lots != '' && needs.reprendre.outputs.lots != '0'
+        continue-on-error: true
+        run: python3 -B scripts/collecte/reprise.py "$RUNNER_TEMP/a-reprendre"
       - name: Préparer la lecture des bulletins archivés
         run: command -v pdftotext >/dev/null || (sudo apt-get -qq update && sudo apt-get -qq install -y --no-install-recommends poppler-utils)
       # Aucun identifiant n'est présent pendant la lecture des sites.
@@ -31,6 +90,8 @@ jobs:
         run: |
           python3 -B scripts/collecte/passage.py --mairies 2700 --copies 9000 \
             --canal mairies --canal flux --canal archives --canal videos --canal citations --canal copies
+      # Gardé un mois : un relevé non intégré reste repris par les passages
+      # suivants, puis consultable pour une reprise à la main.
       - name: Conserver les relevés pour leur intégration
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
@@ -39,10 +100,12 @@ jobs:
             data/suivi-collecte.json
             public/donnees/collecte/*.json
           if-no-files-found: error
-          retention-days: 1
+          retention-days: 30
 
   integrer:
     needs: relever
+    # La reprise est facultative : seul le relevé du jour conditionne l'intégration.
+    if: ${{ !cancelled() && needs.relever.result == 'success' }}
     runs-on: ubuntu-latest
     timeout-minutes: 25
     # Même file d'attente que les autres lots, le temps de l'intégration seulement.
