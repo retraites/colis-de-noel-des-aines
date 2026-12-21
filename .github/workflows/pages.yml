@@ -25,6 +25,7 @@ on:
       - 'public/donnees/marches-manifeste.json'
       - 'public/donnees/controle-marches-2026.csv'
       - 'data/marches-a-relire.json'
+      - 'data/actes-a-lire.json'
       - 'public/donnees/sites-mairies/*.json'
       - 'public/donnees/source-sites-mairies.json'
       - 'public/donnees/pistes-scdl-2025.json'

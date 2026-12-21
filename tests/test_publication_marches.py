@@ -1,10 +1,12 @@
 """Le relais ne peut que proposer des références présentes dans le fonds public."""
 from copy import deepcopy
 from pathlib import Path
+import re
 import tempfile
 import unittest
 from unittest.mock import patch
 
+from scripts import collecte_nationale
 from scripts import editions_marches as edition
 from scripts import editions_paiements
 from scripts import editions_territoires
@@ -100,13 +102,26 @@ class PublicationMarches(unittest.TestCase):
                           "data/territoires-valides/*.json", "data/rectifications-validees/*.json", "data/marches-a-relire.json",
                           "public/donnees/sites-mairies/*.json", "public/donnees/source-sites-mairies.json",
                           "public/donnees/population-65-plus*", "public/donnees/pistes-scdl-2025.json",
-                          "public/donnees/contexte-ccas-2025.json"} -
+                          "public/donnees/contexte-ccas-2025.json", "data/actes-a-lire.json"} -
                          {"public/donnees/campagnes.json", "public/donnees/paiements.json"})
         self.assertIn("push:\n    branches: [main]\n  pull_request:", workflow)
         for action in ("marches.yml","paiements.yml","territoires.yml","pages.yml","sources.yml","rectifications.yml"):
             s = (mv.ROOT / ".github/workflows" / action).read_text(encoding="utf-8")
             for test in ("npm test", "node --test", "unittest discover"):
                 self.assertIn(test, s)
+
+    def test_le_lot_national_evite_le_second_controle_pr(self):
+        # Sinon le contrôle PR attend une approbation et le lot n'est pas fusionné.
+        workflow = (mv.ROOT / ".github/workflows/pages.yml").read_text(encoding="utf-8")
+        filtre = workflow.split("  pull_request:\n")[1].split("  workflow_dispatch:")[0]
+        motifs = [re.escape(l.strip()[3:-1]).replace(r"\*", "[^/]*")
+                  for l in filtre.splitlines() if l.strip().startswith("- '")]
+        chemins = (p.relative_to(mv.ROOT).as_posix()
+                   for d in ("data", "public/donnees") for p in (mv.ROOT / d).rglob("*"))
+        sorties = {c for c in chemins if collecte_nationale.AUTORISE.fullmatch(c)}
+        self.assertIn("data/actes-a-lire.json", sorties)
+        for sortie in sorties:
+            self.assertTrue(any(re.fullmatch(m, sortie) for m in motifs), sortie)
 
     def test_isoler_decembre_et_bloquer_un_conflit(self):
         fonds = {m["id"]: m for m in mv.charger(mv.FONDS)}
