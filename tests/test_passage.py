@@ -3,6 +3,7 @@ from collections import deque
 import datetime as dt
 import json
 from pathlib import Path
+import re
 import subprocess
 import sys
 import tempfile
@@ -13,6 +14,7 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts/collecte"))
 import passage as p
+import reprise as reprise_releves
 from mairies import composer_lot, fusionner_passage
 from priorites import priorites
 
@@ -173,11 +175,28 @@ class PassageTest(unittest.TestCase):
 
     def test_automatisation_sans_identifiant_pendant_la_lecture(self):
         flux = (ROOT / ".github/workflows/collecte.yml").read_text(encoding="utf-8")
-        lecture, integration = flux.split("  integrer:\n")
-        self.assertIn("retraites/colis-de-noel-des-aines", lecture)
-        self.assertIn("EDITION_AUTOMATIQUE", lecture)
+        entete, corps = flux.split("\njobs:\n")
+        jobs = dict(re.findall(r"(?ms)^  ([a-z]+):\n(.*?)(?=^  [a-z]+:\n|\Z)", corps))
+        self.assertEqual(list(jobs), ["reprendre", "relever", "integrer"])
+        reprise, lecture, integration = jobs["reprendre"], jobs["relever"], jobs["integrer"]
+        for job in (reprise, lecture):
+            self.assertIn("retraites/colis-de-noel-des-aines", job)
+            self.assertIn("EDITION_AUTOMATIQUE", job)
         for mot in ("secrets.", "github.token", "GH_TOKEN", "contents: write"):
-            self.assertNotIn(mot, lecture)
+            self.assertNotIn(mot, entete + lecture)
+        # La reprise des relevés non intégrés lit seulement les passages précédents.
+        self.assertIn("permissions:\n      actions: read\n    outputs:", reprise)
+        for mot in ("secrets.", "contents: write", "checkout", "passage.py", "git "):
+            self.assertNotIn(mot, reprise)
+        self.assertIn("continue-on-error: true", reprise)
+        self.assertIn("needs: reprendre", lecture)
+        self.assertIn("!cancelled()", lecture)
+        self.assertLess(lecture.index("scripts/collecte/reprise.py"), lecture.index("scripts/collecte/passage.py"))
+        self.assertEqual(lecture.count("continue-on-error: true"), 2)
+        self.assertIn("needs.relever.result == 'success'", integration)
+        # Un relevé non intégré reste disponible un mois.
+        self.assertIn("name: releves\n", lecture)
+        self.assertEqual(re.findall(r"retention-days: (\d+)", lecture), ["30"])
         # Un passage qui a attendu part du registre du moment, pas de celui de sa demande.
         self.assertEqual(flux.count("ref: main"), 2)
         self.assertNotIn("GITHUB_SHA", flux)
@@ -191,6 +210,7 @@ class PassageTest(unittest.TestCase):
         canaux = {m.split()[0] for m in lecture.split("--canal ")[1:]}
         relus = {Path(c).stem for c in integration.split("RELEVES: ")[1].splitlines()[0].split()}
         self.assertEqual(relus, {p.CANAUX[c][0] for c in canaux})
+        self.assertEqual(relus, {reprise_releves.MAIRIES, *reprise_releves.AUTRES})
 
     def test_erreur_signalee_par_un_collecteur_sans_exception(self):
         chemin = self.root / p.COLLECTE / "mairies.json"
