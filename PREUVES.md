@@ -58,6 +58,8 @@ La référence est le SHA de base de la proposition, le SHA précédant le push 
 
 Pour un renommage, relier l’ancien identifiant au nouveau dans [anciennes-fiches.json](data/anciennes-fiches.json). Le renvoi doit viser une fiche nouvelle et distincte. Un changement d’année ou la perte d’une qualification de dépense reste à justifier.
 
+Pour ajouter les conditions, les dates ou le lieu de retrait à une fiche issue d’un constat automatique, inscrire son identifiant dans [precisions-campagnes.json](data/precisions-campagnes.json) avec les pièces lues. Ne pas modifier le constat.
+
 Pour un retrait confirmé, conserver la justification détaillée dans le circuit privé. Ajouter une ligne à la fin du [journal public](data/retraits-campagnes.json), sans modifier les précédentes. Reporter l’empreinte et les seuls indicateurs signalés dans GitHub Actions. L’empreinte est le SHA-256 de `campagne:` suivi de l’identifiant ou de `paiement:` suivi du code communal. Choisir un motif parmi `doublon`, `hors_perimetre`, `erreur_millesime`, `erreur_rattachement`, `depense_non_etablie` et `confidentialite`. Ne pas joindre de commentaire, de nom ou d’adresse. Voici un exemple fictif pour un reclassement en budget.
 
 ```json

@@ -71,6 +71,48 @@ class PublicationTerritoriale(unittest.TestCase):
         self.assertEqual(edition.selection([self.bilan], nouveaux, actuelles, self.public), [])
         self.assertEqual(tv.valider(self.bilan, actuelles, self.public), self.bilan)
 
+    def test_precision_relue_identique_apres_ajout_ou_reconstruction(self):
+        # Le robot ajoute au registre publié. La reconstruction repart des constats.
+        # Un écart entre les deux bloquerait toutes ses publications.
+        renvoi = dict(url="https://mairie.example/medias/MM18.pdf#page=4", title="Bulletin municipal",
+                      publisher="Ville de Village", date=None, locator="Page 4.")
+        relue = dict(eligibility="Habitants de 75 ans et plus.", note="Retrait le 12 décembre.", sources=[renvoi])
+        with patch.object(tv, "precisions", return_value={"01001-2025-colis-de-noel-des-aines": relue}):
+            publiees = []
+            avis = tv.integrer([self.avis], [], publiees, self.public)
+            fiche = publiees[0]
+            self.assertEqual((fiche["stage"], fiche["eligibility"], fiche["note"]),
+                             ("annonce", relue["eligibility"], relue["note"]))
+            self.assertEqual([s["url"] for s in fiche["sources"]], [self.avis["source"], renvoi["url"]])
+            self.assertEqual(edition.preparer([self.avis], self.dossier, self.public), 1)
+            self.ecrire("campagnes", publiees)
+            self.ecrire("territoires", avis)
+            self.assertEqual(edition.preparer([self.bilan], self.dossier, self.public), 1)
+            constats = tv.integrer([self.bilan], avis, publiees, self.public)
+            reconstruites = []
+            self.assertEqual(tv.appliquer(reconstruites, self.dossier, self.public), constats)
+        self.assertEqual(reconstruites, publiees)
+        self.assertEqual((fiche["stage"], fiche["eligibility"]), ("distribue", relue["eligibility"]))
+        self.assertTrue(fiche["note"].startswith(tv.NOTES["remise"]))
+        self.assertIn(relue["note"], fiche["note"])
+        self.assertEqual(len(fiche["sources"]), 3)
+        self.assertEqual(relue["sources"], [renvoi])
+
+    def test_precisions_non_conformes_refusees(self):
+        for p in ({}, {"amount": 10}, {"note": "Total sur plusieurs saisons."}, {"sources": [{"url": "https://a.example/"}]}):
+            with (self.subTest(p), patch.object(tv, "lire", return_value={"01001-2025-colis-de-noel-des-aines": p}),
+                  self.assertRaises(ValueError)):
+                tv.precisions.__wrapped__()
+
+    def test_precisions_reprises_par_le_registre_publie(self):
+        fiches = {c["id"]: c for c in tv.lire(tv.PUBLIC / "campagnes.json")}
+        for identifiant, p in tv.precisions().items():
+            with self.subTest(identifiant):
+                fiche = fiches[identifiant]
+                self.assertEqual(fiche["eligibility"], p.get("eligibility"))
+                self.assertIn(p.get("note", ""), fiche["note"])
+                self.assertLessEqual({s["url"] for s in p.get("sources", [])}, {s["url"] for s in fiche["sources"]})
+
     def test_indice_public_non_municipal_puis_remise(self):
         piste = dict(self.avis, etat="indice", source="https://presse-regionale.fr/reportages/decembre-2025")
         c = []

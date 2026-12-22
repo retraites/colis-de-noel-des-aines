@@ -110,7 +110,7 @@
     "unit": null,
     "unitKind": "inconnu",
     "unitTax": null,
-    "eligibility": "Aînés de la commune",
+    "eligibility": "Aînés de la commune, ainsi que des personnes en situation de handicap inscrites. L’âge requis n’est pas indiqué.",
     "note": "La Vie Amandinoise du 10 décembre rapporte les premières remises à domicile le samedi 5 décembre 2026. Des destinataires décrivent des produits régionaux et une bouteille de champagne. La seconde tournée du 12 décembre est annoncée, sans quantité finale attestée.",
     "sources": [
       {
@@ -119,6 +119,13 @@
         "publisher": "Ville de Saint-Amand-les-Eaux",
         "date": "2026-12-10",
         "locator": "Le reportage municipal constate des remises et détaille des produits reçus."
+      },
+      {
+        "url": "https://saint-amand-les-eaux.fr/sites/default/files/2026-11/LVA%201384%20-%2026%2011%202026%20web.pdf#page=8",
+        "title": "La Vie Amandinoise n° 1384, distribution des colis de Noël",
+        "publisher": "Ville de Saint-Amand-les-Eaux",
+        "date": "2026-11-26",
+        "locator": "Page 8."
       }
     ],
     "canalRecherche": "bulletin municipal"

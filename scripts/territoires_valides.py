@@ -15,6 +15,7 @@ else:
 ROOT = Path(__file__).resolve().parents[1]
 DOSSIER = ROOT / "data" / "territoires-valides"
 PUBLIC = ROOT / "public" / "donnees"
+PRECISIONS = ROOT / "data" / "precisions-campagnes.json"
 CHAMPS = ("code", "annee", "etat", "organisme", "source", "page")
 LIBELLES = {"indice": "Indice public daté", "annonce": "Distribution annoncée", "partielle": "Remise partielle attestée",
             "remise": "Remise documentée"}
@@ -219,6 +220,22 @@ def valider(d, campagnes, public=PUBLIC):
     return {k: d[k] for k in CHAMPS}
 
 
+@lru_cache(maxsize=1)
+def precisions():
+    """Conditions, dates et autres sources relues pour une fiche née d'un constat.
+
+    Un constat ne donne que l'adresse d'une pièce, sans dire à qui la campagne
+    s'adresse. La fiche est complétée dès sa création. Reconstruire le registre
+    ou y ajouter une remise aboutit ainsi au même texte."""
+    lues = lire(PRECISIONS)
+    for fiche, p in lues.items():
+        if (not p or not set(p) <= {"eligibility", "note", "sources"}
+                or "plusieurs saisons" in p.get("note", "")
+                or any(set(s) != {"url", "title", "publisher", "date", "locator"} for s in p.get("sources", []))):
+            raise ValueError("Précision non conforme : " + fiche)
+    return lues
+
+
 def _ajouter(campagnes, d, public, depts):
     annee = d["annee"]
     code, ville, dept = communes(public, annee)[d["code"]][:3]
@@ -250,11 +267,14 @@ def _ajouter(campagnes, d, public, depts):
             fiche["title"] += " · remise partielle"
         return
     titre = "Colis de Noël des aînés" + (" · remise partielle" if etat == "partielle" else "")
+    identifiant = f"{code.lower()}-{annee}-colis-de-noel-des-aines"
+    relue = precisions().get(identifiant, {})
     campagnes.append(dict(city=ville, code=code, dept=dept, region=depts[dept][1],
                           year=annee, org=org, title=titre, q=None, stage=stage, approx=False,
                           amount=None, amountKind="inconnu", tax=None, unit=None, unitKind="inconnu",
-                          unitTax=None, eligibility=None, note=NOTES[etat], sources=[source],
-                          id=f"{code.lower()}-{annee}-colis-de-noel-des-aines", family="festif"))
+                          unitTax=None, eligibility=relue.get("eligibility"), note=relue.get("note", NOTES[etat]),
+                          sources=[source, *map(dict, relue.get("sources", []))],
+                          id=identifiant, family="festif"))
 
 
 def progression(avant, apres):

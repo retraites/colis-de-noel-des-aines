@@ -827,7 +827,7 @@
     "year": 2026,
     "title": "Colis de Noël des aînés sous condition de ressources",
     "org": "CCAS de Manosque",
-    "eligibility": "Aînés de la commune.",
+    "eligibility": "Manosquins de plus de 65 ans, avec des ressources annuelles inférieures à 18 000 € pour une personne seule ou à 24 500 € pour un couple. Justificatif de domicile, pièce d’identité et avis d’imposition 2026 demandés.",
     "note": "Le CCAS indique une clôture des inscriptions le 15 novembre 2026. La page conserve une adresse datée de 2021, mais le texte et les justificatifs demandés concernent 2026.",
     "q": null,
     "approx": false,
@@ -13664,8 +13664,8 @@
     "year": 2026,
     "title": "Colis de Noël des aînés",
     "org": "Commune de Mâcon",
-    "eligibility": "Aînés de la commune.",
-    "note": "Le 2 décembre, la distribution a commencé à la MJC de Flacé. Le journal mentionne 60 colis pour la journée, encore en cours lors de la publication.",
+    "eligibility": "Personnes de plus de 70 ans résidant à Flacé ou dans les quartiers du Grand-four, du Murgeret, des Saugeraies, des Gautriats, de la Girouette et de la Déserte, avec un revenu fiscal de référence d’au plus 15 500 € pour une personne seule ou 21 000 € pour un couple. Avis d’imposition 2026 à déposer à la mairie de Flacé jusqu’au 31 octobre.",
+    "note": "Colis offerts par le Comité d’Entraide de Flacé. Le 2 décembre, la distribution a commencé à la MJC de Flacé. Le journal mentionne 60 colis pour la journée, encore en cours lors de la publication.",
     "q": null,
     "approx": false,
     "sources": [
@@ -15490,8 +15490,8 @@
     "year": 2026,
     "title": "Coffrets de Noël des seniors",
     "org": "Commune de Chatou",
-    "eligibility": "Aînés de la commune.",
-    "note": "La ville prévoit des inscriptions du 1er juillet au 18 septembre puis des retraits du 30 novembre au 18 décembre.",
+    "eligibility": "Habitants de Chatou de 66 ans et plus au 31 décembre 2026. Pièce d’identité à présenter au retrait.",
+    "note": "La ville prévoit des inscriptions du 1er juillet au 18 septembre puis des retraits du 30 novembre au 18 décembre, au centre socio-culturel la Girafe, 197 rue des Landes.",
     "q": null,
     "approx": false,
     "sources": [
@@ -16441,8 +16441,8 @@
     "year": 2026,
     "title": "Colis de Noël des aînés",
     "org": "CCAS de La Londe-les-Maures",
-    "eligibility": "Aînés de la commune.",
-    "note": "Le programme du CCAS et de la Ville prévoit des retraits les 7, 8, 10 et 11 décembre. Le marché de Noël a été attribué en septembre.",
+    "eligibility": "Seniors de 70 ans et plus, sur présentation de la lettre envoyée par le CCAS.",
+    "note": "Le programme du CCAS et de la Ville prévoit des retraits les 7, 8, 10 et 11 décembre, de 9 h à 12 h et de 14 h à 17 h, à la salle du Chêne et l’Olivier 2. Le marché de Noël a été attribué en septembre.",
     "q": null,
     "approx": false,
     "sources": [
@@ -16459,6 +16459,13 @@
         "publisher": "Presse Agence",
         "date": null,
         "locator": "Pièce complémentaire sur la même campagne."
+      },
+      {
+        "url": "https://www.ville-lalondelesmaures.fr/culture-et-sport/agenda/colis-de-noel-2026.html",
+        "title": "Colis de Noël 2026",
+        "publisher": "Ville de La Londe-les-Maures",
+        "date": null,
+        "locator": "Agenda municipal, décembre 2026."
       }
     ],
     "stage": "annonce",
@@ -16703,7 +16710,7 @@
     "year": 2026,
     "title": "Colis de fin d’année des aînés",
     "org": "CCAS de Bollène",
-    "eligibility": "Aînés de la commune.",
+    "eligibility": "Bollénois de 65 ans et plus. Pour retirer le colis d’un proche, présenter sa propre pièce d’identité et celle du bénéficiaire.",
     "note": "Le 8 décembre au matin, les élus et le CCAS ont accueilli les premiers bénéficiaires à l’office culturel Ripert. Les retraits se poursuivaient les 9 et 10 décembre.",
     "q": null,
     "approx": false,
@@ -18178,7 +18185,7 @@
     "year": 2026,
     "title": "Colis de Noël des aînés",
     "org": "CCAS de Clamart",
-    "eligibility": "Aînés de la commune.",
+    "eligibility": "Clamartois de 65 ans et plus qui ne s’inscrivent pas au repas des vœux.",
     "note": "La galerie municipale documente la distribution des colis de Noël de 2026. La fiche du CCAS décrit les conditions de l’opération et la distingue du colis de printemps.",
     "q": null,
     "approx": false,
@@ -18278,7 +18285,7 @@
     "year": 2026,
     "title": "Colis de Noël des seniors",
     "org": "Commune de Villepinte",
-    "eligibility": "Aînés de la commune.",
+    "eligibility": "Retraités villepintois inscrits au CCAS. L’âge requis n’est pas indiqué.",
     "note": "Le compte rendu municipal atteste la distribution du 9 décembre.",
     "q": null,
     "approx": false,
@@ -18296,6 +18303,13 @@
         "publisher": "Commune de Villepinte",
         "date": "2026-12-10",
         "locator": "Information de la commune sur les colis des aînés, campagne 2026."
+      },
+      {
+        "url": "https://ville-villepinte.fr/seniors/pole-seniors/points-forts-ccas/",
+        "title": "Points forts du CCAS, colis de Noël",
+        "publisher": "Ville de Villepinte",
+        "date": "2022-08-17",
+        "locator": "Page mise à jour le 17 août 2022."
       }
     ],
     "stage": "distribue",
