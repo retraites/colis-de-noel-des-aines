@@ -11,6 +11,10 @@ const versionMeta = "io.modelcontextprotocol/protocolVersion";
 const capacitesMeta = "io.modelcontextprotocol/clientCapabilities";
 const infoMeta = "io.modelcontextprotocol/clientInfo";
 const reponseMeta = { "io.modelcontextprotocol/serverInfo": serveur };
+// La version 2026-07-28 exige ces deux champs sur la découverte et la liste des
+// outils. Un client strict refuse la liste sans eux. Contenu public et fixe
+// entre deux déploiements, donc réutilisable cinq minutes.
+const validite = { ttlMs: 300_000, cacheScope: "public" };
 const objet = v => v !== null && typeof v === "object" && !Array.isArray(v);
 const seulement = (v, champs) => Object.keys(v).every(c => champs.includes(c));
 const identifiant = id => Number.isSafeInteger(id) ||
@@ -133,7 +137,7 @@ export async function transporter(request, {outils, appeler, instructions, lire}
       result: actuel ? {...valeur, resultType:"complete", _meta:reponseMeta} : valeur,
     });
     const capacites = {capabilities:{tools:{listChanged:false}}, instructions};
-    if (method === "server/discover") return resultat({...capacites, supportedVersions:versions});
+    if (method === "server/discover") return resultat({...capacites, ...validite, supportedVersions:versions});
     if (method === "initialize" && !actuel) {
       if (typeof p.protocolVersion !== "string" || !p.protocolVersion ||
           (p.clientInfo !== undefined && !objet(p.clientInfo)) ||
@@ -144,7 +148,7 @@ export async function transporter(request, {outils, appeler, instructions, lire}
     if (method === "ping") return resultat({});
     if (method === "tools/list") {
       if (p.cursor !== undefined && p.cursor !== "") return parametres();
-      return resultat({tools:outils});
+      return resultat({tools:outils, ...(actuel && validite)});
     }
     if (method !== "tools/call") return erreur(-32601, "Méthode MCP inconnue.", actuel ? 404 : 200);
     const {name, arguments:args = {}} = p;

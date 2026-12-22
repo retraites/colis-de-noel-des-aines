@@ -47,4 +47,6 @@ npx wrangler deploy --config wrangler.local.jsonc --keep-vars
 npx wrangler deploy --config mcp/wrangler.jsonc --keep-vars
 ```
 
+En version 2026-07-28 du protocole, un client peut garder cinq minutes la présentation du serveur et la liste des outils (`ttlMs`). Après un déploiement, une modification des outils peut donc lui parvenir avec ce retard.
+
 Appliquer les migrations additives `0017_attente_documentaire.sql`, `0018_relectures_documentaires.sql` et `0019_suivi_complements.sql` avant la mise à jour du service privé et du robot de classement. Le contrôle en production peut se faire avec une recherche publique et une simulation de dépôt. En cas de retour en arrière, rétablir le robot avant les Workers et conserver les tables techniques.

@@ -97,6 +97,20 @@ test("Découverte, métadonnées et en-têtes de la version 2026-07-28",async()=
   assert.deepEqual(inconnu.appels,[]);
 });
 
+test("La découverte et la liste des outils indiquent leur durée de validité, seulement en version 2026-07-28",async()=>{
+  const actuel=(method,params={},nom)=>essai(rpc(method,{...params,_meta:meta}),entetes(method,nom));
+  for (const method of ["server/discover","tools/list"]) {
+    const {ttlMs,cacheScope}=(await actuel(method)).body.result;
+    assert.ok(Number.isSafeInteger(ttlMs) && ttlMs>=0,method);
+    assert.equal(cacheScope,"public",method);
+  }
+  // Un appel peut renvoyer une clé : rien ne doit inviter à le conserver.
+  const appel=await actuel("tools/call",envoi,"deposer");
+  const initialisation=await essai(rpc("initialize",{protocolVersion:anciennes[0]}));
+  for (const {body} of [appel,initialisation,await essai(rpc("tools/list"))])
+    for (const champ of ["ttlMs","cacheScope"]) assert.ok(body.result && !Object.hasOwn(body.result,champ));
+});
+
 test("Les notifications ne déclenchent jamais un dépôt",async()=>{
   for (const method of ["notifications/initialized","notifications/cancelled","notifications/roots/list_changed"]) {
     const r=await essai({method,jsonrpc:"2.0",params:envoi});
