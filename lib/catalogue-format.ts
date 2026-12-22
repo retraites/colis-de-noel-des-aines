@@ -3,7 +3,7 @@ import type { Campaign, Market, RecordBase, Tarif } from "./catalogue";
 export const deptInfo = departments as unknown as Record<string, [string, string]>;
 export const num = (v: number) =>
   new Intl.NumberFormat("fr-FR", { maximumFractionDigits: 2 }).format(v);
-export const euros = (v: number) => num(v) + " €";
+export const euros = (v: number) => num(v) + "\u202f€";
 export const dateFr = (v: string | null | undefined) =>
   !v
     ? ""

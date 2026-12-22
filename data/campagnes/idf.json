@@ -1224,6 +1224,37 @@
     "code": "92007",
     "dept": "92",
     "region": "Île-de-France",
+    "year": 2026,
+    "org": "CCAS de Bagneux",
+    "title": "Panier solidaire, colis de Noël",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Balnéolais percevant le RSA, l’allocation de solidarité aux personnes âgées (ASPA) ou l’AAH, ou avec des revenus d’au plus 12 000 €, ou 18 000 € pour un couple, ainsi que des étudiants de 18 à 25 ans aux revenus modestes. Justificatifs à présenter le jour du retrait.",
+    "note": "Ce panier solidaire du CCAS n’est pas réservé aux aînés. Retrait le mardi 1er décembre 2026, de 9 h à 17 h, à l’Espace Léo-Ferré, 15 rue Charles-Michels.",
+    "sources": [
+      {
+        "url": "https://www.bagneux92.fr/14-306/sortir-a-bagneux/fiche/panier-solidaire-colis-de-noel.htm",
+        "title": "Panier solidaire, colis de Noël",
+        "publisher": "Ville de Bagneux",
+        "date": null,
+        "locator": "Page municipale, publics concernés, justificatifs et date de retrait."
+      }
+    ],
+    "family": "festif-solidaire",
+    "id": "92007-2026-colis-de-noel-des-aines"
+  },
+  {
+    "city": "Bagneux",
+    "code": "92007",
+    "dept": "92",
+    "region": "Île-de-France",
     "year": 2025,
     "org": "CCAS de Bagneux",
     "title": "Colis gastronomiques solidaires",

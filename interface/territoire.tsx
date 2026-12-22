@@ -36,6 +36,7 @@ import {
   type BilanAnnuel,
 } from "../lib/dossier-communal.mjs";
 import { urlPublique } from "../lib/source-publique.mjs";
+import { insecables } from "../lib/typographie.mjs";
 import edition from "../data/edition.json";
 type Props = {
   code: string;
@@ -120,8 +121,8 @@ function Campagne({ fiche: c, bilan, population, mairie }: {
         {fieldLabel(c.amountKind, amountNames)} · <strong>{euros(c.amount)}</strong> {c.tax || "· fiscalité non précisée"}
       </p>}
       {tarif && <p className="dc-info">{tarif}</p>}
-      <p className="dc-public"><strong>Bénéficiaires</strong> {c.eligibility || <AVerifier source={sources[0]} mairie={mairie} />}</p>
-      {details && <p className="dc-public"><strong>Détails</strong> {details}</p>}
+      <p className="dc-public"><strong>Bénéficiaires</strong> {c.eligibility ? insecables(c.eligibility) : <AVerifier source={sources[0]} mairie={mairie} />}</p>
+      {details && <p className="dc-public"><strong>Détails</strong> {insecables(details)}</p>}
       {paiement && <Justificatif paiement={paiement} />}
       {inconnus && <p className="dc-info">{inconnus}</p>}
       <div className="dc-liens">

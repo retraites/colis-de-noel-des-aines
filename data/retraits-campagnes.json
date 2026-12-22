@@ -374,5 +374,21 @@
     "indicateurs": [
       "campagnes"
     ]
+  },
+  {
+    "empreinte": "51c8d864a46267b72b57556de42bc6e55ed6cdab5e422b3cf89eed6863c6bcc0",
+    "motif": "hors_perimetre",
+    "date": "2026-12-22",
+    "indicateurs": [
+      "campagnes"
+    ]
+  },
+  {
+    "empreinte": "80fb17964bce439b369965a487332f95412f5f55234aa4c19a0b03b9d7b27614",
+    "motif": "hors_perimetre",
+    "date": "2026-12-22",
+    "indicateurs": [
+      "campagnes"
+    ]
   }
 ]

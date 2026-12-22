@@ -41,6 +41,7 @@ import { ActionsCommune } from "./alertes";
 import { panierSenior } from "../lib/seniors.mjs";
 import { depenseParHabitant65, habitants65 } from "../lib/population-seniors.mjs";
 import { paiements } from "../lib/paiements.mjs";
+import { insecables } from "../lib/typographie.mjs";
 function fact(value: string, label: string, detail: string) {
   return (
     <div className="fact" key={label}>
@@ -181,7 +182,7 @@ export function Fiche({
               {!market && <div>
                 <dt>Bénéficiaires</dt>
                 <dd>
-                  {c.eligibility || <>Conditions à vérifier dans <a href="#sources">{r.sources.length > 1 ? "les sources" : "la source"}</a></>}
+                  {c.eligibility ? insecables(c.eligibility) : <>Conditions à vérifier dans <a href="#sources">{r.sources.length > 1 ? "les sources" : "la source"}</a></>}
                   {c.code && isCommune(c.code) && panierSenior(c) && (
                     <p><a href="/seniors#demarches">Comment en bénéficier ?</a></p>
                   )}
@@ -232,7 +233,7 @@ export function Fiche({
                 <h3>
                   <BookOpen size={16} /> Lecture de la pièce
                 </h3>
-                <p>{r.note}</p>
+                <p>{insecables(r.note)}</p>
               </div>
             )}
             {c.observations?.map((o) => (

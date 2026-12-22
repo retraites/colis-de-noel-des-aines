@@ -2717,5 +2717,52 @@
     "motif": "Pièce d’une fiche du Noël 2024 retirée le 19 décembre 2026 : elle n’établit pas l’année de la distribution. À relire pour dater l’opération avant toute nouvelle fiche.",
     "canal": "publication-municipale",
     "complements": []
+  },
+  {
+    "code": "44184",
+    "commune": "Saint-Nazaire",
+    "annee": 2026,
+    "titre": "Magazine municipal n° 404, novembre-décembre 2026",
+    "url": "https://www.saintnazaire.fr/wp-content/uploads/2024/08/snmag404.pdf",
+    "editeur": "Ville de Saint-Nazaire",
+    "date": null,
+    "statut": "ecarte",
+    "motif": "L’éditorial, page 3, cite des « colis solidaires » parmi les actions contre l’isolement. Le magazine n’annonce aucun colis de Noël pour les aînés.",
+    "canal": "publication-municipale",
+    "complements": []
+  },
+  {
+    "code": "77514",
+    "commune": "Villeparisis",
+    "annee": 2026,
+    "titre": "La Ville pense à ses aînés",
+    "url": "https://villeparisis.fr/article/la-ville-pense-ses-aines",
+    "editeur": "Ville de Villeparisis",
+    "date": "2026-11-16",
+    "statut": "ecarte",
+    "motif": "L’article présente les activités et les voyages du service Animation séniors. Il ne dit rien des colis de 2026. Les remises citées en lien datent de 2020 et de 2022.",
+    "canal": "publication-municipale",
+    "complements": []
+  },
+  {
+    "code": "94017",
+    "commune": "Champigny-sur-Marne",
+    "annee": 2026,
+    "titre": "Le magazine n° 598, décembre 2026",
+    "url": "https://www.champignysurmarne.fr/sites/default/files/documents/Mag%20598_decembre%202026.pdf",
+    "editeur": "Ville de Champigny-sur-Marne",
+    "date": null,
+    "statut": "ecarte",
+    "motif": "Le magazine n’annonce aucun colis pour les aînés. La page municipale des seniors place en février la distribution des chocolats et des colis gourmands.",
+    "canal": "publication-municipale",
+    "complements": [
+      {
+        "url": "https://www.champignysurmarne.fr/vivre-champigny/droit-et-solidarite/seniors/animations-seniors",
+        "title": "Animations seniors",
+        "publisher": "Ville de Champigny-sur-Marne",
+        "date": null,
+        "locator": "Rubrique « Initiatives seniors », calendrier des événements."
+      }
+    ]
   }
 ]

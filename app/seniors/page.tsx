@@ -11,6 +11,7 @@ import { pistesSeniors } from "../../lib/documents";
 import { annuaireAnnuel } from "../../lib/geographie-serveur";
 import { cleLieu } from "../../lib/seniors.mjs";
 import { chercherCommunes, libelleCode } from "../../lib/postal.mjs";
+import { insecables } from "../../lib/typographie.mjs";
 import { RechercheSeniors } from "../../interface/recherche-seniors";
 import { PaysageNoel } from "../../interface/paysage-noel";
 import { SiteMairie } from "../../interface/site-mairie";
@@ -42,10 +43,10 @@ function Resultat({ r, ouvert }: { r: Campaign; ouvert: boolean }) {
         </div>
         <p className="senior-title">{r.title}</p>
         <p className="senior-org">{r.org}</p>
-        <p className="senior-criteria"><b>Pour qui ?</b> {r.eligibility || "Conditions à vérifier auprès de l’organisme."}</p>
+        <p className="senior-criteria"><b>Pour qui ?</b> {insecables(r.eligibility || "Conditions à vérifier auprès de l’organisme.")}</p>
         {r.note && <details open={ouvert || undefined}>
           <summary>Détails de la campagne</summary>
-          <p>{r.note}</p>
+          <p>{insecables(r.note)}</p>
         </details>}
         <div className="senior-links">
           <a href={fiche}><BookOpen size={17} aria-hidden="true" />Voir la fiche</a>

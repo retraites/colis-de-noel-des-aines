@@ -113,6 +113,28 @@ class PublicationTerritoriale(unittest.TestCase):
                 self.assertIn(p.get("note", ""), fiche["note"])
                 self.assertLessEqual({s["url"] for s in p.get("sources", [])}, {s["url"] for s in fiche["sources"]})
 
+    def test_piece_ecartee_a_la_relecture(self):
+        # La fiche corrigée ne cite plus la pièce. Le robot la croirait nouvelle.
+        article = dict(self.avis, etat="remise", source="https://journal-local.fr/village/services-aux-seniors/")
+        with patch.object(tv, "ecartees", return_value={("01001", 2025, tv._adresse(article["source"]))}):
+            for lien in (article["source"], "https://www.journal-local.fr/village/services-aux-seniors",
+                         "https://web.archive.org/web/20251216101500/" + article["source"]):
+                with self.subTest(lien=lien), self.assertRaisesRegex(ValueError, "écartée"):
+                    tv.valider(dict(article, source=lien), [], self.public)
+            c = []
+            connus = tv.integrer([self.avis], [], c, self.public)
+            self.assertEqual(edition.selection([article], connus, c, self.public), [])
+            # Une autre pièce, ou la même pour un autre Noël, reste admise.
+            self.assertEqual(edition.selection([self.bilan], connus, c, self.public), [self.bilan])
+            suivant = dict(article, annee=2024)
+            self.assertEqual(edition.selection([suivant], connus, c, self.public), [suivant])
+
+    def test_aucune_fiche_publiee_ne_cite_une_piece_ecartee(self):
+        citees = {(c["code"], c["year"], tv._adresse(s["url"]))
+                  for c in tv.lire(tv.PUBLIC / "campagnes.json") for s in c["sources"]}
+        self.assertTrue(tv.ecartees())
+        self.assertEqual(tv.ecartees() & citees, set())
+
     def test_indice_public_non_municipal_puis_remise(self):
         piste = dict(self.avis, etat="indice", source="https://presse-regionale.fr/reportages/decembre-2025")
         c = []

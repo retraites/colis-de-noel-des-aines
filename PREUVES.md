@@ -60,6 +60,8 @@ Pour un renommage, relier l’ancien identifiant au nouveau dans [anciennes-fich
 
 Pour ajouter les conditions, les dates ou le lieu de retrait à une fiche issue d’un constat automatique, inscrire son identifiant dans [precisions-campagnes.json](data/precisions-campagnes.json) avec les pièces lues. Ne pas modifier le constat.
 
+Pour corriger un constat mal lu, changer son `etat` et renommer son fichier. Si la pièce n’annonce ni ne raconte la campagne, l’inscrire au statut `ecarte` dans [examens-recherche.json](data/examens-recherche.json), avec la commune, l’année et le motif. Le contrôle des constats la refuse alors pour ce Noël. Une lecture automatique ne peut plus remettre l’erreur en ligne.
+
 Pour un retrait confirmé, conserver la justification détaillée dans le circuit privé. Ajouter une ligne à la fin du [journal public](data/retraits-campagnes.json), sans modifier les précédentes. Reporter l’empreinte et les seuls indicateurs signalés dans GitHub Actions. L’empreinte est le SHA-256 de `campagne:` suivi de l’identifiant ou de `paiement:` suivi du code communal. Choisir un motif parmi `doublon`, `hors_perimetre`, `erreur_millesime`, `erreur_rattachement`, `depense_non_etablie` et `confidentialite`. Ne pas joindre de commentaire, de nom ou d’adresse. Voici un exemple fictif pour un reclassement en budget.
 
 ```json

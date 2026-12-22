@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DOSSIER = ROOT / "data" / "territoires-valides"
 PUBLIC = ROOT / "public" / "donnees"
 PRECISIONS = ROOT / "data" / "precisions-campagnes.json"
+EXAMENS = ROOT / "data" / "examens-recherche.json"
 CHAMPS = ("code", "annee", "etat", "organisme", "source", "page")
 LIBELLES = {"indice": "Indice public daté", "annonce": "Distribution annoncée", "partielle": "Remise partielle attestée",
             "remise": "Remise documentée"}
@@ -192,6 +193,20 @@ def _deja(c, d):
                for s in c["sources"])
 
 
+def _adresse(url):
+    """Une même pièce, avec ou sans page, « www. », barre finale ou copie archivée."""
+    return re.sub(r"^https?://(?:www\.)?", "", originale(url.partition("#")[0])).rstrip("/")
+
+
+@lru_cache(maxsize=1)
+def ecartees():
+    """Pièces relues puis écartées pour le Noël d'une commune.
+
+    Une fiche corrigée ne les cite plus. Sans ce refus, le lecteur automatique
+    les croirait nouvelles et remettrait l'erreur en ligne."""
+    return {(e["code"], e["annee"], _adresse(e["url"])) for e in lire(EXAMENS) if e["statut"] == "ecarte"}
+
+
 def valider(d, campagnes, public=PUBLIC):
     """Contrôle partagé par le lecteur privé et l'éditeur de la branche principale."""
     if type(d) is not dict or set(d) != set(CHAMPS):
@@ -205,6 +220,8 @@ def valider(d, campagnes, public=PUBLIC):
         raise ValueError("Commune, année, état ou source non admissible.")
     if capture(source) and annee > capture(source).year:
         raise ValueError("Copie antérieure au Noël.")
+    if (code, annee, _adresse(source)) in ecartees():
+        raise ValueError("Pièce écartée à la relecture.")
     fiches = _fiches(campagnes, d)
     if len(fiches) > 1:
         raise ValueError("Plusieurs campagnes possibles.")
