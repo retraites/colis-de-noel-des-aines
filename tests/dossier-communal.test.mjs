@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import {
-  anneesDossier, depenseConstatee, etatDistribution, missionDepense, nombreColis,
+  anneesDossier, archiveADeplier, depenseConstatee, etatDistribution, missionDepense, noelEnCours, nombreColis,
 } from "../lib/dossier-communal.mts";
 import {
   chercherDansAnnuaire, filtresAvances, lireVue, urlRegistre,
@@ -10,24 +10,49 @@ import {
 const campagne = { year: 2025, stage: "distribue", title: "Colis des aînés", q: null,
   amount: 1200, amountKind: "commande", tax: "TTC" };
 
-test("Dossier communal, Noël 2025 en tête et aucune addition de périmètres différents", () => {
+test("Dossier communal, dernier Noël en tête et aucune addition de périmètres différents", () => {
   const etablissement = { ...campagne, title: "Colis en établissement", amountKind: "depense" };
   const paiement = { annee: 2025, montant: 990 };
   const fiches = Object.freeze([{ ...campagne, year: 2026 }, campagne, etablissement, { ...campagne, year: 2023 }]);
   const paiements = [paiement, { ...paiement, annee: 2024 }];
-  const bilans = anneesDossier(fiches, paiements, "", true);
-  assert.deepEqual(bilans.map(b => b.annee), [2025, 2026, 2024, 2023]);
-  assert.deepEqual(bilans[0], { annee: 2025, campagnes: [campagne, etablissement], paiements: [paiement] });
+  const bilans = anneesDossier(fiches, paiements, "", true, 2026);
+  assert.deepEqual(bilans.map(b => b.annee), [2026, 2025, 2024, 2023]);
+  assert.deepEqual(bilans[1], { annee: 2025, campagnes: [campagne, etablissement], paiements: [paiement] });
   assert.deepEqual(bilans[2].campagnes, []);
-  assert.deepEqual(anneesDossier(fiches, paiements, "2024", true), [bilans[2]]);
+  assert.deepEqual(anneesDossier(fiches, paiements, "2024", true, 2026), [bilans[2]]);
 });
 
-test("Dossier communal, lacune 2025 explicite uniquement pour une commune actuelle", () => {
+test("Le Noël en cours change en septembre", () => {
+  for (const [date, annee] of [["2026-12-22", 2026], ["2027-01-15", 2026], ["2027-08-31", 2026], ["2027-09-01", 2027]]) {
+    assert.equal(noelEnCours(date), annee, date);
+  }
+});
+
+test("Dossier communal, lacune du Noël en cours explicite uniquement pour une commune actuelle", () => {
   const archive = { ...campagne, year: 2011 };
-  const bilans = anneesDossier([archive], [], "", true);
-  assert.deepEqual(bilans[0], { annee: 2025, campagnes: [], paiements: [] });
-  assert.deepEqual(anneesDossier([archive], [], "", false), [bilans[1]]);
-  assert.deepEqual(anneesDossier([archive], [], "2011", true), [bilans[1]]);
+  const bilans = anneesDossier([archive], [], "", true, 2026);
+  assert.deepEqual(bilans[0], { annee: 2026, campagnes: [], paiements: [] });
+  assert.deepEqual(anneesDossier([archive], [], "", false, 2026), [bilans[1]]);
+  assert.deepEqual(anneesDossier([archive], [], "2011", true, 2026), [bilans[1]]);
+  // Une fiche du Noël précédent renseigne encore les habitants, une plus ancienne non.
+  const annees = enCours => anneesDossier([archive, campagne], [], "", true, enCours).map(b => b.annee);
+  assert.deepEqual(annees(2026), [2025, 2011]);
+  assert.deepEqual(annees(2027), [2027, 2025, 2011]);
+});
+
+test("L'année dépliée comble les lacunes du Noël en tête", () => {
+  const annoncee = { ...campagne, year: 2026, stage: "annonce", eligibility: null };
+  const muette = { ...campagne, eligibility: null };
+  const precise = { ...campagne, year: 2023, eligibility: "Habitants de 75 ans et plus." };
+  const rang = (...fiches) => {
+    const [principal, ...archives] = anneesDossier(fiches, [], "", true, 2026);
+    return archiveADeplier(principal, archives);
+  };
+  assert.equal(rang(annoncee, muette, precise), 1);
+  assert.equal(rang({ ...annoncee, eligibility: "Aînés de 70 ans et plus." }, precise), -1);
+  assert.equal(rang(annoncee, muette), -1);
+  assert.equal(rang(precise), 0);
+  assert.equal(rang(), 0);
 });
 
 test("Dépense constatée indépendante de la TVA, du stade et des autres valeurs financières", () => {

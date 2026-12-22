@@ -31,9 +31,11 @@ import { liensDossier } from "../lib/liens-contribution.mjs";
 import { habitants65, depenseParHabitant65 } from "../lib/population-seniors.mjs";
 import { paiements, type PaiementDossier } from "../lib/paiements.mjs";
 import {
-  anneesDossier, depenseConstatee, etatDistribution, missionDepense, nombreColis, type BilanAnnuel,
+  anneesDossier, archiveADeplier, depenseConstatee, etatDistribution, missionDepense, noelEnCours, nombreColis,
+  type BilanAnnuel,
 } from "../lib/dossier-communal.mjs";
 import { urlPublique } from "../lib/source-publique.mjs";
+import edition from "../data/edition.json";
 type Props = {
   code: string;
   name: string;
@@ -152,19 +154,22 @@ export function Territoire({
   children,
 }: Props) {
   const historique = !!nomActuel;
+  const actuelle = historique && nomActuel === name;
+  const enCours = noelEnCours(edition.date);
   const seniors = collectivite ? null : habitants65(code, name);
   const reglements = !collectivite && historique ? paiements.dossier(code, name, annee, rows) : [];
-  const [principal, ...archives] = anneesDossier(rows, reglements, annee, historique && nomActuel === name);
+  const [principal, ...archives] = anneesDossier(rows, reglements, annee, actuelle, enCours);
   const aDocumenter = !principal || (!principal.campagnes.length && !principal.paiements.length);
+  const depliee = archiveADeplier(principal, archives);
   const campagneUnique = principal?.campagnes.length === 1 ? principal.campagnes[0] : null;
-  const invitation = principal?.annee === 2025 ? (
+  const invitation = principal && principal.annee >= enCours - 1 ? "Noël " + principal.annee + " · " + (
     campagneUnique && depenseConstatee(campagneUnique)
-      ? "Noël 2025 · Dépense constatée pour les colis des aînés · " + euros(campagneUnique.amount!) + " " + (campagneUnique.tax || "· fiscalité non précisée") + ". Retrouvez le justificatif."
+      ? "Dépense constatée pour les colis des aînés · " + euros(campagneUnique.amount!) + " " + (campagneUnique.tax || "· fiscalité non précisée") + ". Retrouvez le justificatif."
       : principal.paiements.length || principal.campagnes.some(depenseConstatee)
-        ? "Noël 2025 · Consultez les dépenses documentées et leurs justificatifs pour les colis des aînés."
+        ? "Consultez les dépenses documentées et leurs justificatifs pour les colis des aînés."
         : principal.campagnes.some(c => c.stage === "distribue")
-          ? "Noël 2025 · La remise de colis aux aînés est attestée. Aidez-nous à retrouver le montant réellement dépensé."
-          : "Noël 2025 · Avez-vous une source publique sur la distribution de colis aux aînés ?"
+          ? "La remise de colis aux aînés est attestée. Aidez-nous à retrouver le montant réellement dépensé."
+          : "Avez-vous une source publique sur la distribution de colis aux aînés ?"
   ) : null;
   const cible = principal && nomActuel === name
     ? liensDossier(code, name, nomActuel, String(principal.annee), [])[0]?.href
@@ -218,9 +223,12 @@ export function Territoire({
         <div>
           <section className="panel detailpanel dc-bilan">
             <h2><CalendarDays size={21} aria-hidden="true" />{principal ? "Noël " + principal.annee : "Colis de Noël"}</h2>
+            {actuelle && !annee && !aDocumenter && principal.annee < enCours && <p className="dc-info">
+              La dernière fiche date de {principal.annee}. Contactez la mairie pour savoir si l’opération a été reconduite en {enCours}.
+            </p>}
             {aDocumenter ? (
               <div className="dc-manque">
-                <h3>La dépense reste à documenter</h3>
+                <h3>Distribution à documenter</h3>
                 <p>Aucune fiche de campagne pour cette année. La commune a pu distribuer des colis sans publier de bilan.</p>
                 {cible && <a className="btn light" href={cible}>
                   <Plus size={16} aria-hidden="true" /> Proposer une source pour {principal.annee}
@@ -232,7 +240,7 @@ export function Territoire({
             <section className="panel detailpanel dc-archives">
               <h2>Autres années</h2>
               {archives.map((bilan,i) => (
-                <details key={bilan.annee} className="dc-annee" open={aDocumenter && i === 0}>
+                <details key={bilan.annee} className="dc-annee" open={i === depliee}>
                   <summary><strong>{bilan.annee}</strong> {resume(bilan)}</summary>
                   <Bilan bilan={bilan} population={seniors != null} />
                 </details>

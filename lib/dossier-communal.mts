@@ -1,7 +1,21 @@
 import type { Campaign } from "./catalogue";
 import type { PaiementDossier } from "./paiements.mts";
 
+// Noël dont le collectif recherche les dépenses, sans lien avec celui que les pages mettent en avant.
 export const noelPrioritaire = 2025;
+
+// La veille des actes retient la même limite. Avant septembre, il s'agit encore du Noël précédent.
+export function noelEnCours(date: string) {
+  const [annee, mois] = date.split("-").map(Number);
+  return mois > 8 ? annee : annee - 1;
+}
+
+// Le dernier Noël documenté passe en tête s'il est en cours ou vient de s'achever.
+// Plus ancien, il ne renseigne plus les habitants et la lacune du Noël en cours prend sa place.
+export function noelEnTete(annees: readonly number[], enCours: number) {
+  const dernier = Math.max(...annees);
+  return dernier >= enCours - 1 ? dernier : enCours;
+}
 
 type Montant = Pick<Campaign, "amount" | "amountKind">;
 type Campagne = Montant & Pick<Campaign, "year" | "stage">;
@@ -44,15 +58,23 @@ export type BilanAnnuel = {
 // Même année ne veut pas dire même périmètre. Les colis à domicile et en
 // établissement, entre autres, restent séparés. Aucune somme n'est calculée.
 export function anneesDossier(campagnes: readonly Campaign[], paiements: readonly PaiementDossier[],
-  selection: string, communeActuelle: boolean) {
+  selection: string, communeActuelle: boolean, enCours: number) {
   const annees = new Map<number, BilanAnnuel>();
   function annee(n: number) {
     if (!annees.has(n)) annees.set(n, { annee:n, campagnes:[], paiements:[] });
     return annees.get(n)!;
   }
-  if (selection || communeActuelle) annee(Number(selection) || noelPrioritaire);
+  if (selection || communeActuelle) annee(Number(selection) ||
+    noelEnTete([...campagnes.map(c => c.year), ...paiements.map(p => p.annee)], enCours));
   for (const c of campagnes) if (!selection || String(c.year) === selection) annee(c.year).campagnes.push(c);
   for (const p of paiements) if (!selection || String(p.annee) === selection) annee(p.annee).paiements.push(p);
-  return [...annees.values()].sort((a,b) => Number(b.annee === noelPrioritaire) -
-    Number(a.annee === noelPrioritaire) || b.annee - a.annee);
+  return [...annees.values()].sort((a,b) => b.annee - a.annee);
+}
+
+// Rang de l'année à déplier sous le Noël en tête. À défaut de fiche, la plus récente.
+// À défaut de bénéficiaires, la plus récente qui dit à qui les colis étaient destinés.
+export function archiveADeplier(principal: BilanAnnuel | undefined, archives: readonly BilanAnnuel[]) {
+  if (!principal?.campagnes.length && !principal?.paiements.length) return 0;
+  const precise = (b: BilanAnnuel) => b.campagnes.some(c => c.eligibility);
+  return precise(principal) ? -1 : archives.findIndex(precise);
 }

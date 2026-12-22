@@ -4,6 +4,7 @@ import {
   type Campaign, type Commune,
 } from "../../lib/catalogue";
 import { dernierCOG } from "../../lib/couverture";
+import { noelEnCours } from "../../lib/dossier-communal.mjs";
 import { parametresContribution } from "../../lib/liens-contribution.mjs";
 import { ActionsCommune } from "../../interface/alertes";
 import { pistesSeniors } from "../../lib/documents";
@@ -25,7 +26,7 @@ const selection = [...campaigns].sort(
 );
 const annees = [...new Set(selection.map(r => r.year))];
 const taille = 10;
-const anneeEdition = edition.date.slice(0, 4);
+const enCours = noelEnCours(edition.date);
 
 function Resultat({ r, ouvert }: { r: Campaign; ouvert: boolean }) {
   const fiche = ficheLink(r);
@@ -157,8 +158,8 @@ export default async function Page({ searchParams }: { searchParams: Promise<Par
             {lieu && <ActionsCommune code={lieu[0]} />}
             {n > 0 ? <>
               <p className="senior-count">{num(n)} campagne{n > 1 ? "s" : ""} · {annee || "Toutes les années, de la plus récente à la plus ancienne"}</p>
-              {lieu && !annee && locales[0].year < Number(anneeEdition) && <p className="senior-message">
-                La dernière fiche date de {locales[0].year}. Contactez la mairie pour savoir si l’opération a été reconduite en {anneeEdition}.
+              {lieu && !annee && locales[0].year < enCours && <p className="senior-message">
+                La dernière fiche date de {locales[0].year}. Contactez la mairie pour savoir si l’opération a été reconduite en {enCours}.
               </p>}
               <ul className="panel senior-list">
                 {resultats.slice((page - 1) * taille, page * taille).map((r, i) => <Resultat r={r} key={r.id} ouvert={!!lieu && i === 0} />)}

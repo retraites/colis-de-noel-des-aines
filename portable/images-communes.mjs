@@ -123,11 +123,11 @@ function nomCommune(ctx, nom) {
   lignes.forEach((s, i) => ctx.fillText(s, 64, 224 + px * (.32 + i - (lignes.length - 1) / 2)));
 }
 
-function dessiner(ctx, fond, { nom, departement, remise, depense }) {
+function dessiner(ctx, fond, { nom, departement, annee, remise, depense }) {
   ctx.drawImage(fond, 0, 0);
   ctx.fillStyle = baie;
   ctx.font = "700 33px " + sans;
-  ctx.fillText("Noël 2025" + (departement ? "   ·   " + departement : ""), 68, 98, 678);
+  ctx.fillText("Noël " + annee + (departement ? "   ·   " + departement : ""), 68, 98, 678);
   nomCommune(ctx, nom);
   ctx.fillStyle = vert;
   ctx.font = "600 34px " + sans;
