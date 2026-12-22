@@ -11,6 +11,7 @@ import { URL_INDEX, lireIndex } from "./references.mjs";
 import { documentPublic } from "./instantane.mjs";
 import { demande } from "./automate.mjs";
 import { plafonds } from "./depots.mjs";
+import { ligneMission } from "./mcp/publications.mjs";
 
 const config = JSON.parse(readFileSync(new URL("wrangler.jsonc", import.meta.url), "utf8"));
 const origin = config.vars.ORIGINE;
@@ -580,6 +581,23 @@ test("la réservation et les propositions indépendantes coexistent sans publica
   assert.doesNotMatch(JSON.stringify(etat),/Brunoy|cle|observations|source|empreinte/);
   local.exec("UPDATE propositions SET etat='classee'");
   assert.deepEqual((await lire()).proposees,[]);
+});
+
+test("la page suit les missions de l’édition en ligne sans attendre un déploiement",async t=>{
+  const {env}=environnement(t);
+  const path="/api/missions",id="m"+randomBytes(8).toString("hex");
+  const acces=t.mock.method(globalThis,"fetch",async url=>{
+    assert.equal(url,origin+"/donnees/mcp/missions.json");
+    return Response.json({version:1,lignes:[ligneMission({id,code:"91114",commune:"Brunoy",annee:2025,statut:"a_lire",
+      titre:"Colis de Noël",url:example.source,motif:null,canal:"presse",priorite:0,editeur:"CCAS",date:null,
+      rattachement:"relu",manque:"annee",indiceRemise:false})]});
+  });
+  const lire=async()=>await (await envoi(env,null,{method:"GET",path})).json();
+  assert.equal((await envoi(env,{id,action:"reserver"},{path})).status,200);
+  assert.equal((await lire()).reservations[0].id,id);
+  assert.equal((await envoi(env,{...example,mission:id})).status,201);
+  assert.deepEqual((await lire()).proposees,[id]);
+  assert.equal(acces.mock.callCount(),1);
 });
 
 // File du robot. Les identifiants et les clés n’existent qu’en mémoire dans ce test.

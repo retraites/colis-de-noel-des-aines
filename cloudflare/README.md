@@ -46,6 +46,8 @@ Dans la configuration de publication du site, renseigner la clé `depot` avec l�
 
 `POST /api/missions` reçoit le champ `id` ainsi qu’une action `reserver` ou `liberer`. Une réservation dure deux heures. Le navigateur doit conserver la clé de libération renvoyée à la réservation et la transmettre dans le champ `cle` pour libérer la mission plus tôt. Seule l’empreinte de cette clé est conservée en base. Les réservations périmées disparaissent de la liste et sont purgées au prochain appel de réservation.
 
+Une mission publiée depuis le dernier déploiement est prise en compte sans redéployer le Worker. Il la cherche dans l’édition en ligne, gardée deux minutes en mémoire. Si le site ne répond pas, la liste se limite aux missions de l’index embarqué et la réservation d’une mission plus récente renvoie 503.
+
 Le formulaire `POST /api/propositions` accepte un identifiant public de mission dans le champ facultatif `mission`. Une réservation ou une première proposition ne bloque jamais les autres dépôts. Une mission close entre-temps non plus. Un dépôt dédoublonné ne peut occuper qu’une seule mission. Si toutes les propositions d’une mission sont classées, celle-ci redevient disponible pour la recherche.
 
 ## Dépôts simplifiés et automate facultatif
