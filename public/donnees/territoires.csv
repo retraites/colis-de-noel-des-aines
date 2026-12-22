@@ -118,6 +118,7 @@
 01429;2026;remise;commune;https://www.vandeins.fr/assets/documents/bulletins/Bulletin_2026.pdf;2
 01435;2023;remise;ccas;https://www.versonnex.fr/wp-content/uploads/bsk-pdf-manager/2024/04/journal-printemps.pdf;11
 01436;2021;annonce;commune;https://www.vesancy.fr/composants/uploads/2022/07/100-Janvier-2022.pdf;10
+01450;2016;remise;commune;https://www.mairievlm.fr/mod_turbolead/upload/file/ONGLETS_SITE_INTERNET/4-COMMUNICATIONS/02%20Tout%20en%20Ain/tout-en-ain-09.pdf;25
 01451;2013;indice;ccas;https://www.viriat.fr/component/phocadownload/category/24-bulletins-de-viriat-2014.html?download=97%3Anumero-87-janvier-2014;0
 01451;2014;indice;ccas;https://www.viriat.fr/component/phocadownload/category/25-bulletins-de-viriat-2015.html?download=101%3Abulletin-91-janvier-2015;0
 01451;2018;indice;ccas;https://viriat.fr/component/phocadownload/category/43-bulletins-de-viriat-2019.html?download=355%3Anumero-103-fevrier-2019;0
@@ -507,6 +508,8 @@
 07331;2024;annonce;ccas;https://www.vals-les-bains.fr/actualites/;0
 07339;2025;annonce;commune;https://www.vesseaux.fr/wp-content/uploads/Lettre-d%E2%80%99information-N%C2%B0-91-d%C3%A9cembre-2025.pdf;2
 07340;2025;annonce;ccas;https://www.veyras.fr/wp/wp-content/uploads/2026/01/MAQUETTE-Ver-decembre-2025.pdf;4
+07346;2024;remise;commune;https://static.mairie-viviers.fr/media/documents/l-ecritoire-n-18-octobre-novembre-decembre-2024.pdf;14
+07346;2026;indice;ccas;https://static.mairie-viviers.fr/media/documents/agenda-2026-2027.pdf;9
 07348;2022;remise;commune;https://www.mairie-vogue.com/uploads/documents/juin-2023-fr-108-FR-130.pdf;18
 07348;2024;remise;ccas;https://www.mairie-vogue.com/uploads/documents/flash-municipal-fevrier-2025-FR-184.pdf;3
 07349;2025;remise;ccas;https://api.neopse.com/rest/site/files/download/2175981;0
@@ -677,6 +680,7 @@
 11022;2026;annonce;commune;https://mairie-azille.com/app/uploads/sites/54/2026/09/Gazette-septembre.pdf;1
 11026;2022;annonce;commune;https://baraigne.fr/wp-content/uploads/2022/12/Bulletin-Municipal-2022.pdf;7
 11033;2023;annonce;commune;https://www.ladepeche.fr/2023/12/17/colis-de-noel-une-tradition-pour-les-aines-11647854.php;0
+11085;2017;annonce;commune;https://www.ladepeche.fr/article/2017/12/27/2711599-des-cadeaux-pour-les-aines.html;0
 11098;2014;indice;commune;https://www.conilhac-corbieres.fr/wp-content/uploads/2020/02/bilaln-mandat-liste.pdf;4
 11106;2014;annonce;commune;https://www.coursan.fr/fileadmin/mediatheque_coursan/Kiosque/Vivre_Coursan/VivreCoursan_N02.pdf;7
 11106;2015;annonce;ccas;https://www.coursan.fr/fileadmin/mediatheque_coursan/Kiosque/Vivre_Coursan/VivreCoursan_N04.pdf;7
@@ -706,6 +710,7 @@
 11382;2026;annonce;commune;https://souilhanels.fr/arbre-de-noel-des-enfants-des-aines-du-village/;0
 11407;2011;remise;commune;https://www.ladepeche.fr/article/2011/12/28/1248922-verdun-en-lauragais-le-colis-de-noel.html;0
 11408;2025;annonce;commune;https://www.verzeille.fr/wp-content/uploads/2025/11/Proces-verbal-18-novembre-2025.pdf;5
+11428;2019;annonce;commune;https://www.ladepeche.fr/2019/12/23/seniors-passage-des-meres-noel-8622042.php;0
 11430;2020;annonce;commune;https://www.ladepeche.fr/2020/12/14/distribution-de-colis-aux-aines-9256384.php;0
 11430;2025;remise;commune;https://www.villeneuve-la-comptal.fr/ad_attachment/BULLETIN%20N%2024.pdf;7
 11430;2026;remise;commune;https://www.ladepeche.fr/2026/12/16/les-seniors-a-lhonneur-pour-un-repas-spectacle-13705795.php;0
@@ -713,6 +718,8 @@
 11441;2025;annonce;commune;https://vinassan.fr/wp-content/uploads/2025/12/bulletin-4eme-trimestre-2025.pdf;8
 12004;2010;annonce;autre;https://www.ladepeche.fr/article/2010/12/20/973942-almont-les-junies-le-pere-noel-chez-les-aines.html;0
 12004;2012;annonce;autre;https://www.ladepeche.fr/article/2013/01/05/1528903-almont-les-junies-le-pere-noel-etait-tres-attendu-chez-les-aines.html;0
+12021;2011;annonce;commune;https://www.ladepeche.fr/article/2011/12/20/1244101-la-bastide-l-eveque-un-noel-deja-solidaire.html;0
+12021;2024;indice;autre;https://panneau-pocket.s3.gra.perf.cloud.ovh.net/source/sign_pdf/178409848066fba7ff98f888.20766590-1727768575.pdf;4
 12026;2020;annonce;commune;https://www.ladepeche.fr/2021/01/06/un-colis-de-noel-remis-aux-aines-de-bertholene-9294521.php;0
 12045;2021;remise;commune;https://www.camboulazet12.fr/uploads/sites/24/2022/01/mairie-infos-n5-janvier-2022-v-2.pdf;1
 12052;2023;annonce;ccas;https://www.capdenacgare.fr/uploads/2023/11/bulletinautomne2023.pdf;11
@@ -807,7 +814,9 @@
 13053;2026;annonce;ccas;https://www.mallemortdeprovence.com/public_data/publication/1784816173/mallemort_le_mag_-_n1_-2026-site.pdf;31
 13054;2023;annonce;commune;https://www.marignane.fr/arr%C3%AAt%C3%A9s-2023;0
 13056;2026;annonce;ccas;https://www.ladepeche.fr/2026/12/17/colis-de-noel-combien-les-communes-depensent-elles-pour-faire-plaisir-a-leurs-aines-lors-des-fetes-de-fin-dannee-13706460.php;0
+13058;2017;indice;commune;https://web.archive.org/web/20240804202209if_/https://www.maussanelesalpilles.fr/IMG/pdf/bulletin_municpal_86_de_maussane_les_alpilles.pdf;7
 13058;2019;annonce;ccas;https://www.maussanelesalpilles.fr/wp-content/uploads/2025/09/Maussane-N%C2%B0-90-1.pdf;7
+13058;2022;indice;ccas;https://fliphtml5.com/cobw/kldd/Bulletin_Municipal_n%C2%B095_automne_hiver_2022/5/;0
 13058;2025;indice;commune;https://web.archive.org/web/20251108213105/https://www.maussanelesalpilles.fr/actualites/repas-colis-de-noel-2025/;0
 13060;2024;annonce;commune;https://www.ville-meyreuil.fr/upload/Meyreuil-Infos/BAT---MEYREUIL-INFO-N--211-Novembre-2024.pdf;3
 13061;2022;indice;commune;https://saint-pierre-de-mezoargues.fr/wp-content/uploads/2024/12/CR-CCAS-05-10-2022.pdf;2
@@ -1155,7 +1164,9 @@
 16347;2024;annonce;commune;https://commune-de-saint-romain.fr/wp-content/uploads/2025/01/Decembre-2024.pdf;2
 16358;2021;remise;commune;https://saintyrieixsurcharente.fr/wp-content/uploads/2022/11/Bulletin_108.pdf;5
 16358;2026;annonce;commune;https://saintyrieixsurcharente.fr/wp-content/uploads/2026/12/Saint-Yrieix-infos-122-Decembre-2026.pdf;19
+16374;2017;annonce;ccas;https://soyaux.fr/wp-content/uploads/2023/11/7-sept-2017-MAG.pdf;17
 16374;2019;annonce;ccas;https://www.soyaux.fr/wp-content/uploads/2023/11/DECEMBRE-2019-light.pdf;7
+16374;2020;annonce;ccas;https://soyaux.fr/wp-content/uploads/2023/11/DECEMBRE-2020-WEB-2.pdf;7
 16374;2021;annonce;ccas;https://soyaux.fr/wp-content/uploads/2023/11/DECEMBRE-2021-LIGHT.pdf;13
 16374;2022;annonce;ccas;https://soyaux.fr/wp-content/uploads/2023/07/SOYAUXMAG_SEPTEMBRE_2022_WEB.pdf;17
 16374;2024;remise;commune;https://soyaux.fr/wp-content/uploads/2025/05/Rapport_dactivite_2024.pdf;49
@@ -1541,11 +1552,13 @@
 22212;2022;remise;commune;https://www.plouecdutrieux.fr/uploads/aUOr31EL/BiM-Ploue-cduTrieux-oct2023.pdf;12
 22212;2023;indice;commune;https://www.plouecdutrieux.fr/uploads/aUOr31EL/BiM-Ploue-cduTrieux-oct2023.pdf;12
 22214;2021;annonce;commune;https://www.plouezec.fr/IMG/pdf/echodesfalaises64.pdf;6
+22222;2023;indice;ccas;https://files.appli-intramuros.com/website/uploads/28970/2025/bulletin_municipal_mars_2024_chvfNq0.pdf;8
 22224;2020;annonce;ccas;https://www.ploulech.fr/fileadmin/user_upload/ploulech/publications/BIP_1_-_08-12-2020.pdf;2
 22224;2021;annonce;commune;https://www.ploulech.fr/fileadmin/user_upload/ploulech/publications/BIP_4_-_10-02-2022.pdf;2
 22224;2023;annonce;commune;https://www.ploulech.fr/fileadmin/user_upload/ploulech/publications/BIP_11_-_15-12-2023.pdf;2
 22224;2024;annonce;ccas;https://www.ploulech.fr/fileadmin/user_upload/ploulech/publications/14_definitif_2.pdf;2
 22225;2022;annonce;ccas;https://www.ville-ploumagoar.fr/wp-content/uploads/2022/11/BULLETIN-47-BAT-def.pdf;5
+22232;2011;annonce;ccas;https://www.plourhan.fr/wp-content/uploads/2013/12/BIM19.pdf;14
 22232;2017;remise;commune;https://www.plourhan.fr/wp-content/uploads/2018/03/MAG30-Plourhan-WEB-16p.pdf;4
 22232;2020;annonce;ccas;https://www.plourhan.fr/wp-content/uploads/2020/12/Mag33_.pdf;2
 22232;2022;remise;ccas;https://www.plourhan.fr/wp-content/uploads/2023/05/39.pdf;3
@@ -2042,6 +2055,8 @@
 28015;2022;annonce;commune;https://www.ville-ab2s.fr/public/Medias/magazine22_hiver_2022_2023_web.pdf;3
 28015;2025;remise;commune;https://www.ville-ab2s.fr/public/Medias/mag/abss_magazine35_printemps2026_web.pdf;11
 28015;2026;annonce;ccas;https://www.ville-ab2s.fr/fr/pages/seniors-28.html;0
+28024;2020;indice;ccas;https://api.neopse.com/rest/site/files/download/1003712;0
+28024;2021;indice;ccas;https://api.neopse.com/rest/site/files/download/1003712;0
 28027;2019;indice;ccas;https://labazochegouet.fr/wp-content/uploads/2025/03/bulletin_bazoche_2019_n%C2%B034.pdf;32
 28027;2020;annonce;ccas;https://labazochegouet.fr/wp-content/uploads/2025/03/bulletin_bazoche_2020_n%C2%B035.pdf;33
 28068;2018;remise;commune;https://www.mairie-challet.fr/medias/files/le-caletusien-2018-version-definitive.pdf;11
@@ -2076,6 +2091,8 @@
 28209;2026;annonce;commune;https://www.leves.fr/public/Medias/bd_le_mag_le_pied_de_fee_190_novembre_decembre_2026.pdf;23
 28211;2020;annonce;commune;https://www.logron.net/_files/ugd/28b9f2_068da2f9f97d471f9c822af264ecb360.pdf;4
 28213;2026;annonce;ccas;https://lormaye.fr/wp-content/uploads/2026/12/Liste-des-deliberations-du-Conseil-Municipal-du-7-decembre-2026.pdf;6
+28218;2025;annonce;commune;https://www.intensite.net/1-780-colis-de-noel-distribues-aux-aines-luceens-cette-semaine;0
+28218;2026;annonce;commune;https://www.intensite.net/1-780-colis-de-noel-distribues-aux-aines-luceens-cette-semaine;0
 28226;2023;annonce;autre;https://www.maillebois.fr/wp-content/uploads/2024/02/CONSEIL-MUNICIPAL-DU19-DECEMBRE-2023-1.pdf;6
 28227;2021;partielle;ccas;https://www.maintenon.fr/maintenon_images/articles/21-maintenon-mag-n-7-v2.pdf;7
 28227;2023;annonce;ccas;https://web.archive.org/web/20260728163130/https://www.maintenon.fr/repas-des-aines-colis-de-noel-_l_FR_r_42.html;0
@@ -2230,6 +2247,7 @@
 29197;2025;remise;ccas;https://www.plouhinec.bzh/wp-content/uploads/2026/01/Bulletin-janvier-2026-web.pdf;13
 29197;2026;annonce;commune;https://www.plouhinec.bzh/agenda/%F0%9F%8E%84%F0%9F%8E%81-distribution-des-colis-de-noel-%F0%9F%8E%81/;0
 29201;2025;annonce;autre;https://ploumoguer.bzh/app/uploads/sites/7/2025/12/Ploum-info-du-19-decembre-2025.pdf;2
+29210;2013;annonce;autre;https://plouvorn.com/wp-content/uploads/2016/04/mairie-plouvorninfos-2013-11.pdf;2
 29210;2023;annonce;ccas;https://plouvorn.com/wp-content/uploads/2024/02/Plouvorn-infos-fevrier-2024.pdf;1
 29210;2024;annonce;ccas;https://plouvorn.com/wp-content/uploads/2024/11/PLOUVORN-INFOS-novembre-2024.pdf;1
 29210;2025;annonce;commune;https://plouvorn.com/wp-content/uploads/2025/12/PLOUVORN-INFOS-decembre-2025.pdf;1
@@ -2243,6 +2261,7 @@
 29229;2022;indice;commune;https://web.archive.org/web/20230530153033if_/https://quemeneven.bzh/wp-content/uploads/2023/01/bulletin-communal-quemeneven-147-decembre-2022.pdf;6
 29229;2023;annonce;commune;https://web.archive.org/web/20240812130803if_/https://quemeneven.bzh/wp-content/uploads/2024/01/bulletin-communal-quemeneven-151-janvier-2024.pdf;6
 29229;2024;annonce;autre;https://web.archive.org/web/20250127220948if_/https://quemeneven.bzh/wp-content/uploads/2025/01/bulletin-municipal-quemeneven-156-janvier-2025.pdf;15
+29229;2026;annonce;ccas;https://infolocale.ouest-france.fr/collectivites-institutions/organisme-mairie-de-quemeneven-520431/evenement-quemeneven-social-et-solidaire-retrait-des-colis-de-noel-du-ccas-9056744;0
 29232;2022;annonce;commune;https://www.arpaq.fr/repas-et-colis-des-aines-inscriptions-ouvertes/;0
 29233;2021;annonce;commune;https://www.quimperle.bzh/wp-content/uploads/2023/12/QUI-Janvier-2024-Flash-BD-Single.pdf;11
 29233;2022;annonce;ccas;https://www.quimperle.bzh/wp-content/uploads/2022/09/QUI-Octobre-2022-web-simple.pdf;6
@@ -2271,6 +2290,7 @@
 29274;2026;indice;ccas;https://www.scaer.bzh/mon-quotidien/sante-et-solidarite/le-centre-communal-daction-sociale-ccas/;0
 29276;2020;indice;ccas;https://sibiril.com/images/documents/bulletin/01_2021.pdf;4
 29279;2010;remise;autre;https://commune-taule.fr/wp-content/uploads/2018/01/taule-BM52-2011-07.pdf;8
+29279;2022;annonce;commune;https://commune-taule.fr/wp-content/uploads/2023/02/MAIRIE-TAULE_BM-62-WEB.pdf;4
 29280;2023;remise;ccas;https://www.telgruc-sur-mer.bzh/wp-content/uploads/Bulletin-Decembre-2023-HD-1.pdf;24
 29284;2018;annonce;ccas;https://treffiagat.bzh/wp-content/uploads/2016/07/bm2019-min.pdf;19
 29297;2020;annonce;commune;https://www.tremeven.fr/wp-content/uploads/2021/06/Bulletin-Tremeven.pdf;9
@@ -2566,6 +2586,7 @@
 32290;2022;remise;commune;https://www.montrealdugers.fr/wp-content/uploads/2025/11/Bulletin-municipal-2022.pdf;19
 32290;2024;remise;commune;https://www.montrealdugers.fr/wp-content/uploads/2025/11/Bulletin-municipal-2024.pdf;39
 33003;2019;indice;ccas;https://www.ambaresetlagrave.fr/app/uploads/2023/05/ALTO-88-SEPTEMBRE-2019.pdf;4
+33003;2021;indice;ccas;https://www.ambaresetlagrave.fr/app/uploads/2023/05/ALTO-98-SEPTEMBRE-2021.pdf;4
 33015;2026;annonce;ccas;https://www.arveyres.fr/wp-content/uploads/2026/09/Gazette-N%C2%B02-Septembre-web.pdf;3
 33019;2020;remise;commune;https://www.ville-audenge.fr/medias/2021/01/AudengeMAG-n35-web-page-reduit.pdf;4
 33019;2021;annonce;ccas;https://www.ville-audenge.fr/medias/2021/10/AudengeMAG-n38-web-1.pdf;7
@@ -2943,6 +2964,7 @@
 37024;2020;annonce;commune;https://benais.fr/wp-content/uploads/2023/03/6-Compte-rendu-Conseil-Municipal-19-novembre-2020.pdf;3
 37027;2020;indice;ccas;https://www.ville-blere.fr/wp-content/uploads/2024/08/blere_infos_151_fevrier2021.pdf;3
 37027;2021;annonce;commune;https://www.ville-blere.fr/wp-content/uploads/2024/08/blere_infos_154_fevrier2022.pdf;20
+37027;2026;indice;commune;https://www.ville-blere.fr/vivre-a-blere/sante-et-solidarite/ccas/;0
 37043;2020;indice;commune;https://www.cangey.fr/wp-content/uploads/2022/11/cr-du-14-novembre-2020.pdf;4
 37043;2021;indice;commune;https://www.cangey.fr/wp-content/uploads/2022/11/cangey-bulletin-2021-pour-mise-en-ligne_compressed_compressed.pdf;14
 37046;2026;annonce;commune;https://www.cere-la-ronde.fr/vie-municipale/action-sociale/aines/;0
@@ -3171,12 +3193,17 @@
 38288;2020;annonce;ccas;https://web.archive.org/web/20201201014447/https://www.oytier.fr/vivre-a-oytier/sante-social/le-ccas/;0
 38288;2022;remise;ccas;https://www.oytier.fr/wp-content/uploads/2024/05/BM2022-2023_bd.pdf;18
 38288;2026;annonce;ccas;https://www.oytier.fr/vivre-a-oytier/sante-social/le-ccas/;0
+38296;2015;indice;ccas;https://web.archive.org/web/20251117002043if_/https://www.le-passage-en-dauphine.fr/documents/journal/bulletincommunal2015-2.pdf;16
+38296;2016;remise;ccas;https://web.archive.org/web/20260209122432if_/https://www.le-passage-en-dauphine.fr/documents/journal/bulletin2017_compressed.pdf;36
+38296;2017;indice;ccas;https://web.archive.org/web/20260209122432if_/https://www.le-passage-en-dauphine.fr/documents/journal/bulletin2017_compressed.pdf;36
+38296;2020;indice;commune;https://web.archive.org/web/20251116235656if_/https://www.le-passage-en-dauphine.fr/documents/journal/bulletin20202emepartie.pdf;7
 38296;2022;remise;ccas;https://www.le-passage-en-dauphine.fr/documents/journal/bulletin2022.pdf;28
 38296;2023;annonce;ccas;https://www.le-passage-en-dauphine.fr/documents/journal/bulletin2023versionfinale_compressed.pdf;29
 38303;2020;annonce;commune;https://mairie-lapierre.fr/wp-content/uploads/2026/08/bulletin-n19-automne-2020.pdf;18
 38308;2022;remise;commune;https://www.mairie-plan.fr/wp-content/uploads/2025/08/Plan-info-2023.pdf;25
 38313;2024;annonce;commune;https://www.ponsonnas.fr/wp-content/uploads/2024/11/gazette-72-pdf.pdf;1
 38317;2015;indice;commune;https://www.pontdeclaix.fr/sites/default/files/publications/documents/Sur%20le%20Pont%20n%C2%B047.pdf;19
+38317;2020;indice;ccas;https://www.pontdeclaix.fr/sites/default/files/2020-11/slp73_web.pdf;5
 38324;2022;indice;ccas;https://primarette.fr/wp-content/uploads/2022/12/CM_27_10_2022.pdf;3
 38328;2023;indice;commune;https://www.quaix-en-chartreuse.fr/cms_viewFile.php?idtf=133691&path=Bulletin-n-27-Automne-2023.pdf;0
 38328;2025;indice;commune;https://www.quaix-en-chartreuse.fr/cms_viewFile.php?idtf=213582&path=BM-31-Automne-2025-A4.pdf;0
@@ -3290,6 +3317,7 @@
 38519;2025;annonce;commune;https://www.valencin.fr/upload/document/0006/2601-bulletin-municipal-valencin.pdf;15
 38528;2022;remise;ccas;https://web.archive.org/web/20241027134041if_/https://vaulnaveys-le-bas.fr/_media/bmi-janv-fevr-2023.pdf;1
 38528;2024;indice;commune;https://www.vaulnaveys-le-bas.fr/_media/bmi-septembre-octobre-2.pdf;1
+38529;2008;remise;ccas;https://vaulnaveys-le-haut.fr/uploads/513/bm61.pdf;23
 38530;2022;remise;ccas;https://www.vaulx-milieu.fr/wp-content/uploads/2023/09/VAULX-NOUVELLES-N%C2%B036.pdf;6
 38544;2021;remise;commune;https://vienne.fr/wp-content/uploads/2021/12/174_MAG_Janv_Fev_STC_WEB_compressed.pdf;5
 38544;2024;remise;commune;https://vienne.fr/la-ville-de-vienne-celebre-les-fetes-de-fin-dannee-avec-les-seniors/;0
@@ -3387,6 +3415,8 @@
 39561;2023;annonce;commune;https://www.villardsdheria.fr/fichiers/articles-29-183.pdf;10
 40018;2025;indice;ccas;https://www.mairie-audon.fr/vivre-a-audon/le-centre-communal-d-actions-sociales/les-colis-de-noel-70-ans;0
 40019;2026;annonce;ccas;https://www.aureilhan40.fr/vivre-a-aureilhan/actualites-agenda-s-informer/a-noter-sur-vos-agendas/colis-de-noel-la-municipalite-et-le-ccas-pensent-a-nos-aines;0
+40036;2020;indice;ccas;https://web.archive.org/web/20231014192058if_/https://benesse-maremne.fr/images/Mairie/CRCM/PV241120.pdf;10
+40036;2023;annonce;commune;https://web.archive.org/web/20240218172704if_/https://benesse-maremne.fr/images/PV_191223.pdf;2
 40036;2026;indice;ccas;https://benesse-maremne.fr/index.php/ma-famille/social/ccas-centre-communal-daction-sociale;0
 40074;2019;annonce;commune;https://www.castel-sarrazin.fr/medias/files/bulletin-municipal-aout-2020.pdf;8
 40075;2015;indice;ccas;https://www.castets.fr/vie-pratique/centre-communal-d-action-sociale/les-aides/gouter-et-colis-de-noel;0
@@ -3407,6 +3437,7 @@
 40279;2021;indice;commune;https://web.archive.org/web/20251108123546if_/https://www.st-paul-les-dax.fr/app/uploads/2022/12/Municipal-novembre-2021-n%C2%B0169-WEB.pdf;7
 40279;2022;annonce;commune;https://web.archive.org/web/20230612171933if_/https://www.st-paul-les-dax.fr/app/uploads/2023/01/Municipal-Janvier-2023-176-def.pdf;5
 40296;2021;annonce;commune;https://www.seignosse.fr/sites/seignosse/files/2025-01/la-nouvelle-09-web.pdf;11
+40296;2022;indice;commune;https://seignosse.fr/sites/seignosse/files/2025-01/sei_la_nouvelle_15.pdf;8
 40296;2023;indice;ccas;https://www.seignosse.fr/sites/seignosse/files/2025-01/sei_la-nouvelle_21_web.pdf;10
 40296;2025;remise;commune;https://seignosse.fr/sites/seignosse/files/2026-04/sei_la-nouvelle_web.pdf;4
 40296;2026;annonce;ccas;https://seignosse.fr/sites/seignosse/files/2026-04/sei_la-nouvelle_web.pdf;7
@@ -3654,6 +3685,7 @@
 42254;2024;annonce;commune;https://saint-marcel-de-felines.fr/wp-content/uploads/2024/11/Breves-Felinoises-65-1.pdf;3
 42260;2022;remise;commune;https://saintmartinlasauvete.fr/wp-content/uploads/sites/453/2023/02/BULLETIN-2022.pdf;8
 42260;2024;partielle;commune;https://saintmartinlasauvete.fr/wp-content/uploads/sites/453/2025/01/BM-2024.pdf;9
+42260;2025;partielle;commune;https://saintmartinlasauvete.fr/wp-content/uploads/sites/453/2026/02/WEB-2025BM-ST-MARTIN.pdf;15
 42264;2023;annonce;ccas;https://saintmedardenforez-42330.fr/site2023/wp-content/uploads/2024/01/Bulletin-Municipal-Saint-Medard-En-Forez-2023.pdf;16
 42265;2014;annonce;ccas;https://www.mairie-saintmichelsurrhone.fr/mod_turbolead/upload/file/BulletinsMunicipaux/BULLETIN%20MUNICIPAL%20SAINT%20MICHEL%20N44%202014-2015.pdf;15
 42265;2017;annonce;ccas;https://www.mairie-saintmichelsurrhone.fr/mod_turbolead/upload/file/BulletinsMunicipaux/BULLETIN%20MUNICIPAL%20SAINT%20MICHEL%20N47%202017-2018.pdf;15
@@ -3680,6 +3712,8 @@
 42299;2023;annonce;commune;https://www.savigneux.fr/wp-content/uploads/2025/06/bm-savigneux-27.pdf;15
 42299;2024;annonce;commune;https://savigneux.fr/wp-content/uploads/2025/06/bm-savigneux-28.pdf;13
 42303;2023;remise;ccas;https://web.archive.org/web/20240902193801if_/https://www.terredauphinoise.fr/media/pdl/pages%20statiques/le_fil_des_com/2023/Le_fil_des_communes-2023_12_22.pdf;4
+42304;2019;annonce;commune;https://www.ville-surylecomtal.fr/uploads/gabsury/kiosque/suryquoi-01-08-2019.pdf;6
+42304;2020;remise;ccas;https://www.ville-surylecomtal.fr/uploads/gabsury/kiosque/suryquoi-13-01-2021.pdf;16
 42304;2025;annonce;commune;https://station.illiwap.com/fr/public/42304/actu/inscription-colis-ou-repas-de-noel-2-1-1;0
 42313;2023;indice;commune;https://trelins.fr/wp-content/uploads/2024/02/Bulletin-municipal-decembre-2023-1.pdf;18
 43012;2020;annonce;commune;https://mairie-aurec.fr/wp-content/uploads/sites/2/2025/01/bulletin-municipal-2025-web-light.pdf;9
@@ -3998,6 +4032,8 @@
 45167;2020;annonce;ccas;https://web.archive.org/web/20220322045557if_/https://huisseausurmauves.fr/wp-content/uploads/sites/51/2022/01/175-Novembre-2020.pdf;4
 45167;2022;indice;commune;https://web.archive.org/web/20240325182951if_/https://huisseausurmauves.fr/wp-content/uploads/sites/51/2022/11/181-Novembre-2022.pdf;14
 45167;2023;remise;ccas;https://web.archive.org/web/20240812124918if_/https://huisseausurmauves.fr/wp-content/uploads/sites/51/2024/02/185-Fevrier2024.pdf;14
+45169;2020;annonce;commune;https://www.ingre.fr/sites/default/files/public/media/special-decembre-2020-ic.pdf;1
+45169;2022;annonce;commune;https://www.ingre.fr/sites/default/files/public/media/ingre_mag-juin_2023.pdf;2
 45169;2025;annonce;ccas;https://www.ingre.fr/sites/default/files/public/media/im-janvier-2025_copie.pdf;12
 45180;2025;remise;commune;https://www.langesse.fr/wp-content/uploads/2026/01/ECHO-decembre-2025.pdf;3
 45187;2021;indice;commune;https://web.archive.org/web/20250914061429if_/https://www.lorris.fr/wp-content/uploads/2025/03/1645442029-BIL-166-Fevrier-2022.pdf;2
@@ -4062,6 +4098,7 @@
 45282;2022;remise;commune;https://www.saint-hilaire-saint-mesmin.fr/wp-content/uploads/2023/01/JANVIER_2023_BM-ST-HILAIRE_WEB.pdf;9
 45282;2023;remise;commune;https://www.saint-hilaire-saint-mesmin.fr/wp-content/uploads/2024/02/FEV_2024-BM-ST-HILAIRE_DEF_WEB.pdf;8
 45282;2025;annonce;commune;https://www.saint-hilaire-saint-mesmin.fr/wp-content/uploads/2025/11/Feuillet-126-3.pdf;1
+45285;2021;remise;commune;https://web.archive.org/web/20220113212025if_/https://www.ville-saintjeandelaruelle.fr/images/kiosque/Nouvelles-150.pdf;3
 45285;2026;annonce;ccas;https://web.archive.org/web/20261124225457if_/https://www.ville-saintjeandelaruelle.fr/images/kiosque/Les_Nouvelles__172_web.pdf;10
 45286;2011;annonce;commune;https://web.archive.org/web/20171004212313if_/https://www.saintjeanleblanc.com/upload/UserFiles/Conseils_Municipaux/CR_CM_2012/compte_rendu_31-01-2012.pdf;26
 45286;2013;annonce;ccas;https://www.saintjeanleblanc.com/upload/UserFiles/File/SJLB%20Infos/SJLB%20Infos%2051.pdf;8
@@ -4069,6 +4106,7 @@
 45296;2016;remise;commune;https://www.saintperavylacolombe.fr/wp-content/uploads/2021/01/mini-Bulletin-nouvelle-annee-2021-vf.pdf;2
 45296;2023;remise;commune;https://www.saintperavylacolombe.fr/wp-content/uploads/2024/11/Bulletin-2024-VF.pdf;11
 45296;2024;remise;commune;https://www.saintperavylacolombe.fr/wp-content/uploads/2025/11/Bulletin-2025-VF.pdf;7
+45302;2020;annonce;commune;https://www.ville-saran.fr/sites/default/files/publications/reperes_mars_21_webok.pdf;15
 45302;2022;remise;commune;https://www.saran.fr/sites/default/files/publications/reperes_janvier_23_web.pdf;2
 45302;2023;annonce;commune;https://www.saran.fr/sites/default/files/publications/reperes_decembre_23_web.pdf;4
 45302;2026;annonce;autre;https://www.ville-saran.fr/evenement/distribution-du-colis-des-seniors-2026;0
@@ -4108,7 +4146,9 @@
 46083;2016;annonce;commune;https://www.cressensac-sarrazac.fr/fileadmin/documents/Decouvrir_la_commune/Gazette_de_Cressensac/Gazette_29.pdf;6
 46083;2022;annonce;commune;https://www.cressensac-sarrazac.fr/fileadmin/documents/Decouvrir_la_commune/Journal_communal_Ensemble/Journal_N11.pdf;1
 46108;2015;annonce;ccas;https://fons-lot.fr/wp-content/uploads/2020/06/flash-infos-n4-octobre2015.pdf;3
+46117;2021;annonce;commune;https://www.gagnac-sur-cere.fr/fileadmin/documents/pdf/bulletins-municipaux/PG_70_22_fevrier_2022.pdf;29
 46124;2025;annonce;commune;https://www.glanes.fr/userfile/fichier-telechargement/1759832382-2025-09-10.pdf;3
+46127;2023;indice;commune;https://gourdon.fr/wp-content/uploads/2024/12/Editoprintempsete2024mairiedeGourdon.pdf;2
 46148;2023;remise;commune;https://lalbenque.fr/wp-content/uploads/2024/02/JOURNAL-VERSION-WEB-n%C2%B016.pdf;10
 46170;2022;annonce;commune;https://www.leyme.fr/fileadmin/Documents/pdf/Bulletins-municipaux/bulletin_janvier_2023.pdf;17
 46170;2023;annonce;commune;https://www.leyme.fr/fileadmin/Documents/pdf/Bulletins-municipaux/bulletin_janvier_2024_.pdf;20
@@ -4208,6 +4248,7 @@
 49067;2025;annonce;commune;https://www.chenille-champteusse.fr/solidarite-et-sante/;0
 49080;2025;annonce;commune;https://leshautsdanjou.fr/repas-des-aines-2025-un-moment-convivial-a-partager/;0
 49080;2026;annonce;commune;https://leshautsdanjou.fr/solidarite-et-sante/seniors/animations-seniors/;0
+49089;2026;annonce;ccas;https://infolocale.ouest-france.fr/collectivites-institutions/organisme-mairie-de-chaze-sur-argos-61581/evenement-chaze-sur-argos-social-et-solidaire-distribution-des-colis-de-noel-9057230;0
 49092;2020;annonce;commune;https://www.chemille-en-anjou.fr/wp-content/uploads/2020/12/Chemille-en-Anjou-Mag-decembre-2020-web.pdf;4
 49092;2024;remise;commune;https://www.chemille-en-anjou.fr/actualites/un-guide-pour-faciliter-le-quotidien-des-aines/;0
 49123;2020;annonce;commune;https://www.mairie-distre.fr/images/communication/pdf/bulletin-municipal/Flash_info_internet_octobre_distre.pdf;2
@@ -4358,6 +4399,7 @@
 53104;2020;annonce;commune;https://gennes-longuefuye.fr/joyeux-noel-2020/;0
 53107;2020;indice;ccas;https://gorron.org/images/conseilsmunicipaux/PVconseilmunicipalgorron20201217.pdf;3
 53140;2014;remise;ccas;https://louverne.fr/wp-content/uploads/2024/04/2014-77.pdf;13
+53140;2016;annonce;ccas;https://louverne.fr/wp-content/uploads/2024/04/083-le_petit_louverneen-bd.pdf;15
 53140;2021;indice;ccas;https://louverne.fr/wp-content/uploads/2024/04/098-vivre_a_louverne_-_dec_2021-hd-web.pdf;12
 53140;2026;annonce;ccas;https://louverne.fr/centre-communal-daction-sociale-ccas/;0
 53152;2020;indice;ccas;https://meslay-du-maine.fr/wp-content/uploads/2021/08/2020-06-PROCES-VERBAL-DU-CONSEIL-MUNICIPAL.pdf;11
@@ -4382,7 +4424,9 @@
 54076;2024;annonce;commune;https://blainvillesurleau.fr/wp-content/uploads/2025/01/BLAINVILLOIS-64-JANVIER-2025.pdf;5
 54079;2018;annonce;commune;https://www.blenod.fr/UserFiles/File/magazine-blenod/mag15nov-dec2018.pdf;14
 54079;2019;remise;ccas;https://www.blenod.fr/UserFiles/File/kiosque/magbonjourblenod22janv-fev2020.pdf;5
+54079;2020;indice;commune;https://www.blenod.fr/UserFiles/File/kiosque/blenodagendaguide2020.pdf;13
 54079;2021;annonce;ccas;https://www.blenod.fr/UserFiles/File/kiosque/mag28janvfev2021.pdf;8
+54079;2024;annonce;ccas;https://www.blenod.fr/UserFiles/File/bonjour-blenod-51-web.pdf;12
 54079;2025;remise;ccas;https://www.blenod.fr/UserFiles/File/bonjour-blenod-58-web.pdf;5
 54099;2024;remise;ccas;https://www.valdebriey.fr/wp-content/uploads/2025/01/InfoMairie_N%C2%B05_Janv2025.pdf;1
 54128;2020;indice;ccas;https://www.choloy-menillot.fr/wp-content/uploads/2024/01/Tract-information22.pdf;1
@@ -5735,11 +5779,14 @@
 63187;2021;annonce;commune;https://www.63lapeyrouse.fr/wp-content/uploads/2023/01/Bulletin-Annuel-Lapeyrouse-2022.pdf;46
 63187;2022;remise;commune;https://www.63lapeyrouse.fr/wp-content/uploads/2024/01/Bulletin-Lapeyrouse-2023_compresse.pdf;48
 63187;2023;annonce;commune;https://www.63lapeyrouse.fr/wp-content/uploads/2024/01/Bulletin-Lapeyrouse-2023_compresse.pdf;48
+63195;2022;remise;ccas;https://www.lezoux.fr/conseil-municipal-des-jeunes/;0
+63195;2023;remise;commune;https://www.lezoux.fr/wp-content/uploads/2024/04/Lezoux-Bulletin-2023-Bdef.pdf;5
 63200;2015;remise;ccas;https://lussat63.fr/wp-content/uploads/2016/03/bulletin-Lussat-janvier-2016-web.pdf;11
 63204;2020;remise;commune;https://www.malintrat.fr/userfile/fichier-telechargement/1626428886-bulletin-municipal-2021_WEB.pdf;25
 63204;2021;annonce;commune;https://www.malintrat.fr/userfile/fichier-telechargement/1648541527-Malintrat-BM2022-4BD.pdf;15
 63204;2022;remise;ccas;https://www.malintrat.fr/userfile/fichier-telechargement/1680170088-Malintrat-BM-2023-BD.pdf;12
 63204;2024;remise;ccas;https://www.malintrat.fr/userfile/fichier-telechargement/1742201397-Malintrat-BM2025-Site.pdf;16
+63210;2014;indice;ccas;https://www.maringues.com/wp-content/uploads/2015/02/bulletin-maringues-dec14.pdf;20
 63210;2024;annonce;ccas;https://web.archive.org/web/20250219140027/https://www.maringues.com/solidarite-et-sante/ccas/;0
 63212;2023;annonce;ccas;https://marsat.fr/wp-content/uploads/2023/12/La-lettre-13-Decembre-2023.pdf;2
 63214;2022;annonce;commune;https://www.mairie-lesmartresdeveyre.fr/files/fichier/bulletin-2022-1112.pdf;2
@@ -5908,6 +5955,7 @@
 66025;2020;annonce;commune;https://www.bourg-madame.fr/wp-content/uploads/2021/03/Votre-Bulletin-janvier-2021.pdf;6
 66034;2022;remise;commune;https://campome.com/wp-content/uploads/2023/01/Gazette-decembre-2022.pdf;4
 66039;2021;annonce;commune;https://www.caramany.fr/wp-content/uploads/2024/05/01-2022-avec-compression.pdf;2
+66039;2022;indice;commune;https://www.caramany.fr/wp-content/uploads/2024/05/01-2023-avec-compression.pdf;2
 66039;2023;annonce;commune;https://www.caramany.fr/wp-content/uploads/2024/12/N%C2%B038-JANVIER-2024.pdf;2
 66039;2024;annonce;commune;https://www.caramany.fr/wp-content/uploads/2024/12/N%C2%B047-NOVEMBRE-2024.pdf;2
 66041;2026;annonce;commune;https://www.casesdepene.fr/wp-content/uploads/Proces-verbal-conseil-municipal-du-15-octobre-2026.pdf;8
@@ -5931,6 +5979,7 @@
 66133;2020;remise;commune;https://www.palaudelvidre.com/wp-content/uploads/2022/10/PalauDelVidre_BulletinM_Fev_2021-220321.pdf;8
 66133;2022;annonce;commune;https://www.palaudelvidre.com/wp-content/uploads/2022/05/PalauDelVidre_Bulletin_n5_web.pdf;16
 66136;2020;annonce;commune;https://mairie.perpignan.fr/sites/default/files/documents/jdp54-journal-pap-dec2020-web.pdf;13
+66138;2022;indice;commune;https://mairie-peyrestortes.fr/wp-content/uploads/2023/03/BULLETIN18.pdf;14
 66141;2024;annonce;commune;https://pia.fr/wp-content/uploads/2025/02/Bulletin-Municipal-N%C2%B07-final.pdf;10
 66145;2020;remise;commune;https://www.mairie-ponteilla-nyls.fr/sites/default/files/bulletin_municipal_ndeg2_juin_2021.pdf;3
 66145;2021;remise;ccas;https://www.mairie-ponteilla-nyls.fr/sites/default/files/bulletin_municipal_ndeg4_janvier_2022.pdf;2
@@ -6011,6 +6060,9 @@
 67176;2026;annonce;ccas;https://www.gundershoffen.fr/ccas-et-permanences/;0
 67182;2015;remise;commune;https://hangenbieten.fr/wp-content/uploads/2016/11/bulletin_2016-01.pdf;15
 67182;2024;remise;ccas;https://hangenbieten.fr/wp-content/uploads/2025/07/HangenbietenMag-Juillet2025-web.pdf;6
+67204;2017;annonce;autre;https://www.ville-hoenheim.fr/wp-content/themes/hoenheim/img/n38fontperdu.pdf;10
+67204;2018;annonce;commune;https://www.ville-hoenheim.fr/wp-content/uploads/2018/12/Vivre_a_Hoenheim_42_web.pdf;9
+67204;2020;annonce;ccas;https://www.ville-hoenheim.fr/wp-content/uploads/2022/02/VaH_N_52_AUTOMNE_sept-2021-web.pdf;9
 67204;2022;annonce;commune;https://www.ville-hoenheim.fr/wp-content/uploads/2023/03/57_VaH_mars-2023_web.pdf;9
 67205;2020;indice;commune;https://www.hoerdt.fr/app/uploads/2024/06/2023-03-28-PV-01.pdf;6
 67205;2022;remise;commune;https://www.hoerdt.fr/app/uploads/2024/06/hoerdt_info_70-1.pdf;21
@@ -6159,6 +6211,9 @@
 68376;2012;annonce;commune;https://web.archive.org/web/20211123153620if_/https://www.wittenheim.fr/dynamic/pdf/bulletin_municipaux/33138_bulletin_78.pdf;7
 68376;2014;indice;commune;https://web.archive.org/web/20211122232230if_/https://www.wittenheim.fr/dynamic/pdf/bulletin_municipaux/28715_bulletin_n84.pdf;10
 68384;2021;remise;commune;https://zillisheim.fr/wp-content/uploads/2022/05/2022EN87_Zillis_info_n_13.pdf;4
+69007;2015;annonce;ccas;https://www.ampuis.fr/Data/downloads/Media/138-ampuis.com_octobre-2015.pdf;8
+69007;2020;remise;ccas;https://www.ampuis.fr/Data/downloads/Media/278-conseil-municipal-du-22-fevrier-2021.pdf;15
+69007;2021;annonce;ccas;https://www.ampuis.fr/Data/downloads/Media/396-ampuis.comm-octobre-2021.pdf;10
 69010;2013;indice;autre;https://www.mairie-larbresle.fr/public/files/0/mairie/parutions/magazine_l_arbresle/larbreslemagdecembre2013_57f7b90e198d3.pdf;3
 69013;2022;annonce;commune;https://arnas.fr/fileadmin/user_upload/arnas/Rapport_d_activite_2022.pdf;6
 69013;2024;annonce;commune;https://arnas.fr/fileadmin/user_upload/arnas/Documents/rapport_d_activite_2025.pdf;7
@@ -6355,6 +6410,8 @@
 70171;2023;indice;commune;https://corbenay.fr/images/cne_Note_de_synthese_BP_CCAS_2023-b890.pdf;2
 70292;2025;annonce;ccas;https://www.jussey.fr/images/NUMERO_14_DECEMBRE_2025-db45.pdf;7
 70363;2012;indice;ccas;https://www.montigny-les-vesoul.eu/index.php?IdPage=1361300254;0
+70393;2021;annonce;commune;https://web.archive.org/web/20220301203147if_/https://oiselay-et-grachaux.fr/wp-content/uploads/sites/483/2022/01/2022-01-gazette.pdf;9
+70393;2022;remise;commune;https://web.archive.org/web/20260411212402if_/https://oiselay-et-grachaux.fr/wp-content/uploads/sites/483/2023/11/gazette-Janvier-2023.pdf;7
 70517;2022;annonce;commune;https://vallerois-lorioz.fr/wp-content/uploads/2022/11/Gazette-Novembre-2022.pdf;1
 70563;2024;annonce;autre;https://villerslesec70.fr/wp-content/uploads/2025/02/Journal-du-village-2024.pdf;10
 70564;2016;indice;commune;https://villers-les-luxeuil.com/wp-content/uploads/2026/06/CR_CM_2016_11_04.pdf;4
@@ -6448,6 +6505,7 @@
 71433;2013;indice;ccas;https://www.st-julien-de-civry.fr/sites/st-julien-de-civry.fr/files/documents/bulletin2013.pdf;8
 71448;2019;indice;ccas;https://www.saintmartinbelleroche.fr/iso_album/ccas_compte_rendu_03_02_20.pdf;2
 71448;2021;remise;ccas;https://www.saintmartinbelleroche.fr/iso_album/informations_municipales_janvier_2022_-_n_9.pdf;2
+71456;2019;annonce;ccas;https://web.archive.org/web/20200926085229if_/https://saintmartinenbresse.fr/wp-content/uploads/2019/10/PV-CCAS.pdf;4
 71456;2022;annonce;ccas;https://www.saintmartinenbresse.fr/wp-content/uploads/2024/03/PV-CCAS-du-07-juillet-2022.pdf;3
 71456;2023;annonce;commune;https://www.saintmartinenbresse.fr/wp-content/uploads/2024/03/PV-CCAS-du-09-novembre-2023.doc.pdf;4
 71456;2025;annonce;ccas;https://www.saintmartinenbresse.fr/wp-content/uploads/2026/02/PV-CCAS-du-09-juillet-2025.pdf;3
@@ -6481,6 +6539,7 @@
 72241;2022;annonce;ccas;https://www.montfort-le-gesnois.fr/wp-content/uploads/2023/05/bulletin-annuel-2023.pdf;27
 72244;2025;remise;ccas;https://files.cdn-files-a.com/uploads/3272823/normal_6980785095379.pdf;14
 72276;2021;annonce;ccas;https://www.mairiesaintcosmeenvairais.fr/wp-content/uploads/2024/03/Le-Petit-Cosmeen-n%C2%B080-Septembre-2021.pdf;4
+72287;2022;remise;commune;https://www.stgervaisenbelin.fr/wp-content/uploads/2024/01/bulletin-98.pdf;3
 72321;2020;annonce;commune;https://www.ville-saint-symphorien.fr/wp-content/uploads/2022/02/BULLETIN-COMMUNAL-2020.pdf;3
 72350;2020;annonce;commune;https://s9a93d003e6fee796.jimcontent.com/download/version/1768810648/module/13229930749/name/TELOCHE%20-%20BULLETIN%20DECEMBRE%202021.pdf;5
 72350;2023;annonce;commune;https://s9a93d003e6fee796.jimcontent.com/download/version/1704441156/module/13398281749/name/Teloch%C3%A9%20Infos%20d%C3%A9cembre%202023.pdf;7
@@ -6585,10 +6644,12 @@
 73225;2019;annonce;commune;https://def773hwqc19t.cloudfront.net/website/uploads/10407/2023/cr-ccas-25112019.pdf;1
 73225;2021;annonce;commune;https://def773hwqc19t.cloudfront.net/website/uploads/10407/2023/compte_rendu_du_2021_11_08.pdf;2
 73225;2022;annonce;commune;https://def773hwqc19t.cloudfront.net/website/uploads/10407/2023/compte_rendu_2022_11_21.pdf;2
+73230;2024;annonce;ccas;https://www.st-colomban-des-villards.fr/actualites/566587;0
 73249;2022;remise;commune;https://www.saintjeoireprieure.fr/fileadmin/mediatheque/saint-jeoire-prieure/mairie/Bulletin_municipaux/1er__trimestre_2023.pdf;2
 73249;2025;remise;commune;https://www.saintjeoireprieure.fr/fileadmin/mediatheque/saint-jeoire-prieure/mairie/Bulletin_municipaux/1er_trimestre_2026.pdf;4
 73250;2008;annonce;ccas;https://www.saint-julien-montdenis.com/swc-content/uploads/2015/02/journal-municipal-janvier2009.pdf;4
 73250;2009;annonce;ccas;https://www.saint-julien-montdenis.com/swc-content/uploads/2015/02/journal-municipal-janvier2010.pdf;4
+73250;2012;annonce;commune;https://www.saint-julien-montdenis.com/swc-content/uploads/2015/02/12.pdf;1
 73250;2015;annonce;ccas;https://www.saint-julien-montdenis.com/swc-content/uploads/2015/02/N%C2%B0-34-WEB.pdf;4
 73250;2016;remise;ccas;https://www.saint-julien-montdenis.com/swc-content/uploads/2015/02/st-julien-36.pdf;5
 73250;2017;remise;ccas;https://www.saint-julien-montdenis.com/swc-content/uploads/2018/02/st-julien-38-WEB.pdf;5
@@ -6606,6 +6667,7 @@
 73280;2024;annonce;commune;https://mairie-saintsorlindarves.fr/wp-content/uploads/2025/02/BM-2024-27-02-2025_compressed.pdf;23
 73282;2021;remise;commune;https://www.st-thibaud-de-couz.fr/wordpress/wp-content/uploads/2023/01/Feuille-de-Couz-n%C2%B025.pdf;4
 73293;2021;remise;ccas;https://mairie-thoiry73.fr/fileadmin/mediatheque/Thoiry/Commune/Thoirzan_Info/Numero-24-2020.pdf;17
+73296;2025;annonce;commune;https://web.archive.org/web/20250807191908/https://mairie-tignes.fr/vivre-a-tignes/seniors/;0
 73296;2026;annonce;commune;https://mairie-tignes.fr/vivre-a-tignes/seniors/;0
 73301;2026;remise;commune;https://www.trevignin.fr/fr/actu/gouter-de-noel-des-aines-2;0
 73307;2019;indice;ccas;https://www.valmeinier.fr/wp-content/uploads/BULLETIN_MUNICIPAL_2020.pdf;7
@@ -6771,6 +6833,7 @@
 76106;2024;annonce;commune;https://www.boisdennebourg.fr/wp-content/uploads/2025/03/6-PV-CM-du-02-dec-2024-v2.pdf;9
 76106;2025;annonce;ccas;https://www.boisdennebourg.fr/wp-content/uploads/2025/12/4-PV-CM-du-29-sept-2025.pdf;12
 76114;2024;indice;ccas;https://www.bolbec.fr/wp-content/uploads/2025/05/rapport-dorientations-budgetaires-2025-ccas-v2.pdf;7
+76159;2021;annonce;commune;https://www.cany-barville.fr/images/gazette/2021-12-La_Gazette_de_Cany-Barville.pdf;23
 76159;2026;annonce;commune;https://www.cany-barville.fr/images/La_Gazette_de_Cany-Barville_-_D%C3%A9cembre_2026.pdf;4
 76165;2016;remise;commune;https://caudebecleselbeuf.fr/wp-content/uploads/2023/02/ccv-janv-2017.pdf;6
 76165;2017;remise;commune;https://caudebecleselbeuf.fr/wp-content/uploads/2023/02/ccvjanvier2018.pdf;7
@@ -7748,12 +7811,15 @@
 81018;2012;annonce;autre;https://www.ladepeche.fr/article/2012/12/06/1507486-arthes-distribution-des-colis-de-noel.html;0
 81018;2013;annonce;autre;https://www.ladepeche.fr/article/2013/12/03/1766005-arthes-distribution-des-colis-de-noel-2013.html;0
 81018;2014;annonce;autre;https://www.ladepeche.fr/article/2014/12/04/2004271-distribution-du-colis-des-retraites-jeudi.html;0
+81018;2017;indice;autre;https://www.mairie-arthes.fr/wp-content/uploads/2015/07/liasse-int%C3%A9rieureVDC-juin-2017.pdf;26
+81018;2018;indice;autre;https://www.mairie-arthes.fr/wp-content/uploads/2015/07/Voix-du-couderc-juin-2018-.pdf;19
 81018;2020;annonce;autre;https://www.ladepeche.fr/2020/11/27/report-de-la-distribution-du-colis-de-noel-pour-les-retraites-9223316.php;0
 81018;2021;annonce;autre;https://www.ladepeche.fr/2021/12/02/distribution-du-colis-de-noel-pour-les-retraites-9965288.php;0
 81035;2024;remise;commune;https://bournazel-tarn.fr/wp-content/uploads/2024/12/bournazelois_41.pdf;5
 81038;2016;annonce;ccas;https://www.mairie-de-brens.fr/wp-content/uploads/2024/07/Bulletin-n%C2%B033-dec-2016.pdf;3
 81046;2009;annonce;autre;https://www.cadalen.fr/wp-content/uploads/2015/12/La-vie-a-Cadalen-N%C2%B012-Janvier-2010.pdf;9
 81046;2024;annonce;autre;https://www.cadalen.fr/wp-content/uploads/2025/08/MAIRIE-CADALEN-BULLETIN-MUNICIPAL-N%C2%B042-Janvier-2025-A4-20p.pdf;18
+81070;2020;indice;ccas;https://web.archive.org/web/20251101195304if_/https://www.couffouleux.fr/wp-content/uploads/2021/02/VAC31-v3.pdf;2
 81105;2012;annonce;autre;https://www.ladepeche.fr/article/2012/12/16/1515602-graulhet-travailleurs-retraites-les-260-colis-de-noel-sont-distribues.html;0
 81115;2016;annonce;commune;https://www.labastide-rouairoux.fr/2016/11/14/repas-des-a%C3%AEn%C3%A9-e-s-et-colis-de-no%C3%ABl/;0
 81115;2017;annonce;commune;https://www.ladepeche.fr/article/2018/11/30/2916257-repas-des-aines-colis-de-noel.html;0
@@ -7784,6 +7850,7 @@
 81202;2025;annonce;commune;https://www.parisot-tarn.fr/userfile/fichier-telechargement/1774263646-petit-journal-jJANV-2026.pdf;7
 81215;2021;annonce;commune;https://www.mairie-puybegon.com/wp-content/uploads/2021/07/echo-janvier-2022-1.pdf;8
 81220;2018;annonce;commune;https://www.ladepeche.fr/article/2018/12/11/2922571-repas-des-aines-colis-de-noel.html;0
+81257;2021;annonce;commune;https://ville-saint-juery.fr/wp-content/uploads/2025/04/860.pdf;7
 81271;2013;annonce;autre;https://www.ladepeche.fr/article/2013/12/01/1764875-saint-sulpice-distribution-colis-noel-chez-aines-prepare.html;0
 81271;2020;annonce;commune;https://www.saintsulpicelapointe.fr/sites/saintsulpicelapointe.fr/files/fichiers-downloaded/StSulpice_BULLETIN_dec2020_BD.pdf;17
 81271;2022;indice;commune;https://www.saintsulpicelapointe.fr/sites/saintsulpicelapointe.fr/files/fichiers-downloaded/BMdecembre.pdf;17
@@ -7813,7 +7880,13 @@
 82079;2023;remise;ccas;https://www.labastide-st-pierre.fr/fileadmin/Arborescence/01_Ma_Commune/05_Publications/Bulletin_municipal/PDF/Bastilen_decembre23.pdf;12
 82079;2024;remise;ccas;https://www.labastide-st-pierre.fr/fileadmin/Arborescence/01_Ma_Commune/05_Publications/Bulletin_municipal/PDF/Bastilen_decembre24.pdf;9
 82096;2020;annonce;commune;https://www.ladepeche.fr/2020/11/26/la-municipalite-distribue-des-colis-aux-aines-9221569.php;0
+82108;2017;annonce;autre;https://www.meauzac.fr/fileadmin/Meauzac/00_La_commune/002_Bulletins_municipaux/BM_MEAUZAC_2017_02.pdf;15
+82108;2018;annonce;commune;https://www.meauzac.fr/fileadmin/Meauzac/00_La_commune/002_Bulletins_municipaux/BM_MEAUZAC_2018_02.pdf;13
+82108;2019;annonce;commune;https://www.meauzac.fr/fileadmin/Meauzac/00_La_commune/002_Bulletins_municipaux/BM_MEAUZAC_2019_02.pdf;5
+82108;2021;annonce;commune;https://www.meauzac.fr/fileadmin/Meauzac/00_La_commune/002_Bulletins_municipaux/BM_MEAUZAC_2021_02.pdf;26
+82108;2023;annonce;autre;https://www.meauzac.fr/fileadmin/Meauzac/00_La_commune/002_Bulletins_municipaux/BM_MEAUZAC_2023_02.pdf;21
 82112;2015;annonce;ccas;https://www.moissac.fr/actualites/solidarites/distribution-du-colis-de-noel-par-le-ccas/;0
+82112;2021;annonce;commune;https://www.moissac.fr/wp-content/uploads/2021/12/pv-16.12.2021.pdf;5
 82136;2018;annonce;ccas;https://www.orgueil.fr/fileadmin/Orgueil/Ma_ville/les_publications/bulletins/bulletin_2018_decembre.pdf;17
 82136;2020;annonce;ccas;https://www.orgueil.fr/fileadmin/Orgueil/Ma_ville/les_publications/bulletins/bulletin_2021_janvier.pdf;22
 82136;2022;annonce;ccas;https://www.orgueil.fr/fileadmin/Orgueil/Ma_ville/les_publications/bulletins/bulletin_2023_janvier.pdf;11
@@ -7846,6 +7919,7 @@
 83011;2020;annonce;commune;https://mairie-bargemon.fr/actualites/;0
 83012;2017;annonce;ccas;https://barjols.fr/wp-content/uploads/2021/10/2017_BM_DECEMBRE-1.pdf;12
 83012;2018;annonce;ccas;https://barjols.fr/wp-content/uploads/2021/10/2018_BM_DECEMBRE-1.pdf;12
+83012;2024;indice;ccas;https://barjols.fr/wp-content/uploads/2024/08/BM-ELUS-2024-sg-cvg-VF_compressed.pdf;16
 83019;2024;annonce;commune;https://www.varactu.fr/noel-a-bormes-des-surprises-pour-les-aines-des-heros-celebres-et-une-immersion-culturelle-inedite/;0
 83031;2026;annonce;ccas;https://www.lecannetdesmaures.com/app/uploads/1/2026/11/2026_11_CannetPassion_n%C2%B048.pdf;8
 83032;2026;annonce;ccas;https://villedecarces.fr/mairie-de-carces/demarches-services/colis-noel-ccas/;0
@@ -8005,6 +8079,7 @@
 84053;2023;indice;commune;https://www.grillon84.fr/wp-content/uploads/2024/07/Bulletin-janvier-24.pdf;8
 84054;2026;annonce;commune;https://www.islesurlasorgue.fr/actualite/seniors;0
 84055;2026;indice;ccas;https://www.jonquerettes.fr/actualites/colis-de-noel;0
+84056;2019;annonce;ccas;https://www.jonquieres.fr/%7Enbc/images/infos-jonquieroises/12-INFO-JONQUIEROISE-218-DECEMBRE-2019.pdf;3
 84056;2020;indice;commune;https://www.jonquieres.fr/wp-content/uploads/2021/03/LIVRET-HIVER-2021.pdf;10
 84056;2022;remise;ccas;https://www.jonquieres.fr/wp-content/uploads/2023/02/Jonquieres-magazine-n%C2%B07-Hiver-Site.pdf;6
 84056;2026;annonce;ccas;https://www.jonquieres.fr/distribution-des-colis-de-noel/;0
@@ -8164,6 +8239,7 @@
 85305;2021;remise;ccas;https://www.vouvant-vendee.fr/wp-content/uploads/2022/01/VOUVANT-Bulletin2021-22_BAT.pdf;15
 86009;2023;annonce;commune;https://files.appli-intramuros.com/website/uploads/25552/2025/proces_verbal_du_14_septembre_2023.pdf;8
 86055;2021;annonce;commune;https://www.lachapellebaton86.fr/annulation-du-repas-de-fin-dannee/;0
+86062;2024;annonce;commune;https://www.chasseneuildupoitou.fr/wp-content/uploads/2025/08/Petit-Chasseneuillais-decembre-2024.pdf;2
 86072;2020;indice;commune;https://chenevelles.fr/wp-content/uploads/2020/07/bulletin-Chenevelles-2021-impression.pdf;19
 86072;2023;remise;ccas;https://chenevelles.fr/wp-content/uploads/2020/07/bulletin-2024.pdf;8
 86085;2021;annonce;commune;https://coussay.fr/wp-content/uploads/2022/07/Coussay-info-14.pdf;2
@@ -8186,6 +8262,7 @@
 86207;2023;annonce;ccas;https://www.larocheposay.com/repas-des-aines/;0
 86207;2024;annonce;ccas;https://www.larocheposay.com/wp-content/uploads/2025/01/BM_novembre_Decembre_2024.pdf;3
 86207;2026;annonce;ccas;https://www.larocheposay.com/wp-content/uploads/2026/12/BM_Sept_oct_-2026.pdf;18
+86213;2014;indice;ccas;https://www.rouille.fr/wp-content/uploads/2017/10/Gazette_ROUILLE04.pdf;3
 86234;2014;annonce;ccas;https://www.saint-martin-lars.fr/wp-content/uploads/2014/03/CR-18-novembre-2014.pdf;4
 86234;2015;annonce;commune;https://www.saint-martin-lars.fr/wp-content/uploads/2015/07/CR-22-octobre-2015.pdf;4
 86237;2017;annonce;commune;https://www.saintpierredexideuil.fr/wp-content/uploads/2018/01/Bulletin-municipal-d%C3%A9cembre-2017-.pdf;2
@@ -8598,6 +8675,8 @@
 91552;2024;remise;ccas;https://ville-sgla.fr/wp-content/uploads/2025/01/mag-st-germain-39-bd_compressed.pdf;19
 91552;2026;annonce;ccas;https://ville-sgla.fr/wp-content/uploads/2026/10/mag-st-germain-46-BD.pdf;32
 91553;2022;annonce;ccas;https://www.saint-germain-les-corbeil.org/Statics/Publications/Le-Saint-Germinois/2022/Le_Saint-Germinois_33.pdf;32
+91553;2024;annonce;commune;https://www.saint-germain-les-corbeil.org/Statics/Publications/Info_Magazine/2024/Info_magazine_n__010_-_Novembre.pdf;1
+91553;2025;annonce;commune;https://www.saint-germain-les-corbeil.org/Statics/Publications/Info_Magazine/2025/2025-12-Info_magazine_de_decembre.pdf;2
 91553;2026;annonce;commune;https://www.saint-germain-les-corbeil.org/Statics/Publications/Info_Magazine/2026/2026-12-Info_magazine_de_decembre.pdf;2
 91578;2021;annonce;ccas;https://saint-sulpice-de-favieres.fr/wp-content/uploads/2022/02/LE-SAINT-SULPICIEN-EDITION-DECEMBRE-2021.pdf;10
 91578;2022;remise;ccas;https://saint-sulpice-de-favieres.fr/wp-content/uploads/2023/01/LE-SAINT-SULPICIEN-EDITION-DECEMBRE-2022.pdf;6
@@ -8734,6 +8813,9 @@
 94042;2020;remise;ccas;https://www.joinville-le-pont.fr/wp-content/uploads/2021/01/MZ-297-web.pdf;24
 94044;2025;annonce;commune;https://www.limeil-brevannes.fr/wp-content/uploads/2026/06/127_Limeil-Brevannes-Actus_Fevrier-2026.pdf;16
 94046;2026;remise;commune;https://maisons-alfort.fr/wp-content/uploads/2018/12/web-maisons-alfort-le-mag-decembre-2026-1.pdf;8
+94048;2019;indice;commune;https://www.marollesenbrie.fr/epublication/324/2142-integration.htm?TELECHARGER=1;0
+94048;2021;indice;commune;https://www.marollesenbrie.fr/epublication/871/2142-integration.htm?TELECHARGER=1;0
+94048;2022;indice;commune;https://www.marollesenbrie.fr/epublication/1343/2142-integration.htm?TELECHARGER=1;0
 94048;2023;indice;ccas;https://www.marollesenbrie.fr/cms_viewFile.php?idtf=126630&path=Bulletin-CCAS.pdf;0
 94053;2022;annonce;commune;https://www.noiseau.fr/wp-content/uploads/2024/06/Programme-Loisirs-et-Animations-Sept-a-Dec-2022-.pdf;22
 94053;2023;indice;commune;https://www.noiseau.fr/wp-content/uploads/2024/06/A5-GUIDE-DES-ANIMATIONS-2023-3-page.pdf;19
@@ -8752,6 +8834,8 @@
 94069;2025;annonce;ccas;https://www.ville-saint-maurice.fr/fileadmin/www.ville-saint-maurice.fr/MEDIA/Publications/2025/smi-2025-11-web.pdf;19
 94073;2020;remise;ccas;https://www.ville-thiais.fr/wp-content/uploads/2021/03/Thiais-Magazine-n%C2%B0114.pdf;10
 94073;2021;indice;commune;https://www.ville-thiais.fr/wp-content/uploads/2021/12/Thiais-Magazine-n%C2%B0117.pdf;22
+94073;2022;indice;commune;https://www.ville-thiais.fr/docutheque/remise-des-colis-de-noel-aux-anciens/;0
+94073;2023;indice;ccas;https://www.ville-thiais.fr/inscriptions-banquet-des-seniors-colis-gourmand-et-galette-des-rois/;0
 94075;2026;indice;commune;https://www.villecresnes.fr/fr/le-pass-senior.html;0
 94078;2020;annonce;commune;https://www.villeneuve-saint-georges.fr/images/agenda/13112017/VisuelsMag/Mag/VSG_01-2021-MAGAZINE_V9.pdf;5
 94078;2021;annonce;commune;https://www.villeneuve-saint-georges.fr/images/agenda/13112017/VisuelsMag/Mag/VSG_11_2021_MAGAZINE_V6.pdf;11
