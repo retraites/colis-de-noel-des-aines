@@ -3,8 +3,8 @@
   "canaux": {
     "mairies": {
       "etat": "partiel",
-      "lectures": 4,
-      "incidents": 15
+      "lectures": 2,
+      "incidents": 6
     },
     "flux": {
       "etat": "partiel",
@@ -28,8 +28,8 @@
     },
     "copies": {
       "etat": "partiel",
-      "lectures": 394,
-      "incidents": 17
+      "lectures": 290,
+      "incidents": 18
     }
   }
 }
