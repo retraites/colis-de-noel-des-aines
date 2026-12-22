@@ -11,7 +11,7 @@ export function classesHtml(html, classes=new Set()) {
 // globaux et les sélecteurs complexes dès qu'une des classes peut correspondre.
 // Les vues interactives demandent aussi la feuille Vite complète, mise en cache entre pages.
 export function stylesInitiaux(css, html, supplement=[], page="") {
-  const classes=classesHtml(html, new Set(["chute-neige","audit-site",...supplement]));
+  const classes=classesHtml(html, new Set(["chute-neige","audit-site","senior-choix",...supplement]));
   if(page==="missions"||page==="relecture"){
     const prefixes=page==="missions" ? ["mi-","lot-"] : ["rel-","espace-acces"];
     for(const [,nom] of css.matchAll(/\.([A-Za-z_-][\w-]*)/g)) {

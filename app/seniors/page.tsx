@@ -9,8 +9,8 @@ import { parametresContribution } from "../../lib/liens-contribution.mjs";
 import { ActionsCommune } from "../../interface/alertes";
 import { pistesSeniors } from "../../lib/documents";
 import { annuaireAnnuel } from "../../lib/geographie-serveur";
-import { cleLieu, trouverCommunes } from "../../lib/seniors.mjs";
-import { codePostal, libelleCode, localiser, postalRegistre } from "../../lib/postal.mjs";
+import { cleLieu } from "../../lib/seniors.mjs";
+import { chercherCommunes, libelleCode } from "../../lib/postal.mjs";
 import { RechercheSeniors } from "../../interface/recherche-seniors";
 import { PaysageNoel } from "../../interface/paysage-noel";
 import { SiteMairie } from "../../interface/site-mairie";
@@ -88,11 +88,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<Par
   const annee = annees.includes(Number(champ("annee"))) ? String(Number(champ("annee"))) : "";
   const statut = Object.hasOwn(stageNames, champ("statut")) ? champ("statut") : "";
   const q = champ("q");
-  const postal = champ("saisie") === "1" ? codePostal(q) : postalRegistre(q);
-  const correspondances = postal ? localiser(annuaireAnnuel(dernierCOG), q, dept)
-    : trouverCommunes(annuaireAnnuel(dernierCOG), q, dept);
-  const suggestion = correspondances.find(c => c[0] === champ("code"));
-  const communes = suggestion ? [suggestion] : correspondances;
+  const { postal, communes } = chercherCommunes(annuaireAnnuel(dernierCOG), q, dept, champ("saisie") === "1", champ("code"));
   const lieu = communes.length === 1 ? communes[0] : undefined;
   const cle = cleLieu(q);
   const codes = new Set(communes.map(c => c[0]));

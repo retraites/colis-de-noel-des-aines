@@ -79,7 +79,7 @@ export function ListeAlertes() {
           onClick={() => actualiser({ code, action: "lire", ids: nouvelles.map(f => f.id) })}>
           <Check size={17} aria-hidden="true" />{nouvelles.length === 1 ? "Marquer comme lue" : "Tout marquer comme lu"}
         </button>
-      </> : <p>Aucune nouvelle fiche. <a href={"/seniors?q=" + code + "#campagnes"}>Consulter les campagnes</a></p>}
+      </> : <p>Aucune nouvelle fiche. <a href={townLink(code)}>Consulter les campagnes</a></p>}
     </section>)}
     <section className="panel transfert-suivis" aria-labelledby="titre-transfert">
       <h2 id="titre-transfert">Transférer mes alertes</h2>

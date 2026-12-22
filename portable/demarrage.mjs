@@ -49,21 +49,33 @@ function neige(){
   b.onclick=()=>{actif=!actif;try{localStorage.setItem(cle,actif?"on":"off")}catch{}appliquer()};
   appliquer();
 }
+// Chaque commune a sa propre page, légère. L'annuaire suffit pour la trouver.
+// Seuls les filtres d'année et d'état demandent tout le registre.
+let annuaire;
+function ouvrirAnnuaire(){
+  return annuaire??=import("__SUGGESTIONS__").catch(erreur=>{annuaire=null;throw erreur});
+}
+async function chercher(champs){
+  const q=(champs.get("q")||"").trim();
+  if(!q||["annee","statut","page"].some(nom=>champs.get(nom)))return null;
+  const agence=await ouvrirAnnuaire();
+  return agence.rechercher(q,champs.get("departement")||"",champs.get("saisie")==="1",champs.get("code")||"");
+}
 function recherche(){
  const champ=document.querySelector('input[role="combobox"][name="q"]');
  if(!champ)return;
  const liste=document.getElementById(champ.getAttribute('aria-controls'));
  if(!liste)return;
- let charge,actif=-1,code,version=0;
+ let actif=-1,code,version=0,envoi=false;
  // Une réponse tardive ne doit pas rouvrir une liste fermée ou remplacée.
  const fermer=()=>{version++;actif=-1;liste.hidden=true;champ.setAttribute("aria-expanded","false");champ.removeAttribute("aria-activedescendant")};
  async function actualiser(){
   fermer();
   if(code) {code.remove();code=null;const n=champ.form.elements.saisie;if(n)n.disabled=false}
   const demande=version,q=champ.value.trim();if(q.length<2)return;
-  stylesComplets();charge??=import("__SUGGESTIONS__");
+  stylesComplets();
   try{
-   const agence=await charge;if(demande!==version)return;
+   const agence=await ouvrirAnnuaire();if(demande!==version)return;
    const rows=await agence.suggestions(q,champ.form.elements.departement?.value||"");
    if(demande!==version||document.activeElement!==champ||q!==champ.value.trim())return;
    liste.replaceChildren();
@@ -71,7 +83,7 @@ function recherche(){
     const li=document.createElement("li");li.setAttribute("role","option");li.setAttribute("aria-selected","false");li.id=champ.id+'-'+liste.children.length;
     const fort=document.createElement("strong"),span=document.createElement("span");fort.textContent=ville;span.textContent=info;li.append(fort," ",span);
     li.onmousedown=e=>e.preventDefault();
-    li.onclick=()=>{fermer();if(champ.closest('.hero-lookup'))location.assign("./seniors.html?q="+encodeURIComponent(id)+"#campagnes");
+    li.onclick=()=>{fermer();if(champ.closest('.hero-lookup'))location.assign("./commune-"+id+".html");
     else{champ.value=ville;code=document.createElement("input");code.type="hidden";code.name="code";code.value=id;champ.form.append(code);const saisie=champ.form.elements.saisie;if(saisie)saisie.disabled=true;champ.focus()}};
     liste.append(li)
    }
@@ -82,7 +94,21 @@ function recherche(){
    fermer();if(code){code.remove();code=null;champ.value="";const saisie=champ.form.elements.saisie;if(saisie)saisie.disabled=false}
  });
  champ.addEventListener("input",actualiser);champ.addEventListener("blur",fermer);
- champ.addEventListener("focus",()=>{if(!code&&champ.value)actualiser()});
+ champ.addEventListener("focus",()=>{
+  // Prendre de l'avance sur la saisie. Un échec laisse le formulaire GET utilisable.
+  ouvrirAnnuaire().then(agence=>agence.preparer()).catch(()=>{});
+  if(!code&&champ.value)actualiser();
+ });
+ champ.form.addEventListener("submit",async e=>{
+  if(!champ.value.trim())return;
+  e.preventDefault();if(envoi)return;
+  envoi=true;fermer();
+  const bouton=champ.form.querySelector(".btn");bouton?.setAttribute("aria-busy","true");
+  const r=await chercher(new FormData(champ.form)).catch(()=>null);
+  envoi=false;bouton?.removeAttribute("aria-busy");
+  // Les homonymes, les filtres et les noms inconnus passent par la page de recherche.
+  if(r?.exacts.length===1)location.assign(r.exacts[0][0]);else champ.form.submit();
+ });
  champ.addEventListener("keydown",e=>{
   if(e.isComposing)return;
   if(e.key==="Escape")return fermer();
@@ -93,6 +119,54 @@ function recherche(){
   for(let i=0;i<n;i++)liste.children[i].setAttribute("aria-selected",String(i===actif));
   champ.setAttribute('aria-activedescendant',liste.children[actif].id);liste.children[actif].scrollIntoView({block:'nearest'});
  })
+}
+// La page de recherche contient d'avance les dernières campagnes. Ne pas les laisser
+// passer pour la réponse pendant que l'annuaire ou le registre se charge.
+let annonce,registreAttendu=false;
+function annoncer(titre,texte,lieux=[]){
+  const zone=document.getElementById("campagnes");if(!zone)return;
+  if(!annonce){
+    const p=document.createElement("p");p.className="senior-count";
+    annonce=document.createElement("div");annonce.setAttribute("role","status");
+    annonce.append(document.createElement("h2"),p);zone.replaceChildren(annonce);
+  }
+  annonce.children[0].textContent=titre;annonce.children[1].textContent=texte;
+  if(!lieux.length)return;
+  const liste=document.createElement("ul");liste.className="panel senior-choix";
+  for(const [adresse,nom,info]of lieux){
+    const li=document.createElement("li"),a=document.createElement("a"),fort=document.createElement("strong"),span=document.createElement("span");
+    a.href=adresse;fort.textContent=nom;span.textContent=info;a.append(fort," ",span);li.append(a);liste.append(li);
+  }
+  zone.append(liste);
+}
+// Vrai lorsque la réponse est donnée sans charger le registre.
+async function repondre(){
+  const champs=["q","departement","annee","statut"];
+  if(![...champs,"page"].some(nom=>query.get(nom)))return true;
+  const formulaire=document.querySelector(".senior-search");
+  for(const nom of champs){
+    const champ=formulaire?.elements[nom],valeur=query.get(nom)||"";
+    if(champ){champ.value=valeur;if(champ.value!==valeur)champ.value=""}
+  }
+  annoncer("Recherche en cours…","Lecture de l’annuaire des communes.");
+  const r=await chercher(query).catch(()=>null);
+  if(!r){
+    registreAttendu=true;
+    annoncer("Recherche en cours…","Lecture de toutes les fiches. Avec une connexion lente, comptez une vingtaine de secondes.");
+    return false;
+  }
+  const {postal,exacts,proches}=r;
+  // Ne rien charger d'autre pendant que la page de la commune s'ouvre.
+  if(exacts.length===1){location.replace(exacts[0][0]);return new Promise(()=>{})}
+  if(exacts.length)annoncer(postal ? "Plusieurs communes correspondent à ce code" : "Plusieurs communes portent ce nom","Choisissez la vôtre.",exacts);
+  else if(proches.length)annoncer("Aucune commune ne correspond exactement","Voici les plus proches.",proches);
+  else annoncer("Aucune commune trouvée","Vérifiez le nom, le code postal ou le département, puis relancez la recherche.");
+  return true;
+}
+// Le dire à la place de la réponse attendue, pas en haut de page. Le formulaire GET reste utilisable.
+function signalerPanne(){
+  if(registreAttendu)return annoncer("Recherche interrompue","Vérifiez la connexion, puis relancez la recherche.");
+  const msg=document.createElement('p');msg.setAttribute('role','alert');msg.className='wrap';msg.textContent='Certains outils sont indisponibles. Vérifiez la connexion puis rechargez cette page.';racine.prepend(msg);
 }
 async function demarrer(){
  if(page==="index")document.addEventListener("pointerdown",event=>{
@@ -115,12 +189,15 @@ async function demarrer(){
    const main=racine.querySelector("main");
    const debut=fragment.indexOf("<main"),fin=fragment.lastIndexOf("</main>");
    if(!main||debut<0||fin<=debut)return application();
-   main.outerHTML=fragment.slice(debut,fin+7);
+   // La page d'une commune sans fiche arrive sans en-tête ni pied de page.
+   if(racine.querySelector("header"))main.outerHTML=fragment.slice(debut,fin+7);
+   else{racine.innerHTML=fragment;racine.dataset.prerendu="1"}
    racine.dataset.fragment="1";
-   const titre=racine.querySelector('h1')?.textContent?.trim();if(titre)document.title=titre+" · Colis de Noël";
+   const titre=racine.querySelector('h1')?.textContent?.trim();if(titre&&!local)document.title=titre+" · Colis de Noël";
    ancre();
  }
- if(interactives.has(page)||(!detail&&page!=="index"&&query.size)||suivis){
+ const repondu=page==="seniors"&&query.size>0&&await repondre();
+ if(interactives.has(page)||(!detail&&page!=="index"&&query.size&&!repondu)||suivis){
     await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
     return application()
  }
@@ -177,4 +254,4 @@ async function demarrer(){
    }
  }
 }
-demarrer().catch(()=>{const msg=document.createElement('p');msg.setAttribute('role','alert');msg.className='wrap';msg.textContent='Certains outils sont indisponibles. Vérifiez la connexion puis rechargez cette page.';racine.prepend(msg)})
+demarrer().catch(signalerPanne)

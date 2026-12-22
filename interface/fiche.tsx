@@ -231,9 +231,7 @@ export function Fiche({
                     <dd>
                       {c.eligibility || "Conditions à documenter."}
                       {c.code && isCommune(c.code) && panierSenior(c) && (
-                        <p><a href={"/seniors?q=" + encodeURIComponent(c.code) + "#recherche"}>
-                          Paniers des aînés et démarches
-                        </a></p>
+                        <p><a href="/seniors#demarches">Comment en bénéficier ?</a></p>
                       )}
                     </dd>
                   </div>

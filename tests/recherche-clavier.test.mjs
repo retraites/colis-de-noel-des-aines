@@ -10,8 +10,7 @@ async function gestionnaire(fichier, nom) {
   const bloc = source.match(new RegExp("^([ \\t]*)function " + nom + "\\([\\s\\S]*?^\\1}", "m"));
   assert.ok(bloc, nom);
   const code = fichier.endsWith(".tsx") ? stripTypeScriptTypes(bloc[0]) : bloc[0];
-  const isole = code.replace('import("__SUGGESTIONS__")', 'Promise.resolve(agence)');
-  return contexte => runInNewContext("(" + isole + ")", contexte);
+  return contexte => runInNewContext("const ouvrirAnnuaire=()=>Promise.resolve(agence);(" + code + ")", contexte);
 }
 const [recherche, navigationClavier, naviguerCommunes] = await Promise.all([
   gestionnaire("portable/demarrage.mjs", "recherche"),
@@ -28,7 +27,7 @@ function accueil() {
     replaceChildren() { this.children = []; },
   };
   const champ = {
-    id: "commune", form: { elements: {} }, closest: () => true,
+    id: "commune", form: { elements: {}, addEventListener() {} }, closest: () => true,
     addEventListener(type, fn) { actions[type] = fn; },
     getAttribute: () => "liste",
     setAttribute(cle, valeur) { attributs[cle] = valeur; },
@@ -84,7 +83,7 @@ test("Changer de texte rend immédiatement l’ancienne commune inaccessible ave
   await apres.fin;
   touche("ArrowDown");
   touche("Enter");
-  assert.deepEqual(destinations, ["./seniors.html?q=75056#campagnes"]);
+  assert.deepEqual(destinations, ["./commune-75056.html"]);
 });
 
 test("Un échec tardif ne masque pas les résultats d’une nouvelle demande identique", async () => {

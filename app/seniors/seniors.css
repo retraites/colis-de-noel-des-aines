@@ -52,6 +52,11 @@
 .senior-links a:hover, .senior-list a:hover, .senior-columns aside a:hover,
 .senior-list summary:hover { color: var(--rust); }
 .senior-count { color: var(--muted); margin: .35rem 0 1.1rem; }
+.senior-choix { margin: 0; padding: .35rem; list-style: none; }
+.senior-choix a { display: block; padding: .7rem 1rem; border-radius: 4px; text-decoration: none; }
+.senior-choix a:hover { background: #e6eee0; }
+.senior-choix strong { color: var(--forest); text-decoration: underline; text-underline-offset: .2em; }
+.senior-choix span { display: block; font-size: .94rem; color: var(--muted); }
 .senior-message { padding: .95rem 1.2rem; margin-block: 1rem; background: #f5ecd9; border-radius: .5rem; }
 .senior-list { margin: 0; list-style: none; padding: 0 clamp(1rem, 2.1vw, 1.7rem); }
 .senior-list > li { padding-block: 1.4rem 1.1rem; }

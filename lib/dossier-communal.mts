@@ -49,6 +49,17 @@ export function nombreColis(c: Pick<Campaign, "stage" | "q" | "approx">) {
   return (c.approx ? "Environ " : "") + c.q.toLocaleString("fr-FR") + " colis" + stade + accord;
 }
 
+// Ces phrases types de la collecte ne font que répéter l’état, déjà affiché en toutes lettres.
+const phrasesTypes = new Set([
+  "La distribution de Noël est annoncée. Cette pièce ne confirme pas la remise des colis.",
+  "La pièce citée atteste la remise de colis de Noël aux aînés.",
+  "Une source publique datée mentionne les colis de Noël des aînés. La remise et la dépense restent à vérifier.",
+]);
+// Dates, lieu de retrait, inscription ou contenu du colis, propres à cette campagne.
+export function precisions(c: Pick<Campaign, "note">) {
+  return c.note && !phrasesTypes.has(c.note) ? c.note : null;
+}
+
 export type BilanAnnuel = {
   annee: number;
   campagnes: Campaign[];

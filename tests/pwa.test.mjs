@@ -169,6 +169,12 @@ test("Dossiers communaux, campagne, année précise et marché publics consultab
       assert.equal(await (await app.requete(lien)).text(), page + ".html");
       assert.equal((await (await app.requete(lot)).json()).corps[id], "Le dossier");
     }
+    // Une commune sans fiche se lit aussi depuis son lot, jamais à la place d'une autre.
+    app.serveur.set("fiches/" + fichierFragment("commune", "43010"), Response.json({corps:{}, modele:"", sansFiche:{"43010":["Arsac-en-Velay"]}}));
+    app.enLigne = true;
+    await app.visite("commune-43010.html");
+    app.enLigne = false;
+    assert.equal(await (await app.requete("commune.html?code=43010")).text(), "commune.html");
     assert.equal(await (await app.requete("")).text(), "index.html");
     assert.equal(await (await app.requete("commune.html?code=75056")).text(), "hors-ligne.html");
     for (const contenu of app.caches.espaces.values()) {

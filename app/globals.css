@@ -345,6 +345,12 @@ em {
   outline: 2px solid var(--gold);
   outline-offset: 2px;
 }
+.hero-lookup .btn[aria-busy="true"], .senior-search .btn[aria-busy="true"] {
+  cursor: progress;
+  opacity: .8;
+  animation: recherche-en-cours 1s ease-in-out infinite alternate;
+}
+@keyframes recherche-en-cours { to { opacity: .45; } }
 .hero-lookup .senior-town { position: static; }
 .hero-lookup .senior-town ul { left: 0; width: 100%; max-width: 100%; }
 .hero-lookup .field {

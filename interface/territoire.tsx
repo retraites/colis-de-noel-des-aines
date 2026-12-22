@@ -31,7 +31,7 @@ import { liensDossier } from "../lib/liens-contribution.mjs";
 import { habitants65, depenseParHabitant65 } from "../lib/population-seniors.mjs";
 import { paiements, type PaiementDossier } from "../lib/paiements.mjs";
 import {
-  anneesDossier, archiveADeplier, depenseConstatee, etatDistribution, missionDepense, noelEnCours, nombreColis,
+  anneesDossier, archiveADeplier, depenseConstatee, etatDistribution, missionDepense, noelEnCours, nombreColis, precisions,
   type BilanAnnuel,
 } from "../lib/dossier-communal.mjs";
 import { urlPublique } from "../lib/source-publique.mjs";
@@ -82,7 +82,7 @@ function Campagne({ fiche: c, bilan, population }: {
   const payeHorsFiche = bilan.paiements.some(p => p.montant != null);
   const depense = depenseConstatee(c);
   const ratio = population ? depenseParHabitant65(c) : null;
-  const tarif = unit(c);
+  const tarif = unit(c), details = precisions(c);
   const mission = autonome && missionDepense(c, bilan.paiements.length > 0);
   const sources = c.sources.map(s => ({ ...s, href:urlPublique(s.url) })).filter(s => s.href);
   return (
@@ -106,6 +106,7 @@ function Campagne({ fiche: c, bilan, population }: {
       </p>}
       {tarif && <p className="dc-info">{tarif}</p>}
       <p className="dc-public"><strong>Bénéficiaires</strong> {c.eligibility || "Conditions à préciser"}</p>
+      {details && <p className="dc-public"><strong>Détails</strong> {details}</p>}
       {paiement && <Justificatif paiement={paiement} />}
       <div className="dc-liens">
         <a href={ficheLink(c)}>Voir la fiche</a>
@@ -229,7 +230,8 @@ export function Territoire({
             {aDocumenter ? (
               <div className="dc-manque">
                 <h3>Distribution à documenter</h3>
-                <p>Aucune fiche de campagne pour cette année. La commune a pu distribuer des colis sans publier de bilan.</p>
+                <p>Aucune fiche de campagne pour cette année. La commune a pu distribuer des colis sans publier de bilan.
+                  {principal && principal.annee >= enCours && " Renseignez-vous auprès de la mairie."}</p>
                 {cible && <a className="btn light" href={cible}>
                   <Plus size={16} aria-hidden="true" /> Proposer une source pour {principal.annee}
                 </a>}
@@ -324,9 +326,7 @@ export function Territoire({
             {!collectivite && <p><a className="txt-btn" href="#base">Voir les sources et les résultats</a></p>}
             {!collectivite && (
               <p>
-                <a className="txt-btn" href={"/seniors?q=" + encodeURIComponent(code) + "#recherche"}>
-                  Paniers des aînés dans cette commune
-                </a>
+                <a className="txt-btn" href="/seniors#demarches">Comment en bénéficier ?</a>
               </p>
             )}
             {annee && (

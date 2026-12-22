@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { MapPin, Search, X } from "lucide-react";
-import { deptInfo, stageNames } from "../lib/catalogue-format";
+import { deptInfo, stageNames, townLink } from "../lib/catalogue-format";
 import type { Commune } from "../lib/catalogue";
 import { annuaireActuel } from "../lib/annuaire-client";
 import { chemin } from "../lib/chemins.mjs";
@@ -118,7 +118,7 @@ export function RechercheAccueil() {
     <form className="hero-lookup" action="/seniors#recherche" method="get" role="search" aria-label="Colis de Noël par commune">
       <ChampCommune accueil texte={texte} modifier={(valeur, commune) => {
         saisir(valeur);
-        if (commune) window.location.assign(chemin("/seniors?q=" + encodeURIComponent(commune[0]) + "#campagnes"));
+        if (commune) window.location.assign(chemin(townLink(commune[0])));
       }} />
       <button type="submit" className="btn green" aria-label="Rechercher">
         <Search size={19} aria-hidden="true" /><span>Rechercher</span>

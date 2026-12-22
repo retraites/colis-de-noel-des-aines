@@ -167,7 +167,7 @@ async function consulter(e, lien) {
       // Si la fiche manque, ne jamais afficher une autre ville à sa place.
       const doc = await autorise() && await caches.match(adresse(fragment), {cacheName:dossiers});
       const json = doc && await doc.json().catch(() => null);
-      if (!json?.corps || !Object.hasOwn(json.corps, id)) {
+      if (!json?.corps || !(Object.hasOwn(json.corps, id) || Object.hasOwn(json.sansFiche || {}, id))) {
         return await caches.match(adresse(secours), {cacheName:pages}) || Response.error();
       }
     }

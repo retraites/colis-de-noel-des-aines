@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { rendre } from "../work/rendu-autonome/rendu.js";
-import { fichierFragment, contenuValide, recomposer } from "./lire-fragment.mjs";
+import { fichierFragment, contenuValide, recomposer, remplir } from "./lire-fragment.mjs";
 import { pages, descriptions } from "./pages.mjs";
 import { application } from "./http.mjs";
 import { ouvrir } from "./redaction.mjs";
@@ -62,7 +62,7 @@ assert.ok(!accueil.includes("/* CARTE_JS */"));
 const contribution = readFileSync("out/contribuer.html","utf8");
 assert.ok(contribution.includes('rel="modulepreload" href="./'+manifeste["proposer.tsx"].file+'"'));
 assert.doesNotMatch(contribution, /rel="modulepreload" href="[^"]*\/(catalogue|marches|carte-communale)-/);
-for (const [module,nom] of [["details","activer"],["suggestions","suggestions"]]) {
+for (const [module,nom] of [["details","activer"],["suggestions","suggestions"],["suggestions","rechercher"],["suggestions","preparer"]]) {
   const cible=Object.values(manifeste).find(entree=>entree.name===module&&entree.isEntry);
   const produit=readFileSync("out/"+cible.file,"utf8");
   assert.match(produit,new RegExp("export\\s*\\{[^}]*\\b"+nom+"\\b"),module+" inaccessible au démarrage");
@@ -88,16 +88,26 @@ assert.equal(catalogue.preuves.filter(p=>p.nature==="campagne").length,annonces.
 assert.equal(catalogue.preuves.filter(p=>p.nature==="marche").length,marches.length);
 assert.deepEqual(apercu.annees,[...new Set(missions.map(m=>m.annee).filter(Boolean))].sort((a,b)=>b-a));
 const total = Object.create(null);
+const communesAttendues = new Set(JSON.parse(readFileSync("out/donnees/communes.json","utf8")).map(c=>c[0]));
 for (const fichier of readdirSync("out/fiches")) {
   const type = fichier.split("-")[0];
-  const {debut,commun,corps,fin}=JSON.parse(readFileSync("out/fiches/"+fichier,"utf8"));
+  const {debut,commun,corps,fin,modele,sansFiche}=JSON.parse(readFileSync("out/fiches/"+fichier,"utf8"));
   for (const [id,morceaux] of Object.entries(corps)) {
     const fiche=recomposer(commun,morceaux);
     assert.equal(fichierFragment(type,id), fichier);
     assert.ok(contenuValide(debut+fiche+fin) && !fiche.includes("<h1>Fiche introuvable</h1>"),id);
     total[type]=(total[type]||0)+1;
+    // Le dossier communal donne lui-même les campagnes, la recherche y renvoie.
+    assert.ok(!fiche.includes("seniors.html?q="),id);
+    if (type==="commune") communesAttendues.delete(id);
+  }
+  for (const [code,valeurs] of Object.entries(sansFiche || {})) {
+    assert.ok(type==="commune" && !Object.hasOwn(corps,code) && fichierFragment(type,code)===fichier,code);
+    assert.ok(contenuValide(debut+remplir(modele,valeurs)+fin),code);
+    communesAttendues.delete(code);
   }
 }
+assert.deepEqual([...communesAttendues],[],"Chaque commune doit s'ouvrir sans charger tout le registre");
 assert.equal(total.fiche,annonces.length);
 assert.equal(total.marche,marches.length);
 assert.ok(total.commune && total.annuel);

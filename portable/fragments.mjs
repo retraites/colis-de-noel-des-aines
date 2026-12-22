@@ -5,6 +5,7 @@ import { classesHtml } from "./styles.mjs";
 import { rendre } from "../work/rendu-autonome/rendu.js";
 import { fichierFragment,contenuValide } from "./lire-fragment.mjs";
 import { rangerLot } from "./ranger-lot.mjs";
+import { modeleSansFiche,valeurs } from "./communes-sans-fiche.mjs";
 
 // Ne jamais inclure les brouillons, les résultats des votes ou des données de session.
 const racine = fileURLToPath(new URL("../",import.meta.url));
@@ -28,6 +29,16 @@ export async function genererFragments(destination=defaut,missions=[]) {
     if (actuelles.has(code)) codes.add(code);
     if (codes.has(code)&&Object.hasOwn(annees,an)) annuels.add(code+"_"+an);
   }
+  let autres = communes.filter(([code])=>!codes.has(code));
+  const modele = await modeleSansFiche(autres,async code=>{
+    const html = await rendre("commune","code="+code);
+    return html.slice(html.indexOf("<main"),html.lastIndexOf("</main>")+7);
+  });
+  if (!modele) {
+    for (const [code] of autres) codes.add(code);
+    autres = [];
+  }
+  const sansFiche = Map.groupBy(autres,([code])=>fichierFragment("commune",code));
   const raccourcis = new Map([...campagnes,...marches].map(({id,city,code,year,org})=>[id,{city,code,year,org}]));
   const classes = new Map();
   const groupes = new Map();
@@ -66,10 +77,15 @@ export async function genererFragments(destination=defaut,missions=[]) {
       nombre++;
     }
     if (!lot.debut) continue;
+    if (sansFiche.has(nom)) {
+      lot.modele = modele;
+      classesHtml(modele,classes.get("commune"));
+      lot.sansFiche = Object.fromEntries(sansFiche.get(nom).map(commune=>[commune[0],valeurs(commune)]));
+    }
     const json=JSON.stringify({...lot,...rangerLot(lot.corps)});
     octets+=Buffer.byteLength(json);
     await writeFile(join(dossier,nom),json);
   }
-  console.log(nombre+" pages détaillées dans "+groupes.size+" lots, "+(octets/1e6).toFixed(1)+" Mo.");
+  console.log(nombre+" pages détaillées et "+autres.length+" communes sans fiche dans "+groupes.size+" lots, "+(octets/1e6).toFixed(1)+" Mo.");
   return {nombre,lots:groupes.size,octets,classes};
 }

@@ -2,6 +2,7 @@ import { campaigns, isCommune, num, townLink } from "../lib/catalogue";
 import { markets } from "../lib/marches";
 import { anneeValide, dernierCOG } from "../lib/couverture";
 import { annuaireAnnuel } from "../lib/geographie-serveur";
+import { precisions } from "../lib/dossier-communal.mts";
 import { dossierDisponible } from "../lib/liens-contribution.mts";
 import { verifications } from "../lib/enquetes-sources";
 import { Territoire } from "../interface/territoire";
@@ -32,6 +33,8 @@ export function dossier({ code = "", annee = "" }: Params) {
   const rows = liste.filter(c => !annee || c.year === Number(annee));
   const notices = markets.filter(m => m.code === code && (!annee || m.year === Number(annee))).sort((a,b) => b.year - a.year);
   const controles = verifications.filter(v => v.code === code && (!annee || v.year === Number(annee)));
+  // Une campagne donne déjà le texte de sa vérification. N’en garder ici que la source.
+  const dejaDit = new Set(rows.map(c => c.year + " " + precisions(c)));
   return <Territoire code={code} name={nom} dept={dept} rows={rows} notices={notices.slice(0, 5)}
     total={notices.length} annee={annee} nomActuel={actuelles.get(code)?.[1]} collectivite={collectivite}>
     <section className="panel detailpanel" id="base">
@@ -39,7 +42,9 @@ export function dossier({ code = "", annee = "" }: Params) {
       {historique && <div data-mairie={code} data-dept={dept}><SiteMairie code={code} dept={dept} /></div>}
       {controles.length > 0 && <ul className="audit-list">
         {controles.map((v, i) => <li key={i}>
-          <strong>{v.year} · {v.org}</strong><p>{v.conclusion}</p><a href={v.source.url}>{v.source.title}</a>
+          <strong>{v.year} · {v.org}</strong>
+          {!dejaDit.has(v.year + " " + v.conclusion) && <p>{v.conclusion}</p>}
+          <a href={v.source.url}>{v.source.title}</a>
         </li>)}
       </ul>}
       <p><a className="txt-btn" href={"/recherches?vue=pistes&q=" + encodeURIComponent(code)}>Consulter les pistes de recherche</a></p>

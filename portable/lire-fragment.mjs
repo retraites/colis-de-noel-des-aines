@@ -28,6 +28,9 @@ export function recomposer(commun,morceaux) {
   return html;
 }
 
+// Les communes sans fiche partagent un modèle. Le lot ne garde que ce qui les distingue.
+export const remplir = (modele,valeurs) => modele.replace(/\{(\d)\}/g,(_,n)=>valeurs[n]);
+
 export async function lireFragment(page,query) {
   if (!Object.hasOwn(lots,page) || query.getAll("annee").length>1) return null;
   const ids = query.getAll(page==="commune" ? "code" : "id");
@@ -44,10 +47,12 @@ export async function lireFragment(page,query) {
   try {
     const reponse = await fetch("./fiches/" + nom, { mode:"same-origin", credentials:"omit", redirect:"error", cache });
     if (!reponse.ok) return null;
-    const {debut,fin,commun,corps} = await reponse.json();
-    if (typeof debut!=="string" || typeof fin!=="string" || typeof commun!=="string" || !corps ||
-        !Object.hasOwn(corps,id) || !Array.isArray(corps[id])) return null;
-    const html = debut + recomposer(commun,corps[id]) + fin;
+    const {debut,fin,commun,corps,modele,sansFiche} = await reponse.json();
+    if (typeof debut!=="string" || typeof fin!=="string" || typeof commun!=="string" || !corps) return null;
+    const contenu = Object.hasOwn(corps,id) ? Array.isArray(corps[id]) && recomposer(commun,corps[id]) :
+      typeof modele==="string" && sansFiche && Object.hasOwn(sansFiche,id) && remplir(modele,sansFiche[id]);
+    if (!contenu) return null;
+    const html = debut + contenu + fin;
     return contenuValide(html) ? html : null;
   } catch {
     // Une édition partielle ou une coupure laisse le rendu React prendre le relais.

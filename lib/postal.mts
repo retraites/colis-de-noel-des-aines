@@ -1,5 +1,5 @@
 import index from "../data/codes-postaux.json" with { type: "json" };
-import { trouverCommunes } from "./seniors.mts";
+import { cleLieu, trouverCommunes } from "./seniors.mts";
 
 type Commune = [string, string, string];
 const codes = index as Record<string, string[]>;
@@ -32,6 +32,28 @@ export function localiser(liste: Commune[], q: string, dept = "", suggestions = 
     if (memeCode) resultat.push(memeCode);
   }
   return resultat;
+}
+
+// La même règle sert à la page de recherche et au navigateur. Un code postal saisi
+// l’emporte sur un code Insee identique, et un choix déjà fait sur ses homonymes.
+export function chercherCommunes(liste: Commune[], q: string, dept = "", saisie = false, choix = "") {
+  const postal = saisie ? codePostal(q) : postalRegistre(q);
+  const communes = postal ? localiser(liste, q, dept) : trouverCommunes(liste, q, dept);
+  const choisie = communes.find(c => c[0] === choix);
+  return { postal, communes: choisie ? [choisie] : communes };
+}
+
+// Des fiches portent le nom d’une commune depuis renommée, réunie à une autre, ou d’une
+// collectivité. Les retrouver sous ce nom, sans jamais remplacer un choix déjà fait.
+export function rechercherLieux(liste: Commune[], autres: Commune[], q: string, dept = "", saisie = false, choix = "") {
+  const { postal, communes } = chercherCommunes(liste, q, dept, saisie, choix);
+  const cle = cleLieu(q), code = q.trim().toUpperCase(), connus = new Set(communes.map(c => c[0]));
+  const lieux = postal || !cle || connus.has(choix) ? [] : autres.filter(c =>
+    !connus.has(c[0]) && (!dept || c[2] === dept) && (c[0] === code || cleLieu(c[1]).includes(cle)));
+  const exacts = [...communes, ...lieux.filter(c => c[0] === code || cleLieu(c[1]) === cle)];
+  const voisines = exacts.length ? [] : localiser(liste, q, dept, true);
+  const proposees = new Set(voisines.map(c => c[0]));
+  return { postal, exacts, proches: exacts.length ? [] : [...voisines, ...lieux.filter(c => !proposees.has(c[0]))] };
 }
 
 export function libelleCode(q: string, code: string) {
