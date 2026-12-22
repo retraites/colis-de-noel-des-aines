@@ -1,7 +1,8 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import {
-  anneesDossier, archiveADeplier, depenseConstatee, etatDistribution, missionDepense, noelEnCours, nombreColis,
+  anneesDossier, archiveADeplier, chiffresInconnus, depenseConstatee, etatDistribution, missionDepense, noelEnCours,
+  nombreColis,
 } from "../lib/dossier-communal.mts";
 import {
   chercherDansAnnuaire, filtresAvances, lireVue, urlRegistre,
@@ -81,13 +82,18 @@ test("Seules les remises établies de 2025 sans dépense documentée ouvrent la 
 
 test("La remise reste qualifiée même sans quantité et les annonces restent des annonces", () => {
   assert.equal(etatDistribution(campagne), "Remise attestée");
-  assert.equal(nombreColis(campagne), "Quantité inconnue");
+  for (const q of [null, undefined, 0, -3, 12.5]) assert.equal(nombreColis({ ...campagne, q }), null);
   assert.equal(etatDistribution({ ...campagne, title: "Colis · remise partielle" }), "Remise partielle attestée");
   assert.equal(etatDistribution({ ...campagne, stage: "indice" }), "Indice à vérifier");
   assert.equal(nombreColis({ ...campagne, q: 50, approx: true }), "Environ 50 colis remis");
   assert.equal(nombreColis({ ...campagne, q: 1, stage: "prepare" }), "1 colis préparé");
   assert.equal(nombreColis({ ...campagne, q: 50, stage: "annonce" }), "50 colis annoncés");
   assert.equal(nombreColis({ ...campagne, q: 34, stage: "achete" }), "34 colis commandés");
+  // Seuls les chiffres qui manquent sont signalés, en une ligne.
+  assert.equal(chiffresInconnus(false, false), "Dépense et nombre de colis inconnus");
+  assert.equal(chiffresInconnus(false, true), "Dépense inconnue");
+  assert.equal(chiffresInconnus(true, false), "Nombre de colis inconnu");
+  assert.equal(chiffresInconnus(true, true), null);
 });
 
 test("Lien de registre partageable, distinction entre dépense constatée et montant publié", () => {

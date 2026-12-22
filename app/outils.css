@@ -69,6 +69,7 @@
   font-size: clamp(1.6rem, 2.5vw, 2.1rem); overflow-wrap: anywhere;
 }
 .suivi-entete { justify-content: space-between; flex-wrap: wrap; }
+.suivi-entete .actions-ville { margin: 0; }
 .commune-suivie small { display: block; font-size: .9rem; color: var(--muted); margin-top: .18rem; }
 .page-alertes { max-width: 58rem; }
 .commune-suivie { margin-top: .85rem; padding: clamp(1rem, 2vw, 1.6rem); }

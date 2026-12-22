@@ -21,6 +21,18 @@ if (plafond?.amount != null && plafond.code) {
   assert.ok(commune.includes(plafond.amountKind) && (!plafond.period || commune.includes(plafond.period)),
     "La nature et la période du plafond de Clamart doivent accompagner son montant.");
 }
+// Ce qui sert aux habitants passe avant les chiffres que le collectif cherche encore.
+const sansChiffre = annonces.find(c => c.code && c.eligibility && c.q==null && c.amount==null &&
+  annonces.filter(a => a.code===c.code && a.year===c.year).length===1);
+if (sansChiffre) {
+  const dossier = await rendre("commune", new URLSearchParams({code:sansChiffre.code,annee:String(sansChiffre.year)}).toString());
+  const campagne = dossier.slice(dossier.indexOf('<article class="dc-campagne"'), dossier.indexOf("</article>"));
+  const fiche = await rendre("fiche", new URLSearchParams({id:sansChiffre.id}).toString());
+  for (const [page,manque] of [[campagne,/[Nn]ombre de colis inconnus?</],[fiche,/>À documenter : /]]) {
+    const rang = page.indexOf("Bénéficiaires");
+    assert.ok(rang>0 && rang<page.search(manque), sansChiffre.id);
+  }
+}
 const cas = { commune:"code=62099&annee=2024", fiche:"id="+annonces[0].id,
   marche:"id="+marches[0].id, seniors:"q=78000&saisie=1", export:"fichier=%2Fapi%2Fannuaire%2F2025" };
 const controles = { missions:"Missions de", relecture:"Clé personnelle", index:"Rechercher", commune:"Beaurains", alertes:"Importer un fichier",

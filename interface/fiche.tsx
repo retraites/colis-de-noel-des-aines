@@ -72,6 +72,20 @@ export function Fiche({
   const reglements = market ? paiements.marche(m) : [];
   const partage = { record: donneesPartage(r), statut, market };
   const volume = market ? null : volumePartage(partage.record, num);
+  const prix = market ? null : unit ? fact(euros(unit.value), unit.label, unit.tax || "Fiscalité non précisée") :
+    c.tarifs?.length ? fact(
+      c.tarifs.length === 1 ? montantTarif(c.tarifs[0]) : c.tarifs.length + " formats",
+      c.tarifs.length === 1 ? naturesTarif[c.tarifs[0].nature] : "Tarifs par format",
+      "Détail ci-dessous",
+    ) : null;
+  // Les chiffres connus en tête. Ce qui manque se résume en fin de fiche.
+  const chiffres = market ? [] : [
+    volume && fact(volume.valeur, "Nombre de paniers", detail + volume.precision),
+    r.amount != null && fact(euros(r.amount), fieldLabel(r.amountKind, amountNames), r.tax || "Fiscalité non précisée"),
+    prix,
+  ].filter(Boolean);
+  const manque = market ? [] : [!volume && "nombre de paniers", r.amount == null && "montant total", !prix && "prix par panier"]
+    .filter(m => typeof m === "string");
   return (
     <main className="wrap sub-main" id="contenu">
       <div className="crumbs">
@@ -114,55 +128,25 @@ export function Fiche({
       <div className="two-col detail-layout">
         <div>
           <section className="panel detailpanel">
-            <h2>Les chiffres de {r.year}</h2>
-            <div className="facts">
-              {market ? (
-                <>
-                  {fact(
-                    r.amount == null ? "À documenter" : euros(r.amount),
-                    r.amountKind || "Montant publié",
-                    r.amount == null
-                      ? "À documenter"
-                      : r.tax || "Fiscalité non précisée",
-                  )}
-                  {fact(
-                    quantiteMarche(m) ?? "À documenter",
-                    "Quantité du marché",
-                    quantiteMarche(m) != null
-                      ? String(m.unit || "Quantité décrite dans la notice")
-                      : "Volume à documenter",
-                  )}
-                </>
-              ) : (
-                <>
-                  {fact(
-                    volume?.valeur ?? "À documenter",
-                    "Nombre de paniers",
-                    volume ? detail + volume.precision : "Volume à documenter",
-                  )}
-                  {fact(
-                    r.amount == null ? "À documenter" : euros(r.amount),
-                    r.amount == null
-                      ? "Montant total"
-                      : fieldLabel(r.amountKind, amountNames),
-                    r.amount == null
-                      ? "Total à documenter"
-                      : r.tax || "Fiscalité non précisée",
-                  )}
-                  {c.tarifs?.length && !unit ? fact(
-                    c.tarifs.length === 1 ? montantTarif(c.tarifs[0]) : c.tarifs.length + " formats",
-                    c.tarifs.length === 1 ? naturesTarif[c.tarifs[0].nature] : "Tarifs par format",
-                    "Détail ci-dessous",
-                  ) : fact(
-                    unit ? euros(unit.value) : "À documenter",
-                    unit?.label || "Prix par panier",
-                    unit
-                      ? unit.tax || "Fiscalité non précisée"
-                      : "Prix à documenter",
-                  )}
-                </>
-              )}
-            </div>
+            <h2>{market || chiffres.length ? "Les chiffres de " : "La campagne de "}{r.year}</h2>
+            {market ? (
+              <div className="facts">
+                {fact(
+                  r.amount == null ? "À documenter" : euros(r.amount),
+                  r.amountKind || "Montant publié",
+                  r.amount == null
+                    ? "À documenter"
+                    : r.tax || "Fiscalité non précisée",
+                )}
+                {fact(
+                  quantiteMarche(m) ?? "À documenter",
+                  "Quantité du marché",
+                  quantiteMarche(m) != null
+                    ? String(m.unit || "Quantité décrite dans la notice")
+                    : "Volume à documenter",
+                )}
+              </div>
+            ) : chiffres.length > 0 && <div className="facts">{chiffres}</div>}
             {reglements.length > 0 && (
               <div className="readnote">
                 <h3><Coins size={16} /> Dépense pour les colis</h3>
@@ -194,6 +178,15 @@ export function Fiche({
               </div>
             )}
             <dl className="info-list">
+              {!market && <div>
+                <dt>Bénéficiaires</dt>
+                <dd>
+                  {c.eligibility || <>Conditions à vérifier dans <a href="#sources">{r.sources.length > 1 ? "les sources" : "la source"}</a></>}
+                  {c.code && isCommune(c.code) && panierSenior(c) && (
+                    <p><a href="/seniors#demarches">Comment en bénéficier ?</a></p>
+                  )}
+                </dd>
+              </div>}
               <div>
                 <dt>{market ? "Acheteur" : "Organisme"}</dt>
                 <dd>{r.org}</dd>
@@ -225,24 +218,13 @@ export function Fiche({
                   )}
                 </>
               ) : (
-                <>
-                  <div>
-                    <dt>Bénéficiaires</dt>
-                    <dd>
-                      {c.eligibility || "Conditions à documenter."}
-                      {c.code && isCommune(c.code) && panierSenior(c) && (
-                        <p><a href="/seniors#demarches">Comment en bénéficier ?</a></p>
-                      )}
-                    </dd>
-                  </div>
-                  <div>
-                    <dt>Territoire</dt>
-                    <dd>
-                      {href ? <a href={href}>{r.city}</a> : r.city}
-                      {r.code && " · " + r.code}
-                    </dd>
-                  </div>
-                </>
+                <div>
+                  <dt>Territoire</dt>
+                  <dd>
+                    {href ? <a href={href}>{r.city}</a> : r.city}
+                    {r.code && " · " + r.code}
+                  </dd>
+                </div>
               )}
             </dl>
             {r.note && (
@@ -264,6 +246,7 @@ export function Fiche({
                 )}
               </div>
             ))}
+            {manque.length > 0 && <p className="muted">À documenter : {new Intl.ListFormat("fr").format(manque)}.</p>}
           </section>
           <section className="panel detailpanel" id="sources">
             <span className="eyebrow">

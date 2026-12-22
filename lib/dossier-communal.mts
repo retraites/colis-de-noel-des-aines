@@ -42,11 +42,17 @@ export function etatDistribution(c: Pick<Campaign, "stage" | "title">) {
 }
 
 export function nombreColis(c: Pick<Campaign, "stage" | "q" | "approx">) {
-  if (c.q == null || !Number.isSafeInteger(c.q) || c.q <= 0) return "Quantité inconnue";
+  if (c.q == null || !Number.isSafeInteger(c.q) || c.q <= 0) return null;
   const stade = c.stage === "distribue" ? " remis" : c.stage === "annonce" ? " annoncé" :
     c.stage === "prepare" ? " préparé" : c.stage === "achete" ? " commandé" : "";
   const accord = c.q > 1 && stade && c.stage !== "distribue" ? "s" : "";
   return (c.approx ? "Environ " : "") + c.q.toLocaleString("fr-FR") + " colis" + stade + accord;
+}
+
+// Ce que le collectif cherche encore tient en une ligne, après ce qui sert aux habitants.
+export function chiffresInconnus(depense: boolean, quantite: boolean) {
+  if (!depense && !quantite) return "Dépense et nombre de colis inconnus";
+  return !depense ? "Dépense inconnue" : !quantite ? "Nombre de colis inconnu" : null;
 }
 
 // Ces phrases types de la collecte ne font que répéter l’état, déjà affiché en toutes lettres.

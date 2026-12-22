@@ -19,14 +19,25 @@
   color: var(--ink);
   margin: 0;
 }
-.dc-org, .dc-info, .dc-public, .dc-prev, .dc-manque p, .dc-paiement {
+.dc-org, .dc-info, .dc-prev, .dc-manque p, .dc-paiement {
   color: var(--muted);
   font-size: .94rem;
   line-height: 1.5;
 }
 .dc-org { margin: .15rem 0 1rem; }
 .dc-info, .dc-public, .dc-prev, .dc-manque p { margin: .55rem 0; }
-.dc-public strong { color: var(--ink); margin-right: .25rem; }
+.dc-public { color: var(--ink); font-size: 1.03rem; line-height: 1.55; }
+.dc-public strong { margin-right: .25rem; }
+.dc-etat {
+  width: fit-content;
+  margin: 0 0 .8rem;
+  padding: .3rem .85rem;
+  background: #fcf4e3;
+  color: #704020;
+  border-radius: 2rem;
+  font: 650 .92rem/1.4 var(--sans);
+}
+.dc-etat[data-confirme] { background: #e8f2e9; color: var(--forest); }
 .dc-faits {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
@@ -53,14 +64,14 @@
   color: #704020;
 }
 .dc-liens { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin: .6rem 0; }
-.dc-liens a, .dc-sources a {
+.dc-liens a, .dc-sources a, .dc-public a {
   font-weight: 650;
   color: var(--forest);
   text-decoration: underline;
   text-underline-offset: .2em;
 }
 .dc-liens a { padding-block: .4rem; font-size: .92rem; }
-.dc-liens a:hover, .dc-sources a:hover { color: var(--rust); }
+.dc-liens a:hover, .dc-sources a:hover, .dc-public a:hover { color: var(--rust); }
 .dc-campagne .dc-sources, .dc-archives .dc-annee {
   border-top: 1px solid var(--line);
   margin: 0;

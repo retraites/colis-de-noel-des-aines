@@ -1176,6 +1176,10 @@ input[type="checkbox"] {
   margin-top: 15px;
   border-radius: 0 5px 5px 0;
 }
+.readnote + .muted,
+.reading + .muted {
+  margin-top: 14px;
+}
 .readnote h3 {
   display: flex;
   align-items: center;
