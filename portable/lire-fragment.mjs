@@ -17,6 +17,17 @@ export function contenuValide(html) {
     !/<(?:script|iframe|frame|object|embed|base|meta|style|link|foreignObject|animate|set)\b|<[^>]*\s(?:on[a-z]+|srcdoc|formaction|action|srcset)\s*=|<[^>]*\s(?:href|src)\s*=(?!"(?:\.\/|#|https?:\/\/))/i.test(html);
 }
 
+// Une page rangée alterne ses propres textes et des renvois, position puis longueur,
+// vers le balisage commun à son lot.
+export function recomposer(commun,morceaux) {
+  let html = "";
+  for (let i=0; i<morceaux.length; i++) {
+    const m = morceaux[i];
+    html += typeof m==="string" ? m : commun.slice(m,m+morceaux[++i]);
+  }
+  return html;
+}
+
 export async function lireFragment(page,query) {
   if (!Object.hasOwn(lots,page) || query.getAll("annee").length>1) return null;
   const ids = query.getAll(page==="commune" ? "code" : "id");
@@ -33,10 +44,10 @@ export async function lireFragment(page,query) {
   try {
     const reponse = await fetch("./fiches/" + nom, { mode:"same-origin", credentials:"omit", redirect:"error", cache });
     if (!reponse.ok) return null;
-    const {debut,fin,corps} = await reponse.json();
-    if (typeof debut!=="string" || typeof fin!=="string" || !corps ||
-        !Object.hasOwn(corps,id) || typeof corps[id]!=="string") return null;
-    const html = debut + corps[id] + fin;
+    const {debut,fin,commun,corps} = await reponse.json();
+    if (typeof debut!=="string" || typeof fin!=="string" || typeof commun!=="string" || !corps ||
+        !Object.hasOwn(corps,id) || !Array.isArray(corps[id])) return null;
+    const html = debut + recomposer(commun,corps[id]) + fin;
     return contenuValide(html) ? html : null;
   } catch {
     // Une édition partielle ou une coupure laisse le rendu React prendre le relais.

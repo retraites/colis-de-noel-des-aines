@@ -1,4 +1,5 @@
-import {readFile, writeFile, readdir} from 'node:fs/promises';
+import {readFile, writeFile, readdir, stat} from 'node:fs/promises';
+import {join} from 'node:path';
 import {pages} from './pages.mjs';
 import {preparerPWA} from './pwa.mjs';
 import {metadonnees} from './reseaux.mjs';
@@ -80,3 +81,13 @@ for(const page of facades) {
 }
 await Promise.all([preparerPWA(sortie),publierDossiers(sortie,cssURL,code),publierPreuves(sortie)]);
 console.log(facades.length+' pages pré-rendues.');
+
+// GitHub Pages n'accepte pas plus de 1 Go. Seul le poids du site entier compte, et
+// il faut garder de quoi l'empaqueter avant l'envoi.
+const fichiers=(await readdir(sortie,{recursive:true,withFileTypes:true})).filter(f=>f.isFile());
+let poids=0;
+for(let n=0;n<fichiers.length;n+=256) {
+ for(const {size} of await Promise.all(fichiers.slice(n,n+256).map(f=>stat(join(f.parentPath,f.name)))))poids+=size;
+}
+console.log("Site complet, "+Math.ceil(poids/1e6)+" Mo sur 950.");
+if(poids>950_000_000)throw Error("Le site dépasse 950 Mo.");

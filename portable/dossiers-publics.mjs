@@ -2,6 +2,7 @@ import {readFile, readdir, writeFile} from "node:fs/promises";
 import {site, metadonnees} from "./reseaux.mjs";
 import {pages} from "./pages.mjs";
 import {imagesCommunes} from "./images-communes.mjs";
+import {recomposer} from "./lire-fragment.mjs";
 import {depenseConstatee, noelEnCours, noelEnTete} from "../lib/dossier-communal.mts";
 import edition from "../data/edition.json" with {type:"json"};
 
@@ -85,17 +86,16 @@ export async function publierDossiers(sortie, css, demarrage) {
   const ecrire=async(d,corps)=>{
     const texte=pageLocale(d,css,corps);
     octets+=Buffer.byteLength(texte);
-    if(octets>240_000_000) throw Error("Dossiers communaux trop volumineux");
     await writeFile(new URL(fichier(d.code),sortie),texte);
   };
   const stockes=new Set();
   for(const f of fragments.filter(n=>/^commune-\d+\.json$/.test(n))){
-    const {debut,fin,corps}=await charger("fiches/"+f);
-    await Promise.all(Object.entries(corps).map(async([code,texte])=>{
+    const {debut,fin,commun,corps}=await charger("fiches/"+f);
+    await Promise.all(Object.entries(corps).map(async([code,morceaux])=>{
       const d=dossiers.get(code);
       if(!d)return;
       stockes.add(code);
-      await ecrire(d,debut+texte+fin);
+      await ecrire(d,debut+recomposer(commun,morceaux)+fin);
     }));
   }
   const manquants=[...dossiers.values()].filter(d=>!stockes.has(d.code));

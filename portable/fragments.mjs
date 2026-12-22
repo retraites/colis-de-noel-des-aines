@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import { classesHtml } from "./styles.mjs";
 import { rendre } from "../work/rendu-autonome/rendu.js";
 import { fichierFragment,contenuValide } from "./lire-fragment.mjs";
+import { rangerLot } from "./ranger-lot.mjs";
 
 // Ne jamais inclure les brouillons, les résultats des votes ou des données de session.
 const racine = fileURLToPath(new URL("../",import.meta.url));
@@ -41,8 +42,8 @@ export async function genererFragments(destination=defaut,missions=[]) {
 
   await mkdir(dossier,{recursive:true});
   let octets=0, nombre=0;
-  // Seul le lot en cours reste en mémoire. L'en-tête et le pied de page sont
-  // stockés une seule fois, puis recollés sans altérer la structure à hydrater.
+  // Seul le lot en cours reste en mémoire. L'en-tête, le pied de page et le balisage
+  // répété sont stockés une seule fois, puis recollés sans altérer la structure à hydrater.
   for (const [nom,{page:type,ids}] of groupes) {
     const annuel=type==="annuel",page=annuel?"commune":type;
     if (!classes.has(page)) classes.set(page,new Set());
@@ -65,10 +66,8 @@ export async function genererFragments(destination=defaut,missions=[]) {
       nombre++;
     }
     if (!lot.debut) continue;
-    const json=JSON.stringify(lot);
+    const json=JSON.stringify({...lot,...rangerLot(lot.corps)});
     octets+=Buffer.byteLength(json);
-    // GitHub Pages n'accepte pas plus de 1 Go. La place se partage avec les dossiers communaux et leurs images.
-    if (octets>400_000_000) throw Error("Les fiches pré-rendues dépassent 400 Mo.");
     await writeFile(join(dossier,nom),json);
   }
   console.log(nombre+" pages détaillées dans "+groupes.size+" lots, "+(octets/1e6).toFixed(1)+" Mo.");
