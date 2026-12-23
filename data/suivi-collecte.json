@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "canaux": {
     "mairies": {
       "etat": "partiel",
@@ -8,7 +8,7 @@
     },
     "flux": {
       "etat": "partiel",
-      "lectures": 4,
+      "lectures": 5,
       "incidents": 4
     },
     "archives": {
@@ -22,14 +22,14 @@
       "incidents": 0
     },
     "citations": {
-      "etat": "lu",
-      "lectures": 13,
-      "incidents": 0
+      "etat": "partiel",
+      "lectures": 12,
+      "incidents": 1
     },
     "copies": {
       "etat": "partiel",
-      "lectures": 290,
-      "incidents": 18
+      "lectures": 286,
+      "incidents": 36
     }
   }
 }
