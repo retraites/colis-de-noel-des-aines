@@ -129,6 +129,15 @@ class PublicationTerritoriale(unittest.TestCase):
             suivant = dict(article, annee=2024)
             self.assertEqual(edition.selection([suivant], connus, c, self.public), [suivant])
 
+    def test_piece_ecartee_pour_plusieurs_noels(self):
+        # Le bulletin raconte Noël 2022. Il avait été lu pour 2021, puis pour 2023.
+        examen = dict(code="01001", annee=2021, anneesEcartees=[2023], statut="ecarte",
+                      url="https://www.mairie.example/medias/B32.pdf")
+        self.ecrire("examens", [examen, dict(examen, annee=2019, statut="a_recouper")])
+        with patch.object(tv, "EXAMENS", self.public / "examens.json"):
+            self.assertEqual(tv.ecartees.__wrapped__(),
+                             {("01001", annee, "mairie.example/medias/B32.pdf") for annee in (2021, 2023)})
+
     def test_aucune_fiche_publiee_ne_cite_une_piece_ecartee(self):
         citees = {(c["code"], c["year"], tv._adresse(s["url"]))
                   for c in tv.lire(tv.PUBLIC / "campagnes.json") for s in c["sources"]}

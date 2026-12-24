@@ -204,7 +204,8 @@ def ecartees():
 
     Une fiche corrigée ne les cite plus. Sans ce refus, le lecteur automatique
     les croirait nouvelles et remettrait l'erreur en ligne."""
-    return {(e["code"], e["annee"], _adresse(e["url"])) for e in lire(EXAMENS) if e["statut"] == "ecarte"}
+    return {(e["code"], annee, _adresse(e["url"])) for e in lire(EXAMENS) if e["statut"] == "ecarte"
+            for annee in (e["annee"], *e.get("anneesEcartees", []))}
 
 
 def valider(d, campagnes, public=PUBLIC):
