@@ -925,5 +925,94 @@
     "indicateurs": [
       "campagnes"
     ]
+  },
+  {
+    "empreinte": "eeb72a8a9142b4ca2eb707f0cc83c3f12ad8418edac3f9a5b28a1aa3814bef5e",
+    "motif": "hors_perimetre",
+    "date": "2026-12-24",
+    "indicateurs": [
+      "campagnes"
+    ]
+  },
+  {
+    "empreinte": "aa69dbbf40232ff5c2b7fd13bce2d4b3093473f19526bc90f1e50387534db83f",
+    "motif": "erreur_millesime",
+    "date": "2026-12-24",
+    "indicateurs": [
+      "campagnes"
+    ]
+  },
+  {
+    "empreinte": "2fcfd1199143088d5a598efda9f7dbe66e980d59b66defedee9ca1f60635f494",
+    "motif": "hors_perimetre",
+    "date": "2026-12-24",
+    "indicateurs": [
+      "campagnes"
+    ]
+  },
+  {
+    "empreinte": "2efd08f8cdf7e901b6c2fc7ed8befb501c6309563a76cca3a6755f30f9929de3",
+    "motif": "hors_perimetre",
+    "date": "2026-12-24",
+    "indicateurs": [
+      "campagnes"
+    ]
+  },
+  {
+    "empreinte": "8972edf7b7751cf60e6f475d60a648df84ee8f415a3df6c7c600c9bd0ebae31f",
+    "motif": "hors_perimetre",
+    "date": "2026-12-24",
+    "indicateurs": [
+      "campagnes"
+    ]
+  },
+  {
+    "empreinte": "41e9d22e63ec999d3cdcf284c47726e1c71752d678d59899b156560aa68ece62",
+    "motif": "hors_perimetre",
+    "date": "2026-12-24",
+    "indicateurs": [
+      "campagnes"
+    ]
+  },
+  {
+    "empreinte": "86f7316a714c068e4ed1325e61f1c6fb310e55e7933260d710171cadba5ac8fb",
+    "motif": "erreur_millesime",
+    "date": "2026-12-24",
+    "indicateurs": [
+      "campagnes"
+    ]
+  },
+  {
+    "empreinte": "d1a06c18094bf05464b4d33f964549634084e8261d0b6f99058153b9027ea1ba",
+    "motif": "erreur_millesime",
+    "date": "2026-12-24",
+    "indicateurs": [
+      "campagnes"
+    ]
+  },
+  {
+    "empreinte": "2f714535643a5eba3bcc80495dd5d40d0ca7dc2c2876d08d53c4ac2eea484a6b",
+    "motif": "hors_perimetre",
+    "date": "2026-12-24",
+    "indicateurs": [
+      "campagnes"
+    ]
+  },
+  {
+    "empreinte": "92a2bef18c815ff267a1a44ac7a94cdedddd92d2f7fcbc6176dbb474a8347686",
+    "motif": "erreur_millesime",
+    "date": "2026-12-24",
+    "indicateurs": [
+      "campagnes"
+    ]
+  },
+  {
+    "empreinte": "76208f79fb5ea46288e9ddff86f33eb15783e7613a3af20cbc0053a2d709c2e7",
+    "motif": "hors_perimetre",
+    "date": "2026-12-24",
+    "indicateurs": [
+      "campagnes",
+      "campagnes_2025"
+    ]
   }
 ]
