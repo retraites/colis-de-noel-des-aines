@@ -462,15 +462,18 @@ test("une seule réponse définitive et purge à 90 jours révolus, jamais avant
 
 test("les deux routes des droits bornent le texte et les requêtes sans divulguer la clé",async t=>{
   const {p,boite,gerer}=boitePrivee(t);
-  const alerte={...p,message:"Mise à jour de la référence "+crypto.randomUUID()+".\nMerci."};
+  // Dix chiffres de cette référence fictive ressemblent à un numéro de téléphone.
+  const alerte={...p,message:"Mise à jour de la référence 1fd0e7c6-f2a8-4447-a8aa-0639981234d3.\nMerci."};
   assert.equal((await boite(alerte)).status,200);
-  const {id}=(await (await gerer()).json()).demandes[0];
-  for (const texte of ["123456789","a".repeat(1201),"Contact au 06 23 45 67 89","Contact nom@example.org",
+  const {id,message}=(await (await gerer()).json()).demandes[0];
+  assert.equal(message,alerte.message);
+  for (const texte of ["123456789","a".repeat(1201),"Contact au 06 23 45 67 89",message+" 06 39 98 12 34","Contact nom@example.org",
     "Consultez https://exemple.org","Consultez exemple.fr","Voici ma clé "+p.secret,
     "<a href='test'>Lien</a>","[lien](destination)", "texte\u202emasqué",null,42]) {
     assert.equal((await boite({...p,message:texte})).status,400);
     assert.equal((await gerer({id,reponse:texte})).status,400);
   }
+  assert.equal((await gerer({id,reponse:message})).status,200);
   for (const changement of [{secret:"a".repeat(63)},{secret:"A".repeat(64)},{motif:"inconnu"},
     {id},{action:"consulter"},{action:"effacer"}]) {
     const r=await boite({...p,...changement});

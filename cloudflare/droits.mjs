@@ -20,10 +20,12 @@ function texte(brut) {
   if (n<10 || n>1200) return null;
   // Les références UUID, dates, accents et retours à la ligne sont permis.
   const clair = valeur.normalize("NFKC");
+  // Dix chiffres d'une référence ne forment pas un numéro de téléphone.
+  const sansReference = clair.replace(/\b[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}\b/gi,"référence");
   if (/[\p{Cf}\p{Cs}\x00-\x08\x0b-\x1f\x7f-\x9f@]|[a-f0-9]{64}/iu.test(clair) ||
       /(?:https?:|ftp:|mailto:|javascript:|data:text\/|www\.|\]\s*\(|<\s*\/?[a-z][^>]*>)/i.test(clair) ||
       /(?:^|[^\p{L}\d.-])(?:[\p{L}\d-]{1,63}\.)+[\p{L}]{2,63}(?![\p{L}\d-])/iu.test(clair) ||
-      /(?:^|[^\d])(?:(?:\+|00)33[\s.-]?(?:\(0\))?|0)[1-9](?:[\s.-]?\d{2}){4}(?!\d)/u.test(clair))
+      /(?:^|[^\d])(?:(?:\+|00)33[\s.-]?(?:\(0\))?|0)[1-9](?:[\s.-]?\d{2}){4}(?!\d)/u.test(sansReference))
     return null;
   return valeur;
 }

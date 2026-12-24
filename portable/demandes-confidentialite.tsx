@@ -25,10 +25,12 @@ const normaliser = (texte: string) => texte.replace(/\r\n?/g, "\n").trim().norma
 // les clés de consultation. Aucun texte provenant du serveur ne devient un lien.
 function sensible(texte: string) {
   const clair = texte.normalize("NFKC");
+  // Dix chiffres d'une référence ne forment pas un numéro de téléphone.
+  const sansReference = clair.replace(/\b[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}\b/gi, "référence");
   return /[\p{Cf}\p{Cs}\x00-\x08\x0b-\x1f\x7f-\x9f@]|[a-f0-9]{64}/iu.test(clair)
     || /(?:https?:|ftp:|mailto:|javascript:|data:text\/|www\.|\]\s*\(|<\s*\/?[a-z][^>]*>)/i.test(clair)
     || /(?:^|[^\p{L}\d.-])(?:[\p{L}\d-]{1,63}\.)+[\p{L}]{2,63}(?![\p{L}\d-])/iu.test(clair)
-    || /(?:^|[^\d])(?:(?:\+|00)33[\s.-]?(?:\(0\))?|0)[1-9](?:[\s.-]?\d{2}){4}(?!\d)/u.test(clair);
+    || /(?:^|[^\d])(?:(?:\+|00)33[\s.-]?(?:\(0\))?|0)[1-9](?:[\s.-]?\d{2}){4}(?!\d)/u.test(sansReference);
 }
 
 function lireDemande(d: Demande): Demande {
