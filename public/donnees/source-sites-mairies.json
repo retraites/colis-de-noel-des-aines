@@ -1,11 +1,11 @@
 {
   "communes": 34924,
-  "sites": 21764,
-  "dateConsultation": "2026-12-23",
+  "sites": 21766,
+  "dateConsultation": "2026-12-24",
   "dateTraitementSource": "2026-12-06",
   "source": "Service-Public.gouv.fr / DILA",
   "fichier": "api-lannuaire-administration.json",
   "url": "https://api-lannuaire.service-public.gouv.fr/api/explore/v2.1/catalog/datasets/api-lannuaire-administration/exports/json?select=nom%2Cancien_code_pivot%2Ccode_insee_commune%2Cpivot%2Curl_service_public%2Csite_internet&where=startswith%28nom%2C%27Mairie+-+%27%29&timezone=Europe%2FParis",
-  "empreinteComplement": "e7d973f076de5147eb4bb079d86e06c309c91fa0d510a0fa08f13396d76d307f",
+  "empreinteComplement": "36ca6b1431d1090976067c7979705501c7e3cff55de8072fe80d92439bae902e",
   "traitement": "Compléments HTTPS de la DILA sans remplacement des domaines historiques."
 }
