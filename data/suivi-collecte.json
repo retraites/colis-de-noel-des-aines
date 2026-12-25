@@ -4,7 +4,7 @@
     "mairies": {
       "etat": "partiel",
       "lectures": 1,
-      "incidents": 8
+      "incidents": 3
     },
     "flux": {
       "etat": "partiel",
@@ -28,8 +28,8 @@
     },
     "copies": {
       "etat": "partiel",
-      "lectures": 159,
-      "incidents": 23
+      "lectures": 262,
+      "incidents": 26
     }
   }
 }
