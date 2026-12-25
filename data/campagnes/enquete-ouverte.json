@@ -11590,6 +11590,13 @@
         "publisher": "Ville de Vitry-sur-Seine",
         "date": "2026-10-01",
         "locator": "Inscriptions jusqu’au 16 octobre et choix de deux lieux de retrait"
+      },
+      {
+        "url": "https://www.vitry94.fr/app/uploads/2026/11/vitry94_mensuel244-dec26.pdf#page=7",
+        "title": "Vitry n° 244, décembre 2026",
+        "publisher": "Ville de Vitry-sur-Seine",
+        "date": "2026-12",
+        "locator": "Page 7, distribution des paniers-repas annoncée les 12 et 13 décembre."
       }
     ],
     "family": "festif",
@@ -11818,5 +11825,36 @@
     ],
     "family": "solidarite",
     "id": "epci-200068120-2026-paniers-de-legumes-bio-des-appartements-de-coordination-therapeutique"
+  },
+  {
+    "city": "Charleville",
+    "code": "51129",
+    "dept": "51",
+    "region": "Grand Est",
+    "year": 2026,
+    "org": "Comité des fêtes de Charleville",
+    "title": "Colis de Noël des aînés",
+    "q": null,
+    "stage": "annonce",
+    "approx": false,
+    "amount": null,
+    "amountKind": "inconnu",
+    "tax": null,
+    "unit": null,
+    "unitKind": "inconnu",
+    "unitTax": null,
+    "eligibility": "Aînés de la commune.",
+    "note": "Le programme du comité des fêtes annonce un colis aux aînés le samedi 19 décembre 2026.",
+    "sources": [
+      {
+        "url": "https://montmirail.fr/wp-content/uploads/2026/07/BCI37_page_par_page_W.pdf#page=23",
+        "title": "Brie Champenoise info n° 37, juillet 2026",
+        "publisher": "Ville de Montmirail",
+        "date": "2026-07",
+        "locator": "Page 23, programme du comité des fêtes de Charleville."
+      }
+    ],
+    "family": "festif",
+    "id": "51129-2026-colis-de-noel-des-aines"
   }
 ]

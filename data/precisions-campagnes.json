@@ -3,6 +3,17 @@
     "eligibility": "Habitants de Bourg-en-Bresse de 75 ans et plus, ou de 70 ans et plus en situation de handicap, hors EHPAD, sans condition de ressources. Pièce d’identité ou titre de séjour et justificatif de domicile demandés.",
     "note": "Au choix, un coffret gourmand ou le banquet. Inscriptions à la salle des fêtes du 21 septembre au 2 octobre 2026, ou en ligne jusqu’au 4 octobre. Coffrets distribués en novembre 2026."
   },
+  "01429-2025-colis-de-noel-des-aines": {
+    "eligibility": "Habitants de plus de 75 ans.",
+    "note": "Le CCAS participe au repas de fin d’année ou offre des ballotins de chocolats. La remise reste à vérifier."
+  },
+  "02775-2011-colis-de-noel-des-aines": {
+    "eligibility": "Habitants de plus de 70 ans."
+  },
+  "03140-2021-colis-de-noel-des-aines": {
+    "eligibility": "Aînés de la commune.",
+    "note": "Le bilan 2020-2021 du CCAS cite la distribution des colis des anciens à Noël. Il ne précise pas l’année."
+  },
   "03310-2026-colis-de-noel-des-aines": {
     "eligibility": "Vichyssois d’au moins 65 ans, bénéficiaires de l’ASPA ou avec un revenu brut global inférieur à 12 523,14 € par an pour une personne seule ou à 19 442,21 € pour un couple. Avis d’imposition, justificatif de domicile et pièce d’identité demandés.",
     "note": "Inscriptions avant le vendredi 16 octobre 2026 auprès du service Protocole de la mairie."
@@ -15,9 +26,35 @@
     "eligibility": "Habitants d’Annonay de 75 ans et plus qui ne participent pas au repas de début décembre.",
     "note": "Inscriptions jusqu’au 31 octobre. Colis à retirer au CCAS, 3 rue des Fossés du Champ, à partir du 15 décembre 2026. Les résidents en EHPAD ou en résidence autonomie sont livrés sans inscription."
   },
+  "07199-2015-colis-de-noel-des-aines": {
+    "eligibility": "Personnes hospitalisées ou qui ne peuvent pas se déplacer.",
+    "note": "Le CCAS a distribué des colis aux absents du repas du 22 novembre 2015. Le lien avec Noël reste à vérifier."
+  },
+  "07199-2016-colis-de-noel-des-aines": {
+    "eligibility": "Personnes âgées hospitalisées."
+  },
+  "07199-2025-colis-de-noel-des-aines": {
+    "eligibility": "Personnes hospitalisées et habitants de plus de 80 ans absents du repas."
+  },
+  "07298-2020-colis-de-noel-des-aines": {
+    "eligibility": "Habitants de plus de 70 ans.",
+    "note": "La commune a offert un panier garni à la place du repas des aînés annulé en 2020. Le bulletin ne précise pas la date. Le lien avec Noël reste à vérifier."
+  },
+  "07298-2021-colis-de-noel-des-aines": {
+    "eligibility": "Personnes inscrites au repas des aînés.",
+    "note": "Au choix, un panier gourmand ou un bon cadeau au restaurant, à la place du repas de décembre 2021. La remise reste à vérifier."
+  },
   "09225-2026-colis-de-noel-des-aines": {
     "eligibility": "Personnes de plus de 76 ans.",
     "note": "Cadeau de fin d’année offert par la Ville, composé de produits fabriqués par des artisans locaux."
+  },
+  "09232-2020-colis-de-noel-des-aines": {
+    "eligibility": "Aînés du village.",
+    "note": "Le comité des fêtes annonce une boîte de chocolats pour la fin de l’année 2020."
+  },
+  "12021-2011-colis-de-noel-des-aines": {
+    "eligibility": "Habitants de 80 ans et plus.",
+    "note": "Des bénévoles et le syndicat d’initiative ont distribué les colis à 92 aînés, à la mi-décembre 2011."
   },
   "13005-2026-colis-de-noel-des-aines": {
     "eligibility": "Aubagnais de 65 ans et plus, avec un revenu fiscal de référence d’au plus 12 523,14 € pour une personne seule ou 19 442,21 € pour un couple. Pièce d’identité, justificatif de domicile de moins de trois mois et avis de non-imposition 2026 demandés.",
@@ -79,6 +116,16 @@
     "eligibility": "Seniors de plus de 66 ans, sous conditions de ressources.",
     "note": "Colis offert par le CCAS de la Ville, sur inscription jusqu’au 20 novembre 2026. Le dossier de presse ne donne pas les plafonds."
   },
+  "18028-2026-colis-de-noel-des-aines": {
+    "note": "Colis sur réservation. Retrait annoncé en mairie le mardi 15 décembre 2026, de 9 h à 11 h 45 et de 13 h 30 à 18 h."
+  },
+  "22163-2011-colis-de-noel-des-aines": {
+    "eligibility": "Personnes âgées de Paule en maison de retraite ou en foyer-logement."
+  },
+  "24356-2020-colis-de-noel-des-aines": {
+    "eligibility": "Aînés de la commune.",
+    "note": "La commune a porté un coffret-cadeau à domicile à la place du repas. Le bulletin de janvier 2021 ne précise pas la date."
+  },
   "25031-2026-colis-de-noel-des-aines": {
     "eligibility": "Personnes de 70 ans et plus domiciliées à Audincourt. Nouvelle inscription obligatoire, avec une pièce d’identité, un justificatif de domicile de moins de trois mois et le coupon d’inscription.",
     "note": "Inscriptions au CCAS jusqu’au 30 septembre 2026. Au choix, un colis traditionnel ou un colis sucré.",
@@ -100,9 +147,19 @@
     "eligibility": "Retraités de 70 ans et plus domiciliés à Romans-sur-Isère, avec des revenus mensuels d’au plus 916,78 € pour une personne seule ou 1 423,31 € pour un couple. Pièce d’identité et avis de non-imposition 2026 demandés.",
     "note": "Inscriptions du 1er au 31 octobre 2026, du lundi au vendredi de 9 h à 12 h, à la Villa Boréa. Elles sont à refaire chaque année."
   },
+  "27119-2026-colis-de-noel-des-aines": {
+    "eligibility": "Habitants de 70 ans et plus.",
+    "note": "Distribution annoncée le vendredi 18 décembre 2026."
+  },
+  "28227-2026-colis-de-noel-des-aines": {
+    "eligibility": "Personnes de plus de 70 ans, avec un revenu fiscal de référence 2024 d’au plus 23 403 € pour une personne seule ou 31 254 € pour un couple. Avis d’imposition et carte d’identité demandés."
+  },
   "29189-2026-colis-de-noel-des-aines": {
     "eligibility": "Personnes de 70 ans et plus, sur inscription auprès du CCAS.",
     "note": "Colis distribués en fin d’année. Page municipale mise à jour le 5 décembre 2026, sans date de distribution."
+  },
+  "29234-2021-colis-de-noel-des-aines": {
+    "eligibility": "Rédénois de 80 ans et plus. Au choix, un colis surprise ou un bon-cadeau de 20 €."
   },
   "2b033-2026-colis-de-noel-des-aines": {
     "eligibility": "Bastiais de plus de 60 ans, retraités ou pensionnés, ou plus jeunes et bénéficiaires de minima sociaux au titre du handicap, avec un impôt sur le revenu net avant corrections d’au plus 100 €. Pièce d’identité ou titre de séjour, justificatif de domicile de moins de trois mois et avis de non-imposition 2026 demandés.",
@@ -122,9 +179,24 @@
     "eligibility": "Saint-Gaudinois de 67 ans et plus qui choisissent le colis gourmand plutôt que le repas du 10 janvier 2027.",
     "note": "Inscriptions en mairie du 3 novembre au 30 décembre 2026. Distribution du 11 au 20 janvier 2027."
   },
+  "33096-2022-colis-de-noel-des-aines": {
+    "eligibility": "Habitants de plus de 85 ans, bénéficiaires du service d’aide à domicile et résidents de la résidence autonomie.",
+    "note": "Le bilan de mi-mandat de 2023 cite environ 400 colis de Noël par an depuis 2021."
+  },
   "33162-2026-colis-de-noel-des-aines": {
     "eligibility": "Personnes de plus de 74 ans inscrites sur les listes électorales. Un colis par foyer.",
     "note": "Chaque fin d’année, la Ville organise un repas de Noël et distribue des colis aux foyers de personnes âgées. Page municipale mise à jour le 30 mars 2026, sans date de distribution."
+  },
+  "34031-2025-colis-de-noel-des-aines": {
+    "note": "Colis du club des Aînés de la Tuque. Distribution annoncée les 15, 16 et 18 décembre 2025, à la bibliothèque."
+  },
+  "34031-2026-colis-de-noel-des-aines": {
+    "eligibility": "Adhérents du club des Aînés de la Tuque.",
+    "note": "Ce club du troisième âge prévoit près de 150 colis. Distribution annoncée les 7, 8 et 9 décembre 2026, à la bibliothèque."
+  },
+  "35179-2026-colis-de-noel-des-aines": {
+    "eligibility": "Adhérents du club des retraités.",
+    "note": "Le club des retraités prévoit un colis gourmand lors de la bûche de Noël du mardi 15 décembre 2026. La remise reste à vérifier."
   },
   "36088-2026-colis-de-noel-des-aines": {
     "eligibility": "Habitants d’Issoudun de 67 ans et plus qui ne peuvent pas participer au repas du 29 novembre 2026. Justificatif de domicile et pièce d’identité demandés.",
@@ -138,6 +210,9 @@
         "locator": "Page 5."
       }
     ]
+  },
+  "37123-2024-colis-de-noel-des-aines": {
+    "eligibility": "Habitants de plus de 65 ans qui touchent l’allocation de solidarité aux personnes âgées ou le minimum vieillesse. Conditions de revenus."
   },
   "37233-2026-colis-de-noel-des-aines": {
     "eligibility": "Aînés de 75 ans et plus qui choisissent le colis festif plutôt que le repas du 24 janvier 2027. Pièce d’identité et justificatif de domicile demandés.",
@@ -165,6 +240,9 @@
       }
     ]
   },
+  "38162-2016-colis-de-noel-des-aines": {
+    "note": "Le comité Honneur à nos aînés a préparé et distribué les colis à la fin de 2016."
+  },
   "41018-2026-colis-de-noel-des-aines": {
     "eligibility": "Personnes de 70 ans et plus, sur inscription.",
     "note": "Distribution du lundi 30 novembre au vendredi 11 décembre 2026. Les informations d’inscription sont envoyées avant fin octobre, par mél ou par la poste."
@@ -182,13 +260,42 @@
       }
     ]
   },
+  "42209-2016-colis-de-noel-des-aines": {
+    "note": "Le comité des fêtes cite la distribution des colis aux aînés, en décembre, parmi ses activités de l’année."
+  },
+  "42209-2020-colis-de-noel-des-aines": {
+    "note": "Le comité des fêtes a distribué 52 colis le samedi 19 décembre 2020, dont 4 en maison de retraite."
+  },
+  "42209-2022-colis-de-noel-des-aines": {
+    "note": "Le comité des fêtes a distribué 55 colis, pour 73 personnes, le samedi 17 décembre 2022."
+  },
+  "42209-2023-colis-de-noel-des-aines": {
+    "note": "Le comité des fêtes annonce la distribution du colis aux séniors pour le 16 décembre 2023."
+  },
+  "42209-2024-colis-de-noel-des-aines": {
+    "note": "Le comité des fêtes a distribué les colis à 79 personnes le samedi 21 décembre 2024."
+  },
+  "42225-2020-colis-de-noel-des-aines": {
+    "eligibility": "Habitants de plus de 84 ans et Genilacois en maison de retraite.",
+    "note": "Les bénévoles du CCAS ont distribué un colis surprise. Le bulletin d’avril 2021 ne précise pas la date. Le lien avec Noël reste à vérifier."
+  },
+  "43012-2025-colis-de-noel-des-aines": {
+    "eligibility": "Habitants de 70 ans et plus inscrits sur les listes électorales.",
+    "note": "En décembre 2025, la commune a remis une boîte de chocolats et un chèque cadeau de 30 €. Ce cadeau remplace le colis traditionnel depuis 2020."
+  },
   "44069-2026-colis-de-noel-des-aines": {
     "eligibility": "Guérandais de 72 ans et plus.",
     "note": "Distribution les mercredi 6 et jeudi 7 janvier 2027, de 9 h 30 à 11 h 30 et de 14 h 30 à 16 h 30, à l’Athanor."
   },
+  "44119-2021-colis-de-noel-des-aines": {
+    "note": "Le conseil municipal du 16 décembre 2021 a délibéré sur une subvention au CCAS pour les colis de Noël. La remise et la dépense restent à vérifier."
+  },
   "44131-2026-colis-de-noel-des-aines": {
     "eligibility": "Résidents à l’année de 78 ans et plus qui choisissent le colis plutôt que le déjeuner de janvier 2027.",
     "note": "Inscriptions en ligne du 21 septembre au 18 octobre 2026. Retrait en drive le vendredi 11 décembre 2026, sur le parking du Val Saint-Martin."
+  },
+  "44185-2020-colis-de-noel-des-aines": {
+    "eligibility": "Habitants hébergés en EHPAD. Les autres aînés ont reçu un chèque cadeau de 20 €."
   },
   "45285-2026-colis-de-noel-des-aines": {
     "eligibility": "Habitants de Saint-Jean-de-la-Ruelle de 70 ans et plus au 1er janvier 2027. Pièce d’identité et justificatif de domicile demandés.",
@@ -198,9 +305,29 @@
     "eligibility": "Saranais de 70 ans et plus, sans condition de revenus, sur présentation d’une pièce d’identité. Un colis par ménage.",
     "note": "Distribution du 1er au 4 décembre 2026 à la salle des fêtes, à la salle Lucien Barbier ou à la salle des Aydes, selon la première lettre du nom."
   },
+  "50086-2020-colis-de-noel-des-aines": {
+    "eligibility": "Aînés de la commune.",
+    "note": "La commune a distribué des corbeilles de fruits secs de 30 € à la place du repas annulé en 2020. Le bulletin ne précise pas la date. Le lien avec Noël reste à vérifier."
+  },
+  "50401-2022-colis-de-noel-des-aines": {
+    "eligibility": "Aînés absents du repas du 5 novembre 2022.",
+    "note": "Le CCAS a distribué des paniers garnis. Le lien avec Noël reste à vérifier."
+  },
   "52121-2026-colis-de-noel-des-aines": {
     "eligibility": "Retraités domiciliés à Chaumont ou Brottes et bénéficiaires de l’ASPA. Pièce d’identité, justificatif de domicile de moins de trois mois et attestation de paiement de l’ASPA demandés.",
     "note": "Inscriptions jusqu’au 10 novembre 2026 à la Direction des solidarités, 5 avenue Émile Cassez."
+  },
+  "55228-2020-colis-de-noel-des-aines": {
+    "eligibility": "Personnes de plus de 70 ans.",
+    "note": "Les conseillers municipaux ont distribué le colis de la communauté de communes le 16 décembre 2020."
+  },
+  "55228-2025-colis-de-noel-des-aines": {
+    "eligibility": "Aînés de la commune.",
+    "note": "La communauté de communes a offert 96 colis de produits gourmands, dont 28 pour la résidence autonomie."
+  },
+  "57143-2022-colis-de-noel-des-aines": {
+    "eligibility": "Habitants de plus de 65 ans.",
+    "note": "Au choix, un colis ou le repas du samedi 26 novembre 2022. La remise reste à vérifier."
   },
   "57447-2026-colis-de-noel-des-aines": {
     "eligibility": "Personnes de 80 ans et plus.",
@@ -209,6 +336,9 @@
   "58194-2026-colis-de-noel-des-aines": {
     "eligibility": "Neversois de 80 ans et plus qui choisissent le coffret gourmand plutôt que l’après-midi festif du 19 décembre 2026. Pièce d’identité et justificatif de domicile demandés.",
     "note": "Inscriptions jusqu’au 13 novembre au CCAS ou dans les mairies de proximité."
+  },
+  "59014-2020-colis-de-noel-des-aines": {
+    "eligibility": "Résidents des deux EHPAD. Les autres aînés ont reçu un chèque cadeau de 40 €."
   },
   "59017-2026-colis-de-noel-des-aines": {
     "eligibility": "Aînés du quartier du Bizet de plus de 65 ans, sur inscription.",
@@ -222,9 +352,25 @@
     "eligibility": "Faches-Thumesnilois de 68 ans et plus au 31 décembre 2026, qui choisissent entre un chéquier et un colis. Justificatif de domicile et pièce d’identité demandés.",
     "note": "Inscriptions du 1er au 30 septembre au CCAS. Retraits les 1er et 2 décembre à la salle Jacques Brel, puis les 3 et 4 décembre à l’espace SolACiTé, de 9 h à 12 h et de 14 h à 16 h 30."
   },
+  "59231-2020-colis-de-noel-des-aines": {
+    "note": "Distribution du 17 décembre 2020 organisée par le Comité des Amis des Anciens."
+  },
+  "59231-2021-colis-de-noel-des-aines": {
+    "note": "Colis du Comité des Amis des Anciens, avec une coquille offerte par la municipalité. Remise annoncée le 16 décembre 2021. Le goûter a été annulé pour raison sanitaire."
+  },
+  "59231-2022-colis-de-noel-des-aines": {
+    "note": "Le Comité des Amis des Anciens a remis les colis le jeudi 15 décembre 2022, lors d’un goûter."
+  },
+  "59231-2025-colis-de-noel-des-aines": {
+    "note": "Le Comité des Amis des Anciens a remis les colis le 11 décembre 2025, lors d’un goûter."
+  },
   "59299-2026-colis-de-noel-des-aines": {
     "eligibility": "Seniors de 71 ans et plus inscrits auprès du CCAS. Pas de nouvelle inscription pour ceux qui recevaient déjà le colis.",
     "note": "Distribution le mardi 15 décembre 2026, de 9 h 30 à 12 h à l’Espace Culturel Franchomme et de 14 h 30 à 17 h au Centre Intergénérationnel de Beaumont. Livraison à domicile sur demande avant le 5 décembre, en cas de difficultés de mobilité."
+  },
+  "59313-2020-colis-de-noel-des-aines": {
+    "eligibility": "Aînés de la commune.",
+    "note": "Un panier préparé par des commerçants a remplacé le repas des aînés en 2020. Le bulletin ne précise pas la date. Le lien avec Noël reste à vérifier."
   },
   "59512-2026-colis-de-noel-des-aines": {
     "eligibility": "Roubaisiens de 70 ans et plus inscrits auprès du CCAS, sans condition de ressources. Photocopie d’une pièce d’identité et justificatif de domicile demandés.",
@@ -256,6 +402,9 @@
       }
     ]
   },
+  "62359-2022-colis-de-noel-des-aines": {
+    "eligibility": "Personnes malades ou absentes du repas des aînés."
+  },
   "63124-2026-colis-de-noel-des-aines": {
     "eligibility": "Cournonnais de 75 ans et plus qui choisissent une corbeille gourmande plutôt qu’une séance de cinéma, un repas ou un spectacle.",
     "note": "Un coupon-réponse est envoyé aux personnes inscrites sur les listes électorales. Les autres s’adressent au Point Rencontre Information Séniors. Page municipale mise à jour le 29 octobre 2026, sans date de retrait."
@@ -273,6 +422,10 @@
       }
     ]
   },
+  "67205-2021-colis-de-noel-des-aines": {
+    "eligibility": "Aînés de la commune.",
+    "note": "Le procès-verbal indique 16 720 € pour les colis de Noël en 2021. Il ne raconte pas leur remise."
+  },
   "69259-2026-colis-de-noel-des-aines": {
     "eligibility": "Vénissians de 65 ans et plus, sur inscription. Pièce d’identité et justificatif de domicile de moins de trois mois demandés.",
     "note": "Au choix, un repas dansant ou un panier garni, saveur tradition ou douceur. Inscriptions à l’hôtel de ville ou dans les mairies de quartier du Moulin à Vent et de Vénissy. Page municipale mise à jour le 5 août 2026, sans date de distribution."
@@ -285,9 +438,47 @@
     "eligibility": "Retraités san-priots de plus de 70 ans du quartier de Manissieux-La Fouillouse, inscrits aux festivités de fin d’année des seniors. Coupon d’inscription à présenter.",
     "note": "Retrait le mardi 15 décembre, de 13 h à 17 h, à la salle Millan. Cette annonce ne concerne que ce quartier."
   },
+  "71486-2016-colis-de-noel-des-aines": {
+    "eligibility": "Anciens de la cité des Gautherets inscrits auprès du comité des fêtes, nés en 1945 ou avant.",
+    "note": "Le comité des fêtes des Gautherets annonce la distribution pour le jeudi 15 décembre 2016."
+  },
   "73008-2026-colis-de-noel-des-aines": {
     "eligibility": "Aixois de 75 ans et plus. Pièce d’identité et justificatif de domicile demandés.",
     "note": "Distribution le samedi 12 décembre, puis du 14 au 19 décembre, de 9 h à 12 h et de 14 h à 16 h, au 1er étage du Centre culturel et des congrès André Grosjean."
+  },
+  "74056-2021-colis-de-noel-des-aines": {
+    "eligibility": "Habitants de plus de 75 ans.",
+    "note": "La communauté de communes annonce un colis de produits gourmands, à la place du repas de Noël empêché par les restrictions sanitaires."
+  },
+  "74056-2023-colis-de-noel-des-aines": {
+    "eligibility": "Habitants de plus de 75 ans.",
+    "note": "La communauté de communes a offert un panier de produits salés et sucrés. À Chamonix, près de 600 personnes ont pu le retirer."
+  },
+  "76036-2011-colis-de-noel-des-aines": {
+    "eligibility": "Membres de la section des anciens combattants, dont des veuves et des personnes âgées ou malades.",
+    "note": "La section locale des anciens combattants distribue des colis à plusieurs de ses membres pour les fêtes de fin d’année."
+  },
+  "76036-2012-colis-de-noel-des-aines": {
+    "eligibility": "Membres de la section des anciens combattants, dont des veuves et des personnes âgées ou malades.",
+    "note": "La section locale des anciens combattants distribue des colis à plusieurs de ses membres pour les fêtes de fin d’année."
+  },
+  "76036-2015-colis-de-noel-des-aines": {
+    "note": "Le programme du comité des fêtes annonce le colis des aînés pour décembre 2015."
+  },
+  "76036-2017-colis-de-noel-des-aines": {
+    "eligibility": "Habitants de plus de 65 ans.",
+    "note": "Le comité des fêtes a offert des chocolats à 122 personnes le jeudi 14 décembre 2017."
+  },
+  "76036-2018-colis-de-noel-des-aines": {
+    "eligibility": "Habitants de plus de 65 ans.",
+    "note": "Le comité des fêtes a offert des chocolats à 127 personnes en novembre 2018, en attendant Noël."
+  },
+  "76036-2019-colis-de-noel-des-aines": {
+    "eligibility": "Habitants de 65 ans et plus.",
+    "note": "Le comité des fêtes a remis une boîte de chocolats à 134 personnes en décembre 2019."
+  },
+  "76036-2020-colis-de-noel-des-aines": {
+    "note": "Des sections d’anciens combattants ont donné 19 colis de Noël."
   },
   "76447-2026-colis-de-noel-des-aines": {
     "eligibility": "Habitants de Montivilliers de 70 ans et plus au 31 décembre 2026. Pièce d’identité et justificatif de domicile demandés.",
@@ -305,6 +496,18 @@
         "locator": "Page 4."
       }
     ]
+  },
+  "76600-2024-colis-de-noel-des-aines": {
+    "eligibility": "Habitants de 70 ans et plus.",
+    "note": "Colis du club des jeunes d’Antan, financés en partie par une subvention de la mairie. Distribution annoncée les 16 et 17 décembre 2024."
+  },
+  "76600-2025-colis-de-noel-des-aines": {
+    "eligibility": "Habitants de 70 ans et plus.",
+    "note": "Colis du club des jeunes d’Antan, financés en partie par une subvention de la mairie. Distribution annoncée les 15 et 16 décembre 2025."
+  },
+  "76600-2026-colis-de-noel-des-aines": {
+    "eligibility": "Habitants nés avant le 31 décembre 1956, sur inscription.",
+    "note": "Colis du club des jeunes d’Antan. Distribution annoncée les 21 et 22 décembre 2026."
   },
   "77083-2026-colis-de-noel-des-aines": {
     "eligibility": "Personnes de plus de 70 ans inscrites auprès du service municipal Solidarité. L’inscription est reconduite d’une année à l’autre.",
@@ -326,6 +529,19 @@
   "77285-2026-colis-de-noel-des-aines": {
     "eligibility": "Méens de 67 ans et plus.",
     "note": "Le journal municipal annonce une remise à domicile le dimanche 13 décembre au matin, par le maire, son équipe et des bénévoles."
+  },
+  "77294-2026-colis-de-noel-des-aines": {
+    "eligibility": "Mitryens de plus de 65 ans.",
+    "note": "Distribution des colis et des chèques solidarité annoncée du lundi 14 au vendredi 18 décembre 2026. Un courrier indique à chacun son créneau.",
+    "sources": [
+      {
+        "url": "https://www.mitry-mory.fr/wp-content/uploads/2026/10/EVO_2026_603_novembre_BD.pdf#page=8",
+        "title": "L’évolution n° 603, novembre 2026",
+        "publisher": "Ville de Mitry-Mory",
+        "date": "2026-11",
+        "locator": "Page 8, distribution du 14 au 18 décembre."
+      }
+    ]
   },
   "77350-2026-colis-de-noel-des-aines": {
     "eligibility": "Personnes de 65 ans et plus qui ne peuvent pas participer au banquet de janvier 2027. Justificatifs de domicile et d’âge demandés.",
@@ -360,6 +576,38 @@
   "78362-2026-colis-de-noel-des-aines": {
     "eligibility": "Personnes de 70 ans et plus. Pour un couple, les deux doivent avoir 70 ans. Justificatif de domicile de moins de six mois demandé.",
     "note": "Inscriptions en mairie du 6 juillet au 9 octobre 2026. Retrait le 1er décembre à l’Espace Culturel Jacques Brel, le 3 décembre au CVS Le Patio ou le 4 décembre au CVS Arche en Ciel. Livraison à domicile à partir du 7 décembre, sur certificat médical."
+  },
+  "79217-2021-colis-de-noel-des-aines": {
+    "eligibility": "Habitants de plus de 80 ans qui n’ont pas pu venir au repas."
+  },
+  "80127-2026-colis-de-noel-des-aines": {
+    "eligibility": "Habitants de 65 ans et plus, en résidence principale et inscrits sur les listes électorales.",
+    "note": "Colis remis en porte-à-porte du 14 au 19 décembre 2026. L’article compte 119 bénéficiaires."
+  },
+  "80438-2026-colis-de-noel-des-aines": {
+    "eligibility": "Habitants de 65 ans et plus, inscrits sur les registres de la commune et en résidence principale.",
+    "note": "Distribution à domicile annoncée le samedi 19 décembre 2026, à partir de 9 h, par les membres du CCAS.",
+    "sources": [
+      {
+        "url": "https://heudicourt80.fr/wp-content/uploads/2026/12/fil-decembre2026.pdf#page=1",
+        "title": "Bulletin municipal n° 2, décembre 2026",
+        "publisher": "Commune de Heudicourt",
+        "date": "2026-12",
+        "locator": "Page 1, distribution du 19 décembre."
+      }
+    ]
+  },
+  "82108-2018-colis-de-noel-des-aines": {
+    "eligibility": "Adhérents de l’Amicale des Jeunes d’Antan de 80 ans et plus.",
+    "note": "L’amicale annonce la préparation de 78 colis."
+  },
+  "82108-2019-colis-de-noel-des-aines": {
+    "eligibility": "Adhérents de l’Amicale des Jeunes d’Antan de 80 ans et plus.",
+    "note": "L’amicale annonce la préparation des colis de Noël 2019."
+  },
+  "82108-2021-colis-de-noel-des-aines": {
+    "eligibility": "Adhérents de l’Amicale des Jeunes d’Antan de 80 ans et plus.",
+    "note": "L’amicale annonce une distribution les 14 et 15 décembre 2021, de 14 h à 17 h, à la salle du 3e âge."
   },
   "83009-2026-colis-de-noel-des-aines": {
     "eligibility": "Personnes de 70 ans et plus ayant leur résidence principale à Bandol, avec un revenu fiscal de référence d’au plus 14 700 € pour une personne seule ou 24 200 € pour un couple. Pièce d’identité et avis d’imposition 2026 demandés.",
@@ -399,9 +647,24 @@
     "eligibility": "Personnes de 60 ans et plus, avec des ressources mensuelles d’au plus 1 043,59 € pour une personne seule ou 1 620,18 € pour un couple (plafond de l’ASPA). Pièce d’identité et avis d’imposition 2026 demandés.",
     "note": "Inscriptions du 28 septembre au 16 novembre 2026 au CCAS, 387 avenue Napoléon Bonaparte."
   },
+  "85210-2021-colis-de-noel-des-aines": {
+    "eligibility": "Aînés de la commune.",
+    "note": "Un colis a remplacé le goûter de Noël pendant trois ans, à cause de la crise sanitaire. Le bulletin ne cite pas les années."
+  },
   "87114-2026-colis-de-noel-des-aines": {
     "eligibility": "Panazolais de 70 ans et plus.",
     "note": "Distribution du 14 au 17 décembre 2026 à la Médiathèque Jean-Paul Duret."
+  },
+  "89056-2023-colis-de-noel-des-aines": {
+    "sources": [
+      {
+        "url": "https://www.brion-yonne.fr/userfile/fichier-telechargement/1706810078-Briottin-24.pub_compressed.pdf#page=10",
+        "title": "Le Briottin n° 24",
+        "publisher": "Commune de Brion",
+        "date": null,
+        "locator": "Page 10, colis de fin d’année à l’étude à l’automne 2023."
+      }
+    ]
   },
   "89387-2026-colis-de-noel-des-aines": {
     "eligibility": "Habitants de Sens de 75 ans et plus, ou de 60 ans et plus en situation d’invalidité, sur justificatif.",

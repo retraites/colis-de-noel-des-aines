@@ -1395,37 +1395,6 @@
     "canalRecherche": "publication-municipale"
   },
   {
-    "city": "Rocbaron",
-    "dept": "83",
-    "region": "Provence-Alpes-Côte d'Azur",
-    "code": "83106",
-    "year": 2018,
-    "title": "Colis de Noël des aînés",
-    "org": "Commune de Rocbaron",
-    "eligibility": "Aînés de la commune.",
-    "note": "Les seniors sont invités à un spectacle. Un colis est prévu pour les aînés.",
-    "q": null,
-    "approx": false,
-    "sources": [
-      {
-        "url": "https://www.nicematin.com/societe/jeunesse/un-gros-souper-en-musique-au-chantier-les-seniors-de-rocbaron-invites-a-la-farandole-du-cinema-et-un-colis-pour-les-aines-286179",
-        "title": "Colis de Noël des aînés",
-        "publisher": "Nice-Matin",
-        "date": null,
-        "locator": "Intitulé de la publication."
-      }
-    ],
-    "stage": "annonce",
-    "family": "festif",
-    "amount": null,
-    "amountKind": "inconnu",
-    "tax": null,
-    "unit": null,
-    "unitKind": "inconnu",
-    "unitTax": null,
-    "canalRecherche": "presse"
-  },
-  {
     "city": "Sainte-Maxime",
     "dept": "83",
     "region": "Provence-Alpes-Côte d'Azur",
