@@ -213,6 +213,19 @@ test("rejet des pièces non publiques et des données personnelles évidentes", 
   assert.equal(local.prepare("SELECT COUNT(*) AS n FROM propositions").get().n,0);
 });
 
+test("une remarque peut citer un dépôt, un marché ou un SIRET, mais pas un téléphone",async t=>{
+  const {env,local}=environnement(t);
+  for (const [n,numero] of ["1fd0e7c6-f2a8-4447-a8aa-ab0639981234","decp-2694000990001724-1043178_15897300",
+    "21590386500016"].entries()) {
+    const p={...example,source:"https://mairie.example.org/bilan-"+n+".pdf",observations:example.observations+" Voir "+numero+"."};
+    assert.equal((await envoi(env,{...p,observations:p.observations+" 06 39 98 12 34"})).status,400,numero);
+    const r=await envoi(env,p);
+    assert.equal(r.status,201,numero);
+    const {id}=await r.json();
+    assert.equal(local.prepare("SELECT observations FROM propositions WHERE id=?").get(id).observations,p.observations);
+  }
+});
+
 test("les URL dangereuses, mentions et liens dans les remarques restent hors de D1",async t=>{
   const {env,local}=environnement(t);
   const appels=t.mock.method(globalThis,"fetch",async()=>{throw Error("Aucun lien à ouvrir");});
