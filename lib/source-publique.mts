@@ -25,9 +25,14 @@ export function urlPublique(raw: unknown): string | null {
   }
 }
 
+// Dix chiffres d'une référence de dépôt ne forment pas un numéro de téléphone.
+const reference = /(\b[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}\b)/i;
+// Un numéro ne commence pas au milieu d'un nombre plus long, comme un SIRET.
+const telephone = /(^|\D)(?:(?:\+|00)33\s?(?:\(0\)|0)?|0)[1-9](?:[ .-]?\d{2}){4}\b/g;
+
 // Les coordonnées d'un particulier ne sont jamais nécessaires à la relecture.
 export function sansCoordonnees(s: string) {
   return s.replace(/[\w.+-]+@[\w-]+(?:\.[\w-]+)+/gi, "[courriel retiré]")
-    .replace(/(?:\+33\s?(?:\(0\))?|0)[1-9](?:[ .-]?\d{2}){4}\b/g, "[téléphone retiré]")
+    .split(reference).map((texte, i) => i % 2 ? texte : texte.replace(telephone, "$1[téléphone retiré]")).join("")
     .replace(/[\u0000-\u0008\u000b-\u001f\u007f\u202a-\u202e\u2066-\u2069]/gu, " ");
 }

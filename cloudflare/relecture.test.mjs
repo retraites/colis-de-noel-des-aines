@@ -200,6 +200,14 @@ test("la recherche porte sur la commune et le code INSEE avec pagination stable"
   await req("un",{...retenir,id:"absente"},404);
 });
 
+test("un motif peut citer un autre dépôt, mais pas un téléphone",async t=>{
+  const {req,journal}=contexte(t);
+  const cite={...retenir,motif:"Complète le dépôt 1fd0e7c6-f2a8-4447-a8aa-ab0639981234, page 9."};
+  await req("un",{...cite,motif:cite.motif+" Contact au 06 39 98 12 34."},400);
+  await req("un",cite);
+  assert.deepEqual(journal().map(v=>v.motif),[cite.motif]);
+});
+
 test("conflits atomiques pour un double vote et pour deux arbitres simultanés",async t=>{
   const {req,journal}=contexte(t);
   const meme=await Promise.all([req("un",retenir,0),req("un",retenir,0)]);
