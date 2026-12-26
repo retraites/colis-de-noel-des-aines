@@ -3490,6 +3490,7 @@
 37195;2026;annonce;commune;https://ville-lariche.fr/wp-content/uploads/2026/12/VE-160-WEB-3.pdf;12
 37204;2024;annonce;commune;https://www.rouziers-de-touraine.com/wp-content/uploads/2025/03/5-DECEMBRE-2024.pdf;10
 37204;2026;annonce;autre;https://www.rouziers-de-touraine.com/wp-content/uploads/2025/03/11-CONSEIL-MUNICIPAL-DU-19-OCTOBRE-2026.pdf;2
+37205;2023;annonce;commune;https://web.archive.org/web/20240420215150/https://www.sache.fr/vie-quotidienne/enfance-et-famille/;0
 37205;2025;remise;commune;https://www.sache.fr/wp-content/uploads/2026/01/SACHE-LE-N%C2%B069-janvier-2026.pdf;2
 37205;2026;annonce;commune;https://www.sache.fr/vie-quotidienne/enfance-et-famille/;0
 37211;2020;annonce;commune;https://www.saint-branchs.fr/wp-content/uploads/2022/08/Bulletin_regard_1.pdf;9
@@ -3599,6 +3600,7 @@
 38126;2022;annonce;ccas;https://www.ville-corenc.fr/wp-content/uploads/2025/03/Corenc-Mag-Oct.-2022.pdf;5
 38126;2024;annonce;commune;https://www.ville-corenc.fr/wp-content/uploads/2025/03/Corenc-Mag-Dec.-2024.pdf;2
 38126;2025;annonce;commune;https://www.ville-corenc.fr/wp-content/uploads/2025/12/CORENC-MAG-DEC-25_BAT.pdf;2
+38130;2024;annonce;ccas;https://web.archive.org/web/20250618185237/https://www.lacotesaintandre.fr/services-aux-habitants/habitat-et-logement/ccas/les-missions-du-ccas/;0
 38130;2026;annonce;ccas;https://www.lacotesaintandre.fr/services-aux-habitants/habitat-et-logement/ccas/les-missions-du-ccas/;0
 38138;2025;annonce;commune;https://ville-cremieu.fr/app/uploads/2026/08/PV-CM-25-novembre-2025-.pdf;40
 38139;2023;annonce;commune;https://api.neopse.com/rest/site/files/download/1490830;0
@@ -3860,6 +3862,12 @@
 38560;2022;remise;ccas;https://www.valdevirieu.fr/upload/billet/230403-110455-2303-petit-journal-n13.pdf;2
 38560;2024;indice;ccas;https://www.valdevirieu.fr/upload/billet/250429-100457-virieu-le-p-ti-journal-18.pdf;1
 38563;2025;annonce;commune;https://www.voiron.fr/uploads/Epublication/epb_file/48/657_289_AVOIRON_OCTOBRE_web.pdf;5
+38565;2014;indice;commune;https://web.archive.org/web/20160705074203if_/https://www.voreppe.fr/sites/default/files/publications/201501_emoi.pdf;3
+38565;2016;annonce;ccas;https://web.archive.org/web/20201012214446if_/https://www.voreppe.fr/sites/default/files/publications/201612_emoi.pdf;5
+38565;2018;annonce;ccas;https://web.archive.org/web/20240712231314if_/https://voreppe.fr/sites/default/files/publications/201812_emoi.pdf;18
+38565;2021;remise;commune;https://web.archive.org/web/20220110235855if_/https://www.voreppe.fr/sites/default/files/publications/202201_emoi.pdf;4
+38565;2022;remise;ccas;https://web.archive.org/web/20230104115429if_/https://www.voreppe.fr/sites/default/files/publications/202301_emoi.pdf;5
+38565;2023;remise;commune;https://web.archive.org/web/20240103120132if_/https://www.voreppe.fr/sites/default/files/publications/202401_emoi.pdf;4
 38566;2017;remise;ccas;https://web.archive.org/web/20211118005634if_/https://www.commune-vourey.fr/wp-content/uploads/2018/02/VAV-94-compress%C3%A9.pdf;6
 38566;2019;annonce;commune;https://web.archive.org/web/20211118005549if_/https://www.commune-vourey.fr/wp-content/uploads/2020/02/VAVWEB3-compress%C3%A9.pdf;24
 38566;2022;annonce;commune;https://commune-vourey.fr/aides/;0
@@ -4604,6 +4612,7 @@
 44217;2019;annonce;ccas;https://www.vigneuxdebretagne.fr/fileadmin/documents/Vigneux-de-Bretagne/Petit_journal/2019/10_PJ_NOV_2019.pdf;12
 44217;2023;annonce;ccas;https://www.vigneuxdebretagne.fr/fileadmin/documents/Vigneux-de-Bretagne/Petit_journal/2023/Le_Petit_Journal_Novembre_D%C3%A9cembre_2023.pdf;10
 44220;2026;annonce;commune;https://www.mairie-vue.fr/seniors/;0
+44222;2023;annonce;ccas;https://web.archive.org/web/20240718114935if_/https://www.larocheblanche.fr/fileadmin/user_upload/LAROCHEBLANCHE/Info_Vert_263_Decembre_2023.pdf;2
 44224;2006;indice;commune;https://www.lagrigonnais.fr/medias/sites/3/2020/03/GRIGINFOS10-2007.pdf;4
 44224;2007;annonce;ccas;https://www.lagrigonnais.fr/medias/sites/3/2020/03/GRIGINFOS10-2007.pdf;4
 44224;2020;remise;ccas;https://www.lagrigonnais.fr/medias/sites/3/2021/01/BM-68-Janvier-2021_.pdf;6
