@@ -4783,5 +4783,63 @@
         "locator": "Avis de marché"
       }
     ]
+  },
+  {
+    "id": "decp-267708725000102026F08215_15897300",
+    "city": "Meaux",
+    "code": "77284",
+    "dept": "77",
+    "region": "Île-de-France",
+    "org": "CCAS de Meaux",
+    "title": "Fourniture de colis de Noël pour les séniors de la Ville de Meaux. - Lot 2 : Colis de Noël offerts aux séniors hébergées en maison de retraite",
+    "year": 2026,
+    "date": "2026-07-31",
+    "stage": "attribution",
+    "amount": 3475.0,
+    "amountKind": "Montant déclaré de l’accord-cadre",
+    "tax": "HT",
+    "q": null,
+    "unit": null,
+    "period": "44 mois",
+    "supplier": "SIRET 48521579200030",
+    "note": "Date de notification du contrat. La déclaration ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2226770872500010%22+and+id%3D%222026F08215%22+and+datenotification%3Ddate%272026-07-31%27&limit=10",
+        "title": "Enregistrement ministériel · DECP",
+        "publisher": "Ministères économiques et financiers",
+        "date": "2026-12-20",
+        "locator": "2026F08215 · SIRET 26770872500010"
+      }
+    ]
+  },
+  {
+    "id": "decp-219400777000132026cs-rtrL9Cd00_15897300",
+    "city": "Villeneuve-le-Roi",
+    "code": "94077",
+    "dept": "94",
+    "region": "Île-de-France",
+    "org": "Commune de Villeneuve-le-Roi",
+    "title": "Marché subséquent relatif à l'achat de colis gastronomiques de Noël 2026 destinés aux séniors de la ville de Villeneuve-le-Roi",
+    "year": 2026,
+    "date": "2026-11-24",
+    "stage": "attribution",
+    "amount": 26212.0,
+    "amountKind": "Montant notifié",
+    "tax": "HT",
+    "q": null,
+    "unit": null,
+    "period": "1 mois",
+    "supplier": "SIRET 39827274000026",
+    "note": "Date de notification du contrat. La déclaration ne justifie ni remise ni paiement.",
+    "sources": [
+      {
+        "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2221940077700013%22+and+id%3D%222026cs-rtrL9Cd00%22+and+datenotification%3Ddate%272026-11-24%27&limit=10",
+        "title": "Enregistrement ministériel · DECP",
+        "publisher": "Ministères économiques et financiers",
+        "date": "2026-12-11",
+        "locator": "2026cs-rtrL9Cd00 · SIRET 21940077700013"
+      }
+    ]
   }
 ]
