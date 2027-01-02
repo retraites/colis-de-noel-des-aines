@@ -1,15 +1,15 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "canaux": {
     "mairies": {
       "etat": "partiel",
-      "lectures": 1,
-      "incidents": 2
+      "lectures": 2,
+      "incidents": 6
     },
     "flux": {
-      "etat": "partiel",
-      "lectures": 3,
-      "incidents": 3
+      "etat": "lu",
+      "lectures": 7,
+      "incidents": 0
     },
     "archives": {
       "etat": "partiel",
@@ -22,14 +22,14 @@
       "incidents": 0
     },
     "citations": {
-      "etat": "partiel",
-      "lectures": 9,
-      "incidents": 4
+      "etat": "lu",
+      "lectures": 13,
+      "incidents": 0
     },
     "copies": {
       "etat": "partiel",
-      "lectures": 319,
-      "incidents": 36
+      "lectures": 531,
+      "incidents": 29
     }
   }
 }
